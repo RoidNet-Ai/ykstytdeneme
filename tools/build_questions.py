@@ -18,8 +18,9 @@ from content_fen2 import FEN2
 from content_fen3 import FEN3
 from content_tr5 import TR5
 from content_tr6 import TR6
+from content_tr7 import TR7
 MATH = MATH + M2 + MB + M3 + M4
-TR = TR + TR2 + TR3 + TR4 + TR5 + TR6
+TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):

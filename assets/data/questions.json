@@ -2475,6 +2475,291 @@
   "explanation": "“Gitmeyeceğiz” yüklemi olumsuzluk eki “-me” taşıdığından cümle olumsuzdur."
  },
  {
+  "id": "tr166",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Deniz kıyısında yaşayan insanlar, havanın değişeceğini bulutlara bakmadan rüzgârın kokusundan anlar. Bu bilgi kitaplarda yazmaz; kuşaktan kuşağa, tekneyle çıkılan her sabah öğrenilir.\n\nBu parçada hangi tür bilgi vurgulanmaktadır?",
+  "options": [
+   "Bilimsel deneylerle elde edilen bilgi",
+   "Okulda öğretilen bilgi",
+   "Yalnızca bulutlara bakarak öğrenilen bilgi",
+   "Deneyimle kazanılan, yaşayarak öğrenilen bilgi",
+   "Kitaplardan edinilen bilgi"
+  ],
+  "answer": 3,
+  "explanation": "Parçada bilginin “kitaplarda yazmadığı”, her sabah tekneyle çıkılarak öğrenildiği söylenir. Vurgulanan, yaşantıyla kazanılan bilgidir."
+ },
+ {
+  "id": "tr167",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir takımın başarısı, en yetenekli oyuncusunun yeteneğiyle değil, oyuncuların birbirine ne kadar güvendiğiyle ölçülür. Güvenin olmadığı yerde pas verilmez, pas verilmeyen yerde gol olmaz.\n\nBu parçadan hangi sonuca ulaşılabilir?",
+  "options": [
+   "Bireysel başarı her zaman yetersizdir",
+   "Takım oyunu gereksizdir",
+   "Gol atmak kolaydır",
+   "Takım başarısında güven, bireysel yetenekten daha belirleyicidir",
+   "Yetenekli oyuncular takıma zarar verir"
+  ],
+  "answer": 3,
+  "explanation": "Parça, başarıyı “yetenek”ten çok “güven”le ilişkilendirir. Bu nedenle güvenin belirleyici olduğu sonucuna varılır."
+ },
+ {
+  "id": "tr168",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Yazı yazmak, düşünceyi düzenlemenin en iyi yoludur. Zihinde dağınık duran fikirler, kâğıda dökülünce sıraya girer; eksikler görünür, gereksizler ayıklanır.\n\nParçada yazı yazmanın hangi yönü öne çıkarılmaktadır?",
+  "options": [
+   "Eğlendirici olması",
+   "Başkalarına yardım etmesi",
+   "Zaman geçirmesi",
+   "Düşünceyi düzenleyip netleştirmesi",
+   "Güzel el yazısı geliştirmesi"
+  ],
+  "answer": 3,
+  "explanation": "Parça, yazmanın zihindeki dağınık fikirleri sıraya koyduğunu ve eksikleri gösterdiğini söyler."
+ },
+ {
+  "id": "tr169",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "İyi bir okuyucu, metinde yazılanlarla yetinmez; yazarın söylemediklerini de sezer. Satır aralarını okumak, cümlelerin altındaki asıl anlamı bulmaktır.\n\nBu parçadaki “satır aralarını okumak” sözü ne anlama gelir?",
+  "options": [
+   "Yazıyı hızlı okumak",
+   "Metinde doğrudan söylenmeyen anlamı çıkarmak",
+   "Yalnızca başlığı okumak",
+   "Her satırı ezberlemek",
+   "Metindeki boşlukları saymak"
+  ],
+  "answer": 1,
+  "explanation": "Parça, ifadeyi “asıl anlamı bulmak” olarak açıklar; yani söylenmeyeni sezmektir."
+ },
+ {
+  "id": "tr170",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Çocuklar oyun oynarken yalnızca eğlenmez; kural koymayı, kaybetmeyi kabullenmeyi ve paylaşmayı da öğrenir. Bu nedenle oyun, çocuğun toplumsal hayata hazırlanmasında önemli bir araçtır.\n\nParçanın ana düşüncesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Oyun, çocuğun toplumsal becerilerini geliştirir",
+   "Çocuklar sadece eğlenmek ister",
+   "Oyunun kuralı olmamalıdır",
+   "Kaybetmek çocuklara zarar verir",
+   "Paylaşmak oyunu bozar"
+  ],
+  "answer": 0,
+  "explanation": "Parçada oyunun eğlence dışında kural, kaybetmeyi kabullenme ve paylaşma gibi toplumsal beceriler kazandırdığı anlatılır."
+ },
+ {
+  "id": "tr171",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kentlerde artan trafik, yalnızca zaman kaybı değil, aynı zamanda hava kirliliği demektir. Her gün binlerce araç egzoz salar; toplu taşımayı tercih etmek hem cebimize hem de solumamıza iyi gelir.\n\nBu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+  "options": [
+   "Trafik zaman kaybettirir",
+   "Toplu taşıma, trafiği tamamen ortadan kaldırır",
+   "Trafik hava kirliliğine yol açar",
+   "Toplu taşıma ekonomik olabilir",
+   "Araçlar egzoz salar"
+  ],
+  "answer": 1,
+  "explanation": "Parça, toplu taşımanın cebe ve solunuma iyi geldiğini söyler; trafiği tamamen ortadan kaldırdığını söylemez."
+ },
+ {
+  "id": "tr172",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Bir dilin sözcük hazinesi, o dili konuşanların yaşam biçimini yansıtır. (II) Denizcilerin dilinde rüzgâr için onlarca sözcük bulunması bu yüzdendir. (III) Dağda yaşayan topluluklarda ise kar için farklı adlandırmalar görülür. (IV) Kitap fiyatları son yıllarda çok arttı. (V) Bu durum, dilin yaşamla iç içe olduğunu gösterir.\n\nNumaralanmış cümlelerden hangisi parçanın anlam bütünlüğünü bozmaktadır?",
+  "options": [
+   "IV",
+   "III",
+   "V",
+   "I",
+   "II"
+  ],
+  "answer": 0,
+  "explanation": "Parça, dilin yaşam biçimini yansıttığı fikrini işler. IV. cümle kitap fiyatlarından söz ederek konudan ayrılır."
+ },
+ {
+  "id": "tr173",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Sporcu olmak yalnızca yetenekle değil, disiplinle de ilgilidir. (II) Düzenli antrenman yapmayan sporcu, yeteneğini zamanla kaybeder. (III) Ülkemizde pek çok kentte açık havada spor alanları yapılıyor. (IV) Disiplinli bir yaşam, sporcunun performansını sürekli yüksek tutar.\n\nBu parçadaki numaralanmış cümlelerden hangisi ana düşünceye hizmet etmez?",
+  "options": [
+   "III",
+   "IV",
+   "Hiçbiri",
+   "II",
+   "I"
+  ],
+  "answer": 0,
+  "explanation": "Parça, sporcunun başarısında disiplinin önemini anlatır. III. cümle spor alanlarını anlatarak ana düşünceyle ilgisiz kalır."
+ },
+ {
+  "id": "tr174",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Her sabah aynı otobüse biner, aynı koltuğa otururdu. Bir gün o koltukta başka biri oturuyordu; adam, nedenini bilmeden huzursuz oldu.” parçasında anlatılan durumun ana fikri nedir?",
+  "options": [
+   "Otobüslerin geç kalması",
+   "Her gün erken kalkmak gerektiği",
+   "İnsan alıştığı düzenin bozulmasından rahatsız olur",
+   "Başkalarına saygı gösterilmesi gerektiği",
+   "Koltukların rahatsız olması"
+  ],
+  "answer": 2,
+  "explanation": "Adam, yalnızca koltuğunun değişmesiyle huzursuz olur. Bu da insanın alışkanlıklarının bozulmasından rahatsız olduğunu gösterir."
+ },
+ {
+  "id": "tr175",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Aşağıdaki cümlelerin hangisi “Okuma alışkanlığı, çocukluk yıllarında kazanılır.” cümlesinin anlamını destekler?",
+  "options": [
+   "Okul sayısı artmıştır.",
+   "Kitaplar pahalıdır.",
+   "Erken yaşta kitapla tanışan çocuklar büyüyünce de okumayı sürdürür.",
+   "Büyüklerin kitapla ilgisi yoktur.",
+   "Çocuklar oyun oynamayı sever."
+  ],
+  "answer": 2,
+  "explanation": "Seçenek, okuma alışkanlığının erken yaşta kazanıldığını ve sürdüğünü söyleyerek ana cümleyi destekler."
+ },
+ {
+  "id": "tr176",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“İnsanlar, güzel bir söz karşısında bazen bir ödül kazanmış gibi sevinir.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Kişileştirme",
+   "Abartma",
+   "Zıtlık",
+   "Benzetme",
+   "Konuşturma"
+  ],
+  "answer": 3,
+  "explanation": "“-mış gibi” kalıbı benzetme (teşbih) oluşturur: güzel söze sevinme, ödül kazanmaya benzetilir."
+ },
+ {
+  "id": "tr177",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Rüzgâr, sokak boyunca bütün yaprakları kovaladı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Zıtlık",
+   "Benzetme",
+   "Abartma",
+   "Kişileştirme",
+   "Konuşturma"
+  ],
+  "answer": 3,
+  "explanation": "Rüzgâr, insana özgü “kovalama” eylemini yaptığı için kişileştirme (teşhis) vardır."
+ },
+ {
+  "id": "tr178",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Bir damla gözyaşı, bin cümleden daha çok şey anlattı.” cümlesinde hangi söz sanatı bulunur?",
+  "options": [
+   "Karşıtlık",
+   "Abartma",
+   "Kişileştirme",
+   "Konuşturma",
+   "Benzetme"
+  ],
+  "answer": 1,
+  "explanation": "Bir damla gözyaşının bin cümleden çok şey anlatması bilerek büyütülmüş bir anlatımdır; abartma sanatıdır."
+ },
+ {
+  "id": "tr179",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde özne-yüklem uyumsuzluğu vardır?",
+  "options": [
+   "Ali ve Veli birlikte geldi.",
+   "Sen ve ben yarın gideriz.",
+   "Ben ve arkadaşım dün sinemaya gitti.",
+   "Kuşlar ağaçta ötüyordu.",
+   "Kitap masanın üstünde duruyor."
+  ],
+  "answer": 2,
+  "explanation": "“Ben ve arkadaşım” öznesi 1. çokluk kişidir; yüklem “gittik” olmalıdır. Diğer cümlelerde özne ile yüklem uyumludur."
+ },
+ {
+  "id": "tr180",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Bu konuyu ayrıntılı bir şekilde detaylandırmak istiyorum.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
+  "options": [
+   "Anlamca yanlış sözcük kullanımı",
+   "Mantık hatası",
+   "Gereksiz sözcük kullanımı",
+   "Özne-yüklem uyumsuzluğu",
+   "Zaman uyumsuzluğu"
+  ],
+  "answer": 2,
+  "explanation": "“Ayrıntılı” ve “detay” aynı anlamdadır. İkisinin birlikte kullanılması gereksiz yinelemedir."
+ },
+ {
+  "id": "tr181",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Dün akşam sinemaya gidip film izlemeyi planlıyoruz.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
+  "options": [
+   "Zaman uyumsuzluğu",
+   "Ek eksikliği",
+   "Gereksiz sözcük kullanımı",
+   "Özne-yüklem uyumsuzluğu",
+   "Mantık hatası"
+  ],
+  "answer": 0,
+  "explanation": "“Dün akşam” geçmiş zamanı, “planlıyoruz” şimdiki/gelecek zamanı gösterir; zaman uyumsuzluğu vardır."
+ },
+ {
+  "id": "tr182",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Ali yarın okula erken gidecek.” cümlesinde kaç tane zarf vardır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "“Yarın” zaman, “erken” durum bildiren zarflardır. Bu cümlede 2 zarf vardır."
+ },
+ {
+  "id": "tr183",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Bu kitap benimdir.” cümlesindeki “bu” sözcüğü hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Sıfat (işaret sıfatı)",
+   "Bağlaç",
+   "Edat",
+   "İsim"
+  ],
+  "answer": 1,
+  "explanation": "“Bu”, “kitap” adının önünde durarak onu işaret eder; işaret sıfatıdır."
+ },
+ {
+  "id": "tr184",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Çocuklar için hazırlanan kitaplar çok sevildi.” cümlesindeki “için” sözcüğü hangi türdedir?",
+  "options": [
+   "Sıfat",
+   "Edat (ilgeç)",
+   "Zarf",
+   "İsim",
+   "Bağlaç"
+  ],
+  "answer": 1,
+  "explanation": "“İçin”, kendinden önceki sözcükle birlikte anlam kazanan, tek başına anlamı olmayan bir edattır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
