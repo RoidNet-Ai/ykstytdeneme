@@ -6210,6 +6210,516 @@
   "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 40 + 22 − 12 = 50."
  },
  {
+  "id": "mt330",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir kafede çay 15 TL, simit 10 TL’dir. Ayşe 3 çay ve 2 simit, Mert 2 çay ve 4 simit aldı. İkisinin ödediği toplam tutar kaç TL’dir?",
+  "options": [
+   "125",
+   "115",
+   "135",
+   "145",
+   "150"
+  ],
+  "answer": 2,
+  "explanation": "Ayşe 3 · 15 + 2 · 10 = 65 TL, Mert 2 · 15 + 4 · 10 = 70 TL öder. Toplam 65 + 70 = 135 TL."
+ },
+ {
+  "id": "mt331",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir kitabın ilk gün 1/4’ü, ikinci gün kalanın 1/3’ü okunuyor. Kitabın okunmayan kısmı kaçta kaçıdır?",
+  "options": [
+   "5/12",
+   "1/3",
+   "3/4",
+   "1/2",
+   "2/3"
+  ],
+  "answer": 3,
+  "explanation": "İlk gün 1/4 okunur, 3/4 kalır. İkinci gün 3/4 · 1/3 = 1/4 okunur. Kalan 3/4 − 1/4 = 1/2."
+ },
+ {
+  "id": "mt332",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınıfta kız öğrenci sayısı erkek öğrenci sayısının 2 katından 3 eksiktir. Sınıf mevcudu 30 ise erkek öğrenci sayısı kaçtır?",
+  "options": [
+   "9",
+   "13",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Erkek sayısı x olsun, kız 2x − 3 olur. x + 2x − 3 = 30 ⇒ 3x = 33 ⇒ x = 11."
+ },
+ {
+  "id": "mt333",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Ahmet’in parasının yarısı ile Burak’ın parasının üçte biri eşittir. Ahmet’in 60 TL’si varsa Burak’ın kaç TL’si vardır?",
+  "options": [
+   "100",
+   "40",
+   "80",
+   "90",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "Ahmet’in parasının yarısı 30 TL’dir. Burak’ın parası b ise b/3 = 30 ⇒ b = 90 TL."
+ },
+ {
+  "id": "mt334",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir tren 360 km’lik yolun ilk yarısını 60 km/sa, ikinci yarısını 90 km/sa hızla alıyor. Trenin tüm yolu kaç saatte aldığı?",
+  "options": [
+   "9/2",
+   "11/2",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "İlk 180 km için 180 / 60 = 3 saat, ikinci 180 km için 180 / 90 = 2 saat gerekir. Toplam 5 saat."
+ },
+ {
+  "id": "mt335",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir havuzun 1/3’ü doludur. Havuza 40 litre su eklenince 1/2’si doluyor. Havuzun tamamı kaç litre alır?",
+  "options": [
+   "120",
+   "160",
+   "280",
+   "200",
+   "240"
+  ],
+  "answer": 4,
+  "explanation": "1/2 − 1/3 = 1/6 havuz 40 litredir. Tamamı 40 · 6 = 240 litredir."
+ },
+ {
+  "id": "mt336",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir telefonun fiyatına önce %20 zam yapılıp ardından yeni fiyatın %20’si kadar indirim yapılıyor. Son fiyat ilk fiyata göre nasıl değişmiştir?",
+  "options": [
+   "%20 artmıştır",
+   "%2 azalmıştır",
+   "%0, değişmemiştir",
+   "%4 azalmıştır",
+   "%4 artmıştır"
+  ],
+  "answer": 3,
+  "explanation": "Fiyat 100 ise 120 olur, sonra 120 · 0,8 = 96 olur. İlk fiyata göre %4 azalmıştır."
+ },
+ {
+  "id": "mt337",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir koşucu 400 metrelik pistte 5 tur atıyor. Her tur 80 saniye sürdüğüne göre ortalama hızı kaç m/s’dir?",
+  "options": [
+   "5",
+   "16/3",
+   "4",
+   "8",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Toplam yol 5 · 400 = 2000 m, süre 5 · 80 = 400 s. Hız 2000 / 400 = 5 m/s."
+ },
+ {
+  "id": "mt338",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Ali’nin yaşı Veli’nin yaşının 3 katıdır. 6 yıl sonra Ali’nin yaşı Veli’nin yaşının 2 katı olacaktır. Veli şimdi kaç yaşındadır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "8",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Veli v yaşındaysa Ali 3v’dir. 3v + 6 = 2(v + 6) ⇒ v = 6."
+ },
+ {
+  "id": "mt339",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir mağazada 3 gömlek alana 1 gömlek bedava veriliyor. Gömlek tanesi 80 TL ise 8 gömlek için en az kaç TL ödenir?",
+  "options": [
+   "400",
+   "640",
+   "560",
+   "480",
+   "320"
+  ],
+  "answer": 3,
+  "explanation": "Her 4 gömlekten 3’ü ödenir. 8 gömlek için 6 gömleğin parası ödenir: 6 · 80 = 480 TL."
+ },
+ {
+  "id": "mt340",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "İki hilesiz zar birlikte atılıyor. Üst yüzlerdeki sayıların toplamının 7 olma olasılığı kaçtır?",
+  "options": [
+   "1/36",
+   "7/36",
+   "1/6",
+   "1/3",
+   "1/12"
+  ],
+  "answer": 2,
+  "explanation": "Toplamı 7 olan 6 durum vardır: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Toplam 36 durumdur. 6/36 = 1/6."
+ },
+ {
+  "id": "mt341",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "1’den 20’ye kadar numaralanmış 20 karttan rastgele çekilen bir kartın 4’ün katı olma olasılığı kaçtır?",
+  "options": [
+   "3/10",
+   "1/2",
+   "1/5",
+   "1/20",
+   "1/4"
+  ],
+  "answer": 4,
+  "explanation": "4’ün katları 4, 8, 12, 16, 20’dir. 5 / 20 = 1/4."
+ },
+ {
+  "id": "mt342",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Torbada 4 kırmızı, 6 mavi top vardır. Geri koymadan arka arkaya 2 top çekiliyor. İkisinin de kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "1/5",
+   "1/3",
+   "2/5",
+   "2/15",
+   "4/25"
+  ],
+  "answer": 3,
+  "explanation": "İlk top kırmızı 4/10, ikincisi 3/9: 4/10 · 3/9 = 12/90 = 2/15."
+ },
+ {
+  "id": "mt343",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "5 farklı pantolon ve 4 farklı gömleği olan biri, bir pantolon ve bir gömleği kaç farklı biçimde seçebilir?",
+  "options": [
+   "25",
+   "9",
+   "20",
+   "10",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Çarpma kuralı: 5 · 4 = 20."
+ },
+ {
+  "id": "mt344",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "1, 2, 3, 4 rakamları birer kez kullanılarak üç basamaklı kaç farklı sayı yazılabilir?",
+  "options": [
+   "64",
+   "24",
+   "18",
+   "16",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Yüzler basamağı için 4, onlar için 3, birler için 2 seçenek vardır: 4 · 3 · 2 = 24."
+ },
+ {
+  "id": "mt345",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "Bir turnuvada 6 takım, her takım diğer takımlarla birer kez oynuyor. Toplam kaç maç oynanır?",
+  "options": [
+   "15",
+   "12",
+   "30",
+   "36",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Her maç 2 takım gerektirir: C(6, 2) = 15."
+ },
+ {
+  "id": "mt346",
+  "subject": "matematik",
+  "topic": "Sayı Basamakları",
+  "q": "İki basamaklı bir sayının rakamları toplamı 11’dir. Rakamlarının yeri değiştirilince sayı 27 artıyor. İlk sayı kaçtır?",
+  "options": [
+   "29",
+   "65",
+   "38",
+   "56",
+   "47"
+  ],
+  "answer": 4,
+  "explanation": "Sayı 10a + b, yeni sayı 10b + a olsun. 9(b − a) = 27 ⇒ b − a = 3 ve a + b = 11 ⇒ a = 4, b = 7. Sayı 47’dir (74 − 47 = 27)."
+ },
+ {
+  "id": "mt347",
+  "subject": "matematik",
+  "topic": "Sayı Basamakları",
+  "q": "Üç basamaklı en büyük çift doğal sayı ile iki basamaklı en küçük tek doğal sayının farkı kaçtır?",
+  "options": [
+   "988",
+   "977",
+   "986",
+   "989",
+   "987"
+  ],
+  "answer": 4,
+  "explanation": "Üç basamaklı en büyük çift sayı 998, iki basamaklı en küçük tek sayı 11’dir. 998 − 11 = 987."
+ },
+ {
+  "id": "mt348",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "Üç basamaklı 2A4 sayısı 9 ile tam bölünebiliyorsa A kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "1",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Rakamlar toplamı 2 + A + 4 = 6 + A, 9’un katı olmalıdır. A = 3 için toplam 9 olur."
+ },
+ {
+  "id": "mt349",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "10 ile 30 arasında kaç tane asal sayı vardır?",
+  "options": [
+   "4",
+   "8",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "11, 13, 17, 19, 23 ve 29 asaldır: 6 tane."
+ },
+ {
+  "id": "mt350",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^10 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "512",
+   "1024",
+   "2048",
+   "1000",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "2^10 = 2^5 · 2^5 = 32 · 32 = 1024."
+ },
+ {
+  "id": "mt351",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "(−2)³ + 3² işleminin sonucu kaçtır?",
+  "options": [
+   "-17",
+   "5",
+   "17",
+   "1",
+   "-1"
+  ],
+  "answer": 3,
+  "explanation": "(−2)³ = −8 ve 3² = 9’dur. −8 + 9 = 1."
+ },
+ {
+  "id": "mt352",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√(49) · √(4) işleminin sonucu kaçtır?",
+  "options": [
+   "196",
+   "14",
+   "11",
+   "28",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "√49 = 7, √4 = 2; çarpım 14’tür."
+ },
+ {
+  "id": "mt353",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "a = 2/3 ve b = 3/4 ise a · b − a ÷ b işleminin sonucu kaçtır?",
+  "options": [
+   "1/2",
+   "1/3",
+   "7/18",
+   "-7/18",
+   "8/9"
+  ],
+  "answer": 3,
+  "explanation": "a · b = 1/2 ve a ÷ b = 2/3 · 4/3 = 8/9’dur. 1/2 − 8/9 = 9/18 − 16/18 = −7/18."
+ },
+ {
+  "id": "mt354",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2x − 3 < 7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "2x < 10 ⇒ x < 5. Eşitlik dahil olmadığından en büyük tam sayı 4’tür."
+ },
+ {
+  "id": "mt355",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x| < 3 koşulunu sağlayan kaç tam sayı vardır?",
+  "options": [
+   "6",
+   "7",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "−3 < x < 3 olduğundan x = −2, −1, 0, 1, 2: 5 tam sayı."
+ },
+ {
+  "id": "mt356",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 3x − 1 ve g(x) = x + 2 ise (f ∘ g)(1) kaçtır?",
+  "options": [
+   "8",
+   "2",
+   "6",
+   "5",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "g(1) = 3, f(3) = 3 · 3 − 1 = 8."
+ },
+ {
+  "id": "mt357",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "Bir sayının 3 katının 4 fazlası, aynı sayının 5 katının 2 eksiğine eşittir. Bu sayı kaçtır?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "3x + 4 = 5x − 2 ⇒ 6 = 2x ⇒ x = 3."
+ },
+ {
+  "id": "mt358",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 5x + 6 = 0 denkleminin kökleri çarpımı kaçtır?",
+  "options": [
+   "5",
+   "-5",
+   "1",
+   "-6",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Kökler çarpımı c/a = 6’dır (kökler 2 ve 3)."
+ },
+ {
+  "id": "mt359",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir eşkenar üçgenin çevresi 36 cm ise bir kenarı kaç cm’dir?",
+  "options": [
+   "6",
+   "18",
+   "9",
+   "24",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "Üç kenar eşit olduğundan 36 / 3 = 12 cm."
+ },
+ {
+  "id": "mt360",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "İç açıları 3x, 4x ve 5x olan üçgenin en büyük açısı kaç derecedir?",
+  "options": [
+   "75",
+   "70",
+   "45",
+   "80",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "12x = 180° ⇒ x = 15°. En büyük açı 5 · 15 = 75°."
+ },
+ {
+  "id": "mt361",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunluğu 5 cm olan bir karenin köşegeni ile aynı uzunlukta kenarı olan karenin alanı kaç cm²’dir?",
+  "options": [
+   "25",
+   "50",
+   "75",
+   "40",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "Köşegen 5√2’dir. Bu uzunlukta kenarlı karenin alanı (5√2)² = 50 cm²."
+ },
+ {
+  "id": "mt362",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir dikdörtgenin kısa kenarı 6, köşegeni 10 cm’dir. Alanı kaç cm²’dir?",
+  "options": [
+   "48",
+   "36",
+   "64",
+   "60",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "Uzun kenar √(10² − 6²) = 8 cm’dir. Alan 6 · 8 = 48 cm²."
+ },
+ {
+  "id": "mt363",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "5 sayının ortalaması 12’dir. Bunlardan biri atılınca kalan 4 sayının ortalaması 11 oluyor. Atılan sayı kaçtır?",
+  "options": [
+   "15",
+   "16",
+   "11",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 60, kalan toplam 44’tür. Atılan sayı 60 − 44 = 16."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",

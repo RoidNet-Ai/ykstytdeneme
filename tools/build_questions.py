@@ -9,7 +9,8 @@ from content_fen import FEN
 from gen_bulk import MB, FB
 from content_tr3 import TR3
 from content_sos2 import SOS2
-MATH = MATH + M2 + MB
+from content_math3 import M3
+MATH = MATH + M2 + MB + M3
 TR = TR + TR2 + TR3
 L = "ABCDE"
 out = []
