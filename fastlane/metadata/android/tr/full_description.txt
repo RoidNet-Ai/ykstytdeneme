@@ -8,7 +8,10 @@ NELER VAR?
 • TYT Sosyal Bilimler soru bankası: tarih, coğrafya, felsefe, din kültürü
 • TYT Fen Bilimleri soru bankası: fizik, kimya, biyoloji
 • Mini deneme: 10 Türkçe, 5 Sosyal, 10 Matematik, 5 Fen sorusu, 35 dakika süre, sınav bitince net hesabı
-• En zayıf konunu otomatik bul ve ona çalış
+• Otomatik çalışma planı: sınav tarihine ve zayıf konularına göre bugünün görevleri
+• Günlük hedef ve isteğe bağlı günlük hatırlatıcı
+• Derse göre net analizi: Türkçe, Sosyal, Matematik ve Fen netlerini ayrı ayrı izle
+• Sürpriz yok: ücretsiz sürümde günde 1 deneme, Pro ile sınırsız; iptal iki dokunuş
 • Net hesabı: 4 yanlış 1 doğruyu götürür kuralına göre
 • Yanlışlarım: yanlış yaptığın soruları tekrar çöz, doğru çözünce listeden çıksın
 • İstatistik: günlük çözüm sayın, doğru oranın ve konu konu ilerlemen
@@ -28,6 +31,6 @@ TYT'ye hazırlanan lise son sınıf öğrencileri, mezunlar, YKS'ye yeniden gire
 İÇERİK HAKKINDA
 Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. ÖSYM veya MEB sorusu değildir. Sınav yapısı ve tarihler ÖSYM duyurularına dayanır. Uygulama ÖSYM ile bağlantılı değildir. Güncel bilgi için osym.gov.tr adresine bak.
 
-İlk sürümde 559 soru var (61 Türkçe, 26 Sosyal, 329 Matematik, 143 Fen); yeni sorular güncellemelerle eklenecek.
+İlk sürümde 612 soru var (85 Türkçe, 55 Sosyal, 329 Matematik, 143 Fen); yeni sorular güncellemelerle eklenecek.
 
 PRO (isteğe bağlı): Sınırsız deneme ve reklamsız çalışma. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Google Play hesabından tahsil edilir ve abonelik Play Store ayarlarından iptal edilebilir. Reklamları kaldırma tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.

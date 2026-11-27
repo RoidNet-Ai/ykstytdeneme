@@ -7,8 +7,10 @@ from content_tr2 import TR2
 from content_sos import SOS
 from content_fen import FEN
 from gen_bulk import MB, FB
+from content_tr3 import TR3
+from content_sos2 import SOS2
 MATH = MATH + M2 + MB
-TR = TR + TR2
+TR = TR + TR2 + TR3
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
@@ -20,7 +22,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",SOS),("fen","fn",FEN)):
+for key, pre, bank in (("sosyal","sb",SOS + SOS2),("fen","fn",FEN)):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong

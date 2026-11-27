@@ -204,6 +204,10 @@ class _PaywallPageState extends State<PaywallPage> {
             ],
             const SizedBox(height: 12),
             TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: const Text('Şimdi değil, ücretsiz devam et'),
+            ),
+            TextButton(
               onPressed: _busy ? null : _restore,
               child: const Text('Satın alımları geri yükle'),
             ),
@@ -213,7 +217,8 @@ class _PaywallPageState extends State<PaywallPage> {
               'seçtiğin süreyle ve aynı ücretle otomatik yenilenir. Ödeme, satın '
               'alma onayında Apple Kimliği veya Google Play hesabından tahsil edilir. '
               'Aboneliği istediğin zaman mağaza hesabının abonelik ayarlarından '
-              'yönetebilir ve iptal edebilirsin. Reklamları kaldırma tek seferlik '
+              '(Google Play: Ödemeler ve abonelikler; App Store: Apple Kimliği, Abonelikler) '
+              'iki dokunuşla iptal edebilirsin; iptal edersen dönem sonuna kadar Pro kalır. Reklamları kaldırma tek seferlik '
               'bir satın alımdır ve yenilenmez.',
               style: Theme.of(context).textTheme.bodySmall,
             ),

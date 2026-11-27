@@ -915,6 +915,366 @@
   "explanation": "“Geleceğe yönelik” ve “ileriye” aynı anlamı iki kez verir; bu gereksiz sözcük kullanımıdır."
  },
  {
+  "id": "tr062",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kitap okumak, yalnızca bilgi edinmenin bir yolu değildir. Okurken kelime dağarcığımız genişler, dikkatimiz toplanır, kendi düşüncelerimizi daha açık anlatmayı öğreniriz. Bu yüzden düzenli okuyan bir insan, yazılı sınavda da günlük konuşmada da daha rahat ifade eder kendini.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Kelime dağarcığı yalnızca ders kitaplarıyla genişler.",
+   "Düzenli kitap okumanın ifade gücüne çok yönlü katkısı vardır.",
+   "Kitap okumak yalnızca bilgi edinmek içindir.",
+   "Yazılı sınavlarda başarılı olmak için çok kitap okumak şarttır.",
+   "Günlük konuşma, okumayla değil deneyimle gelişir."
+  ],
+  "answer": 1,
+  "explanation": "Parça, okumanın kelime dağarcığını, dikkati ve anlatımı geliştirdiğini söyler. Ana düşünce bu çok yönlü katkıdır. Diğer seçenekler parçayla çelişir ya da parçada geçmez."
+ },
+ {
+  "id": "tr063",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Sabahları erken kalkmanın en büyük kazancı zamandır. Dünya henüz uyanmamışken yapılan bir saatlik çalışma, gün ortasındaki üç saatlik dağınık çalışmadan daha verimli olabilir. Çünkü sessizlik de zihnin dinlenmiş olması da dikkati bölmez.\n\nBu parçada sabah çalışmasının verimli olmasının nedeni olarak aşağıdakilerden hangisi gösterilmiştir?",
+  "options": [
+   "Gün ortasında daha az zaman olması",
+   "Kahvaltının zihni açması",
+   "Dikkati bölecek bir şeyin bulunmaması",
+   "Sabah ders sayısının az olması",
+   "Akşam yorgunluğunun azalması"
+  ],
+  "answer": 2,
+  "explanation": "Parçada “sessizlik de zihnin dinlenmiş olması da dikkati bölmez” denmiştir. Yani neden, dikkatin dağılmamasıdır."
+ },
+ {
+  "id": "tr064",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir şehri tanımak için müzelerini gezmek yetmez. Pazarında dolaşmalı, otobüsünde yolculuk etmeli, çay bahçesinde insanların konuşmalarına kulak vermelisiniz. Şehir, binalardan çok orada yaşayanların günlük alışkanlıklarında saklıdır.\n\nBu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+  "options": [
+   "Pazar ve çay bahçesi gibi yerler şehri tanıtır.",
+   "Günlük yaşam, şehrin kimliğini yansıtır.",
+   "Yalnızca müze gezmek şehri tanımaya yetmez.",
+   "Bir şehri tanımak gözlem gerektirir.",
+   "Müzeler bir şehri tanımak için en güvenilir kaynaktır."
+  ],
+  "answer": 4,
+  "explanation": "Parça, müze gezmenin yetmediğini söyler; müzelerin en güvenilir kaynak olduğu parçadan çıkarılamaz. Diğer yargılar parçada açıkça ya da dolaylı olarak vardır."
+ },
+ {
+  "id": "tr065",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Çocuklara “Yapma!” demek kolaydır, ama çoğu zaman etkisizdir. Çünkü yasak, merakı artırır. Bunun yerine neden yapılmaması gerektiğini sakin bir dille anlatmak, çocuğun davranışı kendi kararıyla bırakmasını sağlar.\n\nParçada yazarın savunduğu görüş aşağıdakilerden hangisidir?",
+  "options": [
+   "Çocuklara hiçbir zaman kural konmamalıdır.",
+   "Çocuklar yasakları hemen kabul eder.",
+   "Çocuk eğitiminde yasaklamak yerine açıklamak daha etkilidir.",
+   "Sakin olmak çocuk eğitiminde yeterlidir.",
+   "Merak, çocuklar için zararlı bir duygudur."
+  ],
+  "answer": 2,
+  "explanation": "Yazar, yasağın merakı artırdığını, açıklamanın ise daha etkili olduğunu söyler. Savunulan görüş budur."
+ },
+ {
+  "id": "tr066",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bilim insanları, bir sorunun yanıtını bulduklarında sevinir; fakat asıl heyecanı, yanıtın yeni sorular doğurduğunu gördüklerinde yaşarlar. Her bulgu bir kapıyı açar ve arkasında hiç bilinmeyen bir oda çıkar.\n\nBu parçada bilimsel çalışmanın hangi özelliği vurgulanmaktadır?",
+  "options": [
+   "Bir bulgunun yeni sorulara yol açması",
+   "Bilim insanlarının yalnız çalışması",
+   "Yanıt bulmanın kolay olması",
+   "Bulguların hemen uygulanması",
+   "Sorunların kesin yanıtlarının olması"
+  ],
+  "answer": 0,
+  "explanation": "“Yanıtın yeni sorular doğurduğu” ve “bir kapı açıldığında yeni oda çıktığı” ifadeleri, bilimin sürekli yeni sorulara yol açtığını vurgular."
+ },
+ {
+  "id": "tr067",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bu kasabanın en eski çınarı, meydanın tam ortasındadır. Yaz günleri yaşlılar gölgesinde oturur, çocuklar dallarına tırmanır. Kasaba halkı çınara öyle alışmıştır ki, onu kesmekten söz etmek bile ayıp sayılır.\n\nBu parçada çınar için aşağıdakilerden hangisi söylenemez?",
+  "options": [
+   "Kasabanın ortasında yer almaktadır.",
+   "Kasaba dışından gelenlere göre değer taşımaktadır.",
+   "Çocuklar için bir oyun alanıdır.",
+   "Yaşlılara gölge sağlamaktadır.",
+   "Halk tarafından sahiplenilmektedir."
+  ],
+  "answer": 1,
+  "explanation": "Parçada çınarın kasaba dışından gelenler için değeri hakkında bilgi yoktur; diğer seçenekler parçada geçer."
+ },
+ {
+  "id": "tr068",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Teknoloji, hayatı kolaylaştırdı; ama kolaylık, beraberinde bir alışkanlık getirdi: beklememe alışkanlığı. Bir mesajın hemen yanıtlanmasını, bir videonun hemen açılmasını bekliyoruz. Oysa bazı güzel şeyler ancak sabırla elde edilir.\n\nBu parçanın temel kaygısı nedir?",
+  "options": [
+   "İnsanların mesajlaşmayı bırakması",
+   "Videoların geç açılması",
+   "Teknolojinin insanları sabırsızlaştırması",
+   "Teknolojinin çok pahalı olması",
+   "Hayatın zorlaşması"
+  ],
+  "answer": 2,
+  "explanation": "Yazar, teknolojinin kolaylığının beklememe alışkanlığı yarattığını ve sabrı azalttığını söyler."
+ },
+ {
+  "id": "tr069",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Zaman her şeyin ilacıdır” sözü yarı doğrudur. Zaman yalnızca acıyı hafifletir; asıl iyileştiren, o zamanı nasıl değerlendirdiğimizdir. Kimi insan yıllarca aynı kederde kalır, kimi yeni bir işe girişerek toparlanır.\n\nBu parçada yazar “zaman her şeyin ilacıdır” sözüne nasıl bakmaktadır?",
+  "options": [
+   "Tamamen katılmaktadır.",
+   "Söz hakkında kesin bir yargıya varamamaktadır.",
+   "Sözü yalnızca çocuklar için doğru bulmaktadır.",
+   "Hiç katılmamaktadır.",
+   "Kısmen katılmaktadır."
+  ],
+  "answer": 4,
+  "explanation": "“Yarı doğrudur” ifadesi, yazarın söze kısmen katıldığını gösterir."
+ },
+ {
+  "id": "tr070",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kuşlar göç ederken yönlerini Güneş’e, yıldızlara ve Dünya’nın manyetik alanına bakarak bulurlar. Bu üç yönteme birden sahip olmaları, bulutlu bir gecede bile yollarını şaşırmamalarını sağlar.\n\nBu parçaya göre kuşların bulutlu gecede yönlerini şaşırmamasının nedeni nedir?",
+  "options": [
+   "Çok yüksekten uçmaları",
+   "Sadece Güneş’i kullanmaları",
+   "Yön bulmak için birden fazla yönteme sahip olmaları",
+   "Gece göç etmemeleri",
+   "Sürü hâlinde hareket etmeleri"
+  ],
+  "answer": 2,
+  "explanation": "Parça, kuşların üç yönteme birden sahip olmasının bulutlu havada bile yön kaybetmemelerini sağladığını söyler."
+ },
+ {
+  "id": "tr071",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Sağlıklı beslenme denince akla hemen pahalı ürünler gelir. Oysa mevsiminde alınan sebze ve meyveler hem ucuzdur hem de daha besleyicidir. Önemli olan pahalı değil, bilinçli alışveriş yapmaktır.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Sağlıklı beslenmek için pahalı ürünlere gerek yoktur, bilinçli seçim yeterlidir.",
+   "Pahalı ürünler her zaman daha sağlıklıdır.",
+   "Sebze ve meyve herkes için zararlıdır.",
+   "Alışveriş yapmak sağlığı olumsuz etkiler.",
+   "Mevsim dışı ürünler daha lezzetlidir."
+  ],
+  "answer": 0,
+  "explanation": "Parça, sağlıklı beslenmenin pahalı olmak zorunda olmadığını, bilinçli alışverişin önemli olduğunu söyler."
+ },
+ {
+  "id": "tr072",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Ahmet Usta, kırk yıldır aynı dükkânda ayakkabı onarıyor. Elleri nasır tutmuş, gözleri zayıflamış; ama bir ayakkabıyı eline aldığında sanki yeniden gençleşiyor. Ona göre iş yapmak, yalnızca para kazanmak değil, bir şeyi yeniden değerli kılmaktır.\n\nBu parçada Ahmet Usta’nın mesleğine bakışı aşağıdakilerden hangisidir?",
+  "options": [
+   "Gençlere meslek öğretmek ister.",
+   "İşini yalnızca para için yapar.",
+   "Dükkânını büyütmek ister.",
+   "Mesleğinden bıkmıştır.",
+   "Mesleğini yalnızca geçim aracı değil, değer katan bir uğraş olarak görür."
+  ],
+  "answer": 4,
+  "explanation": "“İş yapmak yalnızca para kazanmak değil, bir şeyi yeniden değerli kılmaktır” cümlesi ustanın bakışını anlatır."
+ },
+ {
+  "id": "tr073",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Roman, okuru bir dünyaya çağırır; ama kapıyı açan yalnızca yazar değildir. Okur da kendi yaşantısıyla, hayal gücüyle o dünyayı tamamlar. Bu yüzden aynı roman, farklı kişilerde farklı bir tat bırakır.\n\nBu parçaya göre aynı romanın farklı okurlarda farklı etki bırakmasının nedeni nedir?",
+  "options": [
+   "Romanların çok uzun olması",
+   "Okurların romanı kendi yaşantı ve hayal güçleriyle tamamlaması",
+   "Okurların romanı hiç anlamaması",
+   "Yazarın romanı eksik yazması",
+   "Romanın birden çok kez basılması"
+  ],
+  "answer": 1,
+  "explanation": "Parça, okurun kendi yaşantısı ve hayal gücüyle romanı tamamladığını, bu yüzden etkinin kişiden kişiye değiştiğini söyler."
+ },
+ {
+  "id": "tr074",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir toplantıda en çok konuşan kişi, çoğu zaman en çok söz söyleyen değildir. Gerçekten değerli olan, kısa ve yerinde söylenmiş birkaç cümledir. Uzun konuşmak çoğunlukla düşünmeden konuşmanın göstergesidir.\n\nBu parçada yazarın ulaşmak istediği sonuç aşağıdakilerden hangisidir?",
+  "options": [
+   "Konuşmanın değeri uzunluğuyla değil, yerindeliğiyle ölçülür.",
+   "Çok konuşan kişi daha değerlidir.",
+   "Toplantılarda hiç konuşulmamalıdır.",
+   "Toplantılar uzun sürmelidir.",
+   "Kısa konuşan herkes bilgilidir."
+  ],
+  "answer": 0,
+  "explanation": "Yazar, kısa ve yerinde söylenmiş sözün uzun konuşmaktan daha değerli olduğunu anlatır."
+ },
+ {
+  "id": "tr075",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bu şiirde doğa, bir sığınak olarak anlatılır. Şair, kalabalıktan ve gürültüden uzaklaşıp ağaçların arasında huzur bulur; her dizede şehre bir uzaklık, doğaya bir özlem sezilir.\n\nBu parçada şiirle ilgili aşağıdakilerden hangisi söylenmiştir?",
+  "options": [
+   "Doğa, huzur veren bir sığınak olarak ele alınmıştır.",
+   "Şair doğadan korkmaktadır.",
+   "Şiir kalabalık bir ortamda geçer.",
+   "Şehir yaşamı övülmüştür.",
+   "Dizeler yalnızca gürültüyü anlatır."
+  ],
+  "answer": 0,
+  "explanation": "Parça, doğanın şiirde huzur veren bir sığınak olarak anlatıldığını belirtir."
+ },
+ {
+  "id": "tr076",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir cümlenin anlamı, yalnızca içindeki sözcüklerden değil, söylendiği duruma da bağlıdır. “Çok güzel oldu!” sözü, bir ressamın tablosu için söylendiğinde övgü, dökülen bir bardak için söylendiğinde alaydır.\n\nBu parçada asıl üzerinde durulan nedir?",
+  "options": [
+   "Anlamın bağlama göre değişebileceği",
+   "Övgünün gereği",
+   "Dökülen bardakların zararı",
+   "Ressamların tablolarının güzelliği",
+   "Sözcüklerin yazımı"
+  ],
+  "answer": 0,
+  "explanation": "Aynı cümle farklı durumlarda farklı anlam kazanır; parça anlamın bağlama bağlı olduğunu vurgular."
+ },
+ {
+  "id": "tr077",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Gelişmiş ülkelerde bisiklet yolları yalnızca bir ulaşım yatırımı değildir; aynı zamanda hava kirliliğini azaltan, trafiği rahatlatan ve insanların daha hareketli yaşamasını sağlayan çok yönlü bir tercihtir.\n\nBu parçada bisiklet yolları hakkında aşağıdakilerden hangisi söylenemez?",
+  "options": [
+   "İnsanların hareketli yaşamasını sağlar.",
+   "Trafiği rahatlatır.",
+   "Yalnızca spor yapanlar için tasarlanmıştır.",
+   "Çok yönlü bir tercihtir.",
+   "Hava kirliliğini azaltır."
+  ],
+  "answer": 2,
+  "explanation": "Parçada bisiklet yollarının yalnızca spor yapanlara göre olduğu söylenmemiş, aksine çok yönlü yararları sayılmıştır."
+ },
+ {
+  "id": "tr078",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Eskiden mektup beklemek, bir heyecandı. Posta kutusunun ağzına her gün bakılır, zarf göründüğünde kalp hızlanırdı. Şimdi mesajlar anında geliyor ama o bekleyişin tadı yok.\n\nBu parçada geçmişle şimdiki zaman arasındaki fark nasıl dile getirilmiştir?",
+  "options": [
+   "Şimdi mesajlar daha anlamsızdır.",
+   "Geçmişte bekleyişin tadı vardı, şimdi anlık iletişim bunu azalttı.",
+   "Eskiden insanlar yazı yazmayı bilmezdi.",
+   "Eskiden mektuplar daha geç gelirdi, bu bir sorundu.",
+   "Şimdi posta kutuları daha güzeldir."
+  ],
+  "answer": 1,
+  "explanation": "Yazar, mektup beklemenin heyecanına karşılık anlık iletişimde bu bekleyişin tadının kaybolduğunu söyler."
+ },
+ {
+  "id": "tr079",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Su, hayatın temel kaynağıdır. (II) Ancak dünyadaki suyun yalnızca çok küçük bir bölümü içilebilir durumdadır. (III) Bu yüzden suyu tasarruflu kullanmak herkesin sorumluluğudur. (IV) Bu sorumluluk yaşa ya da mesleğe göre değişmez.\n\nBu parçadaki numaralanmış cümlelerden hangisi, kendisinden önceki cümlenin sonucunu bildirir?",
+  "options": [
+   "II",
+   "III",
+   "I",
+   "IV",
+   "Hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "III. cümle “bu yüzden” ifadesiyle, II. cümlede anlatılan durumun sonucunu bildirir."
+ },
+ {
+  "id": "tr080",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Yürüyüş, en ucuz spordur. Ne bir araç ne de bir salon gerektirir. Üstelik her yaştan insan kendi hızına göre yapabilir. Belki de bu yüzden doktorların en çok önerdiği hareket yürüyüştür.\n\nBu parçaya göre yürüyüşün öne çıkan yönü aşağıdakilerden hangisidir?",
+  "options": [
+   "Herkesin kolayca ve düşük maliyetle yapabilmesi",
+   "Yalnızca gençlere uygun olması",
+   "Yarışmalara hazırlık sağlaması",
+   "Kısa sürede kilo verdirmesi",
+   "Özel bir salon gerektirmesi"
+  ],
+  "answer": 0,
+  "explanation": "Parça, yürüyüşün araç ve salon gerektirmediğini, her yaşa uygun ve ucuz olduğunu vurgular."
+ },
+ {
+  "id": "tr081",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir zamanlar köyümüzde bayramlar, evlerin kapısının hiç kapanmadığı günlerdi. Komşular birbirinin sofrasında oturur, küsler barışırdı. Şimdi bayram, çoğumuz için birkaç mesajdan ibaret.\n\nBu parçada yazar hangi duyguyu dile getirmektedir?",
+  "options": [
+   "Geçmişteki toplumsal yakınlığa duyulan özlemi",
+   "Bayramlardan duyulan korkuyu",
+   "Teknolojiye duyulan hayranlığı",
+   "Köyden kurtulmanın sevincini",
+   "Komşulara duyulan öfkeyi"
+  ],
+  "answer": 0,
+  "explanation": "Yazar, eski bayramlardaki yakınlığı anlatıp bugünkü durumu eksik bulur; bu bir özlem duygusudur."
+ },
+ {
+  "id": "tr082",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Yorum yapmadan önce olguyu ayırt etmek gerekir. “Bu yemek tuzludur” bir yargıdır; “Bu yemekte iki kaşık tuz var” ise ölçülebilir bir olgudur. İkisini karıştıran kişi, tartışmayı yanlış zeminde yürütür.\n\nBu parçada hangi ayrım üzerinde durulmaktadır?",
+  "options": [
+   "Ölçü ile tartı arasındaki ayrım",
+   "Tartışma ile konuşma arasındaki ayrım",
+   "Tuzlu ile tatlı yemek arasındaki ayrım",
+   "Yemek yapma ile yemek yeme arasındaki ayrım",
+   "Öznel yargı ile nesnel olgu arasındaki ayrım"
+  ],
+  "answer": 4,
+  "explanation": "Parça, kişiden kişiye değişen yargı ile ölçülebilen olguyu karşılaştırır."
+ },
+ {
+  "id": "tr083",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Müzik, sözcüklerin bittiği yerde başlar. Bir ninni, bir marş, bir ağıt aynı ritmi taşımaz; ama hepsi dinleyende bir duygu uyandırır. Belki de bu yüzden müzik, her dilden insanın anladığı tek ortak dildir.\n\nBu parçada müzik hangi yönüyle öne çıkarılmaktadır?",
+  "options": [
+   "Sadece ritmin önemli olması",
+   "Dinleyiciyi uyutması",
+   "Yalnızca sözlü olması",
+   "Dil farkı gözetmeden duygu aktarması",
+   "Yalnızca ninni olarak var olması"
+  ],
+  "answer": 3,
+  "explanation": "Yazar, müziğin her dilden insanın anlayabildiği ortak bir dil olduğunu söyler."
+ },
+ {
+  "id": "tr084",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Sınav kaygısı, çoğu zaman yetersiz hazırlıktan çok, kötü sonuç hayalinden doğar. Öğrenci, henüz yaşanmamış bir başarısızlığı zihninde defalarca yaşar. Oysa o zamanı bir konu tekrarına ayırsa kaygı da azalır, bilgi de artar.\n\nBu parçaya göre sınav kaygısını azaltmanın yolu aşağıdakilerden hangisidir?",
+  "options": [
+   "Başkalarıyla yarışmak",
+   "Sınavdan önce hiç çalışmamak",
+   "Daha az uyumak",
+   "Kötü sonuç hayali yerine çalışmaya zaman ayırmak",
+   "Sınavı hiç düşünmemek"
+  ],
+  "answer": 3,
+  "explanation": "Yazar, kaygıyı azaltmak için hayal kurmak yerine o zamanı konu tekrarına ayırmayı önerir."
+ },
+ {
+  "id": "tr085",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Tarih, yalnızca savaşların ve tarihlerin sıralanması değildir. İnsanların nasıl yaşadığını, ne yediğini, nasıl eğlendiğini, nelere inandığını da anlatır. Bir çömlek kırığı bile bir çağı anlatabilir.\n\nBu parçada “çömlek kırığı” örneği ne amaçla verilmiştir?",
+  "options": [
+   "Çömlekçiliğin tarihini anlatmak",
+   "Küçük bir nesnenin bile bir dönem hakkında bilgi verebileceğini göstermek",
+   "Savaşların nedenini açıklamak",
+   "Eski eşyaların satıldığını göstermek",
+   "Tarih derslerinin sıkıcı olduğunu kanıtlamak"
+  ],
+  "answer": 1,
+  "explanation": "Örnek, en küçük buluntunun bile bir çağı anlatabileceğini göstermek için kullanılmıştır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -6238,6 +6598,441 @@
   ],
   "answer": 4,
   "explanation": "İman esasları altıdır: Allah, melekler, kitaplar, peygamberler, ahiret ve kader."
+ },
+ {
+  "id": "sb027",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kurtuluş Savaşı’nda Türk ordusunun Yunan ordusunu durdurduğu, 1921’de yapılan ve “Sakarya Meydan Muharebesi” adıyla bilinen savaşta Türk ordusuna kim komuta etmiştir?",
+  "options": [
+   "Kâzım Karabekir",
+   "Refet Bele",
+   "İsmet Paşa",
+   "Mustafa Kemal Paşa",
+   "Fevzi Çakmak"
+  ],
+  "answer": 3,
+  "explanation": "Sakarya Meydan Muharebesi (23 Ağustos - 13 Eylül 1921) sırasında TBMM, Mustafa Kemal’e Başkomutanlık yetkisi verdi ve savaşı o yönetti."
+ },
+ {
+  "id": "sb028",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi Kurtuluş Savaşı’nın başlangıcı sayılan olaydır?",
+  "options": [
+   "Cumhuriyet’in ilanı",
+   "Saltanatın kaldırılması",
+   "Mustafa Kemal’in 19 Mayıs 1919’da Samsun’a çıkması",
+   "Halifeliğin kaldırılması",
+   "Lozan Antlaşması’nın imzalanması"
+  ],
+  "answer": 2,
+  "explanation": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıkarak millî mücadele sürecini başlatmıştır."
+ },
+ {
+  "id": "sb029",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk’ün 1934’te kadınlara seçme ve seçilme hakkı tanınmasıyla ilgili yapılan düzenleme hangi alandadır?",
+  "options": [
+   "Kültür",
+   "Eğitim",
+   "Ekonomi",
+   "Hukuk",
+   "Siyasi"
+  ],
+  "answer": 4,
+  "explanation": "Kadınların milletvekili seçme ve seçilme hakkı 1934’te tanındı. Seçme ve seçilme hakkı siyasi haklardandır."
+ },
+ {
+  "id": "sb030",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tevhid-i Tedrisat Kanunu (1924) ile ne amaçlanmıştır?",
+  "options": [
+   "Kıyafet düzenlemesi",
+   "Hilafetin kaldırılması",
+   "Harflerin değiştirilmesi",
+   "Soyadı alınması",
+   "Bütün okulların Millî Eğitim Bakanlığı’na bağlanması"
+  ],
+  "answer": 4,
+  "explanation": "Tevhid-i Tedrisat, eğitim kurumlarını tek çatı altında toplayıp eğitimde birliği sağlamıştır."
+ },
+ {
+  "id": "sb031",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin kurucusu kabul edilen kişi kimdir?",
+  "options": [
+   "Yıldırım Bayezid",
+   "Orhan Gazi",
+   "I. Murat",
+   "Osman Bey",
+   "Ertuğrul Gazi"
+  ],
+  "answer": 3,
+  "explanation": "Osmanlı Devleti, 1299 civarında Osman Bey tarafından kurulmuştur."
+ },
+ {
+  "id": "sb032",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin ilk başkenti aşağıdakilerden hangisidir?",
+  "options": [
+   "İstanbul",
+   "Edirne",
+   "Konya",
+   "Bursa",
+   "Ankara"
+  ],
+  "answer": 3,
+  "explanation": "Osmanlı’nın ilk başkenti Bursa’dır; sonra Edirne, 1453’ten sonra İstanbul başkent olmuştur. (Söğüt ise kuruluş merkezidir.)"
+ },
+ {
+  "id": "sb033",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yavuz Sultan Selim döneminde Osmanlı Devleti hangi unvanı kazanmıştır?",
+  "options": [
+   "Beylik",
+   "Halifelik",
+   "Hanlık",
+   "Kralluk",
+   "Sultanlık"
+  ],
+  "answer": 1,
+  "explanation": "Mısır’ın fethiyle (1517) halifelik unvanı Osmanlı hanedanına geçmiştir."
+ },
+ {
+  "id": "sb034",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi Orta Asya Türk devletlerinden biridir?",
+  "options": [
+   "Bizans İmparatorluğu",
+   "Pers İmparatorluğu",
+   "Roma İmparatorluğu",
+   "Mısır Krallığı",
+   "Göktürk Devleti"
+  ],
+  "answer": 4,
+  "explanation": "Göktürkler, Orta Asya’da kurulan Türk devletidir; diğerleri Türk devleti değildir."
+ },
+ {
+  "id": "sb035",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin kullandığı ilk yazılı belgeler arasında yer alan Orhun Yazıtları hangi devlet dönemine aittir?",
+  "options": [
+   "Selçuklu",
+   "Hun",
+   "Osmanlı",
+   "Uygur",
+   "Göktürk"
+  ],
+  "answer": 4,
+  "explanation": "Orhun Yazıtları, Göktürk Devleti’ne (Bilge Kağan, Kül Tigin) aittir ve Türkçenin bilinen en eski yazılı belgelerindendir."
+ },
+ {
+  "id": "sb036",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdaki olayların hangisi diğerlerinden önce gerçekleşmiştir?",
+  "options": [
+   "Malazgirt Savaşı",
+   "Cumhuriyet’in ilanı",
+   "Mohaç Savaşı",
+   "Çaldıran Savaşı",
+   "İstanbul’un fethi"
+  ],
+  "answer": 0,
+  "explanation": "Malazgirt 1071, İstanbul’un fethi 1453, Çaldıran 1514, Mohaç 1526, Cumhuriyet 1923’tür."
+ },
+ {
+  "id": "sb037",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Matbaa (basımevi) Osmanlı’da ilk kez hangi dönemde kurulmuştur?",
+  "options": [
+   "Lale Devri (III. Ahmet)",
+   "II. Abdülhamit Dönemi",
+   "Kanuni Dönemi",
+   "Fatih Dönemi",
+   "Cumhuriyet Dönemi"
+  ],
+  "answer": 0,
+  "explanation": "İbrahim Müteferrika’nın matbaası 1727’de III. Ahmet döneminde (Lale Devri) kuruldu."
+ },
+ {
+  "id": "sb038",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu Selçuklu Devleti’nin başkenti aşağıdakilerden hangisidir?",
+  "options": [
+   "Sivas",
+   "Kayseri",
+   "Bursa",
+   "Konya",
+   "İznik"
+  ],
+  "answer": 3,
+  "explanation": "Anadolu Selçuklu Devleti’nin en uzun süre başkenti Konya olmuştur."
+ },
+ {
+  "id": "sb039",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en kalabalık şehri aşağıdakilerden hangisidir?",
+  "options": [
+   "Ankara",
+   "Antalya",
+   "Bursa",
+   "İstanbul",
+   "İzmir"
+  ],
+  "answer": 3,
+  "explanation": "İstanbul, nüfusu en fazla olan Türkiye şehridir."
+ },
+ {
+  "id": "sb040",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin bölgelerinden biri değildir?",
+  "options": [
+   "Karadeniz",
+   "Trakya",
+   "Marmara",
+   "Ege",
+   "Akdeniz"
+  ],
+  "answer": 1,
+  "explanation": "Trakya, Marmara Bölgesi’nin bir parçasıdır, ayrı bir coğrafi bölge değildir."
+ },
+ {
+  "id": "sb041",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en büyük yüz ölçümüne sahip ili hangisidir?",
+  "options": [
+   "Ankara",
+   "Van",
+   "Sivas",
+   "Erzurum",
+   "Konya"
+  ],
+  "answer": 4,
+  "explanation": "Konya, yüz ölçümü bakımından Türkiye’nin en büyük ilidir."
+ },
+ {
+  "id": "sb042",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdaki akarsulardan hangisi Karadeniz’e dökülür?",
+  "options": [
+   "Kızılırmak",
+   "Seyhan",
+   "Ceyhan",
+   "Büyük Menderes",
+   "Gediz"
+  ],
+  "answer": 0,
+  "explanation": "Kızılırmak Karadeniz’e dökülür; Gediz ve Büyük Menderes Ege’ye, Seyhan ve Ceyhan Akdeniz’e dökülür."
+ },
+ {
+  "id": "sb043",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Dünya’nın kendi ekseni etrafında dönmesinin sonuçlarından biridir?",
+  "options": [
+   "Mevsimlerin oluşması",
+   "Gece ve gündüzün oluşması",
+   "Yıl uzunluğunun belirlenmesi",
+   "Gece ve gündüz sürelerinin yıl boyunca değişmesi",
+   "Güneş’in doğuş noktasının mevsimlere göre kayması"
+  ],
+  "answer": 1,
+  "explanation": "Gece ve gündüz, Dünya’nın dönme hareketi sonucunda oluşur; mevsimler ise dolanma ve eksen eğikliğiyle ilgilidir."
+ },
+ {
+  "id": "sb044",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritalarda ölçek 1/100 000 ise haritada 2 cm, gerçekte kaç km’dir?",
+  "options": [
+   "200",
+   "20",
+   "1",
+   "2",
+   "0,2"
+  ],
+  "answer": 3,
+  "explanation": "2 cm × 100 000 = 200 000 cm = 2000 m = 2 km."
+ },
+ {
+  "id": "sb045",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi bir iç kuvvettir?",
+  "options": [
+   "Akarsu",
+   "Dalga",
+   "Buzul",
+   "Deprem",
+   "Rüzgâr"
+  ],
+  "answer": 3,
+  "explanation": "Deprem ve volkanizma yer içinden kaynaklanan iç kuvvetlerdir; rüzgâr, akarsu, buzul ve dalga dış kuvvettir."
+ },
+ {
+  "id": "sb046",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de Ege Bölgesi kıyılarında hâkim olan iklim hangisidir?",
+  "options": [
+   "Tropikal iklim",
+   "Karasal iklim",
+   "Kutup iklimi",
+   "Akdeniz iklimi",
+   "Karadeniz iklimi"
+  ],
+  "answer": 3,
+  "explanation": "Ege kıyılarında yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır; bu Akdeniz iklimidir."
+ },
+ {
+  "id": "sb047",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’da 0° boylamı (başlangıç meridyeni) hangi şehirden geçer?",
+  "options": [
+   "New York",
+   "Tokyo",
+   "İstanbul",
+   "Greenwich (Londra)",
+   "Paris"
+  ],
+  "answer": 3,
+  "explanation": "Başlangıç meridyeni olarak Greenwich’ten geçen meridyen kabul edilmiştir."
+ },
+ {
+  "id": "sb048",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Yerel saat farkı hangi etkene bağlıdır?",
+  "options": [
+   "Enlem farkı",
+   "Nüfus",
+   "Yağış miktarı",
+   "Deniz seviyesinden yükseklik",
+   "Boylam farkı"
+  ],
+  "answer": 4,
+  "explanation": "Aynı anda farklı boylamlarda saatler farklıdır; 1 boylam derecesi 4 dakikalık yerel saat farkı yaratır."
+ },
+ {
+  "id": "sb049",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Düşünüyorum, öyleyse varım” sözü hangi filozofa aittir?",
+  "options": [
+   "Aristoteles",
+   "Nietzsche",
+   "Kant",
+   "Platon",
+   "Descartes"
+  ],
+  "answer": 4,
+  "explanation": "Bu söz Descartes’a aittir ve akılcı bir yaklaşımın örneğidir."
+ },
+ {
+  "id": "sb050",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefenin ahlak ve değerleri inceleyen dalı hangisidir?",
+  "options": [
+   "Etik",
+   "Epistemoloji",
+   "Estetik",
+   "Ontoloji",
+   "Mantık"
+  ],
+  "answer": 0,
+  "explanation": "Etik, iyi ve kötü, doğru ve yanlış gibi ahlaki değerleri inceler; epistemoloji bilgiyi, ontoloji varlığı inceler."
+ },
+ {
+  "id": "sb051",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin doğasını, kaynağını ve sınırlarını inceleyen felsefe dalı hangisidir?",
+  "options": [
+   "Estetik",
+   "Etik",
+   "Siyaset felsefesi",
+   "Epistemoloji",
+   "Ontoloji"
+  ],
+  "answer": 3,
+  "explanation": "Epistemoloji (bilgi felsefesi), bilginin ne olduğu ve nasıl elde edildiği ile ilgilenir."
+ },
+ {
+  "id": "sb052",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Güzellik ve sanat üzerine düşünen felsefe dalı hangisidir?",
+  "options": [
+   "Estetik",
+   "Epistemoloji",
+   "Mantık",
+   "Etik",
+   "Ontoloji"
+  ],
+  "answer": 0,
+  "explanation": "Estetik, güzellik, sanat ve beğeni üzerine düşünür."
+ },
+ {
+  "id": "sb053",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların günde kıldığı farz namaz sayısı kaçtır?",
+  "options": [
+   "6",
+   "4",
+   "7",
+   "3",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Günde beş vakit farz namaz vardır: sabah, öğle, ikindi, akşam, yatsı."
+ },
+ {
+  "id": "sb054",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam’da zekât ibadeti neyi ifade eder?",
+  "options": [
+   "Belli bir mal varlığından ihtiyaç sahiplerine verilen paydır",
+   "Günde beş vakit namazdır",
+   "Kurban kesmektir",
+   "Ramazan’da tutulan oruçtur",
+   "Kâbe’yi ziyaret etmektir"
+  ],
+  "answer": 0,
+  "explanation": "Zekât, belli bir miktarı aşan mal varlığından ihtiyaç sahiplerine verilen maldır; bir ekonomik ve toplumsal yardımlaşma ibadetidir."
+ },
+ {
+  "id": "sb055",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kâbe hangi şehirdedir?",
+  "options": [
+   "Mekke",
+   "Şam",
+   "Medine",
+   "Kahire",
+   "Kudüs"
+  ],
+  "answer": 0,
+  "explanation": "Kâbe, Suudi Arabistan’da Mekke şehrindedir."
  },
  {
   "id": "fn001",

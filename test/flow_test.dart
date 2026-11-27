@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yks_tyt_deneme/app.dart';
 import 'package:yks_tyt_deneme/core/models/question.dart';
 import 'package:yks_tyt_deneme/core/store/progress_store.dart';
+import 'package:yks_tyt_deneme/features/plan/plan_page.dart';
 
 Future<(ProgressStore, QuestionBank)> boot() async {
   SharedPreferences.setMockInitialValues({});
@@ -47,5 +48,18 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     expect(store.answered, 1);
     expect(find.textContaining('Sonraki soru'), findsOneWidget);
+  });
+
+  testWidgets('plan page shows days left, goal and today tasks', (tester) async {
+    final (store, bank) = (await tester.runAsync(boot))!;
+    await tester.pumpWidget(AppScope(
+      store: store,
+      bank: bank,
+      child: MaterialApp(home: PlanPage(now: DateTime(2027, 6, 9))),
+    ));
+    await tester.pump();
+    expect(find.text("TYT'ye 10 gün var"), findsOneWidget);
+    expect(find.textContaining('Bugünün görevleri'), findsOneWidget);
+    expect(find.textContaining('Yeni konu'), findsOneWidget);
   });
 }

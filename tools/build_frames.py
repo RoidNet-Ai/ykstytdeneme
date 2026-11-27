@@ -12,7 +12,8 @@ SHOTS = [
     ('06_quiz_wrong_explained', 'Her soruda açıklamalı çözüm'),
     ('03_deneme', 'Mini denemeyle netini ölç'),
     ('08_results', 'Yanlışlarını hemen gör'),
-    ('04_stats', 'İlerlemeni gün gün takip et'),
+    ('09_plan', 'Her gün otomatik çalışma planı'),
+    ('04_stats', 'Derse göre netini izle'),
 ]
 
 
@@ -84,12 +85,13 @@ def feature_graphic():
     pw = 330
     ph = int(shot.height * pw / shot.width)
     shot = shot.resize((pw, ph), Image.LANCZOS)
-    crop = shot.crop((0, 0, pw, 440))
+    ch = 400  # ends right after the Türkçe card, inside the canvas
+    crop = shot.crop((0, 0, pw, ch))
     m = Image.new('L', crop.size, 0)
-    ImageDraw.Draw(m).rounded_rectangle((0, 0, pw, 520), radius=36, fill=255)
-    x0 = 650
-    ImageDraw.Draw(bg).rounded_rectangle((x0 - 8, 60 - 8, x0 + pw + 8, H + 60), radius=42, fill=(10, 16, 36))
-    bg.paste(crop, (x0, 60), m)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, pw, ch), radius=36, fill=255)
+    x0, y0 = 650, 50
+    ImageDraw.Draw(bg).rounded_rectangle((x0 - 8, y0 - 8, x0 + pw + 8, y0 + ch + 8), radius=42, fill=(10, 16, 36))
+    bg.paste(crop, (x0, y0), m)
     bg.save(f'{OUT}/feature_graphic_1024x500.png')
 
 

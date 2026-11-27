@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:yks_tyt_deneme/core/models/question.dart';
 import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 
 void main() {
@@ -52,5 +53,28 @@ void main() {
     expect(b.mistakeIds, {'x'});
     await b.reset();
     expect(ProgressStore(prefs, clock: () => now).answered, 0);
+  });
+
+  test('per-subject nets and goal/reminder prefs persist', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final store = ProgressStore(prefs);
+    await store.addDeneme(DenemeResult(
+      date: DateTime(2026, 11, 28),
+      correct: 9,
+      wrong: 4,
+      blank: 2,
+      bySubject: {'turkce': [6, 4, 0], 'fen': [3, 0, 2]},
+    ));
+    expect(store.subjectNets(Subject.turkce), [5.0]);
+    expect(store.subjectNets(Subject.fen), [3.0]);
+    expect(store.subjectNets(Subject.sosyal), isEmpty);
+    await store.setDailyGoal(30);
+    await store.setReminder(true, 19 * 60 + 30);
+    final again = ProgressStore(prefs);
+    expect(again.dailyGoal, 30);
+    expect(again.reminderOn, isTrue);
+    expect(again.reminderMinutes, 1170);
+    expect(again.denemeler.first.bySubject['turkce'], [6, 4, 0]);
   });
 }

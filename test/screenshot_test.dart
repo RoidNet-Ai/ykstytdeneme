@@ -11,6 +11,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yks_tyt_deneme/app.dart';
+import 'package:yks_tyt_deneme/features/plan/plan_page.dart';
 import 'package:yks_tyt_deneme/core/models/question.dart';
 import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 import 'package:yks_tyt_deneme/core/theme/app_theme.dart';
@@ -57,8 +58,8 @@ Map<String, Object> _seed(QuestionBank bank) {
       'correct': 76,
       'daily': daily,
       'denemeler': [
-        {'date': now.subtract(const Duration(days: 3)).toIso8601String(), 'd': 11, 'y': 6, 'b': 3},
-        {'date': now.subtract(const Duration(days: 1)).toIso8601String(), 'd': 14, 'y': 4, 'b': 2},
+        {'date': now.subtract(const Duration(days: 3)).toIso8601String(), 'd': 11, 'y': 6, 'b': 3, 's': {'turkce': [6, 3, 1], 'sosyal': [3, 1, 1], 'matematik': [4, 5, 1], 'fen': [2, 2, 1]}},
+        {'date': now.subtract(const Duration(days: 1)).toIso8601String(), 'd': 14, 'y': 4, 'b': 2, 's': {'turkce': [7, 2, 1], 'sosyal': [3, 1, 1], 'matematik': [5, 3, 2], 'fen': [3, 1, 1]}},
       ],
     }),
   };
@@ -88,6 +89,15 @@ void main() {
       SharedPreferences.setMockInitialValues(_seed(bank));
       return (ProgressStore(await SharedPreferences.getInstance()), bank);
     }))!;
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('dev.fluttercommunity.plus/package_info'),
+      (call) async => <String, dynamic>{
+        'appName': 'YKS TYT Deneme',
+        'packageName': 'com.roidnet.ykstytdeneme',
+        'version': '1.0.0',
+        'buildNumber': '1',
+      },
+    );
     final key = GlobalKey();
 
     Future<void> show(Widget home) async {
@@ -121,6 +131,9 @@ void main() {
     await tester.tap(findNav(3));
     await tester.pumpAndSettle();
     await _shot(tester, key, '04_stats');
+
+    await show(PlanPage(now: DateTime(2026, 11, 28)));
+    await _shot(tester, key, '09_plan');
 
     // Quiz states
     final para = qFind('Kitap okuma alışkanlığı');

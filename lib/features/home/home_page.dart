@@ -6,6 +6,7 @@ import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 import '../mistakes/mistakes_page.dart';
+import '../plan/plan_page.dart';
 import '../quiz/quiz_page.dart';
 import '../topics/topic_list_page.dart';
 
@@ -78,6 +79,23 @@ class HomePage extends StatelessWidget {
             const SizedBox(height: 10),
           ],
           const SectionTitle('Hızlı başla'),
+          Card(
+            child: ListTile(
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              leading: CircleAvatar(
+                backgroundColor: scheme.secondaryContainer,
+                child: Icon(Icons.event_note_rounded, color: scheme.onSecondaryContainer),
+              ),
+              title: const Text('Bugünün planı'),
+              subtitle: Text('${store.todayCount} / ${store.dailyGoal} soru, sınav tarihine göre otomatik'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (_) => const PlanPage(),
+              )),
+            ),
+          ),
+          const SizedBox(height: 10),
           Card(
             child: ListTile(
               contentPadding:

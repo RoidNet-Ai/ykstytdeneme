@@ -113,11 +113,20 @@ class _QuizPageState extends State<QuizPage> {
     final store = AppScope.of(context);
     if (_exam) {
       var d = 0, y = 0;
+      final per = <String, List<int>>{};
+      for (final q in widget.questions) {
+        per.putIfAbsent(q.subject.key, () => [0, 0, 0]);
+      }
       for (var i = 0; i < widget.questions.length; i++) {
         final c = _chosen[i];
-        if (c == null) continue;
+        final bucket = per[widget.questions[i].subject.key]!;
+        if (c == null) {
+          bucket[2]++;
+          continue;
+        }
         final right = c == widget.questions[i].answer;
         right ? d++ : y++;
+        right ? bucket[0]++ : bucket[1]++;
         await store.record(widget.questions[i].id, right);
       }
       await store.addDeneme(DenemeResult(
@@ -125,6 +134,7 @@ class _QuizPageState extends State<QuizPage> {
         correct: d,
         wrong: y,
         blank: widget.questions.length - d - y,
+        bySubject: per,
       ));
     }
     if (!mounted) return;

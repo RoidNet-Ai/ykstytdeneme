@@ -10,6 +10,7 @@ import '../../core/widgets/common.dart';
 import '../../core/services/ad_service.dart';
 import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
+import '../../core/services/reminder_service.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -56,6 +57,79 @@ class SettingsPage extends StatelessWidget {
                     ),
                   )
                 : const SizedBox.shrink(),
+          ),
+          const SectionTitle('Çalışma planı'),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text('Günlük soru hedefi'),
+                  const SizedBox(height: 8),
+                  SegmentedButton<int>(
+                    showSelectedIcon: false,
+                    segments: const [
+                      ButtonSegment(value: 10, label: Text('10')),
+                      ButtonSegment(value: 20, label: Text('20')),
+                      ButtonSegment(value: 30, label: Text('30')),
+                      ButtonSegment(value: 50, label: Text('50')),
+                    ],
+                    selected: {store.dailyGoal},
+                    onSelectionChanged: (v) async {
+                      await store.setDailyGoal(v.first);
+                      if (store.reminderOn) {
+                        await ReminderService.instance
+                            .scheduleDaily(store.reminderMinutes, v.first);
+                      }
+                    },
+                  ),
+                ],
+              ),
+            ),
+          ),
+          Card(
+            child: Column(
+              children: [
+                SwitchListTile(
+                  secondary: const Icon(Icons.notifications_active_outlined),
+                  title: const Text('Günlük hatırlatıcı'),
+                  subtitle: Text(
+                      'Her gün ${(store.reminderMinutes ~/ 60).toString().padLeft(2, '0')}:${(store.reminderMinutes % 60).toString().padLeft(2, '0')}'),
+                  value: store.reminderOn,
+                  onChanged: (on) async {
+                    if (on) {
+                      final ok = await ReminderService.instance.requestPermission();
+                      if (!ok) return;
+                      await store.setReminder(true);
+                      await ReminderService.instance
+                          .scheduleDaily(store.reminderMinutes, store.dailyGoal);
+                    } else {
+                      await store.setReminder(false);
+                      await ReminderService.instance.cancel();
+                    }
+                  },
+                ),
+                if (store.reminderOn)
+                  ListTile(
+                    leading: const Icon(Icons.schedule_rounded),
+                    title: const Text('Saati değiştir'),
+                    onTap: () async {
+                      final t = await showTimePicker(
+                        context: context,
+                        initialTime: TimeOfDay(
+                            hour: store.reminderMinutes ~/ 60,
+                            minute: store.reminderMinutes % 60),
+                      );
+                      if (t == null) return;
+                      final m = t.hour * 60 + t.minute;
+                      await store.setReminder(true, m);
+                      await ReminderService.instance
+                          .scheduleDaily(m, store.dailyGoal);
+                    },
+                  ),
+              ],
+            ),
           ),
           const SectionTitle('Görünüm'),
           Card(

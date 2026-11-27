@@ -60,6 +60,11 @@ class StatsPage extends StatelessWidget {
               ),
             ],
           ),
+          const SectionTitle('Derse göre net (son denemeler)'),
+          for (final sub in Subject.values) ...[
+            _NetRow(subject: sub, nets: store.subjectNets(sub)),
+            const SizedBox(height: 8),
+          ],
           const SectionTitle('Son 7 gün'),
           Card(
             child: Padding(
@@ -152,6 +157,64 @@ class _TopicStat extends StatelessWidget {
             ProgressBar(
               value: seen == 0 ? 0 : right / questions.length,
               color: color,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _NetRow extends StatelessWidget {
+  const _NetRow({required this.subject, required this.nets});
+  final Subject subject;
+  final List<double> nets;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = AppColors.subjectColor(context, subject);
+    final maxNet = switch (subject) {
+      Subject.turkce || Subject.matematik => 10.0,
+      _ => 5.0,
+    };
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(14),
+        child: Row(
+          children: [
+            SizedBox(
+              width: 96,
+              child: Text(subject.label,
+                  style: const TextStyle(fontWeight: FontWeight.w800)),
+            ),
+            Expanded(
+              child: nets.isEmpty
+                  ? Text('Henüz deneme yok',
+                      style: Theme.of(context).textTheme.bodySmall)
+                  : SizedBox(
+                      height: 36,
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.end,
+                        children: [
+                          for (final n in nets)
+                            Expanded(
+                              child: Container(
+                                height: 6 + 30 * (n.clamp(0, maxNet) / maxNet),
+                                margin: const EdgeInsets.symmetric(horizontal: 3),
+                                decoration: BoxDecoration(
+                                  color: color,
+                                  borderRadius: BorderRadius.circular(4),
+                                ),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+            ),
+            const SizedBox(width: 10),
+            Text(
+              nets.isEmpty ? '' : '${nets.last.toStringAsFixed(1)} net',
+              style: const TextStyle(fontWeight: FontWeight.w700),
             ),
           ],
         ),

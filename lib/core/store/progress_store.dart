@@ -12,6 +12,7 @@ class DenemeResult {
     required this.correct,
     required this.wrong,
     required this.blank,
+    this.bySubject = const {},
   });
 
   factory DenemeResult.fromJson(Map<String, dynamic> j) => DenemeResult(
@@ -19,12 +20,19 @@ class DenemeResult {
         correct: j['d'] as int,
         wrong: j['y'] as int,
         blank: j['b'] as int,
+        bySubject: {
+          for (final e in ((j['s'] as Map?) ?? const {}).entries)
+            e.key as String: List<int>.from(e.value as List),
+        },
       );
 
   final DateTime date;
   final int correct;
   final int wrong;
   final int blank;
+
+  /// Per subject key: [correct, wrong, blank].
+  final Map<String, List<int>> bySubject;
 
   /// TYT net: four wrong answers cancel one correct answer.
   double get net => correct - wrong / 4;
@@ -34,6 +42,7 @@ class DenemeResult {
         'd': correct,
         'y': wrong,
         'b': blank,
+        's': bySubject,
       };
 }
 
@@ -46,6 +55,34 @@ class ProgressStore extends ChangeNotifier {
 
   static const _key = 'progress_v1';
   static const _themeKey = 'theme_mode';
+  static const _goalKey = 'daily_goal';
+  static const _remOnKey = 'reminder_on';
+  static const _remMinKey = 'reminder_min';
+
+  int get dailyGoal => _prefs.getInt(_goalKey) ?? 20;
+  Future<void> setDailyGoal(int v) async {
+    await _prefs.setInt(_goalKey, v);
+    notifyListeners();
+  }
+
+  bool get reminderOn => _prefs.getBool(_remOnKey) ?? false;
+  int get reminderMinutes => _prefs.getInt(_remMinKey) ?? 20 * 60;
+  Future<void> setReminder(bool on, [int? minutes]) async {
+    await _prefs.setBool(_remOnKey, on);
+    if (minutes != null) await _prefs.setInt(_remMinKey, minutes);
+    notifyListeners();
+  }
+
+  /// Net per subject over the last [n] denemeler (oldest first). Only
+  /// denemeler that stored a per-subject split are included.
+  List<double> subjectNets(Subject s, {int n = 6}) {
+    final out = <double>[];
+    for (final r in _denemeler) {
+      final v = r.bySubject[s.key];
+      if (v != null) out.add(v[0] - v[1] / 4);
+    }
+    return out.length > n ? out.sublist(out.length - n) : out;
+  }
 
   final SharedPreferences _prefs;
   final DateTime Function() _clock;
