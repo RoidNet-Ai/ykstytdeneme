@@ -7920,6 +7920,546 @@
   "explanation": "Toplam 60, kalan toplam 44’tür. Atılan sayı 60 − 44 = 16."
  },
  {
+  "id": "mt364",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Baba 40, oğlu 12 yaşındadır. Kaç yıl sonra babanın yaşı oğlunun yaşının 2 katı olur?",
+  "options": [
+   "4",
+   "16",
+   "8",
+   "12",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "x yıl sonra 40 + x = 2(12 + x) olur. 40 + x = 24 + 2x, buradan x = 16 bulunur. Kontrol: 56 = 2 · 28."
+ },
+ {
+  "id": "mt365",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Ali ile Veli’nin yaşları toplamı 30, farkı 6’dır. Küçük olanın yaşı kaçtır?",
+  "options": [
+   "15",
+   "14",
+   "18",
+   "12",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Büyük = (30 + 6) / 2 = 18, küçük = (30 - 6) / 2 = 12. Toplam ve fark bilindiğinde küçük sayı (toplam - fark) / 2’dir."
+ },
+ {
+  "id": "mt366",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir işi A tek başına 12 günde, B tek başına 6 günde bitirir. İkisi birlikte çalışırsa işi kaç günde bitirir?",
+  "options": [
+   "8",
+   "3",
+   "4",
+   "9/2",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "A günde işin 1/12’sini, B 1/6’sını yapar. Birlikte günde 1/12 + 2/12 = 3/12 = 1/4 yaparlar; iş 4 günde biter."
+ },
+ {
+  "id": "mt367",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir havuzu A musluğu 10 saatte doldurur, B musluğu 15 saatte doldurur. İki musluk birlikte açılırsa havuz kaç saatte dolar?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "12",
+   "25/2"
+  ],
+  "answer": 1,
+  "explanation": "Saatte A 1/10, B 1/15 doldurur. Birlikte 3/30 + 2/30 = 5/30 = 1/6 olur; havuz 6 saatte dolar."
+ },
+ {
+  "id": "mt368",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Saatte 50 km hızla giden bir araç 150 km yolu kaç saatte alır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Süre = yol / hız = 150 / 50 = 3 saattir."
+ },
+ {
+  "id": "mt369",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Birbirine 360 km uzaklıktaki iki şehirden aynı anda karşılıklı hareket eden iki araç saatte 50 km ve 70 km hızla gidiyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "2",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Birbirine yaklaşma hızı 50 + 70 = 120 km/sa’tir. Karşılaşma süresi 360 / 120 = 3 saattir."
+ },
+ {
+  "id": "mt370",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir mal %20 zararla 240 TL’ye satılıyor. Malın alış fiyatı kaç TL’dir?",
+  "options": [
+   "280",
+   "288",
+   "300",
+   "250",
+   "320"
+  ],
+  "answer": 2,
+  "explanation": "Alış fiyatı x ise x · 0,8 = 240 olur. x = 240 / 0,8 = 300 TL’dir."
+ },
+ {
+  "id": "mt371",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Fiyatı 400 TL olan bir ürüne önce %25 indirim, sonra indirimli fiyat üzerinden %10 daha indirim yapılıyor. Son fiyat kaç TL’dir?",
+  "options": [
+   "270",
+   "280",
+   "260",
+   "300",
+   "250"
+  ],
+  "answer": 0,
+  "explanation": "400 · 0,75 = 300 TL, sonra 300 · 0,9 = 270 TL. İki indirim toplanmaz, art arda uygulanır."
+ },
+ {
+  "id": "mt372",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınıfın %60’ı kızdır. Sınıfta 12 erkek öğrenci varsa sınıf mevcudu kaçtır?",
+  "options": [
+   "32",
+   "28",
+   "20",
+   "24",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Erkekler %40’tır. 12, mevcudun %40’ı olduğundan mevcut 12 / 0,4 = 30 olur."
+ },
+ {
+  "id": "mt373",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınıfta kız sayısının erkek sayısına oranı 3/5’tir. Sınıf mevcudu 40 ise kaç kız öğrenci vardır?",
+  "options": [
+   "15",
+   "18",
+   "24",
+   "20",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Kız : erkek = 3 : 5 olduğundan mevcudun 3/8’i kızdır. 40 · 3 / 8 = 15 kız öğrenci vardır."
+ },
+ {
+  "id": "mt374",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "5 işçi bir işi 12 günde bitiriyor. Aynı işi 10 işçi kaç günde bitirir? (Tüm işçilerin verimi aynıdır.)",
+  "options": [
+   "8",
+   "6",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "İşçi sayısı ile gün ters orantılıdır. 5 · 12 = 10 · x, x = 6 gündür."
+ },
+ {
+  "id": "mt375",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "12 ve 18 sayılarının EBOB’u ile EKOK’unun toplamı kaçtır?",
+  "options": [
+   "48",
+   "36",
+   "38",
+   "30",
+   "42"
+  ],
+  "answer": 4,
+  "explanation": "EBOB(12, 18) = 6, EKOK(12, 18) = 36’dır. Toplam 6 + 36 = 42 bulunur."
+ },
+ {
+  "id": "mt376",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "Boyları 48 cm ve 60 cm olan iki çubuk, aynı uzunlukta ve olabildiğince uzun parçalara hiç artmayacak şekilde bölünecektir. Parçalar kaç cm olmalıdır?",
+  "options": [
+   "12",
+   "8",
+   "24",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Parça uzunluğu 48 ve 60’ın en büyük ortak bölenidir. EBOB(48, 60) = 12 cm’dir."
+ },
+ {
+  "id": "mt377",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "İki zil, biri 4 dakikada bir, diğeri 6 dakikada bir çalıyor. Birlikte çaldıktan kaç dakika sonra yeniden birlikte çalarlar?",
+  "options": [
+   "36",
+   "18",
+   "12",
+   "24",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "Birlikte çalma aralığı EKOK(4, 6) = 12 dakikadır."
+ },
+ {
+  "id": "mt378",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "Üç basamaklı en küçük 7’nin katı olan sayı kaçtır?",
+  "options": [
+   "100",
+   "105",
+   "102",
+   "104",
+   "107"
+  ],
+  "answer": 1,
+  "explanation": "7 · 14 = 98 (iki basamaklı), 7 · 15 = 105. En küçük üç basamaklı 7’nin katı 105’tir."
+ },
+ {
+  "id": "mt379",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Ardışık üç tek sayının toplamı 63’tür. Bu sayıların en büyüğü kaçtır?",
+  "options": [
+   "27",
+   "23",
+   "19",
+   "25",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "Ortadaki sayı 63 / 3 = 21’dir. Sayılar 19, 21, 23 olur; en büyüğü 23’tür."
+ },
+ {
+  "id": "mt380",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Ardışık dört çift sayının toplamı 100’dür. En küçük sayı kaçtır?",
+  "options": [
+   "22",
+   "24",
+   "20",
+   "28",
+   "26"
+  ],
+  "answer": 0,
+  "explanation": "Sayılar x, x+2, x+4, x+6 ise 4x + 12 = 100, x = 22 bulunur. Sayılar 22, 24, 26, 28’dir."
+ },
+ {
+  "id": "mt381",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Rakamları toplamı 9 olan iki basamaklı en büyük çift sayı kaçtır?",
+  "options": [
+   "36",
+   "54",
+   "72",
+   "18",
+   "90"
+  ],
+  "answer": 4,
+  "explanation": "Rakamları toplamı 9 olan iki basamaklı sayılar 18, 27, 36, 45, 54, 63, 72, 81, 90’dır. Bunların çift olanı içinde en büyüğü 90’dır."
+ },
+ {
+  "id": "mt382",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Bir sayının 3 katının 5 fazlası 29’dur. Bu sayı kaçtır?",
+  "options": [
+   "6",
+   "10",
+   "9",
+   "7",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "3x + 5 = 29 olur. 3x = 24, x = 8 bulunur."
+ },
+ {
+  "id": "mt383",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "x + y = 14 ve x - y = 4 ise x · y kaçtır?",
+  "options": [
+   "48",
+   "42",
+   "44",
+   "40",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "x = (14 + 4) / 2 = 9, y = (14 - 4) / 2 = 5’tir. x · y = 45 bulunur."
+ },
+ {
+  "id": "mt384",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta 30 öğrenciden 18’i futbol, 15’i basketbol oynuyor ve her öğrenci en az bir sporu yapıyor. Her iki sporu da yapan kaç öğrenci vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Birleşim 30 olduğundan kesişim = 18 + 15 - 30 = 3 öğrencidir."
+ },
+ {
+  "id": "mt385",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "A = {1, 2, 3, 4} kümesinin kaç tane alt kümesi vardır?",
+  "options": [
+   "16",
+   "12",
+   "24",
+   "15",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "n elemanlı bir kümenin 2^n alt kümesi vardır. 2^4 = 16 bulunur."
+ },
+ {
+  "id": "mt386",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "A kümesinin 5 elemanlı olduğu bilindiğine göre, A’nın boş küme dışındaki alt kümelerinin sayısı kaçtır?",
+  "options": [
+   "32",
+   "15",
+   "31",
+   "25",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "5 elemanlı kümenin 2^5 = 32 alt kümesi vardır. Boş kümeyi çıkarınca 31 bulunur."
+ },
+ {
+  "id": "mt387",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^3 · 2^4 işleminin sonucu kaçtır?",
+  "options": [
+   "48",
+   "32",
+   "64",
+   "128",
+   "256"
+  ],
+  "answer": 3,
+  "explanation": "Tabanlar aynı olduğunda üsler toplanır: 2^(3+4) = 2^7 = 128."
+ },
+ {
+  "id": "mt388",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "(3^2)^3 işleminin sonucu kaçtır?",
+  "options": [
+   "1458",
+   "243",
+   "729",
+   "27",
+   "81"
+  ],
+  "answer": 2,
+  "explanation": "Üssün üssünde üsler çarpılır: 3^(2 · 3) = 3^6 = 729."
+ },
+ {
+  "id": "mt389",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√50 + √18 işleminin sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "6√2",
+   "√68",
+   "9√2",
+   "8√2",
+   "7√2"
+  ],
+  "answer": 3,
+  "explanation": "√50 = 5√2, √18 = 3√2’dir. Toplam 8√2 olur. √68 yanlıştır çünkü köklü sayılar kök içinde toplanmaz."
+ },
+ {
+  "id": "mt390",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x - 7 = 3x + 5 ise x kaçtır?",
+  "options": [
+   "6",
+   "-2",
+   "-12",
+   "12",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "2x - 3x = 5 + 7 olduğundan -x = 12 olur. x = -12 bulunur."
+ },
+ {
+  "id": "mt391",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "3x - 5 < 10 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+  "options": [
+   "15",
+   "6",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "3x < 15 olur, x < 5 bulunur. x = 5 eşitsizliği sağlamaz; en büyük tam sayı 4’tür."
+ },
+ {
+  "id": "mt392",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Beş sayının aritmetik ortalaması 12’dir. Bu sayılara 6 sayısı eklenirse yeni ortalama kaç olur?",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "13",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Sayıların toplamı 5 · 12 = 60’tır. 6 eklenince toplam 66 olur ve 6 sayı vardır; ortalama 66 / 6 = 11 olur."
+ },
+ {
+  "id": "mt393",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 4 kırmızı ve 6 mavi bilye vardır. Rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "2/5",
+   "7/10",
+   "1/2",
+   "1/10",
+   "3/5"
+  ],
+  "answer": 0,
+  "explanation": "Kırmızı bilye sayısı 4, toplam bilye sayısı 10’dur. Olasılık 4 / 10 = 2 / 5’tir."
+ },
+ {
+  "id": "mt394",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "5 kişi bir sırada kaç farklı şekilde dizilebilir?",
+  "options": [
+   "25",
+   "100",
+   "120",
+   "24",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "n kişi n! şekilde sıralanır. 5! = 5 · 4 · 3 · 2 · 1 = 120’dir."
+ },
+ {
+  "id": "mt395",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "10 kişilik bir gruptan 3 kişilik bir komite kaç farklı şekilde seçilebilir?",
+  "options": [
+   "100",
+   "120",
+   "90",
+   "30",
+   "720"
+  ],
+  "answer": 1,
+  "explanation": "Sıra önemli olmadığı için kombinasyon kullanılır: C(10, 3) = 10 · 9 · 8 / 6 = 120’dir."
+ },
+ {
+  "id": "mt396",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir dikdörtgenin kenar uzunlukları 6 cm ve 9 cm’dir. Çevresi kaç cm’dir?",
+  "options": [
+   "54",
+   "60",
+   "24",
+   "15",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2 · (6 + 9) = 30 cm’dir. Alan ise 6 · 9 = 54 cm² olur."
+ },
+ {
+  "id": "mt397",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir ABC üçgeninde iki iç açı 50° ve 60° ise üçüncü açı kaç derecedir?",
+  "options": [
+   "130",
+   "60",
+   "90",
+   "70",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "Üçgenin iç açıları toplamı 180°’dir. 180 - (50 + 60) = 70° bulunur."
+ },
+ {
+  "id": "mt398",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "14",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Pisagor teoremine göre hipotenüs² = 6² + 8² = 36 + 64 = 100 olur. Hipotenüs = 10 cm’dir."
+ },
+ {
+  "id": "mt399",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 5 cm olan bir dairenin çevresi kaç cm’dir? (π ≈ 3 alınız.)",
+  "options": [
+   "15",
+   "75",
+   "45",
+   "25",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2πr = 2 · 3 · 5 = 30 cm bulunur."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -9255,6 +9795,456 @@
   "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923’te imzalanmıştır. Türkiye’nin tam bağımsızlığı bu antlaşmayla uluslararası alanda kabul edilmiştir."
  },
  {
+  "id": "sb090",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tarih bilimi, olayları incelerken hangi yöntemi kullanır?",
+  "options": [
+   "Belge ve kaynakları karşılaştırarak yorumlar",
+   "Yalnızca gözlem yapar",
+   "Yalnızca deney yapar",
+   "Yalnızca tahmin eder",
+   "Yalnızca efsanelere dayanır"
+  ],
+  "answer": 0,
+  "explanation": "Tarihçi, yazılı ve sözlü kaynakları, kalıntıları ve belgeleri karşılaştırarak geçmişi yorumlar. Olaylar yeniden deneylenemediğinden deney yöntemi kullanılamaz."
+ },
+ {
+  "id": "sb091",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi “birincil (asıl) kaynak” sayılır?",
+  "options": [
+   "Sonradan yazılmış ders kitabı",
+   "Olayı yaşayan birinin yazdığı günlük",
+   "Olayla ilgili bir roman",
+   "Bir gazete köşe yazısı",
+   "Bir belgesel filmin yorumu"
+  ],
+  "answer": 1,
+  "explanation": "Olay döneminde, olayı yaşayanlar tarafından üretilen belgeler birincil kaynaktır. Sonradan yazılmış eserler ikincil kaynaktır."
+ },
+ {
+  "id": "sb092",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yazının icadı ile başlayan döneme ne ad verilir?",
+  "options": [
+   "Neolitik",
+   "Tarih çağları",
+   "Cilalı taş devri",
+   "Paleolitik",
+   "Tarih öncesi"
+  ],
+  "answer": 1,
+  "explanation": "İnsanlığın yazıyı kullanmaya başlamasıyla tarih çağları başlar. Öncesi tarih öncesi dönemdir. Sümerlerin yazıyı icadı bu başlangıç olarak kabul edilir."
+ },
+ {
+  "id": "sb093",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İnsanın yerleşik hayata geçişi ve tarıma başlaması hangi dönemde gerçekleşmiştir?",
+  "options": [
+   "Tunç Çağı",
+   "Demir Çağı",
+   "Neolitik (Cilalı Taş) Dönemi",
+   "Orta Çağ",
+   "Paleolitik Dönem"
+  ],
+  "answer": 2,
+  "explanation": "Tarımın başlaması, hayvanların evcilleştirilmesi ve yerleşik hayat Neolitik dönemde görülür."
+ },
+ {
+  "id": "sb094",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi Anadolu’da kurulan ilk uygarlıklardan biridir?",
+  "options": [
+   "Fenikeliler",
+   "Persler",
+   "Sümerler",
+   "Mısırlılar",
+   "Hititler"
+  ],
+  "answer": 4,
+  "explanation": "Hititler MÖ 2. binyılda Anadolu’da (Hattuşa) devlet kurmuştur. Sümerler Mezopotamya’da, Mısırlılar Nil’de gelişmiştir."
+ },
+ {
+  "id": "sb095",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tarihte ilk yazılı antlaşma olarak bilinen Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Asurlular ile Babilliler",
+   "Hititler ile Mısırlılar",
+   "Sümerler ile Akadlar",
+   "Romalılar ile Kartacalılar",
+   "Persler ile Yunanlılar"
+  ],
+  "answer": 1,
+  "explanation": "Kadeş Antlaşması (MÖ 1280 civarı) Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses arasında yapılmıştır."
+ },
+ {
+  "id": "sb096",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Para ilk olarak hangi uygarlık tarafından kullanılmıştır?",
+  "options": [
+   "Urartular",
+   "İyonlar",
+   "Frigler",
+   "Hititler",
+   "Lidyalılar"
+  ],
+  "answer": 4,
+  "explanation": "Anadolu’da Lidyalılar madeni parayı ilk kullanan uygarlıktır. Ayrıca Kral Yolu’nu da inşa etmişlerdir."
+ },
+ {
+  "id": "sb097",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde devlet adamı yetiştirmek amacıyla kurulan ve devşirme çocukların eğitildiği saray okulu aşağıdakilerden hangisidir?",
+  "options": [
+   "Sıbyan mektebi",
+   "Darülfünun",
+   "Medrese",
+   "Rüştiye",
+   "Enderun"
+  ],
+  "answer": 4,
+  "explanation": "Enderun, Osmanlı’da devlet adamı ve saray görevlisi yetiştiren saray okuludur."
+ },
+ {
+  "id": "sb098",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da ilk kez bir fermanla vatandaşlara can, mal ve ırz güvenliği sağlayan padişah fermanı hangisidir?",
+  "options": [
+   "Sened-i İttifak",
+   "Islahat Fermanı",
+   "Tanzimat Fermanı",
+   "Mudanya Mütarekesi",
+   "Kanun-i Esasi"
+  ],
+  "answer": 2,
+  "explanation": "Tanzimat Fermanı (1839) can, mal ve namus güvenliği ile vergi ve askerlik düzenlemeleri getirmiştir."
+ },
+ {
+  "id": "sb099",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da ilk anayasa olan Kanun-i Esasi hangi padişah zamanında ilan edilmiştir?",
+  "options": [
+   "Mehmet Reşat",
+   "Abdülaziz",
+   "II. Abdülhamit",
+   "II. Mahmut",
+   "Abdülmecit"
+  ],
+  "answer": 2,
+  "explanation": "Kanun-i Esasi 1876’da II. Abdülhamit döneminde ilan edilmiştir ve I. Meşrutiyet’i başlatmıştır."
+ },
+ {
+  "id": "sb100",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet’in ilan edildiği tarih aşağıdakilerden hangisidir?",
+  "options": [
+   "3 Mart 1924",
+   "24 Temmuz 1923",
+   "23 Nisan 1920",
+   "30 Ağustos 1922",
+   "29 Ekim 1923"
+  ],
+  "answer": 4,
+  "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923’te ilan edilmiş ve Mustafa Kemal ilk Cumhurbaşkanı seçilmiştir."
+ },
+ {
+  "id": "sb101",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf Devrimi (yeni Türk harflerinin kabulü) hangi yıl yapılmıştır?",
+  "options": [
+   "1923",
+   "1934",
+   "1938",
+   "1928",
+   "1925"
+  ],
+  "answer": 3,
+  "explanation": "Yeni Türk harflerini kabul eden kanun 1 Kasım 1928’de çıkarılmıştır."
+ },
+ {
+  "id": "sb102",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu hangi yılda çıkarılmıştır?",
+  "options": [
+   "1934",
+   "1928",
+   "1925",
+   "1938",
+   "1923"
+  ],
+  "answer": 0,
+  "explanation": "Soyadı Kanunu 1934’te kabul edilmiş ve Mustafa Kemal’e “Atatürk” soyadı verilmiştir."
+ },
+ {
+  "id": "sb103",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "23 Nisan 1920’de Ankara’da hangi önemli gelişme yaşanmıştır?",
+  "options": [
+   "Lozan imzalanmıştır",
+   "TBMM açılmıştır",
+   "Cumhuriyet ilan edilmiştir",
+   "Sakarya Savaşı yapılmıştır",
+   "Saltanat kaldırılmıştır"
+  ],
+  "answer": 1,
+  "explanation": "Büyük Millet Meclisi 23 Nisan 1920’de Ankara’da açılmıştır ve millî egemenlik anlayışı kurumsallaşmıştır."
+ },
+ {
+  "id": "sb104",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en yüksek dağı aşağıdakilerden hangisidir?",
+  "options": [
+   "Erciyes Dağı",
+   "Ağrı Dağı",
+   "Kaçkar Dağı",
+   "Süphan Dağı",
+   "Uludağ"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye’nin en yüksek dağı yaklaşık 5137 m ile Ağrı Dağı’dır."
+ },
+ {
+  "id": "sb105",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en büyük gölü aşağıdakilerden hangisidir?",
+  "options": [
+   "Van Gölü",
+   "İznik Gölü",
+   "Eğirdir Gölü",
+   "Beyşehir Gölü",
+   "Tuz Gölü"
+  ],
+  "answer": 0,
+  "explanation": "Yüzölçümü bakımından Türkiye’nin en büyük gölü Van Gölü’dür. Tuz Gölü ikincidir."
+ },
+ {
+  "id": "sb106",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin üç tarafı denizlerle çevrilidir. Aşağıdakilerden hangisi bu denizlerden biri değildir?",
+  "options": [
+   "Kızıldeniz",
+   "Ege Denizi",
+   "Karadeniz",
+   "Marmara Denizi",
+   "Akdeniz"
+  ],
+  "answer": 0,
+  "explanation": "Türkiye kuzeyde Karadeniz, batıda Ege, güneyde Akdeniz kıyılarına sahiptir. Kızıldeniz sınırında değildir; Marmara iç denizdir."
+ },
+ {
+  "id": "sb107",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin yer altı kaynaklarından biri olarak bilinen bor madeninin bol bulunduğu ilimizdir?",
+  "options": [
+   "Hatay",
+   "Edirne",
+   "Trabzon",
+   "Eskişehir",
+   "Rize"
+  ],
+  "answer": 3,
+  "explanation": "Türkiye dünya bor rezervlerinin büyük bölümüne sahiptir; Eskişehir (Kırka) bor madeninin çıkarıldığı yerlerdendir."
+ },
+ {
+  "id": "sb108",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Tarım ürünlerinden “çay” Türkiye’de en çok hangi bölgede yetişir?",
+  "options": [
+   "Doğu Anadolu Bölgesi",
+   "Marmara Bölgesi",
+   "Karadeniz Bölgesi",
+   "Güneydoğu Anadolu Bölgesi",
+   "İç Anadolu Bölgesi"
+  ],
+  "answer": 2,
+  "explanation": "Çay, bol yağış ve nemli ılıman iklim ister; Doğu Karadeniz kıyılarında (Rize, Trabzon) yetiştirilir."
+ },
+ {
+  "id": "sb109",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi kıta adı değildir?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Akdeniz",
+   "Avustralya",
+   "Avrupa"
+  ],
+  "answer": 2,
+  "explanation": "Akdeniz bir denizdir. Avrupa, Asya, Afrika ve Avustralya kıtalardır."
+ },
+ {
+  "id": "sb110",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator çizgisi için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Enlemlerin başlangıç çizgisidir ve 0°dir",
+   "Dünya’yı dikey keser",
+   "90° enlem çizgisidir",
+   "Boylamların başlangıç çizgisidir",
+   "Kutup noktalarından geçer"
+  ],
+  "answer": 0,
+  "explanation": "Ekvator 0° enlem çizgisidir; Dünya’yı kuzey ve güney yarım küre olarak ikiye ayırır."
+ },
+ {
+  "id": "sb111",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’da Güneş ışınlarının yıl boyunca en dik geldiği kuşak aşağıdakilerden hangisidir?",
+  "options": [
+   "Kuzey kutbu",
+   "Güney kutup dairesi",
+   "Ekvator çevresi (Tropikal kuşak)",
+   "Kutup daireleri",
+   "Orta kuşak"
+  ],
+  "answer": 2,
+  "explanation": "Güneş ışınları dönenceler arasında dik ya da dike yakın gelir; ekvator çevresi yıl boyunca en çok ısı alır."
+ },
+ {
+  "id": "sb112",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefi düşüncenin Antik Yunan’da doğduğu kabul edilen bölge hangisidir?",
+  "options": [
+   "Mezopotamya",
+   "İyonya",
+   "Hindistan",
+   "Mısır",
+   "Çin"
+  ],
+  "answer": 1,
+  "explanation": "Felsefenin ilk adımları İyonya’da (Anadolu’nun batı kıyıları) Thales ile başlamış sayılır."
+ },
+ {
+  "id": "sb113",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Her şeyin ilk maddesi sudur.” diyen ilk çağ filozofu kimdir?",
+  "options": [
+   "Platon",
+   "Herakleitos",
+   "Sokrates",
+   "Thales",
+   "Aristoteles"
+  ],
+  "answer": 3,
+  "explanation": "Thales evrenin ilk maddesinin (arkhe) su olduğunu savunan ilk filozoflardandır."
+ },
+ {
+  "id": "sb114",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aşağıdakilerden hangisi “mantık” biliminin konusudur?",
+  "options": [
+   "Toplumsal olaylar",
+   "Doğru düşünme kurallarının incelenmesi",
+   "Güzellik anlayışı",
+   "Ahlak kuralları",
+   "Evrenin oluşumu"
+  ],
+  "answer": 1,
+  "explanation": "Mantık, doğru akıl yürütmenin ve düşünce kurallarının incelendiği felsefe alanıdır."
+ },
+ {
+  "id": "sb115",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Bilmediğimi bilirim.” sözüyle bilinen filozof kimdir?",
+  "options": [
+   "Sokrates",
+   "Thales",
+   "Pisagor",
+   "Aristoteles",
+   "Platon"
+  ],
+  "answer": 0,
+  "explanation": "Sokrates, bilgisizliğinin farkında olmanın bilgeliğin başlangıcı olduğunu savunmuştur."
+ },
+ {
+  "id": "sb116",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed’in Mekke’den Medine’ye göçüne ne ad verilir?",
+  "options": [
+   "Miraç",
+   "Hicret",
+   "Bi’setle",
+   "Mevlid",
+   "Fetih"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Muhammed’in 622’de Mekke’den Medine’ye göçüne hicret denir ve Hicri takvimin başlangıcıdır."
+ },
+ {
+  "id": "sb117",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların yönelerek namaz kıldıkları yön aşağıdakilerden hangisidir?",
+  "options": [
+   "Arafat",
+   "Mescid-i Aksa",
+   "Mescid-i Nebevi",
+   "Kâbe (kıble)",
+   "Kudüs"
+  ],
+  "answer": 3,
+  "explanation": "Müslümanlar namazı Mekke’deki Kâbe’ye (kıble) yönelerek kılar."
+ },
+ {
+  "id": "sb118",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Zekât ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Sadece Kadir Gecesi’nde verilir",
+   "Hac sırasında yapılır",
+   "Namaz ibadetidir",
+   "Zengin Müslümanların malından ihtiyaç sahiplerine verilen mali bir ibadettir",
+   "Yalnızca oruç ibadetidir"
+  ],
+  "answer": 3,
+  "explanation": "Zekât, belli bir miktarın üzerinde malı olan Müslümanların ihtiyaç sahiplerine verdiği mali ibadettir."
+ },
+ {
+  "id": "sb119",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan ayında tutulan oruç hangi vakitler arasında yapılır?",
+  "options": [
+   "Öğle ile ikindi arası",
+   "Sadece gece",
+   "Gün batımı ile sabah arası",
+   "Yatsı ile sabah arası",
+   "İmsak ile akşam (iftar) arası"
+  ],
+  "answer": 4,
+  "explanation": "Oruç, imsak vaktinden güneş batıncaya kadar yeme, içme ve yasaklardan uzak durmaktır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -10123,6 +11113,321 @@
   ],
   "answer": 3,
   "explanation": "Ampermetre akım şiddetini ölçer, bu nedenle ölçülecek koldan geçen akımı okumak için devreye seri bağlanır."
+ },
+ {
+  "id": "fn059",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin hızının zamanla değişme miktarına ne ad verilir?",
+  "options": [
+   "Kuvvet",
+   "Güç",
+   "Enerji",
+   "Yol",
+   "İvme"
+  ],
+  "answer": 4,
+  "explanation": "İvme, hızın birim zamandaki değişimidir (a = Δv / Δt)."
+ },
+ {
+  "id": "fn060",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Newton’ın birinci yasasına (eylemsizlik) göre net kuvvet sıfır olan bir cisim için hangisi doğrudur?",
+  "options": [
+   "Yavaşlayarak durur",
+   "Mutlaka durur",
+   "Sürekli hızlanır",
+   "Hareketsizse durmaya, hareketliyse sabit hızla gitmeye devam eder",
+   "Sürekli yön değiştirir"
+  ],
+  "answer": 3,
+  "explanation": "Net kuvvet sıfırsa cismin hareket durumu değişmez: durgun kalır veya sabit hızla doğrusal hareketine devam eder."
+ },
+ {
+  "id": "fn061",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan bir cisme 12 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+  "options": [
+   "48",
+   "2",
+   "8",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a olduğundan a = F / m = 12 / 4 = 3 m/s² bulunur."
+ },
+ {
+  "id": "fn062",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin yerden yüksekliği arttıkça aşağıdakilerden hangisi artar?",
+  "options": [
+   "Yerçekimi potansiyel enerjisi",
+   "Yoğunluğu",
+   "Ağırlığı",
+   "Kütlesi",
+   "Hacmi"
+  ],
+  "answer": 0,
+  "explanation": "Potansiyel enerji Ep = m · g · h olduğundan yükseklik arttıkça artar. Kütle değişmez."
+ },
+ {
+  "id": "fn063",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi iletken bir maddedir?",
+  "options": [
+   "Cam",
+   "Kauçuk",
+   "Plastik",
+   "Bakır",
+   "Tahta"
+  ],
+  "answer": 3,
+  "explanation": "Metaller serbest elektron içerdiğinden elektriği iyi iletir. Bakır bunlardan biridir."
+ },
+ {
+  "id": "fn064",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Basınç için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Kuvvet sabitken yüzey alanı küçüldükçe basınç artar",
+   "Basınç kuvvetten bağımsızdır",
+   "Alan büyüdükçe basınç artar",
+   "Basıncın birimi joule’dür",
+   "Basınç skalerdir ve alandan bağımsızdır"
+  ],
+  "answer": 0,
+  "explanation": "P = F / A olduğundan kuvvet sabitken alan küçüldükçe basınç artar. Bu yüzden çivi ucu sivridir."
+ },
+ {
+  "id": "fn065",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı ile sıcaklık arasındaki fark aşağıdakilerden hangisidir?",
+  "options": [
+   "Sıcaklık bir enerji türüdür",
+   "Isının birimi derece Celsius’tur",
+   "Isı ve sıcaklık aynıdır",
+   "Isı bir enerji türüdür, sıcaklık ise taneciklerin ortalama kinetik enerjisinin ölçüsüdür",
+   "Isı termometreyle ölçülür"
+  ],
+  "answer": 3,
+  "explanation": "Isı, sıcaklık farkından dolayı aktarılan enerjidir. Sıcaklık ise taneciklerin ortalama hareket enerjisini gösterir."
+ },
+ {
+  "id": "fn066",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Su 100 °C’de kaynarken hâl değiştirme sırasında sıcaklığı için hangisi doğrudur?",
+  "options": [
+   "Sürekli artar",
+   "Sürekli azalır",
+   "Sabit kalır",
+   "Sıfıra düşer",
+   "Önce artar sonra azalır"
+  ],
+  "answer": 2,
+  "explanation": "Hâl değişimi sırasında verilen ısı, sıcaklığı artırmak yerine tanecikler arası bağları koparmaya harcanır; sıcaklık sabit kalır."
+ },
+ {
+  "id": "fn067",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi periyodik tabloda soygaz (asal gaz) grubunda yer alır?",
+  "options": [
+   "Neon",
+   "Klor",
+   "Karbon",
+   "Oksijen",
+   "Sodyum"
+  ],
+  "answer": 0,
+  "explanation": "Soygazlar (He, Ne, Ar, Kr, Xe, Rn) son katmanı dolu, kararlı elementlerdir."
+ },
+ {
+  "id": "fn068",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyum (Na) elementi hangi grupta yer alır?",
+  "options": [
+   "Soygazlar",
+   "Alkali metaller",
+   "Geçiş metalleri",
+   "Halojenler",
+   "Toprak alkali metaller"
+  ],
+  "answer": 1,
+  "explanation": "Na, Li, K gibi 1A grubundaki elementler alkali metallerdir."
+ },
+ {
+  "id": "fn069",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir element sembolüdür ve doğru eşleştirilmiştir?",
+  "options": [
+   "Fe: Demir",
+   "Na: Azot",
+   "Au: Gümüş",
+   "Fe: Flor",
+   "K: Karbon"
+  ],
+  "answer": 0,
+  "explanation": "Fe demirin, Na sodyumun, Au altının, K potasyumun sembolüdür. Flor F, azot N, gümüş Ag, karbon C’dir."
+ },
+ {
+  "id": "fn070",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "H2O molekülünde kaç tane atom vardır?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "H2O’da 2 hidrojen ve 1 oksijen olmak üzere toplam 3 atom vardır."
+ },
+ {
+  "id": "fn071",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi katı bir maddenin özelliğidir?",
+  "options": [
+   "Hacmi kolay değişir",
+   "Her kaba yayılır",
+   "Belirli şekli yoktur",
+   "Akışkandır",
+   "Belirli şekle ve hacme sahiptir"
+  ],
+  "answer": 4,
+  "explanation": "Katıların taneciklerinin hareketi sınırlıdır; belirli şekli ve hacmi vardır."
+ },
+ {
+  "id": "fn072",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yoğunluk (d) kütle ve hacim arasında hangi bağıntıyla verilir?",
+  "options": [
+   "d = m + V",
+   "d = m · V",
+   "d = m / V",
+   "d = V / m",
+   "d = m - V"
+  ],
+  "answer": 2,
+  "explanation": "Yoğunluk birim hacmin kütlesidir: d = m / V."
+ },
+ {
+  "id": "fn073",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 60 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "4",
+   "40",
+   "80",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "d = m / V = 60 / 20 = 3 g/cm³ bulunur."
+ },
+ {
+  "id": "fn074",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kanın pıhtılaşmasında rol oynayan kan hücresi aşağıdakilerden hangisidir?",
+  "options": [
+   "Kan pulcukları (trombosit)",
+   "Alyuvar",
+   "Lenfosit",
+   "Akyuvar",
+   "Plazma"
+  ],
+  "answer": 0,
+  "explanation": "Trombositler yaralanmada pıhtı oluşumunu başlatan kan hücresi parçacıklarıdır."
+ },
+ {
+  "id": "fn075",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Alyuvarların temel görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Kan pıhtılaştırmak",
+   "Mikroplarla savaşmak",
+   "Besin sindirmek",
+   "Hormon üretmek",
+   "Oksijen taşımak"
+  ],
+  "answer": 4,
+  "explanation": "Alyuvarlardaki hemoglobin oksijeni bağlayıp dokulara taşır."
+ },
+ {
+  "id": "fn076",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudunda kalıtsal bilgiyi taşıyan molekül aşağıdakilerden hangisidir?",
+  "options": [
+   "Glikoz",
+   "Hemoglobin",
+   "ATP",
+   "Yağ asidi",
+   "DNA"
+  ],
+  "answer": 4,
+  "explanation": "Kalıtsal bilgi DNA’da bulunur. Hücre bölünürken DNA eşlenir."
+ },
+ {
+  "id": "fn077",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde su ve mineral taşınmasını sağlayan doku hangisidir?",
+  "options": [
+   "Epidermis",
+   "Soymuk boruları",
+   "Kök tüyleri",
+   "Örtü doku",
+   "Odun boruları"
+  ],
+  "answer": 4,
+  "explanation": "Odun boruları (ksilem) kökten emilen su ve mineralleri gövde ve yapraklara taşır."
+ },
+ {
+  "id": "fn078",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi omurgalı canlı grubundan biri değildir?",
+  "options": [
+   "Sürüngenler",
+   "Memeliler",
+   "Böcekler",
+   "Kuşlar",
+   "Balıklar"
+  ],
+  "answer": 2,
+  "explanation": "Böcekler omurgasız canlılardır (eklem bacaklılar). Diğer gruplar omurgalıdır."
+ },
+ {
+  "id": "fn079",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Biyolojik çeşitliliğin azalmasının önemli nedenlerinden biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Gündüzün uzaması",
+   "Doğal yaşam alanlarının yok edilmesi",
+   "Kuşların göç etmesi",
+   "Mevsimlerin değişmesi",
+   "Yağmur yağması"
+  ],
+  "answer": 1,
+  "explanation": "Habitat kaybı, avlanma ve kirlilik türlerin azalmasına neden olur."
  },
  {
   "id": "fg001",
