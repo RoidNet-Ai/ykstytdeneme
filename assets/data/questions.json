@@ -1710,6 +1710,351 @@
   "explanation": "Tırnak, başkasından aktarılan sözleri belirtmek için kullanılır; ilk cümle bir aktarmadır."
  },
  {
+  "id": "tr115",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kütüphanede sessizlik, yalnızca kurallardan biri değildir; orada okuyan herkesin düşünce akışını koruyan görünmez bir sözleşmedir. Bir kişinin fısıltısı bile başka birinin cümlesini yarıda keser.\n\nBu parçada asıl vurgulanan nedir?",
+  "options": [
+   "Kütüphanelerde kitap sayısının artması gerektiği",
+   "Kütüphane görevlilerinin çok çalıştığı",
+   "Okumanın yalnızca kütüphanede yapılabileceği",
+   "Kütüphanede sessizliğin, okuyanların dikkatini koruduğu",
+   "Fısıldamanın yasak olduğu"
+  ],
+  "answer": 3,
+  "explanation": "Parça, sessizliği “düşünce akışını koruyan sözleşme” diye tanımlar. Ana düşünce, sessizliğin okuyanların dikkatini koruduğudur."
+ },
+ {
+  "id": "tr116",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir bitkiyi yetiştirmek sabır ister. Toprağa tohumu koyduğun gün sonucu göremezsin; ancak her gün suladığında bir şeylerin kökte hazırlandığını bilirsin. Emek de böyledir: görünmeyen dönem, görünen başarının ön koşuludur.\n\nBu parçada bitki yetiştirmek ile neyin karşılaştırıldığı söylenebilir?",
+  "options": [
+   "Su ihtiyacının",
+   "Toprağın verimliliğinin",
+   "Emek verip beklemenin",
+   "Tohum çeşitlerinin",
+   "Mevsimlerin değişmesinin"
+  ],
+  "answer": 2,
+  "explanation": "Parçada bitki yetiştirme, “emek de böyledir” denerek emek verme ve sonucu bekleme ile karşılaştırılır."
+ },
+ {
+  "id": "tr117",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Çocukken uçurtma uçurmak için rüzgârı beklerdik. Büyüyünce öğrendim ki rüzgâr bazen hiç gelmez; o zaman koşmak gerekir. Uçurtmayı havaya kaldıran şey, çoğu zaman beklemek değil, harekete geçmektir.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Koşmak sağlığa yararlıdır",
+   "Çocukluk her zaman güzeldir",
+   "Uçurtma yapmak zordur",
+   "Fırsat gelmediğinde harekete geçmek gerekir",
+   "Rüzgâr her zaman beklenmelidir"
+  ],
+  "answer": 3,
+  "explanation": "Yazar, rüzgâr gelmediğinde koşmak gerektiğini söyleyerek beklemek yerine harekete geçmeyi öne çıkarır."
+ },
+ {
+  "id": "tr118",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Dilin yaşaması, onu kullananların ona sahip çıkmasına bağlıdır. Sözcükler kullanılmadıkça unutulur, unutuldukça da düşünce dağarcığımız daralır. Bu nedenle okuyup yazmak, yalnızca bilgi edinmek değil, dili canlı tutmaktır.\n\nParçadan aşağıdakilerden hangisi çıkarılabilir?",
+  "options": [
+   "Yazmanın okumaktan daha yararlı olduğu",
+   "Düşüncenin dilden bağımsız geliştiği",
+   "Dilin zenginliği, onun etkin kullanılmasına bağlıdır",
+   "Dilin değişmemesi gerektiği",
+   "Her sözcüğün bir gün unutulacağı"
+  ],
+  "answer": 2,
+  "explanation": "Parçada sözcüklerin kullanılmadıkça unutulduğu ve dağarcığın daraldığı söylenir. Çıkarım: dilin zenginliği kullanılmasına bağlıdır."
+ },
+ {
+  "id": "tr119",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Müzik, kelimelerin bittiği yerde başlar. İnsanlar bazen duygularını anlatacak sözcük bulamaz; o anlarda bir ezgi, uzun bir konuşmanın yapamadığını yapar.\n\nBu parçada müziğin hangi yönü vurgulanmıştır?",
+  "options": [
+   "Eğlence amaçlı olması",
+   "Herkes tarafından aynı anlaşılması",
+   "Pahalı bir sanat olması",
+   "Sözle anlatılamayan duyguları aktarabilmesi",
+   "Matematikle ilişkisi"
+  ],
+  "answer": 3,
+  "explanation": "Parça, sözcüklerin yetmediği yerde müziğin duyguyu aktardığını söyler. Vurgulanan yön, sözle anlatılamayanı anlatabilmesidir."
+ },
+ {
+  "id": "tr120",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Ali Bey her sabah aynı saatte kalkar, aynı yoldan işe gider, öğle arasında aynı lokantada yemek yerdi. Bir gün trafik yüzünden başka bir yola saptı ve yıllardır geçtiği bu semtte hiç görmediği küçük bir kitapçı buldu.\n\nBu parçadaki olay örgüsü hangi sonucu vurgular?",
+  "options": [
+   "Her gün aynı yoldan gitmek güvenlidir",
+   "Kitapçılar semtlerde kolay bulunur",
+   "Alışkanlıklardan çıkıldığında yeni şeyler keşfedilebilir",
+   "Trafik yüzünden işe geç kalınır",
+   "Lokantalar kitapçılardan çoktur"
+  ],
+  "answer": 2,
+  "explanation": "Ali Bey rutininin dışına çıktığında yeni bir yer bulmuştur. Parça, alışkanlık dışına çıkmanın keşfe yol açtığını vurgular."
+ },
+ {
+  "id": "tr121",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bilgi çağında asıl sorun bilgiye ulaşmak değil, doğru bilgiyi ayırt etmektir. Önümüze her gün binlerce haber, yorum ve görüntü düşüyor; bunların hangisine güveneceğimizi bilmiyorsak çokluk bize yarar değil, kafa karışıklığı getirir.\n\nBu parçaya göre bilgi çağında önemli olan nedir?",
+  "options": [
+   "Mümkün olduğunca çok bilgiye ulaşmak",
+   "Yorumları okumamak",
+   "Bilgilerin doğruluğunu sorgulayabilmek",
+   "Görüntüleri saklamak",
+   "Haberleri hızlı paylaşmak"
+  ],
+  "answer": 2,
+  "explanation": "Parçada “asıl sorun doğru bilgiyi ayırt etmektir” denir. Önemli olan, bilgilerin doğruluğunu sorgulayabilmektir."
+ },
+ {
+  "id": "tr122",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Sağlıklı beslenme yalnızca ne yediğimizle değil, nasıl yediğimizle de ilgilidir. (II) Acele edilen yemeklerde tokluk hissi geç oluşur. (III) Yavaş yemek, daha az yemeye yardımcı olur. (IV) Bu yüzden herkes sabah erken uyanmalıdır. (V) Yemek sırasında ekranlara bakmak da dikkati dağıtır.\n\nBu parçadaki numaralanmış cümlelerden hangisi anlatım bütünlüğünü bozmaktadır?",
+  "options": [
+   "III",
+   "II",
+   "IV",
+   "I",
+   "V"
+  ],
+  "answer": 2,
+  "explanation": "Parça yemek yeme biçimini anlatır. IV. cümledeki sabah erken uyanma konusu bu konuyla ilgisizdir."
+ },
+ {
+  "id": "tr123",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Türkiye’de zeytin yetiştiriciliği en çok Ege ve Akdeniz kıyılarında yapılır. (II) Bu bölgelerde kışlar ılık, yazlar sıcak ve kurak geçer. (III) Zeytin ağacı bu iklime uyum sağlamıştır. (IV) Çay ise Doğu Karadeniz’de yetişir. (V) Kuraklığa dayanıklı olması da zeytini bu kıyılarda yaygın yapmıştır.\n\nBu parçadaki numaralanmış cümlelerden hangisi, parçanın bütünlüğünü bozmaktadır?",
+  "options": [
+   "I",
+   "V",
+   "II",
+   "IV",
+   "III"
+  ],
+  "answer": 3,
+  "explanation": "Parçanın konusu zeytinin yetiştiği bölgeler ve iklimidir. IV. cümle çaydan söz ederek konudan ayrılır."
+ },
+ {
+  "id": "tr124",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Aşağıdaki cümlelerden hangisi “Şiir, yalnızca duyguyu değil, düşünceyi de taşır.” cümlesiyle anlamca yakındır?",
+  "options": [
+   "Şiir yazmak kolaydır.",
+   "Şiir yalnızca duygu anlatır.",
+   "Şiir düşünceden uzaktır.",
+   "Düşünce şiirin düşmanıdır.",
+   "Şiir hem duyguyu hem düşünceyi anlatır."
+  ],
+  "answer": 4,
+  "explanation": "“Yalnızca duyguyu değil, düşünceyi de” kalıbı, hem duygu hem düşünceyi kapsar. Bu da ilk seçenekle aynı anlamı verir."
+ },
+ {
+  "id": "tr125",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Sözün özü şudur ki, başarı bir varış noktası değil, sürekli bir yolculuktur.” cümlesinde yazar neyi eleştirmektedir?",
+  "options": [
+   "Yolculuk yapanları",
+   "Başarısız insanları",
+   "Başarıyı ulaşılıp bitirilen bir durum olarak görmeyi",
+   "Varış noktasında yaşayanları",
+   "Uzun yolları"
+  ],
+  "answer": 2,
+  "explanation": "Yazar, başarıyı “bir varış noktası” sayan anlayışı reddeder ve onu süreklilik olarak tanımlar."
+ },
+ {
+  "id": "tr126",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Köyün çocukları, ilk kez getirilen telefona bir gün boyu hayretle baktılar. Kimi kulağına götürdü, kimi arkasına baktı. Sonra büyükleri: “Bu uzaktakilerin sesini taşıyor.” dedi. Çocuklar, ses taşıyan bir kutunun var olabileceğine inanmakta zorlandılar.\n\nBu parçada anlatıcının asıl vurgulamak istediği nedir?",
+  "options": [
+   "Köyde elektrik olmadığı",
+   "Yeni bir teknolojiyle ilk karşılaşmanın şaşkınlığı",
+   "Telefonun pahalı olduğu",
+   "Köylülerin telefon kullanmayı bildiği",
+   "Büyüklerin çocukları azarladığı"
+  ],
+  "answer": 1,
+  "explanation": "Çocukların hayreti ve inanmakta zorlanması, yeni bir teknolojiyle ilk karşılaşma şaşkınlığını yansıtır."
+ },
+ {
+  "id": "tr127",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir şehri tanımanın yolu, ona rehber kitapla bakmaktan değil, sokaklarında kaybolmaktan geçer. Haritaya bağlı kalan gezgin hedefe varır ama yolu görmez; kaybolan gezgin ise belki geç varır, fakat gördükleriyle döner.\n\nBu parçada yazar hangi görüşü savunmaktadır?",
+  "options": [
+   "Haritasız gezmenin tehlikeli olduğunu",
+   "Gezgin olmanın zor olduğunu",
+   "Şehirlerin birbirine benzediğini",
+   "Rehber kitapların yararsız olduğunu",
+   "Gezerken plansız keşfin daha zengin bir deneyim sunduğunu"
+  ],
+  "answer": 4,
+  "explanation": "Yazar, kaybolan gezginin “gördükleriyle döndüğünü” söyleyerek plansız keşfi daha değerli bulur."
+ },
+ {
+  "id": "tr128",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Araştırmalar, uykusuz geçen bir gecenin ardından dikkat ve belleğin belirgin biçimde zayıfladığını gösteriyor. Bu nedenle sınav öncesi sabaha kadar çalışmak, çoğu zaman beklenen sonucu vermez.\n\nBu parçadan hangisine ulaşılabilir?",
+  "options": [
+   "Uyku süresi herkes için aynıdır",
+   "Sınav öncesinde hiç çalışılmamalıdır",
+   "Yeterli uyku, sınav başarısını olumlu etkiler",
+   "Dikkat yalnızca sabah yüksektir",
+   "Bellek yaşla birlikte güçlenir"
+  ],
+  "answer": 2,
+  "explanation": "Uykusuzluğun dikkat ve belleği zayıflattığı söylendiğinden yeterli uykunun başarıyı olumlu etkilediği sonucuna varılır."
+ },
+ {
+  "id": "tr129",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Aşağıdakilerden hangisi bir paragrafın “giriş” bölümünde bulunması en olası unsurdur?",
+  "options": [
+   "Konunun tanıtılması ve ana düşünceye zemin hazırlanması",
+   "Kanıtların ayrıntılı sıralanması",
+   "Kaynakça listesi",
+   "Yazarın veda cümlesi",
+   "Metnin sonuç cümlesi"
+  ],
+  "answer": 0,
+  "explanation": "Giriş bölümünde konu tanıtılır ve ilerleyen bölümlere zemin hazırlanır. Sonuç ve kanıt bölümleri daha sonra gelir."
+ },
+ {
+  "id": "tr130",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Gençler, çoğu zaman kendilerine yönelen eleştirileri duymak istemez; oysa eleştiri, yanlışı göstermenin en doğrudan yoludur.” cümlesinde “oysa” sözcüğü hangi anlam ilişkisini kurar?",
+  "options": [
+   "Karşıtlık",
+   "Amaç-sonuç",
+   "Neden-sonuç",
+   "Koşul",
+   "Örnekleme"
+  ],
+  "answer": 0,
+  "explanation": "“Oysa” bağlacı, önceki yargıyla çelişen bir yargıyı bağlar ve karşıtlık ilişkisi kurar."
+ },
+ {
+  "id": "tr131",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Yağmur yağdığı için maç ertelendi.” cümlesindeki anlam ilişkisi aşağıdakilerden hangisidir?",
+  "options": [
+   "Neden-sonuç",
+   "Karşılaştırma",
+   "Amaç-sonuç",
+   "Koşul-sonuç",
+   "Örnekleme"
+  ],
+  "answer": 0,
+  "explanation": "“-dığı için” ekiyle yağmurun maçın ertelenmesinin nedeni olduğu söylenir. Cümlede neden-sonuç ilişkisi vardır."
+ },
+ {
+  "id": "tr132",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Sınavı kazanmak için gece gündüz çalıştı.” cümlesindeki anlam ilişkisi aşağıdakilerden hangisidir?",
+  "options": [
+   "Benzetme",
+   "Neden-sonuç",
+   "Karşılaştırma",
+   "Amaç-sonuç",
+   "Koşul-sonuç"
+  ],
+  "answer": 3,
+  "explanation": "“-mak için” kalıbı bir amacı bildirir. Çalışma eylemi, sınavı kazanma amacına yöneliktir."
+ },
+ {
+  "id": "tr133",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Erken kalkarsan yetişirsin.” cümlesindeki anlam ilişkisi aşağıdakilerden hangisidir?",
+  "options": [
+   "Koşul-sonuç",
+   "Neden-sonuç",
+   "Amaç-sonuç",
+   "Örnekleme",
+   "Öznel yargı"
+  ],
+  "answer": 0,
+  "explanation": "“-sa/-se” ekiyle bir koşul bildirilir: erken kalkma koşuluna bağlı olarak yetişme sonucu doğar."
+ },
+ {
+  "id": "tr134",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Kitap okumak, insanın dünyayı görme biçimini değiştirir; çünkü okurken başkalarının gözüyle bakmayı öğreniriz.” cümlesi için aşağıdakilerden hangisi söylenebilir?",
+  "options": [
+   "İkinci bölüm, birinci bölümün gerekçesini verir",
+   "İki bölüm birbirine zıttır",
+   "Cümle soru anlamı taşır",
+   "İlk bölüm ikincinin sonucudur",
+   "İkinci bölüm örnek verir"
+  ],
+  "answer": 0,
+  "explanation": "“Çünkü” ile gelen bölüm, ilk yargının nedenini açıklar."
+ },
+ {
+  "id": "tr135",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan bir anlatım bozukluğu vardır?",
+  "options": [
+   "Herkes birbirleriyle çok iyi anlaşıyordu.",
+   "Herkes birbiriyle çok iyi anlaşıyordu.",
+   "Misafirler akşam yemeğine kalacak.",
+   "Bu konuyu yarın konuşalım.",
+   "Çocuklar bahçede oyun oynuyordu."
+  ],
+  "answer": 0,
+  "explanation": "“Herkes” çokluk bildirir, “birbirleriyle” ise çokluk ekini ayrıca taşır. “Herkes birbiriyle” demek yeterlidir; bu yüzden birinci seçenekte gereksiz yineleme vardır."
+ },
+ {
+  "id": "tr136",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Yarın gelen misafirler çok güzel hediyeler getirmişler.” cümlesindeki anlatım bozukluğunun nedeni aşağıdakilerden hangisidir?",
+  "options": [
+   "Gereksiz sözcük kullanımı",
+   "Sözcüğün yanlış anlamda kullanılması",
+   "Mantık hatası",
+   "Özne-yüklem uyumsuzluğu",
+   "Zaman uyumsuzluğu"
+  ],
+  "answer": 4,
+  "explanation": "“Yarın” gelecek zamanı, “getirmişler” geçmiş zamanı gösterir. Bu çelişki, zaman uyumsuzluğudur."
+ },
+ {
+  "id": "tr137",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Kitaplığımdaki bütün kitapları okudum, geriye yalnızca birkaç tanesini okumadım.” cümlesindeki bozukluk aşağıdakilerden hangisidir?",
+  "options": [
+   "Sözcüğün yanlış anlamda kullanılması",
+   "Gereksiz sözcük kullanımı",
+   "Özne-yüklem uyumsuzluğu",
+   "Mantık hatası",
+   "Dil bilgisi (ek) hatası"
+  ],
+  "answer": 3,
+  "explanation": "“Bütün kitapları okudum” ile “bazılarını okumadım” birbiriyle çelişir. Bu bir mantık hatasıdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -7980,6 +8325,516 @@
   "explanation": "Kâbe, Suudi Arabistan’da Mekke şehrindedir."
  },
  {
+  "id": "sb056",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın geoit şeklinde olması, aşağıdakilerden hangisiyle ilgilidir?",
+  "options": [
+   "Ekvator çapının kutuplar çapından biraz uzun olması",
+   "Yıllık hareketin 365 gün sürmesi",
+   "Mevsimlerin oluşması",
+   "Gece ve gündüzün oluşması",
+   "Kıtaların farklı büyüklükte olması"
+  ],
+  "answer": 0,
+  "explanation": "Dünya kutuplardan basık, ekvatordan hafif şişkindir. Bu şekil, dönme hareketinin sonucudur ve ekvator çapını kutuplar çapından uzun yapar."
+ },
+ {
+  "id": "sb057",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın kendi ekseni etrafındaki hareketinin sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "Öğle vakti Güneş ışınlarının geliş açısının mevsime göre değişmesi",
+   "Gece ile gündüzün birbirini izlemesi",
+   "Mevsimlerin oluşması",
+   "Dünya’nın Güneş’e yaklaşıp uzaklaşması",
+   "Gün uzunluğunun yıl boyunca değişmesi"
+  ],
+  "answer": 1,
+  "explanation": "Gece gündüz, Dünya’nın kendi ekseni etrafında dönmesiyle oluşur. Diğer seçenekler eksen eğikliği ve yıllık hareketle ilgilidir."
+ },
+ {
+  "id": "sb058",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Dünya’nın ekseninin eğik olmasının sonuçlarından biridir?",
+  "options": [
+   "Gece ve gündüz sürelerinin yıl içinde değişmesi",
+   "Dünya’nın geoit şeklinde olması",
+   "Gece ile gündüzün oluşması",
+   "Rüzgârların sağa ya da sola sapması",
+   "Yerel saat farklarının oluşması"
+  ],
+  "answer": 0,
+  "explanation": "Eksen eğikliği ile yıllık hareket birleşince Güneş ışınlarının geliş açısı ve gün uzunluğu yıl boyunca değişir. Yerel saat farkı ve sapma günlük harekete bağlıdır."
+ },
+ {
+  "id": "sb059",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İki merkez arasındaki boylam farkı 15° ise yerel saat farkı kaç saattir?",
+  "options": [
+   "0",
+   "4",
+   "1",
+   "2",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Dünya 360° dönmesini 24 saatte tamamlar. 360 / 24 = 15 olduğundan her 15° boylam farkı 1 saatlik yerel saat farkı yapar."
+ },
+ {
+  "id": "sb060",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı paralel üzerinde bulunan ve boylamları farklı iki merkez için aşağıdakilerden hangisi kesinlikle doğrudur?",
+  "options": [
+   "Yerel saatleri farklıdır",
+   "Yıllık ortalama sıcaklıkları aynıdır",
+   "Yerel saatleri aynıdır",
+   "Güneş ışınlarının geliş açısı farklıdır",
+   "Gece süreleri farklıdır"
+  ],
+  "answer": 0,
+  "explanation": "Aynı paraleldeki yerlerin gün uzunluğu ve Güneş ışını açısı aynıdır. Boylamları farklı olduğu için yerel saatleri farklıdır."
+ },
+ {
+  "id": "sb061",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Harita ölçeği 1/500.000 olan bir haritada 4 cm olan uzaklık gerçekte kaç km’dir?",
+  "options": [
+   "2",
+   "40",
+   "200",
+   "20",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "4 x 500.000 = 2.000.000 cm. 100.000 cm = 1 km olduğundan 2.000.000 cm = 20 km eder."
+ },
+ {
+  "id": "sb062",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı bölgenin iki ayrı haritası çiziliyor. Birinin ölçeği 1/100.000, diğerinin 1/500.000’dir. Bu iki harita için hangisi doğrudur?",
+  "options": [
+   "1/100.000’lik harita daha ayrıntılı gösterir",
+   "İkisi de aynı ayrıntıdadır",
+   "1/500.000’lik harita daha ayrıntılı gösterir",
+   "1/500.000’lik harita daha büyük ölçeklidir",
+   "Ölçek ayrıntıyı etkilemez"
+  ],
+  "answer": 0,
+  "explanation": "Paydası küçük olan ölçek büyük ölçektir. Büyük ölçekli harita daha küçük alanı daha ayrıntılı gösterir."
+ },
+ {
+  "id": "sb063",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdaki kayaç türlerinden hangisi magmanın yer kabuğunun derinliklerinde soğuyup katılaşmasıyla oluşur?",
+  "options": [
+   "Granit",
+   "Kumtaşı",
+   "Mermer",
+   "Kireçtaşı",
+   "Bazalt"
+  ],
+  "answer": 0,
+  "explanation": "Granit, magma yer altında yavaş soğuduğu için iri kristalli, derinlik (püskürük olmayan) bir magmatik kayaçtır. Bazalt ise yüzeye çıkan lavlardan oluşur."
+ },
+ {
+  "id": "sb064",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kireçtaşının ısı ve basınç etkisiyle değişime uğrayarak oluşturduğu kayaç aşağıdakilerden hangisidir?",
+  "options": [
+   "Kumtaşı",
+   "Kil",
+   "Mermer",
+   "Granit",
+   "Bazalt"
+  ],
+  "answer": 2,
+  "explanation": "Başkalaşım (metamorfizma) geçiren kireçtaşı mermere dönüşür. Mermer başkalaşım kayacıdır."
+ },
+ {
+  "id": "sb065",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İç kuvvetlerle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Akarsular yer şekillerini aşındırarak şekillendirir",
+   "Orojenez dağ oluşumudur",
+   "Deprem fay hatları boyunca görülür",
+   "Epirojenez kıtaların yükselip alçalmasıdır",
+   "Volkanizma ile dağlar oluşabilir"
+  ],
+  "answer": 0,
+  "explanation": "Akarsuların aşındırması dış kuvvetlerdendir. Orojenez, epirojenez, volkanizma ve deprem iç kuvvet olaylarıdır."
+ },
+ {
+  "id": "sb066",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de depremlerin sık görülmesinin temel nedeni aşağıdakilerden hangisidir?",
+  "options": [
+   "Genç kıvrım dağları kuşağında ve aktif fay hatları üzerinde yer alması",
+   "Nüfusun fazla olması",
+   "Yağış miktarının fazla olması",
+   "Çok sayıda göl bulunması",
+   "Akarsu ağının yoğun olması"
+  ],
+  "answer": 0,
+  "explanation": "Türkiye Alp-Himalaya kuşağındadır ve Kuzey Anadolu, Doğu Anadolu, Batı Anadolu gibi aktif fay hatları vardır."
+ },
+ {
+  "id": "sb067",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en uzun akarsuyu aşağıdakilerden hangisidir?",
+  "options": [
+   "Yeşilırmak",
+   "Fırat",
+   "Gediz",
+   "Kızılırmak",
+   "Sakarya"
+  ],
+  "answer": 3,
+  "explanation": "Tamamı Türkiye sınırları içinde akan en uzun akarsu Kızılırmak’tır. Fırat daha uzundur ama yalnızca bir kısmı Türkiye’dedir."
+ },
+ {
+  "id": "sb068",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’de Akdeniz ikliminin görüldüğü kıyılar için doğrudur?",
+  "options": [
+   "Yazlar serin, kışlar çok soğuktur",
+   "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır",
+   "Her mevsim yağışlıdır",
+   "Kışlar kurak, yazlar yağışlıdır",
+   "Yıl boyunca kuraktır"
+  ],
+  "answer": 1,
+  "explanation": "Akdeniz ikliminde yazın alçalıcı hava hareketi (subtropikal yüksek basınç) kuraklık yapar, kışın cephe yağışları görülür."
+ },
+ {
+  "id": "sb069",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de her mevsimi yağışlı olan iklim tipi aşağıdakilerden hangisidir?",
+  "options": [
+   "Karasal iklim",
+   "Step iklimi",
+   "Akdeniz iklimi",
+   "Karadeniz iklimi",
+   "Muson iklimi"
+  ],
+  "answer": 3,
+  "explanation": "Karadeniz kıyılarında dağların kıyıya paralel uzanması nedeniyle nemli hava yükselir ve her mevsim yağış alır."
+ },
+ {
+  "id": "sb070",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’de bitki örtüsü dağılışını etkileyen en temel faktörlerden biridir?",
+  "options": [
+   "Sanayi tesisleri",
+   "Ulaşım ağı",
+   "Sınırların uzunluğu",
+   "İklim",
+   "Nüfus yoğunluğu"
+  ],
+  "answer": 3,
+  "explanation": "Bitki örtüsü sıcaklık ve yağışa bağlıdır. Bu yüzden iklim bitki örtüsünü belirleyen en temel unsurdur."
+ },
+ {
+  "id": "sb071",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Nüfus yoğunluğu (nüfus / yüzölçümü) için aşağıdaki verilerden hangisi doğru bir hesaptır? (Bir ilin nüfusu 600.000, yüzölçümü 3.000 km²)",
+  "options": [
+   "180 kişi/km²",
+   "200 kişi/km²",
+   "18 kişi/km²",
+   "2.000 kişi/km²",
+   "20 kişi/km²"
+  ],
+  "answer": 1,
+  "explanation": "Nüfus yoğunluğu = nüfus / yüzölçümü = 600.000 / 3.000 = 200 kişi/km² olur. Bu değer aritmetik yoğunluktur."
+ },
+ {
+  "id": "sb072",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi göçlerin sonuçlarından biri olarak gösterilemez?",
+  "options": [
+   "Kültürel etkileşim",
+   "Kentlerde nüfus artışı",
+   "Konut ve altyapı ihtiyacının artması",
+   "Kırsalda iş gücü azalması",
+   "Dünya’nın şeklinin değişmesi"
+  ],
+  "answer": 4,
+  "explanation": "Göçlerin sosyal, ekonomik ve kültürel etkileri olur. Dünya’nın şekliyle ilgisi yoktur."
+ },
+ {
+  "id": "sb073",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynaklarından biridir?",
+  "options": [
+   "Doğal gaz",
+   "Petrol",
+   "Rüzgâr",
+   "Kömür",
+   "Uranyum"
+  ],
+  "answer": 2,
+  "explanation": "Rüzgâr, güneş, jeotermal ve hidroelektrik yenilenebilir kaynaklardır. Kömür, petrol ve doğal gaz fosil yakıttır."
+ },
+ {
+  "id": "sb074",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefenin “bilgi” sorunuyla ilgilenen dalı aşağıdakilerden hangisidir?",
+  "options": [
+   "Ontoloji",
+   "Epistemoloji",
+   "Mantık",
+   "Estetik",
+   "Etik"
+  ],
+  "answer": 1,
+  "explanation": "Epistemoloji (bilgi felsefesi) bilginin kaynağı, sınırı ve doğruluğu üzerine düşünür."
+ },
+ {
+  "id": "sb075",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Var olan nedir?” sorusu felsefenin hangi dalının konusudur?",
+  "options": [
+   "Siyaset felsefesi",
+   "Estetik",
+   "Etik",
+   "Epistemoloji",
+   "Ontoloji"
+  ],
+  "answer": 4,
+  "explanation": "Ontoloji (varlık felsefesi) varlığın ne olduğunu ve nasıl var olduğunu inceler."
+ },
+ {
+  "id": "sb076",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“İyi ve kötü nedir, insan nasıl davranmalıdır?” sorusu hangi alanın konusudur?",
+  "options": [
+   "Epistemoloji",
+   "Estetik",
+   "Mantık",
+   "Etik (ahlak felsefesi)",
+   "Ontoloji"
+  ],
+  "answer": 3,
+  "explanation": "Etik, ahlaki değerleri ve davranışın doğru ya da yanlış oluşunu inceler."
+ },
+ {
+  "id": "sb077",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aşağıdakilerden hangisi felsefi düşüncenin özelliklerinden biri değildir?",
+  "options": [
+   "Tutarlı olması",
+   "Sorularına kesin ve değişmez cevaplar vermesi",
+   "Evrensel olmaya çalışması",
+   "Eleştirel olması",
+   "Sorgulayıcı olması"
+  ],
+  "answer": 1,
+  "explanation": "Felsefede sorgulama süregelir; cevaplar yeni sorulara yol açabilir. Bu yüzden felsefe tek ve değişmez cevaplarla sınırlı değildir."
+ },
+ {
+  "id": "sb078",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aşağıdakilerden hangisi bilimin felsefeden ayrılan özelliklerinden biridir?",
+  "options": [
+   "Evrene dair genel düşünmemesi",
+   "Varlık sorusunu merkeze alması",
+   "Sorgulamaması",
+   "Soru sormaması",
+   "Deney ve gözlemle sınanabilir sonuçlar üretmesi"
+  ],
+  "answer": 4,
+  "explanation": "Bilimde sonuçlar deney ve gözleme dayanır. Felsefe ise deneye dayanmak zorunda olmayan akıl yürütme ile ilerler."
+ },
+ {
+  "id": "sb079",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam dininin temel inanç esaslarına “iman esasları” denir. Aşağıdakilerden hangisi iman esaslarından biridir?",
+  "options": [
+   "Oruç tutmak",
+   "Namaz kılmak",
+   "Ahirete iman",
+   "Zekât vermek",
+   "Hacca gitmek"
+  ],
+  "answer": 2,
+  "explanation": "İman esasları: Allah’a, meleklere, kitaplara, peygamberlere, ahirete ve kadere imandır. Diğer seçenekler ibadettir."
+ },
+ {
+  "id": "sb080",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam’ın şartları arasında aşağıdakilerden hangisi yer almaz?",
+  "options": [
+   "Namaz",
+   "Hac",
+   "Kadere iman",
+   "Kelime-i şehadet",
+   "Oruç"
+  ],
+  "answer": 2,
+  "explanation": "İslam’ın beş şartı: kelime-i şehadet, namaz, zekât, oruç ve hacdır. Kadere iman, iman esaslarındandır."
+ },
+ {
+  "id": "sb081",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an-ı Kerim’in Hz. Muhammed’e indirilmeye başlandığı gece aşağıdakilerden hangisidir?",
+  "options": [
+   "Mevlid Kandili",
+   "Berat Kandili",
+   "Regaib Kandili",
+   "Kadir Gecesi",
+   "Miraç Kandili"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an’ın ilk ayetleri Ramazan ayında Kadir Gecesi’nde inmeye başlamıştır."
+ },
+ {
+  "id": "sb082",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Aşağıdakilerden hangisi Hz. Muhammed’in doğduğu şehirdir?",
+  "options": [
+   "Taif",
+   "Mekke",
+   "Şam",
+   "Medine",
+   "Kudüs"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Muhammed Mekke’de doğmuştur. Hicret ile Medine’ye gitmiştir."
+ },
+ {
+  "id": "sb083",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk Türk devletlerinde kağanın yetkilerini sınırlayan ve önemli kararların alındığı meclis aşağıdakilerden hangisidir?",
+  "options": [
+   "Senato",
+   "Kurultay",
+   "Divan",
+   "Loya Jirga",
+   "Ayan Meclisi"
+  ],
+  "answer": 1,
+  "explanation": "İlk Türk devletlerinde kağan, önemli kararları kurultayda (toy) alırdı. Bu da yönetimde danışma anlayışını gösterir."
+ },
+ {
+  "id": "sb084",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin İslamiyet’i devlet olarak kabul eden ilk devleti aşağıdakilerden hangisidir?",
+  "options": [
+   "Hunlar",
+   "Karahanlılar",
+   "Büyük Selçuklular",
+   "Gazneliler",
+   "Osmanlılar"
+  ],
+  "answer": 1,
+  "explanation": "Karahanlılar Satuk Buğra Han döneminde İslamiyet’i kabul eden ilk Türk devletidir (10. yüzyıl)."
+ },
+ {
+  "id": "sb085",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı (1071) hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Osmanlı ile Bizans",
+   "Büyük Selçuklu Devleti ile Bizans",
+   "Memlükler ile Osmanlı",
+   "Abbasiler ile Selçuklular",
+   "Gazneliler ile Karahanlılar"
+  ],
+  "answer": 1,
+  "explanation": "Alparslan komutasındaki Büyük Selçuklu ordusu Bizans İmparatoru Romen Diyojen’i yenmiş ve Anadolu’nun kapıları Türklere açılmıştır."
+ },
+ {
+  "id": "sb086",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul’un fethi hangi padişah döneminde gerçekleşmiştir?",
+  "options": [
+   "I. Bayezid",
+   "Yavuz Sultan Selim",
+   "I. Murat",
+   "II. Mehmet (Fatih)",
+   "Kanuni Sultan Süleyman"
+  ],
+  "answer": 3,
+  "explanation": "İstanbul 29 Mayıs 1453’te II. Mehmet tarafından fethedilmiştir. Bu olay genellikle Orta Çağ’ın sonu ve Yeni Çağ’ın başlangıcı sayılır."
+ },
+ {
+  "id": "sb087",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi Osmanlı’da Lale Devri’nde görülen gelişmelerden biridir?",
+  "options": [
+   "Kanun-i Esasi’nin ilanı",
+   "Tanzimat Fermanı’nın ilanı",
+   "Cumhuriyet’in ilanı",
+   "İlk matbaanın kurulması",
+   "Sened-i İttifak’ın imzalanması"
+  ],
+  "answer": 3,
+  "explanation": "Lale Devri’nde (1718 - 1730) İbrahim Müteferrika, Osmanlı’da Türkçe ilk matbaayı kurmuştur."
+ },
+ {
+  "id": "sb088",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birinci Dünya Savaşı sonunda Osmanlı Devleti’nin imzaladığı ateşkes antlaşması aşağıdakilerden hangisidir?",
+  "options": [
+   "Mondros Ateşkes Antlaşması",
+   "Sevr Antlaşması",
+   "Lozan Antlaşması",
+   "Ankara Antlaşması",
+   "Mudanya Ateşkesi"
+  ],
+  "answer": 0,
+  "explanation": "Osmanlı Devleti 30 Ekim 1918’de Mondros Ateşkes Antlaşması’nı imzaladı. Sevr 1920, Lozan 1923 tarihlidir."
+ },
+ {
+  "id": "sb089",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+  "options": [
+   "30 Ekim 1918",
+   "24 Temmuz 1923",
+   "29 Ekim 1923",
+   "11 Ekim 1922",
+   "10 Ağustos 1920"
+  ],
+  "answer": 1,
+  "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923’te imzalanmıştır. Türkiye’nin tam bağımsızlığı bu antlaşmayla uluslararası alanda kabul edilmiştir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -8383,6 +9238,471 @@
   ],
   "answer": 2,
   "explanation": "Helyum, neon, argon gibi gazlar soy gazlardır. Diğerleri ise iki atomlu moleküller oluşturur."
+ },
+ {
+  "id": "fn028",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede enerji üretiminin büyük bölümünün gerçekleştiği organel aşağıdakilerden hangisidir?",
+  "options": [
+   "Lizozom",
+   "Mitokondri",
+   "Golgi aygıtı",
+   "Koful",
+   "Ribozom"
+  ],
+  "answer": 1,
+  "explanation": "Hücresel solunumun büyük kısmı mitokondride gerçekleşir ve ATP üretilir. Bu yüzden mitokondriye hücrenin enerji santrali denir."
+ },
+ {
+  "id": "fn029",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Protein sentezinin yapıldığı hücre organeli aşağıdakilerden hangisidir?",
+  "options": [
+   "Sentrozom",
+   "Mitokondri",
+   "Lizozom",
+   "Ribozom",
+   "Koful"
+  ],
+  "answer": 3,
+  "explanation": "Ribozomlar, mRNA’daki bilgiye göre amino asitleri birleştirerek protein sentezler."
+ },
+ {
+  "id": "fn030",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi yalnızca bitki hücresinde bulunur?",
+  "options": [
+   "Çekirdek",
+   "Hücre zarı",
+   "Mitokondri",
+   "Kloroplast",
+   "Ribozom"
+  ],
+  "answer": 3,
+  "explanation": "Kloroplast fotosentez yapan plastittir ve hayvan hücresinde bulunmaz. Mitokondri, ribozom, zar ve çekirdek her ikisinde de bulunur."
+ },
+ {
+  "id": "fn031",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentezde ışık enerjisi kullanılarak hangi maddeler oluşturulur?",
+  "options": [
+   "Glikoz ve oksijen",
+   "Yalnızca ATP",
+   "Su ve karbondioksit",
+   "Karbondioksit ve azot",
+   "Protein ve yağ"
+  ],
+  "answer": 0,
+  "explanation": "Fotosentezde karbondioksit ve su kullanılır; ışık enerjisiyle glikoz ve oksijen oluşur."
+ },
+ {
+  "id": "fn032",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA’yı oluşturan yapı taşlarına ne ad verilir?",
+  "options": [
+   "Nükleotit",
+   "Yağ asidi",
+   "Amino asit",
+   "Gliserol",
+   "Monosakkarit"
+  ],
+  "answer": 0,
+  "explanation": "DNA nükleotitlerden oluşur. Her nükleotit bir fosfat, bir şeker (deoksiriboz) ve bir organik bazdan oluşur."
+ },
+ {
+  "id": "fn033",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi RNA’da bulunan bazlardan biridir ancak DNA’da bulunmaz?",
+  "options": [
+   "Sitozin",
+   "Urasil",
+   "Adenin",
+   "Timin",
+   "Guanin"
+  ],
+  "answer": 1,
+  "explanation": "DNA’da adenin, guanin, sitozin ve timin bulunur. RNA’da timin yerine urasil vardır."
+ },
+ {
+  "id": "fn034",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mayoz bölünmenin sonunda bir diploit hücreden kaç hücre oluşur?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "4",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Mayoz bölünmede bir ana hücre iki ardışık bölünme geçirerek kromozom sayısı yarıya inmiş 4 hücre verir."
+ },
+ {
+  "id": "fn035",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mitoz bölünme sonucunda oluşan hücreler için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Ana hücre ile aynı kromozom sayısına sahiptir",
+   "Kromozom sayısı yarıya iner",
+   "Genetik çeşitlilik artar",
+   "Her zaman tek hücre oluşur",
+   "Üreme hücreleri oluşur"
+  ],
+  "answer": 0,
+  "explanation": "Mitozda bir hücreden, ana hücreyle aynı kromozom sayısında 2 hücre oluşur. Büyüme ve onarımda görevlidir."
+ },
+ {
+  "id": "fn036",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir ekosistemde üretici canlılar aşağıdakilerden hangisi gibi davranır?",
+  "options": [
+   "Güneş enerjisini kimyasal enerjiye çevirir",
+   "Başka canlıları tüketir",
+   "Enerjiyi yoktan var eder",
+   "Yalnızca oksijen kullanır",
+   "Ölü canlıları ayrıştırır"
+  ],
+  "answer": 0,
+  "explanation": "Üreticiler (bitkiler, algler) fotosentezle ışık enerjisini organik maddelerin kimyasal enerjisine dönüştürür."
+ },
+ {
+  "id": "fn037",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir besin zincirinde “ayrıştırıcıların” görevi nedir?",
+  "options": [
+   "Etçilerin sayısını artırmak",
+   "Ölü organizmaları ayrıştırarak maddeleri doğaya geri kazandırmak",
+   "Işık enerjisini sabitlemek",
+   "Sadece oksijen üretmek",
+   "Otçulları yemek"
+  ],
+  "answer": 1,
+  "explanation": "Bakteri ve mantarlar gibi ayrıştırıcılar ölü canlıları çürüterek mineralleri toprağa ve doğaya geri verir."
+ },
+ {
+  "id": "fn038",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre zarından küçük moleküllerin yoğun ortamdan seyrek ortama enerji harcamadan geçişine ne denir?",
+  "options": [
+   "Fotosentez",
+   "Ekzositoz",
+   "Difüzyon",
+   "Endositoz",
+   "Aktif taşıma"
+  ],
+  "answer": 2,
+  "explanation": "Difüzyon, yoğunluk farkı yönünde ve ATP harcanmadan gerçekleşen pasif taşımadır."
+ },
+ {
+  "id": "fn039",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan grubu A olan bir kişinin alyuvarında hangi antijen bulunur?",
+  "options": [
+   "Hem A hem B antijeni",
+   "Hiç antijen",
+   "A antijeni",
+   "B antijeni",
+   "Yalnızca anti-B antikoru"
+  ],
+  "answer": 2,
+  "explanation": "ABO sisteminde A grubu kişinin alyuvarında A antijeni bulunur. Rh antijeni ayrıca değerlendirilir."
+ },
+ {
+  "id": "fn040",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda oksijenin kana geçtiği yapı aşağıdakilerden hangisidir?",
+  "options": [
+   "Karaciğer",
+   "Bağırsak",
+   "Mide",
+   "Böbrek",
+   "Akciğer alveolleri"
+  ],
+  "answer": 4,
+  "explanation": "Gaz alışverişi akciğerlerdeki alveollerde ince zar boyunca difüzyonla gerçekleşir."
+ },
+ {
+  "id": "fn041",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdaki organlardan hangisi sindirim sistemine ait değildir?",
+  "options": [
+   "İnce bağırsak",
+   "Böbrek",
+   "Mide",
+   "Karaciğer",
+   "Pankreas"
+  ],
+  "answer": 1,
+  "explanation": "Böbrek boşaltım sistemi organıdır. Mide, bağırsak, karaciğer ve pankreas sindirimde rol alır."
+ },
+ {
+  "id": "fn042",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir atomun çekirdeğindeki proton sayısına ne ad verilir?",
+  "options": [
+   "İzotop sayısı",
+   "Atom numarası",
+   "Nötron sayısı",
+   "Değerlik elektronu sayısı",
+   "Kütle numarası"
+  ],
+  "answer": 1,
+  "explanation": "Proton sayısı, elementin kimliğini belirleyen atom numarasıdır."
+ },
+ {
+  "id": "fn043",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütle numarası 23, atom numarası 11 olan atomun nötron sayısı kaçtır?",
+  "options": [
+   "11",
+   "23",
+   "10",
+   "12",
+   "34"
+  ],
+  "answer": 3,
+  "explanation": "Nötron sayısı = kütle numarası - atom numarası = 23 - 11 = 12."
+ },
+ {
+  "id": "fn044",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aynı elementin proton sayıları aynı, nötron sayıları farklı atomlarına ne denir?",
+  "options": [
+   "İzobar",
+   "İzoton",
+   "İzotop",
+   "Katyon",
+   "Allotrop"
+  ],
+  "answer": 2,
+  "explanation": "İzotoplar aynı elementin atomlarıdır; proton sayıları aynı, nötron sayıları farklıdır."
+ },
+ {
+  "id": "fn045",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir kimyasal değişimdir?",
+  "options": [
+   "Buzun erimesi",
+   "Suyun buharlaşması",
+   "Şekerin suda çözünmesi",
+   "Demirin paslanması",
+   "Kâğıdın yırtılması"
+  ],
+  "answer": 3,
+  "explanation": "Paslanmada demir, oksijen ve nemle tepkimeye girerek yeni bir madde (demir oksit) oluşturur. Diğerleri fiziksel değişimdir."
+ },
+ {
+  "id": "fn046",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Nötrdür",
+   "Tuz çözeltisidir",
+   "Bazdır",
+   "Asidiktir",
+   "Alkoldür"
+  ],
+  "answer": 3,
+  "explanation": "pH 7’den küçükse çözelti asidiktir. pH 7 nötr, 7’den büyük ise baziktir."
+ },
+ {
+  "id": "fn047",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi karışım değil, saf maddedir?",
+  "options": [
+   "Hava",
+   "Çorba",
+   "Çelik",
+   "Tuzlu su",
+   "Su"
+  ],
+  "answer": 4,
+  "explanation": "Su, H2O formülüyle tek tür molekülden oluşan saf bir bileşiktir. Diğerleri birden fazla maddenin karışımıdır."
+ },
+ {
+  "id": "fn048",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda aynı grupta (dikey sütunda) bulunan elementler için hangisi doğrudur?",
+  "options": [
+   "Kütle numaraları aynıdır",
+   "Hepsi gazdır",
+   "Değerlik elektron sayıları aynıdır",
+   "Periyot sayıları aynıdır",
+   "Atom numaraları aynıdır"
+  ],
+  "answer": 2,
+  "explanation": "Aynı gruptaki elementlerin son katmanındaki elektron sayısı aynıdır; bu nedenle kimyasal özellikleri benzerdir."
+ },
+ {
+  "id": "fn049",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asit ve bazın tepkimeye girerek tuz ve su oluşturmasına ne ad verilir?",
+  "options": [
+   "Bozunma",
+   "Erime",
+   "Nötrleşme",
+   "Çözünme",
+   "Yanma"
+  ],
+  "answer": 2,
+  "explanation": "Asit ile baz tepkimesinde tuz ve su oluşur; bu tepkimeye nötrleşme denir."
+ },
+ {
+  "id": "fn050",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdaki maddelerden hangisi iyonik bağlı bir bileşiktir?",
+  "options": [
+   "Metan (CH4)",
+   "Su (H2O)",
+   "Sofra tuzu (NaCl)",
+   "Karbondioksit (CO2)",
+   "Oksijen (O2)"
+  ],
+  "answer": 2,
+  "explanation": "NaCl, metal (Na) ile ametal (Cl) arasında elektron alışverişiyle oluşan iyonik bileşiktir. Diğerleri ametal-ametal kovalent bağlıdır."
+ },
+ {
+  "id": "fn051",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hız ile sürat arasındaki temel fark aşağıdakilerden hangisidir?",
+  "options": [
+   "İkisi de skalerdir",
+   "Birimleri farklıdır",
+   "Hız skaler, sürat vektöreldir",
+   "İkisi de vektöreldir",
+   "Hız vektörel, sürat skalerdir"
+  ],
+  "answer": 4,
+  "explanation": "Hız yön bilgisi de içerdiğinden vektörel büyüklüktür. Sürat yalnızca büyüklüktür, yani skalerdir."
+ },
+ {
+  "id": "fn052",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden bir cisim için net kuvvet kaç N’dur?",
+  "options": [
+   "Kütlesine eşit",
+   "Cismin ağırlığına eşit",
+   "0",
+   "Hızına eşit",
+   "Sürekli artar"
+  ],
+  "answer": 2,
+  "explanation": "Hız sabit olduğundan ivme sıfırdır. Newton’ın ikinci yasasına göre net kuvvet de sıfır olur."
+ },
+ {
+  "id": "fn053",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi iş birimidir?",
+  "options": [
+   "Watt",
+   "Joule",
+   "Pascal",
+   "Newton",
+   "Hertz"
+  ],
+  "answer": 1,
+  "explanation": "İş ve enerji birimi joule’dür. Newton kuvvet, watt güç, pascal basınç, hertz frekans birimidir."
+ },
+ {
+  "id": "fn054",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses dalgalarının hangi ortamda yayılamadığı söylenir?",
+  "options": [
+   "Havada",
+   "Çelikte",
+   "Boşlukta",
+   "Camda",
+   "Suda"
+  ],
+  "answer": 2,
+  "explanation": "Ses mekanik dalgadır ve yayılması için maddesel ortam gerekir. Boşlukta yayılamaz."
+ },
+ {
+  "id": "fn055",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesi olayına ne denir?",
+  "options": [
+   "Soğurulma",
+   "Kırınım",
+   "Saçılma",
+   "Kırılma",
+   "Yansıma"
+  ],
+  "answer": 3,
+  "explanation": "Işık farklı yoğunlukta ortama geçerken hız değiştirir ve yön değiştirir; bu olaya kırılma denir."
+ },
+ {
+  "id": "fn056",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düz aynadaki görüntü için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Sanaldır ve cisimle aynı büyüklüktedir",
+   "Gerçektir ve büyüktür",
+   "Sanaldır ve küçüktür",
+   "Gerçektir ve küçüktür",
+   "Ters ve gerçektir"
+  ],
+  "answer": 0,
+  "explanation": "Düz aynada oluşan görüntü sanal, düz ve cisimle aynı boyutta, aynaya göre simetriktir."
+ },
+ {
+  "id": "fn057",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Serbest bırakılan bir cisim havasız ortamda düşerken aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Hafif olan daha hızlı düşer",
+   "Kütlesi büyük olan daha hızlı düşer",
+   "İvmesi sıfırdır",
+   "Kütlesi ne olursa olsun aynı ivmeyle düşer",
+   "Hızı sabit kalır"
+  ],
+  "answer": 3,
+  "explanation": "Havasız ortamda yalnızca yerçekimi etkir ve ivme cismin kütlesinden bağımsızdır (yaklaşık 10 m/s²)."
+ },
+ {
+  "id": "fn058",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde ampermetrenin devreye nasıl bağlanması gerekir?",
+  "options": [
+   "Yalnızca üretece",
+   "Yalnızca dirençlere",
+   "Hem seri hem paralel",
+   "Seri",
+   "Paralel"
+  ],
+  "answer": 3,
+  "explanation": "Ampermetre akım şiddetini ölçer, bu nedenle ölçülecek koldan geçen akımı okumak için devreye seri bağlanır."
  },
  {
   "id": "fg001",
