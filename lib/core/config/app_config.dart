@@ -1,3 +1,6 @@
+import 'ad_config.dart';
+import 'iap_config.dart';
+
 /// Unified app configuration. App metadata and external links live here.
 class AppConfig {
   AppConfig._();
@@ -9,9 +12,12 @@ class AppConfig {
       packageName.replaceFirst('com.roidnet.', '');
 
   // Feature flags. Ads and purchases are configured by the owner later.
-  static const bool adsEnabled = false;
-  static const bool iapEnabled = false;
-  static const bool firebaseEnabled = false;
+  // Ads need real units (release) or test units (debug); purchases need
+  // RC keys; Firebase needs the owner's config files. All guarded at runtime.
+  static bool get adsEnabled => AdConfig.anyUnitConfigured;
+  static bool get iapEnabled => IAPConfig.isConfigured;
+  static const bool firebaseEnabled =
+      bool.fromEnvironment('FIREBASE_ENABLED', defaultValue: false);
 
   /// YKS 2027 first session (TYT), published by ÖSYM.
   /// https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak

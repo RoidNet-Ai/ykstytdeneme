@@ -27,7 +27,7 @@ class TopicList extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = AppScope.of(context);
     final bank = AppScope.bankOf(context);
-    final color = AppColors.subject(context, subject == Subject.turkce);
+    final color = AppColors.subjectColor(context, subject);
     final all = bank.ofSubject(subject);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),

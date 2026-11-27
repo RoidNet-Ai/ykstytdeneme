@@ -1,11 +1,14 @@
 YKS TYT'ye hazırlanıyorsan soru çözmek, yanlışlarını görmek ve netlerini takip etmek için tek uygulama: YKS TYT Deneme ve Soru Bankası.
 
-TYT Türkçe ve TYT Matematik sorularını konu konu çöz. Her sorunun açıklamalı çözümü var. Yanlış yaptığında nedenini hemen oku, aynı hatayı sınavda tekrarlama.
+TYT Türkçe, TYT Matematik, TYT Sosyal Bilimler ve TYT Fen Bilimleri sorularını konu konu çöz. Her sorunun açıklamalı çözümü var. Yanlış yaptığında nedenini hemen oku, aynı hatayı sınavda tekrarlama.
 
 NELER VAR?
 • TYT Türkçe soru bankası: sözcükte anlam, cümlede anlam, paragraf, ses bilgisi, yazım kuralları, noktalama, sözcük türleri, cümle bilgisi, anlatım bozukluğu
 • TYT Matematik soru bankası: temel kavramlar, sayı basamakları, EBOB-EKOK, üslü ve köklü sayılar, mutlak değer, oran-orantı, yüzde, problemler, kümeler, permütasyon, olasılık, fonksiyonlar, geometri ve daha fazlası
-• Mini deneme: 10 Türkçe ve 10 Matematik sorusu, 25 dakika süre, sınav bitince net hesabı
+• TYT Sosyal Bilimler soru bankası: tarih, coğrafya, felsefe, din kültürü
+• TYT Fen Bilimleri soru bankası: fizik, kimya, biyoloji
+• Mini deneme: 10 Türkçe, 5 Sosyal, 10 Matematik, 5 Fen sorusu, 35 dakika süre, sınav bitince net hesabı
+• En zayıf konunu otomatik bul ve ona çalış
 • Net hesabı: 4 yanlış 1 doğruyu götürür kuralına göre
 • Yanlışlarım: yanlış yaptığın soruları tekrar çöz, doğru çözünce listeden çıksın
 • İstatistik: günlük çözüm sayın, doğru oranın ve konu konu ilerlemen
@@ -14,7 +17,7 @@ NELER VAR?
 • İnternet gerekmez, verilerin yalnızca cihazında kalır
 
 NASIL ÇALIŞIR?
-1. Türkçe veya Matematik dersini seç.
+1. Dersini seç: Türkçe, Sosyal, Matematik veya Fen.
 2. Bir konu seç ve soruları çöz. Cevabını işaretleyince doğru cevap ve açıklama açılır.
 3. Mini deneme çözerek süreye karşı kendini dene.
 4. Yanlışlarım bölümünden eksik konularını kapat.
@@ -25,4 +28,6 @@ TYT'ye hazırlanan lise son sınıf öğrencileri, mezunlar, YKS'ye yeniden gire
 İÇERİK HAKKINDA
 Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. ÖSYM veya MEB sorusu değildir. Sınav yapısı ve tarihler ÖSYM duyurularına dayanır. Uygulama ÖSYM ile bağlantılı değildir. Güncel bilgi için osym.gov.tr adresine bak.
 
-İlk sürümde 36 Türkçe ve 44 Matematik sorusu var. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
+İlk sürümde 559 soru var (61 Türkçe, 26 Sosyal, 329 Matematik, 143 Fen); yeni sorular güncellemelerle eklenecek.
+
+PRO (isteğe bağlı): Sınırsız deneme ve reklamsız çalışma. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Google Play hesabından tahsil edilir ve abonelik Play Store ayarlarından iptal edilebilir. Reklamları kaldırma tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.

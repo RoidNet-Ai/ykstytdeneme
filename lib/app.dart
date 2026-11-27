@@ -5,6 +5,7 @@ import 'core/config/app_config.dart';
 import 'core/models/question.dart';
 import 'core/store/progress_store.dart';
 import 'core/theme/app_theme.dart';
+import 'core/widgets/banner_ad_widget.dart';
 import 'features/deneme/deneme_page.dart';
 import 'features/home/home_page.dart';
 import 'features/settings/settings_page.dart';
@@ -85,7 +86,10 @@ class _AppShellState extends State<AppShell> {
           ));
       },
       child: Scaffold(
-        body: IndexedStack(index: _tab, children: pages),
+        body: Column(children: [
+          Expanded(child: IndexedStack(index: _tab, children: pages)),
+          const BannerAdWidget(),
+        ]),
         bottomNavigationBar: NavigationBar(
           selectedIndex: _tab,
           onDestinationSelected: _goTo,

@@ -540,6 +540,381 @@
   "explanation": "“Çarpmak” sert ve ani bir hareketi anlatır; “yavaşça” ile birlikte kullanılamaz."
  },
  {
+  "id": "tr037",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “de” bağlacı yanlış yazılmıştır?",
+  "options": [
+   "Sen de bizimle gel.",
+   "Kitap da defter de masadaydı.",
+   "O da bu işi biliyor.",
+   "Sende bu kitabı okumalısın, dedi.",
+   "Ben de seninle geleceğim."
+  ],
+  "answer": 3,
+  "explanation": "“Sen de bu kitabı okumalısın” anlamındaki cümlede “de” bağlaçtır ve ayrı yazılmalıdır. Diğer seçenekler doğrudur."
+ },
+ {
+  "id": "tr038",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdakilerden hangisi doğru yazılmıştır?",
+  "options": [
+   "yanlış",
+   "yalnış",
+   "yanlıs",
+   "yanlyş",
+   "yanlişş"
+  ],
+  "answer": 0,
+  "explanation": "Sözcük “yanlış” biçiminde yazılır; sonda ş, ortada ı ünlüsü bulunur. Diğer seçenekler yazım yanlışıdır."
+ },
+ {
+  "id": "tr039",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki sözcüklerin hangisi doğru yazılmıştır?",
+  "options": [
+   "herkes",
+   "herkez",
+   "her-kes",
+   "herkeş",
+   "herkes’"
+  ],
+  "answer": 0,
+  "explanation": "“Herkes” sözcüğü sonda s ile yazılır; z ya da ş ile yazılması yanlıştır. Diğer seçenekler yazım yanlışıdır."
+ },
+ {
+  "id": "tr040",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde büyük harf yanlış kullanılmıştır?",
+  "options": [
+   "Türkiye Büyük Millet Meclisi 1920’de açıldı.",
+   "Bahar yağmurları bahçeyi canlandırdı.",
+   "Sabah Ankara’dan ayrıldık.",
+   "Kızılırmak, Türkiye’nin en uzun akarsuyudur.",
+   "Bu yıl Ekim ayında Ankara’ya gideceğiz."
+  ],
+  "answer": 4,
+  "explanation": "Ay adları özel ad olmadıkça küçük harfle yazılır: “ekim ayında”. Verilen cümlede “Ekim” yanlış büyük yazılmıştır."
+ },
+ {
+  "id": "tr041",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinde sıralı cümleleri ayırmak için noktalı virgül kullanılmıştır?",
+  "options": [
+   "Hava kararmıştı; yağmur hâlâ yağıyordu.",
+   "Dedi ki: “Gelmeyeceğim.”",
+   "Neden geç kaldın?",
+   "Ali, Veli ve Ayşe geldi.",
+   "Aman, ne güzel bir manzara!"
+  ],
+  "answer": 0,
+  "explanation": "Noktalı virgül, birbirine yakın anlamlı sıralı cümleleri ayırır. Diğer seçeneklerde iki nokta, virgül, soru işareti ve ünlem işareti kullanılmıştır."
+ },
+ {
+  "id": "tr042",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti konmaz?",
+  "options": [
+   "Ne zaman geleceğini bilmiyorum",
+   "Sen de gelecek misin",
+   "Beni duydun mu",
+   "Saat kaç oldu",
+   "Bu yolu kim yaptı"
+  ],
+  "answer": 0,
+  "explanation": "“Ne zaman geleceğini bilmiyorum” bir bilgi bildiren cümledir; soru sözcüğü içerse de soru anlamı taşımaz. Diğerleri gerçek sorudur."
+ },
+ {
+  "id": "tr043",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinde iki nokta yerinde kullanılmıştır?",
+  "options": [
+   "Yarın: gideceğiz.",
+   "Çok: güzeldi.",
+   "Kitabı: okudum.",
+   "Ali: geldi.",
+   "Alışverişten şunları aldım: ekmek, süt, peynir."
+  ],
+  "answer": 4,
+  "explanation": "İki nokta, açıklama yapılacak ya da örnek sıralanacak yerde kullanılır. “Şunları aldım:” ifadesinden sonra liste gelmiştir."
+ },
+ {
+  "id": "tr044",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Yavaş yavaş yürüdü.” cümlesinde “yavaş yavaş” sözcüğünün türü aşağıdakilerden hangisidir?",
+  "options": [
+   "Zarf",
+   "Sıfat",
+   "İsim",
+   "Zamir",
+   "Edat"
+  ],
+  "answer": 0,
+  "explanation": "“Yavaş yavaş”, yürümenin nasıl olduğunu bildirir; fiili niteleyen sözcük zarftır."
+ },
+ {
+  "id": "tr045",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Güzel bir kitap aldım.” cümlesinde “güzel” sözcüğünün türü nedir?",
+  "options": [
+   "Zarf",
+   "Fiil",
+   "Bağlaç",
+   "Sıfat",
+   "Zamir"
+  ],
+  "answer": 3,
+  "explanation": "“Güzel”, “kitap” ismini niteler; bu yüzden sıfattır."
+ },
+ {
+  "id": "tr046",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "Aşağıdaki cümlelerin hangisinde zamir kullanılmıştır?",
+  "options": [
+   "Ve gitti.",
+   "Yeşil ağaç büyüdü.",
+   "Bu kitabı kim aldı?",
+   "Mavi kalemi aldım.",
+   "Hızlıca koştu."
+  ],
+  "answer": 2,
+  "explanation": "“Kim” soru zamiridir; isimlerin yerini tutar. Diğer seçenekler sıfat, zarf, bağlaç ve sıfattır."
+ },
+ {
+  "id": "tr047",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Çocuklar bahçede oynadı.” cümlesinde yüklem hangisidir?",
+  "options": [
+   "oynadı",
+   "bahçede",
+   "Çocuklar",
+   "Çocuklar bahçede",
+   "bahçede oynadı"
+  ],
+  "answer": 0,
+  "explanation": "Yüklem, cümlede işi ya da oluşu bildiren öğedir: “oynadı”."
+ },
+ {
+  "id": "tr048",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Ali dün akşam kitabı okudu.” cümlesinde özne hangisidir?",
+  "options": [
+   "Ali",
+   "kitabı",
+   "kitabı okudu",
+   "okudu",
+   "dün akşam"
+  ],
+  "answer": 0,
+  "explanation": "Yüklemi “kim okudu?” diye sorarsak yanıt “Ali”dir; özne Ali’dir."
+ },
+ {
+  "id": "tr049",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Annem bana güzel bir hediye aldı.” cümlesinde dolaylı tümleç hangisidir?",
+  "options": [
+   "aldı",
+   "güzel",
+   "Annem",
+   "güzel bir hediye",
+   "bana"
+  ],
+  "answer": 4,
+  "explanation": "“Kime?” sorusunun yanıtı olan “bana” yönelme hâli ekiyle (dolaylı tümleç) kullanılmıştır."
+ },
+ {
+  "id": "tr050",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisi birleşik cümledir?",
+  "options": [
+   "Annem yemek yapıyor.",
+   "Bugün hava çok güzel.",
+   "Kitabı masaya bıraktım.",
+   "Çocuklar bahçede oynuyor.",
+   "Yağmur yağınca eve girdik."
+  ],
+  "answer": 4,
+  "explanation": "Birden fazla yargı içeren cümle birleşik cümledir. “Yağmur yağınca” ve “eve girdik” iki ayrı yargıdır."
+ },
+ {
+  "id": "tr051",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Bu soruyu çözmek için kafa yormak gerekiyor.” cümlesindeki “kafa yormak” deyiminin anlamı nedir?",
+  "options": [
+   "Uyumak",
+   "Yorulup dinlenmek",
+   "Unutmak",
+   "Başını ağrıtmak",
+   "Çok düşünmek"
+  ],
+  "answer": 4,
+  "explanation": "“Kafa yormak”, bir konuyu çözmek için uzun uzun düşünmek demektir."
+ },
+ {
+  "id": "tr052",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki sözcük çiftlerinden hangisi zıt anlamlıdır?",
+  "options": [
+   "Hızlı - çabuk",
+   "Güzel - hoş",
+   "Yol - cadde",
+   "Uzak - yakın",
+   "Büyük - iri"
+  ],
+  "answer": 3,
+  "explanation": "Uzak ve yakın birbirinin karşıtıdır. Diğer çiftler eş ya da yakın anlamlıdır."
+ },
+ {
+  "id": "tr053",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Gözü doymak” deyimi aşağıdakilerden hangisini anlatır?",
+  "options": [
+   "Çok yemek yemek",
+   "Ağlamak",
+   "Açgözlü olmamak, elindekiyle yetinmek",
+   "İyi görmek",
+   "Uykusuz kalmak"
+  ],
+  "answer": 2,
+  "explanation": "“Gözü doymak”, elindekiyle yetinmek, isteklerinin sınırında kalmak anlamındadır."
+ },
+ {
+  "id": "tr054",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+  "options": [
+   "Hava hem soğuk hem rüzgârlıydı.",
+   "Ali de Veli de geldi.",
+   "Sabah erken kalktı ve yürüyüşe çıktı.",
+   "Kitap ya da dergi alacaktı.",
+   "Yağmur yağdığı için maç ertelendi."
+  ],
+  "answer": 4,
+  "explanation": "“Yağmur yağdığı için” ifadesi, maçın ertelenmesinin nedenini bildirir."
+ },
+ {
+  "id": "tr055",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Ders çalışsaydım sınavı geçerdim.” cümlesi aşağıdakilerden hangisini anlatır?",
+  "options": [
+   "Bir emri",
+   "Bir istek",
+   "Bir karşılaştırmayı",
+   "Gerçekleşmeyen bir koşulu",
+   "Kesin bir yargıyı"
+  ],
+  "answer": 3,
+  "explanation": "“-saydım / -erdim” kalıbı, gerçekleşmemiş bir koşulun sonucunu anlatır."
+ },
+ {
+  "id": "tr056",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Okumak, insanın kendi hayatının yanında başka hayatları da yaşamasıdır.” cümlesi aşağıdakilerden hangisini vurgular?",
+  "options": [
+   "Okumanın zaman kaybı olduğunu",
+   "Kitapların pahalı olduğunu",
+   "Herkesin kitap okuması gerektiğini",
+   "Okumanın sadece çocuklara göre olduğunu",
+   "Okumanın kişiye farklı yaşamlar tanıttığını"
+  ],
+  "answer": 4,
+  "explanation": "Cümle, okuyan kişinin okurken başka kişilerin hayatlarını da tanıdığını söyler; asıl vurgu budur."
+ },
+ {
+  "id": "tr057",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir paragrafın ana düşüncesi için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Paragrafta geçen örneklerdir.",
+   "Paragrafın ilk cümlesidir.",
+   "Yazarın okuyucuya vermek istediği temel mesajdır.",
+   "Paragrafın konusudur.",
+   "Paragraftaki en uzun cümledir."
+  ],
+  "answer": 2,
+  "explanation": "Ana düşünce, yazarın paragrafla anlatmak istediği temel yargıdır; konu ise paragrafta üzerinde durulan şeydir."
+ },
+ {
+  "id": "tr058",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerin hangisinde ünlü düşmesi vardır?",
+  "options": [
+   "yol → yolum",
+   "omuz → omzum",
+   "çocuk → çocuğu",
+   "ağaç → ağacı",
+   "kitap → kitabım"
+  ],
+  "answer": 1,
+  "explanation": "“Omuz” sözcüğü ek alınca “omzum” olur; ikinci hecedeki ünlü düşmüştür."
+ },
+ {
+  "id": "tr059",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
+  "options": [
+   "göz → gözü",
+   "el → eli",
+   "kitap → kitabı",
+   "kol → kolu",
+   "ev → evi"
+  ],
+  "answer": 2,
+  "explanation": "“Kitap” sözcüğü ünlüyle başlayan ek alınca “kitabı” olur; sondaki p, b’ye dönüşür."
+ },
+ {
+  "id": "tr060",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+  "options": [
+   "Dün akşam sinemaya gidip film izledik ve eve döndüm.",
+   "Ali, ders çalışıp sınava hazırlandı.",
+   "Dün akşam sinemaya gidip film izledik.",
+   "Annem de ben de sinemaya gittik.",
+   "Sabah erken kalkıp işe gitti."
+  ],
+  "answer": 0,
+  "explanation": "Fiillerin öznesi birbirine uymuyor: “izledik” (biz) ile “döndüm” (ben). Bu bir özne-yüklem uyumsuzluğudur."
+ },
+ {
+  "id": "tr061",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanılmıştır?",
+  "options": [
+   "Yarın erkenden çıkalım.",
+   "Çok güzel bir gündü.",
+   "Geleceğe yönelik ileriye bakmalıyız.",
+   "Geleceğe bakmalıyız.",
+   "Herkes burada."
+  ],
+  "answer": 2,
+  "explanation": "“Geleceğe yönelik” ve “ileriye” aynı anlamı iki kez verir; bu gereksiz sözcük kullanımıdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -1198,5 +1573,6815 @@
   ],
   "answer": 2,
   "explanation": "Karenin köşegeni a√2’dir. a√2 = 6√2 ⇒ a = 6 cm. Alan 36 cm²."
+ },
+ {
+  "id": "mt045",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 36 yaşındadır. Kaç yıl sonra babasının yaşı Ali’nin yaşının 2 katı olur?",
+  "options": [
+   "20",
+   "24",
+   "16",
+   "28",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "x yıl sonra 36 + x = 2(8 + x) olur. 36 + x = 16 + 2x ⇒ x = 36 − 16 = 20."
+ },
+ {
+  "id": "mt046",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Anne ile kızının yaşları toplamı 56’dır. Yaşları oranı 5/3 olduğuna göre, annenin yaşı kaçtır?",
+  "options": [
+   "21",
+   "40",
+   "32",
+   "30",
+   "35"
+  ],
+  "answer": 4,
+  "explanation": "Yaşlar 5k ve 3k alınır. 8k = 56 ⇒ k = 7. Annenin yaşı 5 · 7 = 35."
+ },
+ {
+  "id": "mt047",
+  "subject": "matematik",
+  "topic": "Sayı Problemleri",
+  "q": "Ardışık üç tam sayının toplamı 45 olduğuna göre, bu sayıların en büyüğü kaçtır?",
+  "options": [
+   "18",
+   "15",
+   "17",
+   "16",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Ortadaki sayı 45 / 3 = 15’dir. En büyük sayı 15 + 1 = 16."
+ },
+ {
+  "id": "mt048",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "Bir aritmetik dizinin ilk terimi 5, ortak farkı 3’tür. Bu dizinin 12. terimi kaçtır?",
+  "options": [
+   "40",
+   "36",
+   "38",
+   "39",
+   "41"
+  ],
+  "answer": 2,
+  "explanation": "n. terim a₁ + (n − 1)d’dir. 5 + 11 · 3 = 38."
+ },
+ {
+  "id": "mt049",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1, 4, 9, 16, … biçiminde devam eden dizinin 11. terimi kaçtır?",
+  "options": [
+   "100",
+   "111",
+   "110",
+   "132",
+   "121"
+  ],
+  "answer": 4,
+  "explanation": "Dizinin n. terimi n²’dir. 11² = 121."
+ },
+ {
+  "id": "mt050",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "400 TL’lik bir ürüne önce %25, sonra yeni fiyata %20 indirim uygulanıyor. Son fiyat kaç TL’dir?",
+  "options": [
+   "220",
+   "240",
+   "280",
+   "300",
+   "250"
+  ],
+  "answer": 1,
+  "explanation": "400 · 0,75 = 300 TL, ardından 300 · 0,80 = 240 TL olur. İki indirim toplanmaz, birbirinin üzerine uygulanır."
+ },
+ {
+  "id": "mt051",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir sınıftaki 40 öğrencinin %35’i gözlüklüdür. Gözlüksüz öğrenci sayısı kaçtır?",
+  "options": [
+   "26",
+   "24",
+   "28",
+   "25",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "Gözlüklü öğrenci 40 · 35 / 100 = 14’tür. Gözlüksüz 40 − 14 = 26."
+ },
+ {
+  "id": "mt052",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir malın maliyeti 250 TL’dir. Maliyet üzerinden %40 kârla satılırsa satış fiyatı kaç TL olur?",
+  "options": [
+   "350",
+   "290",
+   "300",
+   "360",
+   "325"
+  ],
+  "answer": 0,
+  "explanation": "Kâr 250 · 40 / 100 = 100 TL’dir. Satış fiyatı 250 + 100 = 350 TL."
+ },
+ {
+  "id": "mt053",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Sabit 72 km/sa hızla giden bir araç 2,5 saatte kaç km yol alır?",
+  "options": [
+   "180",
+   "160",
+   "190",
+   "175",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · zaman = 72 · 2,5 = 180 km."
+ },
+ {
+  "id": "mt054",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarındaki uzaklık 360 km olan iki şehirden aynı anda birbirine doğru 50 km/sa ve 70 km/sa hızla iki araç hareket ediyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "3",
+   "6",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Yaklaşma hızı 50 + 70 = 120 km/sa’tir. Süre 360 / 120 = 3 saattir."
+ },
+ {
+  "id": "mt055",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi Ahmet tek başına 12 günde, Burak tek başına 6 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "4",
+   "3",
+   "8",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Bir günde yapılan iş 1/12 + 1/6 = 3/12 = 1/4’tür. İş 4 günde biter."
+ },
+ {
+  "id": "mt056",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir havuzu A musluğu 10 saatte doldurur, B musluğu 15 saatte doldurur. İki musluk birlikte açılırsa havuz kaç saatte dolar?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "12",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "Bir saatte dolan kısım 1/10 + 1/15 = 5/30 = 1/6’dır. Havuz 6 saatte dolar."
+ },
+ {
+  "id": "mt057",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Dört sayının aritmetik ortalaması 15’tir. Bunlara beşinci bir sayı eklenince ortalama 16 oluyor. Eklenen sayı kaçtır?",
+  "options": [
+   "16",
+   "19",
+   "21",
+   "20",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "Dört sayının toplamı 60, beş sayının toplamı 80’dir. Eklenen sayı 80 − 60 = 20."
+ },
+ {
+  "id": "mt058",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Bir sınavda 5 öğrencinin notları 60, 70, 80, 90 ve 100’dür. Bu notların aritmetik ortalaması kaçtır?",
+  "options": [
+   "75",
+   "80",
+   "70",
+   "78",
+   "82"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 400’dür. 400 / 5 = 80."
+ },
+ {
+  "id": "mt059",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "5 kişilik bir grupta başkan ve başkan yardımcısı kaç farklı biçimde seçilebilir?",
+  "options": [
+   "30",
+   "20",
+   "15",
+   "25",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Sıra önemlidir: P(5, 2) = 5 · 4 = 20."
+ },
+ {
+  "id": "mt060",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "8 kişilik bir gruptan 3 kişilik bir ekip kaç farklı biçimde seçilebilir?",
+  "options": [
+   "56",
+   "336",
+   "112",
+   "24",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "Sıra önemsizdir: C(8, 3) = 8 · 7 · 6 / (3 · 2 · 1) = 56."
+ },
+ {
+  "id": "mt061",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "KALEM sözcüğündeki harflerin tamamı kullanılarak anlamlı ya da anlamsız kaç farklı sözcük yazılabilir?",
+  "options": [
+   "100",
+   "24",
+   "120",
+   "240",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "5 farklı harf 5! = 120 farklı biçimde sıralanır."
+ },
+ {
+  "id": "mt062",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Hilesiz bir zar atıldığında üst yüze gelen sayının asal olma olasılığı kaçtır?",
+  "options": [
+   "5/6",
+   "1/2",
+   "2/3",
+   "1/6",
+   "1/3"
+  ],
+  "answer": 1,
+  "explanation": "Asal sayılar 2, 3 ve 5’tir. Olasılık 3/6 = 1/2."
+ },
+ {
+  "id": "mt063",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "İçinde 3 kırmızı ve 5 mavi bilye bulunan torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "3/5",
+   "1/3",
+   "3/8",
+   "1/8",
+   "5/8"
+  ],
+  "answer": 2,
+  "explanation": "Kırmızı bilye sayısı 3, toplam bilye sayısı 8’dir. Olasılık 3/8."
+ },
+ {
+  "id": "mt064",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Hilesiz iki madeni para birlikte atılıyor. İkisinin de yazı gelme olasılığı kaçtır?",
+  "options": [
+   "1/8",
+   "3/4",
+   "1/2",
+   "1/4",
+   "1/3"
+  ],
+  "answer": 3,
+  "explanation": "Her paranın yazı gelme olasılığı 1/2’dir. 1/2 · 1/2 = 1/4."
+ },
+ {
+  "id": "mt065",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x − 5 = x + 9 denkleminin çözümü kaçtır?",
+  "options": [
+   "7",
+   "2",
+   "8",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "3x − x = 9 + 5 ⇒ 2x = 14 ⇒ x = 7."
+ },
+ {
+  "id": "mt066",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 7x + 12 = 0 denkleminin kökleri toplamı kaçtır?",
+  "options": [
+   "12",
+   "7",
+   "-7",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Kökler toplamı −b/a = 7’dir (kökler 3 ve 4)."
+ },
+ {
+  "id": "mt067",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 9 = 0 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+  "options": [
+   "{−9, 9}",
+   "{−3, 3}",
+   "{3}",
+   "{0, 3}",
+   "{−3, 0}"
+  ],
+  "answer": 1,
+  "explanation": "x² = 9 olduğundan x = 3 ya da x = −3’tür."
+ },
+ {
+  "id": "mt068",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 2x + 3 olduğuna göre f(f(1)) kaçtır?",
+  "options": [
+   "5",
+   "10",
+   "13",
+   "8",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "f(1) = 5’tir. f(5) = 2 · 5 + 3 = 13."
+ },
+ {
+  "id": "mt069",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = x² − 4x olduğuna göre f(3) kaçtır?",
+  "options": [
+   "-3",
+   "5",
+   "0",
+   "3",
+   "-1"
+  ],
+  "answer": 0,
+  "explanation": "x yerine 3 yazılır: f(3) = 3² − 4 · 3 = 9 − 12 = −3."
+ },
+ {
+  "id": "mt070",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3² · 3³ işleminin sonucu kaçtır?",
+  "options": [
+   "162",
+   "125",
+   "81",
+   "216",
+   "243"
+  ],
+  "answer": 4,
+  "explanation": "Tabanlar eşit olduğundan üsler toplanır: 3⁵ = 243."
+ },
+ {
+  "id": "mt071",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "(2³)² işleminin sonucu kaçtır?",
+  "options": [
+   "64",
+   "32",
+   "16",
+   "12",
+   "128"
+  ],
+  "answer": 0,
+  "explanation": "Üssün üssünde üsler çarpılır: 2⁶ = 64."
+ },
+ {
+  "id": "mt072",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√50 + √8 işleminin sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "√58",
+   "7√2",
+   "8√2",
+   "5√2",
+   "6√2"
+  ],
+  "answer": 1,
+  "explanation": "√50 = 5√2 ve √8 = 2√2 olduğundan toplam 7√2’dir."
+ },
+ {
+  "id": "mt073",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "Bir otobüs 12 dakikada, diğeri 18 dakikada bir duraktan hareket ediyor. İkisi saat 09.00’da birlikte hareket ettiyse, tekrar birlikte hareket edecekleri saat kaçtır?",
+  "options": [
+   "09.06",
+   "09.30",
+   "09.24",
+   "09.42",
+   "09.36"
+  ],
+  "answer": 4,
+  "explanation": "EKOK(12, 18) = 36 dakikadır. Saat 09.00 + 36 dakika = 09.36."
+ },
+ {
+  "id": "mt074",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "Bir sayının 7 ile bölümünden bölüm 9, kalan 4’tür. Bu sayı kaçtır?",
+  "options": [
+   "67",
+   "63",
+   "64",
+   "66",
+   "68"
+  ],
+  "answer": 0,
+  "explanation": "Bölünen = bölen · bölüm + kalan = 7 · 9 + 4 = 67."
+ },
+ {
+  "id": "mt075",
+  "subject": "matematik",
+  "topic": "Birler Basamağı",
+  "q": "7²⁰²⁷ sayısının birler basamağı kaçtır?",
+  "options": [
+   "1",
+   "5",
+   "9",
+   "3",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "7’nin kuvvetlerinin birler basamağı 7, 9, 3, 1 diye 4’lü döngü yapar. 2027’yi 4’e bölünce kalan 3’tür; üçüncü değer 3’tür."
+ },
+ {
+  "id": "mt076",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 12, s(B) = 9 ve s(A ∩ B) = 4 olduğuna göre s(A ∪ B) kaçtır?",
+  "options": [
+   "21",
+   "17",
+   "16",
+   "13",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "s(A ∪ B) = 12 + 9 − 4 = 17."
+ },
+ {
+  "id": "mt077",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "5 elemanlı bir kümenin kaç tane alt kümesi vardır?",
+  "options": [
+   "31",
+   "25",
+   "10",
+   "16",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "n elemanlı kümenin 2ⁿ alt kümesi vardır: 2⁵ = 32."
+ },
+ {
+  "id": "mt078",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenar uzunlukları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "Pisagor: 6² + 8² = 100 olduğundan hipotenüs 10 cm’dir."
+ },
+ {
+  "id": "mt079",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 5 cm olan çemberin çevresi kaç cm’dir? (π = 3 alınız.)",
+  "options": [
+   "25",
+   "15",
+   "45",
+   "30",
+   "75"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2πr = 2 · 3 · 5 = 30 cm."
+ },
+ {
+  "id": "mt080",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir ikizkenar üçgenin tepe açısı 40° ise taban açılarından biri kaç derecedir?",
+  "options": [
+   "40",
+   "80",
+   "70",
+   "50",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "İç açılar toplamı 180°’dir. Taban açıları (180 − 40) / 2 = 70° olur."
+ },
+ {
+  "id": "mt081",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir dikdörtgenin çevresi 28 cm, uzun kenarı 9 cm’dir. Alanı kaç cm²’dir?",
+  "options": [
+   "45",
+   "40",
+   "36",
+   "54",
+   "50"
+  ],
+  "answer": 0,
+  "explanation": "Yarım çevre 14 olduğundan kısa kenar 14 − 9 = 5 cm’dir. Alan 9 · 5 = 45 cm²."
+ },
+ {
+  "id": "mt082",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 10 cm ve bu tabana ait yüksekliği 6 cm olan üçgenin alanı kaç cm²’dir?",
+  "options": [
+   "24",
+   "16",
+   "30",
+   "48",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban · yükseklik / 2 = 10 · 6 / 2 = 30 cm²."
+ },
+ {
+  "id": "mt083",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/4 + 5/6 işleminin sonucu kaçtır?",
+  "options": [
+   "19/12",
+   "3/2",
+   "4/3",
+   "7/5",
+   "4/5"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar 12’de eşitlenir: 9/12 + 10/12 = 19/12."
+ },
+ {
+  "id": "mt084",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "Bir kitabın 3 tanesi 54 TL ise 7 tanesi kaç TL’dir?",
+  "options": [
+   "120",
+   "126",
+   "130",
+   "122",
+   "108"
+  ],
+  "answer": 1,
+  "explanation": "Bir kitap 54 / 3 = 18 TL’dir. 7 kitap 7 · 18 = 126 TL."
+ },
+ {
+  "id": "mt085",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|−7| + |3| − |−2| işleminin sonucu kaçtır?",
+  "options": [
+   "8",
+   "12",
+   "6",
+   "2",
+   "-6"
+  ],
+  "answer": 0,
+  "explanation": "Mutlak değer işareti içindeki sayılar pozitif olur: 7 + 3 − 2 = 8."
+ },
+ {
+  "id": "mt086",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x + y = 8 ve x − y = 3 olduğuna göre x² − y² kaçtır?",
+  "options": [
+   "24",
+   "16",
+   "11",
+   "32",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "x² − y² = (x + y)(x − y) = 8 · 3 = 24."
+ },
+ {
+  "id": "mt087",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "36 ve 48 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "12",
+   "72",
+   "24",
+   "13",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(36, 48) = 12."
+ },
+ {
+  "id": "mt088",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "36 ve 48 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "72",
+   "12",
+   "1728",
+   "144",
+   "156"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = a · b / EBOB = 36 · 48 / 12 = 144."
+ },
+ {
+  "id": "mt089",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "24 ve 60 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "12",
+   "72",
+   "120",
+   "24",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(24, 60) = 12."
+ },
+ {
+  "id": "mt090",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "24 ve 60 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "132",
+   "12",
+   "120",
+   "1440",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = a · b / EBOB = 24 · 60 / 12 = 120."
+ },
+ {
+  "id": "mt091",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "18 ve 45 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "54",
+   "90",
+   "10",
+   "18",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(18, 45) = 9."
+ },
+ {
+  "id": "mt092",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "18 ve 45 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "810",
+   "90",
+   "9",
+   "99",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = a · b / EBOB = 18 · 45 / 9 = 90."
+ },
+ {
+  "id": "mt093",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "40 ve 72 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "8",
+   "9",
+   "360",
+   "16",
+   "104"
+  ],
+  "answer": 0,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(40, 72) = 8."
+ },
+ {
+  "id": "mt094",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "40 ve 72 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "180",
+   "2880",
+   "368",
+   "360",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = a · b / EBOB = 40 · 72 / 8 = 360."
+ },
+ {
+  "id": "mt095",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "30 ve 42 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "12",
+   "7",
+   "66",
+   "6",
+   "210"
+  ],
+  "answer": 3,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(30, 42) = 6."
+ },
+ {
+  "id": "mt096",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "30 ve 42 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "105",
+   "216",
+   "1260",
+   "6",
+   "210"
+  ],
+  "answer": 4,
+  "explanation": "EKOK = a · b / EBOB = 30 · 42 / 6 = 210."
+ },
+ {
+  "id": "mt097",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "54 ve 90 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "36",
+   "270",
+   "19",
+   "18",
+   "126"
+  ],
+  "answer": 3,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(54, 90) = 18."
+ },
+ {
+  "id": "mt098",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "54 ve 90 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "270",
+   "4860",
+   "288",
+   "135",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = a · b / EBOB = 54 · 90 / 18 = 270."
+ },
+ {
+  "id": "mt099",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "28 ve 70 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "28",
+   "14",
+   "84",
+   "15",
+   "140"
+  ],
+  "answer": 1,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(28, 70) = 14."
+ },
+ {
+  "id": "mt100",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "28 ve 70 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "14",
+   "70",
+   "140",
+   "1960",
+   "154"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = a · b / EBOB = 28 · 70 / 14 = 140."
+ },
+ {
+  "id": "mt101",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "45 ve 75 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "15",
+   "30",
+   "105",
+   "225",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(45, 75) = 15."
+ },
+ {
+  "id": "mt102",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "45 ve 75 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "270",
+   "240",
+   "15",
+   "225",
+   "3375"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = a · b / EBOB = 45 · 75 / 15 = 225."
+ },
+ {
+  "id": "mt103",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "32 ve 56 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "16",
+   "9",
+   "8",
+   "224",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(32, 56) = 8."
+ },
+ {
+  "id": "mt104",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "32 ve 56 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "224",
+   "112",
+   "8",
+   "1792",
+   "232"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = a · b / EBOB = 32 · 56 / 8 = 224."
+ },
+ {
+  "id": "mt105",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "84 ve 126 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "84",
+   "252",
+   "42",
+   "168",
+   "43"
+  ],
+  "answer": 2,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(84, 126) = 42."
+ },
+ {
+  "id": "mt106",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "84 ve 126 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "10584",
+   "252",
+   "42",
+   "126",
+   "294"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = a · b / EBOB = 84 · 126 / 42 = 252."
+ },
+ {
+  "id": "mt107",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "20 ve 50 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "11",
+   "60",
+   "20",
+   "10",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(20, 50) = 10."
+ },
+ {
+  "id": "mt108",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "20 ve 50 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "1000",
+   "110",
+   "100",
+   "50",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = a · b / EBOB = 20 · 50 / 10 = 100."
+ },
+ {
+  "id": "mt109",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "66 ve 99 sayılarının EBOB’u kaçtır?",
+  "options": [
+   "198",
+   "132",
+   "33",
+   "66",
+   "34"
+  ],
+  "answer": 2,
+  "explanation": "Ortak asal çarpanların en küçük üsleri çarpılır. EBOB(66, 99) = 33."
+ },
+ {
+  "id": "mt110",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "66 ve 99 sayılarının EKOK’u kaçtır?",
+  "options": [
+   "231",
+   "99",
+   "6534",
+   "33",
+   "198"
+  ],
+  "answer": 4,
+  "explanation": "EKOK = a · b / EBOB = 66 · 99 / 33 = 198."
+ },
+ {
+  "id": "mt111",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 8 = 14 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "2x = 14 − 8 = 6 olur. x = 6 / 2 = 3."
+ },
+ {
+  "id": "mt112",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 1 = 9 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "5",
+   "8",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "2x = 9 − 1 = 8 olur. x = 8 / 2 = 4."
+ },
+ {
+  "id": "mt113",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 7 = 27 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "4",
+   "7",
+   "20",
+   "6",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "4x = 27 − 7 = 20 olur. x = 20 / 4 = 5."
+ },
+ {
+  "id": "mt114",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 7 = 25 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "18",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "3x = 25 − 7 = 18 olur. x = 18 / 3 = 6."
+ },
+ {
+  "id": "mt115",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 6 = 27 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "7",
+   "21",
+   "8",
+   "9",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "3x = 27 − 6 = 21 olur. x = 21 / 3 = 7."
+ },
+ {
+  "id": "mt116",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 5 = 29 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "7",
+   "10",
+   "9",
+   "24",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "3x = 29 − 5 = 24 olur. x = 24 / 3 = 8."
+ },
+ {
+  "id": "mt117",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 2 = 38 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "8",
+   "36",
+   "9",
+   "11",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "4x = 38 − 2 = 36 olur. x = 36 / 4 = 9."
+ },
+ {
+  "id": "mt118",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 5 = 45 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "10",
+   "9",
+   "12",
+   "40",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "4x = 45 − 5 = 40 olur. x = 40 / 4 = 10."
+ },
+ {
+  "id": "mt119",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 5 = 27 denklemini sağlayan x değeri kaçtır?",
+  "options": [
+   "22",
+   "12",
+   "11",
+   "10",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "2x = 27 − 5 = 22 olur. x = 22 / 2 = 11."
+ },
+ {
+  "id": "mt120",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/2 + 1/3 işleminin sonucu kaçtır?",
+  "options": [
+   "1",
+   "2/5",
+   "5/6",
+   "5/3",
+   "1/6"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: sonuç 5/6 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt121",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/3 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "1/6",
+   "1",
+   "3/7",
+   "11/12",
+   "5/12"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: sonuç 11/12 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt122",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/5 + 1/2 işleminin sonucu kaçtır?",
+  "options": [
+   "4/7",
+   "11/10",
+   "3/10",
+   "1/10",
+   "6/5"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: sonuç 11/10 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt123",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/4 + 2/3 işleminin sonucu kaçtır?",
+  "options": [
+   "3/7",
+   "5/12",
+   "1",
+   "1/6",
+   "11/12"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: sonuç 11/12 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt124",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/6 + 1/3 işleminin sonucu kaçtır?",
+  "options": [
+   "7/6",
+   "1/2",
+   "2/3",
+   "11/9",
+   "5/18"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: sonuç 7/6 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt125",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/4 + 1/6 işleminin sonucu kaçtır?",
+  "options": [
+   "1/8",
+   "2/5",
+   "23/24",
+   "7/12",
+   "11/12"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: sonuç 11/12 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt126",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/5 + 3/10 işleminin sonucu kaçtır?",
+  "options": [
+   "1/10",
+   "1/3",
+   "18/25",
+   "7/10",
+   "3/25"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: sonuç 7/10 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt127",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "7/8 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "5/8",
+   "37/32",
+   "7/32",
+   "2/3",
+   "9/8"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: sonuç 9/8 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt128",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/2 + 3/4 işleminin sonucu kaçtır?",
+  "options": [
+   "11/8",
+   "5/4",
+   "2/3",
+   "3/8",
+   "1/4"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: sonuç 5/4 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt129",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/3 + 3/5 işleminin sonucu kaçtır?",
+  "options": [
+   "19/15",
+   "5/8",
+   "4/3",
+   "2/5",
+   "1/15"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: sonuç 19/15 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt130",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/8 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "7/8",
+   "5/32",
+   "29/32",
+   "3/8",
+   "1/2"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: sonuç 7/8 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt131",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/5 + 1/2 işleminin sonucu kaçtır?",
+  "options": [
+   "5/7",
+   "13/10",
+   "7/5",
+   "3/10",
+   "2/5"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: sonuç 13/10 olur. Payları ve paydaları ayrı ayrı toplamak yanlıştır."
+ },
+ {
+  "id": "mt132",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "4 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "120",
+   "6",
+   "16",
+   "12",
+   "24"
+  ],
+  "answer": 4,
+  "explanation": "4 nesnenin sıralanışı 4! = 24 tanedir."
+ },
+ {
+  "id": "mt133",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "5 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "60",
+   "120",
+   "24",
+   "25",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "5 nesnenin sıralanışı 5! = 120 tanedir."
+ },
+ {
+  "id": "mt134",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "6 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "720",
+   "30",
+   "120",
+   "360",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "6 nesnenin sıralanışı 6! = 720 tanedir."
+ },
+ {
+  "id": "mt135",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "7 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "720",
+   "5040",
+   "2520",
+   "42",
+   "49"
+  ],
+  "answer": 1,
+  "explanation": "7 nesnenin sıralanışı 7! = 5040 tanedir."
+ },
+ {
+  "id": "mt136",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "8 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "20160",
+   "40320",
+   "5040",
+   "64",
+   "56"
+  ],
+  "answer": 1,
+  "explanation": "8 nesnenin sıralanışı 8! = 40320 tanedir."
+ },
+ {
+  "id": "mt137",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "9 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "40320",
+   "181440",
+   "81",
+   "72",
+   "362880"
+  ],
+  "answer": 4,
+  "explanation": "9 nesnenin sıralanışı 9! = 362880 tanedir."
+ },
+ {
+  "id": "mt138",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "10 farklı kitap bir rafa yan yana kaç farklı biçimde dizilebilir?",
+  "options": [
+   "90",
+   "1814400",
+   "3628800",
+   "362880",
+   "100"
+  ],
+  "answer": 2,
+  "explanation": "10 nesnenin sıralanışı 10! = 3628800 tanedir."
+ },
+ {
+  "id": "mt139",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "6 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "12",
+   "30",
+   "14",
+   "21",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "Sıra önemli olmadığından C(6, 2) = 15 bulunur. Sıra önemli olsaydı P(6, 2) = 30 olurdu."
+ },
+ {
+  "id": "mt140",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "7 kişilik bir gruptan 3 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "42",
+   "35",
+   "34",
+   "210",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "Sıra önemli olmadığından C(7, 3) = 35 bulunur. Sıra önemli olsaydı P(7, 3) = 210 olurdu."
+ },
+ {
+  "id": "mt141",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "8 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "56",
+   "28",
+   "16",
+   "27",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Sıra önemli olmadığından C(8, 2) = 28 bulunur. Sıra önemli olsaydı P(8, 2) = 56 olurdu."
+ },
+ {
+  "id": "mt142",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "9 kişilik bir gruptan 3 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "93",
+   "84",
+   "504",
+   "83",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "Sıra önemli olmadığından C(9, 3) = 84 bulunur. Sıra önemli olsaydı P(9, 3) = 504 olurdu."
+ },
+ {
+  "id": "mt143",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "10 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "90",
+   "55",
+   "45",
+   "44",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "Sıra önemli olmadığından C(10, 2) = 45 bulunur. Sıra önemli olsaydı P(10, 2) = 90 olurdu."
+ },
+ {
+  "id": "mt144",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "10 kişilik bir gruptan 3 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "119",
+   "720",
+   "30",
+   "120",
+   "130"
+  ],
+  "answer": 3,
+  "explanation": "Sıra önemli olmadığından C(10, 3) = 120 bulunur. Sıra önemli olsaydı P(10, 3) = 720 olurdu."
+ },
+ {
+  "id": "mt145",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "6 kişilik bir gruptan 3 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "18",
+   "120",
+   "20",
+   "26",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "Sıra önemli olmadığından C(6, 3) = 20 bulunur. Sıra önemli olsaydı P(6, 3) = 120 olurdu."
+ },
+ {
+  "id": "mt146",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "7 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "28",
+   "42",
+   "20",
+   "21",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Sıra önemli olmadığından C(7, 2) = 21 bulunur. Sıra önemli olsaydı P(7, 2) = 42 olurdu."
+ },
+ {
+  "id": "mt147",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "9 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "36",
+   "45",
+   "35",
+   "72",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Sıra önemli olmadığından C(9, 2) = 36 bulunur. Sıra önemli olsaydı P(9, 2) = 72 olurdu."
+ },
+ {
+  "id": "mt148",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "8 kişilik bir gruptan 4 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "78",
+   "69",
+   "70",
+   "1680",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "Sıra önemli olmadığından C(8, 4) = 70 bulunur. Sıra önemli olsaydı P(8, 4) = 1680 olurdu."
+ },
+ {
+  "id": "mt149",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "5 kişilik bir gruptan 3 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "60",
+   "9",
+   "10",
+   "15",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "Sıra önemli olmadığından C(5, 3) = 10 bulunur. Sıra önemli olsaydı P(5, 3) = 60 olurdu."
+ },
+ {
+  "id": "mt150",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "12 kişilik bir gruptan 2 kişilik bir kurul kaç farklı biçimde seçilebilir?",
+  "options": [
+   "78",
+   "132",
+   "66",
+   "65",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Sıra önemli olmadığından C(12, 2) = 66 bulunur. Sıra önemli olsaydı P(12, 2) = 132 olurdu."
+ },
+ {
+  "id": "mt151",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 3, ortak farkı 4 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "40",
+   "35",
+   "34",
+   "43",
+   "39"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a_1 + (n − 1)d = 3 + 9 · 4 = 39."
+ },
+ {
+  "id": "mt152",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 7, ortak farkı 3 olan aritmetik dizinin 8. terimi kaçtır?",
+  "options": [
+   "31",
+   "25",
+   "29",
+   "59",
+   "28"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a_1 + (n − 1)d = 7 + 7 · 3 = 28."
+ },
+ {
+  "id": "mt153",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 2, ortak farkı 5 olan aritmetik dizinin 12. terimi kaçtır?",
+  "options": [
+   "29",
+   "52",
+   "57",
+   "58",
+   "62"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a_1 + (n − 1)d = 2 + 11 · 5 = 57."
+ },
+ {
+  "id": "mt154",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 10, ortak farkı 6 olan aritmetik dizinin 9. terimi kaçtır?",
+  "options": [
+   "58",
+   "96",
+   "52",
+   "59",
+   "64"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a_1 + (n − 1)d = 10 + 8 · 6 = 58."
+ },
+ {
+  "id": "mt155",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 4, ortak farkı 7 olan aritmetik dizinin 11. terimi kaçtır?",
+  "options": [
+   "75",
+   "74",
+   "67",
+   "81",
+   "51"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a_1 + (n − 1)d = 4 + 10 · 7 = 74."
+ },
+ {
+  "id": "mt156",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 1, ortak farkı 9 olan aritmetik dizinin 15. terimi kaçtır?",
+  "options": [
+   "127",
+   "118",
+   "24",
+   "128",
+   "136"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a_1 + (n − 1)d = 1 + 14 · 9 = 127."
+ },
+ {
+  "id": "mt157",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 6, ortak farkı 2 olan aritmetik dizinin 20. terimi kaçtır?",
+  "options": [
+   "44",
+   "46",
+   "122",
+   "45",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a_1 + (n − 1)d = 6 + 19 · 2 = 44."
+ },
+ {
+  "id": "mt158",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 12, ortak farkı 5 olan aritmetik dizinin 7. terimi kaçtır?",
+  "options": [
+   "42",
+   "37",
+   "47",
+   "43",
+   "89"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a_1 + (n − 1)d = 12 + 6 · 5 = 42."
+ },
+ {
+  "id": "mt159",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 5, ortak farkı 8 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "69",
+   "77",
+   "78",
+   "85",
+   "58"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a_1 + (n − 1)d = 5 + 9 · 8 = 77."
+ },
+ {
+  "id": "mt160",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 9, ortak farkı 4 olan aritmetik dizinin 13. terimi kaçtır?",
+  "options": [
+   "61",
+   "121",
+   "58",
+   "57",
+   "53"
+  ],
+  "answer": 3,
+  "explanation": "a_n = a_1 + (n − 1)d = 9 + 12 · 4 = 57."
+ },
+ {
+  "id": "mt161",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 8’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "28",
+   "72",
+   "64",
+   "44",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "Toplam n(n + 1)/2 = 8 · 9 / 2 = 36."
+ },
+ {
+  "id": "mt162",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 10’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "45",
+   "100",
+   "65",
+   "110",
+   "55"
+  ],
+  "answer": 4,
+  "explanation": "Toplam n(n + 1)/2 = 10 · 11 / 2 = 55."
+ },
+ {
+  "id": "mt163",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 12’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "78",
+   "156",
+   "90",
+   "66",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "Toplam n(n + 1)/2 = 12 · 13 / 2 = 78."
+ },
+ {
+  "id": "mt164",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 15’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "240",
+   "225",
+   "135",
+   "120",
+   "105"
+  ],
+  "answer": 3,
+  "explanation": "Toplam n(n + 1)/2 = 15 · 16 / 2 = 120."
+ },
+ {
+  "id": "mt165",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 20’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "420",
+   "230",
+   "210",
+   "190",
+   "400"
+  ],
+  "answer": 2,
+  "explanation": "Toplam n(n + 1)/2 = 20 · 21 / 2 = 210."
+ },
+ {
+  "id": "mt166",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 25’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "325",
+   "350",
+   "650",
+   "625",
+   "300"
+  ],
+  "answer": 0,
+  "explanation": "Toplam n(n + 1)/2 = 25 · 26 / 2 = 325."
+ },
+ {
+  "id": "mt167",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 30’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "900",
+   "465",
+   "435",
+   "930",
+   "495"
+  ],
+  "answer": 1,
+  "explanation": "Toplam n(n + 1)/2 = 30 · 31 / 2 = 465."
+ },
+ {
+  "id": "mt168",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 40’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "1640",
+   "780",
+   "860",
+   "1600",
+   "820"
+  ],
+  "answer": 4,
+  "explanation": "Toplam n(n + 1)/2 = 40 · 41 / 2 = 820."
+ },
+ {
+  "id": "mt169",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1’den 50’e kadar olan doğal sayıların toplamı kaçtır?",
+  "options": [
+   "2500",
+   "1275",
+   "1325",
+   "2550",
+   "1225"
+  ],
+  "answer": 1,
+  "explanation": "Toplam n(n + 1)/2 = 50 · 51 / 2 = 1275."
+ },
+ {
+  "id": "mt170",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "240 TL’lik bir ürüne %25 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "60",
+   "300",
+   "180",
+   "215",
+   "205"
+  ],
+  "answer": 2,
+  "explanation": "İndirim 240 · 25 / 100 = 60 TL’dir. Yeni fiyat 240 − 60 = 180 TL."
+ },
+ {
+  "id": "mt171",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "500 TL’lik bir ürüne %30 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "150",
+   "350",
+   "470",
+   "650",
+   "380"
+  ],
+  "answer": 1,
+  "explanation": "İndirim 500 · 30 / 100 = 150 TL’dir. Yeni fiyat 500 − 150 = 350 TL."
+ },
+ {
+  "id": "mt172",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "360 TL’lik bir ürüne %15 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "54",
+   "321",
+   "345",
+   "414",
+   "306"
+  ],
+  "answer": 4,
+  "explanation": "İndirim 360 · 15 / 100 = 54 TL’dir. Yeni fiyat 360 − 54 = 306 TL."
+ },
+ {
+  "id": "mt173",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "800 TL’lik bir ürüne %35 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "520",
+   "555",
+   "765",
+   "1080",
+   "280"
+  ],
+  "answer": 0,
+  "explanation": "İndirim 800 · 35 / 100 = 280 TL’dir. Yeni fiyat 800 − 280 = 520 TL."
+ },
+ {
+  "id": "mt174",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "150 TL’lik bir ürüne %20 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "180",
+   "120",
+   "130",
+   "140",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "İndirim 150 · 20 / 100 = 30 TL’dir. Yeni fiyat 150 − 30 = 120 TL."
+ },
+ {
+  "id": "mt175",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "1200 TL’lik bir ürüne %45 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "540",
+   "1740",
+   "1155",
+   "660",
+   "705"
+  ],
+  "answer": 3,
+  "explanation": "İndirim 1200 · 45 / 100 = 540 TL’dir. Yeni fiyat 1200 − 540 = 660 TL."
+ },
+ {
+  "id": "mt176",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "640 TL’lik bir ürüne %25 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "160",
+   "505",
+   "800",
+   "480",
+   "615"
+  ],
+  "answer": 3,
+  "explanation": "İndirim 640 · 25 / 100 = 160 TL’dir. Yeni fiyat 640 − 160 = 480 TL."
+ },
+ {
+  "id": "mt177",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "900 TL’lik bir ürüne %10 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "990",
+   "90",
+   "820",
+   "890",
+   "810"
+  ],
+  "answer": 4,
+  "explanation": "İndirim 900 · 10 / 100 = 90 TL’dir. Yeni fiyat 900 − 90 = 810 TL."
+ },
+ {
+  "id": "mt178",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "75 TL’lik bir ürüne %40 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "30",
+   "35",
+   "85",
+   "105",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "İndirim 75 · 40 / 100 = 30 TL’dir. Yeni fiyat 75 − 30 = 45 TL."
+ },
+ {
+  "id": "mt179",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "420 TL’lik bir ürüne %35 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "147",
+   "273",
+   "567",
+   "385",
+   "308"
+  ],
+  "answer": 1,
+  "explanation": "İndirim 420 · 35 / 100 = 147 TL’dir. Yeni fiyat 420 − 147 = 273 TL."
+ },
+ {
+  "id": "mt180",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "250 TL’lik bir ürüne %12 indirim yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "220",
+   "30",
+   "238",
+   "280",
+   "232"
+  ],
+  "answer": 0,
+  "explanation": "İndirim 250 · 12 / 100 = 30 TL’dir. Yeni fiyat 250 − 30 = 220 TL."
+ },
+ {
+  "id": "mt181",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 300 km mesafe bulunan iki araç birbirine doğru aynı anda 40 km/sa ve 60 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 300 / (40 + 60) = 3 saat."
+ },
+ {
+  "id": "mt182",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 320 km mesafe bulunan iki araç birbirine doğru aynı anda 30 km/sa ve 50 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "5",
+   "16",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 320 / (30 + 50) = 4 saat."
+ },
+ {
+  "id": "mt183",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 500 km mesafe bulunan iki araç birbirine doğru aynı anda 45 km/sa ve 55 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "5",
+   "4",
+   "7",
+   "6",
+   "50"
+  ],
+  "answer": 0,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 500 / (45 + 55) = 5 saat."
+ },
+ {
+  "id": "mt184",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 450 km mesafe bulunan iki araç birbirine doğru aynı anda 60 km/sa ve 90 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "15",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 450 / (60 + 90) = 3 saat."
+ },
+ {
+  "id": "mt185",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 600 km mesafe bulunan iki araç birbirine doğru aynı anda 50 km/sa ve 70 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "30",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 600 / (50 + 70) = 5 saat."
+ },
+ {
+  "id": "mt186",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 400 km mesafe bulunan iki araç birbirine doğru aynı anda 35 km/sa ve 65 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "8",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 400 / (35 + 65) = 4 saat."
+ },
+ {
+  "id": "mt187",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 500 km mesafe bulunan iki araç birbirine doğru aynı anda 25 km/sa ve 75 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "4",
+   "10",
+   "20",
+   "6",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 500 / (25 + 75) = 5 saat."
+ },
+ {
+  "id": "mt188",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 720 km mesafe bulunan iki araç birbirine doğru aynı anda 80 km/sa ve 100 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "36",
+   "4",
+   "5",
+   "9",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 720 / (80 + 100) = 4 saat."
+ },
+ {
+  "id": "mt189",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Aralarında 600 km mesafe bulunan iki araç birbirine doğru aynı anda 70 km/sa ve 80 km/sa hızla yola çıkıyor. Kaç saat sonra karşılaşırlar?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "Karşılaşma süresi mesafenin hızlar toplamına oranıdır: 600 / (70 + 80) = 4 saat."
+ },
+ {
+  "id": "mt190",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 6 günde, B kişisi tek başına 3 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Günlük iş 1/6 + 1/3 = 1/2 olur. İş 2 günde biter."
+ },
+ {
+  "id": "mt191",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 10 günde, B kişisi tek başına 15 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "25",
+   "7",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Günlük iş 1/10 + 1/15 = 1/6 olur. İş 6 günde biter."
+ },
+ {
+  "id": "mt192",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 12 günde, B kişisi tek başına 4 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "16",
+   "4",
+   "2",
+   "3",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Günlük iş 1/12 + 1/4 = 1/3 olur. İş 3 günde biter."
+ },
+ {
+  "id": "mt193",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 20 günde, B kişisi tek başına 5 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "15",
+   "3",
+   "4",
+   "25",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Günlük iş 1/20 + 1/5 = 1/4 olur. İş 4 günde biter."
+ },
+ {
+  "id": "mt194",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 8 günde, B kişisi tek başına 8 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "5",
+   "16",
+   "8",
+   "4",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Günlük iş 1/8 + 1/8 = 1/4 olur. İş 4 günde biter."
+ },
+ {
+  "id": "mt195",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 9 günde, B kişisi tek başına 18 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "27",
+   "5",
+   "7",
+   "9",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Günlük iş 1/9 + 1/18 = 1/6 olur. İş 6 günde biter."
+ },
+ {
+  "id": "mt196",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 15 günde, B kişisi tek başına 10 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "Günlük iş 1/15 + 1/10 = 1/6 olur. İş 6 günde biter."
+ },
+ {
+  "id": "mt197",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 12 günde, B kişisi tek başına 6 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "4",
+   "3",
+   "18",
+   "5",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Günlük iş 1/12 + 1/6 = 1/4 olur. İş 4 günde biter."
+ },
+ {
+  "id": "mt198",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 24 günde, B kişisi tek başına 8 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "32",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Günlük iş 1/24 + 1/8 = 1/6 olur. İş 6 günde biter."
+ },
+ {
+  "id": "mt199",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A kişisi tek başına 30 günde, B kişisi tek başına 15 günde bitirebiliyor. İkisi birlikte çalışırsa iş kaç günde biter?",
+  "options": [
+   "10",
+   "11",
+   "15",
+   "9",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "Günlük iş 1/30 + 1/15 = 1/10 olur. İş 10 günde biter."
+ },
+ {
+  "id": "mt200",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%20’lik 10 litre tuzlu su ile %50’lik 20 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "30",
+   "40",
+   "50",
+   "35",
+   "45"
+  ],
+  "answer": 1,
+  "explanation": "Tuz miktarı 2 + 10 litredir; toplam 30 litredir. Oran %40. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt201",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%30’lik 20 litre tuzlu su ile %60’lik 10 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "35",
+   "60",
+   "30",
+   "45",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "Tuz miktarı 6 + 6 litredir; toplam 30 litredir. Oran %40. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt202",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%10’lik 30 litre tuzlu su ile %40’lik 20 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "22",
+   "25",
+   "30",
+   "17",
+   "27"
+  ],
+  "answer": 0,
+  "explanation": "Tuz miktarı 3 + 8 litredir; toplam 50 litredir. Oran %22. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt203",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%25’lik 40 litre tuzlu su ile %50’lik 10 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "25",
+   "37",
+   "50",
+   "35",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Tuz miktarı 10 + 5 litredir; toplam 50 litredir. Oran %30. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt204",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%60’lik 10 litre tuzlu su ile %20’lik 30 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "35",
+   "60",
+   "40",
+   "25",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Tuz miktarı 6 + 6 litredir; toplam 40 litredir. Oran %30. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt205",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%15’lik 20 litre tuzlu su ile %35’lik 30 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "22",
+   "27",
+   "20",
+   "32",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "Tuz miktarı 3 + 10.5 litredir; toplam 50 litredir. Oran %27. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt206",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "%10’lik 50 litre tuzlu su ile %30’lik 50 litre tuzlu su karıştırılıyor. Karışımın tuz oranı yüzde kaçtır?",
+  "options": [
+   "25",
+   "21",
+   "15",
+   "20",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "Tuz miktarı 5 + 15 litredir; toplam 100 litredir. Oran %20. Oranların ortalaması alınamaz, çünkü miktarlar eşit değildir."
+ },
+ {
+  "id": "mt207",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 5 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "12",
+   "17",
+   "14",
+   "13",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "Pisagor: 5² + 12² = 169. Hipotenüs √169 = 13 cm."
+ },
+ {
+  "id": "mt208",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 8 cm ve 15 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "18",
+   "23",
+   "17",
+   "60",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Pisagor: 8² + 15² = 289. Hipotenüs √289 = 17 cm."
+ },
+ {
+  "id": "mt209",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 7 cm ve 24 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "31",
+   "25",
+   "26",
+   "84",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Pisagor: 7² + 24² = 625. Hipotenüs √625 = 25 cm."
+ },
+ {
+  "id": "mt210",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "54",
+   "21",
+   "15",
+   "14",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Pisagor: 9² + 12² = 225. Hipotenüs √225 = 15 cm."
+ },
+ {
+  "id": "mt211",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 20 cm ve 21 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "210",
+   "28",
+   "41",
+   "29",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "Pisagor: 20² + 21² = 841. Hipotenüs √841 = 29 cm."
+ },
+ {
+  "id": "mt212",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "10",
+   "9",
+   "14",
+   "11",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Pisagor: 6² + 8² = 100. Hipotenüs √100 = 10 cm."
+ },
+ {
+  "id": "mt213",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 15 cm ve 20 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "150",
+   "35",
+   "25",
+   "24",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "Pisagor: 15² + 20² = 625. Hipotenüs √625 = 25 cm."
+ },
+ {
+  "id": "mt214",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 12 cm ve 16 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "96",
+   "20",
+   "19",
+   "21",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "Pisagor: 12² + 16² = 400. Hipotenüs √400 = 20 cm."
+ },
+ {
+  "id": "mt215",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 9 cm ve 40 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "180",
+   "40",
+   "42",
+   "41",
+   "49"
+  ],
+  "answer": 3,
+  "explanation": "Pisagor: 9² + 40² = 1681. Hipotenüs √1681 = 41 cm."
+ },
+ {
+  "id": "mt216",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Dik kenarları 11 cm ve 60 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "330",
+   "71",
+   "60",
+   "62",
+   "61"
+  ],
+  "answer": 4,
+  "explanation": "Pisagor: 11² + 60² = 3721. Hipotenüs √3721 = 61 cm."
+ },
+ {
+  "id": "mt217",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 8 cm ve 5 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "80",
+   "13",
+   "40",
+   "28",
+   "26"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2(a + b) = 2 · (8 + 5) = 26 cm."
+ },
+ {
+  "id": "mt218",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 12 cm ve 7 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "168",
+   "38",
+   "84",
+   "19",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2(a + b) = 2 · (12 + 7) = 38 cm."
+ },
+ {
+  "id": "mt219",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 9 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "50",
+   "24",
+   "270",
+   "48",
+   "135"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2(a + b) = 2 · (15 + 9) = 48 cm."
+ },
+ {
+  "id": "mt220",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 20 cm ve 6 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "54",
+   "26",
+   "52",
+   "120",
+   "240"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2(a + b) = 2 · (20 + 6) = 52 cm."
+ },
+ {
+  "id": "mt221",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 11 cm ve 4 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "30",
+   "44",
+   "32",
+   "88",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2(a + b) = 2 · (11 + 4) = 30 cm."
+ },
+ {
+  "id": "mt222",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 14 cm ve 10 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "140",
+   "280",
+   "48",
+   "24",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2(a + b) = 2 · (14 + 10) = 48 cm."
+ },
+ {
+  "id": "mt223",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 9 cm ve 9 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "36",
+   "18",
+   "81",
+   "38",
+   "162"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2(a + b) = 2 · (9 + 9) = 36 cm."
+ },
+ {
+  "id": "mt224",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 18 cm ve 5 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "48",
+   "46",
+   "90",
+   "180",
+   "23"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2(a + b) = 2 · (18 + 5) = 46 cm."
+ },
+ {
+  "id": "mt225",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 12 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "28",
+   "58",
+   "192",
+   "56",
+   "384"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2(a + b) = 2 · (16 + 12) = 56 cm."
+ },
+ {
+  "id": "mt226",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 5-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "360",
+   "540",
+   "270",
+   "900",
+   "720"
+  ],
+  "answer": 1,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (5 − 2) · 180 = 540°."
+ },
+ {
+  "id": "mt227",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 6-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "720",
+   "1080",
+   "900",
+   "540",
+   "360"
+  ],
+  "answer": 0,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (6 − 2) · 180 = 720°."
+ },
+ {
+  "id": "mt228",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 7-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "720",
+   "1260",
+   "1080",
+   "900",
+   "450"
+  ],
+  "answer": 3,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (7 − 2) · 180 = 900°."
+ },
+ {
+  "id": "mt229",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 8-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "1080",
+   "1260",
+   "1440",
+   "540",
+   "900"
+  ],
+  "answer": 0,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (8 − 2) · 180 = 1080°."
+ },
+ {
+  "id": "mt230",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 9-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "1620",
+   "630",
+   "1440",
+   "1260",
+   "1080"
+  ],
+  "answer": 3,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (9 − 2) · 180 = 1260°."
+ },
+ {
+  "id": "mt231",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 10-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "1260",
+   "1800",
+   "1440",
+   "720",
+   "1620"
+  ],
+  "answer": 2,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (10 − 2) · 180 = 1440°."
+ },
+ {
+  "id": "mt232",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 11-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "1980",
+   "1620",
+   "1800",
+   "810",
+   "1440"
+  ],
+  "answer": 1,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (11 − 2) · 180 = 1620°."
+ },
+ {
+  "id": "mt233",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir 12-genin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "900",
+   "1980",
+   "1620",
+   "1800",
+   "2160"
+  ],
+  "answer": 3,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°’dir: (12 − 2) · 180 = 1800°."
+ },
+ {
+  "id": "mt234",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 3 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "9",
+   "18",
+   "27",
+   "30",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "Alan = πr² = 3 · 3² = 27 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt235",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 4 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "96",
+   "48",
+   "12",
+   "52",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Alan = πr² = 3 · 4² = 48 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt236",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 5 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "15",
+   "30",
+   "75",
+   "80",
+   "150"
+  ],
+  "answer": 2,
+  "explanation": "Alan = πr² = 3 · 5² = 75 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt237",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 6 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "108",
+   "36",
+   "216",
+   "114",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Alan = πr² = 3 · 6² = 108 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt238",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 7 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "294",
+   "21",
+   "147",
+   "154",
+   "42"
+  ],
+  "answer": 2,
+  "explanation": "Alan = πr² = 3 · 7² = 147 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt239",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 8 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "384",
+   "200",
+   "48",
+   "24",
+   "192"
+  ],
+  "answer": 4,
+  "explanation": "Alan = πr² = 3 · 8² = 192 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt240",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 9 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "54",
+   "252",
+   "243",
+   "27",
+   "486"
+  ],
+  "answer": 2,
+  "explanation": "Alan = πr² = 3 · 9² = 243 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt241",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 10 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)",
+  "options": [
+   "60",
+   "300",
+   "310",
+   "30",
+   "600"
+  ],
+  "answer": 1,
+  "explanation": "Alan = πr² = 3 · 10² = 300 cm². Çevre formülüyle (2πr) karıştırılmamalıdır."
+ },
+ {
+  "id": "mt242",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "4 sayının aritmetik ortalaması 10’dir. Bu sayıların toplamı kaçtır?",
+  "options": [
+   "40",
+   "10",
+   "14",
+   "44",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Toplam = ortalama · eleman sayısı = 10 · 4 = 40."
+ },
+ {
+  "id": "mt243",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "5 sayının aritmetik ortalaması 12’dir. Bu sayıların toplamı kaçtır?",
+  "options": [
+   "65",
+   "12",
+   "60",
+   "48",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "Toplam = ortalama · eleman sayısı = 12 · 5 = 60."
+ },
+ {
+  "id": "mt244",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "6 sayının aritmetik ortalaması 15’dir. Bu sayıların toplamı kaçtır?",
+  "options": [
+   "90",
+   "96",
+   "75",
+   "21",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "Toplam = ortalama · eleman sayısı = 15 · 6 = 90."
+ },
+ {
+  "id": "mt245",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "8 sayının aritmetik ortalaması 9’dir. Bu sayıların toplamı kaçtır?",
+  "options": [
+   "9",
+   "63",
+   "17",
+   "72",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "Toplam = ortalama · eleman sayısı = 9 · 8 = 72."
+ },
+ {
+  "id": "mt246",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "10 sayının aritmetik ortalaması 7’dir. Bu sayıların toplamı kaçtır?",
+  "options": [
+   "7",
+   "70",
+   "17",
+   "80",
+   "63"
+  ],
+  "answer": 1,
+  "explanation": "Toplam = ortalama · eleman sayısı = 7 · 10 = 70."
+ },
+ {
+  "id": "mt247",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^2 değeri kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "3",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "2^2 = 2 · 2 = 4."
+ },
+ {
+  "id": "mt248",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^3 değeri kaçtır?",
+  "options": [
+   "8",
+   "6",
+   "16",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "2^3 = 2 · 2 · 2 = 8."
+ },
+ {
+  "id": "mt249",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^4 değeri kaçtır?",
+  "options": [
+   "16",
+   "32",
+   "17",
+   "8",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "2^4 = 2 · 2 · 2 · 2 = 16."
+ },
+ {
+  "id": "mt250",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^2 değeri kaçtır?",
+  "options": [
+   "9",
+   "3",
+   "6",
+   "27",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "3^2 = 3 · 3 = 9."
+ },
+ {
+  "id": "mt251",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^3 değeri kaçtır?",
+  "options": [
+   "27",
+   "81",
+   "6",
+   "28",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "3^3 = 3 · 3 · 3 = 27."
+ },
+ {
+  "id": "mt252",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^4 değeri kaçtır?",
+  "options": [
+   "7",
+   "12",
+   "243",
+   "81",
+   "27"
+  ],
+  "answer": 3,
+  "explanation": "3^4 = 3 · 3 · 3 · 3 = 81."
+ },
+ {
+  "id": "mt253",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "4^2 değeri kaçtır?",
+  "options": [
+   "64",
+   "6",
+   "16",
+   "4",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "4^2 = 4 · 4 = 16."
+ },
+ {
+  "id": "mt254",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "4^3 değeri kaçtır?",
+  "options": [
+   "64",
+   "12",
+   "16",
+   "256",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "4^3 = 4 · 4 · 4 = 64."
+ },
+ {
+  "id": "mt255",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "4^4 değeri kaçtır?",
+  "options": [
+   "16",
+   "64",
+   "1024",
+   "256",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "4^4 = 4 · 4 · 4 · 4 = 256."
+ },
+ {
+  "id": "mt256",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "5^2 değeri kaçtır?",
+  "options": [
+   "10",
+   "25",
+   "125",
+   "7",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "5^2 = 5 · 5 = 25."
+ },
+ {
+  "id": "mt257",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "5^3 değeri kaçtır?",
+  "options": [
+   "125",
+   "8",
+   "15",
+   "625",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "5^3 = 5 · 5 · 5 = 125."
+ },
+ {
+  "id": "mt258",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "5^4 değeri kaçtır?",
+  "options": [
+   "20",
+   "3125",
+   "625",
+   "9",
+   "125"
+  ],
+  "answer": 2,
+  "explanation": "5^4 = 5 · 5 · 5 · 5 = 625."
+ },
+ {
+  "id": "mt259",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^2 değeri kaçtır?",
+  "options": [
+   "6",
+   "216",
+   "12",
+   "8",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "6^2 = 6 · 6 = 36."
+ },
+ {
+  "id": "mt260",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^3 değeri kaçtır?",
+  "options": [
+   "9",
+   "18",
+   "1296",
+   "216",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "6^3 = 6 · 6 · 6 = 216."
+ },
+ {
+  "id": "mt261",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^4 değeri kaçtır?",
+  "options": [
+   "216",
+   "10",
+   "24",
+   "7776",
+   "1296"
+  ],
+  "answer": 4,
+  "explanation": "6^4 = 6 · 6 · 6 · 6 = 1296."
+ },
+ {
+  "id": "mt262",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^2 değeri kaçtır?",
+  "options": [
+   "343",
+   "14",
+   "9",
+   "7",
+   "49"
+  ],
+  "answer": 4,
+  "explanation": "7^2 = 7 · 7 = 49."
+ },
+ {
+  "id": "mt263",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^3 değeri kaçtır?",
+  "options": [
+   "49",
+   "343",
+   "21",
+   "10",
+   "2401"
+  ],
+  "answer": 1,
+  "explanation": "7^3 = 7 · 7 · 7 = 343."
+ },
+ {
+  "id": "mt264",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^4 değeri kaçtır?",
+  "options": [
+   "16807",
+   "11",
+   "28",
+   "343",
+   "2401"
+  ],
+  "answer": 4,
+  "explanation": "7^4 = 7 · 7 · 7 · 7 = 2401."
+ },
+ {
+  "id": "mt265",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "8^2 değeri kaçtır?",
+  "options": [
+   "512",
+   "64",
+   "8",
+   "16",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "8^2 = 8 · 8 = 64."
+ },
+ {
+  "id": "mt266",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "8^3 değeri kaçtır?",
+  "options": [
+   "64",
+   "24",
+   "4096",
+   "512",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "8^3 = 8 · 8 · 8 = 512."
+ },
+ {
+  "id": "mt267",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "8^4 değeri kaçtır?",
+  "options": [
+   "512",
+   "4096",
+   "32768",
+   "12",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "8^4 = 8 · 8 · 8 · 8 = 4096."
+ },
+ {
+  "id": "mt268",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "9^2 değeri kaçtır?",
+  "options": [
+   "9",
+   "81",
+   "729",
+   "18",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "9^2 = 9 · 9 = 81."
+ },
+ {
+  "id": "mt269",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "9^3 değeri kaçtır?",
+  "options": [
+   "729",
+   "12",
+   "81",
+   "6561",
+   "27"
+  ],
+  "answer": 0,
+  "explanation": "9^3 = 9 · 9 · 9 = 729."
+ },
+ {
+  "id": "mt270",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "9^4 değeri kaçtır?",
+  "options": [
+   "36",
+   "729",
+   "6561",
+   "13",
+   "59049"
+  ],
+  "answer": 2,
+  "explanation": "9^4 = 9 · 9 · 9 · 9 = 6561."
+ },
+ {
+  "id": "mt271",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√12 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "3√2",
+   "2√3",
+   "√11",
+   "3√3",
+   "2√4"
+  ],
+  "answer": 1,
+  "explanation": "12 = 4 · 3 olduğundan √12 = 2√3."
+ },
+ {
+  "id": "mt272",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√18 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "3√2",
+   "3√3",
+   "4√2",
+   "√17",
+   "2√3"
+  ],
+  "answer": 0,
+  "explanation": "18 = 9 · 2 olduğundan √18 = 3√2."
+ },
+ {
+  "id": "mt273",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√20 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "2√5",
+   "√19",
+   "2√6",
+   "3√5",
+   "5√2"
+  ],
+  "answer": 0,
+  "explanation": "20 = 4 · 5 olduğundan √20 = 2√5."
+ },
+ {
+  "id": "mt274",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√27 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "√26",
+   "3√4",
+   "3√3",
+   "4√3",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "27 = 9 · 3 olduğundan √27 = 3√3."
+ },
+ {
+  "id": "mt275",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√32 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "4√3",
+   "4√2",
+   "2√4",
+   "√31",
+   "5√2"
+  ],
+  "answer": 1,
+  "explanation": "32 = 16 · 2 olduğundan √32 = 4√2."
+ },
+ {
+  "id": "mt276",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√45 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "5√3",
+   "√44",
+   "3√6",
+   "3√5",
+   "4√5"
+  ],
+  "answer": 3,
+  "explanation": "45 = 9 · 5 olduğundan √45 = 3√5."
+ },
+ {
+  "id": "mt277",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√48 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "3√4",
+   "4√3",
+   "4√4",
+   "√47",
+   "5√3"
+  ],
+  "answer": 1,
+  "explanation": "48 = 16 · 3 olduğundan √48 = 4√3."
+ },
+ {
+  "id": "mt278",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√50 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "5√3",
+   "5√2",
+   "6√2",
+   "2√5",
+   "√49"
+  ],
+  "answer": 1,
+  "explanation": "50 = 25 · 2 olduğundan √50 = 5√2."
+ },
+ {
+  "id": "mt279",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√72 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "√71",
+   "6√3",
+   "6√2",
+   "2√6",
+   "7√2"
+  ],
+  "answer": 2,
+  "explanation": "72 = 36 · 2 olduğundan √72 = 6√2."
+ },
+ {
+  "id": "mt280",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√75 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "3√5",
+   "√74",
+   "6√3",
+   "5√3",
+   "5√4"
+  ],
+  "answer": 3,
+  "explanation": "75 = 25 · 3 olduğundan √75 = 5√3."
+ },
+ {
+  "id": "mt281",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√98 sayısı aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "7√3",
+   "8√2",
+   "2√7",
+   "√97",
+   "7√2"
+  ],
+  "answer": 4,
+  "explanation": "98 = 49 · 2 olduğundan √98 = 7√2."
+ },
+ {
+  "id": "mt282",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "37 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Asal değildir",
+   "Asaldır",
+   "Hem asal hem çifttir",
+   "Tam kare sayıdır",
+   "Çifttir"
+  ],
+  "answer": 1,
+  "explanation": "37 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt283",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "41 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Hem asal hem çifttir",
+   "Çifttir",
+   "Tam kare sayıdır",
+   "Asal değildir",
+   "Asaldır"
+  ],
+  "answer": 4,
+  "explanation": "41 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt284",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "43 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Hem asal hem çifttir",
+   "Asaldır",
+   "Tam kare sayıdır",
+   "Çifttir",
+   "Asal değildir"
+  ],
+  "answer": 1,
+  "explanation": "43 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt285",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "51 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Hem asal hem çifttir",
+   "Tam kare sayıdır",
+   "Asaldır",
+   "Çifttir",
+   "Asal değildir"
+  ],
+  "answer": 4,
+  "explanation": "51 sayısını 3 de böler; asal değildir."
+ },
+ {
+  "id": "mt286",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "57 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Çifttir",
+   "Tam kare sayıdır",
+   "Hem asal hem çifttir",
+   "Asaldır",
+   "Asal değildir"
+  ],
+  "answer": 4,
+  "explanation": "57 sayısını 3 de böler; asal değildir."
+ },
+ {
+  "id": "mt287",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "59 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Çifttir",
+   "Tam kare sayıdır",
+   "Asaldır",
+   "Asal değildir",
+   "Hem asal hem çifttir"
+  ],
+  "answer": 2,
+  "explanation": "59 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt288",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "61 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Asal değildir",
+   "Asaldır",
+   "Çifttir",
+   "Tam kare sayıdır",
+   "Hem asal hem çifttir"
+  ],
+  "answer": 1,
+  "explanation": "61 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt289",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "63 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Tam kare sayıdır",
+   "Asaldır",
+   "Çifttir",
+   "Asal değildir",
+   "Hem asal hem çifttir"
+  ],
+  "answer": 3,
+  "explanation": "63 sayısını 3 de böler; asal değildir."
+ },
+ {
+  "id": "mt290",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "67 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Tam kare sayıdır",
+   "Çifttir",
+   "Hem asal hem çifttir",
+   "Asal değildir",
+   "Asaldır"
+  ],
+  "answer": 4,
+  "explanation": "67 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt291",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "69 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Asal değildir",
+   "Hem asal hem çifttir",
+   "Asaldır",
+   "Çifttir",
+   "Tam kare sayıdır"
+  ],
+  "answer": 0,
+  "explanation": "69 sayısını 3 de böler; asal değildir."
+ },
+ {
+  "id": "mt292",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "71 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Hem asal hem çifttir",
+   "Çifttir",
+   "Asaldır",
+   "Tam kare sayıdır",
+   "Asal değildir"
+  ],
+  "answer": 2,
+  "explanation": "71 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt293",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "87 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Asaldır",
+   "Asal değildir",
+   "Hem asal hem çifttir",
+   "Tam kare sayıdır",
+   "Çifttir"
+  ],
+  "answer": 1,
+  "explanation": "87 sayısını 3 de böler; asal değildir."
+ },
+ {
+  "id": "mt294",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "91 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Çifttir",
+   "Asaldır",
+   "Tam kare sayıdır",
+   "Asal değildir",
+   "Hem asal hem çifttir"
+  ],
+  "answer": 3,
+  "explanation": "91 sayısını 7 de böler; asal değildir."
+ },
+ {
+  "id": "mt295",
+  "subject": "matematik",
+  "topic": "Asal Sayılar",
+  "q": "97 sayısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Tam kare sayıdır",
+   "Hem asal hem çifttir",
+   "Çifttir",
+   "Asaldır",
+   "Asal değildir"
+  ],
+  "answer": 3,
+  "explanation": "97 sayısını 1 ve kendisinden başka sayı bölmez; asaldır."
+ },
+ {
+  "id": "mt296",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "7 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "7 = 3 · 2 + 1 olduğundan kalan 1 bulunur."
+ },
+ {
+  "id": "mt297",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "13 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "0",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "13 = 5 · 2 + 3 olduğundan kalan 3 bulunur."
+ },
+ {
+  "id": "mt298",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "25 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "2",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "25 = 6 · 4 + 1 olduğundan kalan 1 bulunur."
+ },
+ {
+  "id": "mt299",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "47 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "5",
+   "7",
+   "1",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "47 = 8 · 5 + 7 olduğundan kalan 7 bulunur."
+ },
+ {
+  "id": "mt300",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "100 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "8",
+   "11",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "100 = 9 · 11 + 1 olduğundan kalan 1 bulunur."
+ },
+ {
+  "id": "mt301",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "59 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "5",
+   "8",
+   "3",
+   "0",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "59 = 7 · 8 + 3 olduğundan kalan 3 bulunur."
+ },
+ {
+  "id": "mt302",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "83 sayısının 10 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "8",
+   "3",
+   "4",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "83 = 10 · 8 + 3 olduğundan kalan 3 bulunur."
+ },
+ {
+  "id": "mt303",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "125 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "11",
+   "5",
+   "0",
+   "4",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "125 = 11 · 11 + 4 olduğundan kalan 4 bulunur."
+ },
+ {
+  "id": "mt304",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "200 sayısının 13 ile bölümünden kalan kaçtır?",
+  "options": [
+   "15",
+   "5",
+   "8",
+   "6",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "200 = 13 · 15 + 5 olduğundan kalan 5 bulunur."
+ },
+ {
+  "id": "mt305",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "77 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "6",
+   "0",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "77 = 12 · 6 + 5 olduğundan kalan 5 bulunur."
+ },
+ {
+  "id": "mt306",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 5 ve y = 2 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "7",
+   "3",
+   "9",
+   "29",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "x² − y² = (x − y)(x + y) = 3 · 7 = 21."
+ },
+ {
+  "id": "mt307",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 7 ve y = 3 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "16",
+   "10",
+   "58",
+   "4",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "x² − y² = (x − y)(x + y) = 4 · 10 = 40."
+ },
+ {
+  "id": "mt308",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 9 ve y = 4 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "25",
+   "5",
+   "97",
+   "65",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "x² − y² = (x − y)(x + y) = 5 · 13 = 65."
+ },
+ {
+  "id": "mt309",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 8 ve y = 3 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "5",
+   "25",
+   "11",
+   "73",
+   "55"
+  ],
+  "answer": 4,
+  "explanation": "x² − y² = (x − y)(x + y) = 5 · 11 = 55."
+ },
+ {
+  "id": "mt310",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 10 ve y = 6 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "16",
+   "4",
+   "136",
+   "120",
+   "64"
+  ],
+  "answer": 4,
+  "explanation": "x² − y² = (x − y)(x + y) = 4 · 16 = 64."
+ },
+ {
+  "id": "mt311",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 6 ve y = 1 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "37",
+   "7",
+   "35",
+   "5",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "x² − y² = (x − y)(x + y) = 5 · 7 = 35."
+ },
+ {
+  "id": "mt312",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x = 11 ve y = 5 için x² − y² ifadesinin değeri kaçtır?",
+  "options": [
+   "96",
+   "36",
+   "16",
+   "146",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "x² − y² = (x − y)(x + y) = 6 · 16 = 96."
+ },
+ {
+  "id": "mt313",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 3x + 4 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "9",
+   "10",
+   "18",
+   "14",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "x yerine 2 yazılır: f(2) = 3 · 2 + 4 = 10."
+ },
+ {
+  "id": "mt314",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 2x + 7 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "-3",
+   "11",
+   "28",
+   "16",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "x yerine 2 yazılır: f(2) = 2 · 2 + 7 = 11."
+ },
+ {
+  "id": "mt315",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 5x + 3 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "10",
+   "17",
+   "13",
+   "25",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "x yerine 2 yazılır: f(2) = 5 · 2 + 3 = 13."
+ },
+ {
+  "id": "mt316",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 6x + 2 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "10",
+   "24",
+   "14",
+   "15",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "x yerine 2 yazılır: f(2) = 6 · 2 + 2 = 14."
+ },
+ {
+  "id": "mt317",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 4x + 9 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "-1",
+   "44",
+   "15",
+   "17",
+   "38"
+  ],
+  "answer": 3,
+  "explanation": "x yerine 2 yazılır: f(2) = 4 · 2 + 9 = 17."
+ },
+ {
+  "id": "mt318",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 8x + 5 olduğuna göre f(2) kaçtır?",
+  "options": [
+   "42",
+   "56",
+   "11",
+   "15",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "x yerine 2 yazılır: f(2) = 8 · 2 + 5 = 21."
+ },
+ {
+  "id": "mt319",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 2| = 4 denkleminin çözüm kümesindeki sayıların çarpımı kaçtır?",
+  "options": [
+   "-12",
+   "8",
+   "4",
+   "16",
+   "-4"
+  ],
+  "answer": 0,
+  "explanation": "x = 6 ya da x = -2 bulunur. Çarpım 6 · (-2) = -12."
+ },
+ {
+  "id": "mt320",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 3| = 5 denkleminin çözüm kümesindeki sayıların çarpımı kaçtır?",
+  "options": [
+   "-5",
+   "15",
+   "9",
+   "25",
+   "-16"
+  ],
+  "answer": 4,
+  "explanation": "x = 8 ya da x = -2 bulunur. Çarpım 8 · (-2) = -16."
+ },
+ {
+  "id": "mt321",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 4| = 6 denkleminin çözüm kümesindeki sayıların çarpımı kaçtır?",
+  "options": [
+   "-20",
+   "24",
+   "16",
+   "36",
+   "-6"
+  ],
+  "answer": 0,
+  "explanation": "x = 10 ya da x = -2 bulunur. Çarpım 10 · (-2) = -20."
+ },
+ {
+  "id": "mt322",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 5| = 7 denkleminin çözüm kümesindeki sayıların çarpımı kaçtır?",
+  "options": [
+   "-7",
+   "25",
+   "35",
+   "49",
+   "-24"
+  ],
+  "answer": 4,
+  "explanation": "x = 12 ya da x = -2 bulunur. Çarpım 12 · (-2) = -24."
+ },
+ {
+  "id": "mt323",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 6| = 8 denkleminin çözüm kümesindeki sayıların çarpımı kaçtır?",
+  "options": [
+   "-8",
+   "48",
+   "64",
+   "-28",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "x = 14 ya da x = -2 bulunur. Çarpım 14 · (-2) = -28."
+ },
+ {
+  "id": "mt324",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 12, s(B) = 9 ve s(A ∩ B) = 4 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "17",
+   "8",
+   "21",
+   "13",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 12 + 9 − 4 = 17."
+ },
+ {
+  "id": "mt325",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 15, s(B) = 10 ve s(A ∩ B) = 6 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "9",
+   "19",
+   "31",
+   "13",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 15 + 10 − 6 = 19."
+ },
+ {
+  "id": "mt326",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 20, s(B) = 14 ve s(A ∩ B) = 8 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "42",
+   "34",
+   "12",
+   "18",
+   "26"
+  ],
+  "answer": 4,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 20 + 14 − 8 = 26."
+ },
+ {
+  "id": "mt327",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 30, s(B) = 18 ve s(A ∩ B) = 9 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "48",
+   "57",
+   "21",
+   "30",
+   "39"
+  ],
+  "answer": 4,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 30 + 18 − 9 = 39."
+ },
+ {
+  "id": "mt328",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 25, s(B) = 17 ve s(A ∩ B) = 10 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "42",
+   "22",
+   "52",
+   "15",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 25 + 17 − 10 = 32."
+ },
+ {
+  "id": "mt329",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "s(A) = 40, s(B) = 22 ve s(A ∩ B) = 12 ise s(A ∪ B) kaçtır?",
+  "options": [
+   "62",
+   "38",
+   "50",
+   "28",
+   "74"
+  ],
+  "answer": 2,
+  "explanation": "s(A ∪ B) = s(A) + s(B) − s(A ∩ B) = 40 + 22 − 12 = 50."
+ },
+ {
+  "id": "sb001",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
+  "options": [
+   "29 Ekim 1923",
+   "30 Ağustos 1922",
+   "23 Nisan 1920",
+   "3 Mart 1924",
+   "24 Temmuz 1923"
+  ],
+  "answer": 0,
+  "explanation": "Cumhuriyet, 29 Ekim 1923’te ilan edildi ve Mustafa Kemal Atatürk ilk cumhurbaşkanı seçildi. 23 Nisan 1920’de TBMM açıldı."
+ },
+ {
+  "id": "sb002",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Büyük Millet Meclisi hangi tarihte Ankara’da açılmıştır?",
+  "options": [
+   "29 Ekim 1923",
+   "9 Eylül 1922",
+   "19 Mayıs 1919",
+   "23 Nisan 1920",
+   "30 Ağustos 1922"
+  ],
+  "answer": 3,
+  "explanation": "TBMM, 23 Nisan 1920’de Ankara’da açıldı. 19 Mayıs 1919’da ise Mustafa Kemal Samsun’a çıkarak millî mücadeleyi başlattı."
+ },
+ {
+  "id": "sb003",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Taarruz sonrası İzmir’in kurtuluşu hangi tarihte gerçekleşmiştir?",
+  "options": [
+   "30 Ağustos 1922",
+   "11 Ekim 1922",
+   "26 Ağustos 1922",
+   "24 Temmuz 1923",
+   "9 Eylül 1922"
+  ],
+  "answer": 4,
+  "explanation": "Büyük Taarruz 26 Ağustos 1922’de başladı, Başkomutanlık Meydan Muharebesi 30 Ağustos’ta kazanıldı ve İzmir 9 Eylül 1922’de kurtarıldı."
+ },
+ {
+  "id": "sb004",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Lozan Barış Antlaşması hangi yıl imzalanmıştır?",
+  "options": [
+   "1920",
+   "1922",
+   "1923",
+   "1924",
+   "1921"
+  ],
+  "answer": 2,
+  "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923’te imzalandı ve yeni Türk devletinin sınırlarını uluslararası alanda tanıttı."
+ },
+ {
+  "id": "sb005",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde İstanbul’un fethi hangi padişah döneminde gerçekleşmiştir?",
+  "options": [
+   "I. Murat",
+   "II. Mehmet",
+   "Yavuz Sultan Selim",
+   "Kanuni Sultan Süleyman",
+   "Yıldırım Bayezid"
+  ],
+  "answer": 1,
+  "explanation": "İstanbul, 1453’te II. Mehmet (Fatih Sultan Mehmet) tarafından fethedildi."
+ },
+ {
+  "id": "sb006",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Aşağıdakilerden hangisi Atatürk’ün devlet yönetimiyle ilgili yaptığı inkılaplardandır?",
+  "options": [
+   "Saltanatın kaldırılması",
+   "Soyadı Kanunu",
+   "Harf İnkılabı",
+   "Tevhid-i Tedrisat Kanunu",
+   "Ölçü birimlerinin değiştirilmesi"
+  ],
+  "answer": 0,
+  "explanation": "Saltanat, 1 Kasım 1922’de kaldırıldı; bu bir siyasi inkılaptır. Diğer seçenekler toplumsal ve eğitim alanındaki yeniliklerdir."
+ },
+ {
+  "id": "sb007",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf İnkılabı (Latin harflerinin kabulü) hangi yıl yapılmıştır?",
+  "options": [
+   "1923",
+   "1930",
+   "1934",
+   "1928",
+   "1925"
+  ],
+  "answer": 3,
+  "explanation": "Yeni Türk harfleri 1 Kasım 1928’de kabul edildi."
+ },
+ {
+  "id": "sb008",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kadınlara belediye seçimlerinde seçme ve seçilme hakkı verilmesi hangi alanda yapılan bir yeniliktir?",
+  "options": [
+   "Eğitim alanında",
+   "Siyasi alanda",
+   "Ekonomi alanında",
+   "Hukuk alanında",
+   "Kültür alanında"
+  ],
+  "answer": 1,
+  "explanation": "Seçme ve seçilme hakkı bir siyasal haktır; bu nedenle siyasi alandaki yeniliklere girer."
+ },
+ {
+  "id": "sb009",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin kurduğu ilk büyük devletlerden biri olan Büyük Hun Devleti’nin hükümdarlarından biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Karahan",
+   "Mete Han",
+   "Alp Arslan",
+   "Bilge Kağan",
+   "Bumin Kağan"
+  ],
+  "answer": 1,
+  "explanation": "Mete Han, Büyük Hun Devleti’nin en ünlü hükümdarıdır. Bumin Kağan Göktürk Devleti’nin kurucusudur."
+ },
+ {
+  "id": "sb010",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Osmanlı ve Bizans",
+   "Anadolu Selçuklu ve Moğollar",
+   "Büyük Selçuklu Devleti ve Bizans",
+   "Abbasiler ve Bizans",
+   "Karahanlılar ve Gazneliler"
+  ],
+  "answer": 2,
+  "explanation": "1071 Malazgirt Savaşı’nda Alp Arslan komutasındaki Büyük Selçuklu ordusu Bizans’ı yendi ve Anadolu’nun kapıları Türklere açıldı."
+ },
+ {
+  "id": "sb011",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en uzun akarsuyu aşağıdakilerden hangisidir?",
+  "options": [
+   "Yeşilırmak",
+   "Kızılırmak",
+   "Gediz",
+   "Sakarya",
+   "Fırat"
+  ],
+  "answer": 1,
+  "explanation": "Kızılırmak, Türkiye sınırları içinde doğup denize ulaşan en uzun akarsudur. Fırat daha uzundur ancak tamamı Türkiye’de değildir."
+ },
+ {
+  "id": "sb012",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en yüksek dağı aşağıdakilerden hangisidir?",
+  "options": [
+   "Süphan Dağı",
+   "Erciyes Dağı",
+   "Ağrı Dağı",
+   "Kaçkar Dağı",
+   "Uludağ"
+  ],
+  "answer": 2,
+  "explanation": "Ağrı Dağı yaklaşık 5137 m ile Türkiye’nin en yüksek dağıdır."
+ },
+ {
+  "id": "sb013",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin komşusu değildir?",
+  "options": [
+   "Yunanistan",
+   "Bulgaristan",
+   "Ürdün",
+   "Irak",
+   "Gürcistan"
+  ],
+  "answer": 2,
+  "explanation": "Türkiye’nin Ürdün ile kara sınırı yoktur. Diğer ülkelerle kara sınırı vardır."
+ },
+ {
+  "id": "sb014",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin en büyük gölüdür?",
+  "options": [
+   "Eğirdir Gölü",
+   "Tuz Gölü",
+   "İznik Gölü",
+   "Van Gölü",
+   "Beyşehir Gölü"
+  ],
+  "answer": 3,
+  "explanation": "Van Gölü, yüz ölçümü bakımından Türkiye’nin en büyük gölüdür. Tuz Gölü ikinci sıradadır."
+ },
+ {
+  "id": "sb015",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın Güneş çevresindeki dolanımının sonuçlarından biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Gece ile gündüzün oluşması",
+   "Mevsimlerin oluşması",
+   "Gelgit olayı",
+   "Dünya’nın şeklinin değişmesi",
+   "Yerel saat farkları"
+  ],
+  "answer": 1,
+  "explanation": "Mevsimler, eksen eğikliği ile birlikte Dünya’nın Güneş çevresinde dolanmasından oluşur. Gece-gündüz ise dönme hareketinin sonucudur."
+ },
+ {
+  "id": "sb016",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın kendi ekseni etrafındaki bir tam dönüşü yaklaşık ne kadar sürer?",
+  "options": [
+   "365 gün",
+   "30 gün",
+   "12 saat",
+   "6 saat",
+   "24 saat"
+  ],
+  "answer": 4,
+  "explanation": "Dünya, kendi ekseni etrafında bir tam dönüşünü yaklaşık 24 saatte tamamlar; bir gün bu süredir."
+ },
+ {
+  "id": "sb017",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator üzerindeki bir noktanın enlemi kaç derecedir?",
+  "options": [
+   "0°",
+   "90°",
+   "45°",
+   "23° 27′",
+   "66° 33′"
+  ],
+  "answer": 0,
+  "explanation": "Ekvator 0° enlemidir. Kutuplar ise 90° enlemindedir."
+ },
+ {
+  "id": "sb018",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’de Karadeniz iklimine özgü bir özelliktir?",
+  "options": [
+   "Her mevsim yağışlı olması",
+   "Bitki örtüsünün bozkır olması",
+   "Yazların sıcak ve kurak geçmesi",
+   "Yağışların kışın toplanması",
+   "Karasal kışların çok sert olması"
+  ],
+  "answer": 0,
+  "explanation": "Karadeniz kıyılarında yağış her mevsim görülür. Yazın kurak olması Akdeniz iklimini anlatır."
+ },
+ {
+  "id": "sb019",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+  "options": [
+   "Petrol",
+   "Doğal gaz",
+   "Uranyum",
+   "Rüzgâr",
+   "Kömür"
+  ],
+  "answer": 3,
+  "explanation": "Rüzgâr, güneş ve su gibi kaynaklar kullanılmakla tükenmediği için yenilenebilirdir. Kömür, petrol ve doğal gaz fosil yakıttır."
+ },
+ {
+  "id": "sb020",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilgi, varlık ve değer sorunlarını akıl yoluyla inceleyen disiplin aşağıdakilerden hangisidir?",
+  "options": [
+   "Matematik",
+   "Coğrafya",
+   "Fizik",
+   "Felsefe",
+   "Sosyoloji"
+  ],
+  "answer": 3,
+  "explanation": "Felsefe; varlık, bilgi ve değer gibi temel konuları akıl yürüterek ele alır."
+ },
+ {
+  "id": "sb021",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağının akıl olduğunu savunan görüşe ne ad verilir?",
+  "options": [
+   "Duyumculuk",
+   "Deneycilik (empirizm)",
+   "Akılcılık (rasyonalizm)",
+   "Şüphecilik",
+   "Kuşkuculuk"
+  ],
+  "answer": 2,
+  "explanation": "Rasyonalizm, doğru bilginin kaynağını akıl olarak görür. Empirizm ise deneyi esas alır."
+ },
+ {
+  "id": "sb022",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağının deney ve gözlem olduğunu savunan görüş aşağıdakilerden hangisidir?",
+  "options": [
+   "Kuşkuculuk",
+   "İdealizm",
+   "Sezgicilik",
+   "Deneycilik (empirizm)",
+   "Akılcılık (rasyonalizm)"
+  ],
+  "answer": 3,
+  "explanation": "Empirizm, bilginin duyu deneyiyle kazanıldığını savunur."
+ },
+ {
+  "id": "sb023",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam’ın şartları kaç tanedir?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "5",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "İslam’ın şartları beştir: kelime-i şehadet, namaz, oruç, zekât ve hac."
+ },
+ {
+  "id": "sb024",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan ayında tutulan ibadet aşağıdakilerden hangisidir?",
+  "options": [
+   "Zekât",
+   "Kurban",
+   "Hac",
+   "Oruç",
+   "Umre"
+  ],
+  "answer": 3,
+  "explanation": "Ramazan ayında oruç tutulur."
+ },
+ {
+  "id": "sb025",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an-ı Kerim kaç sûreden oluşur?",
+  "options": [
+   "99",
+   "120",
+   "110",
+   "114",
+   "124"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an-ı Kerim 114 sûreden oluşmaktadır."
+ },
+ {
+  "id": "sb026",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam’ın iman esasları kaç tanedir?",
+  "options": [
+   "9",
+   "5",
+   "3",
+   "7",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "İman esasları altıdır: Allah, melekler, kitaplar, peygamberler, ahiret ve kader."
+ },
+ {
+  "id": "fn001",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 20 m/s olan bir araç 5 saniyede kaç metre yol alır?",
+  "options": [
+   "50 m",
+   "4 m",
+   "25 m",
+   "100 m",
+   "200 m"
+  ],
+  "answer": 3,
+  "explanation": "Sabit hızlı harekette yol = hız · zaman = 20 · 5 = 100 m."
+ },
+ {
+  "id": "fn002",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan bir cisme 12 N net kuvvet uygulanırsa cismin ivmesi kaç m/s² olur?",
+  "options": [
+   "8",
+   "3",
+   "4",
+   "2",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "F = m · a olduğundan a = 12 / 4 = 3 m/s²."
+ },
+ {
+  "id": "fn003",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi skaler bir büyüklüktür?",
+  "options": [
+   "Yer değiştirme",
+   "Kuvvet",
+   "Kütle",
+   "Hız",
+   "İvme"
+  ],
+  "answer": 2,
+  "explanation": "Kütle yalnızca büyüklükle ifade edilir. Kuvvet, hız, yer değiştirme ve ivme yönlüdür, yani vektörel büyüklüktür."
+ },
+ {
+  "id": "fn004",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akımının birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Amper",
+   "Joule",
+   "Ohm",
+   "Watt",
+   "Volt"
+  ],
+  "answer": 0,
+  "explanation": "Akım amper (A), potansiyel fark volt (V), direnç ohm (Ω), güç watt (W), enerji joule (J) ile ölçülür."
+ },
+ {
+  "id": "fn005",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Potansiyel farkı 12 V olan bir devreden 3 A akım geçiyorsa direnç kaç ohmdur?",
+  "options": [
+   "36",
+   "9",
+   "4",
+   "0,25",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Ohm Yasası: R = V / I = 12 / 3 = 4 Ω."
+ },
+ {
+  "id": "fn006",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses dalgaları hangi ortamda yayılamaz?",
+  "options": [
+   "Tahtada",
+   "Boşlukta",
+   "Havada",
+   "Suda",
+   "Çelikte"
+  ],
+  "answer": 1,
+  "explanation": "Ses mekanik bir dalgadır ve yayılmak için maddesel ortama ihtiyaç duyar; boşlukta yayılamaz."
+ },
+ {
+  "id": "fn007",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi basıncı artırmak için uygulanan yöntemlerden biridir?",
+  "options": [
+   "Kuvvetin uygulandığı yüzey alanını küçültmek",
+   "Yüzey alanını büyütmek",
+   "Kuvveti azaltmak",
+   "Cismi hafifletmek",
+   "Yüzeyi pürüzlü yapmak"
+  ],
+  "answer": 0,
+  "explanation": "Basınç P = F / A olduğundan alan küçüldükçe basınç artar."
+ },
+ {
+  "id": "fn008",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan bir cisim 10 m yükseklikte ise yer çekimi potansiyel enerjisi kaç joule’dür? (g = 10 m/s²)",
+  "options": [
+   "100",
+   "400",
+   "20",
+   "200",
+   "120"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 2 · 10 · 10 = 200 J."
+ },
+ {
+  "id": "fn009",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Suyun kimyasal formülü aşağıdakilerden hangisidir?",
+  "options": [
+   "O₂",
+   "NaCl",
+   "H₂O",
+   "CO₂",
+   "H₂O₂"
+  ],
+  "answer": 2,
+  "explanation": "Su, iki hidrojen ve bir oksijen atomundan oluşur: H₂O."
+ },
+ {
+  "id": "fn010",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda atom numarası 1 olan element hangisidir?",
+  "options": [
+   "Hidrojen",
+   "Oksijen",
+   "Karbon",
+   "Helyum",
+   "Lityum"
+  ],
+  "answer": 0,
+  "explanation": "Hidrojenin atom numarası 1’dir. Helyum 2, lityum 3, karbon 6, oksijen 8’dir."
+ },
+ {
+  "id": "fn011",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir atomun çekirdeğinde bulunan yüksüz tanecik aşağıdakilerden hangisidir?",
+  "options": [
+   "Katyon",
+   "Anyon",
+   "Elektron",
+   "Proton",
+   "Nötron"
+  ],
+  "answer": 4,
+  "explanation": "Çekirdekte pozitif yüklü protonlar ve yüksüz nötronlar bulunur. Elektronlar çekirdeğin dışındadır."
+ },
+ {
+  "id": "fn012",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi fiziksel değişimdir?",
+  "options": [
+   "Buzun erimesi",
+   "Sütün ekşimesi",
+   "Demirin paslanması",
+   "Odunun yanması",
+   "Yemeğin bozulması"
+  ],
+  "answer": 0,
+  "explanation": "Buzun erimesinde maddenin yalnızca hâli değişir, yeni madde oluşmaz. Diğerleri kimyasal değişimdir."
+ },
+ {
+  "id": "fn013",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi saf madde değildir?",
+  "options": [
+   "Hava",
+   "Su",
+   "Altın",
+   "Oksijen",
+   "Demir"
+  ],
+  "answer": 0,
+  "explanation": "Hava, azot, oksijen ve diğer gazların karışımıdır. Su bileşik; altın, oksijen ve demir elementtir."
+ },
+ {
+  "id": "fn014",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 7’den küçük olan çözeltiler için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Nötrdür",
+   "Baziktir",
+   "Asidiktir",
+   "Tuzludur",
+   "Saf sudur"
+  ],
+  "answer": 2,
+  "explanation": "pH 7’den küçükse çözelti asidik, 7’den büyükse bazik, 7’ye eşitse nötrdür."
+ },
+ {
+  "id": "fn015",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzunun kimyasal formülü aşağıdakilerden hangisidir?",
+  "options": [
+   "KCl",
+   "NaCl",
+   "CaCO₃",
+   "HCl",
+   "NaOH"
+  ],
+  "answer": 1,
+  "explanation": "Sofra tuzu sodyum klorür, yani NaCl’dir."
+ },
+ {
+  "id": "fn016",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrenin enerji santrali olarak bilinen organel hangisidir?",
+  "options": [
+   "Ribozom",
+   "Golgi aygıtı",
+   "Koful",
+   "Mitokondri",
+   "Çekirdek"
+  ],
+  "answer": 3,
+  "explanation": "Mitokondri, hücresel solunumla ATP üretir; bu yüzden hücrenin enerji santrali denir."
+ },
+ {
+  "id": "fn017",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde fotosentezin gerçekleştiği organel hangisidir?",
+  "options": [
+   "Ribozom",
+   "Kloroplast",
+   "Mitokondri",
+   "Koful",
+   "Lizozom"
+  ],
+  "answer": 1,
+  "explanation": "Fotosentez, klorofil içeren kloroplastlarda gerçekleşir."
+ },
+ {
+  "id": "fn018",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Proteinlerin sentezlendiği organel aşağıdakilerden hangisidir?",
+  "options": [
+   "Golgi aygıtı",
+   "Ribozom",
+   "Koful",
+   "Lizozom",
+   "Sentrozom"
+  ],
+  "answer": 1,
+  "explanation": "Protein sentezi ribozomlarda yapılır."
+ },
+ {
+  "id": "fn019",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kanı vücuda pompalayan organ aşağıdakilerden hangisidir?",
+  "options": [
+   "Mide",
+   "Kalp",
+   "Böbrek",
+   "Akciğer",
+   "Karaciğer"
+  ],
+  "answer": 1,
+  "explanation": "Kalp, kanı damarlar yoluyla tüm vücuda pompalar."
+ },
+ {
+  "id": "fn020",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudunda gaz alışverişinin gerçekleştiği yapı hangisidir?",
+  "options": [
+   "Karaciğer",
+   "Akciğer alveolleri",
+   "Böbrek",
+   "Bağırsak",
+   "Mide"
+  ],
+  "answer": 1,
+  "explanation": "Oksijen ve karbondioksit değişimi akciğerlerdeki alveollerde olur."
+ },
+ {
+  "id": "fn021",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA’nın yapısında bulunan bazlardan biri aşağıdakilerden hangisi değildir?",
+  "options": [
+   "Sitozin",
+   "Urasil",
+   "Guanin",
+   "Adenin",
+   "Timin"
+  ],
+  "answer": 1,
+  "explanation": "DNA’da adenin, timin, guanin ve sitozin bulunur. Urasil RNA’da bulunur."
+ },
+ {
+  "id": "fn022",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi bir besin zincirinde üretici konumundadır?",
+  "options": [
+   "Yeşil bitki",
+   "Kartal",
+   "Mantar",
+   "Kurt",
+   "Tavşan"
+  ],
+  "answer": 0,
+  "explanation": "Fotosentezle kendi besinini yapan yeşil bitkiler üreticidir."
+ },
+ {
+  "id": "fn023",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kan şekerini düşüren hormon hangisidir?",
+  "options": [
+   "Tiroksin",
+   "Adrenalin",
+   "Büyüme hormonu",
+   "Östrojen",
+   "İnsülin"
+  ],
+  "answer": 4,
+  "explanation": "İnsülin pankreasta üretilir ve kan şekerini düşürür."
+ },
+ {
+  "id": "fn024",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre bölünmesi sonucu ana hücre ile aynı kromozom sayısına sahip iki hücre oluşturan bölünme hangisidir?",
+  "options": [
+   "Çimlenme",
+   "Mitoz",
+   "Mayoz",
+   "Döllenme",
+   "Eşeysiz üreme"
+  ],
+  "answer": 1,
+  "explanation": "Mitozda kromozom sayısı korunur. Mayozda ise yarıya iner."
+ },
+ {
+  "id": "fn025",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın boşluktaki hızı yaklaşık kaç km/s’dir?",
+  "options": [
+   "3 000 000",
+   "3 000",
+   "30 000",
+   "150 000",
+   "300 000"
+  ],
+  "answer": 4,
+  "explanation": "Işığın boşluktaki hızı yaklaşık 300 000 km/s’dir."
+ },
+ {
+  "id": "fn026",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun deniz seviyesinde kaynama sıcaklığı kaç °C’dir?",
+  "options": [
+   "50",
+   "120",
+   "100",
+   "0",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "Su, deniz seviyesindeki normal basınçta 100 °C’de kaynar."
+ },
+ {
+  "id": "fn027",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi soy gazdır?",
+  "options": [
+   "Oksijen",
+   "Klor",
+   "Neon",
+   "Azot",
+   "Hidrojen"
+  ],
+  "answer": 2,
+  "explanation": "Helyum, neon, argon gibi gazlar soy gazlardır. Diğerleri ise iki atomlu moleküller oluşturur."
+ },
+ {
+  "id": "fg001",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 10 m/s hızla giden bir cisim 6 saniyede kaç metre yol alır?",
+  "options": [
+   "60",
+   "16",
+   "30",
+   "120",
+   "66"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · zaman = 10 · 6 = 60 m."
+ },
+ {
+  "id": "fg002",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 15 m/s hızla giden bir cisim 8 saniyede kaç metre yol alır?",
+  "options": [
+   "120",
+   "128",
+   "23",
+   "60",
+   "240"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · zaman = 15 · 8 = 120 m."
+ },
+ {
+  "id": "fg003",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 25 m/s hızla giden bir cisim 4 saniyede kaç metre yol alır?",
+  "options": [
+   "104",
+   "100",
+   "29",
+   "200",
+   "50"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · zaman = 25 · 4 = 100 m."
+ },
+ {
+  "id": "fg004",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 30 m/s hızla giden bir cisim 12 saniyede kaç metre yol alır?",
+  "options": [
+   "42",
+   "360",
+   "720",
+   "372",
+   "180"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · zaman = 30 · 12 = 360 m."
+ },
+ {
+  "id": "fg005",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 12 m/s hızla giden bir cisim 15 saniyede kaç metre yol alır?",
+  "options": [
+   "90",
+   "195",
+   "27",
+   "360",
+   "180"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · zaman = 12 · 15 = 180 m."
+ },
+ {
+  "id": "fg006",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 18 m/s hızla giden bir cisim 5 saniyede kaç metre yol alır?",
+  "options": [
+   "23",
+   "90",
+   "45",
+   "95",
+   "180"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · zaman = 18 · 5 = 90 m."
+ },
+ {
+  "id": "fg007",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 40 m/s hızla giden bir cisim 3 saniyede kaç metre yol alır?",
+  "options": [
+   "123",
+   "60",
+   "43",
+   "120",
+   "240"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · zaman = 40 · 3 = 120 m."
+ },
+ {
+  "id": "fg008",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 8 m/s hızla giden bir cisim 25 saniyede kaç metre yol alır?",
+  "options": [
+   "200",
+   "225",
+   "400",
+   "100",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · zaman = 8 · 25 = 200 m."
+ },
+ {
+  "id": "fg009",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 60 m/s hızla giden bir cisim 2 saniyede kaç metre yol alır?",
+  "options": [
+   "62",
+   "122",
+   "120",
+   "240",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · zaman = 60 · 2 = 120 m."
+ },
+ {
+  "id": "fg010",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 5 m/s hızla giden bir cisim 36 saniyede kaç metre yol alır?",
+  "options": [
+   "90",
+   "216",
+   "360",
+   "41",
+   "180"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · zaman = 5 · 36 = 180 m."
+ },
+ {
+  "id": "fg011",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan bir cisme 3 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "8",
+   "3",
+   "6",
+   "5",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "F = m · a = 2 · 3 = 6 N."
+ },
+ {
+  "id": "fg012",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan bir cisme 4 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "25",
+   "9",
+   "40",
+   "20",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a = 5 · 4 = 20 N."
+ },
+ {
+  "id": "fg013",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 10 kg olan bir cisme 2 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "10",
+   "40",
+   "30",
+   "12",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "F = m · a = 10 · 2 = 20 N."
+ },
+ {
+  "id": "fg014",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan bir cisme 6 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "12",
+   "10",
+   "48",
+   "24",
+   "28"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a = 4 · 6 = 24 N."
+ },
+ {
+  "id": "fg015",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan bir cisme 8 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "24",
+   "12",
+   "48",
+   "11",
+   "27"
+  ],
+  "answer": 0,
+  "explanation": "F = m · a = 3 · 8 = 24 N."
+ },
+ {
+  "id": "fg016",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 8 kg olan bir cisme 5 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "48",
+   "40",
+   "13",
+   "20",
+   "80"
+  ],
+  "answer": 1,
+  "explanation": "F = m · a = 8 · 5 = 40 N."
+ },
+ {
+  "id": "fg017",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 6 kg olan bir cisme 7 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "84",
+   "13",
+   "48",
+   "42",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a = 6 · 7 = 42 N."
+ },
+ {
+  "id": "fg018",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 12 kg olan bir cisme 3 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "48",
+   "15",
+   "36",
+   "18",
+   "72"
+  ],
+  "answer": 2,
+  "explanation": "F = m · a = 12 · 3 = 36 N."
+ },
+ {
+  "id": "fg019",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 7 kg olan bir cisme 4 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "56",
+   "35",
+   "11",
+   "14",
+   "28"
+  ],
+  "answer": 4,
+  "explanation": "F = m · a = 7 · 4 = 28 N."
+ },
+ {
+  "id": "fg020",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 9 kg olan bir cisme 5 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
+  "options": [
+   "45",
+   "54",
+   "14",
+   "90",
+   "46"
+  ],
+  "answer": 0,
+  "explanation": "F = m · a = 9 · 5 = 45 N."
+ },
+ {
+  "id": "fg021",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 12 V, üzerinden geçen akım 3 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "9",
+   "4",
+   "15",
+   "3",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Ohm Yasası: R = V / I = 12 / 3 = 4 Ω."
+ },
+ {
+  "id": "fg022",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 24 V, üzerinden geçen akım 6 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "4",
+   "144",
+   "6",
+   "18",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Ohm Yasası: R = V / I = 24 / 6 = 4 Ω."
+ },
+ {
+  "id": "fg023",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 20 V, üzerinden geçen akım 4 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "4",
+   "80",
+   "5",
+   "24",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Ohm Yasası: R = V / I = 20 / 4 = 5 Ω."
+ },
+ {
+  "id": "fg024",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 30 V, üzerinden geçen akım 5 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "5",
+   "25",
+   "35",
+   "150",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Ohm Yasası: R = V / I = 30 / 5 = 6 Ω."
+ },
+ {
+  "id": "fg025",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 18 V, üzerinden geçen akım 9 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "27",
+   "162",
+   "9",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ohm Yasası: R = V / I = 18 / 9 = 2 Ω."
+ },
+ {
+  "id": "fg026",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 36 V, üzerinden geçen akım 12 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "432",
+   "3",
+   "12",
+   "24",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "Ohm Yasası: R = V / I = 36 / 12 = 3 Ω."
+ },
+ {
+  "id": "fg027",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 15 V, üzerinden geçen akım 5 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "5",
+   "20",
+   "75",
+   "3",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Ohm Yasası: R = V / I = 15 / 5 = 3 Ω."
+ },
+ {
+  "id": "fg028",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 40 V, üzerinden geçen akım 8 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "48",
+   "5",
+   "320",
+   "32",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Ohm Yasası: R = V / I = 40 / 8 = 5 Ω."
+ },
+ {
+  "id": "fg029",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 9 V, üzerinden geçen akım 3 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "3",
+   "6",
+   "12",
+   "27",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ohm Yasası: R = V / I = 9 / 3 = 3 Ω."
+ },
+ {
+  "id": "fg030",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uçları arasındaki potansiyel fark 60 V, üzerinden geçen akım 10 A olan direncin değeri kaç Ω’dur?",
+  "options": [
+   "6",
+   "50",
+   "70",
+   "600",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Ohm Yasası: R = V / I = 60 / 10 = 6 Ω."
+ },
+ {
+  "id": "fg031",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan bir cisim yerden 5 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "25",
+   "1000",
+   "50",
+   "100",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
+ },
+ {
+  "id": "fg032",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan bir cisim yerden 10 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "50",
+   "400",
+   "4000",
+   "40",
+   "200"
+  ],
+  "answer": 1,
+  "explanation": "Ep = m · g · h = 4 · 10 · 10 = 400 J."
+ },
+ {
+  "id": "fg033",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan bir cisim yerden 8 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "200",
+   "400",
+   "58",
+   "4000",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Ep = m · g · h = 5 · 10 · 8 = 400 J."
+ },
+ {
+  "id": "fg034",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan bir cisim yerden 20 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "60",
+   "6000",
+   "300",
+   "600",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 3 · 10 · 20 = 600 J."
+ },
+ {
+  "id": "fg035",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 10 kg olan bir cisim yerden 4 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "200",
+   "104",
+   "4000",
+   "40",
+   "400"
+  ],
+  "answer": 4,
+  "explanation": "Ep = m · g · h = 10 · 10 · 4 = 400 J."
+ },
+ {
+  "id": "fg036",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 6 kg olan bir cisim yerden 15 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "75",
+   "90",
+   "9000",
+   "900",
+   "450"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 6 · 10 · 15 = 900 J."
+ },
+ {
+  "id": "fg037",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 8 kg olan bir cisim yerden 5 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "200",
+   "4000",
+   "40",
+   "400",
+   "85"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 8 · 10 · 5 = 400 J."
+ },
+ {
+  "id": "fg038",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 1 kg olan bir cisim yerden 30 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "30",
+   "150",
+   "40",
+   "300",
+   "3000"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 1 · 10 · 30 = 300 J."
+ },
+ {
+  "id": "fg039",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan bir cisim yerden 12 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "600",
+   "62",
+   "300",
+   "60",
+   "6000"
+  ],
+  "answer": 0,
+  "explanation": "Ep = m · g · h = 5 · 10 · 12 = 600 J."
+ },
+ {
+  "id": "fg040",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan bir cisim yerden 25 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "50",
+   "45",
+   "250",
+   "500",
+   "5000"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h = 2 · 10 · 25 = 500 J."
+ },
+ {
+  "id": "fg041",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "60 N’luk kuvvet 3 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "180",
+   "63",
+   "20",
+   "57",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Basınç = kuvvet / alan = 60 / 3 = 20 Pa."
+ },
+ {
+  "id": "fg042",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 N’luk kuvvet 5 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "20",
+   "105",
+   "500",
+   "5",
+   "95"
+  ],
+  "answer": 0,
+  "explanation": "Basınç = kuvvet / alan = 100 / 5 = 20 Pa."
+ },
+ {
+  "id": "fg043",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "80 N’luk kuvvet 4 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "4",
+   "20",
+   "320",
+   "76",
+   "84"
+  ],
+  "answer": 1,
+  "explanation": "Basınç = kuvvet / alan = 80 / 4 = 20 Pa."
+ },
+ {
+  "id": "fg044",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "120 N’luk kuvvet 6 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "114",
+   "6",
+   "20",
+   "720",
+   "126"
+  ],
+  "answer": 2,
+  "explanation": "Basınç = kuvvet / alan = 120 / 6 = 20 Pa."
+ },
+ {
+  "id": "fg045",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "200 N’luk kuvvet 8 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "8",
+   "25",
+   "208",
+   "192",
+   "1600"
+  ],
+  "answer": 1,
+  "explanation": "Basınç = kuvvet / alan = 200 / 8 = 25 Pa."
+ },
+ {
+  "id": "fg046",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "90 N’luk kuvvet 3 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "30",
+   "93",
+   "270",
+   "3",
+   "87"
+  ],
+  "answer": 0,
+  "explanation": "Basınç = kuvvet / alan = 90 / 3 = 30 Pa."
+ },
+ {
+  "id": "fg047",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "150 N’luk kuvvet 5 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "750",
+   "155",
+   "5",
+   "145",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "Basınç = kuvvet / alan = 150 / 5 = 30 Pa."
+ },
+ {
+  "id": "fg048",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "48 N’luk kuvvet 6 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
+  "options": [
+   "54",
+   "6",
+   "42",
+   "288",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "Basınç = kuvvet / alan = 48 / 6 = 8 Pa."
+ },
+ {
+  "id": "fg049",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cisim 3 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "9",
+   "3",
+   "18",
+   "6",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 2 · 3² = 9 J."
+ },
+ {
+  "id": "fg050",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan cisim 5 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "200",
+   "10",
+   "20",
+   "50",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 4 · 5² = 50 J."
+ },
+ {
+  "id": "fg051",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 6 kg olan cisim 2 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "8",
+   "6",
+   "12",
+   "48",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 6 · 2² = 12 J."
+ },
+ {
+  "id": "fg052",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 10 kg olan cisim 4 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "20",
+   "40",
+   "80",
+   "160",
+   "320"
+  ],
+  "answer": 2,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 10 · 4² = 80 J."
+ },
+ {
+  "id": "fg053",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 8 kg olan cisim 3 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "24",
+   "36",
+   "12",
+   "72",
+   "144"
+  ],
+  "answer": 1,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 8 · 3² = 36 J."
+ },
+ {
+  "id": "fg054",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan cisim 6 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "30",
+   "15",
+   "90",
+   "180",
+   "360"
+  ],
+  "answer": 2,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 5 · 6² = 90 J."
+ },
+ {
+  "id": "fg055",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan cisim 10 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "600",
+   "30",
+   "15",
+   "300",
+   "150"
+  ],
+  "answer": 4,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 3 · 10² = 150 J."
+ },
+ {
+  "id": "fg056",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cisim 12 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
+  "options": [
+   "144",
+   "288",
+   "24",
+   "12",
+   "576"
+  ],
+  "answer": 0,
+  "explanation": "Ek = 1/2 · m · v² = 1/2 · 2 · 12² = 144 J."
+ },
+ {
+  "id": "fg057",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 200 g, hacmi 50 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "4",
+   "1/4",
+   "10000",
+   "150",
+   "250"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 200 / 50 = 4 g/cm³."
+ },
+ {
+  "id": "fg058",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 120 g, hacmi 40 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "1/3",
+   "3",
+   "80",
+   "4800",
+   "160"
+  ],
+  "answer": 1,
+  "explanation": "Yoğunluk = kütle / hacim = 120 / 40 = 3 g/cm³."
+ },
+ {
+  "id": "fg059",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 90 g, hacmi 30 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "3",
+   "2700",
+   "120",
+   "1/3",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 90 / 30 = 3 g/cm³."
+ },
+ {
+  "id": "fg060",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 300 g, hacmi 100 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "3",
+   "30000",
+   "400",
+   "1/3",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 300 / 100 = 3 g/cm³."
+ },
+ {
+  "id": "fg061",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 160 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "8",
+   "1/8",
+   "180",
+   "3200",
+   "140"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 160 / 20 = 8 g/cm³."
+ },
+ {
+  "id": "fg062",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 450 g, hacmi 150 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "300",
+   "67500",
+   "600",
+   "1/3",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Yoğunluk = kütle / hacim = 450 / 150 = 3 g/cm³."
+ },
+ {
+  "id": "fg063",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 80 g, hacmi 16 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "5",
+   "64",
+   "96",
+   "1280",
+   "1/5"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 80 / 16 = 5 g/cm³."
+ },
+ {
+  "id": "fg064",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 240 g, hacmi 60 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "4",
+   "180",
+   "14400",
+   "1/4",
+   "300"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk = kütle / hacim = 240 / 60 = 4 g/cm³."
+ },
+ {
+  "id": "fg065",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 6 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Oksijen",
+   "Klor",
+   "Karbon",
+   "Sodyum",
+   "Magnezyum"
+  ],
+  "answer": 2,
+  "explanation": "Periyodik tabloda atom numarası 6 olan element karbon’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg066",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 8 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Magnezyum",
+   "Klor",
+   "Sodyum",
+   "Oksijen",
+   "Karbon"
+  ],
+  "answer": 3,
+  "explanation": "Periyodik tabloda atom numarası 8 olan element oksijen’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg067",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Oksijen",
+   "Karbon",
+   "Klor",
+   "Magnezyum",
+   "Sodyum"
+  ],
+  "answer": 4,
+  "explanation": "Periyodik tabloda atom numarası 11 olan element sodyum’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg068",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Karbon",
+   "Magnezyum",
+   "Klor",
+   "Oksijen",
+   "Sodyum"
+  ],
+  "answer": 2,
+  "explanation": "Periyodik tabloda atom numarası 17 olan element klor’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg069",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 12 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Klor",
+   "Sodyum",
+   "Karbon",
+   "Magnezyum",
+   "Oksijen"
+  ],
+  "answer": 3,
+  "explanation": "Periyodik tabloda atom numarası 12 olan element magnezyum’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg070",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 20 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Sodyum",
+   "Oksijen",
+   "Klor",
+   "Kalsiyum",
+   "Karbon"
+  ],
+  "answer": 3,
+  "explanation": "Periyodik tabloda atom numarası 20 olan element kalsiyum’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg071",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 7 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Oksijen",
+   "Karbon",
+   "Klor",
+   "Azot",
+   "Sodyum"
+  ],
+  "answer": 3,
+  "explanation": "Periyodik tabloda atom numarası 7 olan element azot’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg072",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 10 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Sodyum",
+   "Karbon",
+   "Klor",
+   "Neon",
+   "Oksijen"
+  ],
+  "answer": 3,
+  "explanation": "Periyodik tabloda atom numarası 10 olan element neon’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
+ },
+ {
+  "id": "fg073",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 6, nötron sayısı 6 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "6",
+   "1",
+   "12",
+   "18",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "Kütle numarası = proton + nötron = 6 + 6 = 12."
+ },
+ {
+  "id": "fg074",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 8, nötron sayısı 8 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "16",
+   "8",
+   "17",
+   "24",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Kütle numarası = proton + nötron = 8 + 8 = 16."
+ },
+ {
+  "id": "fg075",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 11, nötron sayısı 12 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "22",
+   "2",
+   "23",
+   "11",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Kütle numarası = proton + nötron = 11 + 12 = 23."
+ },
+ {
+  "id": "fg076",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 17, nötron sayısı 18 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "34",
+   "18",
+   "2",
+   "17",
+   "35"
+  ],
+  "answer": 4,
+  "explanation": "Kütle numarası = proton + nötron = 17 + 18 = 35."
+ },
+ {
+  "id": "fg077",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 12, nötron sayısı 12 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "12",
+   "1",
+   "24",
+   "36",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "Kütle numarası = proton + nötron = 12 + 12 = 24."
+ },
+ {
+  "id": "fg078",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 20, nötron sayısı 20 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "60",
+   "1",
+   "20",
+   "40",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Kütle numarası = proton + nötron = 20 + 20 = 40."
+ },
+ {
+  "id": "fg079",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 7, nötron sayısı 7 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "14",
+   "7",
+   "21",
+   "1",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "Kütle numarası = proton + nötron = 7 + 7 = 14."
+ },
+ {
+  "id": "fg080",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 26, nötron sayısı 30 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "56",
+   "30",
+   "5",
+   "26",
+   "52"
+  ],
+  "answer": 0,
+  "explanation": "Kütle numarası = proton + nötron = 26 + 30 = 56."
+ },
+ {
+  "id": "fg081",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 13, nötron sayısı 14 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "26",
+   "13",
+   "27",
+   "2",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "Kütle numarası = proton + nötron = 13 + 14 = 27."
+ },
+ {
+  "id": "fg082",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 15, nötron sayısı 16 olan nötr bir atomun kütle numarası kaçtır?",
+  "options": [
+   "16",
+   "30",
+   "2",
+   "31",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Kütle numarası = proton + nötron = 15 + 16 = 31."
+ },
+ {
+  "id": "fg083",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 11, elektron sayısı 10 olan taneciğin yükü nedir?",
+  "options": [
+   "+2",
+   "0",
+   "+3",
+   "+1",
+   "−1"
+  ],
+  "answer": 3,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 11 − 10 = +1."
+ },
+ {
+  "id": "fg084",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 17, elektron sayısı 18 olan taneciğin yükü nedir?",
+  "options": [
+   "+1",
+   "0",
+   "+3",
+   "−1",
+   "−2"
+  ],
+  "answer": 3,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 17 − 18 = −1."
+ },
+ {
+  "id": "fg085",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 12, elektron sayısı 10 olan taneciğin yükü nedir?",
+  "options": [
+   "+1",
+   "−1",
+   "+3",
+   "+2",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 12 − 10 = +2."
+ },
+ {
+  "id": "fg086",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 8, elektron sayısı 10 olan taneciğin yükü nedir?",
+  "options": [
+   "0",
+   "−1",
+   "−2",
+   "+3",
+   "+1"
+  ],
+  "answer": 2,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 8 − 10 = −2."
+ },
+ {
+  "id": "fg087",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 13, elektron sayısı 10 olan taneciğin yükü nedir?",
+  "options": [
+   "+3",
+   "−1",
+   "−3",
+   "+1",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 13 − 10 = +3."
+ },
+ {
+  "id": "fg088",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 16, elektron sayısı 18 olan taneciğin yükü nedir?",
+  "options": [
+   "+3",
+   "−2",
+   "0",
+   "−1",
+   "+1"
+  ],
+  "answer": 1,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 16 − 18 = −2."
+ },
+ {
+  "id": "fg089",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 20, elektron sayısı 18 olan taneciğin yükü nedir?",
+  "options": [
+   "−1",
+   "+1",
+   "+3",
+   "+2",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 20 − 18 = +2."
+ },
+ {
+  "id": "fg090",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayısı 9, elektron sayısı 10 olan taneciğin yükü nedir?",
+  "options": [
+   "0",
+   "+1",
+   "+3",
+   "−2",
+   "−1"
+  ],
+  "answer": 4,
+  "explanation": "Yük = proton sayısı − elektron sayısı = 9 − 10 = −1."
+ },
+ {
+  "id": "fg091",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 36 g olan bir maddenin mol kütlesi 18 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "18",
+   "2",
+   "1/2",
+   "54",
+   "648"
+  ],
+  "answer": 1,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 36 / 18 = 2."
+ },
+ {
+  "id": "fg092",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 44 g olan bir maddenin mol kütlesi 22 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "22",
+   "968",
+   "1/2",
+   "2",
+   "66"
+  ],
+  "answer": 3,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 44 / 22 = 2."
+ },
+ {
+  "id": "fg093",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 64 g olan bir maddenin mol kütlesi 32 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "2048",
+   "96",
+   "2",
+   "32",
+   "1/2"
+  ],
+  "answer": 2,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 64 / 32 = 2."
+ },
+ {
+  "id": "fg094",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 90 g olan bir maddenin mol kütlesi 18 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "5",
+   "1620",
+   "108",
+   "72",
+   "1/5"
+  ],
+  "answer": 0,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 90 / 18 = 5."
+ },
+ {
+  "id": "fg095",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 100 g olan bir maddenin mol kütlesi 20 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "1/5",
+   "5",
+   "120",
+   "80",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 100 / 20 = 5."
+ },
+ {
+  "id": "fg096",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 54 g olan bir maddenin mol kütlesi 27 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "2",
+   "27",
+   "1458",
+   "1/2",
+   "81"
+  ],
+  "answer": 0,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 54 / 27 = 2."
+ },
+ {
+  "id": "fg097",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 60 g olan bir maddenin mol kütlesi 30 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "1/2",
+   "2",
+   "1800",
+   "90",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 60 / 30 = 2."
+ },
+ {
+  "id": "fg098",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlesi 88 g olan bir maddenin mol kütlesi 44 g/mol ise kaç mol madde vardır?",
+  "options": [
+   "132",
+   "3872",
+   "2",
+   "44",
+   "1/2"
+  ],
+  "answer": 2,
+  "explanation": "Mol sayısı = kütle / mol kütlesi = 88 / 44 = 2."
+ },
+ {
+  "id": "fg099",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 2 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "8",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^2 = 4."
+ },
+ {
+  "id": "fg100",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 3 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "9",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^3 = 8."
+ },
+ {
+  "id": "fg101",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 4 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "15",
+   "32",
+   "8",
+   "4",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^4 = 16."
+ },
+ {
+  "id": "fg102",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 5 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "25",
+   "32",
+   "10",
+   "31",
+   "64"
+  ],
+  "answer": 1,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^5 = 32."
+ },
+ {
+  "id": "fg103",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 6 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "36",
+   "64",
+   "128",
+   "12",
+   "63"
+  ],
+  "answer": 1,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^6 = 64."
+ },
+ {
+  "id": "fg104",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 8 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "255",
+   "256",
+   "16",
+   "512",
+   "64"
+  ],
+  "answer": 1,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^8 = 256."
+ },
+ {
+  "id": "fg105",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitozla 10 kez art arda bölünürse kaç hücre oluşur?",
+  "options": [
+   "1024",
+   "1023",
+   "100",
+   "20",
+   "2048"
+  ],
+  "answer": 0,
+  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^10 = 1024."
+ },
+ {
+  "id": "fg106",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 4 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "2",
+   "8",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 4 / 2 = 2."
+ },
+ {
+  "id": "fg107",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 6 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "6",
+   "12",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 6 / 2 = 3."
+ },
+ {
+  "id": "fg108",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 8 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "16",
+   "2",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 8 / 2 = 4."
+ },
+ {
+  "id": "fg109",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 10 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "6",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 10 / 2 = 5."
+ },
+ {
+  "id": "fg110",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 12 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "3",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 12 / 2 = 6."
+ },
+ {
+  "id": "fg111",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 16 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "32",
+   "16",
+   "8",
+   "4",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 16 / 2 = 8."
+ },
+ {
+  "id": "fg112",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 20 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "10",
+   "40",
+   "5",
+   "20",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 20 / 2 = 10."
+ },
+ {
+  "id": "fg113",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 22 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "44",
+   "11",
+   "13",
+   "12",
+   "22"
+  ],
+  "answer": 1,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 22 / 2 = 11."
+ },
+ {
+  "id": "fg114",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 23 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "11",
+   "46",
+   "12",
+   "23",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 23 / 2 = 11."
+ },
+ {
+  "id": "fg115",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 46 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "23",
+   "25",
+   "92",
+   "46",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 46 / 2 = 23."
+ },
+ {
+  "id": "fg116",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kromozom sayısı 2n = 48 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
+  "options": [
+   "96",
+   "24",
+   "25",
+   "48",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Mayozda kromozom sayısı yarıya iner: 48 / 2 = 24."
  }
 ]

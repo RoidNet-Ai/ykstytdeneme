@@ -6,7 +6,6 @@ from PIL import Image, ImageDraw, ImageFont
 SRC = '/tmp/yks_shots'
 OUT = 'store/screenshots'
 FONT = 'test/fonts/InterVariable.ttf'
-W, H = 1080, 1920
 SHOTS = [
     ('01_home', 'Hazırlığını tek ekranda gör'),
     ('02_topics', 'Konu konu TYT soru çöz'),
@@ -27,36 +26,72 @@ def font(size):
 
 
 os.makedirs(OUT, exist_ok=True)
-for i, (name, head) in enumerate(SHOTS, 1):
+
+
+def frame(W, H, prefix):
+    k = W / 1080
+    for i, (name, head) in enumerate(SHOTS, 1):
+        bg = Image.new('RGB', (W, H))
+        d = ImageDraw.Draw(bg)
+        for y in range(H):
+            t = y / H
+            d.line([(0, y), (W, y)], fill=(int(18 + 14 * t), int(30 + 22 * t), int(78 + 50 * t)))
+        d.text((int(70 * k), int(90 * k)), 'YKS TYT', font=font(int(40 * k)), fill=(245, 158, 11))
+        f = font(int(76 * k))
+        words, lines, cur = head.split(), [], ''
+        for w in words:
+            t = (cur + ' ' + w).strip()
+            if d.textlength(t, font=f) > W - int(140 * k) and cur:
+                lines.append(cur); cur = w
+            else:
+                cur = t
+        lines.append(cur)
+        y = int(160 * k)
+        for ln in lines:
+            d.text((int(70 * k), y), ln, font=f, fill=(255, 255, 255)); y += int(96 * k)
+        shot = Image.open(f'{SRC}/{name}.png').convert('RGB')
+        pw = int(900 * k)
+        ph = int(shot.height * pw / shot.width)
+        shot = shot.resize((pw, ph), Image.LANCZOS)
+        top = int(400 * k)
+        vis = H - top
+        crop = shot.crop((0, 0, pw, min(ph, vis)))
+        mask = Image.new('L', crop.size, 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, crop.width, crop.height + 80), radius=int(60 * k), fill=255)
+        pad = int(14 * k)
+        ImageDraw.Draw(bg).rounded_rectangle(((W - pw) // 2 - pad, top - pad, (W + pw) // 2 + pad, H + 80), radius=int(70 * k), fill=(10, 16, 36))
+        bg.paste(crop, ((W - pw) // 2, top), mask)
+        bg.save(f'{OUT}/{prefix}_{i:02d}.png')
+
+
+frame(1080, 1920, 'play')
+frame(1290, 2796, 'ios_6_9')
+
+
+def feature_graphic():
+    W, H = 1024, 500
     bg = Image.new('RGB', (W, H))
     d = ImageDraw.Draw(bg)
-    for y in range(H):
-        t = y / H
-        d.line([(0, y), (W, y)], fill=(int(18 + 14 * t), int(30 + 22 * t), int(78 + 50 * t)))
-    d.text((70, 90), 'YKS TYT', font=font(40), fill=(245, 158, 11))
-    f = font(76)
-    words, lines, cur = head.split(), [], ''
-    for w in words:
-        t = (cur + ' ' + w).strip()
-        if d.textlength(t, font=f) > W - 140 and cur:
-            lines.append(cur); cur = w
-        else:
-            cur = t
-    lines.append(cur)
-    y = 160
-    for ln in lines:
-        d.text((70, y), ln, font=f, fill=(255, 255, 255)); y += 96
-    shot = Image.open(f'{SRC}/{name}.png').convert('RGB')
-    pw = 900
+    for x in range(W):
+        t = x / W
+        d.line([(x, 0), (x, H)], fill=(int(18 + 20 * t), int(30 + 30 * t), int(78 + 60 * t)))
+    d.text((60, 70), 'YKS TYT', font=font(44), fill=(245, 158, 11))
+    d.text((60, 130), 'TYT Deneme', font=font(84), fill=(255, 255, 255))
+    d.text((60, 235), 've Soru Bankası', font=font(56), fill=(255, 255, 255))
+    d.text((60, 330), 'Türkçe • Sosyal • Matematik • Fen', font=font(30), fill=(203, 213, 255))
+    d.text((60, 380), 'Açıklamalı çözüm, deneme, net', font=font(30), fill=(203, 213, 255))
+    shot = Image.open(f'{SRC}/01_home.png').convert('RGB')
+    pw = 330
     ph = int(shot.height * pw / shot.width)
     shot = shot.resize((pw, ph), Image.LANCZOS)
-    top = 400
-    vis = H - top
-    crop = shot.crop((0, 0, pw, min(ph, vis)))
-    mask = Image.new('L', crop.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, crop.width, crop.height + 80), radius=60, fill=255)
-    pad = 14
-    ImageDraw.Draw(bg).rounded_rectangle(((W - pw) // 2 - pad, top - pad, (W + pw) // 2 + pad, H + 80), radius=70, fill=(10, 16, 36))
-    bg.paste(crop, ((W - pw) // 2, top), mask)
-    bg.save(f'{OUT}/play_{i:02d}.png')
+    crop = shot.crop((0, 0, pw, 440))
+    m = Image.new('L', crop.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, pw, 520), radius=36, fill=255)
+    x0 = 650
+    ImageDraw.Draw(bg).rounded_rectangle((x0 - 8, 60 - 8, x0 + pw + 8, H + 60), radius=42, fill=(10, 16, 36))
+    bg.paste(crop, (x0, 60), m)
+    bg.save(f'{OUT}/feature_graphic_1024x500.png')
+
+
+feature_graphic()
 print('ok')

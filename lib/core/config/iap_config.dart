@@ -1,0 +1,33 @@
+/// RevenueCat configuration. Keyless: the public SDK keys come from
+/// --dart-define (RC_ANDROID_KEY / RC_IOS_KEY). Empty = purchases disabled.
+class IAPConfig {
+  IAPConfig._();
+
+  static const String rcAndroidKey =
+      String.fromEnvironment('RC_ANDROID_KEY', defaultValue: '');
+  static const String rcIosKey =
+      String.fromEnvironment('RC_IOS_KEY', defaultValue: '');
+
+  /// Subscriptions (weekly / monthly / yearly) unlock this entitlement.
+  static const String entitlementPro = 'pro';
+
+  /// One-time "remove ads" purchase unlocks this entitlement (ads only).
+  static const String entitlementNoAds = 'no_ads';
+
+  /// Offering ids (the RevenueCat dashboard owns contents and order).
+  static const String offeringDefault = 'default';
+  static const String offeringAdRemoval = 'ad_removal';
+
+  /// Product ids (prefix is the applicationId).
+  static const String productPrefix = 'com.roidnet.ykstytdeneme';
+  static const String proWeekly = '$productPrefix.pro_weekly';
+  static const String proMonthly = '$productPrefix.pro_monthly';
+  static const String proYearly = '$productPrefix.pro_yearly';
+  static const String removeAds = '$productPrefix.remove_ads';
+
+  static bool get isConfigured =>
+      rcAndroidKey.isNotEmpty || rcIosKey.isNotEmpty;
+
+  static const String premiumStatusKey = 'is_premium';
+  static const String noAdsStatusKey = 'no_ads';
+}

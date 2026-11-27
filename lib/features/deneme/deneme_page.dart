@@ -3,11 +3,19 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/models/question.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/widgets/common.dart';
+import '../../core/services/pro_service.dart';
+import '../paywall/paywall_page.dart';
 import '../quiz/quiz_page.dart';
 
-/// Number of questions per subject in a mini deneme.
-const int kDenemePerSubject = 10;
-const int kDenemeMinutes = 25;
+/// Questions per subject in a mini deneme (half-size TYT proportions).
+const Map<Subject, int> kDenemeCounts = {
+  Subject.turkce: 10,
+  Subject.sosyal: 5,
+  Subject.matematik: 10,
+  Subject.fen: 5,
+};
+final int kDenemeTotal = kDenemeCounts.values.fold(0, (a, b) => a + b);
+const int kDenemeMinutes = 35;
 
 class DenemePage extends StatelessWidget {
   const DenemePage({super.key});
@@ -17,7 +25,7 @@ class DenemePage extends StatelessWidget {
     final out = <Question>[];
     for (final s in Subject.values) {
       final pool = List<Question>.of(bank.ofSubject(s))..shuffle();
-      out.addAll(pool.take(kDenemePerSubject));
+      out.addAll(pool.take(kDenemeCounts[s]!));
     }
     return out;
   }
@@ -47,15 +55,26 @@ class DenemePage extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   _Rule(Icons.quiz_rounded,
-                      '${kDenemePerSubject * 2} soru: $kDenemePerSubject Türkçe, $kDenemePerSubject Matematik'),
+                      '$kDenemeTotal soru: 10 Türkçe, 5 Sosyal, 10 Matematik, 5 Fen'),
                   _Rule(Icons.timer_rounded, '$kDenemeMinutes dakika süre'),
                   _Rule(Icons.calculate_rounded,
                       'Net hesabı: 4 yanlış 1 doğruyu götürür'),
                   _Rule(Icons.visibility_off_rounded,
                       'Cevaplar sınav bitince açıklamalarıyla gösterilir'),
+                  _Rule(Icons.lock_open_rounded, 'Ücretsizde günde 1 deneme, Pro ile sınırsız'),
                   const SizedBox(height: 16),
                   FilledButton.icon(
-                    onPressed: () => Navigator.of(context).push(
+                    onPressed: () async {
+                      final n = DateTime.now();
+                      final today = store.denemeler.where((r) =>
+                          r.date.year == n.year &&
+                          r.date.month == n.month &&
+                          r.date.day == n.day).length;
+                      if (today >= 1 && !ProService.isPro) {
+                        if (!await PaywallPage.show(context)) return;
+                      }
+                      if (!context.mounted) return;
+                      Navigator.of(context).push(
                       MaterialPageRoute<void>(
                         builder: (_) => QuizPage(
                           title: 'Mini deneme',
@@ -63,7 +82,8 @@ class DenemePage extends StatelessWidget {
                           examMinutes: kDenemeMinutes,
                         ),
                       ),
-                    ),
+                    );
+                    },
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: const Text('Denemeyi başlat'),
                   ),

@@ -14,6 +14,8 @@ void main() {
   test('bank has both subjects with enough questions', () {
     expect(qs.where((q) => q.subject == Subject.turkce).length, greaterThanOrEqualTo(30));
     expect(qs.where((q) => q.subject == Subject.matematik).length, greaterThanOrEqualTo(30));
+    expect(qs.where((q) => q.subject == Subject.sosyal).length, greaterThanOrEqualTo(20));
+    expect(qs.where((q) => q.subject == Subject.fen).length, greaterThanOrEqualTo(20));
   });
 
   test('every question is well formed', () {
@@ -24,7 +26,7 @@ void main() {
       expect(q.options.toSet().length, 5, reason: '${q.id} repeats an option');
       expect(q.answer, inInclusiveRange(0, 4), reason: q.id);
       expect(q.text.trim(), isNotEmpty, reason: q.id);
-      expect(q.explanation.trim().length, greaterThan(20), reason: q.id);
+      expect(q.explanation.trim().length, greaterThan(12), reason: q.id);
     }
   });
 

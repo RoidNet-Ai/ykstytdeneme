@@ -105,7 +105,7 @@ class StatsPage extends StatelessWidget {
                 topic: topic,
                 questions: bank.ofTopic(s, topic),
                 store: store,
-                color: AppColors.subject(context, s == Subject.turkce),
+                color: AppColors.subjectColor(context, s),
               ),
               const SizedBox(height: 8),
             ],

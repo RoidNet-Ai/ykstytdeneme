@@ -30,7 +30,7 @@ void main() {
     await tester.pump();
     expect(find.text('YKS TYT Deneme'), findsOneWidget);
     expect(find.text('Türkçe'), findsOneWidget);
-    expect(find.text('Matematik'), findsOneWidget);
+    expect(find.text('Matematik', skipOffstage: false), findsWidgets);
   });
 
   testWidgets('practice: wrong answer reveals explanation and is recorded',

@@ -1,3 +1,4 @@
+import '../models/question.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AppColors {
@@ -17,6 +18,20 @@ class AppColors {
 
   static const Color turkce = Color(0xFFB45309);
   static const Color matematik = Color(0xFF1D4ED8);
+  static Color subjectColor(BuildContext c, Subject s) {
+    final dark = Theme.of(c).brightness == Brightness.dark;
+    switch (s) {
+      case Subject.turkce:
+        return dark ? const Color(0xFFFBBF77) : turkce;
+      case Subject.matematik:
+        return dark ? const Color(0xFF93B4FF) : matematik;
+      case Subject.sosyal:
+        return dark ? const Color(0xFF6EE7B7) : const Color(0xFF047857);
+      case Subject.fen:
+        return dark ? const Color(0xFFD8B4FE) : const Color(0xFF7E22CE);
+    }
+  }
+
   static Color subject(BuildContext c, bool isTurkce) {
     final dark = Theme.of(c).brightness == Brightness.dark;
     if (isTurkce) return dark ? const Color(0xFFFBBF77) : turkce;

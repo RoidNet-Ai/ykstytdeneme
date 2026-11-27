@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/models/question.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
+import '../../core/services/ad_service.dart';
 
 class ResultsPage extends StatelessWidget {
   const ResultsPage({
@@ -100,7 +101,10 @@ class ResultsPage extends StatelessWidget {
               ),
             const SizedBox(height: 12),
             FilledButton(
-              onPressed: () => Navigator.of(context).pop(),
+              onPressed: () {
+                Navigator.of(context).pop();
+                if (exam) AdService.showInterstitial();
+              },
               child: const Text('Tamam'),
             ),
           ],

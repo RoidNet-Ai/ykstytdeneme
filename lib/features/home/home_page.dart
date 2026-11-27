@@ -87,7 +87,7 @@ class HomePage extends StatelessWidget {
                 child: Icon(Icons.timer_rounded, color: scheme.onPrimaryContainer),
               ),
               title: const Text('Mini deneme'),
-              subtitle: const Text('20 soru, 25 dakika, net hesabı'),
+              subtitle: const Text('30 soru, 35 dakika, net hesabı'),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => onOpenTab(2),
             ),
@@ -113,6 +113,8 @@ class HomePage extends StatelessWidget {
               )),
             ),
           ),
+          const SizedBox(height: 10),
+          _WeakTopicCard(store: store, bank: bank),
           const SizedBox(height: 10),
           FilledButton.icon(
             onPressed: () {
@@ -203,7 +205,7 @@ class _SubjectCard extends StatelessWidget {
     final bank = AppScope.bankOf(context);
     final qs = bank.ofSubject(subject);
     final done = qs.where((q) => store.lastResult(q.id) == true).length;
-    final color = AppColors.subject(context, subject == Subject.turkce);
+    final color = AppColors.subjectColor(context, subject);
     return Card(
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
@@ -218,9 +220,12 @@ class _SubjectCard extends StatelessWidget {
                 radius: 26,
                 backgroundColor: color.withValues(alpha: 0.16),
                 child: Icon(
-                  subject == Subject.turkce
-                      ? Icons.auto_stories_rounded
-                      : Icons.calculate_rounded,
+                  switch (subject) {
+                    Subject.turkce => Icons.auto_stories_rounded,
+                    Subject.matematik => Icons.calculate_rounded,
+                    Subject.sosyal => Icons.public_rounded,
+                    Subject.fen => Icons.science_rounded,
+                  },
                   color: color,
                 ),
               ),
@@ -253,6 +258,60 @@ class _SubjectCard extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Finds the topic with the lowest share of correct last answers (at least
+/// two answered) and offers a focused set of its questions.
+class _WeakTopicCard extends StatelessWidget {
+  const _WeakTopicCard({required this.store, required this.bank});
+  final ProgressStore store;
+  final QuestionBank bank;
+
+  (Subject, String, double)? _weakest() {
+    (Subject, String, double)? best;
+    for (final s in Subject.values) {
+      for (final t in bank.topics(s)) {
+        final qs = bank.ofTopic(s, t);
+        final answered = qs.where((q) => store.lastResult(q.id) != null).toList();
+        if (answered.length < 2) continue;
+        final ok = answered.where((q) => store.lastResult(q.id) == true).length;
+        final rate = ok / answered.length;
+        if (rate < 1 && (best == null || rate < best.$3)) best = (s, t, rate);
+      }
+    }
+    return best;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final w = _weakest();
+    return Card(
+      child: ListTile(
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+        leading: CircleAvatar(
+          backgroundColor: scheme.tertiaryContainer,
+          child: Icon(Icons.trending_up_rounded, color: scheme.onTertiaryContainer),
+        ),
+        title: const Text('En zayıf konum'),
+        subtitle: Text(w == null
+            ? 'Birkaç soru çözünce zayıf konun burada çıkar'
+            : '${w.$2} (%${(w.$3 * 100).round()} doğru), şimdi çalış'),
+        trailing: const Icon(Icons.chevron_right_rounded),
+        onTap: w == null
+            ? null
+            : () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => QuizPage(
+                    title: w.$2,
+                    questions: (List<Question>.of(bank.ofTopic(w.$1, w.$2))
+                          ..shuffle())
+                        .take(10)
+                        .toList(),
+                  ),
+                )),
       ),
     );
   }

@@ -1,1 +1,3 @@
 #include "Generated.xcconfig"
+// Google test app id. Release pipeline replaces this with the real AdMob iOS app id.
+ADMOB_APPLICATION_ID=ca-app-pub-3940256099942544~1458002511

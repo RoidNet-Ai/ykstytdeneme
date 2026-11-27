@@ -4,7 +4,9 @@ import 'package:flutter/services.dart';
 
 enum Subject {
   turkce('turkce', 'Türkçe'),
-  matematik('matematik', 'Matematik');
+  sosyal('sosyal', 'Sosyal Bilimler'),
+  matematik('matematik', 'Matematik'),
+  fen('fen', 'Fen Bilimleri');
 
   const Subject(this.key, this.label);
   final String key;

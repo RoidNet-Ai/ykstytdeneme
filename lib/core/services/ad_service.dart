@@ -1,0 +1,449 @@
+import 'dart:async';
+import 'dart:io' show Platform;
+
+import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:material_ui/material_ui.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../config/ad_config.dart';
+import '../config/iap_config.dart';
+
+/// AdMob ad service: UMP consent, app open / interstitial / rewarded
+/// preloading with exponential backoff, premium exemption, and concurrent
+/// display safety. AdMob only - this app does not support HMS devices
+/// (AppConfig.supportsHuawei = false) and uses no native ad format.
+///
+/// Adapted from the RoidNet flutter skill template (reference/templates/
+/// ad_service.dart), trimmed to AdMob-only.
+class AdService {
+  static bool _initialized = false;
+  static bool _isAdShowing = false;
+  static Future<void>? _initFuture;
+  static DateTime? _pausedTime;
+  static DateTime? _lastFullScreenAdDismissedTime;
+  static DateTime? _lastInterstitialShownTime;
+
+  /// Minimum gap between interstitial shows (placement policy).
+  static const Duration interstitialMinInterval = Duration(minutes: 3);
+  static bool _isPremiumCached = false;
+  static bool _isPremiumCacheLoaded = false;
+  static bool _observerAdded = false;
+
+  static bool get initialized => _initialized;
+  static bool get isAdShowing => _isAdShowing;
+
+  static InterstitialAd? _interstitial;
+  static RewardedAd? _rewarded;
+  static AppOpenAd? _appOpen;
+
+  static bool _isInterstitialLoading = false;
+  static bool _isRewardedLoading = false;
+  static bool _isAppOpenLoading = false;
+
+  static DateTime? _appOpenLoadTime;
+
+  static int _interstitialRetryDelay = 2;
+  static int _rewardedRetryDelay = 2;
+  static int _appOpenRetryDelay = 2;
+
+  /// No ads SDK exists under `flutter test` (or on web): every entry
+  /// point no-ops there. The UMP plugin reports missing-channel errors as
+  /// unhandled zone errors, which a caller-side try/catch cannot hold.
+  static final bool isTestEnv =
+      kIsWeb || Platform.environment.containsKey('FLUTTER_TEST');
+
+  /// Initialize the ad SDK: premium check, then UMP consent, then
+  /// MobileAds initialization (only after consent, per policy).
+  static Future<void> init() {
+    if (isTestEnv) return Future.value();
+    _initFuture ??= _doInit();
+    return _initFuture!;
+  }
+
+  static Future<void> _doInit() async {
+    if (_initialized) return;
+    try {
+      final premium = await isPremiumUser();
+      if (premium) {
+        debugPrint('Premium user detected. Disabling all ad loading.');
+        _initialized = true;
+        return;
+      }
+
+      final completer = Completer<void>();
+      final params = ConsentRequestParameters();
+      ConsentInformation.instance.requestConsentInfoUpdate(
+        params,
+        () {
+          _loadAndShowConsentForm(completer);
+        },
+        (FormError error) async {
+          debugPrint(
+            'Consent request update failed: ${error.message}. '
+            'Initializing anyway.',
+          );
+          final canShow = await ConsentInformation.instance.canRequestAds();
+          if (canShow) {
+            await _initializeMobileAds();
+          }
+          completer.complete();
+        },
+      );
+      await completer.future;
+      _initialized = true;
+    } catch (e) {
+      // Platform channel unavailable (widget tests, desktop). Stay disabled.
+      debugPrint('AdService init skipped: $e');
+      _initialized = true;
+    }
+  }
+
+  static void _loadAndShowConsentForm(Completer<void> completer) {
+    ConsentForm.loadConsentForm((ConsentForm consentForm) async {
+      final status = await ConsentInformation.instance.getConsentStatus();
+      if (status == ConsentStatus.required) {
+        consentForm.show((FormError? formError) {
+          if (formError != null) {
+            debugPrint('Consent form error: ${formError.message}');
+          }
+          _loadAndShowConsentForm(completer);
+        });
+      } else {
+        final canShow = await ConsentInformation.instance.canRequestAds();
+        if (canShow) {
+          await _initializeMobileAds();
+        }
+        completer.complete();
+      }
+    }, (FormError formError) async {
+      debugPrint('Consent form load failed: ${formError.message}');
+      final canShow = await ConsentInformation.instance.canRequestAds();
+      if (canShow) {
+        await _initializeMobileAds();
+      }
+      completer.complete();
+    });
+  }
+
+  /// Whether the user must be offered a privacy options entry (settings).
+  static Future<bool> get isConsentPrivacySettingsRequired async {
+    if (!_initialized) return false;
+    try {
+      final status = await ConsentInformation.instance
+          .getPrivacyOptionsRequirementStatus();
+      return status == PrivacyOptionsRequirementStatus.required;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// Re-show the consent form so the user can change their choice.
+  static void showConsentRevocationForm(BuildContext context) {
+    ConsentForm.loadConsentForm((ConsentForm consentForm) {
+      consentForm.show((FormError? formError) {
+        if (formError != null) {
+          debugPrint('Revocation form show error: ${formError.message}');
+        }
+      });
+    }, (FormError formError) {
+      debugPrint('Revocation form load error: ${formError.message}');
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Gizlilik seçenekleri yüklenemedi.')),
+      );
+    });
+  }
+
+  static Future<bool> isPremiumUser() async {
+    if (_isPremiumCacheLoaded) return _isPremiumCached;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      _isPremiumCached = (prefs.getBool(IAPConfig.premiumStatusKey) ?? false) ||
+          (prefs.getBool(IAPConfig.noAdsStatusKey) ?? false);
+      _isPremiumCacheLoaded = true;
+      return _isPremiumCached;
+    } catch (e) {
+      return _isPremiumCached;
+    }
+  }
+
+  static void setPremiumCached(bool isPremium) {
+    _isPremiumCached = isPremium;
+    _isPremiumCacheLoaded = true;
+  }
+
+  static Future<void> _initializeMobileAds() async {
+    final requestConfig = RequestConfiguration(
+      ageRestrictedTreatment: AdConfig.tagForChildDirectedTreatment
+          ? AgeRestrictedTreatment.child
+          : AgeRestrictedTreatment.unspecified,
+      maxAdContentRating: _maxAdContentRating(AdConfig.maxAdContentRating),
+    );
+    await MobileAds.instance.updateRequestConfiguration(requestConfig);
+    await MobileAds.instance.initialize();
+    _loadAppOpen();
+    _loadInterstitial();
+    // Rewarded is intentionally not preloaded: the app has no rewarded
+    // placements. The loader and show API stay ready for future use.
+
+    if (!_observerAdded) {
+      WidgetsBinding.instance.addObserver(_AdLifecycleObserver());
+      _observerAdded = true;
+    }
+  }
+
+  static String _maxAdContentRating(String rating) {
+    switch (rating.toUpperCase()) {
+      case 'G':
+        return MaxAdContentRating.g;
+      case 'PG':
+        return MaxAdContentRating.pg;
+      case 'T':
+        return MaxAdContentRating.t;
+      case 'MA':
+        return MaxAdContentRating.ma;
+      default:
+        return '';
+    }
+  }
+
+  // ── Loading (with exponential backoff, 2s -> 64s max) ──
+
+  static void _loadInterstitial() async {
+    if (await isPremiumUser()) return;
+    if (AdConfig.interstitialAdUnitId.isEmpty) return;
+    if (_isInterstitialLoading || _interstitial != null) return;
+    _isInterstitialLoading = true;
+    InterstitialAd.load(
+      adUnitId: AdConfig.interstitialAdUnitId,
+      request: const AdRequest(),
+      adLoadCallback: InterstitialAdLoadCallback(
+        onAdLoaded: (ad) {
+          _interstitial = ad;
+          _isInterstitialLoading = false;
+          _interstitialRetryDelay = 2;
+        },
+        onAdFailedToLoad: (error) {
+          _isInterstitialLoading = false;
+          _interstitial = null;
+          debugPrint('Interstitial failed: $error');
+          Future.delayed(
+              Duration(seconds: _interstitialRetryDelay), _loadInterstitial);
+          _interstitialRetryDelay =
+              (_interstitialRetryDelay * 2).clamp(2, 64);
+        },
+      ),
+    );
+  }
+
+  static void _loadRewarded() async {
+    if (await isPremiumUser()) return;
+    if (_isRewardedLoading || _rewarded != null) return;
+    _isRewardedLoading = true;
+    RewardedAd.load(
+      adUnitId: AdConfig.rewardedAdUnitId,
+      request: const AdRequest(),
+      rewardedAdLoadCallback: RewardedAdLoadCallback(
+        onAdLoaded: (ad) {
+          _rewarded = ad;
+          _isRewardedLoading = false;
+          _rewardedRetryDelay = 2;
+        },
+        onAdFailedToLoad: (error) {
+          _isRewardedLoading = false;
+          _rewarded = null;
+          debugPrint('Rewarded failed: $error');
+          Future.delayed(
+              Duration(seconds: _rewardedRetryDelay), _loadRewarded);
+          _rewardedRetryDelay = (_rewardedRetryDelay * 2).clamp(2, 64);
+        },
+      ),
+    );
+  }
+
+  static void _loadAppOpen() async {
+    if (await isPremiumUser()) return;
+    if (AdConfig.appOpenAdUnitId.isEmpty) return;
+    if (_isAppOpenLoading || _appOpen != null) return;
+    _isAppOpenLoading = true;
+    AppOpenAd.load(
+      adUnitId: AdConfig.appOpenAdUnitId,
+      request: const AdRequest(),
+      adLoadCallback: AppOpenAdLoadCallback(
+        onAdLoaded: (ad) {
+          _appOpen = ad;
+          _isAppOpenLoading = false;
+          _appOpenLoadTime = DateTime.now();
+          _appOpenRetryDelay = 2;
+        },
+        onAdFailedToLoad: (error) {
+          _isAppOpenLoading = false;
+          _appOpen = null;
+          debugPrint('AppOpen failed: $error');
+          Future.delayed(Duration(seconds: _appOpenRetryDelay), _loadAppOpen);
+          _appOpenRetryDelay = (_appOpenRetryDelay * 2).clamp(2, 64);
+        },
+      ),
+    );
+  }
+
+  // ── Display API ──
+
+  /// Show an app open ad (cold start or resume). Never shows within 30s of
+  /// another fullscreen ad closing, per AdMob policy.
+  static Future<void> showAppOpenAd() async {
+    if (isTestEnv) return;
+    if (await isPremiumUser() || _isAdShowing) return;
+    if (_lastFullScreenAdDismissedTime != null &&
+        DateTime.now().difference(_lastFullScreenAdDismissedTime!) <
+            const Duration(seconds: 30)) {
+      return;
+    }
+    final expired = _appOpenLoadTime != null &&
+        DateTime.now().difference(_appOpenLoadTime!) >
+            const Duration(hours: 4);
+    if (_appOpen != null && !expired) {
+      _isAdShowing = true;
+      _appOpen!.fullScreenContentCallback = FullScreenContentCallback(
+        onAdDismissedFullScreenContent: (ad) {
+          ad.dispose();
+          _appOpen = null;
+          _isAdShowing = false;
+          _lastFullScreenAdDismissedTime = DateTime.now();
+          _loadAppOpen();
+        },
+        onAdFailedToShowFullScreenContent: (ad, error) {
+          ad.dispose();
+          _appOpen = null;
+          _isAdShowing = false;
+          _loadAppOpen();
+        },
+      );
+      _appOpen!.show();
+    } else {
+      _loadAppOpen();
+    }
+  }
+
+  static void setPausedTime(DateTime? time) {
+    _pausedTime = time;
+  }
+
+  static void showAppOpenAdOnResume() {
+    if (_pausedTime != null) {
+      final elapsed = DateTime.now().difference(_pausedTime!);
+      if (elapsed.inSeconds > 15) {
+        showAppOpenAd();
+      }
+    } else {
+      showAppOpenAd();
+    }
+  }
+
+  /// Show an interstitial at a natural transition point. Shows at most
+  /// once per [interstitialMinInterval]; otherwise calls [onClosed] at once.
+  static void showInterstitial({VoidCallback? onClosed}) async {
+    if (await isPremiumUser() || _isAdShowing) {
+      onClosed?.call();
+      return;
+    }
+    if (_lastInterstitialShownTime != null &&
+        DateTime.now().difference(_lastInterstitialShownTime!) <
+            interstitialMinInterval) {
+      onClosed?.call();
+      return;
+    }
+    if (_interstitial != null) {
+      _isAdShowing = true;
+      final adToShow = _interstitial!;
+      _lastInterstitialShownTime = DateTime.now();
+      adToShow.fullScreenContentCallback = FullScreenContentCallback(
+        onAdDismissedFullScreenContent: (ad) {
+          ad.dispose();
+          _interstitial = null;
+          _isAdShowing = false;
+          _lastFullScreenAdDismissedTime = DateTime.now();
+          _loadInterstitial();
+          onClosed?.call();
+        },
+        onAdFailedToShowFullScreenContent: (ad, error) {
+          ad.dispose();
+          _interstitial = null;
+          _isAdShowing = false;
+          _loadInterstitial();
+          onClosed?.call();
+        },
+      );
+      adToShow.show();
+    } else {
+      _loadInterstitial();
+      onClosed?.call();
+    }
+  }
+
+  /// Show a rewarded ad. Always ask the user before calling this.
+  static void showRewarded({
+    required VoidCallback onReward,
+    VoidCallback? onFailed,
+    VoidCallback? onClosed,
+  }) async {
+    if (await isPremiumUser() || _isAdShowing) {
+      onFailed?.call();
+      return;
+    }
+    if (_rewarded != null) {
+      _isAdShowing = true;
+      final adToShow = _rewarded!;
+      adToShow.fullScreenContentCallback = FullScreenContentCallback(
+        onAdDismissedFullScreenContent: (ad) {
+          ad.dispose();
+          _rewarded = null;
+          _isAdShowing = false;
+          _lastFullScreenAdDismissedTime = DateTime.now();
+          _loadRewarded();
+          onClosed?.call();
+        },
+        onAdFailedToShowFullScreenContent: (ad, error) {
+          ad.dispose();
+          _rewarded = null;
+          _isAdShowing = false;
+          _loadRewarded();
+          onClosed?.call();
+        },
+      );
+      adToShow.show(
+        onUserEarnedReward: (ad, reward) {
+          onReward();
+        },
+      );
+    } else {
+      _loadRewarded();
+      onFailed?.call();
+    }
+  }
+
+  /// AdMob ad inspector (invoked via the settings version 7-tap).
+  static void openAdInspector() {
+    try {
+      MobileAds.instance.openAdInspector((error) {
+        if (error != null) {
+          debugPrint('Ad Inspector error: ${error.message}');
+        }
+      });
+    } catch (e) {
+      debugPrint('Ad Inspector unavailable: $e');
+    }
+  }
+}
+
+/// Application lifecycle tracker for app open ads on resume.
+class _AdLifecycleObserver extends WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) {
+      AdService.setPausedTime(DateTime.now());
+    } else if (state == AppLifecycleState.resumed) {
+      AdService.showAppOpenAdOnResume();
+    }
+  }
+}

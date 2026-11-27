@@ -61,9 +61,17 @@ android {
     }
 
     buildTypes {
+        // AdMob app id: Google's public test id unless the pipeline passes
+        // -PADMOB_APP_ID_ANDROID=ca-app-pub-xxxx~yyyy (real id, release only).
+        val admobTestId = "ca-app-pub-3940256099942544~3347511713"
+        val admobAppId = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?) ?: admobTestId
         // No `profile {}` block: AGP 9's new DSL removed that build type.
         // Profile builds inherit the release placeholder below.
+        debug {
+            manifestPlaceholders["admobApplicationId"] = admobTestId
+        }
         release {
+            manifestPlaceholders["admobApplicationId"] = admobAppId
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

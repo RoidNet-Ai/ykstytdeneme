@@ -7,6 +7,9 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../core/config/app_config.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/widgets/common.dart';
+import '../../core/services/ad_service.dart';
+import '../../core/services/pro_service.dart';
+import '../paywall/paywall_page.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -27,6 +30,32 @@ class SettingsPage extends StatelessWidget {
                 .textTheme
                 .headlineSmall
                 ?.copyWith(fontWeight: FontWeight.w900),
+          ),
+          ValueListenableBuilder<bool>(
+            valueListenable: ProService.proNotifier,
+            builder: (context, pro, _) => Card(
+              child: ListTile(
+                leading: const Icon(Icons.workspace_premium_rounded),
+                title: Text(pro ? 'Pro aktif' : 'Pro\'ya geç'),
+                subtitle: Text(pro
+                    ? 'Sınırsız deneme ve reklamsız çalışma'
+                    : 'Sınırsız deneme ve reklamsız çalışma'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => PaywallPage.show(context),
+              ),
+            ),
+          ),
+          FutureBuilder<bool>(
+            future: AdService.isConsentPrivacySettingsRequired,
+            builder: (context, snap) => snap.data == true
+                ? Card(
+                    child: ListTile(
+                      leading: const Icon(Icons.privacy_tip_outlined),
+                      title: const Text('Reklam gizlilik seçenekleri'),
+                      onTap: () => AdService.showConsentRevocationForm(context),
+                    ),
+                  )
+                : const SizedBox.shrink(),
           ),
           const SectionTitle('Görünüm'),
           Card(
@@ -64,7 +93,7 @@ class SettingsPage extends StatelessWidget {
                   leading: const Icon(Icons.share_rounded),
                   title: const Text('Arkadaşlarınla paylaş'),
                   onTap: () => SharePlus.instance.share(ShareParams(
-                    text: '${AppConfig.appName}: TYT Türkçe ve Matematik '
+                    text: '${AppConfig.appName}: TYT Türkçe, Matematik, Sosyal ve Fen '
                         'soruları, açıklamalı çözümler ve deneme. '
                         '${AppConfig.playStoreUrl}',
                   )),
