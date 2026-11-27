@@ -26,6 +26,57 @@ from content_tr7 import TR7
 from content_tr8 import TR8
 MATH = MATH + M2 + MB + M3 + M4 + M5
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8
+import re
+REMOVE_STEMS = (
+    "Aşağıdakilerden hangisi doğru yazılmıştır?",
+    "Aşağıdaki sözcüklerin hangisi doğru yazılmıştır?",
+    "Aşağıdaki sözcüklerden hangisi doğru yazılmıştır?",
+    "“Omuz” sözcüğüne",
+    "“Kitap + ı” birleşiminde",
+    "Aşağıdaki cümlelerin hangisinde “abartma” vardır?",
+    "“Düşünüyorum, öyleyse varım.” sözü",
+    "Malazgirt Savaşı (1071) hangi iki devlet",
+    "Kütlesi 4 kg olan bir cisme 12 N net kuvvet uygulanırsa ivmesi",
+    "Kanı vücuda pompalayan organ",
+    "Başlangıç meridyeni (0° boylam)",
+    "Bir havuzun 1/3’ü doludur. 40 litre su eklenince",
+    "Yarıçapı 5 cm olan bir dairenin çevresi",
+    "s(A) = 12, s(B) = 9 ve s(A ∩ B) = 4 ise",
+    "6 kişilik bir gruptan 2 kişilik",
+    "Birbirine 360 km uzaklıktaki iki şehirden",
+    "“Keşke daha erken çalışsaydım.”",
+    "|-7| + |3| - |-2|",
+    "f(x) = 2x + 3 olduğuna göre f(f(1))",
+)
+_AUDIT = {"removed": 0}
+def _prune(rows, stem_i=1):
+    """Audit filter: drop listed stems, then cap template families (same stem
+    once numbers are masked) so near-identical variants are not filler."""
+    out, fam = [], {}
+    for r in rows:
+        stem = r[stem_i]
+        if any(stem.startswith(s) for s in REMOVE_STEMS):
+            _AUDIT["removed"] += 1
+            continue
+        key = re.sub(r"[\d.,]+", "#", re.sub(r"[−-]", "-", stem.lower()))
+        cap = 1 if len(key) < 34 else 2
+        if fam.get(key, 0) >= cap:
+            _AUDIT["removed"] += 1
+            continue
+        fam[key] = fam.get(key, 0) + 1
+        out.append(r)
+    return out
+def _dedupe(rows, ans):
+    seen, keep = set(), []
+    for r in rows:
+        k = (r[1], r[ans])
+        if k in seen:
+            continue
+        seen.add(k)
+        keep.append(r)
+    return keep
+MATH = _prune(_dedupe(MATH, 3))
+TR = _prune(_dedupe(TR, 2))
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
@@ -37,16 +88,17 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6),("fen","fn",FEN + FEN2 + FEN3 + FEN4)):
+for key, pre, bank in (("sosyal","sb",_prune(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6, 2))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4, 2)))):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong
         random.Random(i * 6151 + len(key)).shuffle(opts)
         out.append(dict(id=f"{pre}{i:03d}", subject=key, topic=topic, q=stem, options=opts, answer=opts.index(ok), explanation=expl))
+FB = _prune(FB)
 for i, (topic, stem, opts, val, expl) in enumerate(FB, 1):
     assert val in opts and len(opts) == 5 and len(set(opts)) == 5, stem
     out.append(dict(id=f"fg{i:03d}", subject="fen", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
 ids = [q['id'] for q in out]; assert len(ids) == len(set(ids))
 json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
-print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
+print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
