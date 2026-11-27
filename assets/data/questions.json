@@ -8745,6 +8745,471 @@
   "explanation": "Çevre = 2πr = 2 · 3 · 5 = 30 cm bulunur."
  },
  {
+  "id": "mt400",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir alışverişte 3 kalem ve 2 defter 46 TL, 1 kalem ve 2 defter 34 TL’dir. Bir kalem kaç TL’dir?",
+  "options": [
+   "10",
+   "6",
+   "8",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "İki denklemi çıkarınca 2 kalem = 46 - 34 = 12 TL, yani 1 kalem 6 TL bulunur."
+ },
+ {
+  "id": "mt401",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir manav elmayı kilosu 20 TL’den aldı, %30 kârla sattı. Satış fiyatı kilo başına kaç TL’dir?",
+  "options": [
+   "30",
+   "28",
+   "24",
+   "26",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "Satış fiyatı alış fiyatının %130’udur. 20 · 1,3 = 26 TL."
+ },
+ {
+  "id": "mt402",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir depodaki suyun 2/5’i kullanıldığında geriye 90 litre kalıyor. Depodaki suyun ilk miktarı kaç litredir?",
+  "options": [
+   "135",
+   "120",
+   "180",
+   "200",
+   "150"
+  ],
+  "answer": 4,
+  "explanation": "Geriye kalan 3/5’tir. 90 / (3/5) = 150 litredir."
+ },
+ {
+  "id": "mt403",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sayının yarısının 3 fazlası, aynı sayının üçte birinin 9 fazlasına eşittir. Bu sayı kaçtır?",
+  "options": [
+   "36",
+   "24",
+   "30",
+   "18",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "x/2 + 3 = x/3 + 9 olur. x/2 - x/3 = 6 ve x/6 = 6, yani x = 36’dır."
+ },
+ {
+  "id": "mt404",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir bisikletçi saatte 15 km hızla 2 saat, sonra saatte 20 km hızla 3 saat gidiyor. Ortalama hızı saatte kaç km’dir?",
+  "options": [
+   "18",
+   "17",
+   "17.5",
+   "16",
+   "19"
+  ],
+  "answer": 0,
+  "explanation": "Toplam yol 30 + 60 = 90 km, toplam süre 5 saattir. Ortalama hız 90 / 5 = 18 km/sa."
+ },
+ {
+  "id": "mt405",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir havuzun 1/3’ü doludur. 40 litre su eklenince havuzun yarısı doluyor. Havuzun tamamı kaç litre alır?",
+  "options": [
+   "200",
+   "160",
+   "280",
+   "120",
+   "240"
+  ],
+  "answer": 4,
+  "explanation": "1/2 - 1/3 = 1/6 havuz 40 litredir. Tamamı 40 · 6 = 240 litredir."
+ },
+ {
+  "id": "mt406",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınıftaki öğrencilerin 3’erli sıralanmasında 2, 4’erli sıralanmasında 3 öğrenci artıyor. Sınıf 40’tan az olduğuna göre öğrenci sayısı en çok kaçtır?",
+  "options": [
+   "29",
+   "35",
+   "23",
+   "32",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "N = 3a + 2 ve N = 4b + 3 olduğundan N + 1, hem 3’e hem 4’e bölünür; yani 12’nin katıdır. N + 1 = 36 için N = 35 (40’tan küçük en büyük değer)."
+ },
+ {
+  "id": "mt407",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/2 + 1/3 + 1/6 toplamı kaçtır?",
+  "options": [
+   "7/6",
+   "2",
+   "1",
+   "1/2",
+   "5/6"
+  ],
+  "answer": 2,
+  "explanation": "Ortak payda 6: 3/6 + 2/6 + 1/6 = 6/6 = 1."
+ },
+ {
+  "id": "mt408",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/4 : 3/8 işleminin sonucu kaçtır?",
+  "options": [
+   "1/2",
+   "2",
+   "9/32",
+   "4",
+   "3/2"
+  ],
+  "answer": 1,
+  "explanation": "Bölme, ikinci kesrin tersiyle çarpmadır: 3/4 · 8/3 = 2."
+ },
+ {
+  "id": "mt409",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "0,25 + 0,75 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "1",
+   "5/4",
+   "3/2",
+   "2",
+   "7/4"
+  ],
+  "answer": 4,
+  "explanation": "Önce çarpma: 0,75 · 2 = 1,5. Sonra toplama: 0,25 + 1,5 = 1,75 = 7/4."
+ },
+ {
+  "id": "mt410",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^5 / 2^2 işleminin sonucu kaçtır?",
+  "options": [
+   "16",
+   "2",
+   "4",
+   "8",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "Tabanlar aynı olduğunda üsler çıkarılır: 2^(5-2) = 2^3 = 8."
+ },
+ {
+  "id": "mt411",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "10^3 + 10^2 + 10 toplamı kaçtır?",
+  "options": [
+   "1100",
+   "111",
+   "1110",
+   "1010",
+   "1011"
+  ],
+  "answer": 2,
+  "explanation": "1000 + 100 + 10 = 1110."
+ },
+ {
+  "id": "mt412",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√12 · √3 işleminin sonucu kaçtır?",
+  "options": [
+   "36",
+   "9",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "√12 · √3 = √36 = 6."
+ },
+ {
+  "id": "mt413",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√(81) - √(49) işleminin sonucu kaçtır?",
+  "options": [
+   "7",
+   "2",
+   "9",
+   "4",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "√81 = 9 ve √49 = 7 olduğundan 9 - 7 = 2."
+ },
+ {
+  "id": "mt414",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x - 3| = 5 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+  "options": [
+   "10",
+   "2",
+   "6",
+   "-2",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "x - 3 = 5 veya x - 3 = -5; x = 8 veya x = -2. Toplam 8 + (-2) = 6."
+ },
+ {
+  "id": "mt415",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-7| + |3| - |-2| işleminin sonucu kaçtır?",
+  "options": [
+   "2",
+   "8",
+   "10",
+   "6",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "7 + 3 - 2 = 8."
+ },
+ {
+  "id": "mt416",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "x + y = 10 ve 2x - y = 5 ise x kaçtır?",
+  "options": [
+   "4",
+   "7",
+   "6",
+   "3",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Denklemleri taraf tarafa toplarsak 3x = 15, yani x = 5 bulunur."
+ },
+ {
+  "id": "mt417",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3(x - 2) = 2x + 4 ise x kaçtır?",
+  "options": [
+   "6",
+   "2",
+   "10",
+   "4",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "3x - 6 = 2x + 4 olduğundan x = 10 bulunur."
+ },
+ {
+  "id": "mt418",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² - 5x + 6 = 0 denkleminin kökleri toplamı kaçtır?",
+  "options": [
+   "-5",
+   "11",
+   "5",
+   "6",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Kökler 2 ve 3’tür; toplamı 5’tir. (Köklerin toplamı = -b/a = 5.)"
+ },
+ {
+  "id": "mt419",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² - 49 = 0 denkleminin pozitif kökü kaçtır?",
+  "options": [
+   "49",
+   "5",
+   "14",
+   "-7",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "x² = 49 olduğundan x = 7 veya x = -7’dir. Pozitif kök 7’dir."
+ },
+ {
+  "id": "mt420",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 3x - 2 ise f(4) kaçtır?",
+  "options": [
+   "8",
+   "14",
+   "6",
+   "10",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "f(4) = 3 · 4 - 2 = 10."
+ },
+ {
+  "id": "mt421",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = x² + 1 ise f(3) - f(2) kaçtır?",
+  "options": [
+   "7",
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "f(3) = 10 ve f(2) = 5 olduğundan fark 5’tir."
+ },
+ {
+  "id": "mt422",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Üç sayının ortalaması 10’dur. Bu sayılardan ikisi 8 ve 12 ise üçüncü sayı kaçtır?",
+  "options": [
+   "11",
+   "8",
+   "9",
+   "10",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 30’dur. 30 - (8 + 12) = 10 bulunur."
+ },
+ {
+  "id": "mt423",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Bir öğrencinin 4 sınavdan aldığı notlar 70, 80, 90 ve 60’tır. Ortalaması kaçtır?",
+  "options": [
+   "75",
+   "78",
+   "72",
+   "70",
+   "80"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 300’dür. 300 / 4 = 75."
+ },
+ {
+  "id": "mt424",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir zar atıldığında üst yüze çift sayı gelme olasılığı kaçtır?",
+  "options": [
+   "1/3",
+   "1/6",
+   "1/4",
+   "2/3",
+   "1/2"
+  ],
+  "answer": 4,
+  "explanation": "Çift sayılar 2, 4, 6’dır (3 tane). Olasılık 3/6 = 1/2."
+ },
+ {
+  "id": "mt425",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "İki madeni para atıldığında ikisinin de yazı gelme olasılığı kaçtır?",
+  "options": [
+   "1/4",
+   "1/8",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "answer": 0,
+  "explanation": "Her bir paranın yazı gelme olasılığı 1/2’dir. 1/2 · 1/2 = 1/4."
+ },
+ {
+  "id": "mt426",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "TATLI sözcüğünün harfleri ile (anlamlı ya da anlamsız) 5 harfli kaç farklı sözcük yazılabilir?",
+  "options": [
+   "24",
+   "30",
+   "120",
+   "720",
+   "60"
+  ],
+  "answer": 4,
+  "explanation": "5 harf vardır ve T harfi 2 kez geçer. 5! / 2! = 120 / 2 = 60."
+ },
+ {
+  "id": "mt427",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir karenin çevresi 36 cm ise alanı kaç cm²’dir?",
+  "options": [
+   "100",
+   "81",
+   "64",
+   "72",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Kenar 36 / 4 = 9 cm’dir. Alan 9² = 81 cm²."
+ },
+ {
+  "id": "mt428",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir eşkenar üçgenin çevresi 27 cm ise bir kenarı kaç cm’dir?",
+  "options": [
+   "6",
+   "3",
+   "12",
+   "13.5",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Eşkenar üçgenin üç kenarı eşittir. 27 / 3 = 9 cm."
+ },
+ {
+  "id": "mt429",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir dairenin yarıçapı iki katına çıkarılırsa alanı kaç katına çıkar?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Alan = π r². r yerine 2r yazınca π (2r)² = 4π r² olur; alan 4 katına çıkar."
+ },
+ {
+  "id": "mt430",
+  "subject": "matematik",
+  "topic": "Sayı Basamakları",
+  "q": "Üç basamaklı en büyük sayı ile iki basamaklı en küçük sayının farkı kaçtır?",
+  "options": [
+   "900",
+   "889",
+   "1009",
+   "990",
+   "989"
+  ],
+  "answer": 4,
+  "explanation": "999 - 10 = 989."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -10530,6 +10995,471 @@
   "explanation": "Oruç, imsak vaktinden güneş batıncaya kadar yeme, içme ve yasaklardan uzak durmaktır."
  },
  {
+  "id": "sb120",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Göktürk Devleti’nin yazılı belgeleri olan ve Türkçenin bilinen en eski yazılı metinleri sayılan eserler hangileridir?",
+  "options": [
+   "Orhun Yazıtları",
+   "Atabetü’l-Hakayık",
+   "Dede Korkut Hikâyeleri",
+   "Kutadgu Bilig",
+   "Divanü Lügati’t-Türk"
+  ],
+  "answer": 0,
+  "explanation": "Göktürklerin dikilen Orhun Yazıtları (Kül Tigin, Bilge Kağan, Tonyukuk), Türkçenin bilinen en eski yazılı belgelerindendir."
+ },
+ {
+  "id": "sb121",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Hun Devleti’nin ilk kurucusu olarak bilinen hükümdar kimdir?",
+  "options": [
+   "Attila",
+   "Bumin Kağan",
+   "Teoman",
+   "Alp Er Tunga",
+   "Mete Han"
+  ],
+  "answer": 2,
+  "explanation": "Büyük Hun Devleti’nin kurucusu Teoman, devleti büyüten ise oğlu Mete Han’dır."
+ },
+ {
+  "id": "sb122",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin Anadolu’ya yerleşmesini başlatan ve kalıcı hâle getiren savaş hangisidir?",
+  "options": [
+   "Çaldıran Savaşı",
+   "Malazgirt Savaşı",
+   "Pasinler Savaşı",
+   "Dandanakan Savaşı",
+   "Kosova Savaşı"
+  ],
+  "answer": 1,
+  "explanation": "1071 Malazgirt Zaferi ile Anadolu kapıları Türklere açılmıştır; sonrasında yerleşme hızlanmıştır."
+ },
+ {
+  "id": "sb123",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu Selçuklu Devleti’nin kurucusu kimdir?",
+  "options": [
+   "Kutalmışoğlu Süleymanşah",
+   "Tuğrul Bey",
+   "Çağrı Bey",
+   "Melikşah",
+   "Alparslan"
+  ],
+  "answer": 0,
+  "explanation": "Anadolu Selçuklu Devleti 1075’te Kutalmışoğlu Süleymanşah tarafından kurulmuştur."
+ },
+ {
+  "id": "sb124",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu’da Türk beyliklerinin ortaya çıkmasında en önemli etken aşağıdakilerden hangisidir?",
+  "options": [
+   "Matbaanın kurulması",
+   "Anadolu Selçuklu Devleti’nin zayıflaması ve Moğol baskısı",
+   "Cumhuriyet’in ilanı",
+   "Coğrafi Keşifler",
+   "Sanayi Devrimi"
+  ],
+  "answer": 1,
+  "explanation": "Kösedağ Savaşı (1243) sonrası Anadolu Selçuklu zayıflamış, beylikler bağımsızlaşmaya başlamıştır."
+ },
+ {
+  "id": "sb125",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin Balkanlar’daki ilk kalıcı toprak edinmesi hangi beyin dönemindedir?",
+  "options": [
+   "Yıldırım Bayezid",
+   "Orhan Bey",
+   "Osman Bey",
+   "I. Murat",
+   "II. Mehmet"
+  ],
+  "answer": 1,
+  "explanation": "Orhan Bey döneminde Gelibolu (Çimpe Kalesi) alınarak Rumeli’ye geçiş sağlanmıştır."
+ },
+ {
+  "id": "sb126",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde Divan-ı Hümayun’un başkanı kimdir?",
+  "options": [
+   "Şeyhülislam",
+   "Nişancı",
+   "Defterdar",
+   "Sadrazam (vezir-i azam)",
+   "Kazasker"
+  ],
+  "answer": 3,
+  "explanation": "Divan-ı Hümayun’un başkanı sadrazamdır. Padişah adına devlet işlerini yürütür."
+ },
+ {
+  "id": "sb127",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da toprakların devlet adına işlenmesi ve vergi toplanması için asker ve memurlara verilen gelir kaynağına ne denir?",
+  "options": [
+   "Cizye",
+   "Mukataa",
+   "Vakıf",
+   "Avarız",
+   "Dirlik (tımar)"
+  ],
+  "answer": 4,
+  "explanation": "Tımar, sipahilere görev karşılığı verilen toprak gelirleridir; Osmanlı’nın toprak ve askerlik sisteminin temelidir."
+ },
+ {
+  "id": "sb128",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da devşirme usulüyle toplanan çocukların yetiştirilerek ordu ve saray görevlerine alınma sistemi hangisidir?",
+  "options": [
+   "Mukataa sistemi",
+   "Vakıf sistemi",
+   "İltizam sistemi",
+   "Devşirme sistemi",
+   "Tımar sistemi"
+  ],
+  "answer": 3,
+  "explanation": "Devşirme, Hristiyan çocukların alınıp Enderun’da yetiştirilmesi ve yeniçeri ocağına katılması sistemidir."
+ },
+ {
+  "id": "sb129",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Coğrafi Keşiflerin Osmanlı ekonomisine olumsuz etkisi aşağıdakilerden hangisidir?",
+  "options": [
+   "Ticaret yollarının değişmesiyle gelir kaybı",
+   "Tımar sisteminin güçlenmesi",
+   "Nüfusun artması",
+   "Matbaanın yaygınlaşması",
+   "Toprakların genişlemesi"
+  ],
+  "answer": 0,
+  "explanation": "Ticaret yolları Akdeniz’den Atlas Okyanusu’na kaydığından Osmanlı’nın gümrük gelirleri azaldı."
+ },
+ {
+  "id": "sb130",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da XVIII. yüzyılda kurulan, Batı tarzı teknik eğitim veren askerî mühendis okulu hangisidir?",
+  "options": [
+   "Rüştiye",
+   "Darülfünun",
+   "Enderun",
+   "Mühendishane-i Humayun",
+   "Mülkiye"
+  ],
+  "answer": 3,
+  "explanation": "Mühendishane-i Humayun (XVIII. yy sonu) Batı tarzı teknik askerî eğitim veren okullardandır. Bu yüzden ordu modernleşmesinin ilk adımlarından biri sayılır."
+ },
+ {
+  "id": "sb131",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Millî Mücadele döneminde, düzenli ordunun kuruluşu ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Yalnızca yabancı komutanlar savaşmıştır",
+   "Düzenli ordu hiç kurulmamıştır",
+   "Kuvâ-yi Milliye düzenli ordudur",
+   "Kuvâ-yi Milliye’nin yerini düzenli ordu almıştır",
+   "Kuvâ-yi Milliye tüm cepheleri tek başına kazanmıştır"
+  ],
+  "answer": 3,
+  "explanation": "TBMM, Kuvâ-yi Milliye’nin dağınık yapısı yerine düzenli ordu kurmuş; Batı Cephesi’nde bu ordu savaşmıştır."
+ },
+ {
+  "id": "sb132",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk’ün “Yurtta sulh, cihanda sulh” sözü hangi ilkeyi vurgular?",
+  "options": [
+   "Halkçılık",
+   "Barışçılık",
+   "Devletçilik",
+   "Laiklik",
+   "İnkılapçılık"
+  ],
+  "answer": 1,
+  "explanation": "Söz, ülkede ve dünyada barışı hedefleyen dış politikanın temelini, yani barışçılığı anlatır."
+ },
+ {
+  "id": "sb133",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet döneminde “Medeni Kanun”un kabul edilmesi hangi alanda yapılan bir inkılaptır?",
+  "options": [
+   "Kültür",
+   "Ekonomi",
+   "Eğitim",
+   "Hukuk",
+   "Askerî"
+  ],
+  "answer": 3,
+  "explanation": "Medeni Kanun (1926) hukuk alanında inkılaptır; kadın erkek eşitliğini ve laikliği güçlendirir."
+ },
+ {
+  "id": "sb134",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de iklim çeşitliliğinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Yüzölçümünün küçük olması",
+   "Nüfus fazlalığı",
+   "Ekvatora yakınlık",
+   "Yağış rejiminin tek olması",
+   "Yer şekillerinin çeşitliliği ve denizlerle çevrili olması"
+  ],
+  "answer": 4,
+  "explanation": "Dağların uzanışı, yükselti farkları ve üç tarafın denizlerle çevrili olması farklı iklim tiplerine yol açar."
+ },
+ {
+  "id": "sb135",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İç Anadolu Bölgesi’nde görülen karasal iklimin özelliği aşağıdakilerden hangisidir?",
+  "options": [
+   "Yıl boyunca sıcaklık aynıdır",
+   "Her mevsim bol yağış vardır",
+   "Yazlar serin geçer",
+   "Kışlar ılıktır",
+   "Yaz ile kış arasında sıcaklık farkı fazladır"
+  ],
+  "answer": 4,
+  "explanation": "Karasal iklimde denizin etkisi azdır; yazlar sıcak, kışlar soğuk olur ve yıllık sıcaklık farkı fazladır."
+ },
+ {
+  "id": "sb136",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de nüfusun en yoğun olduğu bölge aşağıdakilerden hangisidir?",
+  "options": [
+   "Doğu Anadolu Bölgesi",
+   "Marmara Bölgesi",
+   "Akdeniz Bölgesi",
+   "Karadeniz Bölgesi",
+   "Güneydoğu Anadolu Bölgesi"
+  ],
+  "answer": 1,
+  "explanation": "Sanayi, ticaret ve hizmetlerin yoğun olduğu Marmara Bölgesi nüfusu en kalabalık bölgedir."
+ },
+ {
+  "id": "sb137",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi doğal afet sayılmaz?",
+  "options": [
+   "Heyelan",
+   "Çığ",
+   "Sel",
+   "Trafik kazası",
+   "Deprem"
+  ],
+  "answer": 3,
+  "explanation": "Doğal afetler doğa olaylarından kaynaklanır. Trafik kazası insan kaynaklı bir olaydır."
+ },
+ {
+  "id": "sb138",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin komşu ülkelerinden biridir?",
+  "options": [
+   "Libya",
+   "Gürcistan",
+   "Portekiz",
+   "Mısır",
+   "Suudi Arabistan"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye’nin komşuları: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan (Azerbaycan), İran, Irak, Suriye."
+ },
+ {
+  "id": "sb139",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kuzey Yarım Küre’de en uzun gece hangi tarihte yaşanır?",
+  "options": [
+   "21 Haziran",
+   "1 Ocak",
+   "21 Mart",
+   "23 Eylül",
+   "21-22 Aralık"
+  ],
+  "answer": 4,
+  "explanation": "Güneş ışınları 21-22 Aralık’ta Oğlak Dönencesi’ne dik gelir; Kuzey Yarım Küre’de en uzun gece olur."
+ },
+ {
+  "id": "sb140",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ege Bölgesi’nde yaygın olarak yetiştirilen ürünlerden biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Kayısı",
+   "Çay",
+   "Fındık",
+   "İncir",
+   "Muz"
+  ],
+  "answer": 3,
+  "explanation": "İncir, zeytin ve üzüm Ege’nin simgesi tarım ürünlerindendir. Çay ve fındık Karadeniz’de yetişir."
+ },
+ {
+  "id": "sb141",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’de turizmin gelişmesinde etkili olan doğal faktörlerden biridir?",
+  "options": [
+   "Demir yolu ağı",
+   "Nüfus yoğunluğu",
+   "Yer altı kaynakları",
+   "Uzun sahil şeridi ve ılıman iklim",
+   "Sanayi tesisleri"
+  ],
+  "answer": 3,
+  "explanation": "Kıyılarda deniz-kum-güneş turizmi, ılıman iklim ve uzun sahil şeridi sayesinde gelişmiştir."
+ },
+ {
+  "id": "sb142",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilgiyi doğrudan akla dayandıran görüşe ne denir?",
+  "options": [
+   "Rasyonalizm (akılcılık)",
+   "Pragmatizm",
+   "Septisizm",
+   "Ampirizm",
+   "Sofizm"
+  ],
+  "answer": 0,
+  "explanation": "Rasyonalistler gerçek bilginin kaynağını akıl olarak görür. Ampiristler ise deneyi esas alır."
+ },
+ {
+  "id": "sb143",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağını duyu deneyimi olarak gören görüşe ne ad verilir?",
+  "options": [
+   "İdealizm",
+   "Septisizm",
+   "Ampirizm (deneycilik)",
+   "Entüisyonizm",
+   "Rasyonalizm"
+  ],
+  "answer": 2,
+  "explanation": "Ampirizm, bilginin kaynağının duyular ve gözlem olduğunu savunur."
+ },
+ {
+  "id": "sb144",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin mümkün olmadığını ya da kesin olamayacağını savunan görüş hangisidir?",
+  "options": [
+   "Rasyonalizm",
+   "Realizm",
+   "Dogmatizm",
+   "Pozitivizm",
+   "Septisizm (şüphecilik)"
+  ],
+  "answer": 4,
+  "explanation": "Septisizm, kesin bilgiye ulaşmanın imkânsız olduğunu savunur ve şüpheyi esas alır."
+ },
+ {
+  "id": "sb145",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aşağıdakilerden hangisi “etik” sorulara örnektir?",
+  "options": [
+   "Başkasına yalan söylemek doğru mudur?",
+   "Güzel nedir?",
+   "Bilgi nasıl elde edilir?",
+   "Hangi çiçek daha hızlı büyür?",
+   "Evren neden vardır?"
+  ],
+  "answer": 0,
+  "explanation": "Doğru-yanlış, iyi-kötü gibi değer yargılarını sorgulayan sorular etiğin konusudur."
+ },
+ {
+  "id": "sb146",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Güzellik, sanat ve zevk yargılarını inceleyen felsefe dalı hangisidir?",
+  "options": [
+   "Epistemoloji",
+   "Etik",
+   "Mantık",
+   "Ontoloji",
+   "Estetik"
+  ],
+  "answer": 4,
+  "explanation": "Estetik (güzellik felsefesi), sanat ve güzel kavramlarını inceler."
+ },
+ {
+  "id": "sb147",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların yılda bir kez Mekke’de yaptıkları, belirli şartları taşıyanlara farz olan ibadet hangisidir?",
+  "options": [
+   "Oruç",
+   "Namaz",
+   "Kurban",
+   "Zekât",
+   "Hac"
+  ],
+  "answer": 4,
+  "explanation": "Hac, belirli zaman ve yerde (Zilhicce, Mekke), sağlık ve mali gücü yetenlere farz olan ibadettir."
+ },
+ {
+  "id": "sb148",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam’da günlük farz namaz sayısı kaçtır?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Günlük farz namazlar: sabah, öğle, ikindi, akşam ve yatsıdır."
+ },
+ {
+  "id": "sb149",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an-ı Kerim kaç sûreden oluşur?",
+  "options": [
+   "30",
+   "124",
+   "99",
+   "114",
+   "6666"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an 114 sûreden oluşur; 30 cüz ve yaklaşık 6236 ayetten meydana gelir."
+ },
+ {
+  "id": "sb150",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Aşağıdakilerden hangisi “ahlaki bir değer” sayılır?",
+  "options": [
+   "İsraf",
+   "Gıybet",
+   "Yalan",
+   "Doğruluk",
+   "Hırsızlık"
+  ],
+  "answer": 3,
+  "explanation": "Doğruluk, dürüstlük ve adalet evrensel ahlaki değerlerdir. Diğerleri istenmeyen davranışlardır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -11713,6 +12643,306 @@
   ],
   "answer": 1,
   "explanation": "Habitat kaybı, avlanma ve kirlilik türlerin azalmasına neden olur."
+ },
+ {
+  "id": "fn080",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 20 m/s hızla 5 saniye boyunca sabit hızla giderse aldığı yol kaç metredir?",
+  "options": [
+   "100",
+   "15",
+   "25",
+   "4",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "Sabit hızlı harekette yol = hız · zaman = 20 · 5 = 100 m olur."
+ },
+ {
+  "id": "fn081",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun halden harekete geçen bir cismin ivmesi 4 m/s² ise 3 saniye sonra hızı kaç m/s olur?",
+  "options": [
+   "16",
+   "1",
+   "12",
+   "24",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "v = a · t = 4 · 3 = 12 m/s’dir (ilk hız sıfır)."
+ },
+ {
+  "id": "fn082",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan bir cismin yer çekimi ağırlığı yaklaşık kaç N’dur? (g = 10 m/s²)",
+  "options": [
+   "10",
+   "2",
+   "200",
+   "5",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "Ağırlık G = m · g = 2 · 10 = 20 N bulunur."
+ },
+ {
+  "id": "fn083",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir ampulün gücü 60 W ise 2 saatte harcadığı enerji kaç Wh’tir?",
+  "options": [
+   "58",
+   "120",
+   "30",
+   "62",
+   "240"
+  ],
+  "answer": 1,
+  "explanation": "Enerji = güç · zaman = 60 · 2 = 120 Wh’tir."
+ },
+ {
+  "id": "fn084",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Direnci 10 Ω olan bir iletkenin uçları arasındaki gerilim 20 V ise iletkenden geçen akım kaç A’dir?",
+  "options": [
+   "0,5",
+   "200",
+   "2",
+   "10",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Ohm yasasına göre I = V / R = 20 / 10 = 2 A’dir."
+ },
+ {
+  "id": "fn085",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık hangi ortamda en hızlı yayılır?",
+  "options": [
+   "Boşlukta",
+   "Suda",
+   "Camda",
+   "Elmasta",
+   "Havada"
+  ],
+  "answer": 0,
+  "explanation": "Işığın hızı boşlukta en büyüktür (yaklaşık 3 · 10⁸ m/s); ortam yoğunlaştıkça yavaşlar."
+ },
+ {
+  "id": "fn086",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Çukur aynada, cisim odak noktası ile ayna arasına konursa görüntü nasıl olur?",
+  "options": [
+   "Sanal, ters ve küçük",
+   "Gerçek, ters ve büyük",
+   "Sanal, düz ve büyük",
+   "Görüntü oluşmaz",
+   "Gerçek, ters ve küçük"
+  ],
+  "answer": 2,
+  "explanation": "Çukur aynada cisim odak ile ayna arasındayken görüntü sanal, düz ve büyük olur; diş hekimi aynaları bunun örneğidir."
+ },
+ {
+  "id": "fn087",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi homojen karışımdır?",
+  "options": [
+   "Tuzlu su",
+   "Çamurlu su",
+   "Zeytinyağı-su",
+   "Salata",
+   "Kum-su"
+  ],
+  "answer": 0,
+  "explanation": "Tuzlu su, her yerinde aynı bileşimde olan homojen (çözelti) bir karışımdır."
+ },
+ {
+  "id": "fn088",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karışımları birbirinden ayırmada tuzlu sudan suyu elde etmek için hangi yöntem kullanılır?",
+  "options": [
+   "Süzme",
+   "Eleme",
+   "Damıtma (buharlaştırma)",
+   "Mıknatısla ayırma",
+   "Ayırma hunisi"
+  ],
+  "answer": 2,
+  "explanation": "Tuzlu suyu buharlaştırıp yoğunlaştırarak (damıtma) saf su elde edilir; tuz kalır."
+ },
+ {
+  "id": "fn089",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir bileşiktir?",
+  "options": [
+   "Karbondioksit (CO2)",
+   "Altın (Au)",
+   "Demir (Fe)",
+   "Azot (N2)",
+   "Oksijen (O2)"
+  ],
+  "answer": 0,
+  "explanation": "CO2, iki farklı elementin (C ve O) belirli oranda birleşmesiyle oluşan bileşiktir."
+ },
+ {
+  "id": "fn090",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tepkimelerde kütlenin korunumu ne demektir?",
+  "options": [
+   "Kütle bir kısmı yok olur",
+   "Yalnızca gaz kütlesi değişir",
+   "Kütle azalır",
+   "Kütle artar",
+   "Tepkimeye giren maddelerin toplam kütlesi, ürünlerin toplam kütlesine eşittir"
+  ],
+  "answer": 4,
+  "explanation": "Lavoisier’e göre kapalı sistemde kimyasal tepkimede toplam kütle korunur."
+ },
+ {
+  "id": "fn091",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir asittir?",
+  "options": [
+   "Hidroklorik asit (HCl)",
+   "Sodyum klorür (NaCl)",
+   "Sodyum hidroksit (NaOH)",
+   "Su (H2O)",
+   "Amonyak (NH3)"
+  ],
+  "answer": 0,
+  "explanation": "HCl suda H⁺ iyonu veren bir asittir. NaOH ve NH3 baz, NaCl tuzdur."
+ },
+ {
+  "id": "fn092",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir elementin atom numarası 8 ise nötr atomunda kaç elektron bulunur?",
+  "options": [
+   "4",
+   "8",
+   "10",
+   "6",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda proton sayısı elektron sayısına eşittir; atom numarası 8 ise elektron sayısı da 8’dir."
+ },
+ {
+  "id": "fn093",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre zarının temel görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Işık enerjisi toplamak",
+   "Kalıtsal bilgiyi saklamak",
+   "Enerji üretmek",
+   "Protein sentezlemek",
+   "Madde alışverişini kontrol etmek"
+  ],
+  "answer": 4,
+  "explanation": "Hücre zarı seçici geçirgendir; hücreye giren ve çıkan maddeleri kontrol eder."
+ },
+ {
+  "id": "fn094",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde fotosentezin gerçekleştiği hücre organeli hangisidir?",
+  "options": [
+   "Lizozom",
+   "Mitokondri",
+   "Koful",
+   "Ribozom",
+   "Kloroplast"
+  ],
+  "answer": 4,
+  "explanation": "Fotosentez klorofil içeren kloroplastlarda gerçekleşir."
+ },
+ {
+  "id": "fn095",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımın temel birimi olan ve bir özelliği belirleyen DNA parçasına ne ad verilir?",
+  "options": [
+   "Hücre",
+   "Organ",
+   "Doku",
+   "Gen",
+   "Kromozom"
+  ],
+  "answer": 3,
+  "explanation": "Gen, bir özelliğin oluşmasını kontrol eden DNA bölümüdür. Genler kromozomlar üzerinde bulunur."
+ },
+ {
+  "id": "fn096",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudunda toplam kaç çift kromozom bulunur?",
+  "options": [
+   "46",
+   "22",
+   "44",
+   "23",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "İnsanda 46 kromozom, yani 23 çift kromozom vardır."
+ },
+ {
+  "id": "fn097",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi sindirimin başladığı yerdir?",
+  "options": [
+   "Mide",
+   "Yemek borusu",
+   "İnce bağırsak",
+   "Ağız",
+   "Kalın bağırsak"
+  ],
+  "answer": 3,
+  "explanation": "Mekanik ve kimyasal sindirim ağızda (çiğneme, tükürük amilazı) başlar."
+ },
+ {
+  "id": "fn098",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanı vücuda pompalayan organ aşağıdakilerden hangisidir?",
+  "options": [
+   "Dalak",
+   "Böbrek",
+   "Karaciğer",
+   "Akciğer",
+   "Kalp"
+  ],
+  "answer": 4,
+  "explanation": "Kalp kasılarak kanı damarlar yoluyla vücuda pompalar."
+ },
+ {
+  "id": "fn099",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinde enerji akışının yönü nasıldır?",
+  "options": [
+   "Ayrıştırıcıdan üreticiye",
+   "Hep döngüsel",
+   "Üreticiden tüketicilere doğru",
+   "Tüketiciden üreticiye",
+   "Yönü yoktur"
+  ],
+  "answer": 2,
+  "explanation": "Enerji güneşten üreticilere, oradan otçul ve etçillere doğru tek yönlü akar."
  },
  {
   "id": "fg001",
