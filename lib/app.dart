@@ -1,0 +1,123 @@
+import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'core/config/app_config.dart';
+import 'core/models/question.dart';
+import 'core/store/progress_store.dart';
+import 'core/theme/app_theme.dart';
+import 'features/deneme/deneme_page.dart';
+import 'features/home/home_page.dart';
+import 'features/settings/settings_page.dart';
+import 'features/stats/stats_page.dart';
+import 'features/topics/topics_page.dart';
+
+class YksApp extends StatelessWidget {
+  const YksApp({super.key, required this.store, required this.bank});
+
+  final ProgressStore store;
+  final QuestionBank bank;
+
+  @override
+  Widget build(BuildContext context) {
+    return AppScope(
+      store: store,
+      bank: bank,
+      child: Builder(
+        builder: (context) => MaterialApp(
+          title: AppConfig.appName,
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.build(Brightness.light),
+          darkTheme: AppTheme.build(Brightness.dark),
+          themeMode: AppScope.of(context).themeMode,
+          locale: const Locale('tr', 'TR'),
+          supportedLocales: const [Locale('tr', 'TR')],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
+          home: const AppShell(),
+        ),
+      ),
+    );
+  }
+}
+
+class AppShell extends StatefulWidget {
+  const AppShell({super.key, this.initialTab = 0});
+  final int initialTab;
+
+  @override
+  State<AppShell> createState() => _AppShellState();
+}
+
+class _AppShellState extends State<AppShell> {
+  late int _tab = widget.initialTab;
+  DateTime? _lastBack;
+
+  void _goTo(int i) => setState(() => _tab = i);
+
+  @override
+  Widget build(BuildContext context) {
+    final pages = [
+      HomePage(onOpenTab: _goTo),
+      const TopicsPage(),
+      const DenemePage(),
+      const StatsPage(),
+      const SettingsPage(),
+    ];
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (didPop) return;
+        if (_tab != 0) {
+          _goTo(0);
+          return;
+        }
+        final now = DateTime.now();
+        if (_lastBack != null &&
+            now.difference(_lastBack!) < const Duration(seconds: 2)) {
+          SystemNavigator.pop();
+          return;
+        }
+        _lastBack = now;
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(const SnackBar(
+            content: Text('Çıkmak için tekrar geri bas'),
+            duration: Duration(seconds: 2),
+          ));
+      },
+      child: Scaffold(
+        body: IndexedStack(index: _tab, children: pages),
+        bottomNavigationBar: NavigationBar(
+          selectedIndex: _tab,
+          onDestinationSelected: _goTo,
+          destinations: const [
+            NavigationDestination(
+              icon: Icon(Icons.home_outlined),
+              selectedIcon: Icon(Icons.home_rounded),
+              label: 'Ana Sayfa',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.menu_book_outlined),
+              selectedIcon: Icon(Icons.menu_book_rounded),
+              label: 'Konular',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.timer_outlined),
+              selectedIcon: Icon(Icons.timer_rounded),
+              label: 'Deneme',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.insights_outlined),
+              selectedIcon: Icon(Icons.insights_rounded),
+              label: 'İstatistik',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.settings_outlined),
+              selectedIcon: Icon(Icons.settings_rounded),
+              label: 'Ayarlar',
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

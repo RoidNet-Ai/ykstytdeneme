@@ -1,0 +1,259 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/config/app_config.dart';
+import '../../core/models/question.dart';
+import '../../core/store/progress_store.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/common.dart';
+import '../mistakes/mistakes_page.dart';
+import '../quiz/quiz_page.dart';
+import '../topics/topic_list_page.dart';
+
+class HomePage extends StatelessWidget {
+  const HomePage({super.key, required this.onOpenTab, this.now});
+
+  final void Function(int tab) onOpenTab;
+
+  /// Injectable clock for stable screenshots and tests.
+  final DateTime? now;
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    final bank = AppScope.bankOf(context);
+    final today = now ?? DateTime.now();
+    final days = AppConfig.tytExamDate
+        .difference(DateTime(today.year, today.month, today.day))
+        .inDays;
+    final scheme = Theme.of(context).colorScheme;
+    final mistakes = store.mistakeIds.length;
+    return SafeArea(
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
+        children: [
+          Text(
+            'YKS TYT Deneme',
+            style: Theme.of(context)
+                .textTheme
+                .headlineSmall
+                ?.copyWith(fontWeight: FontWeight.w900),
+          ),
+          const SizedBox(height: 12),
+          _Countdown(days: days),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              Expanded(
+                child: StatTile(
+                  value: '${store.streak}',
+                  label: 'gün seri',
+                  icon: Icons.local_fire_department_rounded,
+                  color: AppColors.amber,
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: StatTile(
+                  value: '${store.todayCount}',
+                  label: 'bugün çözülen',
+                  icon: Icons.today_rounded,
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: StatTile(
+                  value: store.answered == 0
+                      ? '–'
+                      : '%${(store.accuracy * 100).round()}',
+                  label: 'doğru oranı',
+                  icon: Icons.track_changes_rounded,
+                  color: AppColors.success(context),
+                ),
+              ),
+            ],
+          ),
+          const SectionTitle('Derse göre çalış'),
+          for (final s in Subject.values) ...[
+            _SubjectCard(subject: s),
+            const SizedBox(height: 10),
+          ],
+          const SectionTitle('Hızlı başla'),
+          Card(
+            child: ListTile(
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              leading: CircleAvatar(
+                backgroundColor: scheme.primaryContainer,
+                child: Icon(Icons.timer_rounded, color: scheme.onPrimaryContainer),
+              ),
+              title: const Text('Mini deneme'),
+              subtitle: const Text('20 soru, 25 dakika, net hesabı'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => onOpenTab(2),
+            ),
+          ),
+          const SizedBox(height: 10),
+          Card(
+            child: ListTile(
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              leading: CircleAvatar(
+                backgroundColor: scheme.errorContainer,
+                child: Icon(Icons.replay_rounded, color: scheme.onErrorContainer),
+              ),
+              title: const Text('Yanlışlarım'),
+              subtitle: Text(
+                mistakes == 0
+                    ? 'Şu an yanlış sorun yok'
+                    : '$mistakes soruyu tekrar çöz',
+              ),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (_) => const MistakesPage(),
+              )),
+            ),
+          ),
+          const SizedBox(height: 10),
+          FilledButton.icon(
+            onPressed: () {
+              final qs = List<Question>.of(bank.all)
+                ..shuffle();
+              Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (_) => QuizPage(
+                  title: 'Karışık sorular',
+                  questions: qs.take(10).toList(),
+                ),
+              ));
+            },
+            icon: const Icon(Icons.play_arrow_rounded),
+            label: const Text('10 karışık soru çöz'),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Countdown extends StatelessWidget {
+  const _Countdown({required this.days});
+  final int days;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final text = days > 1
+        ? '$days'
+        : days == 1
+            ? '1'
+            : '0';
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [scheme.primary, scheme.primary.withValues(alpha: 0.78)],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        borderRadius: BorderRadius.circular(24),
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'YKS 2027 (TYT) için',
+                  style: TextStyle(
+                    color: scheme.onPrimary.withValues(alpha: 0.9),
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  days > 0 ? '$text gün kaldı' : 'Sınav günü',
+                  style: TextStyle(
+                    color: scheme.onPrimary,
+                    fontSize: 30,
+                    fontWeight: FontWeight.w900,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  '19 Haziran 2027, ÖSYM takvimi',
+                  style: TextStyle(color: scheme.onPrimary.withValues(alpha: 0.85)),
+                ),
+              ],
+            ),
+          ),
+          Icon(Icons.school_rounded, size: 54, color: scheme.onPrimary.withValues(alpha: 0.9)),
+        ],
+      ),
+    );
+  }
+}
+
+class _SubjectCard extends StatelessWidget {
+  const _SubjectCard({required this.subject});
+  final Subject subject;
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    final bank = AppScope.bankOf(context);
+    final qs = bank.ofSubject(subject);
+    final done = qs.where((q) => store.lastResult(q.id) == true).length;
+    final color = AppColors.subject(context, subject == Subject.turkce);
+    return Card(
+      child: InkWell(
+        borderRadius: BorderRadius.circular(20),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => TopicListPage(subject: subject),
+        )),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            children: [
+              CircleAvatar(
+                radius: 26,
+                backgroundColor: color.withValues(alpha: 0.16),
+                child: Icon(
+                  subject == Subject.turkce
+                      ? Icons.auto_stories_rounded
+                      : Icons.calculate_rounded,
+                  color: color,
+                ),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      subject.label,
+                      style: Theme.of(context)
+                          .textTheme
+                          .titleMedium
+                          ?.copyWith(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      '$done / ${qs.length} soru doğru çözüldü',
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                    const SizedBox(height: 8),
+                    ProgressBar(
+                      value: qs.isEmpty ? 0 : done / qs.length,
+                      color: color,
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right_rounded),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

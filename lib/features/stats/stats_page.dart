@@ -1,0 +1,161 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/models/question.dart';
+import '../../core/store/progress_store.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/common.dart';
+
+const _days = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+
+class StatsPage extends StatelessWidget {
+  const StatsPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    final bank = AppScope.bankOf(context);
+    final week = store.lastSevenDays;
+    final maxDay = week.map((e) => e.$2).fold<int>(1, (a, b) => b > a ? b : a);
+    final scheme = Theme.of(context).colorScheme;
+    return SafeArea(
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+        children: [
+          Text(
+            'İstatistik',
+            style: Theme.of(context)
+                .textTheme
+                .headlineSmall
+                ?.copyWith(fontWeight: FontWeight.w900),
+          ),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              Expanded(
+                child: StatTile(
+                  value: '${store.answered}',
+                  label: 'çözülen soru',
+                  icon: Icons.edit_note_rounded,
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: StatTile(
+                  value: store.answered == 0
+                      ? '–'
+                      : '%${(store.accuracy * 100).round()}',
+                  label: 'doğru oranı',
+                  icon: Icons.check_circle_rounded,
+                  color: AppColors.success(context),
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: StatTile(
+                  value: '${store.streak}',
+                  label: 'gün seri',
+                  icon: Icons.local_fire_department_rounded,
+                  color: AppColors.amber,
+                ),
+              ),
+            ],
+          ),
+          const SectionTitle('Son 7 gün'),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 20, 16, 12),
+              child: SizedBox(
+                height: 140,
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    for (final (weekday, count) in week)
+                      Expanded(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.end,
+                          children: [
+                            Text('$count',
+                                style: Theme.of(context).textTheme.labelSmall),
+                            const SizedBox(height: 4),
+                            Container(
+                              height: 8 + 80 * (count / maxDay),
+                              margin: const EdgeInsets.symmetric(horizontal: 6),
+                              decoration: BoxDecoration(
+                                color: count == 0
+                                    ? scheme.surfaceContainerHighest
+                                    : scheme.primary,
+                                borderRadius: BorderRadius.circular(6),
+                              ),
+                            ),
+                            const SizedBox(height: 6),
+                            Text(_days[weekday - 1],
+                                style: Theme.of(context).textTheme.labelSmall),
+                          ],
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          for (final s in Subject.values) ...[
+            SectionTitle('${s.label} konuları'),
+            for (final topic in bank.topics(s)) ...[
+              _TopicStat(
+                topic: topic,
+                questions: bank.ofTopic(s, topic),
+                store: store,
+                color: AppColors.subject(context, s == Subject.turkce),
+              ),
+              const SizedBox(height: 8),
+            ],
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _TopicStat extends StatelessWidget {
+  const _TopicStat({
+    required this.topic,
+    required this.questions,
+    required this.store,
+    required this.color,
+  });
+
+  final String topic;
+  final List<Question> questions;
+  final ProgressStore store;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    final seen = questions.where((q) => store.lastResult(q.id) != null).length;
+    final right = questions.where((q) => store.lastResult(q.id) == true).length;
+    final text = seen == 0 ? 'Başlamadın' : '$right / $seen doğru';
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        child: Column(
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text(topic,
+                      style: Theme.of(context).textTheme.titleSmall),
+                ),
+                Text(text, style: Theme.of(context).textTheme.bodySmall),
+              ],
+            ),
+            const SizedBox(height: 8),
+            ProgressBar(
+              value: seen == 0 ? 0 : right / questions.length,
+              color: color,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

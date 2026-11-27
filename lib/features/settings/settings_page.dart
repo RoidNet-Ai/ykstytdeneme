@@ -1,0 +1,164 @@
+import 'package:in_app_review/in_app_review.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:package_info_plus/package_info_plus.dart';
+import 'package:share_plus/share_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../../core/config/app_config.dart';
+import '../../core/store/progress_store.dart';
+import '../../core/widgets/common.dart';
+
+class SettingsPage extends StatelessWidget {
+  const SettingsPage({super.key});
+
+  Future<void> _open(String url) =>
+      launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+
+  @override
+  Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    return SafeArea(
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+        children: [
+          Text(
+            'Ayarlar',
+            style: Theme.of(context)
+                .textTheme
+                .headlineSmall
+                ?.copyWith(fontWeight: FontWeight.w900),
+          ),
+          const SectionTitle('Görünüm'),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: SegmentedButton<ThemeMode>(
+                showSelectedIcon: false,
+                segments: const [
+                  ButtonSegment(value: ThemeMode.system, label: Text('Sistem')),
+                  ButtonSegment(value: ThemeMode.light, label: Text('Açık')),
+                  ButtonSegment(value: ThemeMode.dark, label: Text('Koyu')),
+                ],
+                selected: {store.themeMode},
+                onSelectionChanged: (v) => store.setThemeMode(v.first),
+              ),
+            ),
+          ),
+          const SectionTitle('Uygulama'),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.star_rate_rounded),
+                  title: const Text('Uygulamayı puanla'),
+                  onTap: () async {
+                    final r = InAppReview.instance;
+                    if (await r.isAvailable()) {
+                      await r.requestReview();
+                    } else {
+                      await _open(AppConfig.playStoreUrl);
+                    }
+                  },
+                ),
+                ListTile(
+                  leading: const Icon(Icons.share_rounded),
+                  title: const Text('Arkadaşlarınla paylaş'),
+                  onTap: () => SharePlus.instance.share(ShareParams(
+                    text: '${AppConfig.appName}: TYT Türkçe ve Matematik '
+                        'soruları, açıklamalı çözümler ve deneme. '
+                        '${AppConfig.playStoreUrl}',
+                  )),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.apps_rounded),
+                  title: const Text('Diğer uygulamalarımız'),
+                  onTap: () => _open(AppConfig.ourAppsUrl),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.mail_outline_rounded),
+                  title: const Text('Bize yaz'),
+                  subtitle: const Text(AppConfig.supportEmail),
+                  onTap: () => _open('mailto:${AppConfig.supportEmail}'),
+                ),
+              ],
+            ),
+          ),
+          const SectionTitle('Gizlilik ve koşullar'),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.privacy_tip_outlined),
+                  title: const Text('Gizlilik politikası'),
+                  onTap: () => _open(AppConfig.privacyPolicyUrl),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.description_outlined),
+                  title: const Text('Kullanım koşulları'),
+                  onTap: () => _open(AppConfig.termsOfUseUrl),
+                ),
+              ],
+            ),
+          ),
+          const SectionTitle('Veriler'),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.delete_outline_rounded,
+                  color: Theme.of(context).colorScheme.error),
+              title: const Text('İlerlemeyi sıfırla'),
+              subtitle: const Text('Tüm istatistikler bu cihazdan silinir'),
+              onTap: () async {
+                final ok = await showDialog<bool>(
+                  context: context,
+                  builder: (c) => AlertDialog(
+                    title: const Text('İlerleme sıfırlansın mı?'),
+                    content: const Text('Bu işlem geri alınamaz.'),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Navigator.pop(c, false),
+                        child: const Text('Vazgeç'),
+                      ),
+                      TextButton(
+                        onPressed: () => Navigator.pop(c, true),
+                        child: const Text('Sıfırla'),
+                      ),
+                    ],
+                  ),
+                );
+                if (ok == true) await store.reset();
+              },
+            ),
+          ),
+          const SectionTitle('Hakkında'),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  FutureBuilder<PackageInfo>(
+                    future: PackageInfo.fromPlatform(),
+                    builder: (c, s) => Text(
+                      s.hasData
+                          ? '${AppConfig.appName} ${s.data!.version}'
+                          : AppConfig.appName,
+                      style: Theme.of(context).textTheme.titleSmall,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. '
+                    'Sınav yapısı ve tarihler ÖSYM açıklamalarına dayanır. '
+                    'Bu uygulama ÖSYM veya MEB ile bağlantılı değildir. '
+                    'Resmî duyurular için ${AppConfig.osymUrl} adresine bak.',
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
