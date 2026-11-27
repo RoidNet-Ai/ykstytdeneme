@@ -12,6 +12,7 @@ from content_sos2 import SOS2
 from content_sos3 import SOS3
 from content_sos4 import SOS4
 from content_sos5 import SOS5
+from content_sos6 import SOS6
 from content_math3 import M3
 from content_math4 import M4
 from content_math5 import M5
@@ -22,8 +23,9 @@ from content_fen4 import FEN4
 from content_tr5 import TR5
 from content_tr6 import TR6
 from content_tr7 import TR7
+from content_tr8 import TR8
 MATH = MATH + M2 + MB + M3 + M4 + M5
-TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7
+TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
@@ -35,7 +37,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",SOS + SOS2 + SOS3 + SOS4 + SOS5),("fen","fn",FEN + FEN2 + FEN3 + FEN4)):
+for key, pre, bank in (("sosyal","sb",SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6),("fen","fn",FEN + FEN2 + FEN3 + FEN4)):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong

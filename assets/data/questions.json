@@ -2760,6 +2760,396 @@
   "explanation": "“İçin”, kendinden önceki sözcükle birlikte anlam kazanan, tek başına anlamı olmayan bir edattır."
  },
  {
+  "id": "tr185",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Yüreği ağzına gelmek” deyimi aşağıdakilerden hangisini anlatır?",
+  "options": [
+   "Üzülmek",
+   "Çok korkmak ya da heyecanlanmak",
+   "Çok yemek yemek",
+   "Sevinmek",
+   "Hızlı koşmak"
+  ],
+  "answer": 1,
+  "explanation": "“Yüreği ağzına gelmek”, ani korku veya yoğun heyecan yaşamak anlamındadır."
+ },
+ {
+  "id": "tr186",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ak” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Parlak",
+   "Temiz",
+   "Açık",
+   "Kara",
+   "Beyaz"
+  ],
+  "answer": 3,
+  "explanation": "“Ak” (beyaz) sözcüğünün karşıtı “kara” (siyah) sözcüğüdür."
+ },
+ {
+  "id": "tr187",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki sözcüklerden hangisi “yazar” ile eş anlamlıdır?",
+  "options": [
+   "Eleştirmen",
+   "Seyirci",
+   "Okur",
+   "Dinleyici",
+   "Muharrir"
+  ],
+  "answer": 4,
+  "explanation": "“Muharrir”, yazar anlamına gelen eski bir sözcüktür."
+ },
+ {
+  "id": "tr188",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Kalbi kırılmak” deyimi hangi anlama gelir?",
+  "options": [
+   "Gücenmek, üzülmek",
+   "Sevinmek",
+   "Acıkmak",
+   "Şaşırmak",
+   "Hasta olmak"
+  ],
+  "answer": 0,
+  "explanation": "“Kalbi kırılmak”, birinin sözü veya davranışı yüzünden incinmek demektir."
+ },
+ {
+  "id": "tr189",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Keskin” sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Keskin bir zekâsı vardı.",
+   "Kılıcın keskin ucu parladı.",
+   "Balta keskin değildi.",
+   "Keskin kenarlı bir taş buldu.",
+   "Bıçak çok keskindi."
+  ],
+  "answer": 0,
+  "explanation": "“Keskin zekâ”, hızlı ve isabetli düşünme anlamında mecazdır. Diğerlerinde gerçek anlam vardır."
+ },
+ {
+  "id": "tr190",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ayağını yorganına göre uzat.” atasözü ne anlatır?",
+  "options": [
+   "Eşyaya dikkat etmeyi",
+   "Soğukta üşümemeyi",
+   "Rahat uyumayı",
+   "Erken yatmayı",
+   "Gücüne göre harcama yapmayı"
+  ],
+  "answer": 4,
+  "explanation": "Atasözü, olanaklara göre davranmayı, geliri aşan harcama yapmamayı öğütler."
+ },
+ {
+  "id": "tr191",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi vurgular?",
+  "options": [
+   "Su israf edilmelidir",
+   "Su kıttır",
+   "Gölde su çoktur",
+   "Küçük birikimler zamanla büyük sonuç verir",
+   "Yağmur sık yağar"
+  ],
+  "answer": 3,
+  "explanation": "Küçük şeylerin birikmesiyle büyük sonuçlar elde edilebileceğini anlatır."
+ },
+ {
+  "id": "tr192",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Bu soruyu çözmek için çok uğraştı; sonunda başardı.” cümlesi hangi anlamı taşır?",
+  "options": [
+   "Pişmanlık",
+   "Özür",
+   "Çaba ile elde edilen başarı",
+   "Şaşkınlık",
+   "Vazgeçme"
+  ],
+  "answer": 2,
+  "explanation": "Cümle, “çok uğraştı” ve “sonunda başardı” ifadeleriyle emek sonucunda başarıyı anlatır."
+ },
+ {
+  "id": "tr193",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Çalışmasaydı sınavı geçemezdi.” cümlesinde hangi anlam vardır?",
+  "options": [
+   "Abartma",
+   "Amaç",
+   "Örnekleme",
+   "Çalışma ile sınavı geçme arasında koşul ilişkisi",
+   "Karşılaştırma"
+  ],
+  "answer": 3,
+  "explanation": "“-saydı” kipi, çalışma koşuluna bağlı bir sonucu (sınavı geçmeyi) anlatır."
+ },
+ {
+  "id": "tr194",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Eğer yağmur yağarsa pikniği ertelerim.” cümlesindeki yargı hangi türdendir?",
+  "options": [
+   "Karşılaştırma",
+   "Neden",
+   "Amaç",
+   "Koşul",
+   "Öznel"
+  ],
+  "answer": 3,
+  "explanation": "“Eğer ... -sa” kalıbı bir koşul belirtir; yağmur yağma şartına bağlı olarak erteleme söylenir."
+ },
+ {
+  "id": "tr195",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Ali, Veli’den daha hızlı koşar.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Neden-sonuç",
+   "Koşul",
+   "Karşılaştırma",
+   "Örnekleme",
+   "Amaç-sonuç"
+  ],
+  "answer": 2,
+  "explanation": "“-den daha” kalıbı iki kişiyi hızlıları açısından kıyaslar."
+ },
+ {
+  "id": "tr196",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Hava soğuk olduğu için paltomu giydim.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Neden-sonuç",
+   "Örnekleme",
+   "Amaç-sonuç",
+   "Koşul",
+   "Karşılaştırma"
+  ],
+  "answer": 0,
+  "explanation": "Hava soğuk olduğu için palto giyme eylemi yapılmıştır; neden-sonuç ilişkisi vardır."
+ },
+ {
+  "id": "tr197",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Yarın sınavım var, bu yüzden bu akşam çalışacağım.” cümlesindeki “bu yüzden” bağlacı hangi ilişkiyi kurar?",
+  "options": [
+   "Karşıtlık",
+   "Amaç",
+   "Koşul",
+   "Örnekleme",
+   "Neden-sonuç"
+  ],
+  "answer": 4,
+  "explanation": "“Bu yüzden”, önceki yargıyı sonraki yargının nedeni olarak bağlar."
+ },
+ {
+  "id": "tr198",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Güzel konuşmak bir sanattır; üstelik herkes bunu öğrenebilir.” cümlesinde “üstelik” sözcüğü ne işe yarar?",
+  "options": [
+   "Karşıtlık kurar",
+   "Önceki yargıya ek bir bilgi ekler",
+   "Soru sorar",
+   "Koşul bildirir",
+   "Neden bildirir"
+  ],
+  "answer": 1,
+  "explanation": "“Üstelik”, önceki cümleye ek bilgi ekleyen bir bağlaç görevindedir."
+ },
+ {
+  "id": "tr199",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "İnsan, kendini anlatabildiği ölçüde anlaşılır. Duygularını ve düşüncelerini açık söyleyemeyen biri, çoğu zaman yanlış anlaşılır; bu yüzden anlatım becerisi geliştirilmesi gereken önemli bir yetenektir.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Duygular saklanmalıdır",
+   "Anlatım becerisi, anlaşılmak için gereklidir",
+   "Herkes aynı düşünür",
+   "Yanlış anlaşılmak istenmelidir",
+   "Konuşmak yerine susmak daha iyidir"
+  ],
+  "answer": 1,
+  "explanation": "Parçada anlatım becerisinin anlaşılmayı sağladığı ve geliştirilmesi gerektiği vurgulanır."
+ },
+ {
+  "id": "tr200",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Doğada hiçbir canlı tek başına var olamaz. Arılar çiçekleri tozlaştırır, çiçekler de arılara besin sağlar. Bu karşılıklı bağımlılık, ekosistemin dengesini korur.\n\nParçada ekosistemin dengesi neye bağlanmaktadır?",
+  "options": [
+   "Besin eksikliğine",
+   "Çiçeklerin renklerine",
+   "Canlıların karşılıklı bağımlılığına",
+   "İklimin değişmesine",
+   "Arıların çokluğuna"
+  ],
+  "answer": 2,
+  "explanation": "Parçada dengenin canlılar arasındaki “karşılıklı bağımlılık” sayesinde korunduğu söylenir."
+ },
+ {
+  "id": "tr201",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Eskiden mektup beklemek bir heyecandı; zarfın üzerindeki yazıyı görünce kalp çarpardı. Bugün mesajlar anında geliyor ama o bekleyişin tadı yok. Hız kazandık, ama bir şeyleri de kaybettik.\n\nYazar bu parçada neyi dile getirmektedir?",
+  "options": [
+   "Hızın getirdiği kazançla birlikte bir kayıp da yaşandığını",
+   "Mektupların kötü olduğunu",
+   "Postacıların yetersiz olduğunu",
+   "Herkesin mektup yazması gerektiğini",
+   "Mesajların pahalı olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Yazar, hız kazandığımızı ama bekleyişin heyecanını kaybettiğimizi söyleyerek kazanç ve kaybı birlikte anlatır."
+ },
+ {
+  "id": "tr202",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bir dili öğrenmek yalnızca kelime ezberlemek değildir; o dili konuşanların düşünme biçimini de öğrenmektir. Bu yüzden bir dili iyi bilen, o kültüre de yakınlaşır.\n\nParçadan aşağıdakilerden hangisine ulaşılır?",
+  "options": [
+   "Dil öğrenmek kültürü anlamayı da sağlar",
+   "Kelime ezberi yeterlidir",
+   "Yabancı dil gereksizdir",
+   "Kültür dilden bağımsızdır",
+   "Düşünme biçimi herkeste aynıdır"
+  ],
+  "answer": 0,
+  "explanation": "Parça, dil öğrenmenin düşünme biçimini ve kültürü de kapsadığını söyler."
+ },
+ {
+  "id": "tr203",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "(I) Uyku, yalnızca dinlenmek değil, belleğin yenilendiği bir süreçtir. (II) Uykusuz kalan bir öğrenci öğrendiklerini hatırlamakta zorlanır. (III) Her sabah erken uyanan kişiler daha mutlu olur. (IV) Bu yüzden sınav öncesi yeterli uyumak, çalışmak kadar önemlidir.\n\nNumaralanmış cümlelerden hangisi parçanın konu bütünlüğünü bozar?",
+  "options": [
+   "II",
+   "I",
+   "I ve II",
+   "III",
+   "IV"
+  ],
+  "answer": 3,
+  "explanation": "Parçanın konusu uyku ile bellek ve sınav başarısı arasındaki ilişkidir. III. cümle erken uyanma ve mutluluktan söz ederek konudan ayrılır."
+ },
+ {
+  "id": "tr204",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Bu kitap, bir gençlik romanı olmasının ötesinde, bir dönemin toplumsal belgesidir.” cümlesinde yazar kitap için ne söylemektedir?",
+  "options": [
+   "Çok kısa olduğunu",
+   "Sıkıcı olduğunu",
+   "Hem edebî hem de tarihî bir değer taşıdığını",
+   "Hiçbir değeri olmadığını",
+   "Yalnızca gençlere uygun olduğunu"
+  ],
+  "answer": 2,
+  "explanation": "“... olmasının ötesinde ... belgesidir” ifadesi, kitabın roman olmanın yanı sıra toplumsal belge değeri taşıdığını söyler."
+ },
+ {
+  "id": "tr205",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Sabır, acı bir köktür ama meyvesi tatlıdır.” sözünde asıl anlatılmak istenen nedir?",
+  "options": [
+   "Sabrın zor olduğu ama güzel sonuç verdiği",
+   "Tatlı yemenin sağlıksız olduğu",
+   "Köklerin yararsız olduğu",
+   "Meyvelerin acı olduğu",
+   "Sabırsız insanların mutlu olduğu"
+  ],
+  "answer": 0,
+  "explanation": "Söz, benzetmeyle sabrın zorluğunu (acı kök) ve sonucunun güzelliğini (tatlı meyve) anlatır."
+ },
+ {
+  "id": "tr206",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuklar bahçede top oynadı.” cümlesinin yüklemi nedir?",
+  "options": [
+   "Çocuklar",
+   "Top",
+   "Bahçede",
+   "Oynadı",
+   "Çocuklar bahçede"
+  ],
+  "answer": 3,
+  "explanation": "Cümlenin yüklemi yargıyı bildiren “oynadı” sözcüğüdür."
+ },
+ {
+  "id": "tr207",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitabı masaya koydu.” cümlesinde “masaya” sözcüğü hangi görevdedir?",
+  "options": [
+   "Nesne",
+   "Zarf tümleci",
+   "Dolaylı tümleç",
+   "Özne",
+   "Yüklem"
+  ],
+  "answer": 2,
+  "explanation": "“Nereye koydu?” sorusunun cevabı olan “masaya” yönelme durumundaki dolaylı tümleçtir."
+ },
+ {
+  "id": "tr208",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Aniden yağmur başladı.” cümlesinde “aniden” sözcüğü hangi görevdedir?",
+  "options": [
+   "Edat",
+   "Sıfat",
+   "Bağlaç",
+   "İsim",
+   "Zarf (durum zarfı)"
+  ],
+  "answer": 4,
+  "explanation": "“Aniden”, eylemin nasıl gerçekleştiğini bildiren durum zarfıdır."
+ },
+ {
+  "id": "tr209",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi bir isim tamlamasıdır?",
+  "options": [
+   "Kitap okumak",
+   "Hızlı koşmak",
+   "Okulun bahçesi",
+   "Çok güzel",
+   "Güzel çiçek"
+  ],
+  "answer": 2,
+  "explanation": "İsim tamlaması, tamlayan ve tamlananın ek aldığı yapıdır: “okul-un bahçe-si”."
+ },
+ {
+  "id": "tr210",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Koşarak gelen çocuk” söz grubunda “koşarak” hangi eylemsi türündedir?",
+  "options": [
+   "Zarf-fiil",
+   "Sıfat-fiil",
+   "Çekimli fiil",
+   "Edat",
+   "İsim-fiil"
+  ],
+  "answer": 0,
+  "explanation": "“-arak” eki zarf-fiil yapar ve eylemin nasıl yapıldığını anlatır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -11458,6 +11848,351 @@
   ],
   "answer": 3,
   "explanation": "Doğruluk, dürüstlük ve adalet evrensel ahlaki değerlerdir. Diğerleri istenmeyen davranışlardır."
+ },
+ {
+  "id": "sb151",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk ilkelerinden “halkçılık” aşağıdakilerden hangisini ifade eder?",
+  "options": [
+   "Yeniliklere açık olmak",
+   "Millî egemenlik",
+   "Dinin devlet işlerinden ayrılması",
+   "Hukuk önünde herkesin eşit olması",
+   "Devletin ekonomiye müdahalesi"
+  ],
+  "answer": 3,
+  "explanation": "Halkçılık, sınıf ve ayrıcalık tanımadan herkesin kanun önünde eşit sayılmasıdır."
+ },
+ {
+  "id": "sb152",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk ilkelerinden “laiklik” aşağıdakilerden hangisini ifade eder?",
+  "options": [
+   "Millî ekonominin korunması",
+   "Devletin her alanda üretim yapması",
+   "Halkın eşitliği",
+   "Din ve devlet işlerinin ayrılması",
+   "Barışçı dış politika"
+  ],
+  "answer": 3,
+  "explanation": "Laiklik, din ve devlet işlerinin birbirinden ayrılması ve vicdan özgürlüğüdür."
+ },
+ {
+  "id": "sb153",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet döneminde “Tevhid-i Tedrisat Kanunu” hangi ilkeyle doğrudan ilgilidir?",
+  "options": [
+   "Devletçilik",
+   "Milliyetçilik",
+   "Barışçılık",
+   "Laiklik ve eğitimde birlik",
+   "Halkçılık"
+  ],
+  "answer": 3,
+  "explanation": "Tevhid-i Tedrisat, bütün okulları Millî Eğitim Bakanlığı’na bağlayarak eğitimde birlik ve laiklik sağlamıştır."
+ },
+ {
+  "id": "sb154",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Dünya Savaşı’nda Osmanlı Devleti hangi ittifakın yanında yer almıştır?",
+  "options": [
+   "İtilaf Devletleri",
+   "Bağdat Paktı",
+   "Varşova Paktı",
+   "İttifak Devletleri (Almanya, Avusturya-Macaristan)",
+   "Balkan Antantı"
+  ],
+  "answer": 3,
+  "explanation": "Osmanlı, 1914’te Almanya ve Avusturya-Macaristan’ın yanında savaşa girmiştir."
+ },
+ {
+  "id": "sb155",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Savaşları’nda Türk ordusunun kazandığı başarı sonucunda aşağıdakilerden hangisi gerçekleşmiştir?",
+  "options": [
+   "Boğazlar geçilememiş ve İstanbul korunmuştur",
+   "Mondros imzalanmıştır",
+   "Yunan ordusu yenilmiştir",
+   "Sevr uygulanmıştır",
+   "Osmanlı savaştan çekilmiştir"
+  ],
+  "answer": 0,
+  "explanation": "1915 Çanakkale Savaşları’nda İtilaf donanması boğazı geçememiş, İstanbul korunmuştur."
+ },
+ {
+  "id": "sb156",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kurtuluş Savaşı’nın Doğu Cephesi’nde hangi devletle savaşılmıştır?",
+  "options": [
+   "İtalya",
+   "Yunanistan",
+   "Ermenistan",
+   "Fransa",
+   "İngiltere"
+  ],
+  "answer": 2,
+  "explanation": "Doğu Cephesi’nde Kâzım Karabekir komutasındaki ordu Ermenistan’a karşı savaşmış, Gümrü Antlaşması imzalanmıştır."
+ },
+ {
+  "id": "sb157",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Batı Cephesi’nde Yunan ordusuna karşı yapılan ve Türk zaferiyle sonuçlanan son büyük meydan savaşı hangisidir?",
+  "options": [
+   "Kütahya-Eskişehir Savaşları",
+   "I. İnönü",
+   "II. İnönü",
+   "Büyük Taarruz (Başkomutanlık Meydan Muharebesi)",
+   "Sakarya"
+  ],
+  "answer": 3,
+  "explanation": "26 Ağustos 1922’de başlayan Büyük Taarruz, 30 Ağustos’ta Başkomutanlık Meydan Muharebesi ile kazanılmıştır."
+ },
+ {
+  "id": "sb158",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mudanya Ateşkes Antlaşması hangi savaşın sonunda imzalanmıştır?",
+  "options": [
+   "Çanakkale Savaşı",
+   "I. Dünya Savaşı",
+   "Balkan Savaşları",
+   "Kurtuluş Savaşı",
+   "Kırım Savaşı"
+  ],
+  "answer": 3,
+  "explanation": "11 Ekim 1922’de imzalanan Mudanya Ateşkesi ile askerî mücadele sona ermiş, Doğu Trakya geri alınmıştır."
+ },
+ {
+  "id": "sb159",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı boylam üzerinde bulunan iki yerin yerel saatleri hakkında ne söylenebilir?",
+  "options": [
+   "Farklıdır",
+   "Biri diğerinden 12 saat ileridir",
+   "Tarih çizgisi vardır",
+   "Aynıdır",
+   "Kutuplarda farklıdır"
+  ],
+  "answer": 3,
+  "explanation": "Aynı boylam üzerindeki yerlere Güneş aynı anda doğar; yerel saatleri aynıdır."
+ },
+ {
+  "id": "sb160",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeni (0° boylam) hangi şehirden geçer?",
+  "options": [
+   "Paris",
+   "Berlin",
+   "Roma",
+   "İstanbul",
+   "Greenwich (Londra)"
+  ],
+  "answer": 4,
+  "explanation": "0° boylamı Londra’daki Greenwich’ten geçer."
+ },
+ {
+  "id": "sb161",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi tabii (doğal) bir göldür?",
+  "options": [
+   "Karakaya Baraj Gölü",
+   "Keban Baraj Gölü",
+   "Hirfanlı Baraj Gölü",
+   "Van Gölü",
+   "Atatürk Barajı Gölü"
+  ],
+  "answer": 3,
+  "explanation": "Van Gölü tektonik kökenli doğal bir göldür. Diğerleri insan yapımı baraj gölleridir."
+ },
+ {
+  "id": "sb162",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Yeryüzünde en geniş alanı kaplayan okyanus hangisidir?",
+  "options": [
+   "Atlas",
+   "Arktik",
+   "Güney",
+   "Pasifik (Büyük Okyanus)",
+   "Hint"
+  ],
+  "answer": 3,
+  "explanation": "Pasifik Okyanusu, yeryüzünün en geniş ve en derin okyanusudur."
+ },
+ {
+  "id": "sb163",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin ihracatında önemli yer tutan tarım ürünlerindendir?",
+  "options": [
+   "Kauçuk",
+   "Fındık",
+   "Baharat",
+   "Kakao",
+   "Hurma"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye dünyanın en büyük fındık üreticilerindendir ve fındık ihracatında öne çıkar."
+ },
+ {
+  "id": "sb164",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi yenilenemeyen enerji kaynağıdır?",
+  "options": [
+   "Taş kömürü",
+   "Biyokütle",
+   "Jeotermal",
+   "Güneş",
+   "Rüzgâr"
+  ],
+  "answer": 0,
+  "explanation": "Taş kömürü fosil yakıttır ve milyonlarca yılda oluştuğundan kısa sürede yenilenemez."
+ },
+ {
+  "id": "sb165",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dağların oluşumunda kıvrılma ve kırılma hareketlerinin etkili olduğu kuvvetler hangileridir?",
+  "options": [
+   "İç kuvvetler",
+   "Akarsu",
+   "Dış kuvvetler",
+   "Rüzgâr",
+   "Buzul"
+  ],
+  "answer": 0,
+  "explanation": "Kıvrılma, kırılma, volkanizma gibi olaylar yerin içinden gelen iç kuvvetlerin sonucudur."
+ },
+ {
+  "id": "sb166",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon’un felsefesinde gerçek bilgi nasıl elde edilir?",
+  "options": [
+   "İdealar âlemini akılla kavrayarak",
+   "Hayal kurarak",
+   "Deney yaparak",
+   "Yalnızca duyularla",
+   "Çoğunluğa uyarak"
+  ],
+  "answer": 0,
+  "explanation": "Platon, değişmeyen idealar dünyasının akılla kavranabileceğini savunur."
+ },
+ {
+  "id": "sb167",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles’e göre felsefenin başlangıcı nedir?",
+  "options": [
+   "Alışkanlık",
+   "Hırs",
+   "Şaşma (merak)",
+   "Korku",
+   "Zorunluluk"
+  ],
+  "answer": 2,
+  "explanation": "Aristoteles ve Platon, felsefenin “şaşma, merak” ile başladığını söylemiştir."
+ },
+ {
+  "id": "sb168",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Düşünüyorum, öyleyse varım.” sözü hangi filozofa aittir?",
+  "options": [
+   "Kant",
+   "Platon",
+   "Hume",
+   "Locke",
+   "Descartes"
+  ],
+  "answer": 4,
+  "explanation": "Descartes, kuşku yoluyla düşünen bir varlık olduğunun kesinliğine ulaşmıştır."
+ },
+ {
+  "id": "sb169",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aşağıdakilerden hangisi felsefenin ilk dönemi olan “İlk Çağ” filozoflarından biridir?",
+  "options": [
+   "Descartes",
+   "Hegel",
+   "Herakleitos",
+   "Nietzsche",
+   "Kant"
+  ],
+  "answer": 2,
+  "explanation": "Herakleitos, MÖ 6-5. yüzyıl İyonya’lı İlk Çağ filozoflarındandır. Diğerleri modern dönem filozoflarıdır."
+ },
+ {
+  "id": "sb170",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların ibadet ettiği yapıya ne ad verilir?",
+  "options": [
+   "Mescit (cami)",
+   "Sinagog",
+   "Havra",
+   "Kilise",
+   "Tapınak"
+  ],
+  "answer": 0,
+  "explanation": "Müslümanların toplu ibadet yeri cami ya da mescittir."
+ },
+ {
+  "id": "sb171",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an’ın tamamının yazılı hâle getirildiği (mushaf hâline getirildiği) dönem hangi halife zamanındadır?",
+  "options": [
+   "Hz. Ali",
+   "Hz. Ebû Bekir",
+   "Hz. Muaviye",
+   "Hz. Hasan",
+   "Hz. Muhammed"
+  ],
+  "answer": 1,
+  "explanation": "Kur’an, Hz. Ebû Bekir döneminde bir araya toplanmış, Hz. Osman döneminde çoğaltılmıştır."
+ },
+ {
+  "id": "sb172",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed’in ilk vahyi aldığı yer neresidir?",
+  "options": [
+   "Arafat",
+   "Kâbe",
+   "Sevr Mağarası",
+   "Medine Mescidi",
+   "Hira Mağarası"
+  ],
+  "answer": 4,
+  "explanation": "İlk vahiy, Mekke yakınındaki Nur Dağı’nda bulunan Hira Mağarası’nda gelmiştir."
+ },
+ {
+  "id": "sb173",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an’da emredilen ve “güzel davranış, doğruluk, adalet” gibi ilkeleri kapsayan değerler bütününe ne denir?",
+  "options": [
+   "Siyaset",
+   "Moda",
+   "Gelenek",
+   "Hukuk",
+   "Ahlak"
+  ],
+  "answer": 4,
+  "explanation": "Ahlak, iyi-kötü, doğru-yanlış gibi değerleri ve davranış ilkelerini kapsar."
  },
  {
   "id": "fn001",
