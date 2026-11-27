@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/config/app_config.dart';
 import '../../core/models/question.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/widgets/common.dart';
@@ -18,11 +17,11 @@ class PlanPage extends StatelessWidget {
     final store = AppScope.of(context);
     final bank = AppScope.bankOf(context);
     final today = now ?? DateTime.now();
-    final days = AppConfig.tytExamDate
-        .difference(DateTime(today.year, today.month, today.day))
-        .inDays;
+    final exam = store.examDate;
+    final days =
+        exam?.difference(DateTime(today.year, today.month, today.day)).inDays;
     final fresh = bank.all.where((q) => store.lastResult(q.id) == null).toList();
-    final needed = days > 0 ? (fresh.length / days).ceil() : fresh.length;
+    final needed = (days ?? 0) > 0 ? (fresh.length / days!).ceil() : fresh.length;
     final goal = store.dailyGoal;
     final weak = weakestTopics(store, bank).take(2).toList();
     final mistakes = store.mistakeIds.length;
@@ -64,7 +63,7 @@ class PlanPage extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text("TYT'ye $days gün var",
+                    Text(days == null ? 'Sınav tarihini ana sayfadan seç' : "TYT'ye $days gün var",
                         style: Theme.of(context)
                             .textTheme
                             .titleLarge

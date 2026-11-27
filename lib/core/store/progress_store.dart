@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../config/app_config.dart';
 import '../models/question.dart';
 
 /// One finished mini deneme.
@@ -59,6 +60,58 @@ class ProgressStore extends ChangeNotifier {
   static const _remOnKey = 'reminder_on';
   static const _remMinKey = 'reminder_min';
 
+  static const _examKey = 'exam_date';
+  static const _examYearKey = 'exam_year';
+
+  /// Exam year the student picked, or null (then the next official year).
+  int? get examYear => _prefs.getInt(_examYearKey);
+
+  bool get examDateCustom => _prefs.containsKey(_examKey);
+
+  /// The date the countdown uses, or null when there is no valid upcoming
+  /// date: a stale date is never shown as current. Order: a hand-entered
+  /// date, else the official ÖSYM date of the chosen (or next) year.
+  DateTime? get examDate {
+    final today = DateTime(_clock().year, _clock().month, _clock().day);
+    final raw = _prefs.getString(_examKey);
+    final custom = raw == null ? null : DateTime.tryParse(raw);
+    DateTime? d = custom;
+    if (d == null) {
+      final y = examYear;
+      if (y != null) {
+        d = AppConfig.officialTytDates[y];
+      } else {
+        final years = AppConfig.officialTytDates.keys.toList()..sort();
+        for (final k in years) {
+          if (!AppConfig.officialTytDates[k]!.isBefore(today)) {
+            d = AppConfig.officialTytDates[k];
+            break;
+          }
+        }
+      }
+    }
+    return (d == null || d.isBefore(today)) ? null : d;
+  }
+
+  Future<void> setExamYear(int year) async {
+    await _prefs.setInt(_examYearKey, year);
+    await _prefs.remove(_examKey);
+    notifyListeners();
+  }
+
+  /// Hand-entered date (for a year ÖSYM has not announced yet).
+  Future<void> setExamDate(DateTime d, {int? year}) async {
+    await _prefs.setString(_examKey, dayKey(d));
+    await _prefs.setInt(_examYearKey, year ?? d.year);
+    notifyListeners();
+  }
+
+  Future<void> resetExamDate() async {
+    await _prefs.remove(_examKey);
+    await _prefs.remove(_examYearKey);
+    notifyListeners();
+  }
+
   int get dailyGoal => _prefs.getInt(_goalKey) ?? 20;
   Future<void> setDailyGoal(int v) async {
     await _prefs.setInt(_goalKey, v);
@@ -92,6 +145,12 @@ class ProgressStore extends ChangeNotifier {
   int _answered = 0;
   int _correct = 0;
   final Map<String, int> _daily = {};
+
+  /// Spaced review: question id -> [step, dueDayKey]. Wrong answers enter at
+  /// step 0 (due tomorrow); each later correct answer moves it to the next
+  /// interval (1, 3, 7, 14 days) and the entry leaves after the last one.
+  final Map<String, List<Object>> _due = {};
+  static const _intervals = [1, 3, 7, 14];
   final List<DenemeResult> _denemeler = [];
 
   int get answered => _answered;
@@ -163,7 +222,57 @@ class ProgressStore extends ChangeNotifier {
     if (isCorrect) _correct++;
     final k = dayKey(_clock());
     _daily[k] = (_daily[k] ?? 0) + 1;
+    _updateDue(id, isCorrect);
     await _save();
+    notifyListeners();
+  }
+
+  void _updateDue(String id, bool right) {
+    final today = _clock();
+    if (!right) {
+      _due[id] = [0, dayKey(today.add(const Duration(days: 1)))];
+      return;
+    }
+    final cur = _due[id];
+    if (cur == null) return;
+    final next = (cur[0] as int) + 1;
+    if (next >= _intervals.length) {
+      _due.remove(id);
+    } else {
+      _due[id] = [next, dayKey(today.add(Duration(days: _intervals[next])))];
+    }
+  }
+
+  /// Question ids whose spaced-review date has arrived (oldest first).
+  List<String> dueIds() {
+    final today = dayKey(_clock());
+    final out = _due.entries.where((e) => (e.value[1] as String).compareTo(today) <= 0).toList()
+      ..sort((a, b) => (a.value[1] as String).compareTo(b.value[1] as String));
+    return [for (final e in out) e.key];
+  }
+
+  // ── Resume: the exact quiz state, so a closed or killed app continues
+  // where the user left off.
+  static const _sessionKey = 'session_v1';
+
+  Map<String, dynamic>? get session {
+    final raw = _prefs.getString(_sessionKey);
+    if (raw == null) return null;
+    try {
+      return jsonDecode(raw) as Map<String, dynamic>;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> saveSession(Map<String, dynamic> s) async {
+    await _prefs.setString(_sessionKey, jsonEncode(s));
+    notifyListeners();
+  }
+
+  Future<void> clearSession() async {
+    if (!_prefs.containsKey(_sessionKey)) return;
+    await _prefs.remove(_sessionKey);
     notifyListeners();
   }
 
@@ -177,9 +286,11 @@ class ProgressStore extends ChangeNotifier {
     _last.clear();
     _daily.clear();
     _denemeler.clear();
+    _due.clear();
     _answered = 0;
     _correct = 0;
     await _prefs.remove(_key);
+    await _prefs.remove(_sessionKey);
     notifyListeners();
   }
 
@@ -192,6 +303,10 @@ class ProgressStore extends ChangeNotifier {
       _answered = j['answered'] as int;
       _correct = j['correct'] as int;
       _daily.addAll((j['daily'] as Map).cast<String, int>());
+      for (final e in ((j['due'] as Map?) ?? const {}).entries) {
+        final v = e.value as List;
+        _due[e.key as String] = [v[0] as int, v[1] as String];
+      }
       _denemeler.addAll(
         (j['denemeler'] as List)
             .cast<Map<String, dynamic>>()
@@ -214,6 +329,7 @@ class ProgressStore extends ChangeNotifier {
           'answered': _answered,
           'correct': _correct,
           'daily': _daily,
+          'due': _due,
           'denemeler': _denemeler.map((e) => e.toJson()).toList(),
         }),
       );

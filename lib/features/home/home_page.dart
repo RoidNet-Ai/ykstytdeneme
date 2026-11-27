@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/config/app_config.dart';
 import '../../core/models/question.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -8,6 +7,7 @@ import '../../core/widgets/common.dart';
 import '../mistakes/mistakes_page.dart';
 import '../plan/plan_page.dart';
 import '../quiz/quiz_page.dart';
+import '../settings/exam_date_flow.dart';
 import '../topics/topic_list_page.dart';
 
 class HomePage extends StatelessWidget {
@@ -23,9 +23,9 @@ class HomePage extends StatelessWidget {
     final store = AppScope.of(context);
     final bank = AppScope.bankOf(context);
     final today = now ?? DateTime.now();
-    final days = AppConfig.tytExamDate
-        .difference(DateTime(today.year, today.month, today.day))
-        .inDays;
+    final exam = store.examDate;
+    final days =
+        exam?.difference(DateTime(today.year, today.month, today.day)).inDays;
     final scheme = Theme.of(context).colorScheme;
     final mistakes = store.mistakeIds.length;
     return SafeArea(
@@ -40,7 +40,7 @@ class HomePage extends StatelessWidget {
                 ?.copyWith(fontWeight: FontWeight.w900),
           ),
           const SizedBox(height: 12),
-          _Countdown(days: days),
+          _Countdown(store: store, days: days),
           const SizedBox(height: 12),
           Row(
             children: [
@@ -96,6 +96,7 @@ class HomePage extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 10),
+          _ResumeCard(store: store, bank: bank),
           Card(
             child: ListTile(
               contentPadding:
@@ -134,6 +135,8 @@ class HomePage extends StatelessWidget {
           const SizedBox(height: 10),
           _WeakTopicCard(store: store, bank: bank),
           const SizedBox(height: 10),
+          _DueCard(store: store, bank: bank),
+
           FilledButton.icon(
             onPressed: () {
               final qs = List<Question>.of(bank.all)
@@ -155,59 +158,69 @@ class HomePage extends StatelessWidget {
 }
 
 class _Countdown extends StatelessWidget {
-  const _Countdown({required this.days});
-  final int days;
+  const _Countdown({required this.days, required this.store});
+  final int? days;
+  final ProgressStore store;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final text = days > 1
-        ? '$days'
-        : days == 1
-            ? '1'
-            : '0';
-    return Container(
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [scheme.primary, scheme.primary.withValues(alpha: 0.78)],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
-        borderRadius: BorderRadius.circular(24),
-      ),
-      child: Row(
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'YKS 2027 (TYT) için',
-                  style: TextStyle(
-                    color: scheme.onPrimary.withValues(alpha: 0.9),
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  days > 0 ? '$text gün kaldı' : 'Sınav günü',
-                  style: TextStyle(
-                    color: scheme.onPrimary,
-                    fontSize: 30,
-                    fontWeight: FontWeight.w900,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  '19 Haziran 2027, ÖSYM takvimi',
-                  style: TextStyle(color: scheme.onPrimary.withValues(alpha: 0.85)),
-                ),
-              ],
-            ),
+    final d = days;
+    final exam = store.examDate;
+    final String head;
+    final String big;
+    final String sub;
+    if (d == null || exam == null) {
+      head = 'Sınav tarihin';
+      big = 'Tarihini seç';
+      sub = 'Yıl seç, ÖSYM tarihi varsa otomatik gelir';
+    } else {
+      head = 'YKS ${exam.year} (TYT) için';
+      big = d > 0 ? '$d gün kaldı' : 'Sınav günü';
+      sub = store.examDateCustom
+          ? '${formatDate(exam)}, senin girdiğin tarih'
+          : '${formatDate(exam)}, ÖSYM takvimi';
+    }
+    return InkWell(
+      borderRadius: BorderRadius.circular(24),
+      onTap: () => pickExamDate(context, store),
+      child: Container(
+        padding: const EdgeInsets.all(20),
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: [scheme.primary, scheme.primary.withValues(alpha: 0.78)],
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
           ),
-          Icon(Icons.school_rounded, size: 54, color: scheme.onPrimary.withValues(alpha: 0.9)),
-        ],
+          borderRadius: BorderRadius.circular(24),
+        ),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(head,
+                      style: TextStyle(
+                          color: scheme.onPrimary.withValues(alpha: 0.9),
+                          fontWeight: FontWeight.w600)),
+                  const SizedBox(height: 4),
+                  Text(big,
+                      style: TextStyle(
+                          color: scheme.onPrimary,
+                          fontSize: 30,
+                          fontWeight: FontWeight.w900)),
+                  const SizedBox(height: 4),
+                  Text(sub,
+                      style: TextStyle(
+                          color: scheme.onPrimary.withValues(alpha: 0.85))),
+                ],
+              ),
+            ),
+            Icon(Icons.school_rounded,
+                size: 54, color: scheme.onPrimary.withValues(alpha: 0.9)),
+          ],
+        ),
       ),
     );
   }
@@ -283,6 +296,96 @@ class _SubjectCard extends StatelessWidget {
 
 /// Finds the topic with the lowest share of correct last answers (at least
 /// two answered) and offers a focused set of its questions.
+/// Spaced review: questions whose review day (1, 3, 7, 14 days after a miss)
+/// has come.
+class _DueCard extends StatelessWidget {
+  const _DueCard({required this.store, required this.bank});
+  final ProgressStore store;
+  final QuestionBank bank;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final qs = <Question>[
+      for (final id in store.dueIds())
+        if (bank.byId(id) != null) bank.byId(id)!,
+    ];
+    if (qs.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Card(
+        child: ListTile(
+          contentPadding:
+              const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+          leading: CircleAvatar(
+            backgroundColor: scheme.secondaryContainer,
+            child: Icon(Icons.event_repeat_rounded,
+                color: scheme.onSecondaryContainer),
+          ),
+          title: const Text('Bugünün tekrarı'),
+          subtitle: Text('${qs.length} soru tekrar zamanı geldi'),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) => QuizPage(
+              title: 'Bugünün tekrarı',
+              questions: qs.take(15).toList(),
+            ),
+          )),
+        ),
+      ),
+    );
+  }
+}
+
+/// Continues the last unfinished quiz or deneme exactly where it stopped.
+class _ResumeCard extends StatelessWidget {
+  const _ResumeCard({required this.store, required this.bank});
+  final ProgressStore store;
+  final QuestionBank bank;
+
+  @override
+  Widget build(BuildContext context) {
+    final sess = store.session;
+    if (sess == null) return const SizedBox.shrink();
+    final qs = <Question>[
+      for (final id in (sess['ids'] as List? ?? const []))
+        if (bank.byId(id as String) != null) bank.byId(id)!,
+    ];
+    if (qs.isEmpty || qs.length != (sess['ids'] as List).length) {
+      return const SizedBox.shrink();
+    }
+    final idx = ((sess['index'] as int?) ?? 0) + 1;
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Card(
+        color: scheme.primaryContainer,
+        child: ListTile(
+          contentPadding:
+              const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+          leading: Icon(Icons.play_circle_fill_rounded,
+              size: 36, color: scheme.onPrimaryContainer),
+          title: Text('Kaldığın yerden devam et',
+              style: TextStyle(
+                  fontWeight: FontWeight.w800,
+                  color: scheme.onPrimaryContainer)),
+          subtitle: Text('${sess['title']}, soru $idx / ${qs.length}',
+              style: TextStyle(color: scheme.onPrimaryContainer)),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) => QuizPage(
+              title: sess['title'] as String,
+              questions: qs,
+              examMinutes: sess['exam'] as int?,
+              resume: sess,
+            ),
+          )),
+        ),
+      ),
+    );
+  }
+}
+
 class _WeakTopicCard extends StatelessWidget {
   const _WeakTopicCard({required this.store, required this.bank});
   final ProgressStore store;

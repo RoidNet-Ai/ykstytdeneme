@@ -15,7 +15,10 @@ NELER VAR?
 • Net hesabı: 4 yanlış 1 doğruyu götürür kuralına göre
 • Yanlışlarım: yanlış yaptığın soruları tekrar çöz, doğru çözünce listeden çıksın
 • İstatistik: günlük çözüm sayın, doğru oranın ve konu konu ilerlemen
-• YKS 2027 geri sayımı: TYT'ye kaç gün kaldığını ana ekranda gör
+• YKS geri sayımı: ÖSYM tarihi otomatik gelir, yılını seç, açıklanmamış yıllarda tarihi kendin gir
+• Kaldığın yerden devam: uygulamayı kapatsan bile soru ve deneme tam kaldığın yerden açılır
+• Aralıklı tekrar: yanlışların 1, 3, 7 ve 14 gün sonra tekrar önüne gelir
+• İnternet gerekmez, hesap gerekmez; verilerin sadece telefonunda kalır
 • Koyu tema desteği
 • İnternet gerekmez, verilerin yalnızca cihazında kalır
 
@@ -31,6 +34,6 @@ TYT'ye hazırlanan lise son sınıf öğrencileri, mezunlar, YKS'ye yeniden gire
 İÇERİK HAKKINDA
 Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. ÖSYM veya MEB sorusu değildir. Sınav yapısı ve tarihler ÖSYM duyurularına dayanır. Uygulama ÖSYM ile bağlantılı değildir. Güncel bilgi için osym.gov.tr adresine bak.
 
-İlk sürümde 646 soru var (85 Türkçe, 55 Sosyal, 363 Matematik, 143 Fen); yeni sorular güncellemelerle eklenecek.
+İlk sürümde 675 soru var (114 Türkçe, 55 Sosyal, 363 Matematik, 143 Fen); yeni sorular güncellemelerle eklenecek.
 
 PRO (isteğe bağlı): Sınırsız deneme ve reklamsız çalışma. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Reklamları kaldırma tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.

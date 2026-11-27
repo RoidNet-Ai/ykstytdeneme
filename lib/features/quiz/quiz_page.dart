@@ -15,6 +15,7 @@ class QuizPage extends StatefulWidget {
     required this.title,
     required this.questions,
     this.examMinutes,
+    this.resume,
   });
 
   final String title;
@@ -22,6 +23,9 @@ class QuizPage extends StatefulWidget {
 
   /// Non-null turns the page into a timed exam.
   final int? examMinutes;
+
+  /// Saved state to continue from (see ProgressStore.session).
+  final Map<String, dynamic>? resume;
 
   @override
   State<QuizPage> createState() => _QuizPageState();
@@ -41,10 +45,20 @@ class _QuizPageState extends State<QuizPage> {
   void initState() {
     super.initState();
     _secondsLeft = (widget.examMinutes ?? 0) * 60;
+    final r = widget.resume;
+    if (r != null) {
+      _index = ((r['index'] as int?) ?? 0).clamp(0, widget.questions.length - 1);
+      for (final e in ((r['chosen'] as Map?) ?? const {}).entries) {
+        _chosen[int.parse(e.key as String)] = e.value as int;
+      }
+      _secondsLeft = (r['left'] as int?) ?? _secondsLeft;
+      _revealed = !_exam && _chosen.containsKey(_index);
+    }
     if (_exam) {
       _timer = Timer.periodic(const Duration(seconds: 1), (_) {
         if (!mounted) return;
         setState(() => _secondsLeft--);
+        if (_secondsLeft % 5 == 0) _persist();
         if (_secondsLeft <= 0) _finish(force: true);
       });
     }
@@ -56,6 +70,19 @@ class _QuizPageState extends State<QuizPage> {
     super.dispose();
   }
 
+  /// Saves the exact position so the app can resume after a close or kill.
+  void _persist() {
+    if (!mounted || widget.questions.length < 2 && _chosen.isEmpty) return;
+    AppScope.of(context).saveSession({
+      'title': widget.title,
+      'ids': [for (final q in widget.questions) q.id],
+      'index': _index,
+      'chosen': {for (final e in _chosen.entries) '${e.key}': e.value},
+      'left': _secondsLeft,
+      'exam': widget.examMinutes,
+    });
+  }
+
   String get _clock {
     final m = (_secondsLeft ~/ 60).toString().padLeft(2, '0');
     final s = (_secondsLeft % 60).toString().padLeft(2, '0');
@@ -65,6 +92,7 @@ class _QuizPageState extends State<QuizPage> {
   void _pick(int option) {
     if (_exam) {
       setState(() => _chosen[_index] = option);
+      _persist();
       return;
     }
     if (_revealed) return;
@@ -73,6 +101,7 @@ class _QuizPageState extends State<QuizPage> {
       _revealed = true;
     });
     AppScope.of(context).record(_q.id, option == _q.answer);
+    _persist();
   }
 
   void _next() {
@@ -81,6 +110,7 @@ class _QuizPageState extends State<QuizPage> {
         _index++;
         _revealed = _chosen.containsKey(_index) && !_exam;
       });
+      _persist();
     } else {
       _finish();
     }
@@ -111,6 +141,7 @@ class _QuizPageState extends State<QuizPage> {
     }
     _timer?.cancel();
     final store = AppScope.of(context);
+    await store.clearSession();
     if (_exam) {
       var d = 0, y = 0;
       final per = <String, List<int>>{};
@@ -155,8 +186,8 @@ class _QuizPageState extends State<QuizPage> {
       builder: (c) => AlertDialog(
         title: const Text('Çıkmak istiyor musun?'),
         content: Text(_exam
-            ? 'Deneme kaydedilmeden kapanır.'
-            : 'Çözdüğün sorular kaydedildi.'),
+            ? 'Denemen kaydedildi. Ana sayfadan kaldığın yerden, süre dahil devam edebilirsin.'
+            : 'Çözdüğün sorular kaydedildi. Ana sayfadan kaldığın yerden devam edebilirsin.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(c, false),

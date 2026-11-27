@@ -19,9 +19,16 @@ class AppConfig {
   static const bool firebaseEnabled =
       bool.fromEnvironment('FIREBASE_ENABLED', defaultValue: false);
 
-  /// YKS 2027 first session (TYT), published by ÖSYM.
-  /// https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak
-  static final DateTime tytExamDate = DateTime(2027, 6, 19);
+  /// Official first-session (TYT) dates published by ÖSYM, by exam year.
+  /// Only years ÖSYM has announced are listed; never guess a year. Add the
+  /// next year here when ÖSYM publishes it. Students of any other year enter
+  /// their date by hand.
+  /// 2027: https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak
+  /// (checked 2026-11-27)
+  static final Map<int, DateTime> officialTytDates = {
+    2027: DateTime(2027, 6, 19),
+  };
+  static const String officialDatesCheckedOn = '27.11.2026';
 
   static String get privacyPolicyUrl =>
       'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';

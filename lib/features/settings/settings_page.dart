@@ -4,6 +4,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import 'exam_date_flow.dart';
 import '../../core/config/app_config.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/widgets/common.dart';
@@ -86,6 +87,23 @@ class SettingsPage extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+          ),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.event_rounded),
+              title: const Text('Sınav tarihi'),
+              subtitle: Text(store.examDate == null
+                  ? 'Seçilmedi, dokun ve yılını seç'
+                  : '${formatDate(store.examDate!)}'
+                      '${store.examDateCustom ? ', senin girdiğin tarih' : ', ÖSYM takvimi'}'),
+              trailing: store.examYear != null
+                  ? TextButton(
+                      onPressed: store.resetExamDate,
+                      child: const Text('Sıfırla'),
+                    )
+                  : null,
+              onTap: () => pickExamDate(context, store),
             ),
           ),
           Card(

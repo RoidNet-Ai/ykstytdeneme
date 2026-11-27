@@ -1275,6 +1275,441 @@
   "explanation": "Örnek, en küçük buluntunun bile bir çağı anlatabileceğini göstermek için kullanılmıştır."
  },
  {
+  "id": "tr086",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “yüz” sözcüğü “bir şeyin üst kısmı, dış tarafı” anlamında kullanılmıştır?",
+  "options": [
+   "Yüz kişilik salon doldu.",
+   "Bu kitabı yüz liraya aldım.",
+   "Sabah yüzünü yıkayıp çıktı.",
+   "Yüzünde bir gülümseme belirdi.",
+   "Denizin yüzünde küçük dalgalar oluşmuştu."
+  ],
+  "answer": 4,
+  "explanation": "“Denizin yüzü”, suyun üst yüzeyini anlatır. Diğer cümlelerde yüz sayısı veya insan yüzü kastedilir."
+ },
+ {
+  "id": "tr087",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Sınav sonuçlarını duyunca yüzü asıldı.” cümlesindeki altı çizili anlatımın anlamı nedir?",
+  "options": [
+   "Utandı",
+   "Üzüldü, keyfi kaçtı",
+   "Sevindi",
+   "Korktu",
+   "Şaşırdı"
+  ],
+  "answer": 1,
+  "explanation": "“Yüzü asılmak”, üzülmek ya da somurtmak anlamında bir deyimdir."
+ },
+ {
+  "id": "tr088",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Bu işi baştan savma yaptığı için tekrar yapmak zorunda kaldı.” cümlesindeki “baştan savma” sözcüğünün anlamı nedir?",
+  "options": [
+   "Çok dikkatli",
+   "Sonradan",
+   "Hızlı ama düzgün",
+   "Özensiz, gelişigüzel",
+   "Birlikte"
+  ],
+  "answer": 3,
+  "explanation": "“Baştan savma”, bir işi üstünkörü, özen göstermeden yapma anlamındadır."
+ },
+ {
+  "id": "tr089",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “kırmak” sözcüğü mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Fındıkları taşla kırdı.",
+   "Söylediği söz arkadaşının kalbini kırdı.",
+   "Çocuk topla camı kırdı.",
+   "Düşünce kolu kırıldı.",
+   "Odunları baltayla kırdı."
+  ],
+  "answer": 1,
+  "explanation": "“Kalp kırmak”, birini incitmek anlamındadır; gerçek bir kırma eylemi yoktur. Diğerlerinde gerçek anlam vardır."
+ },
+ {
+  "id": "tr090",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki sözcük gruplarının hangisinde sözcükler arasında eş anlamlılık yoktur?",
+  "options": [
+   "cesur - yürekli",
+   "sevinç - mutluluk",
+   "uzun - kısa",
+   "çabuk - tez",
+   "güzel - hoş"
+  ],
+  "answer": 2,
+  "explanation": "“Uzun - kısa” zıt anlamlıdır. Diğer çiftler eş ya da yakın anlamlıdır."
+ },
+ {
+  "id": "tr091",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Eski dostlar yıllar sonra bir araya gelince sohbetin tadı çıktı.” cümlesinde “tadı çıkmak” sözü hangi anlamdadır?",
+  "options": [
+   "Tadına bakmak",
+   "Zevkli ve güzel bir hâl almak",
+   "Yemekten tat almak",
+   "Acıkmak",
+   "Kötü kokmak"
+  ],
+  "answer": 1,
+  "explanation": "“Tadı çıkmak”, bir etkinliğin zevkli, keyifli olmasını anlatır."
+ },
+ {
+  "id": "tr092",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Çıraklıktan ustalığa uzanan yol, sabırla döşenir.” cümlesinde “yol” sözcüğü hangi anlamdadır?",
+  "options": [
+   "Mesafe",
+   "Süreç, gelişim",
+   "Patika",
+   "Yolculuk",
+   "Cadde"
+  ],
+  "answer": 1,
+  "explanation": "Cümlede “yol” somut bir yol değil, çıraklıktan ustalığa varan süreci anlatır; bu bir mecazdır."
+ },
+ {
+  "id": "tr093",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde bir karşılaştırma vardır?",
+  "options": [
+   "Kitap masanın üstünde duruyor.",
+   "Hava bugün bulutlu.",
+   "Annem akşam yemeği hazırladı.",
+   "Kardeşim, ağabeyimden daha uzundur.",
+   "Yarın okula gideceğim."
+  ],
+  "answer": 3,
+  "explanation": "“-den daha” kalıbı iki şeyi niteliği bakımından karşılaştırır."
+ },
+ {
+  "id": "tr094",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Keşke daha çok çalışsaydım.” cümlesinde hangi duygu vardır?",
+  "options": [
+   "Gurur",
+   "Korku",
+   "Sevinç",
+   "Şaşkınlık",
+   "Pişmanlık"
+  ],
+  "answer": 4,
+  "explanation": "“Keşke…-saydım” kalıbı, geçmişteki bir eksikliğe duyulan pişmanlığı bildirir."
+ },
+ {
+  "id": "tr095",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde abartma vardır?",
+  "options": [
+   "Eve saat altıda geldim.",
+   "Bugün çok çalıştım.",
+   "Yemek hazır.",
+   "Kapıyı kilitledim.",
+   "Yorgunluktan öleceğim."
+  ],
+  "answer": 4,
+  "explanation": "“Yorgunluktan ölmek”, yorgunluğu olduğundan fazla gösteren bir abartmadır."
+ },
+ {
+  "id": "tr096",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Bu gece yıldızlar öyle parlak ki gökyüzü bir mücevher kutusuna benziyor.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Zıtlık",
+   "Soru sorma",
+   "Benzetme",
+   "Konuşturma",
+   "Abartma"
+  ],
+  "answer": 2,
+  "explanation": "Gökyüzü bir mücevher kutusuna benzetilmiştir; bu benzetmedir (teşbih)."
+ },
+ {
+  "id": "tr097",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde koşul anlamı vardır?",
+  "options": [
+   "Yağmur dindi, güneş açtı.",
+   "Çalıştı ve başardı.",
+   "Hava çok sıcak olduğu için gelmedi.",
+   "Erken çıkarsan treni kaçırmazsın.",
+   "Hem çalıştı hem eğlendi."
+  ],
+  "answer": 3,
+  "explanation": "“-sa / -se” eki koşul bildirir: erken çıkmak, treni kaçırmamanın koşuludur."
+ },
+ {
+  "id": "tr098",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Çalışkan öğrenci sınavı kazandı.” cümlesinde “çalışkan” sözcüğünün görevi nedir?",
+  "options": [
+   "Yüklem",
+   "Zarf",
+   "Sıfat",
+   "Özne",
+   "Nesne"
+  ],
+  "answer": 2,
+  "explanation": "“Çalışkan”, “öğrenci” ismini niteler; bu yüzden sıfattır."
+ },
+ {
+  "id": "tr099",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Sabah erkenden işe gitti.” cümlesinde “erkenden” sözcüğünün işlevi nedir?",
+  "options": [
+   "Sıfat",
+   "Zamir",
+   "Bağlaç",
+   "Zarf",
+   "İsim"
+  ],
+  "answer": 3,
+  "explanation": "“Erkenden”, “gitti” fiilinin zamanını bildirir; bu yüzden zarftır."
+ },
+ {
+  "id": "tr100",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Kitabı kardeşime verdim.” cümlesinde nesne hangisidir?",
+  "options": [
+   "Kitabı",
+   "kardeşime verdim",
+   "verdim",
+   "Kitabı kardeşime verdim",
+   "kardeşime"
+  ],
+  "answer": 0,
+  "explanation": "“Neyi verdim?” sorusunun cevabı “kitabı”dır; belirtili nesnedir. “Kardeşime” dolaylı tümleçtir."
+ },
+ {
+  "id": "tr101",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde özne gizlidir?",
+  "options": [
+   "Hava çok soğuktu.",
+   "Çocuklar oynuyor.",
+   "Sabah erken kalktım.",
+   "Ali sabah erken kalktı.",
+   "Kuşlar ötüyor."
+  ],
+  "answer": 2,
+  "explanation": "“Kalktım” yüklemi, “ben” öznesini içinde taşır; özne cümlede açıkça yazılmamıştır."
+ },
+ {
+  "id": "tr102",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Yarın okula gelmeyeceğim.” cümlesi anlamca hangi türdendir?",
+  "options": [
+   "Ünlem",
+   "Emir",
+   "Olumlu",
+   "Soru",
+   "Olumsuz"
+  ],
+  "answer": 4,
+  "explanation": "“-meyeceğim” eki cümleyi olumsuz yapar."
+ },
+ {
+  "id": "tr103",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Hangi kitabı okuyorsun?” cümlesi anlamına göre nasıl adlandırılır?",
+  "options": [
+   "Emir cümlesi",
+   "Ünlem cümlesi",
+   "Soru cümlesi",
+   "Olumsuz cümle",
+   "Dilek cümlesi"
+  ],
+  "answer": 2,
+  "explanation": "Soru sözcüğü (hangi) ve soru anlamı taşıyan cümle, soru cümlesidir."
+ },
+ {
+  "id": "tr104",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisi basit cümledir?",
+  "options": [
+   "Yağmur yağınca eve girdim.",
+   "Gelirsen birlikte gideriz.",
+   "Çocuk topu attı.",
+   "Ders bitince kantine indik.",
+   "Çalıştığın için başardın."
+  ],
+  "answer": 2,
+  "explanation": "Tek yargı içeren cümle basit cümledir. Diğerlerinde bir yan yargı ve bir ana yargı vardır."
+ },
+ {
+  "id": "tr105",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerin hangisinde ünsüz benzeşmesi vardır?",
+  "options": [
+   "kitapçı",
+   "dersler",
+   "kalemler",
+   "okulda",
+   "evler"
+  ],
+  "answer": 0,
+  "explanation": "“Kitap + çı” birleşmesinde “c” yerine “ç” gelmiştir; sert ünsüzden sonra gelen ek sert ünsüzle başlar (benzeşme)."
+ },
+ {
+  "id": "tr106",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır?",
+  "options": [
+   "bakıyor",
+   "geliyor",
+   "diyor (de-)",
+   "yazıyor",
+   "okuyor"
+  ],
+  "answer": 2,
+  "explanation": "“de-” fiili “-yor” ekiyle “diyor” olurken “e” ünlüsü “i”ye daralmıştır."
+ },
+ {
+  "id": "tr107",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Kuş” sözcüğü “-lar” ekini aldığında “kuşlar” olur. Bu sözcüğün ekine hangi ses uyumu uygulanmıştır?",
+  "options": [
+   "Büyük ünlü uyumu",
+   "Ünlü türemesi",
+   "Ünlü düşmesi",
+   "Ünsüz yumuşaması",
+   "Ünsüz düşmesi"
+  ],
+  "answer": 0,
+  "explanation": "Kalın ünlülü sözcüklere kalın ünlülü, ince ünlülülere ince ünlülü ek gelir. “Kuş” kalın ünlülü, “-lar” kalın ünlülü ektir."
+ },
+ {
+  "id": "tr108",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “mi” soru ekinin yazımı yanlıştır?",
+  "options": [
+   "Sen de gelecek misin?",
+   "Bu kitabı okudunmu?",
+   "Hazır mısınız?",
+   "Geliyor musun?",
+   "Bu kitabı okudun mu?"
+  ],
+  "answer": 1,
+  "explanation": "Soru eki “mi” ayrı yazılır: “okudun mu?”. “Okudunmu” yanlıştır."
+ },
+ {
+  "id": "tr109",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdakilerin hangisinde “ki” sözcüğünün yazımı doğrudur?",
+  "options": [
+   "Evde ki sesler azaldı.",
+   "Dünki toplantı uzun sürdü.",
+   "Masa daki kitap yeni.",
+   "Sende ki kalem benimdir.",
+   "Biliyorum ki sen başaracaksın."
+  ],
+  "answer": 4,
+  "explanation": "Bağlaç olan “ki” ayrı yazılır: “Biliyorum ki”. Diğerlerinde sıfat yapan “-ki” ekinin yazımı yanlıştır: dünkü, evdeki, sendeki, masadaki."
+ },
+ {
+  "id": "tr110",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
+  "options": [
+   "Hiç bir şeyi söylemedi.",
+   "Hiç bir şey söylemedi.",
+   "Hiçbir şey söylemedi.",
+   "Hiçbirşey söylemedi.",
+   "Hiç birşey söylemedi."
+  ],
+  "answer": 2,
+  "explanation": "“Hiçbir” bitişik, “şey” ayrı yazılır: “hiçbir şey”."
+ },
+ {
+  "id": "tr111",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki sözcüklerden hangisi doğru yazılmıştır?",
+  "options": [
+   "yalınz",
+   "yalnis",
+   "yanlız",
+   "yalnız",
+   "yalnıs"
+  ],
+  "answer": 3,
+  "explanation": "Doğru yazım “yalnız”dır."
+ },
+ {
+  "id": "tr112",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinde ünlem işareti yerinde kullanılmıştır?",
+  "options": [
+   "Aman, ne güzel bir manzara!",
+   "Ali geldi mi!",
+   "Bugün hava nasıl!",
+   "Kitabı masaya koydum!",
+   "Saat kaç olmuş!"
+  ],
+  "answer": 0,
+  "explanation": "Ünlem işareti, şaşma ve hayranlık bildiren cümlelerin sonuna konur. Diğer cümlelerde soru ya da bildirme anlamı vardır."
+ },
+ {
+  "id": "tr113",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinde virgül gerekmez?",
+  "options": [
+   "Ali okula gitti.",
+   "Annem, babam ve ben sinemaya gittik.",
+   "Hava soğuk, ama çıktık.",
+   "Ali, Veli ve Ayşe geldi.",
+   "Evet, geliyorum."
+  ],
+  "answer": 0,
+  "explanation": "Sıralı ögeler, hitap ve karşıt anlamlı cümleler arasında virgül kullanılır. “Ali okula gitti” cümlesinde virgül gerekmez."
+ },
+ {
+  "id": "tr114",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Tırnak işareti (“ ”) aşağıdakilerden hangisinde yerinde kullanılmıştır?",
+  "options": [
+   "“Ali” okula gitti.",
+   "Kitap, “masanın” üstündeydi.",
+   "Öğretmen, “Yarın sınav var.” dedi.",
+   "Bugün hava “soğuk”.",
+   "Ben “yarın” gelirim."
+  ],
+  "answer": 2,
+  "explanation": "Tırnak, başkasından aktarılan sözleri belirtmek için kullanılır; ilk cümle bir aktarmadır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",

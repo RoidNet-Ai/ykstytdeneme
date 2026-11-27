@@ -77,4 +77,53 @@ void main() {
     expect(again.reminderMinutes, 1170);
     expect(again.denemeler.first.bySubject['turkce'], [6, 4, 0]);
   });
+
+  test('spaced review: miss is due after 1 day, then 3, 7, 14, then leaves', () async {
+    final s = await make();
+    await s.record('q', false);
+    expect(s.dueIds(), isEmpty);
+    now = now.add(const Duration(days: 1));
+    expect(s.dueIds(), ['q']);
+    await s.record('q', true);
+    now = now.add(const Duration(days: 2));
+    expect(s.dueIds(), isEmpty);
+    now = now.add(const Duration(days: 1));
+    expect(s.dueIds(), ['q']);
+    await s.record('q', true);
+    now = now.add(const Duration(days: 7));
+    await s.record('q', true);
+    now = now.add(const Duration(days: 14));
+    expect(s.dueIds(), ['q']);
+    await s.record('q', true);
+    expect(s.dueIds(), isEmpty);
+  });
+
+  test('exam date: official default, hand-entered year, never stale', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final s = ProgressStore(prefs, clock: () => now);
+    expect(s.examDateCustom, isFalse);
+    expect(s.examDate, DateTime(2027, 6, 19));
+    await s.setExamDate(DateTime(2028, 6, 17), year: 2028);
+    expect(ProgressStore(prefs, clock: () => now).examDate, DateTime(2028, 6, 17));
+    await s.setExamYear(2027);
+    expect(s.examDate, DateTime(2027, 6, 19));
+    await s.setExamYear(2029);
+    expect(s.examDate, isNull);
+    await s.resetExamDate();
+    now = DateTime(2027, 6, 20);
+    expect(s.examDate, isNull);
+  });
+
+  test('session resume persists locally', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final s = ProgressStore(prefs, clock: () => now);
+    await s.saveSession({'title': 'x', 'ids': ['a', 'b'], 'index': 1, 'chosen': {'0': 2}, 'left': 900, 'exam': 35});
+    final again = ProgressStore(prefs, clock: () => now);
+    expect(again.session!['index'], 1);
+    expect(again.session!['left'], 900);
+    await again.clearSession();
+    expect(again.session, isNull);
+  });
 }
