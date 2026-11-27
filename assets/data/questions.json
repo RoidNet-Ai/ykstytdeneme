@@ -2055,6 +2055,426 @@
   "explanation": "“Bütün kitapları okudum” ile “bazılarını okumadım” birbiriyle çelişir. Bu bir mantık hatasıdır."
  },
  {
+  "id": "tr138",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Bu işi yarına bırakmak, ipin ucunu kaçırmak demektir.” cümlesindeki “ipin ucunu kaçırmak” deyimi hangi anlamda kullanılmıştır?",
+  "options": [
+   "Yolculuğa çıkmak",
+   "Çok yorulmak",
+   "Bir işin yönetimini elden çıkarmak",
+   "Hızla koşmak",
+   "Borçlanmak"
+  ],
+  "answer": 2,
+  "explanation": "“İpin ucunu kaçırmak”, bir işin kontrolünü yitirmek anlamına gelen deyimdir."
+ },
+ {
+  "id": "tr139",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “yüz” sözcüğü “surat” anlamında kullanılmıştır?",
+  "options": [
+   "Denizde yüz, sağlığa yararlıdır.",
+   "Yüzü aşkın kişi geldi.",
+   "Yüzünde bir gülümseme belirdi.",
+   "Yüz metre koştu.",
+   "Sınıfta yüz kişi vardı."
+  ],
+  "answer": 2,
+  "explanation": "“Yüzünde gülümseme” ifadesinde yüz, insanın yüzünü (suratını) anlatır. Diğerlerinde sayı ya da yüzme eylemi anlamı vardır."
+ },
+ {
+  "id": "tr140",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Gözü doymak” deyimi aşağıdakilerden hangisini anlatır?",
+  "options": [
+   "Çok yemek yemek",
+   "Gözleri sağlıklı olmak",
+   "Uzağı görmek",
+   "Daha fazlasını istememek",
+   "Hiç uyumamak"
+  ],
+  "answer": 3,
+  "explanation": "“Gözü doymak”, elindekiyle yetinip daha fazlasını istememek anlamındadır."
+ },
+ {
+  "id": "tr141",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ağır” sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Söylediği söz çok ağırdı, herkes sustu.",
+   "Bu çanta çok ağır.",
+   "Eşya ağır olduğu için taşınamadı.",
+   "Kamyon ağır ağır ilerledi.",
+   "Ağır bir sandığı taşıdık."
+  ],
+  "answer": 0,
+  "explanation": "Söz kelime ağırlığı olan bir nesne değildir; “ağır söz” kırıcı, etkileyici anlamında mecazdır."
+ },
+ {
+  "id": "tr142",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Dönem sonunda yaptığımız çalışmalar, öğretmenimizin yüzünü güldürdü.” cümlesindeki “yüzünü güldürmek” deyimi ne anlama gelir?",
+  "options": [
+   "Korkutmak",
+   "Utandırmak",
+   "Kızdırmak",
+   "Şaşırtmak",
+   "Sevindirmek"
+  ],
+  "answer": 4,
+  "explanation": "“Yüzünü güldürmek”, birini sevindirmek, memnun etmek demektir."
+ },
+ {
+  "id": "tr143",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Hızlı” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Çabuk",
+   "Tez",
+   "Seri",
+   "Atik",
+   "Yavaş"
+  ],
+  "answer": 4,
+  "explanation": "Hızlı sözcüğünün zıttı yavaştır. Diğerleri hızlı sözcüğüyle eş anlamlıdır."
+ },
+ {
+  "id": "tr144",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Çok sevinmek” anlamındaki aşağıdaki deyimlerden hangisi doğru verilmiştir?",
+  "options": [
+   "Kulak asmak",
+   "Dilini tutmak",
+   "Havalara uçmak",
+   "Ayak diremek",
+   "Gözden düşmek"
+  ],
+  "answer": 2,
+  "explanation": "“Havalara uçmak”, aşırı sevinmek demektir. Diğer deyimlerin anlamları farklıdır."
+ },
+ {
+  "id": "tr145",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Çiçek” sözcüğü için aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Mecaz anlamı yoktur",
+   "“Çocuk çiçek gibiydi” cümlesinde mecazlı kullanılabilir",
+   "Somut bir varlığı adlandırır",
+   "Gerçek anlamıyla bitki organıdır",
+   "Çokluk eki alabilir"
+  ],
+  "answer": 0,
+  "explanation": "Çiçek sözcüğü “güzel, taze” anlamında benzetme ve mecazlarda kullanılır; bu nedenle “mecaz anlamı yoktur” yanlıştır."
+ },
+ {
+  "id": "tr146",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Bu soruyu çözebilirdim ama zamanım kalmadı.” cümlesi aşağıdakilerden hangisini anlatır?",
+  "options": [
+   "Yeterlilik var, fırsat yok",
+   "Soru kolaydı",
+   "Kesin bir başarı",
+   "Yeterlilik yok, fırsat var",
+   "Zamanın bol olması"
+  ],
+  "answer": 0,
+  "explanation": "“Çözebilirdim” yeterliliği, “zamanım kalmadı” fırsat yokluğunu gösterir."
+ },
+ {
+  "id": "tr147",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Geç de olsa fark ettin.” cümlesi aşağıdakilerden hangisini ifade eder?",
+  "options": [
+   "Çok erken davrandığını",
+   "Gecikme olsa da bir şeyin yapılmasının iyi olduğunu",
+   "Hiç anlamadığını",
+   "Fark etmenin gereksiz olduğunu",
+   "Fark edilmemesi gerektiğini"
+  ],
+  "answer": 1,
+  "explanation": "“-sa da” kalıbı, geç kalmanın olumsuzluğuna rağmen sonucun yine de iyi olduğunu anlatır."
+ },
+ {
+  "id": "tr148",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Keşke daha erken çalışsaydım.” cümlesinde hangi anlam vardır?",
+  "options": [
+   "Emir",
+   "Şaşkınlık",
+   "Soru",
+   "Pişmanlık",
+   "Övgü"
+  ],
+  "answer": 3,
+  "explanation": "“Keşke ... -saydım” kalıbı geçmişte yapılmayan bir şey için duyulan pişmanlığı anlatır."
+ },
+ {
+  "id": "tr149",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “abartma” vardır?",
+  "options": [
+   "Sıcaktan terledim.",
+   "Hava bugün sıcak.",
+   "Bu sıcakta bir damla suya yüz bin altın verirdim.",
+   "Yaz geldi.",
+   "Su içmek istiyorum."
+  ],
+  "answer": 2,
+  "explanation": "Bir damla suya yüz bin altın vermek gerçekçi olmayan, bilerek büyütülmüş bir anlatımdır; abartma sanatıdır."
+ },
+ {
+  "id": "tr150",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde özne “gizli özne” dir?",
+  "options": [
+   "Kuşlar ağaçta öttü.",
+   "Okula erkenden gittik.",
+   "Ali kitabı okudu.",
+   "Bu çiçek çok güzel.",
+   "Çocuklar bahçede oynuyor."
+  ],
+  "answer": 1,
+  "explanation": "“Gittik” yükleminin öznesi “biz”dir ve cümlede açıkça yazılmamıştır; bu nedenle özne gizlidir."
+ },
+ {
+  "id": "tr151",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ayşe dün akşam bana güzel bir kitap verdi.” cümlesinin nesnesi hangisidir?",
+  "options": [
+   "Bana",
+   "Verdi",
+   "Ayşe",
+   "Dün akşam",
+   "Güzel bir kitabı"
+  ],
+  "answer": 4,
+  "explanation": "“Neyi verdi?” sorusunun cevabı “güzel bir kitap”tır; bu yüzden nesne “güzel bir kitap”tır."
+ },
+ {
+  "id": "tr152",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuk, koşarak eve geldi.” cümlesinde “koşarak” sözcüğü hangi görevdedir?",
+  "options": [
+   "Sıfat",
+   "Zarf (durum bildirir)",
+   "İsim",
+   "Edat",
+   "Bağlaç"
+  ],
+  "answer": 1,
+  "explanation": "“Koşarak” eylemin nasıl yapıldığını bildirir; bu yüzden zarf görevindedir."
+ },
+ {
+  "id": "tr153",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğü aşağıdaki cümlelerin hangisinde sıfat görevindedir?",
+  "options": [
+   "Güzeller geldi.",
+   "Dünya güzeldir.",
+   "Güzel konuştu.",
+   "Güzel bir şiir okudu.",
+   "Onun güzelliği dillere destandı."
+  ],
+  "answer": 3,
+  "explanation": "“Güzel bir şiir” ifadesinde güzel, adı niteleyen sıfat görevindedir. “Güzeller” isim, “güzel konuştu” zarf görevindedir."
+ },
+ {
+  "id": "tr154",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi türemiş bir sözcüktür?",
+  "options": [
+   "Göz",
+   "Gözlük",
+   "Kitap",
+   "Kalem",
+   "Masa"
+  ],
+  "answer": 1,
+  "explanation": "“Gözlük” sözcüğü “göz” köküne “-lük” yapım eki gelerek türemiştir. Diğerleri basit (kök) sözcüktür."
+ },
+ {
+  "id": "tr155",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Baş-ın-da” sözcüğünde ekler aşağıdakilerden hangisidir?",
+  "options": [
+   "İyelik eki + bulunma durumu eki",
+   "Çokluk eki",
+   "Yapım eki",
+   "İlgi durumu eki",
+   "Eşitlik eki"
+  ],
+  "answer": 0,
+  "explanation": "“-ın” iyelik, “-da” bulunma (yer) durumu ekidir."
+ },
+ {
+  "id": "tr156",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçekler açtı, güneş doğdu ve kuşlar şarkıya başladı.” cümlesi yapısına göre nasıl adlandırılır?",
+  "options": [
+   "Bağlı cümle",
+   "Sıralı cümle",
+   "Şartlı cümle",
+   "Basit cümle",
+   "Birleşik cümle"
+  ],
+  "answer": 1,
+  "explanation": "Birden fazla yargının virgülle ve “ve” ile sıralandığı cümleler sıralı cümledir."
+ },
+ {
+  "id": "tr157",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Kitap + ı” birleşiminde “kitabı” yazımında hangi ses olayı olmuştur?",
+  "options": [
+   "Ünlü daralması",
+   "Ünlü düşmesi",
+   "Ünsüz yumuşaması",
+   "Ünsüz benzeşmesi",
+   "Ünlü türemesi"
+  ],
+  "answer": 2,
+  "explanation": "Sert ünsüz “p”, ünlüyle başlayan ek aldığında yumuşar: kitap → kitabı."
+ },
+ {
+  "id": "tr158",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdakilerden hangisinde ünsüz benzeşmesi vardır?",
+  "options": [
+   "Sokakta",
+   "Oyuncak",
+   "Kitaplık",
+   "Saatler",
+   "Güzelce"
+  ],
+  "answer": 0,
+  "explanation": "“Sokak” sözcüğüne bulunma eki “-da” gelirken sert ünsüz “k”dan sonra “-ta” olmuştur; bu ünsüz benzeşmesidir."
+ },
+ {
+  "id": "tr159",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Omuz” sözcüğüne “-u” iyelik eki gelince “omzu” olması hangi ses olayıdır?",
+  "options": [
+   "Ünsüz düşmesi",
+   "Ünsüz yumuşaması",
+   "Ünlü düşmesi",
+   "Ünlü daralması",
+   "Ünsüz türemesi"
+  ],
+  "answer": 2,
+  "explanation": "İkinci hecedeki dar ünlü “u”, ek gelince düşmüştür: omuz → omzu."
+ },
+ {
+  "id": "tr160",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+  "options": [
+   "Sende ki kalem benimdir.",
+   "O da bizimle gelecek.",
+   "Sen de katıl.",
+   "Bende de aynı kitap var.",
+   "Yarın da gelirim."
+  ],
+  "answer": 0,
+  "explanation": "“Sendeki kalem” ifadesinde “-ki” ek olduğundan bitişik yazılır; “sende ki” ayrı yazımı yanlıştır. Diğerlerinde bağlaç “de/da” ayrı yazılmıştır."
+ },
+ {
+  "id": "tr161",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdakilerden hangisinin yazımı doğrudur?",
+  "options": [
+   "Hiçbir",
+   "Bir kaç",
+   "Hiç bir",
+   "Hiçbirşey",
+   "Herşey"
+  ],
+  "answer": 0,
+  "explanation": "“Hiçbir” bitişik yazılır. “Hiçbir şey” ve “her şey” ise ayrı yazılır."
+ },
+ {
+  "id": "tr162",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "“Ali, bana bir şey söyleyecek miydin” cümlesinin sonuna hangi noktalama işareti getirilmelidir?",
+  "options": [
+   "Nokta",
+   "İki nokta",
+   "Soru işareti",
+   "Üç nokta",
+   "Ünlem"
+  ],
+  "answer": 2,
+  "explanation": "Cümle bir soru bildirir (“söyleyecek miydin”), bu nedenle sonuna soru işareti konur."
+ },
+ {
+  "id": "tr163",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdakilerin hangisinde virgül yanlış kullanılmıştır?",
+  "options": [
+   "Ben, gelmeyeceğim.",
+   "Kitap, defter ve kalem aldım.",
+   "Ali, Veli ve Ayşe geldi.",
+   "Ayşe, buraya gel.",
+   "Evet, doğru söylüyorsun."
+  ],
+  "answer": 0,
+  "explanation": "Özne ile yüklem arasına virgül konmaz; “Ben, gelmeyeceğim” cümlesinde gereksiz virgül vardır."
+ },
+ {
+  "id": "tr164",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Ali okula giderken yolda eski bir arkadaşıyla karşılaştı.” cümlesinde kaç yargı vardır?",
+  "options": [
+   "0",
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "“Giderken” ve “karşılaştı” iki ayrı eylem bildirir; bu nedenle cümlede iki yargı vardır."
+ },
+ {
+  "id": "tr165",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi olumsuz cümledir?",
+  "options": [
+   "Yarın sınav var.",
+   "Kitabı okudum.",
+   "Bu akşam eve gideceğiz.",
+   "Bu akşam eve gitmeyeceğiz.",
+   "Okula gidiyoruz."
+  ],
+  "answer": 3,
+  "explanation": "“Gitmeyeceğiz” yüklemi olumsuzluk eki “-me” taşıdığından cümle olumsuzdur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
