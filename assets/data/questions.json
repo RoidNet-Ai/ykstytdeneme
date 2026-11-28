@@ -3870,6 +3870,156 @@
   "explanation": "Parçada erken kalkmanın zaman kazandırdığı ve sabah yapılan işlerin verimli olduğu söylenir."
  },
  {
+  "id": "tr259",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uymaz?",
+  "options": [
+   "Kalem",
+   "Kuzu",
+   "Çocuk",
+   "Gözlük",
+   "Okul"
+  ],
+  "answer": 0,
+  "explanation": "“Kalem” sözcüğünde kalın ünlü (a) ile ince ünlü (e) bir arada bulunduğu için büyük ünlü uyumuna uymaz."
+ },
+ {
+  "id": "tr260",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi büyük ünlü uyumuna uyar?",
+  "options": [
+   "Elma",
+   "Anne",
+   "Okul",
+   "Kitap",
+   "Kalem"
+  ],
+  "answer": 2,
+  "explanation": "“Okul” sözcüğünde iki ünlü de kalın (o, u) olduğu için büyük ünlü uyumuna uyar."
+ },
+ {
+  "id": "tr261",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “mi” soru ekinin yazımı yanlıştır?",
+  "options": [
+   "Sen geldin mi?",
+   "Gelecek misin?",
+   "Sen geldinmi?",
+   "Hazır mısın?",
+   "Okudun mu?"
+  ],
+  "answer": 2,
+  "explanation": "Soru eki “mi” her zaman ayrı yazılır. “Geldinmi” yanlıştır; doğrusu “geldin mi”dir."
+ },
+ {
+  "id": "tr262",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "Aşağıdaki cümlelerin hangisinde “güzel” sözcüğü zarf olarak kullanılmıştır?",
+  "options": [
+   "Çocuk şiiri güzel okudu.",
+   "Güzel bir şiir okudu.",
+   "Güzel günler yakındır.",
+   "Bahçede güzel çiçekler açtı.",
+   "Güzel kızı gördüm."
+  ],
+  "answer": 0,
+  "explanation": "İlk cümlede “güzel”, “okudu” eylemini nasıl sorusuyla niteler; zarftır. Diğerlerinde isimleri niteleyen sıfattır."
+ },
+ {
+  "id": "tr263",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "Aşağıdaki cümlelerden hangisinde zarf-fiil vardır?",
+  "options": [
+   "Koşacağız.",
+   "Koşarak eve geldi.",
+   "Koşuyorum.",
+   "Koşmuştuk.",
+   "Koştu."
+  ],
+  "answer": 1,
+  "explanation": "“Koşarak” sözcüğündeki “-arak” eki zarf-fiil yapar; diğerleri çekimli fiillerdir."
+ },
+ {
+  "id": "tr264",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yarın sinemaya gideceğiz.” cümlesindeki yüklemin kipi nedir?",
+  "options": [
+   "Görülen geçmiş zaman",
+   "Emir kipi",
+   "Gelecek zaman",
+   "Geniş zaman",
+   "Şimdiki zaman"
+  ],
+  "answer": 2,
+  "explanation": "“-ecek” eki gelecek zaman kipini bildirir."
+ },
+ {
+  "id": "tr265",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Her sabah erkenden kalkar.” cümlesindeki yüklemin kipi nedir?",
+  "options": [
+   "Gelecek zaman",
+   "Görülen geçmiş zaman",
+   "Şimdiki zaman",
+   "Geniş zaman",
+   "Dilek kipi"
+  ],
+  "answer": 3,
+  "explanation": "“-r” eki alışkanlık bildiren geniş zaman kipidir."
+ },
+ {
+  "id": "tr266",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Dün akşam eve erken geldim.” cümlesindeki yüklemin kipi nedir?",
+  "options": [
+   "Şimdiki zaman",
+   "Görülen geçmiş zaman",
+   "Emir kipi",
+   "Geniş zaman",
+   "Gelecek zaman"
+  ],
+  "answer": 1,
+  "explanation": "“-di” eki kişinin şahit olduğu geçmiş olayları bildirir."
+ },
+ {
+  "id": "tr267",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Ali dün bana bir kitap verdi.” cümlesinde dolaylı tümleç hangisidir?",
+  "options": [
+   "kitap",
+   "verdi",
+   "dün",
+   "bana",
+   "Ali"
+  ],
+  "answer": 3,
+  "explanation": "“Bana” yönelme hâli ekiyle “kime?” sorusuna cevap veren dolaylı tümleçtir."
+ },
+ {
+  "id": "tr268",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Spor yapmak vücudu güçlendirir, stresi azaltır ve uykuyu düzenler. Bu parça aşağıdakilerden hangisini anlatmaktadır?",
+  "options": [
+   "Sporun yararlarını",
+   "Vücut yapısını",
+   "Stresin nedenlerini",
+   "Uykunun önemini",
+   "Beslenme kurallarını"
+  ],
+  "answer": 0,
+  "explanation": "Parçada sporun vücuda, ruh haline ve uykuya faydaları sıralanır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -8700,6 +8850,246 @@
   "explanation": "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 50 + 60 = 110°."
  },
  {
+  "id": "mt323",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Ardışık üç çift sayının toplamı 48’dir. Bu sayıların en küçüğü kaçtır?",
+  "options": [
+   "10",
+   "18",
+   "16",
+   "12",
+   "14"
+  ],
+  "answer": 4,
+  "explanation": "Ortadaki sayı 48 / 3 = 16’dır. Sayılar 14, 16, 18 olur; en küçüğü 14."
+ },
+ {
+  "id": "mt324",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x + 1/x = 3 ise x² + 1/x² kaçtır?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "11",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "(x + 1/x)² = x² + 2 + 1/x² = 9 ⇒ x² + 1/x² = 7."
+ },
+ {
+  "id": "mt325",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2x + 3 < 11 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "2x < 8 ⇒ x < 4. Eşitlik dahil olmadığı için en büyük tam sayı 3’tür."
+ },
+ {
+  "id": "mt326",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "A = {1, 2, 3, 4, 5} ve B = {4, 5, 6, 7, 8} ise A ∩ B kümesinin kaç elemanı vardır?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ortak elemanlar 4 ve 5’tir; kesişimde 2 eleman vardır."
+ },
+ {
+  "id": "mt327",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "Bir sayı 5’e bölündüğünde bölüm 7, kalan 3’tür. Bu sayı kaçtır?",
+  "options": [
+   "38",
+   "40",
+   "35",
+   "42",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "Bölünen = bölen · bölüm + kalan = 5 · 7 + 3 = 38."
+ },
+ {
+  "id": "mt328",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√(x + 1) = 4 ise x kaçtır?",
+  "options": [
+   "17",
+   "3",
+   "4",
+   "16",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "Her iki tarafın karesi alınırsa x + 1 = 16 ve x = 15."
+ },
+ {
+  "id": "mt329",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = x + 3 ve g(x) = 2x ise (g ∘ f)(2) kaçtır?",
+  "options": [
+   "10",
+   "7",
+   "9",
+   "8",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "f(2) = 5, g(5) = 10."
+ },
+ {
+  "id": "mt330",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1 + 2 + 3 + ... + 10 toplamı kaçtır?",
+  "options": [
+   "45",
+   "100",
+   "55",
+   "60",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "n(n + 1) / 2 = 10 · 11 / 2 = 55."
+ },
+ {
+  "id": "mt331",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "İki hilesiz zar atıldığında üst yüzlerdeki sayıların toplamının 5 olma olasılığı kaçtır?",
+  "options": [
+   "1/6",
+   "1/12",
+   "1/9",
+   "5/36",
+   "1/4"
+  ],
+  "answer": 2,
+  "explanation": "Toplamı 5 yapan durumlar (1,4), (2,3), (3,2), (4,1) olmak üzere 4’tür. 4/36 = 1/9."
+ },
+ {
+  "id": "mt332",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "6 kişi sıraya dizilirken belirli iki kişi yan yana durmak istiyor. Kaç farklı sıralama vardır?",
+  "options": [
+   "720",
+   "480",
+   "240",
+   "120",
+   "360"
+  ],
+  "answer": 2,
+  "explanation": "İki kişiyi tek bir blok sayarsak 5! dizilim olur; blok içinde 2! sıralama vardır: 120 · 2 = 240."
+ },
+ {
+  "id": "mt333",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir kenarı 6 cm olan karenin köşegeni kaç cm’dir?",
+  "options": [
+   "6√3",
+   "6√2",
+   "3√2",
+   "12",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Köşegen = kenar · √2 = 6√2."
+ },
+ {
+  "id": "mt334",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 3 cm olan dairenin alanı kaç cm²’dir?",
+  "options": [
+   "9π",
+   "3π",
+   "27π",
+   "6π",
+   "18π"
+  ],
+  "answer": 0,
+  "explanation": "Alan = π r² = 9π cm²."
+ },
+ {
+  "id": "mt335",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 3 cm, 4 cm ve x cm olan bir üçgende x tam sayı ise x en çok kaç olabilir?",
+  "options": [
+   "8",
+   "4",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Üçgen eşitsizliğine göre x < 3 + 4 = 7. Tam sayı olarak en büyük değer 6’dır."
+ },
+ {
+  "id": "mt336",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "Bir sayının 2 katının 3 eksiği 15’tir. Bu sayı kaçtır?",
+  "options": [
+   "18",
+   "8",
+   "6",
+   "12",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "2x − 3 = 15 ⇒ 2x = 18 ⇒ x = 9."
+ },
+ {
+  "id": "mt337",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 72 km hızla giden aracın hızı kaç m/s’dir?",
+  "options": [
+   "20",
+   "36",
+   "10",
+   "72",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "72 km/sa = 72 · 1000 / 3600 = 20 m/s."
+ },
+ {
+  "id": "mt338",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "25 sayısının %20’si kaçtır?",
+  "options": [
+   "2",
+   "5",
+   "20",
+   "10",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "25 · 0,2 = 5."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -12435,6 +12825,291 @@
   "explanation": "Aristoteles, çıkarım ve kıyas kurallarını sistemleştirerek mantığın kurucusu sayılır."
  },
  {
+  "id": "sb250",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Göktürklerin yazılı belgeleri olan yazıtlar hangi adla bilinir?",
+  "options": [
+   "Orhun Yazıtları",
+   "Dede Korkut Hikâyeleri",
+   "Kutadgu Bilig",
+   "Divanü Lügati’t-Türk",
+   "Atabetü’l-Hakayık"
+  ],
+  "answer": 0,
+  "explanation": "Orhun Yazıtları 8. yüzyılda dikilmiş, Türk adının geçtiği en eski yazılı belgelerdir."
+ },
+ {
+  "id": "sb251",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Divanü Lügati’t-Türk’ün yazarı kimdir?",
+  "options": [
+   "Yusuf Has Hacib",
+   "Kaşgarlı Mahmud",
+   "Edip Ahmet Yükneki",
+   "Ahmet Yesevi",
+   "Yunus Emre"
+  ],
+  "answer": 1,
+  "explanation": "Kaşgarlı Mahmud 11. yüzyılda Türkçenin ilk sözlüğünü yazmıştır."
+ },
+ {
+  "id": "sb252",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kutadgu Bilig adlı eserin yazarı kimdir?",
+  "options": [
+   "Kaşgarlı Mahmud",
+   "Mevlânâ",
+   "Yusuf Has Hacib",
+   "Ahmet Yesevi",
+   "Edip Ahmet Yükneki"
+  ],
+  "answer": 2,
+  "explanation": "Yusuf Has Hacib, Karahanlı döneminde yazdığı Kutadgu Bilig’de devlet yönetimi ve ahlak konularını işler."
+ },
+ {
+  "id": "sb253",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Müslüman olan ilk Türk devleti hangisidir?",
+  "options": [
+   "Karahanlılar",
+   "Osmanlılar",
+   "Göktürkler",
+   "Uygurlar",
+   "Hunlar"
+  ],
+  "answer": 0,
+  "explanation": "Karahanlılar Satuk Buğra Han döneminde İslamiyet’i kabul eden ilk Türk devletidir."
+ },
+ {
+  "id": "sb254",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Nizamiye Medreselerini kuran Selçuklu veziri kimdir?",
+  "options": [
+   "Alp Arslan",
+   "Tuğrul Bey",
+   "Nizamülmülk",
+   "Melikşah",
+   "Selahaddin Eyyubi"
+  ],
+  "answer": 2,
+  "explanation": "Nizamülmülk, Büyük Selçuklu Devleti’nde eğitimi yaygınlaştırmak için Nizamiye Medreselerini kurmuştur."
+ },
+ {
+  "id": "sb255",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mohaç Meydan Muharebesi hangi padişah döneminde yapılmıştır?",
+  "options": [
+   "Kanuni Sultan Süleyman",
+   "Fatih Sultan Mehmed",
+   "IV. Murad",
+   "Yavuz Sultan Selim",
+   "II. Selim"
+  ],
+  "answer": 0,
+  "explanation": "Mohaç Savaşı 1526’da Kanuni Sultan Süleyman döneminde yapılmış, Macar Krallığı yenilmiştir."
+ },
+ {
+  "id": "sb256",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Divan-ı Hümayun’a padişah adına kim başkanlık ederdi?",
+  "options": [
+   "Defterdar",
+   "Kazasker",
+   "Sadrazam",
+   "Nişancı",
+   "Şeyhülislam"
+  ],
+  "answer": 2,
+  "explanation": "Divan-ı Hümayun’a padişah adına sadrazam başkanlık ederdi."
+ },
+ {
+  "id": "sb257",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde mali işlerden sorumlu üst görevli kimdir?",
+  "options": [
+   "Nişancı",
+   "Defterdar",
+   "Kadı",
+   "Kazasker",
+   "Sadrazam"
+  ],
+  "answer": 1,
+  "explanation": "Defterdar, devletin gelir ve giderleriyle ilgili mali işlerden sorumludur."
+ },
+ {
+  "id": "sb258",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ankara hangi tarihte başkent ilan edilmiştir?",
+  "options": [
+   "23 Nisan 1920",
+   "29 Ekim 1923",
+   "24 Temmuz 1923",
+   "30 Ağustos 1922",
+   "13 Ekim 1923"
+  ],
+  "answer": 4,
+  "explanation": "Ankara, 13 Ekim 1923’te TBMM kararıyla başkent ilan edilmiştir."
+ },
+ {
+  "id": "sb259",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Başkomutanlık Meydan Muharebesi hangi yılda yapılmıştır?",
+  "options": [
+   "1921",
+   "1922",
+   "1920",
+   "1923",
+   "1924"
+  ],
+  "answer": 1,
+  "explanation": "Başkomutanlık Meydan Muharebesi 26 Ağustos-18 Eylül 1922’de yapılmış, 30 Ağustos’ta kesin zafer kazanılmıştır."
+ },
+ {
+  "id": "sb260",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Çanakkale Boğazı hangi iki denizi birbirine bağlar?",
+  "options": [
+   "Marmara Denizi ile Ege Denizi",
+   "Karadeniz ile Ege Denizi",
+   "Marmara Denizi ile Akdeniz",
+   "Karadeniz ile Marmara Denizi",
+   "Ege Denizi ile Akdeniz"
+  ],
+  "answer": 0,
+  "explanation": "Çanakkale Boğazı Marmara Denizi’ni Ege Denizi’ne, İstanbul Boğazı ise Karadeniz’i Marmara Denizi’ne bağlar."
+ },
+ {
+  "id": "sb261",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Zeytin en çok hangi iklim tipinin görüldüğü yerlerde yetişir?",
+  "options": [
+   "Karasal iklim",
+   "Kutup iklimi",
+   "Karadeniz iklimi",
+   "Çöl iklimi",
+   "Akdeniz iklimi"
+  ],
+  "answer": 4,
+  "explanation": "Zeytin, yazları sıcak ve kurak, kışları ılık ve yağışlı Akdeniz ikliminde iyi yetişir."
+ },
+ {
+  "id": "sb262",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de çay tarımı en çok hangi bölgede yapılır?",
+  "options": [
+   "Ege Bölgesi",
+   "Karadeniz Bölgesi",
+   "Akdeniz Bölgesi",
+   "Marmara Bölgesi",
+   "İç Anadolu Bölgesi"
+  ],
+  "answer": 1,
+  "explanation": "Çay, yıl boyu yağış alan Doğu Karadeniz kıyılarında yetiştirilir."
+ },
+ {
+  "id": "sb263",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Fiziki haritalarda mavi renk genellikle neyi gösterir?",
+  "options": [
+   "Şehirleri",
+   "Dağları",
+   "Ovaları",
+   "Çölleri",
+   "Su alanlarını"
+  ],
+  "answer": 4,
+  "explanation": "Fiziki haritalarda mavi tonlar deniz, göl ve akarsu gibi su alanlarını gösterir."
+ },
+ {
+  "id": "sb264",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Harita ölçeği büyüdükçe haritada ne olur?",
+  "options": [
+   "Ayrıntı ve alan aynı kalır",
+   "Yalnızca renkler değişir",
+   "Harita bozulur",
+   "Ayrıntı azalır, alan büyür",
+   "Ayrıntı artar, gösterilen alan küçülür"
+  ],
+  "answer": 4,
+  "explanation": "Büyük ölçekli haritalar küçük alanları ayrıntılı gösterir; küçük ölçekli haritalar geniş alanları genel hatlarıyla gösterir."
+ },
+ {
+  "id": "sb265",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan Bayramı hangi hicrî ayın ilk günüdür?",
+  "options": [
+   "Şaban",
+   "Muharrem",
+   "Zilhicce",
+   "Recep",
+   "Şevval"
+  ],
+  "answer": 4,
+  "explanation": "Ramazan ayından sonra gelen Şevval ayının ilk günü Ramazan Bayramı’dır."
+ },
+ {
+  "id": "sb266",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kurban Bayramı hangi hicrî ayda kutlanır?",
+  "options": [
+   "Recep",
+   "Muharrem",
+   "Zilhicce",
+   "Şevval",
+   "Safer"
+  ],
+  "answer": 2,
+  "explanation": "Kurban Bayramı, Zilhicce ayının 10. gününde başlar ve hac mevsimine denk gelir."
+ },
+ {
+  "id": "sb267",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam tarihinde ilk halife kimdir?",
+  "options": [
+   "Hz. Ali",
+   "Hz. Osman",
+   "Hz. Hamza",
+   "Hz. Ebû Bekir",
+   "Hz. Ömer"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Muhammed’in vefatından sonra seçilen ilk halife Hz. Ebû Bekir’dir."
+ },
+ {
+  "id": "sb268",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilimsel bilginin ayırt edici özelliklerinden biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Yalnızca inanca dayanması",
+   "Hiç değişmemesi",
+   "Sezgiyle kesinleşmesi",
+   "Kişiden kişiye değişmesi",
+   "Test edilebilir olması"
+  ],
+  "answer": 4,
+  "explanation": "Bilimsel bilgi gözlem ve deneyle sınanabilir; yeni kanıtlarla gelişebilir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -15418,6 +16093,381 @@
   ],
   "answer": 0,
   "explanation": "Isı kendiliğinden her zaman sıcaklığı yüksek olandan düşük olana doğru akar."
+ },
+ {
+  "id": "fn200",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 20 olan element aşağıdakilerden hangisidir?",
+  "options": [
+   "Alüminyum",
+   "Magnezyum",
+   "Sodyum",
+   "Potasyum",
+   "Kalsiyum"
+  ],
+  "answer": 4,
+  "explanation": "Periyodik tabloda 20. sırada kalsiyum (Ca) yer alır. Atom numarası proton sayısına eşittir."
+ },
+ {
+  "id": "fn201",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "En hafif element olan ve atom numarası 1 olan element hangisidir?",
+  "options": [
+   "Helyum",
+   "Oksijen",
+   "Azot",
+   "Lityum",
+   "Hidrojen"
+  ],
+  "answer": 4,
+  "explanation": "Hidrojenin çekirdeğinde 1 proton vardır; atom numarası 1’dir ve en hafif elementtir."
+ },
+ {
+  "id": "fn202",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Simgesi Au olan element hangisidir?",
+  "options": [
+   "Argon",
+   "Gümüş",
+   "Altın",
+   "Alüminyum",
+   "Bakır"
+  ],
+  "answer": 2,
+  "explanation": "Altının simgesi Latince aurum adından gelen Au’dur."
+ },
+ {
+  "id": "fn203",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Simgesi Ag olan element hangisidir?",
+  "options": [
+   "Gümüş",
+   "Altın",
+   "Alüminyum",
+   "Azot",
+   "Argon"
+  ],
+  "answer": 0,
+  "explanation": "Gümüşün simgesi Latince argentum adından gelen Ag’dir."
+ },
+ {
+  "id": "fn204",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Simgesi Cu olan element hangisidir?",
+  "options": [
+   "Karbon",
+   "Kobalt",
+   "Klor",
+   "Bakır",
+   "Kalsiyum"
+  ],
+  "answer": 3,
+  "explanation": "Bakırın simgesi Latince cuprum adından gelen Cu’dur."
+ },
+ {
+  "id": "fn205",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir soy gazdır?",
+  "options": [
+   "Hidrojen",
+   "Oksijen",
+   "Azot",
+   "Klor",
+   "Neon"
+  ],
+  "answer": 4,
+  "explanation": "Helyum, neon ve argon gibi 8A grubu elementleri soy gazdır; kararlı yapıları nedeniyle tepkimeye isteksizdirler."
+ },
+ {
+  "id": "fn206",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atmosferde en fazla bulunan gaz hangisidir?",
+  "options": [
+   "Oksijen",
+   "Azot",
+   "Argon",
+   "Karbondioksit",
+   "Hidrojen"
+  ],
+  "answer": 1,
+  "explanation": "Havanın yaklaşık %78’i azot, %21’i oksijendir."
+ },
+ {
+  "id": "fn207",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbondioksit gazının formülü hangisidir?",
+  "options": [
+   "CO₃",
+   "CO",
+   "C₂O₂",
+   "CO₂",
+   "C₂O"
+  ],
+  "answer": 3,
+  "explanation": "Karbondioksit bir karbon ve iki oksijen atomundan oluşur; formülü CO₂’dir."
+ },
+ {
+  "id": "fn208",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre zarının temel görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Protein sentezlemek",
+   "Madde alışverişini denetlemek",
+   "Kalıtım bilgisini taşımak",
+   "Besinleri depolamak",
+   "ATP üretmek"
+  ],
+  "answer": 1,
+  "explanation": "Hücre zarı seçici geçirgendir; hücreye girip çıkan maddeleri denetler."
+ },
+ {
+  "id": "fn209",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Akyuvarların (beyaz kan hücreleri) temel görevi nedir?",
+  "options": [
+   "Oksijen taşımak",
+   "Kanı pıhtılaştırmak",
+   "Hormon üretmek",
+   "Vücudu mikroplara karşı savunmak",
+   "Besin taşımak"
+  ],
+  "answer": 3,
+  "explanation": "Akyuvarlar bağışıklık sisteminin hücreleridir; mikroorganizmalara karşı savunma yapar."
+ },
+ {
+  "id": "fn210",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan pulcuklarının (trombositlerin) görevi nedir?",
+  "options": [
+   "Mikropları yok etmek",
+   "Oksijen taşımak",
+   "Hormon taşımak",
+   "Besin sindirmek",
+   "Kanın pıhtılaşmasını sağlamak"
+  ],
+  "answer": 4,
+  "explanation": "Trombositler yaralanma durumunda pıhtı oluşturarak kanamayı durdurur."
+ },
+ {
+  "id": "fn211",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan kalbi kaç odacıktan oluşur?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "İnsan kalbinde iki kulakçık ve iki karıncık olmak üzere dört odacık vardır."
+ },
+ {
+  "id": "fn212",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde su ve mineral maddeleri kökten yapraklara taşıyan doku hangisidir?",
+  "options": [
+   "Depo doku",
+   "Soymuk borusu",
+   "Örtü doku",
+   "Fotosentez dokusu",
+   "Odun borusu"
+  ],
+  "answer": 4,
+  "explanation": "Odun boruları kökten alınan su ve mineralleri yapraklara iletir; soymuk boruları ise besini taşır."
+ },
+ {
+  "id": "fn213",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Yaprakta gaz alışverişinin yapıldığı yapı hangisidir?",
+  "options": [
+   "Çiçek tozu",
+   "Kök tüyü",
+   "Gözenek (stoma)",
+   "Kütikula",
+   "Odun borusu"
+  ],
+  "answer": 2,
+  "explanation": "Yaprağın alt yüzeyinde bulunan gözenekler CO₂ alıp O₂ ve su buharı verir."
+ },
+ {
+  "id": "fn214",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtsal özellikleri taşıyan DNA parçalarına ne ad verilir?",
+  "options": [
+   "Hormon",
+   "Vitamin",
+   "Enzim",
+   "Protein",
+   "Gen"
+  ],
+  "answer": 4,
+  "explanation": "Gen, bir özelliğin oluşumunu belirleyen DNA parçasıdır."
+ },
+ {
+  "id": "fn215",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdaki canlılardan hangisi memeli bir hayvandır?",
+  "options": [
+   "Kurbağa",
+   "Timsah",
+   "Yarasa",
+   "Yılan",
+   "Penguen"
+  ],
+  "answer": 2,
+  "explanation": "Yarasa uçabilen bir memelidir; yavrusunu doğurur ve sütle besler."
+ },
+ {
+  "id": "fn216",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdaki canlılardan hangisi omurgasızdır?",
+  "options": [
+   "Yılan",
+   "Kurbağa",
+   "Kuş",
+   "Balık",
+   "Solucan"
+  ],
+  "answer": 4,
+  "explanation": "Solucan halkalı solucanlar grubundandır ve omurgası yoktur."
+ },
+ {
+  "id": "fn217",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dinamo hangi enerji dönüşümünü sağlar?",
+  "options": [
+   "Isı enerjisini sese",
+   "Işık enerjisini ısıya",
+   "Hareket enerjisini elektrik enerjisine",
+   "Elektrik enerjisini hareket enerjisine",
+   "Kimyasal enerjiyi ışığa"
+  ],
+  "answer": 2,
+  "explanation": "Dinamo dönen bir mıknatıs ya da bobinle mekanik enerjiyi elektrik enerjisine çevirir."
+ },
+ {
+  "id": "fn218",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Pil hangi enerji dönüşümünü gerçekleştirir?",
+  "options": [
+   "Elektrik enerjisini ısıya",
+   "Kimyasal enerjiyi elektrik enerjisine",
+   "Hareket enerjisini sese",
+   "Isı enerjisini ışığa",
+   "Işık enerjisini elektrik enerjisine"
+  ],
+  "answer": 1,
+  "explanation": "Pillerde kimyasal tepkimeler elektrik enerjisi üretir."
+ },
+ {
+  "id": "fn219",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+  "options": [
+   "Petrol",
+   "Rüzgâr",
+   "Doğal gaz",
+   "Uranyum",
+   "Kömür"
+  ],
+  "answer": 1,
+  "explanation": "Rüzgâr, güneş ve su gibi kaynaklar doğada kendini yeniler; kömür, petrol ve doğal gaz fosil yakıttır."
+ },
+ {
+  "id": "fn220",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş Sistemi’nin en büyük gezegeni hangisidir?",
+  "options": [
+   "Jüpiter",
+   "Neptün",
+   "Mars",
+   "Dünya",
+   "Satürn"
+  ],
+  "answer": 0,
+  "explanation": "Jüpiter, Güneş Sistemi’nin en büyük gezegenidir."
+ },
+ {
+  "id": "fn221",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş’e en yakın gezegen hangisidir?",
+  "options": [
+   "Venüs",
+   "Mars",
+   "Dünya",
+   "Jüpiter",
+   "Merkür"
+  ],
+  "answer": 4,
+  "explanation": "Merkür, Güneş’e en yakın gezegendir."
+ },
+ {
+  "id": "fn222",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kızıl gezegen olarak bilinen gezegen hangisidir?",
+  "options": [
+   "Venüs",
+   "Mars",
+   "Satürn",
+   "Merkür",
+   "Neptün"
+  ],
+  "answer": 1,
+  "explanation": "Mars yüzeyindeki demir oksit nedeniyle kızıl görünür."
+ },
+ {
+  "id": "fn223",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sesin şiddeti hangi birimle ölçülür?",
+  "options": [
+   "Desibel",
+   "Hertz",
+   "Watt",
+   "Metre",
+   "Joule"
+  ],
+  "answer": 0,
+  "explanation": "Ses şiddeti desibel (dB), frekans ise hertz (Hz) ile ölçülür."
+ },
+ {
+  "id": "fn224",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık yılı hangi büyüklüğün birimidir?",
+  "options": [
+   "Enerji",
+   "Zaman",
+   "Uzunluk",
+   "Kütle",
+   "Hız"
+  ],
+  "answer": 2,
+  "explanation": "Işık yılı, ışığın bir yılda aldığı yoldur; bir uzaklık birimidir."
  },
  {
   "id": "fg001",
