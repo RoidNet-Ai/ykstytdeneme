@@ -4680,6 +4680,261 @@
   "explanation": "Söz, sabırla beklemenin zahmetli olduğunu ama sonunda tatlı bir sonuç getirdiğini anlatır."
  },
  {
+  "id": "tr313",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğü aşağıdaki cümlelerin hangisinde isim olarak kullanılmıştır?",
+  "options": [
+   "Güzeller geçit töreninde yürüdü.",
+   "Güzel bir gün geçirdik.",
+   "Çok güzel konuşuyor.",
+   "Güzel çiçekler aldı.",
+   "Ev güzel görünüyordu."
+  ],
+  "answer": 0,
+  "explanation": "İsim tamlaması almadan çoğul ek alıp özne olan sözcük isim görevindedir."
+ },
+ {
+  "id": "tr314",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi bileşik sözcüktür?",
+  "options": [
+   "Gözlük",
+   "Güzelce",
+   "Evler",
+   "Hanımeli",
+   "Kitaplık"
+  ],
+  "answer": 3,
+  "explanation": "Hanım + eli kaynaşarak yeni bir anlam oluşturmuştur."
+ },
+ {
+  "id": "tr315",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuk bahçede top oynuyor.” cümlesinin öznesi hangisidir?",
+  "options": [
+   "Bahçede top",
+   "Çocuk",
+   "Bahçede",
+   "Top",
+   "Oynuyor"
+  ],
+  "answer": 1,
+  "explanation": "Yüklemi gerçekleştiren varlık öznedir."
+ },
+ {
+  "id": "tr316",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ali kitabı masaya koydu.” cümlesinde nesne hangisidir?",
+  "options": [
+   "Masaya koydu",
+   "Kitabı",
+   "Masaya",
+   "Ali",
+   "Koydu"
+  ],
+  "answer": 1,
+  "explanation": "Ne? sorusuna cevap veren kitabı belirtili nesnedir."
+ },
+ {
+  "id": "tr317",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde yüklem isimdir?",
+  "options": [
+   "Kuşlar uçup gitti.",
+   "Annem yemek pişirdi.",
+   "Ahmet eve geldi.",
+   "Hava bugün çok güzel.",
+   "Çocuklar bahçede oynadı."
+  ],
+  "answer": 3,
+  "explanation": "Güzel ismi ek-fiille yüklem olmuştur."
+ },
+ {
+  "id": "tr318",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi ünlü uyumuna uymaz?",
+  "options": [
+   "Çocuk",
+   "Kitap",
+   "Gözlük",
+   "Elma",
+   "Araba"
+  ],
+  "answer": 1,
+  "explanation": "Alıntı sözcük kitap büyük ünlü uyumuna uymaz (i-a)."
+ },
+ {
+  "id": "tr319",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Yağmur yağınca sokaklar boşaldı.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Karşılaştırma",
+   "Örnekleme",
+   "Koşul",
+   "Amaç-sonuç",
+   "Neden-sonuç"
+  ],
+  "answer": 4,
+  "explanation": "Yağmurun yağması boşalmanın nedenidir."
+ },
+ {
+  "id": "tr320",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Başarılı olmak için çok çalışmalısın.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Amaç-sonuç",
+   "Karşılaştırma",
+   "Koşul",
+   "Öznel yargı",
+   "Neden-sonuç"
+  ],
+  "answer": 0,
+  "explanation": "Çalışmanın amacı başarıdır."
+ },
+ {
+  "id": "tr321",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdakilerden hangisi nesnel bir yargıdır?",
+  "options": [
+   "Ankara en güzel şehirdir.",
+   "Ankara'ya gitmek eğlencelidir.",
+   "Ankara çok güzel bir şehirdir.",
+   "Ankara'nın havası harikadır.",
+   "Ankara Türkiye'nin başkentidir."
+  ],
+  "answer": 4,
+  "explanation": "Nesnel yargı kişiden kişiye değişmeyen doğrulanabilir bilgidir."
+ },
+ {
+  "id": "tr322",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdakilerden hangisi öznel bir yargıdır?",
+  "options": [
+   "Film 2020'de çekildi.",
+   "Bu film bence çok sıkıcıydı.",
+   "Film Türkçe çekildi.",
+   "Film iki saat sürdü.",
+   "Filmde on oyuncu vardı."
+  ],
+  "answer": 1,
+  "explanation": "Kişisel değerlendirme içerdiği için öznel yargıdır."
+ },
+ {
+  "id": "tr323",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kitap okumak insanın ufkunu genişletir.” cümlesi için hangisi söylenebilir?",
+  "options": [
+   "Bir olayı hikâye eder",
+   "Bir soru sorar",
+   "Genel bir yargı bildirir",
+   "Emir bildirir",
+   "Bir yeri betimler"
+  ],
+  "answer": 2,
+  "explanation": "Cümle herkes için geçerli genel bir görüş bildirir."
+ },
+ {
+  "id": "tr324",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "Aşağıdaki cümlelerin hangisinde “de” ayrı yazılmalıdır?",
+  "options": [
+   "Okulda toplandık.",
+   "Evde kimse yoktu.",
+   "Sınıfta bekledi.",
+   "Sen de bizimle gel.",
+   "Şehirde yaşıyor."
+  ],
+  "answer": 3,
+  "explanation": "Bağlaç olan de ayrı yazılır."
+ },
+ {
+  "id": "tr325",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "Aşağıdakilerden hangisinde “ki” bağlaç olduğu için ayrı yazılmıştır?",
+  "options": [
+   "Bugünkü ders zordu.",
+   "Yarınki toplantı iptal.",
+   "Sendeki kitap benim.",
+   "Evdeki ses kimdi?",
+   "Gördüm ki çok yorgunsun."
+  ],
+  "answer": 4,
+  "explanation": "Cümleleri bağlayan ki ayrı yazılır."
+ },
+ {
+  "id": "tr326",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde noktalama yanlıştır?",
+  "options": [
+   "Ne zaman geleceksin.",
+   "Gelecek misin?",
+   "Aman ne güzel!",
+   "Ali, Ayşe ve Veli geldi.",
+   "Yarın geleceğim."
+  ],
+  "answer": 0,
+  "explanation": "Soru anlamı taşıyan cümlenin sonuna soru işareti konur."
+ },
+ {
+  "id": "tr327",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Sıralı cümleleri ayırmak için aşağıdakilerden hangisi kullanılır?",
+  "options": [
+   "Soru işareti",
+   "Ünlem",
+   "Noktalı virgül",
+   "Tırnak",
+   "Nokta"
+  ],
+  "answer": 2,
+  "explanation": "Aralarında anlam bağı olan sıralı cümleler noktalı virgülle ayrılır."
+ },
+ {
+  "id": "tr328",
+  "subject": "turkce",
+  "topic": "Sözcük Bilgisi",
+  "q": "“Cesur” sözcüğünün eş anlamlısı hangisidir?",
+  "options": [
+   "Korkak",
+   "Yürekli",
+   "Utangaç",
+   "Çekingen",
+   "Telaşlı"
+  ],
+  "answer": 1,
+  "explanation": "Cesur ile yürekli aynı anlamdadır."
+ },
+ {
+  "id": "tr329",
+  "subject": "turkce",
+  "topic": "Sözcük Bilgisi",
+  "q": "“Yüz” sözcüğü aşağıdakilerden hangisinde sayı anlamında kullanılmıştır?",
+  "options": [
+   "Yüzü kızardı.",
+   "Sınıfta yüz öğrenci var.",
+   "Yüzünü yıkadı.",
+   "Denizde yüz.",
+   "Yüzünden anlaşıldı."
+  ],
+  "answer": 1,
+  "explanation": "Sayı bildiren yüz sayı sıfatı/adıdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -40035,6 +40290,306 @@
   "explanation": "Namazda yönelinen yöne kıble denir; kıble Mekke’deki Kâbe’dir."
  },
  {
+  "id": "sb356",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kurucusu kimdir?",
+  "options": [
+   "Osman Bey",
+   "I. Murat",
+   "Ertuğrul Gazi",
+   "Orhan Bey",
+   "Yıldırım Bayezid"
+  ],
+  "answer": 0,
+  "explanation": "Osmanlı Devleti 1299 civarında Osman Bey tarafından kuruldu."
+ },
+ {
+  "id": "sb357",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'u fetheden Osmanlı padişahı kimdir?",
+  "options": [
+   "II. Bayezid",
+   "Yavuz Sultan Selim",
+   "I. Murat",
+   "Kanuni Sultan Süleyman",
+   "II. Mehmet"
+  ],
+  "answer": 4,
+  "explanation": "İstanbul 1453'te II. Mehmet tarafından fethedildi."
+ },
+ {
+  "id": "sb358",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da halifeliği alan padişah kimdir?",
+  "options": [
+   "II. Mehmet",
+   "Yavuz Sultan Selim",
+   "Kanuni Sultan Süleyman",
+   "III. Selim",
+   "I. Murat"
+  ],
+  "answer": 1,
+  "explanation": "Mısır seferi sonrası (1517) halifelik Osmanlı'ya geçti."
+ },
+ {
+  "id": "sb359",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk yenilik hareketlerinde Nizam-ı Cedit ordusunu kuran padişah kimdir?",
+  "options": [
+   "IV. Murat",
+   "Abdülmecit",
+   "III. Selim",
+   "II. Mahmut",
+   "II. Abdülhamit"
+  ],
+  "answer": 2,
+  "explanation": "III. Selim Nizam-ı Cedit adıyla yeni bir ordu kurdu."
+ },
+ {
+  "id": "sb360",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yeniçeri Ocağı'nı kaldıran padişah kimdir?",
+  "options": [
+   "IV. Mehmet",
+   "Abdülaziz",
+   "I. Ahmet",
+   "II. Mahmut",
+   "III. Selim"
+  ],
+  "answer": 3,
+  "explanation": "Yeniçeri Ocağı 1826'da Vaka-i Hayriye ile kaldırıldı."
+ },
+ {
+  "id": "sb361",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk anayasa hangisidir?",
+  "options": [
+   "Kanun-i Esasi",
+   "Islahat Fermanı",
+   "Sened-i İttifak",
+   "Tanzimat Fermanı",
+   "Teşkilat-ı Esasiye"
+  ],
+  "answer": 0,
+  "explanation": "Kanun-i Esasi 1876'da ilan edildi."
+ },
+ {
+  "id": "sb362",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kurtuluş Savaşı'nda TBMM hangi tarihte açıldı?",
+  "options": [
+   "9 Eylül 1922",
+   "23 Nisan 1920",
+   "29 Ekim 1923",
+   "30 Ağustos 1922",
+   "19 Mayıs 1919"
+  ],
+  "answer": 1,
+  "explanation": "TBMM 23 Nisan 1920'de Ankara'da açıldı."
+ },
+ {
+  "id": "sb363",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Taarruz hangi tarihte başladı?",
+  "options": [
+   "30 Ağustos 1922",
+   "19 Mayıs 1919",
+   "26 Ağustos 1922",
+   "9 Eylül 1922",
+   "23 Nisan 1920"
+  ],
+  "answer": 2,
+  "explanation": "Büyük Taarruz 26 Ağustos 1922'de başladı."
+ },
+ {
+  "id": "sb364",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf Devrimi hangi yıl yapılmıştır?",
+  "options": [
+   "1938",
+   "1934",
+   "1925",
+   "1923",
+   "1928"
+  ],
+  "answer": 4,
+  "explanation": "Yeni Türk harfleri 1928'de kabul edildi."
+ },
+ {
+  "id": "sb365",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en yüksek dağı hangisidir?",
+  "options": [
+   "Erciyes Dağı",
+   "Uludağ",
+   "Süphan Dağı",
+   "Ağrı Dağı",
+   "Kaçkar Dağı"
+  ],
+  "answer": 3,
+  "explanation": "Ağrı Dağı yaklaşık 5137 m ile en yüksek dağdır."
+ },
+ {
+  "id": "sb366",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en uzun nehri hangisidir?",
+  "options": [
+   "Yeşilırmak",
+   "Gediz",
+   "Sakarya",
+   "Kızılırmak",
+   "Fırat"
+  ],
+  "answer": 3,
+  "explanation": "Kızılırmak Türkiye sınırları içinde en uzun akarsudur."
+ },
+ {
+  "id": "sb367",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en büyük gölü hangisidir?",
+  "options": [
+   "Eğirdir Gölü",
+   "Van Gölü",
+   "Beyşehir Gölü",
+   "Atatürk Baraj Gölü",
+   "Tuz Gölü"
+  ],
+  "answer": 1,
+  "explanation": "Van Gölü yüzölçümü bakımından en büyük göldür."
+ },
+ {
+  "id": "sb368",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin kuzeyinde hangi deniz bulunur?",
+  "options": [
+   "Ege Denizi",
+   "Marmara Denizi",
+   "Karadeniz",
+   "Akdeniz",
+   "Hazar Denizi"
+  ],
+  "answer": 2,
+  "explanation": "Kuzeyde Karadeniz, batıda Ege, güneyde Akdeniz vardır."
+ },
+ {
+  "id": "sb369",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin başkenti neresidir?",
+  "options": [
+   "Ankara",
+   "İzmir",
+   "Bursa",
+   "Konya",
+   "İstanbul"
+  ],
+  "answer": 0,
+  "explanation": "Başkent 1923'ten beri Ankara'dır."
+ },
+ {
+  "id": "sb370",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator hangi enlem derecesidir?",
+  "options": [
+   "45 derece",
+   "23,5 derece",
+   "90 derece",
+   "66,5 derece",
+   "0 derece"
+  ],
+  "answer": 4,
+  "explanation": "Ekvator 0° enlemidir."
+ },
+ {
+  "id": "sb371",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın kendi ekseni etrafındaki dönüşünün sonucu hangisidir?",
+  "options": [
+   "Gelgit olmaması",
+   "Gece ile gündüzün oluşması",
+   "Mevsimlerin oluşması",
+   "Ay'ın evreleri",
+   "Yılın uzunluğu"
+  ],
+  "answer": 1,
+  "explanation": "Günlük hareket gece-gündüzü oluşturur."
+ },
+ {
+  "id": "sb372",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+  "options": [
+   "Dünya'nın dönmesi",
+   "Ay'ın dolanması",
+   "Güneş'in dönmesi",
+   "Dünya'nın eksen eğikliği ve Güneş etrafındaki dolanımı",
+   "Dünya'nın şekli yalnızca"
+  ],
+  "answer": 3,
+  "explanation": "Eksen eğikliği ve yıllık hareket mevsimleri doğurur."
+ },
+ {
+  "id": "sb373",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam'ın şartları kaç tanedir?",
+  "options": [
+   "5",
+   "7",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Kelime-i şehadet, namaz, oruç, zekat ve hac."
+ },
+ {
+  "id": "sb374",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İmanın şartları kaç tanedir?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Allah, melekler, kitaplar, peygamberler, ahiret, kader."
+ },
+ {
+  "id": "sb375",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefe sözcüğü hangi dilden gelir ve ne anlama gelir?",
+  "options": [
+   "Arapça, ilim",
+   "Latince, akıl",
+   "Farsça, düşünce",
+   "Fransızca, bilgi",
+   "Yunanca, bilgelik sevgisi"
+  ],
+  "answer": 4,
+  "explanation": "Philosophia: philos (sevgi) + sophia (bilgelik)."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -44833,6 +45388,246 @@
   ],
   "answer": 3,
   "explanation": "Plastik tarak saça sürtününce elektron alıp negatif yüklenir; bu sürtünme ile elektriklenmedir."
+ },
+ {
+  "id": "fn321",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Potansiyel farkın birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Volt",
+   "Ohm",
+   "Newton",
+   "Amper",
+   "Watt"
+  ],
+  "answer": 0,
+  "explanation": "Potansiyel fark (gerilim) volt (V) ile ölçülür."
+ },
+ {
+  "id": "fn322",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Direncin birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Amper",
+   "Ohm",
+   "Joule",
+   "Hertz",
+   "Volt"
+  ],
+  "answer": 1,
+  "explanation": "Elektriksel direnç ohm (Ω) ile ölçülür."
+ },
+ {
+  "id": "fn323",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde akım şiddetini ölçen alet hangisidir?",
+  "options": [
+   "Termometre",
+   "Dinamometre",
+   "Ampermetre",
+   "Voltmetre",
+   "Barometre"
+  ],
+  "answer": 2,
+  "explanation": "Ampermetre devreye seri bağlanarak akımı ölçer."
+ },
+ {
+  "id": "fn324",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düz aynada oluşan görüntü için hangisi doğrudur?",
+  "options": [
+   "Gerçektir ve büyüktür",
+   "Ters ve küçüktür",
+   "Gerçektir ve küçüktür",
+   "Sanaldır ve cisimle aynı boydadır",
+   "Sanaldır ve büyüktür"
+  ],
+  "answer": 3,
+  "explanation": "Düz aynada görüntü sanal, düz ve cisimle aynı boydadır."
+ },
+ {
+  "id": "fn325",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sesin yayılabilmesi için aşağıdakilerden hangisi gereklidir?",
+  "options": [
+   "Manyetik alan",
+   "Elektrik akımı",
+   "Işık",
+   "Boşluk",
+   "Maddesel ortam"
+  ],
+  "answer": 4,
+  "explanation": "Ses mekanik bir dalgadır, boşlukta yayılmaz."
+ },
+ {
+  "id": "fn326",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sesin yüksekliğini (ince-kalın) belirleyen nicelik hangisidir?",
+  "options": [
+   "Kütle",
+   "Dalga boyu ortamı",
+   "Hız",
+   "Genlik",
+   "Frekans"
+  ],
+  "answer": 4,
+  "explanation": "Frekans arttıkça ses incelir."
+ },
+ {
+  "id": "fn327",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hız, birim zamandaki neyin değişimidir?",
+  "options": [
+   "Kütlenin",
+   "Hacmin",
+   "Basıncın",
+   "Yer değiştirmenin",
+   "Sıcaklığın"
+  ],
+  "answer": 3,
+  "explanation": "Hız = yer değiştirme / zaman."
+ },
+ {
+  "id": "fn328",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımın temel birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Gen",
+   "Sentrozom",
+   "Lizozom",
+   "Ribozom",
+   "Mitokondri"
+  ],
+  "answer": 0,
+  "explanation": "Kalıtsal özellikler genlerle aktarılır."
+ },
+ {
+  "id": "fn329",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücut hücrelerinde kaç kromozom bulunur?",
+  "options": [
+   "46",
+   "23",
+   "44",
+   "92",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "İnsan vücut hücreleri 46 kromozomludur (23 çift)."
+ },
+ {
+  "id": "fn330",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Üreme hücrelerinin oluşumunu sağlayan bölünme hangisidir?",
+  "options": [
+   "Amitoz",
+   "Tomurcuklanma",
+   "Binary fisyon",
+   "Mitoz",
+   "Mayoz"
+  ],
+  "answer": 4,
+  "explanation": "Mayozla kromozom sayısı yarıya iner."
+ },
+ {
+  "id": "fn331",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentezde atmosfere verilen gaz hangisidir?",
+  "options": [
+   "Hidrojen",
+   "Oksijen",
+   "Metan",
+   "Karbondioksit",
+   "Azot"
+  ],
+  "answer": 1,
+  "explanation": "Fotosentezde su ve CO2 kullanılır, O2 açığa çıkar."
+ },
+ {
+  "id": "fn332",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinde üreticiler hangileridir?",
+  "options": [
+   "Yeşil bitkiler",
+   "Mantarlar",
+   "Etobur hayvanlar",
+   "Otobur hayvanlar",
+   "Bakteriler"
+  ],
+  "answer": 0,
+  "explanation": "Yeşil bitkiler ışık enerjisiyle besin üretir."
+ },
+ {
+  "id": "fn333",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Oksijen taşınmasında görevli kan hücreleri hangileridir?",
+  "options": [
+   "Plazma",
+   "Akyuvarlar",
+   "Alyuvarlar",
+   "Lenf",
+   "Kan pulcukları"
+  ],
+  "answer": 2,
+  "explanation": "Alyuvarlar hemoglobin sayesinde oksijen taşır."
+ },
+ {
+  "id": "fn334",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Suyun kimyasal formülü hangisidir?",
+  "options": [
+   "NaCl",
+   "H2O2",
+   "CO2",
+   "H2O",
+   "O2"
+  ],
+  "answer": 3,
+  "explanation": "Su, iki hidrojen ve bir oksijen atomundan oluşur."
+ },
+ {
+  "id": "fn335",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzunun kimyasal formülü hangisidir?",
+  "options": [
+   "CaCO3",
+   "KCl",
+   "NaOH",
+   "HCl",
+   "NaCl"
+  ],
+  "answer": 4,
+  "explanation": "Sofra tuzu sodyum klorürdür."
+ },
+ {
+  "id": "fn336",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Soygazlardan biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Oksijen",
+   "Klor",
+   "Sodyum",
+   "Demir",
+   "Neon"
+  ],
+  "answer": 4,
+  "explanation": "He, Ne, Ar, Kr, Xe, Rn soygazlardır."
  },
  {
   "id": "fg001",
