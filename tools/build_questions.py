@@ -27,6 +27,20 @@ from content_tr8 import TR8
 MATH = MATH + M2 + MB + M3 + M4 + M5
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8
 import re
+from audit_fixes import FIXES
+_FIXED = {"n": 0, "miss": []}
+def _apply_fixes(rows):
+    rows = list(rows)
+    for sub, cor, wr in FIXES:
+        idx = [i for i, r in enumerate(rows) if sub in r[1]]
+        if not idx:
+            continue
+        if len(idx) > 1:
+            _FIXED["miss"].append(("multi", sub)); continue
+        t = rows[idx[0]]
+        rows[idx[0]] = (t[0], t[1], cor, wr, t[4]) + tuple(t[5:])
+        _FIXED["n"] += 1
+    return rows
 REMOVE_STEMS = (
     "Aşağıdakilerden hangisi doğru yazılmıştır?",
     "Aşağıdaki sözcüklerin hangisi doğru yazılmıştır?",
@@ -76,7 +90,7 @@ def _dedupe(rows, ans):
         keep.append(r)
     return keep
 MATH = _prune(_dedupe(MATH, 3))
-TR = _prune(_dedupe(TR, 2))
+TR = _prune(_apply_fixes(_dedupe(TR, 2)))
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
@@ -88,7 +102,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",_prune(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6, 2))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4, 2)))):
+for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4, 2)))):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong
@@ -101,4 +115,4 @@ for i, (topic, stem, opts, val, expl) in enumerate(FB, 1):
 ids = [q['id'] for q in out]; assert len(ids) == len(set(ids))
 json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
-print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
+print('fixed',_FIXED);print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))

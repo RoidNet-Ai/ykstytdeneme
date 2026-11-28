@@ -590,11 +590,11 @@
   "topic": "Noktalama İşaretleri",
   "q": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti konmaz?",
   "options": [
-   "Bu yolu kim yaptı",
-   "Saat kaç oldu",
-   "Sen de gelecek misin",
-   "Beni duydun mu",
-   "Ne zaman geleceğini bilmiyorum"
+   "Saat kaç oldu acaba?",
+   "Sen de gelecek misin?",
+   "Bu yolu kim yaptı?",
+   "Beni duydun mu bana?",
+   "Ne zaman geleceğini bilmiyorum."
   ],
   "answer": 4,
   "explanation": "“Ne zaman geleceğini bilmiyorum” bir bilgi bildiren cümledir; soru sözcüğü içerse de soru anlamı taşımaz. Diğerleri gerçek sorudur."
@@ -606,10 +606,10 @@
   "q": "Aşağıdaki cümlelerin hangisinde iki nokta yerinde kullanılmıştır?",
   "options": [
    "Alışverişten şunları aldım: ekmek, süt, peynir.",
-   "Ali: geldi.",
-   "Çok: güzeldi.",
-   "Yarın: gideceğiz.",
-   "Kitabı: okudum."
+   "Dün akşam sinemaya: gittik ve eve döndük.",
+   "Ali: arkadaşımla birlikte parka gitti.",
+   "Okula gelirken: yağmur yağıyordu, ıslandım.",
+   "Çok: güzel bir gün geçirdik hep birlikte."
   ],
   "answer": 0,
   "explanation": "İki nokta, açıklama yapılacak ya da örnek sıralanacak yerde kullanılır. “Şunları aldım:” ifadesinden sonra liste gelmiştir."
@@ -755,11 +755,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Gözü doymak” deyimi aşağıdakilerden hangisini anlatır?",
   "options": [
-   "İyi görmek",
-   "Ağlamak",
-   "Uykusuz kalmak",
+   "Gözyaşı dökmek",
    "Çok yemek yemek",
-   "Açgözlü olmamak, elindekiyle yetinmek"
+   "Uykusuz kalmak",
+   "Çok iyi görmek",
+   "Elindekiyle yetinmek"
   ],
   "answer": 4,
   "explanation": "“Gözü doymak”, elindekiyle yetinmek, isteklerinin sınırında kalmak anlamındadır."
@@ -785,11 +785,11 @@
   "topic": "Cümlede Anlam",
   "q": "“Ders çalışsaydım sınavı geçerdim.” cümlesi aşağıdakilerden hangisini anlatır?",
   "options": [
-   "Kesin bir yargıyı",
-   "Bir karşılaştırmayı",
-   "Gerçekleşmeyen bir koşulu",
-   "Bir istek",
-   "Bir emri"
+   "Kesin bir yargıyı bildirir",
+   "Bir karşılaştırma yapar",
+   "Gerçekleşmeyen bir koşulu anlatır",
+   "Bir isteği dile getirir",
+   "Bir emri bildirir"
   ],
   "answer": 2,
   "explanation": "“-saydım / -erdim” kalıbı, gerçekleşmemiş bir koşulun sonucunu anlatır."
@@ -815,11 +815,11 @@
   "topic": "Paragraf",
   "q": "Bir paragrafın ana düşüncesi için aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Paragrafın konusudur.",
-   "Paragraftaki en uzun cümledir.",
    "Paragrafta geçen örneklerdir.",
-   "Yazarın okuyucuya vermek istediği temel mesajdır.",
-   "Paragrafın ilk cümlesidir."
+   "Paragraftaki en uzun cümledir.",
+   "Paragrafın ilk cümlesidir.",
+   "Yazarın vermek istediği temel mesajdır.",
+   "Paragrafın genel konusudur."
   ],
   "answer": 3,
   "explanation": "Ana düşünce, yazarın paragrafla anlatmak istediği temel yargıdır; konu ise paragrafta üzerinde durulan şeydir."
@@ -875,11 +875,11 @@
   "topic": "Anlatım Bozukluğu",
   "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanılmıştır?",
   "options": [
-   "Geleceğe bakmalıyız.",
-   "Çok güzel bir gündü.",
+   "Geleceğe daha iyi bakmalıyız.",
+   "Herkes burada bekliyor.",
    "Geleceğe yönelik ileriye bakmalıyız.",
-   "Yarın erkenden çıkalım.",
-   "Herkes burada."
+   "Yarın erkenden çıkalım artık.",
+   "Çok güzel bir gündü bugün."
   ],
   "answer": 2,
   "explanation": "“Geleceğe yönelik” ve “ileriye” aynı anlamı iki kez verir; bu gereksiz sözcük kullanımıdır."
@@ -1010,11 +1010,11 @@
   "topic": "Paragraf",
   "q": "Kuşlar göç ederken yönlerini Güneş’e, yıldızlara ve Dünya’nın manyetik alanına bakarak bulurlar. Bu üç yönteme birden sahip olmaları, bulutlu bir gecede bile yollarını şaşırmamalarını sağlar.\n\nBu parçaya göre kuşların bulutlu gecede yönlerini şaşırmamasının nedeni nedir?",
   "options": [
-   "Gece göç etmemeleri",
-   "Sürü hâlinde hareket etmeleri",
-   "Yön bulmak için birden fazla yönteme sahip olmaları",
-   "Çok yüksekten uçmaları",
-   "Sadece Güneş’i kullanmaları"
+   "Hep sürü hâlinde hareket etmeleri",
+   "Yerden çok yükseğe çıkmaları",
+   "Birden fazla yön bulma yöntemi kullanmaları",
+   "Yalnızca geceleri göç etmeleri",
+   "Sadece Güneş’e bakarak uçmaları"
   ],
   "answer": 2,
   "explanation": "Parça, kuşların üç yönteme birden sahip olmasının bulutlu havada bile yön kaybetmemelerini sağladığını söyler."
@@ -1025,11 +1025,11 @@
   "topic": "Paragraf",
   "q": "Sağlıklı beslenme denince akla hemen pahalı ürünler gelir. Oysa mevsiminde alınan sebze ve meyveler hem ucuzdur hem de daha besleyicidir. Önemli olan pahalı değil, bilinçli alışveriş yapmaktır.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
   "options": [
-   "Mevsim dışı ürünler daha lezzetlidir.",
-   "Sebze ve meyve herkes için zararlıdır.",
+   "Mevsim dışı ürünler daha lezzetli ve yararlıdır.",
    "Alışveriş yapmak sağlığı olumsuz etkiler.",
    "Pahalı ürünler her zaman daha sağlıklıdır.",
-   "Sağlıklı beslenmek için pahalı ürünlere gerek yoktur, bilinçli seçim yeterlidir."
+   "Sebze ve meyve tüketmek herkese zarar verir.",
+   "Sağlıklı beslenmek için bilinçli seçim yeterlidir."
   ],
   "answer": 4,
   "explanation": "Parça, sağlıklı beslenmenin pahalı olmak zorunda olmadığını, bilinçli alışverişin önemli olduğunu söyler."
@@ -1040,11 +1040,11 @@
   "topic": "Paragraf",
   "q": "Ahmet Usta, kırk yıldır aynı dükkânda ayakkabı onarıyor. Elleri nasır tutmuş, gözleri zayıflamış; ama bir ayakkabıyı eline aldığında sanki yeniden gençleşiyor. Ona göre iş yapmak, yalnızca para kazanmak değil, bir şeyi yeniden değerli kılmaktır.\n\nBu parçada Ahmet Usta’nın mesleğine bakışı aşağıdakilerden hangisidir?",
   "options": [
-   "Mesleğinden bıkmıştır.",
-   "Dükkânını büyütmek ister.",
-   "Mesleğini yalnızca geçim aracı değil, değer katan bir uğraş olarak görür.",
-   "İşini yalnızca para için yapar.",
-   "Gençlere meslek öğretmek ister."
+   "Mesleğinden artık oldukça bıkmıştır.",
+   "Gençlere meslek öğretmek ister.",
+   "Mesleği değer katan bir uğraştır.",
+   "Dükkânını mutlaka büyütmek ister.",
+   "İşini yalnızca para için yapmaktadır."
   ],
   "answer": 2,
   "explanation": "“İş yapmak yalnızca para kazanmak değil, bir şeyi yeniden değerli kılmaktır” cümlesi ustanın bakışını anlatır."
@@ -1055,11 +1055,11 @@
   "topic": "Paragraf",
   "q": "Roman, okuru bir dünyaya çağırır; ama kapıyı açan yalnızca yazar değildir. Okur da kendi yaşantısıyla, hayal gücüyle o dünyayı tamamlar. Bu yüzden aynı roman, farklı kişilerde farklı bir tat bırakır.\n\nBu parçaya göre aynı romanın farklı okurlarda farklı etki bırakmasının nedeni nedir?",
   "options": [
-   "Okurların romanı kendi yaşantı ve hayal güçleriyle tamamlaması",
-   "Romanların çok uzun olması",
-   "Okurların romanı hiç anlamaması",
-   "Romanın birden çok kez basılması",
-   "Yazarın romanı eksik yazması"
+   "Okurların romanı kendi yaşantısıyla tamamlaması",
+   "Okurların romanı hiçbir zaman anlamaması",
+   "Romanın birden çok kez basılmış olması",
+   "Yazarın romanı eksik bırakıp yazması",
+   "Romanların her zaman çok uzun olması"
   ],
   "answer": 0,
   "explanation": "Parça, okurun kendi yaşantısı ve hayal gücüyle romanı tamamladığını, bu yüzden etkinin kişiden kişiye değiştiğini söyler."
@@ -1070,11 +1070,11 @@
   "topic": "Paragraf",
   "q": "Bir toplantıda en çok konuşan kişi, çoğu zaman en çok söz söyleyen değildir. Gerçekten değerli olan, kısa ve yerinde söylenmiş birkaç cümledir. Uzun konuşmak çoğunlukla düşünmeden konuşmanın göstergesidir.\n\nBu parçada yazarın ulaşmak istediği sonuç aşağıdakilerden hangisidir?",
   "options": [
-   "Toplantılar uzun sürmelidir.",
-   "Kısa konuşan herkes bilgilidir.",
-   "Çok konuşan kişi daha değerlidir.",
+   "Çok konuşan kişi daha değerli sayılır.",
+   "Kısa konuşan herkes bilgili sayılır.",
    "Toplantılarda hiç konuşulmamalıdır.",
-   "Konuşmanın değeri uzunluğuyla değil, yerindeliğiyle ölçülür."
+   "Toplantıların uzun sürmesi gerekir.",
+   "Konuşmanın değeri yerindeliğiyle ölçülür."
   ],
   "answer": 4,
   "explanation": "Yazar, kısa ve yerinde söylenmiş sözün uzun konuşmaktan daha değerli olduğunu anlatır."
@@ -1220,11 +1220,11 @@
   "topic": "Paragraf",
   "q": "Sınav kaygısı, çoğu zaman yetersiz hazırlıktan çok, kötü sonuç hayalinden doğar. Öğrenci, henüz yaşanmamış bir başarısızlığı zihninde defalarca yaşar. Oysa o zamanı bir konu tekrarına ayırsa kaygı da azalır, bilgi de artar.\n\nBu parçaya göre sınav kaygısını azaltmanın yolu aşağıdakilerden hangisidir?",
   "options": [
-   "Başkalarıyla yarışmak",
-   "Sınavdan önce hiç çalışmamak",
-   "Sınavı hiç düşünmemek",
-   "Daha az uyumak",
-   "Kötü sonuç hayali yerine çalışmaya zaman ayırmak"
+   "Sınavı hiç düşünmemeye çalışmak",
+   "Geceleri daha az uyumaya başlamak",
+   "Başkalarıyla sürekli yarışmaya girmek",
+   "Sınavdan önce hiç ders çalışmamak",
+   "Kötü sonuç yerine çalışmaya zaman ayırmak"
   ],
   "answer": 4,
   "explanation": "Yazar, kaygıyı azaltmak için hayal kurmak yerine o zamanı konu tekrarına ayırmayı önerir."
@@ -1235,11 +1235,11 @@
   "topic": "Paragraf",
   "q": "Tarih, yalnızca savaşların ve tarihlerin sıralanması değildir. İnsanların nasıl yaşadığını, ne yediğini, nasıl eğlendiğini, nelere inandığını da anlatır. Bir çömlek kırığı bile bir çağı anlatabilir.\n\nBu parçada “çömlek kırığı” örneği ne amaçla verilmiştir?",
   "options": [
-   "Savaşların nedenini açıklamak",
-   "Eski eşyaların satıldığını göstermek",
-   "Çömlekçiliğin tarihini anlatmak",
-   "Küçük bir nesnenin bile bir dönem hakkında bilgi verebileceğini göstermek",
-   "Tarih derslerinin sıkıcı olduğunu kanıtlamak"
+   "Eski eşyaların çok değerli olduğunu belirtmek",
+   "Tarih derslerinin sıkıcı olduğunu kanıtlamak",
+   "Savaşların nedenini ayrıntıyla açıklamak",
+   "Küçük bir nesnenin bile dönemi anlatabileceğini göstermek",
+   "Çömlekçiliğin tarihçesini kısaca anlatmak"
   ],
   "answer": 3,
   "explanation": "Örnek, en küçük buluntunun bile bir çağı anlatabileceğini göstermek için kullanılmıştır."
@@ -1265,11 +1265,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Sınav sonuçlarını duyunca yüzü asıldı.” cümlesindeki altı çizili anlatımın anlamı nedir?",
   "options": [
-   "Sevindi",
+   "Çok sevindi, neşelendi",
    "Üzüldü, keyfi kaçtı",
-   "Korktu",
-   "Utandı",
-   "Şaşırdı"
+   "Korktu, geri çekildi",
+   "Şaşırdı, afalladı",
+   "Utandı, yüzü kızardı"
   ],
   "answer": 1,
   "explanation": "“Yüzü asılmak”, üzülmek ya da somurtmak anlamında bir deyimdir."
@@ -1280,10 +1280,10 @@
   "topic": "Sözcükte Anlam",
   "q": "“Bu işi baştan savma yaptığı için tekrar yapmak zorunda kaldı.” cümlesindeki “baştan savma” sözcüğünün anlamı nedir?",
   "options": [
-   "Birlikte",
-   "Çok dikkatli",
+   "Birlikte, el ele",
+   "Çok dikkatli, titiz",
    "Hızlı ama düzgün",
-   "Sonradan",
+   "Sonradan, ertelenmiş",
    "Özensiz, gelişigüzel"
   ],
   "answer": 4,
@@ -1325,11 +1325,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Eski dostlar yıllar sonra bir araya gelince sohbetin tadı çıktı.” cümlesinde “tadı çıkmak” sözü hangi anlamdadır?",
   "options": [
-   "Acıkmak",
-   "Zevkli ve güzel bir hâl almak",
-   "Yemekten tat almak",
-   "Kötü kokmak",
-   "Tadına bakmak"
+   "Kötü kokmaya başlamak",
+   "Zevkli bir hâl almak",
+   "Çok acıkmak",
+   "Tadına bakmak",
+   "Yemekten tat almak"
   ],
   "answer": 1,
   "explanation": "“Tadı çıkmak”, bir etkinliğin zevkli, keyifli olmasını anlatır."
@@ -1340,11 +1340,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Çıraklıktan ustalığa uzanan yol, sabırla döşenir.” cümlesinde “yol” sözcüğü hangi anlamdadır?",
   "options": [
-   "Mesafe",
-   "Yolculuk",
+   "Cadde, geniş sokak",
+   "Patika, keçi yolu",
    "Süreç, gelişim",
-   "Patika",
-   "Cadde"
+   "Yolculuk, seyahat",
+   "Mesafe, uzaklık"
   ],
   "answer": 2,
   "explanation": "Cümlede “yol” somut bir yol değil, çıraklıktan ustalığa varan süreci anlatır; bu bir mecazdır."
@@ -1820,10 +1820,10 @@
   "topic": "Paragraf",
   "q": "“Sözün özü şudur ki, başarı bir varış noktası değil, sürekli bir yolculuktur.” cümlesinde yazar neyi eleştirmektedir?",
   "options": [
-   "Başarısız insanları",
-   "Uzun yolları",
-   "Başarıyı ulaşılıp bitirilen bir durum olarak görmeyi",
-   "Yolculuk yapanları",
+   "Sürekli yolculuk yapan kişileri",
+   "Uzun yolları tercih edenleri",
+   "Başarıyı bitmiş bir durum olarak görmeyi",
+   "Başarısız olan insanların hâlini",
    "Varış noktasında yaşayanları"
   ],
   "answer": 2,
@@ -1880,11 +1880,11 @@
   "topic": "Paragraf",
   "q": "Aşağıdakilerden hangisi bir paragrafın “giriş” bölümünde bulunması en olası unsurdur?",
   "options": [
-   "Kaynakça listesi",
-   "Konunun tanıtılması ve ana düşünceye zemin hazırlanması",
-   "Yazarın veda cümlesi",
-   "Metnin sonuç cümlesi",
-   "Kanıtların ayrıntılı sıralanması"
+   "Kanıtların ayrıntılı sıralanması",
+   "Konuya giriş ve ana düşünceye zemin hazırlama",
+   "Metnin sonuç cümlesinin yer alması",
+   "Kaynakça listesinin verilmesi",
+   "Yazarın veda cümlesi yazması"
   ],
   "answer": 1,
   "explanation": "Giriş bölümünde konu tanıtılır ve ilerleyen bölümlere zemin hazırlanır. Sonuç ve kanıt bölümleri daha sonra gelir."
@@ -1955,10 +1955,10 @@
   "topic": "Paragraf",
   "q": "“Kitap okumak, insanın dünyayı görme biçimini değiştirir; çünkü okurken başkalarının gözüyle bakmayı öğreniriz.” cümlesi için aşağıdakilerden hangisi söylenebilir?",
   "options": [
-   "İkinci bölüm, birinci bölümün gerekçesini verir",
-   "İlk bölüm ikincinin sonucudur",
-   "İkinci bölüm örnek verir",
+   "İkinci bölüm, ilkinin gerekçesini verir",
    "İki bölüm birbirine zıttır",
+   "İkinci bölüm bir örnek verir",
+   "İlk bölüm ikincinin sonucudur",
    "Cümle soru anlamı taşır"
   ],
   "answer": 0,
@@ -2016,10 +2016,10 @@
   "q": "“Bu işi yarına bırakmak, ipin ucunu kaçırmak demektir.” cümlesindeki “ipin ucunu kaçırmak” deyimi hangi anlamda kullanılmıştır?",
   "options": [
    "Bir işin yönetimini elden çıkarmak",
-   "Çok yorulmak",
-   "Hızla koşmak",
-   "Borçlanmak",
-   "Yolculuğa çıkmak"
+   "Çok yorulup bitkin düşmek",
+   "Borç içinde yaşamaya başlamak",
+   "Uzun bir yolculuğa çıkmak",
+   "Çok hızlı bir şekilde koşmak"
   ],
   "answer": 0,
   "explanation": "“İpin ucunu kaçırmak”, bir işin kontrolünü yitirmek anlamına gelen deyimdir."
@@ -2136,10 +2136,10 @@
   "q": "“Geç de olsa fark ettin.” cümlesi aşağıdakilerden hangisini ifade eder?",
   "options": [
    "Fark etmenin gereksiz olduğunu",
-   "Fark edilmemesi gerektiğini",
-   "Çok erken davrandığını",
-   "Hiç anlamadığını",
-   "Gecikme olsa da bir şeyin yapılmasının iyi olduğunu"
+   "Hiçbir şey anlaşılmadığını",
+   "Çok erken davranıldığını",
+   "Hiç fark edilmemesi gerektiğini",
+   "Geç de olsa yapılmasının iyi olduğunu"
   ],
   "answer": 4,
   "explanation": "“-sa da” kalıbı, geç kalmanın olumsuzluğuna rağmen sonucun yine de iyi olduğunu anlatır."
@@ -2165,10 +2165,10 @@
   "topic": "Dil Bilgisi",
   "q": "“Ayşe dün akşam bana güzel bir kitap verdi.” cümlesinin nesnesi hangisidir?",
   "options": [
-   "Güzel bir kitabı",
+   "Güzel bir kitap",
+   "Dün akşam",
    "Bana",
    "Ayşe",
-   "Dün akşam",
    "Verdi"
   ],
   "answer": 0,
@@ -2181,9 +2181,9 @@
   "q": "“Çocuk, koşarak eve geldi.” cümlesinde “koşarak” sözcüğü hangi görevdedir?",
   "options": [
    "Zarf (durum bildirir)",
-   "Edat",
-   "İsim",
-   "Sıfat",
+   "Sıfat (ön ad)",
+   "İsim (ad)",
+   "Edat (ilgeç)",
    "Bağlaç"
   ],
   "answer": 0,
@@ -2225,11 +2225,11 @@
   "topic": "Dil Bilgisi",
   "q": "“Baş-ın-da” sözcüğünde ekler aşağıdakilerden hangisidir?",
   "options": [
-   "İlgi durumu eki",
-   "Çokluk eki",
-   "İyelik eki + bulunma durumu eki",
    "Eşitlik eki",
-   "Yapım eki"
+   "İlgi durumu eki",
+   "İyelik eki + bulunma eki",
+   "Yapım eki + iyelik eki",
+   "Çokluk eki + iyelik eki"
   ],
   "answer": 2,
   "explanation": "“-ın” iyelik, “-da” bulunma (yer) durumu ekidir."
@@ -2375,11 +2375,11 @@
   "topic": "Paragraf",
   "q": "Bir takımın başarısı, en yetenekli oyuncusunun yeteneğiyle değil, oyuncuların birbirine ne kadar güvendiğiyle ölçülür. Güvenin olmadığı yerde pas verilmez, pas verilmeyen yerde gol olmaz.\n\nBu parçadan hangi sonuca ulaşılabilir?",
   "options": [
+   "Takım oyunu hiç gerekli değildir",
    "Bireysel başarı her zaman yetersizdir",
+   "Takım başarısında güven belirleyicidir",
    "Yetenekli oyuncular takıma zarar verir",
-   "Takım başarısında güven, bireysel yetenekten daha belirleyicidir",
-   "Gol atmak kolaydır",
-   "Takım oyunu gereksizdir"
+   "Gol atmak çok kolay bir iştir"
   ],
   "answer": 2,
   "explanation": "Parça, başarıyı “yetenek”ten çok “güven”le ilişkilendirir. Bu nedenle güvenin belirleyici olduğu sonucuna varılır."
@@ -2405,11 +2405,11 @@
   "topic": "Paragraf",
   "q": "İyi bir okuyucu, metinde yazılanlarla yetinmez; yazarın söylemediklerini de sezer. Satır aralarını okumak, cümlelerin altındaki asıl anlamı bulmaktır.\n\nBu parçadaki “satır aralarını okumak” sözü ne anlama gelir?",
   "options": [
-   "Metinde doğrudan söylenmeyen anlamı çıkarmak",
-   "Yalnızca başlığı okumak",
-   "Yazıyı hızlı okumak",
-   "Metindeki boşlukları saymak",
-   "Her satırı ezberlemek"
+   "Metinde söylenmeyen anlamı çıkarmak",
+   "Her satırı ezberlemeye çalışmak",
+   "Yalnızca başlığı okumakla yetinmek",
+   "Yazıyı çok hızlı okumak",
+   "Metindeki boşlukları saymak"
   ],
   "answer": 0,
   "explanation": "Parça, ifadeyi “asıl anlamı bulmak” olarak açıklar; yani söylenmeyeni sezmektir."
@@ -2495,11 +2495,11 @@
   "topic": "Paragraf",
   "q": "Aşağıdaki cümlelerin hangisi “Okuma alışkanlığı, çocukluk yıllarında kazanılır.” cümlesinin anlamını destekler?",
   "options": [
-   "Okul sayısı artmıştır.",
-   "Kitaplar pahalıdır.",
-   "Çocuklar oyun oynamayı sever.",
-   "Erken yaşta kitapla tanışan çocuklar büyüyünce de okumayı sürdürür.",
-   "Büyüklerin kitapla ilgisi yoktur."
+   "Büyüklerin kitapla ilgisi yoktur.",
+   "Çocuklar oyun oynamayı çok sever.",
+   "Kitaplar artık oldukça pahalıdır.",
+   "Erken yaşta kitapla tanışan çocuk, okumayı sürdürür.",
+   "Okul sayısı yıllar içinde artmıştır."
   ],
   "answer": 3,
   "explanation": "Seçenek, okuma alışkanlığının erken yaşta kazanıldığını ve sürdüğünü söyleyerek ana cümleyi destekler."
@@ -2615,11 +2615,11 @@
   "topic": "Sözcük Türleri",
   "q": "“Bu kitap benimdir.” cümlesindeki “bu” sözcüğü hangi türdedir?",
   "options": [
-   "Bağlaç",
-   "Edat",
+   "Zarf (belirteç)",
+   "İsim (ad)",
    "Sıfat (işaret sıfatı)",
-   "İsim",
-   "Zarf"
+   "Bağlaç (ve, ama)",
+   "Edat (ilgeç)"
   ],
   "answer": 2,
   "explanation": "“Bu”, “kitap” adının önünde durarak onu işaret eder; işaret sıfatıdır."
@@ -2630,11 +2630,11 @@
   "topic": "Sözcük Türleri",
   "q": "“Çocuklar için hazırlanan kitaplar çok sevildi.” cümlesindeki “için” sözcüğü hangi türdedir?",
   "options": [
-   "Sıfat",
-   "Zarf",
-   "Bağlaç",
+   "Zarf (belirteç)",
+   "Sıfat (ön ad)",
+   "İsim (ad)",
    "Edat (ilgeç)",
-   "İsim"
+   "Bağlaç"
   ],
   "answer": 3,
   "explanation": "“İçin”, kendinden önceki sözcükle birlikte anlam kazanan, tek başına anlamı olmayan bir edattır."
@@ -2645,11 +2645,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Yüreği ağzına gelmek” deyimi aşağıdakilerden hangisini anlatır?",
   "options": [
-   "Üzülmek",
+   "Hızlı hızlı koşmak",
+   "Çok üzülüp ağlamak",
    "Çok yemek yemek",
-   "Hızlı koşmak",
    "Çok korkmak ya da heyecanlanmak",
-   "Sevinmek"
+   "Çok sevinmek"
   ],
   "answer": 3,
   "explanation": "“Yüreği ağzına gelmek”, ani korku veya yoğun heyecan yaşamak anlamındadır."
@@ -2690,11 +2690,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Kalbi kırılmak” deyimi hangi anlama gelir?",
   "options": [
-   "Şaşırmak",
-   "Hasta olmak",
+   "Çok acıkmak",
+   "Şaşırıp kalmak",
    "Gücenmek, üzülmek",
-   "Sevinmek",
-   "Acıkmak"
+   "Çok sevinmek",
+   "Hasta düşmek"
   ],
   "answer": 2,
   "explanation": "“Kalbi kırılmak”, birinin sözü veya davranışı yüzünden incinmek demektir."
@@ -2735,11 +2735,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi vurgular?",
   "options": [
-   "Yağmur sık yağar",
-   "Küçük birikimler zamanla büyük sonuç verir",
    "Su israf edilmelidir",
-   "Su kıttır",
-   "Gölde su çoktur"
+   "Küçük birikimler büyük sonuç verir",
+   "Göllerde su çoktur",
+   "Su çok kıttır",
+   "Yağmur çok sık yağar"
   ],
   "answer": 1,
   "explanation": "Küçük şeylerin birikmesiyle büyük sonuçlar elde edilebileceğini anlatır."
@@ -2750,11 +2750,11 @@
   "topic": "Cümlede Anlam",
   "q": "“Bu soruyu çözmek için çok uğraştı; sonunda başardı.” cümlesi hangi anlamı taşır?",
   "options": [
-   "Şaşkınlık",
-   "Çaba ile elde edilen başarı",
-   "Pişmanlık",
-   "Özür",
-   "Vazgeçme"
+   "Büyük bir şaşkınlık",
+   "Çabayla elde edilen başarı",
+   "Derin bir pişmanlık",
+   "Nezaketle özür dileme",
+   "Yarıda vazgeçme"
   ],
   "answer": 1,
   "explanation": "Cümle, “çok uğraştı” ve “sonunda başardı” ifadeleriyle emek sonucunda başarıyı anlatır."
@@ -2765,11 +2765,11 @@
   "topic": "Cümlede Anlam",
   "q": "“Çalışmasaydı sınavı geçemezdi.” cümlesinde hangi anlam vardır?",
   "options": [
-   "Örnekleme",
-   "Çalışma ile sınavı geçme arasında koşul ilişkisi",
-   "Karşılaştırma",
-   "Abartma",
-   "Amaç"
+   "Abartma yapma",
+   "Koşul ilişkisi",
+   "Örnekleme yapma",
+   "Amaç belirtme",
+   "Karşılaştırma yapma"
   ],
   "answer": 1,
   "explanation": "“-saydı” kipi, çalışma koşuluna bağlı bir sonucu (sınavı geçmeyi) anlatır."
@@ -2840,11 +2840,11 @@
   "topic": "Cümlede Anlam",
   "q": "“Güzel konuşmak bir sanattır; üstelik herkes bunu öğrenebilir.” cümlesinde “üstelik” sözcüğü ne işe yarar?",
   "options": [
-   "Soru sorar",
-   "Neden bildirir",
-   "Karşıtlık kurar",
-   "Koşul bildirir",
-   "Önceki yargıya ek bir bilgi ekler"
+   "Koşul bildirmeye yarar",
+   "Neden bildirmeye yarar",
+   "Soru sormaya yarar",
+   "Karşıtlık kurmaya yarar",
+   "Önceki yargıya ek bilgi ekler"
   ],
   "answer": 4,
   "explanation": "“Üstelik”, önceki cümleye ek bilgi ekleyen bir bağlaç görevindedir."
@@ -2870,11 +2870,11 @@
   "topic": "Paragraf",
   "q": "Doğada hiçbir canlı tek başına var olamaz. Arılar çiçekleri tozlaştırır, çiçekler de arılara besin sağlar. Bu karşılıklı bağımlılık, ekosistemin dengesini korur.\n\nParçada ekosistemin dengesi neye bağlanmaktadır?",
   "options": [
-   "Arıların çokluğuna",
-   "İklimin değişmesine",
+   "Arıların sayıca çokluğuna",
+   "Çiçeklerin renk çeşitliliğine",
    "Canlıların karşılıklı bağımlılığına",
-   "Çiçeklerin renklerine",
-   "Besin eksikliğine"
+   "İklimin yavaş değişmesine",
+   "Besin kaynaklarının azlığına"
   ],
   "answer": 2,
   "explanation": "Parçada dengenin canlılar arasındaki “karşılıklı bağımlılık” sayesinde korunduğu söylenir."
@@ -2885,11 +2885,11 @@
   "topic": "Paragraf",
   "q": "Eskiden mektup beklemek bir heyecandı; zarfın üzerindeki yazıyı görünce kalp çarpardı. Bugün mesajlar anında geliyor ama o bekleyişin tadı yok. Hız kazandık, ama bir şeyleri de kaybettik.\n\nYazar bu parçada neyi dile getirmektedir?",
   "options": [
-   "Herkesin mektup yazması gerektiğini",
-   "Mesajların pahalı olduğunu",
-   "Postacıların yetersiz olduğunu",
+   "Mektupların her zaman kötü olduğunu",
+   "Mesajlaşmanın mektuptan çok pahalı olduğunu",
+   "Postacıların sayıca yetersiz kaldığını",
    "Hızın getirdiği kazançla birlikte bir kayıp da yaşandığını",
-   "Mektupların kötü olduğunu"
+   "Herkesin mutlaka mektup yazması gerektiğini"
   ],
   "answer": 3,
   "explanation": "Yazar, hız kazandığımızı ama bekleyişin heyecanını kaybettiğimizi söyleyerek kazanç ve kaybı birlikte anlatır."
@@ -2930,11 +2930,11 @@
   "topic": "Paragraf",
   "q": "“Bu kitap, bir gençlik romanı olmasının ötesinde, bir dönemin toplumsal belgesidir.” cümlesinde yazar kitap için ne söylemektedir?",
   "options": [
-   "Hem edebî hem de tarihî bir değer taşıdığını",
-   "Hiçbir değeri olmadığını",
+   "Hem edebî hem tarihî değer taşıdığını",
+   "Gereğinden çok kısa olduğunu",
+   "Hiçbir değerinin bulunmadığını",
    "Yalnızca gençlere uygun olduğunu",
-   "Sıkıcı olduğunu",
-   "Çok kısa olduğunu"
+   "Okunmayacak kadar sıkıcı olduğunu"
   ],
   "answer": 0,
   "explanation": "“... olmasının ötesinde ... belgesidir” ifadesi, kitabın roman olmanın yanı sıra toplumsal belge değeri taşıdığını söyler."
@@ -2975,10 +2975,10 @@
   "topic": "Dil Bilgisi",
   "q": "“Kitabı masaya koydu.” cümlesinde “masaya” sözcüğü hangi görevdedir?",
   "options": [
-   "Özne",
+   "Özne (fail)",
    "Dolaylı tümleç",
-   "Nesne",
-   "Yüklem",
+   "Nesne (belirtili)",
+   "Yüklem (fiil)",
    "Zarf tümleci"
   ],
   "answer": 1,
@@ -2990,11 +2990,11 @@
   "topic": "Dil Bilgisi",
   "q": "“Aniden yağmur başladı.” cümlesinde “aniden” sözcüğü hangi görevdedir?",
   "options": [
-   "Bağlaç",
-   "İsim",
+   "Sıfat (ön ad)",
+   "İsim (ad)",
    "Zarf (durum zarfı)",
-   "Edat",
-   "Sıfat"
+   "Edat (ilgeç)",
+   "Bağlaç (ve, ama)"
   ],
   "answer": 2,
   "explanation": "“Aniden”, eylemin nasıl gerçekleştiğini bildiren durum zarfıdır."
@@ -6710,11 +6710,11 @@
   "topic": "Felsefe",
   "q": "Bilginin kaynağının akıl olduğunu savunan görüşe ne ad verilir?",
   "options": [
-   "Duyumculuk",
-   "Deneycilik (empirizm)",
+   "Şüphecilik (septisizm)",
+   "Duyumculuk (sensualizm)",
    "Akılcılık (rasyonalizm)",
-   "Şüphecilik",
-   "Kuşkuculuk"
+   "Deneycilik (empirizm)",
+   "İdealizm (idealizm)"
   ],
   "answer": 2,
   "explanation": "Rasyonalizm, doğru bilginin kaynağını akıl olarak görür. Empirizm ise deneyi esas alır."
@@ -6815,11 +6815,11 @@
   "topic": "Tarih",
   "q": "Aşağıdakilerden hangisi Kurtuluş Savaşı’nın başlangıcı sayılan olaydır?",
   "options": [
-   "Cumhuriyet’in ilanı",
-   "Saltanatın kaldırılması",
-   "Mustafa Kemal’in 19 Mayıs 1919’da Samsun’a çıkması",
+   "Cumhuriyet’in ilan edilmesi",
    "Halifeliğin kaldırılması",
-   "Lozan Antlaşması’nın imzalanması"
+   "Mustafa Kemal’in Samsun’a çıkması",
+   "Lozan Antlaşması’nın imzalanması",
+   "Saltanatın kaldırılması"
   ],
   "answer": 2,
   "explanation": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıkarak millî mücadele sürecini başlatmıştır."
@@ -6845,11 +6845,11 @@
   "topic": "Tarih",
   "q": "Tevhid-i Tedrisat Kanunu (1924) ile ne amaçlanmıştır?",
   "options": [
-   "Kıyafet düzenlemesi",
    "Hilafetin kaldırılması",
+   "Soyadı alınmasının zorunlu olması",
+   "Kıyafet düzenlemesi yapılması",
    "Harflerin değiştirilmesi",
-   "Soyadı alınması",
-   "Bütün okulların Millî Eğitim Bakanlığı’na bağlanması"
+   "Okulların Millî Eğitim’e bağlanması"
   ],
   "answer": 4,
   "explanation": "Tevhid-i Tedrisat, eğitim kurumlarını tek çatı altında toplayıp eğitimde birliği sağlamıştır."
@@ -7100,11 +7100,11 @@
   "topic": "Coğrafya",
   "q": "Dünya’da 0° boylamı (başlangıç meridyeni) hangi şehirden geçer?",
   "options": [
-   "New York",
-   "Tokyo",
    "İstanbul",
+   "Paris",
+   "Tokyo",
    "Greenwich (Londra)",
-   "Paris"
+   "New York"
   ],
   "answer": 3,
   "explanation": "Başlangıç meridyeni olarak Greenwich’ten geçen meridyen kabul edilmiştir."
@@ -7205,11 +7205,11 @@
   "topic": "Din Kültürü",
   "q": "İslam’da zekât ibadeti neyi ifade eder?",
   "options": [
-   "Belli bir mal varlığından ihtiyaç sahiplerine verilen paydır",
-   "Günde beş vakit namazdır",
-   "Kurban kesmektir",
+   "Maldan ihtiyaç sahiplerine verilen paydır",
    "Ramazan’da tutulan oruçtur",
-   "Kâbe’yi ziyaret etmektir"
+   "Kâbe’yi ziyaret etmektir",
+   "Günde beş vakit kılınan namazdır",
+   "Kurban hayvanı kesmektir"
   ],
   "answer": 0,
   "explanation": "Zekât, belli bir miktarı aşan mal varlığından ihtiyaç sahiplerine verilen maldır; bir ekonomik ve toplumsal yardımlaşma ibadetidir."
@@ -7235,10 +7235,10 @@
   "topic": "Coğrafya",
   "q": "Dünya’nın geoit şeklinde olması, aşağıdakilerden hangisiyle ilgilidir?",
   "options": [
-   "Ekvator çapının kutuplar çapından biraz uzun olması",
+   "Ekvator çapının kutup çapından uzun olması",
+   "Gece ve gündüzün oluşması",
    "Yıllık hareketin 365 gün sürmesi",
    "Mevsimlerin oluşması",
-   "Gece ve gündüzün oluşması",
    "Kıtaların farklı büyüklükte olması"
   ],
   "answer": 0,
@@ -7385,11 +7385,11 @@
   "topic": "Coğrafya",
   "q": "Türkiye’de depremlerin sık görülmesinin temel nedeni aşağıdakilerden hangisidir?",
   "options": [
-   "Genç kıvrım dağları kuşağında ve aktif fay hatları üzerinde yer alması",
-   "Nüfusun fazla olması",
-   "Yağış miktarının fazla olması",
-   "Çok sayıda göl bulunması",
-   "Akarsu ağının yoğun olması"
+   "Genç kıvrım dağları ve aktif fay hatları üzerinde olması",
+   "Akarsu ağının yoğun olması",
+   "Yıllık yağış miktarının fazla olması",
+   "Nüfusunun diğer ülkelerden fazla olması",
+   "Çok sayıda doğal gölün bulunması"
   ],
   "answer": 0,
   "explanation": "Türkiye Alp-Himalaya kuşağındadır ve Kuzey Anadolu, Doğu Anadolu, Batı Anadolu gibi aktif fay hatları vardır."
@@ -7400,11 +7400,11 @@
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’de Akdeniz ikliminin görüldüğü kıyılar için doğrudur?",
   "options": [
-   "Kışlar kurak, yazlar yağışlıdır",
-   "Yazlar serin, kışlar çok soğuktur",
-   "Yıl boyunca kuraktır",
+   "Yıl boyunca hep kurak geçer",
+   "Yazlar serin, kışlar çok soğuk geçer",
+   "Her mevsim bol yağışlı geçer",
    "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır",
-   "Her mevsim yağışlıdır"
+   "Kışlar kurak, yazlar yağışlı geçer"
   ],
   "answer": 3,
   "explanation": "Akdeniz ikliminde yazın alçalıcı hava hareketi (subtropikal yüksek basınç) kuraklık yapar, kışın cephe yağışları görülür."
@@ -7535,11 +7535,11 @@
   "topic": "Felsefe",
   "q": "Aşağıdakilerden hangisi felsefi düşüncenin özelliklerinden biri değildir?",
   "options": [
-   "Sorgulayıcı olması",
    "Evrensel olmaya çalışması",
+   "Eleştirel olması",
    "Tutarlı olması",
-   "Sorularına kesin ve değişmez cevaplar vermesi",
-   "Eleştirel olması"
+   "Kesin ve değişmez cevaplar vermesi",
+   "Sorgulayıcı olması"
   ],
   "answer": 3,
   "explanation": "Felsefede sorgulama süregelir; cevaplar yeni sorulara yol açabilir. Bu yüzden felsefe tek ve değişmez cevaplarla sınırlı değildir."
@@ -7550,11 +7550,11 @@
   "topic": "Felsefe",
   "q": "Aşağıdakilerden hangisi bilimin felsefeden ayrılan özelliklerinden biridir?",
   "options": [
+   "Hiç soru sormaması",
+   "Deney ve gözlemle sınanabilir olması",
+   "Hiçbir şeyi sorgulamaması",
    "Evrene dair genel düşünmemesi",
-   "Deney ve gözlemle sınanabilir sonuçlar üretmesi",
-   "Varlık sorusunu merkeze alması",
-   "Soru sormaması",
-   "Sorgulamaması"
+   "Varlık sorusunu merkeze alması"
   ],
   "answer": 1,
   "explanation": "Bilimde sonuçlar deney ve gözleme dayanır. Felsefe ise deneye dayanmak zorunda olmayan akıl yürütme ile ilerler."
@@ -7715,11 +7715,11 @@
   "topic": "Tarih",
   "q": "Tarih bilimi, olayları incelerken hangi yöntemi kullanır?",
   "options": [
-   "Belge ve kaynakları karşılaştırarak yorumlar",
-   "Yalnızca deney yapar",
-   "Yalnızca tahmin eder",
-   "Yalnızca gözlem yapar",
-   "Yalnızca efsanelere dayanır"
+   "Belgeleri karşılaştırarak yorumlar",
+   "Yalnızca deney yaparak inceler",
+   "Yalnızca tahmin yürütür",
+   "Yalnızca efsanelere dayanır",
+   "Yalnızca gözleme dayanır"
   ],
   "answer": 0,
   "explanation": "Tarihçi, yazılı ve sözlü kaynakları, kalıntıları ve belgeleri karşılaştırarak geçmişi yorumlar. Olaylar yeniden deneylenemediğinden deney yöntemi kullanılamaz."
@@ -8120,11 +8120,11 @@
   "topic": "Din Kültürü",
   "q": "Zekât ile ilgili aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Zengin Müslümanların malından ihtiyaç sahiplerine verilen mali bir ibadettir",
-   "Hac sırasında yapılır",
+   "Zenginin malından verilen mali bir ibadettir",
+   "Bir tür namaz ibadetidir",
+   "Yalnızca oruç ibadetidir",
    "Sadece Kadir Gecesi’nde verilir",
-   "Namaz ibadetidir",
-   "Yalnızca oruç ibadetidir"
+   "Yalnızca hac sırasında yapılır"
   ],
   "answer": 0,
   "explanation": "Zekât, belli bir miktarın üzerinde malı olan Müslümanların ihtiyaç sahiplerine verdiği mali ibadettir."
@@ -8196,10 +8196,10 @@
   "q": "Anadolu Selçuklu Devleti’nin kurucusu kimdir?",
   "options": [
    "Kutalmışoğlu Süleymanşah",
-   "Alparslan",
-   "Melikşah",
    "Tuğrul Bey",
-   "Çağrı Bey"
+   "Çağrı Bey",
+   "Alparslan",
+   "Melikşah"
   ],
   "answer": 0,
   "explanation": "Anadolu Selçuklu Devleti 1075’te Kutalmışoğlu Süleymanşah tarafından kurulmuştur."
@@ -8210,11 +8210,11 @@
   "topic": "Tarih",
   "q": "Anadolu’da Türk beyliklerinin ortaya çıkmasında en önemli etken aşağıdakilerden hangisidir?",
   "options": [
-   "Matbaanın kurulması",
-   "Sanayi Devrimi",
-   "Anadolu Selçuklu Devleti’nin zayıflaması ve Moğol baskısı",
-   "Coğrafi Keşifler",
-   "Cumhuriyet’in ilanı"
+   "Sanayi Devrimi’nin başlaması",
+   "Coğrafi Keşiflerin yapılması",
+   "Selçuklu’nun zayıflaması ve Moğol baskısı",
+   "Cumhuriyet’in ilan edilmesi",
+   "Matbaanın kurulması ve yayılması"
   ],
   "answer": 2,
   "explanation": "Kösedağ Savaşı (1243) sonrası Anadolu Selçuklu zayıflamış, beylikler bağımsızlaşmaya başlamıştır."
@@ -8241,10 +8241,10 @@
   "q": "Osmanlı Devleti’nde Divan-ı Hümayun’un başkanı kimdir?",
   "options": [
    "Sadrazam (vezir-i azam)",
-   "Şeyhülislam",
-   "Kazasker",
-   "Defterdar",
-   "Nişancı"
+   "Şeyhülislam (müftü)",
+   "Kazasker (kadı)",
+   "Nişancı (tuğra)",
+   "Defterdar (maliye)"
   ],
   "answer": 0,
   "explanation": "Divan-ı Hümayun’un başkanı sadrazamdır. Padişah adına devlet işlerini yürütür."
@@ -8286,10 +8286,10 @@
   "q": "Coğrafi Keşiflerin Osmanlı ekonomisine olumsuz etkisi aşağıdakilerden hangisidir?",
   "options": [
    "Matbaanın yaygınlaşması",
-   "Nüfusun artması",
    "Tımar sisteminin güçlenmesi",
-   "Ticaret yollarının değişmesiyle gelir kaybı",
-   "Toprakların genişlemesi"
+   "Toprakların genişlemesi",
+   "Ticaret yollarının değişmesi",
+   "Nüfusun hızla artması"
   ],
   "answer": 3,
   "explanation": "Ticaret yolları Akdeniz’den Atlas Okyanusu’na kaydığından Osmanlı’nın gümrük gelirleri azaldı."
@@ -8360,11 +8360,11 @@
   "topic": "Coğrafya",
   "q": "Türkiye’de iklim çeşitliliğinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?",
   "options": [
+   "Ekvatora çok yakın olması",
+   "Nüfusun fazla olması",
    "Yağış rejiminin tek olması",
-   "Nüfus fazlalığı",
-   "Yüzölçümünün küçük olması",
-   "Yer şekillerinin çeşitliliği ve denizlerle çevrili olması",
-   "Ekvatora yakınlık"
+   "Yer şekillerinin çeşitli olması",
+   "Yüzölçümünün küçük olması"
   ],
   "answer": 3,
   "explanation": "Dağların uzanışı, yükselti farkları ve üç tarafın denizlerle çevrili olması farklı iklim tiplerine yol açar."
@@ -8375,10 +8375,10 @@
   "topic": "Coğrafya",
   "q": "İç Anadolu Bölgesi’nde görülen karasal iklimin özelliği aşağıdakilerden hangisidir?",
   "options": [
-   "Yazlar serin geçer",
+   "Her mevsim bol yağış alır",
    "Yaz ile kış arasında sıcaklık farkı fazladır",
-   "Kışlar ılıktır",
-   "Her mevsim bol yağış vardır",
+   "Kışlar ılık ve yağışlı geçer",
+   "Yazlar serin ve nemli geçer",
    "Yıl boyunca sıcaklık aynıdır"
   ],
   "answer": 1,
@@ -8465,11 +8465,11 @@
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’de turizmin gelişmesinde etkili olan doğal faktörlerden biridir?",
   "options": [
-   "Yer altı kaynakları",
+   "Yüksek nüfus yoğunluğu",
    "Uzun sahil şeridi ve ılıman iklim",
-   "Demir yolu ağı",
-   "Nüfus yoğunluğu",
-   "Sanayi tesisleri"
+   "Çok sayıda sanayi tesisi",
+   "Zengin yer altı kaynakları",
+   "Gelişmiş demir yolu ağı"
   ],
   "answer": 1,
   "explanation": "Kıyılarda deniz-kum-güneş turizmi, ılıman iklim ve uzun sahil şeridi sayesinde gelişmiştir."
@@ -8480,10 +8480,10 @@
   "topic": "Felsefe",
   "q": "Bilgiyi doğrudan akla dayandıran görüşe ne denir?",
   "options": [
-   "Septisizm",
-   "Sofizm",
-   "Ampirizm",
-   "Pragmatizm",
+   "Sofizm (safsata)",
+   "Pragmatizm (faydacılık)",
+   "Septisizm (şüphecilik)",
+   "Ampirizm (deneycilik)",
    "Rasyonalizm (akılcılık)"
   ],
   "answer": 4,
@@ -8645,11 +8645,11 @@
   "topic": "Tarih",
   "q": "I. Dünya Savaşı’nda Osmanlı Devleti hangi ittifakın yanında yer almıştır?",
   "options": [
-   "Varşova Paktı",
-   "Balkan Antantı",
+   "Bağdat Paktı",
    "İtilaf Devletleri",
-   "İttifak Devletleri (Almanya, Avusturya-Macaristan)",
-   "Bağdat Paktı"
+   "Varşova Paktı",
+   "İttifak Devletleri",
+   "Balkan Antantı"
   ],
   "answer": 3,
   "explanation": "Osmanlı, 1914’te Almanya ve Avusturya-Macaristan’ın yanında savaşa girmiştir."
@@ -8660,11 +8660,11 @@
   "topic": "Tarih",
   "q": "Çanakkale Savaşları’nda Türk ordusunun kazandığı başarı sonucunda aşağıdakilerden hangisi gerçekleşmiştir?",
   "options": [
-   "Yunan ordusu yenilmiştir",
-   "Sevr uygulanmıştır",
    "Mondros imzalanmıştır",
-   "Boğazlar geçilememiş ve İstanbul korunmuştur",
-   "Osmanlı savaştan çekilmiştir"
+   "Osmanlı savaştan çekilmiştir",
+   "Sevr Antlaşması uygulanmıştır",
+   "Boğazlar geçilememiştir",
+   "Yunan ordusu yenilmiştir"
   ],
   "answer": 3,
   "explanation": "1915 Çanakkale Savaşları’nda İtilaf donanması boğazı geçememiş, İstanbul korunmuştur."
@@ -8690,11 +8690,11 @@
   "topic": "Tarih",
   "q": "Batı Cephesi’nde Yunan ordusuna karşı yapılan ve Türk zaferiyle sonuçlanan son büyük meydan savaşı hangisidir?",
   "options": [
-   "Sakarya",
+   "Sakarya Meydan Muharebesi",
+   "II. İnönü Savaşı",
    "Kütahya-Eskişehir Savaşları",
-   "I. İnönü",
-   "Büyük Taarruz (Başkomutanlık Meydan Muharebesi)",
-   "II. İnönü"
+   "Büyük Taarruz",
+   "I. İnönü Savaşı"
   ],
   "answer": 3,
   "explanation": "26 Ağustos 1922’de başlayan Büyük Taarruz, 30 Ağustos’ta Başkomutanlık Meydan Muharebesi ile kazanılmıştır."
@@ -8750,11 +8750,11 @@
   "topic": "Coğrafya",
   "q": "Yeryüzünde en geniş alanı kaplayan okyanus hangisidir?",
   "options": [
-   "Güney",
-   "Hint",
-   "Arktik",
+   "Atlas Okyanusu",
+   "Hint Okyanusu",
+   "Arktik Okyanusu",
    "Pasifik (Büyük Okyanus)",
-   "Atlas"
+   "Güney Okyanusu"
   ],
   "answer": 3,
   "explanation": "Pasifik Okyanusu, yeryüzünün en geniş ve en derin okyanusudur."
@@ -8810,11 +8810,11 @@
   "topic": "Felsefe",
   "q": "Platon’un felsefesinde gerçek bilgi nasıl elde edilir?",
   "options": [
-   "Çoğunluğa uyarak",
-   "Deney yaparak",
-   "Hayal kurarak",
+   "Yalnızca duyuları kullanarak",
+   "Deney ve gözlem yaparak",
+   "Hayal kurup düşleyerek",
    "İdealar âlemini akılla kavrayarak",
-   "Yalnızca duyularla"
+   "Çoğunluğun görüşüne uyarak"
   ],
   "answer": 3,
   "explanation": "Platon, değişmeyen idealar dünyasının akılla kavranabileceğini savunur."
