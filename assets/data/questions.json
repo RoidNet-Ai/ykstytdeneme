@@ -12135,6 +12135,276 @@
   "explanation": "Basınç azaldığında sıvının kaynaması kolaylaşır, kaynama noktası düşer."
  },
  {
+  "id": "fn129",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Enzimler için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Yalnızca bitki hücrelerinde bulunurlar",
+   "Tepkime sonunda tamamen harcanırlar",
+   "Her sıcaklıkta aynı hızda çalışırlar",
+   "Tüm enzimler her maddeye etki eder",
+   "Tepkime hızını artıran protein yapılı moleküllerdir"
+  ],
+  "answer": 4,
+  "explanation": "Enzimler biyolojik katalizördür; tepkimeyi hızlandırır, tepkime sonunda harcanmaz ve genellikle belirli bir maddeye (substrat) özgüdür."
+ },
+ {
+  "id": "fn130",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Böbreklerin temel görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Safra salgılayıp yağları parçalamak",
+   "Besinleri kimyasal olarak sindirmek",
+   "Kanı vücuda pompalamak",
+   "Havadaki oksijeni kana geçirmek",
+   "Kanı süzerek atık maddeleri idrarla uzaklaştırmak"
+  ],
+  "answer": 4,
+  "explanation": "Böbrekler kanı süzer; üre gibi atıkları ve fazla suyu idrarla vücuttan uzaklaştırır."
+ },
+ {
+  "id": "fn131",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Safra sıvısı hangi organda üretilir?",
+  "options": [
+   "Dalak",
+   "Karaciğer",
+   "Mide",
+   "Pankreas",
+   "Böbrek"
+  ],
+  "answer": 1,
+  "explanation": "Safra karaciğerde üretilir, safra kesesinde depolanır ve yağların sindirimine yardım eder."
+ },
+ {
+  "id": "fn132",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi bir kalıtsal hastalıktır?",
+  "options": [
+   "Kızamık",
+   "Sıtma",
+   "Renk körlüğü",
+   "Diş çürüğü",
+   "Grip"
+  ],
+  "answer": 2,
+  "explanation": "Renk körlüğü genlerle aktarılan bir durumdur; diğerleri mikroorganizmalar ya da çevresel etkenlerle ortaya çıkar."
+ },
+ {
+  "id": "fn133",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir ekosistemde canlı olmayan öğelere ne ad verilir?",
+  "options": [
+   "Biyotik faktörler",
+   "Üreticiler",
+   "Ayrıştırıcılar",
+   "Abiyotik faktörler",
+   "Tüketiciler"
+  ],
+  "answer": 3,
+  "explanation": "Işık, sıcaklık, su ve toprak gibi cansız öğeler abiyotik faktörlerdir."
+ },
+ {
+  "id": "fn134",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi bitkilerde eşeyli üremeye ait bir yapıdır?",
+  "options": [
+   "Kök",
+   "Yaprak",
+   "Çiçek",
+   "Odun borusu",
+   "Gövde"
+  ],
+  "answer": 2,
+  "explanation": "Çiçekli bitkilerde eşeyli üreme organı çiçektir; polen ve tohum taslağı burada oluşur."
+ },
+ {
+  "id": "fn135",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Solunumda kana geçen oksijenin taşınmasını hangi kan hücresi sağlar?",
+  "options": [
+   "Kan pulcuğu",
+   "Akyuvar",
+   "Lenf hücresi",
+   "Alyuvar",
+   "Plazma"
+  ],
+  "answer": 3,
+  "explanation": "Alyuvarlar içerdiği hemoglobin sayesinde oksijeni dokulara taşır."
+ },
+ {
+  "id": "fn136",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kuvvet birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Volt",
+   "Joule",
+   "Watt",
+   "Newton",
+   "Pascal"
+  ],
+  "answer": 3,
+  "explanation": "Kuvvetin birimi newton (N)’dur."
+ },
+ {
+  "id": "fn137",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özdeş iki direnç seri bağlandığında eş değer direnç nasıl olur?",
+  "options": [
+   "Dörtte birine düşer",
+   "Sıfır olur",
+   "Değişmez",
+   "İki katına çıkar",
+   "Yarıya düşer"
+  ],
+  "answer": 3,
+  "explanation": "Seri bağlı dirençlerin değerleri toplanır. Özdeş iki direncin toplamı bir direncin iki katıdır."
+ },
+ {
+  "id": "fn138",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mıknatısın aynı kutupları birbirine yaklaştırılırsa ne olur?",
+  "options": [
+   "Birbirine yapışır",
+   "Birbirini çeker",
+   "Hiçbir etki olmaz",
+   "Kutupları değişir",
+   "Birbirini iter"
+  ],
+  "answer": 4,
+  "explanation": "Aynı cins kutuplar birbirini iter, farklı cins kutuplar çeker."
+ },
+ {
+  "id": "fn139",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıcaklık ile ısı için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Sıcaklık ortalama tanecik hareketinin ölçüsüdür, ısı ise enerji aktarımıdır",
+   "Sıcaklığın birimi joule’dür",
+   "Isı yalnızca katılarda vardır",
+   "Sıcaklık ve ısı aynı büyüklüktür",
+   "Isı termometreyle ölçülür"
+  ],
+  "answer": 0,
+  "explanation": "Sıcaklık tanecik hareketinin ortalamasını gösterir; ısı farklı sıcaklıktaki cisimler arasında geçen enerjidir."
+ },
+ {
+  "id": "fn140",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan cismin 10 m yükseklikteki kütle çekim potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+  "options": [
+   "50",
+   "250",
+   "1000",
+   "100",
+   "500"
+  ],
+  "answer": 4,
+  "explanation": "Ep = m · g · h = 5 · 10 · 10 = 500 J."
+ },
+ {
+  "id": "fn141",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karışımlardan tuzlu sudan tuzu ayırmak için hangi yöntem kullanılır?",
+  "options": [
+   "Ayrımsal damıtma yalnızca",
+   "Süzme",
+   "Mıknatısla ayırma",
+   "Eleme",
+   "Buharlaştırma"
+  ],
+  "answer": 4,
+  "explanation": "Su buharlaştırılınca tuz geride kalır; bu yüzden buharlaştırma uygundur."
+ },
+ {
+  "id": "fn142",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Demir tozu ile kum karışımı en kolay nasıl ayrılır?",
+  "options": [
+   "Buharlaştırarak",
+   "Mıknatısla",
+   "Süzgeçle",
+   "Çözerek",
+   "Damıtarak"
+  ],
+  "answer": 1,
+  "explanation": "Demir mıknatıs tarafından çekilir, kum çekilmez."
+ },
+ {
+  "id": "fn143",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda soy gazlar hangi grupta yer alır?",
+  "options": [
+   "3A grubunda",
+   "8A grubunda",
+   "7A grubunda",
+   "1A grubunda",
+   "2A grubunda"
+  ],
+  "answer": 1,
+  "explanation": "Helyum, neon, argon gibi soy gazlar 8A grubundadır ve kararlı yapıdadır."
+ },
+ {
+  "id": "fn144",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir elementtir?",
+  "options": [
+   "Şeker",
+   "Tuz",
+   "Su",
+   "Demir",
+   "Hava"
+  ],
+  "answer": 3,
+  "explanation": "Demir tek tür atomdan oluşan saf bir elementtir. Diğerleri bileşik ya da karışımdır."
+ },
+ {
+  "id": "fn145",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir bileşiğin formülünde atom sayıları neyi gösterir?",
+  "options": [
+   "Maddenin yoğunluğunu",
+   "Maddenin rengini",
+   "Bileşiği oluşturan atomların oranını",
+   "Maddenin sıcaklığını",
+   "Maddenin hacmini"
+  ],
+  "answer": 2,
+  "explanation": "Formüldeki alt indisler bileşikteki atomların sayı oranını verir; örneğin H₂O’da 2 hidrojen, 1 oksijen vardır."
+ },
+ {
+  "id": "fn146",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Gazlarda sıcaklık sabitken hacim azaltılırsa basınç nasıl değişir?",
+  "options": [
+   "Önce azalır sonra artar",
+   "Azalır",
+   "Değişmez",
+   "Artar",
+   "Sıfır olur"
+  ],
+  "answer": 3,
+  "explanation": "Sabit sıcaklıkta gazın basıncı hacimle ters orantılıdır; hacim azalınca basınç artar."
+ },
+ {
   "id": "fg001",
   "subject": "fen",
   "topic": "Fizik",

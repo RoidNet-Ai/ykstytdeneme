@@ -26,6 +26,7 @@ from content_fen3 import FEN3
 from content_fen4 import FEN4
 from content_fen5 import FEN5
 from content_fen6 import FEN6
+from content_fen7 import FEN7
 from content_tr5 import TR5
 from content_tr6 import TR6
 from content_tr7 import TR7
@@ -128,7 +129,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6, 2)))):
+for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6 + FEN7, 2)))):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong
