@@ -5745,6 +5745,291 @@
   "explanation": "Ara sözler virgülle ayrılır."
  },
  {
+  "id": "tr384",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okul” sözcüğüne hangi ek getirilirse yapım eki olur?",
+  "options": [
+   "-da",
+   "-dan",
+   "-lu",
+   "-un",
+   "-a"
+  ],
+  "answer": 2,
+  "explanation": "Okullu yapım ekiyle türemiştir."
+ },
+ {
+  "id": "tr385",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisinde ünsüz benzeşmesi vardır?",
+  "options": [
+   "Kitapçı",
+   "Evci",
+   "Bahçıvan",
+   "Ağaçlık",
+   "Gözlük"
+  ],
+  "answer": 0,
+  "explanation": "Kitap + çı: p sert ünsüzünden sonra ç gelmiştir."
+ },
+ {
+  "id": "tr386",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelip gitti.” cümlesinde fiilimsi hangisidir?",
+  "options": [
+   "Gelip",
+   "Gitti",
+   "Yoktur",
+   "Gelip gitti",
+   "Gitti."
+  ],
+  "answer": 0,
+  "explanation": "-ip zarf-fiil ekidir."
+ },
+ {
+  "id": "tr387",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Koşan çocuk düştü.” cümlesinde sıfat-fiil hangisidir?",
+  "options": [
+   "Koşan çocuk",
+   "Çocuk",
+   "Düştü",
+   "Koşan",
+   "Yoktur"
+  ],
+  "answer": 3,
+  "explanation": "-an sıfat-fiil ekidir."
+ },
+ {
+  "id": "tr388",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okumak güzeldir.” cümlesinde “okumak” hangi fiilimsidir?",
+  "options": [
+   "Edat",
+   "Sıfat-fiil",
+   "Zarf-fiil",
+   "İsim-fiil",
+   "Fiil"
+  ],
+  "answer": 3,
+  "explanation": "-mak isim-fiil ekidir."
+ },
+ {
+  "id": "tr389",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hasta çocuğu doktora götürdü.” cümlesinde nesne hangisidir?",
+  "options": [
+   "Çocuğu",
+   "Hasta",
+   "Doktora",
+   "Götürdü",
+   "Hasta çocuğu"
+  ],
+  "answer": 0,
+  "explanation": "Belirtili nesne -u ekli çocuğu'dur."
+ },
+ {
+  "id": "tr390",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi cümlenin ögesi değildir?",
+  "options": [
+   "Yüklem",
+   "Bağlaç",
+   "Zarf tümleci",
+   "Özne",
+   "Nesne"
+  ],
+  "answer": 1,
+  "explanation": "Bağlaç sözcük türüdür, öge değildir."
+ },
+ {
+  "id": "tr391",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ali ile Veli geldi.” cümlesinde “ile” hangi türdedir?",
+  "options": [
+   "Bağlaç",
+   "Sıfat",
+   "Zarf",
+   "Zamir",
+   "Fiil"
+  ],
+  "answer": 0,
+  "explanation": "İki sözcüğü bağlar."
+ },
+ {
+  "id": "tr392",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde “için” sebep bildirir?",
+  "options": [
+   "Onun için hazırlandı.",
+   "Sana bir hediye aldım için.",
+   "Ders için çalıştı.",
+   "Yorgun olduğu için erken yattı.",
+   "Bunun için geldim."
+  ],
+  "answer": 3,
+  "explanation": "Yorgun olmak erken yatmanın nedenidir."
+ },
+ {
+  "id": "tr393",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yine geç kaldın.” cümlesinde “yine” hangi türdedir?",
+  "options": [
+   "Zamir",
+   "Zarf",
+   "Sıfat",
+   "İsim",
+   "Edat"
+  ],
+  "answer": 1,
+  "explanation": "Fiili niteler."
+ },
+ {
+  "id": "tr394",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“İyilik yap denize at, balık bilmezse Halik bilir.” sözünün ana fikri nedir?",
+  "options": [
+   "Herkes bilir",
+   "İyilik karşılık beklenmeden yapılır",
+   "Deniz tehlikelidir",
+   "Balıklara bakmalı",
+   "Halik deniz demek"
+  ],
+  "answer": 1,
+  "explanation": "İyilik karşılık beklemeden yapılmalıdır."
+ },
+ {
+  "id": "tr395",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Sütten ağzı yanan yoğurdu üfleyerek yer.” sözü neyi anlatır?",
+  "options": [
+   "Yemek yemeli",
+   "Yoğurt sıcak",
+   "Üflemek gerekir",
+   "Bir kez kötü deneyim yaşayan temkinli olur",
+   "Süt tehlikeli"
+  ],
+  "answer": 3,
+  "explanation": "Deneyim insanı ihtiyatlı yapar."
+ },
+ {
+  "id": "tr396",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Söz gümüşse sükût altındır.” sözü neyi önerir?",
+  "options": [
+   "Para biriktirmeyi",
+   "Altın almayı",
+   "Bağırmayı",
+   "Çok konuşmayı",
+   "Susmanın değerli olabileceğini"
+  ],
+  "answer": 4,
+  "explanation": "Sessizlik bazen konuşmaktan değerlidir."
+ },
+ {
+  "id": "tr397",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Mum gibi eridi.” sözünde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Zıtlık",
+   "Konuşturma",
+   "Abartma",
+   "Kişileştirme"
+  ],
+  "answer": 0,
+  "explanation": "Gibi ile benzetme yapılmıştır."
+ },
+ {
+  "id": "tr398",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Dünyanın yükünü omuzlarımda taşıyorum.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Kişileştirme",
+   "Benzetme",
+   "Abartma",
+   "Karşıtlık",
+   "Konuşturma"
+  ],
+  "answer": 2,
+  "explanation": "Gerçeğin fazlasıyla büyütülmesi abartmadır."
+ },
+ {
+  "id": "tr399",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir metindeki ana fikir nedir?",
+  "options": [
+   "Başlık",
+   "Yazarın okuyucuya vermek istediği temel düşünce",
+   "Metnin ilk cümlesi",
+   "Metindeki kahraman adı",
+   "Metindeki en uzun cümle"
+  ],
+  "answer": 1,
+  "explanation": "Ana düşünce metnin temel mesajıdır."
+ },
+ {
+  "id": "tr400",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir paragrafta konu nedir?",
+  "options": [
+   "Hakkında söz edilen şey",
+   "Yazarın görüşü",
+   "Metnin bitişi",
+   "Cümle sayısı",
+   "Dil bilgisi türü"
+  ],
+  "answer": 0,
+  "explanation": "Konu, metinde anlatılan şeydir."
+ },
+ {
+  "id": "tr401",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Alıntı cümleler için hangi işaret kullanılır?",
+  "options": [
+   "Virgül",
+   "Nokta",
+   "İki nokta",
+   "Parantez",
+   "Tırnak işareti"
+  ],
+  "answer": 4,
+  "explanation": "Tırnak aktarılan sözü gösterir."
+ },
+ {
+  "id": "tr402",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümlenin sonuna ne konur?",
+  "options": [
+   "Virgül",
+   "Nokta",
+   "İki nokta",
+   "Tırnak",
+   "Kesme"
+  ],
+  "answer": 1,
+  "explanation": "Bildirme cümlesi noktayla biter."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -42375,6 +42660,351 @@
   "explanation": "Etik ahlak felsefesidir."
  },
  {
+  "id": "sb441",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk matbaayı kuran kişi kimdir?",
+  "options": [
+   "İbrahim Müteferrika",
+   "Evliya Çelebi",
+   "Katip Çelebi",
+   "Piri Reis",
+   "Mimar Sinan"
+  ],
+  "answer": 0,
+  "explanation": "İlk Türk matbaası 1727'de kuruldu."
+ },
+ {
+  "id": "sb442",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mimar Sinan'ın ustalık eseri hangisidir?",
+  "options": [
+   "Yeni Cami",
+   "Süleymaniye Camii",
+   "Selimiye Camii",
+   "Sultanahmet Camii",
+   "Ayasofya"
+  ],
+  "answer": 2,
+  "explanation": "Selimiye Edirne'dedir ve ustalık eseri sayılır."
+ },
+ {
+  "id": "sb443",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da bilimsel çalışmalarıyla tanınan, dünya haritasını çizen denizci kimdir?",
+  "options": [
+   "Seydi Ali Reis",
+   "Piri Reis",
+   "Kemal Reis",
+   "Barbaros",
+   "Turgut Reis"
+  ],
+  "answer": 1,
+  "explanation": "1513 tarihli dünya haritası ünlüdür."
+ },
+ {
+  "id": "sb444",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nde seyahatnamesiyle tanınan kişi kimdir?",
+  "options": [
+   "Evliya Çelebi",
+   "Aşıkpaşazade",
+   "Naima",
+   "Katip Çelebi",
+   "Peçevi"
+  ],
+  "answer": 0,
+  "explanation": "Evliya Çelebi Seyahatname'yi yazdı."
+ },
+ {
+  "id": "sb445",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birinci Meşrutiyet hangi yıl ilan edildi?",
+  "options": [
+   "1839",
+   "1876",
+   "1920",
+   "1908",
+   "1856"
+  ],
+  "answer": 1,
+  "explanation": "I. Meşrutiyet 1876'da ilan edildi."
+ },
+ {
+  "id": "sb446",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İttihat ve Terakki Cemiyeti hangi dönemde iktidara geldi?",
+  "options": [
+   "II. Meşrutiyet",
+   "Tanzimat",
+   "Lale Devri",
+   "Kuruluş",
+   "I. Meşrutiyet"
+  ],
+  "answer": 0,
+  "explanation": "II. Meşrutiyet 1908'de ilan edildi."
+ },
+ {
+  "id": "sb447",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Cephesi'nde Osmanlı komutanlarından biri olan, Conkbayırı'nda başarılı olan kimdir?",
+  "options": [
+   "Enver Paşa",
+   "Talat Paşa",
+   "Cemal Paşa",
+   "Mustafa Kemal",
+   "Fevzi Çakmak"
+  ],
+  "answer": 3,
+  "explanation": "Anafartalar ve Conkbayırı'nda başarı gösterdi."
+ },
+ {
+  "id": "sb448",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi hangi tarihtedir?",
+  "options": [
+   "30 Ağustos 1922",
+   "18 Mart 1915",
+   "26 Ağustos 1922",
+   "19 Mayıs 1919",
+   "23 Nisan 1920"
+  ],
+  "answer": 1,
+  "explanation": "18 Mart 1915 deniz zaferidir."
+ },
+ {
+  "id": "sb449",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. İnönü Savaşı hangi yıl yapıldı?",
+  "options": [
+   "1923",
+   "1922",
+   "1919",
+   "1921",
+   "1920"
+  ],
+  "answer": 3,
+  "explanation": "I. İnönü Ocak 1921'dedir."
+ },
+ {
+  "id": "sb450",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sakarya Meydan Muharebesi'nden sonra Mustafa Kemal'e hangi unvan verildi?",
+  "options": [
+   "Başbakan",
+   "Gazilik ve mareşallik",
+   "Halife",
+   "Hakan",
+   "Sultan"
+  ],
+  "answer": 1,
+  "explanation": "TBMM ona gazilik ve mareşallik verdi."
+ },
+ {
+  "id": "sb451",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün Nutuk'u kaç gün sürdü?",
+  "options": [
+   "3 gün",
+   "10 gün",
+   "2 gün",
+   "6 gün",
+   "1 gün"
+  ],
+  "answer": 3,
+  "explanation": "Nutuk 15-20 Ekim 1927 arasında okundu."
+ },
+ {
+  "id": "sb452",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Rüzgarın nedenini hangisi açıklar?",
+  "options": [
+   "Yağış",
+   "Nem",
+   "Basınç farkları",
+   "Yer çekimi",
+   "Sıcaklık farkı yalnız"
+  ],
+  "answer": 2,
+  "explanation": "Yüksek basınçtan alçak basınca doğru eser."
+ },
+ {
+  "id": "sb453",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dağların oluşumunda hangi kuvvet etkili olur?",
+  "options": [
+   "Yağış",
+   "İç kuvvetler",
+   "Rüzgar",
+   "Akarsu",
+   "Dış kuvvetler"
+  ],
+  "answer": 1,
+  "explanation": "Kıvrılma ve kırılma iç kuvvetlerdir."
+ },
+ {
+  "id": "sb454",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Rüzgar aşındırması sonucu oluşan şekil hangisidir?",
+  "options": [
+   "Çanak göl",
+   "Kanyon",
+   "Menderes",
+   "Mantar kaya",
+   "Delta"
+  ],
+  "answer": 3,
+  "explanation": "Rüzgar mantar kayaları oluşturur."
+ },
+ {
+  "id": "sb455",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Akarsuyun taşıdığı malzemeleri denize yığmasıyla oluşan ova hangisidir?",
+  "options": [
+   "Kanyon",
+   "Vadi",
+   "Delta",
+   "Plato",
+   "Dağ"
+  ],
+  "answer": 2,
+  "explanation": "Delta ovaları bu şekilde oluşur."
+ },
+ {
+  "id": "sb456",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de depremlerin çok görülmesinin nedeni nedir?",
+  "options": [
+   "Yüksek sıcaklık",
+   "Denizler",
+   "Fay hatlarının varlığı",
+   "Ormanlar",
+   "Çok yağış"
+  ],
+  "answer": 2,
+  "explanation": "Kuzey Anadolu Fay Hattı örnektir."
+ },
+ {
+  "id": "sb457",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en çok nüfus hangi bölgededir?",
+  "options": [
+   "İç Anadolu",
+   "Güneydoğu",
+   "Marmara",
+   "Doğu Anadolu",
+   "Karadeniz"
+  ],
+  "answer": 2,
+  "explanation": "Marmara nüfus yoğunluğu en yüksektir."
+ },
+ {
+  "id": "sb458",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de nüfus sayımı bilgisini hangi kurum yayımlar?",
+  "options": [
+   "TBMM",
+   "TÜİK",
+   "DSİ",
+   "MEB",
+   "ÖSYM"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye İstatistik Kurumu yayımlar."
+ },
+ {
+  "id": "sb459",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Zekat nedir?",
+  "options": [
+   "Kurban kesmek",
+   "Yılda bir oruç",
+   "Namaz kılmak",
+   "Malın belirli bir kısmını ihtiyaç sahiplerine vermek",
+   "Hacca gitmek"
+  ],
+  "answer": 3,
+  "explanation": "Zekat dört mali ibadettir."
+ },
+ {
+  "id": "sb460",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Cuma namazı hangi gün kılınır?",
+  "options": [
+   "Pazartesi",
+   "Pazar",
+   "Cumartesi",
+   "Perşembe",
+   "Cuma"
+  ],
+  "answer": 4,
+  "explanation": "Haftalık toplu ibadet."
+ },
+ {
+  "id": "sb461",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Descartes'ın ünlü sözü hangisidir?",
+  "options": [
+   "İnsan her şeyin ölçüsü",
+   "Her şey akar",
+   "Bildiğim tek şey bilmediğim",
+   "Bilgi güçtür",
+   "Düşünüyorum, öyleyse varım"
+  ],
+  "answer": 4,
+  "explanation": "Rasyonalizmin temsilcisidir."
+ },
+ {
+  "id": "sb462",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağının deney ve gözlem olduğunu savunan görüş hangisidir?",
+  "options": [
+   "Kuşkuculuk",
+   "Rasyonalizm",
+   "İdealizm",
+   "Empirizm",
+   "Pozitivizm yalnız"
+  ],
+  "answer": 3,
+  "explanation": "Locke ve Hume empiristtir."
+ },
+ {
+  "id": "sb463",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Mantık biliminin kurucusu kabul edilen filozof kimdir?",
+  "options": [
+   "Aristoteles",
+   "Descartes",
+   "Platon",
+   "Sokrates",
+   "Thales"
+  ],
+  "answer": 0,
+  "explanation": "Aristo mantığı sistemleştirdi."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -48448,6 +49078,351 @@
   ],
   "answer": 3,
   "explanation": "Yeni madde oluşur."
+ },
+ {
+  "id": "fn406",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin hızı 20 m/s ise 5 saniyede kaç metre yol alır?",
+  "options": [
+   "25",
+   "15",
+   "200",
+   "4",
+   "100"
+  ],
+  "answer": 4,
+  "explanation": "x = v · t = 20 · 5 = 100 m."
+ },
+ {
+  "id": "fn407",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 N'luk kuvvetle 2 kg'lık cisme verilen ivme kaç m/s²'dir?",
+  "options": [
+   "8",
+   "0,2",
+   "12",
+   "5",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "a = F / m = 10 / 2 = 5."
+ },
+ {
+  "id": "fn408",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin ağırlığı kütlesi 5 kg ise yaklaşık kaç N'dur? (g = 10)",
+  "options": [
+   "50",
+   "15",
+   "0,5",
+   "500",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "G = m·g = 5 · 10 = 50 N."
+ },
+ {
+  "id": "fn409",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "220 V şebekede 2 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "218",
+   "880",
+   "440",
+   "222",
+   "110"
+  ],
+  "answer": 2,
+  "explanation": "P = V · I = 220 · 2 = 440 W."
+ },
+ {
+  "id": "fn410",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ohm kanununa göre V = ?",
+  "options": [
+   "I − R",
+   "I + R",
+   "I / R",
+   "I · R",
+   "R / I"
+  ],
+  "answer": 3,
+  "explanation": "Gerilim akım ile direncin çarpımıdır."
+ },
+ {
+  "id": "fn411",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık bir cisme çarpıp geri dönerse bu olaya ne denir?",
+  "options": [
+   "Dağılma",
+   "Girişim",
+   "Soğurulma",
+   "Yansıma",
+   "Kırılma"
+  ],
+  "answer": 3,
+  "explanation": "Yansıma, ışığın geri dönmesidir."
+ },
+ {
+  "id": "fn412",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Çukur aynada cisim odak noktasının dışındaysa görüntü nasıldır?",
+  "options": [
+   "Gerçek ve düz",
+   "Sanal ve düz",
+   "Sanal ve ters",
+   "Gerçek ve ters",
+   "Görüntü oluşmaz"
+  ],
+  "answer": 3,
+  "explanation": "Odak dışında gerçek ters görüntü oluşur."
+ },
+ {
+  "id": "fn413",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir sarkacın salınım süresini hangisi etkiler?",
+  "options": [
+   "Cismin rengi",
+   "Cismin şekli yalnız",
+   "Cismin kütlesi",
+   "Ortamın sıcaklığı",
+   "İp uzunluğu"
+  ],
+  "answer": 4,
+  "explanation": "T = 2π√(L/g)."
+ },
+ {
+  "id": "fn414",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik yüklü iki zıt yüklü cisim arasında nasıl bir kuvvet olur?",
+  "options": [
+   "Manyetik",
+   "İtme",
+   "Çekme",
+   "Sıfır",
+   "Sürtünme"
+  ],
+  "answer": 2,
+  "explanation": "Zıt yükler çeker."
+ },
+ {
+  "id": "fn415",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dünya'nın çekim alanı Ay'dan yaklaşık kaç kat büyüktür?",
+  "options": [
+   "100",
+   "10",
+   "2",
+   "6",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ay'da çekim yaklaşık 1/6'dır."
+ },
+ {
+  "id": "fn416",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA'daki bazlardan biri olmayan hangisidir?",
+  "options": [
+   "Urasil",
+   "Timin",
+   "Guanin",
+   "Sitozin",
+   "Adenin"
+  ],
+  "answer": 0,
+  "explanation": "Urasil RNA'da bulunur."
+ },
+ {
+  "id": "fn417",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi bir enzim özelliğidir?",
+  "options": [
+   "Reaksiyonları hızlandırır",
+   "Enerji verir",
+   "Reaksiyonda tükenir",
+   "Her ortamda çalışır",
+   "Karbonhidrattır"
+  ],
+  "answer": 0,
+  "explanation": "Enzimler biyokatalizördür."
+ },
+ {
+  "id": "fn418",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre bölünmesinde kromozom sayısı korunur. Bu hangi bölünmedir?",
+  "options": [
+   "Gamet oluşumu",
+   "Mayoz",
+   "Döllenme",
+   "Rekombinasyon",
+   "Mitoz"
+  ],
+  "answer": 4,
+  "explanation": "Mitozda kromozom sayısı sabittir."
+ },
+ {
+  "id": "fn419",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Karbonhidratların temel yapı taşı hangisidir?",
+  "options": [
+   "Nükleotit",
+   "Monosakkarit",
+   "Yağ asidi",
+   "Gliserol",
+   "Amino asit"
+  ],
+  "answer": 1,
+  "explanation": "Basit şekerler monosakkarittir."
+ },
+ {
+  "id": "fn420",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Proteinlerin yapı taşı hangisidir?",
+  "options": [
+   "Vitamin",
+   "Amino asit",
+   "Nükleotit",
+   "Glikoz",
+   "Yağ asidi"
+  ],
+  "answer": 1,
+  "explanation": "Proteinler amino asitlerden oluşur."
+ },
+ {
+  "id": "fn421",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi vitamin eksikliği hastalığıdır?",
+  "options": [
+   "Iskorbüt (C vitamini)",
+   "Grip",
+   "Kolera",
+   "Diyabet",
+   "Astım"
+  ],
+  "answer": 0,
+  "explanation": "C vitamini eksikliği iskorbüt yapar."
+ },
+ {
+  "id": "fn422",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kemikleşmede en önemli mineral hangisidir?",
+  "options": [
+   "Demir",
+   "Sodyum",
+   "Kalsiyum",
+   "Potasyum",
+   "İyot"
+  ],
+  "answer": 2,
+  "explanation": "Kemikler kalsiyumdan zengindir."
+ },
+ {
+  "id": "fn423",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tiroit bezinin hormonu için gerekli element hangisidir?",
+  "options": [
+   "Magnezyum",
+   "İyot",
+   "Kalsiyum",
+   "Potasyum",
+   "Demir"
+  ],
+  "answer": 1,
+  "explanation": "İyot eksikliği guatr yapar."
+ },
+ {
+  "id": "fn424",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elementin en küçük yapı taşı nedir?",
+  "options": [
+   "İyon",
+   "Atom",
+   "Karışım",
+   "Molekül",
+   "Bileşik"
+  ],
+  "answer": 1,
+  "explanation": "Elementler atomlardan oluşur."
+ },
+ {
+  "id": "fn425",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "İki veya daha fazla elementin sabit oranda birleşmesiyle ne oluşur?",
+  "options": [
+   "Alaşım",
+   "Karışım",
+   "Bileşik",
+   "Element",
+   "Çözelti"
+  ],
+  "answer": 2,
+  "explanation": "Bileşiklerin formülü vardır."
+ },
+ {
+  "id": "fn426",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi heterojen karışımdır?",
+  "options": [
+   "Alaşım",
+   "Hava",
+   "Çamurlu su",
+   "Tuzlu su",
+   "Şekerli su"
+  ],
+  "answer": 2,
+  "explanation": "Gözle ayrışan fazlar vardır."
+ },
+ {
+  "id": "fn427",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tuz-su karışımından suyu elde etmek için hangi yöntem kullanılır?",
+  "options": [
+   "Ayıklama",
+   "Mıknatıs",
+   "Eleme",
+   "Damıtma",
+   "Süzme"
+  ],
+  "answer": 3,
+  "explanation": "Damıtmada su buharlaşıp yoğuşturulur."
+ },
+ {
+  "id": "fn428",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Mıknatısla ayrılabilen madde çifti hangisidir?",
+  "options": [
+   "Demir tozu ve kum",
+   "Kum ve su",
+   "Zeytinyağı ve su",
+   "Tuz ve su",
+   "Şeker ve su"
+  ],
+  "answer": 0,
+  "explanation": "Demir mıknatıs tarafından çekilir."
  },
  {
   "id": "fg001",
