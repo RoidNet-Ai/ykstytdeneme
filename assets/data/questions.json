@@ -4935,6 +4935,261 @@
   "explanation": "Sayı bildiren yüz sayı sıfatı/adıdır."
  },
  {
+  "id": "tr330",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi çekim eki almıştır?",
+  "options": [
+   "Yazar",
+   "Gözlük",
+   "Başlık",
+   "Evden",
+   "Tuzluk"
+  ],
+  "answer": 3,
+  "explanation": "-den ayrılma durum ekidir; çekim ekidir."
+ },
+ {
+  "id": "tr331",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okuyucu” sözcüğünde kaç yapım eki vardır?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "2",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "Oku-yu-cu: iki yapım eki."
+ },
+ {
+  "id": "tr332",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi fiilimsi (eylemsi) içerir?",
+  "options": [
+   "Çocuk ağladı.",
+   "O geldi.",
+   "Hava güzel.",
+   "Ali evde.",
+   "Koşarak geldi."
+  ],
+  "answer": 4,
+  "explanation": "-arak zarf-fiil ekidir."
+ },
+ {
+  "id": "tr333",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çalışkan öğrenci başarılı oldu.” cümlesinde sıfat hangisidir?",
+  "options": [
+   "Çalışkan",
+   "Çalışkan öğrenci",
+   "Öğrenci",
+   "Oldu",
+   "Başarılı oldu"
+  ],
+  "answer": 0,
+  "explanation": "Çalışkan, öğrenci ismini niteler."
+ },
+ {
+  "id": "tr334",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bu kitabı sana verdim.” cümlesinde “bu” hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Sıfat (işaret sıfatı)",
+   "Edat",
+   "Bağlaç",
+   "Zamir"
+  ],
+  "answer": 1,
+  "explanation": "Bu, kitabı belirttiği için işaret sıfatıdır."
+ },
+ {
+  "id": "tr335",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çok hızlı koştu.” cümlesinde “hızlı” hangi görevdedir?",
+  "options": [
+   "Zamir",
+   "Edat",
+   "Zarf",
+   "İsim",
+   "Sıfat"
+  ],
+  "answer": 2,
+  "explanation": "Fiili niteleyen sözcük zarftır."
+ },
+ {
+  "id": "tr336",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ben” sözcüğü hangi türdedir?",
+  "options": [
+   "Zamir",
+   "Sıfat",
+   "Zarf",
+   "İsim",
+   "Edat"
+  ],
+  "answer": 0,
+  "explanation": "Şahıs zamiridir."
+ },
+ {
+  "id": "tr337",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi edattır?",
+  "options": [
+   "İçin",
+   "Ama",
+   "Çünkü",
+   "Ve",
+   "Evet"
+  ],
+  "answer": 0,
+  "explanation": "İçin edattır; ama, ve, çünkü bağlaçtır."
+ },
+ {
+  "id": "tr338",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi bağlaçtır?",
+  "options": [
+   "Gibi",
+   "Göre",
+   "Kadar",
+   "Fakat",
+   "İçin"
+  ],
+  "answer": 3,
+  "explanation": "Fakat cümleleri ya da sözcükleri bağlar."
+ },
+ {
+  "id": "tr339",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelmedi” fiilinin kipi nedir?",
+  "options": [
+   "Geniş zaman",
+   "Görülen geçmiş zaman",
+   "Şimdiki zaman",
+   "Emir",
+   "Gelecek zaman"
+  ],
+  "answer": 1,
+  "explanation": "-di eki görülen geçmiş zamandır."
+ },
+ {
+  "id": "tr340",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ağaç yaş iken eğilir.” atasözünün anlamı hangisidir?",
+  "options": [
+   "Ağaçlar eğilir",
+   "Sabır her şeyi çözer",
+   "Meyve vakti gelince olur",
+   "Yaşlılar saygı görür",
+   "Eğitim küçük yaşta daha etkilidir"
+  ],
+  "answer": 4,
+  "explanation": "Çocukluk çağı eğitim için en uygun dönemdir."
+ },
+ {
+  "id": "tr341",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gülü seven dikenine katlanır.” sözünün anlamı hangisidir?",
+  "options": [
+   "Dikenlerden kaçınmalı",
+   "Bahçıvanlık zordur",
+   "Herkes gül sever",
+   "İstediğin şey için zorluğa katlanmalısın",
+   "Gül dikenlidir"
+  ],
+  "answer": 3,
+  "explanation": "Bir şeyi isteyen ona ait zorlukları da göze alır."
+ },
+ {
+  "id": "tr342",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Taş yerinde ağırdır.” sözü ne anlatır?",
+  "options": [
+   "Kişi kendi ortamında değerlidir",
+   "Yük taşınmaz",
+   "Taşlar kıymetlidir",
+   "Yer değiştirmek zordur",
+   "Taşlar ağırdır"
+  ],
+  "answer": 0,
+  "explanation": "Herkes kendi yerinde saygı görür."
+ },
+ {
+  "id": "tr343",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Bir elin nesi var, iki elin sesi var.” sözünün ana fikri nedir?",
+  "options": [
+   "Birlik ve dayanışma işleri kolaylaştırır",
+   "Ses önemlidir",
+   "Yalnız çalışmak iyidir",
+   "Eller güçlüdür",
+   "El çırpmak güzeldir"
+  ],
+  "answer": 0,
+  "explanation": "Ortak çalışma başarıyı artırır."
+ },
+ {
+  "id": "tr344",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisinde abartma vardır?",
+  "options": [
+   "Çantayı yere koydu.",
+   "Çanta ağırdı.",
+   "Çantayı aldı.",
+   "Bu çantayı taşımaktan kollarım koptu.",
+   "Çanta eskiydi."
+  ],
+  "answer": 3,
+  "explanation": "Gerçeğin olduğundan fazla gösterilmesi abartmadır."
+ },
+ {
+  "id": "tr345",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kitaplar susuz bir bilgedir.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Konuşturma",
+   "Karşıtlık",
+   "Zıtlık",
+   "Abartma",
+   "Kişileştirme / benzetme"
+  ],
+  "answer": 4,
+  "explanation": "Kitap bilgeye benzetilmiştir."
+ },
+ {
+  "id": "tr346",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde virgül yerinde kullanılmıştır?",
+  "options": [
+   "Ali Veli ve, Ayşe geldi.",
+   "Ali Veli ve Ayşe, geldi.",
+   "Ali, Veli, ve Ayşe geldi",
+   "Ali, Veli ve Ayşe geldi.",
+   "Ali Veli, ve Ayşe geldi."
+  ],
+  "answer": 3,
+  "explanation": "Sıralı sözcükler arasına virgül konur; ve'den önce konmaz."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -40590,6 +40845,321 @@
   "explanation": "Philosophia: philos (sevgi) + sophia (bilgelik)."
  },
  {
+  "id": "sb376",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı hangi yılda yapılmıştır?",
+  "options": [
+   "1243",
+   "1071",
+   "1299",
+   "1040",
+   "1176"
+  ],
+  "answer": 1,
+  "explanation": "Selçuklular Malazgirt'te Bizans'ı yendi (1071)."
+ },
+ {
+  "id": "sb377",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı'nda Selçuklu sultanı kimdir?",
+  "options": [
+   "Sencer",
+   "Alparslan",
+   "Çağrı Bey",
+   "Melikşah",
+   "Tuğrul Bey"
+  ],
+  "answer": 1,
+  "explanation": "Sultan Alparslan Bizans İmparatoru Romen Diyojen'i yendi."
+ },
+ {
+  "id": "sb378",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu Selçuklu Devleti'nin kurucusu kimdir?",
+  "options": [
+   "Kutalmışoğlu Süleyman Şah",
+   "Tuğrul Bey",
+   "I. Kılıçarslan",
+   "Melikşah",
+   "Alparslan"
+  ],
+  "answer": 0,
+  "explanation": "Anadolu Selçuklu Devleti 1075'te kuruldu."
+ },
+ {
+  "id": "sb379",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kösedağ Savaşı hangi devletin gerilemesine yol açtı?",
+  "options": [
+   "Karahanlılar",
+   "Osmanlı Devleti",
+   "Anadolu Selçuklu Devleti",
+   "Gazneliler",
+   "Harzemşahlar"
+  ],
+  "answer": 2,
+  "explanation": "1243'te Moğollara yenilen Anadolu Selçukluları zayıfladı."
+ },
+ {
+  "id": "sb380",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin Müslüman olduktan sonra kurduğu ilk devlet hangisidir?",
+  "options": [
+   "Harzemşahlar",
+   "Karahanlılar",
+   "Memlükler",
+   "Büyük Selçuklu",
+   "Gazneliler"
+  ],
+  "answer": 1,
+  "explanation": "Karahanlılar Müslüman olan ilk Türk devletidir."
+ },
+ {
+  "id": "sb381",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orhun Yazıtları hangi Türk devletine aittir?",
+  "options": [
+   "Hunlar",
+   "Avarlar",
+   "Uygurlar",
+   "Göktürkler",
+   "Karahanlılar"
+  ],
+  "answer": 3,
+  "explanation": "Orhun Yazıtları Göktürk dönemindendir."
+ },
+ {
+  "id": "sb382",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Bilinen ilk Türk devleti hangisidir?",
+  "options": [
+   "Avarlar",
+   "Göktürkler",
+   "Uygurlar",
+   "Büyük Hun Devleti",
+   "Karahanlılar"
+  ],
+  "answer": 3,
+  "explanation": "Büyük Hun Devleti ilk Türk devletidir."
+ },
+ {
+  "id": "sb383",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sanayi İnkılabı ilk olarak hangi ülkede başlamıştır?",
+  "options": [
+   "Almanya",
+   "İngiltere",
+   "Fransa",
+   "İtalya",
+   "Rusya"
+  ],
+  "answer": 1,
+  "explanation": "Sanayi inkılabı 18. yüzyılda İngiltere'de başladı."
+ },
+ {
+  "id": "sb384",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birinci Dünya Savaşı hangi yıllar arasında yapılmıştır?",
+  "options": [
+   "1912-1916",
+   "1939-1945",
+   "1916-1920",
+   "1918-1922",
+   "1914-1918"
+  ],
+  "answer": 4,
+  "explanation": "I. Dünya Savaşı 1914-1918 arasındadır."
+ },
+ {
+  "id": "sb385",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye hangi yarım küre ve kuşaklardadır?",
+  "options": [
+   "Güney Yarım Küre, Soğuk Kuşak",
+   "Kuzey Yarım Küre, Orta Kuşak",
+   "Güney Yarım Küre, Orta Kuşak",
+   "Kuzey Yarım Küre, Sıcak Kuşak",
+   "Kuzey Yarım Küre, Soğuk Kuşak"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye 36-42° kuzey enlemleri arasındadır."
+ },
+ {
+  "id": "sb386",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en fazla yağış alan bölge hangisidir?",
+  "options": [
+   "Karadeniz",
+   "Ege",
+   "İç Anadolu",
+   "Güneydoğu Anadolu",
+   "Doğu Anadolu"
+  ],
+  "answer": 0,
+  "explanation": "Karadeniz Bölgesi her mevsim yağış alır."
+ },
+ {
+  "id": "sb387",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de pamuk en çok hangi bölgede yetiştirilir?",
+  "options": [
+   "İç Anadolu",
+   "Doğu Anadolu",
+   "Marmara kuzeyi",
+   "Ege ve Çukurova",
+   "Karadeniz"
+  ],
+  "answer": 3,
+  "explanation": "Pamuk Ege, Çukurova ve Güneydoğu'da yetişir."
+ },
+ {
+  "id": "sb388",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Çay tarımı Türkiye'de en çok hangi bölgede yapılır?",
+  "options": [
+   "Akdeniz",
+   "Ege",
+   "İç Anadolu",
+   "Marmara",
+   "Karadeniz"
+  ],
+  "answer": 4,
+  "explanation": "Rize başta olmak üzere Doğu Karadeniz'de yapılır."
+ },
+ {
+  "id": "sb389",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en kalabalık şehri hangisidir?",
+  "options": [
+   "Adana",
+   "İzmir",
+   "İstanbul",
+   "Bursa",
+   "Ankara"
+  ],
+  "answer": 2,
+  "explanation": "İstanbul en çok nüfuslu şehirdir."
+ },
+ {
+  "id": "sb390",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Bir haritada ölçek 1/100 000 ise 1 cm gerçekte kaç km'dir?",
+  "options": [
+   "10",
+   "100",
+   "0,01",
+   "1",
+   "0,1"
+  ],
+  "answer": 3,
+  "explanation": "100 000 cm = 1 km."
+ },
+ {
+  "id": "sb391",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kıtalar içinde en büyük yüzölçümüne sahip olan hangisidir?",
+  "options": [
+   "Avrupa",
+   "Afrika",
+   "Antarktika",
+   "Kuzey Amerika",
+   "Asya"
+  ],
+  "answer": 4,
+  "explanation": "Asya en büyük kıtadır."
+ },
+ {
+  "id": "sb392",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Okyanuslar içinde en büyük olanı hangisidir?",
+  "options": [
+   "Büyük Okyanus (Pasifik)",
+   "Güney",
+   "Atlas",
+   "Arktik",
+   "Hint"
+  ],
+  "answer": 0,
+  "explanation": "Pasifik en geniş okyanustur."
+ },
+ {
+  "id": "sb393",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur'an-ı Kerim kaç sûreden oluşur?",
+  "options": [
+   "110",
+   "114",
+   "99",
+   "124",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "Kur'an 114 sûreden oluşur."
+ },
+ {
+  "id": "sb394",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur'an-ı Kerim'in ilk inen âyetleri hangi sûrededir?",
+  "options": [
+   "Fatiha",
+   "Bakara",
+   "Alak",
+   "İhlas",
+   "Nas"
+  ],
+  "answer": 2,
+  "explanation": "İlk âyetler Alak sûresinin başındadır."
+ },
+ {
+  "id": "sb395",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilgi felsefesine ne ad verilir?",
+  "options": [
+   "Ontoloji",
+   "Epistemoloji",
+   "Mantık",
+   "Estetik",
+   "Etik"
+  ],
+  "answer": 1,
+  "explanation": "Bilginin kaynağı ve sınırlarını inceler."
+ },
+ {
+  "id": "sb396",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Varlık felsefesine ne ad verilir?",
+  "options": [
+   "Epistemoloji",
+   "Estetik",
+   "Etik",
+   "Ontoloji",
+   "Siyaset felsefesi"
+  ],
+  "answer": 3,
+  "explanation": "Ontoloji varlığın ne olduğunu inceler."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -45628,6 +46198,351 @@
   ],
   "answer": 4,
   "explanation": "He, Ne, Ar, Kr, Xe, Rn soygazlardır."
+ },
+ {
+  "id": "fn337",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlenin birimi SI'da hangisidir?",
+  "options": [
+   "Joule",
+   "Litre",
+   "Kilogram",
+   "Gram",
+   "Newton"
+  ],
+  "answer": 2,
+  "explanation": "SI birim sisteminde kütle kilogram (kg) ile ölçülür."
+ },
+ {
+  "id": "fn338",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ağırlığın birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Pascal",
+   "Joule",
+   "Newton",
+   "Watt",
+   "Kilogram"
+  ],
+  "answer": 2,
+  "explanation": "Ağırlık bir kuvvettir ve newton (N) ile ölçülür."
+ },
+ {
+  "id": "fn339",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Basıncın SI birimi hangisidir?",
+  "options": [
+   "Watt",
+   "Joule",
+   "Newton",
+   "Pascal",
+   "Amper"
+  ],
+  "answer": 3,
+  "explanation": "Basınç = kuvvet / yüzey alanı; birimi pascaldır."
+ },
+ {
+  "id": "fn340",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İş ve enerjinin birimi hangisidir?",
+  "options": [
+   "Watt",
+   "Pascal",
+   "Newton",
+   "Volt",
+   "Joule"
+  ],
+  "answer": 4,
+  "explanation": "İş ve enerji joule (J) ile ölçülür."
+ },
+ {
+  "id": "fn341",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gücün birimi hangisidir?",
+  "options": [
+   "Watt",
+   "Volt",
+   "Newton",
+   "Ohm",
+   "Joule"
+  ],
+  "answer": 0,
+  "explanation": "Güç = iş / zaman; birimi watt (W)."
+ },
+ {
+  "id": "fn342",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aynı sıcaklıktaki iki madde birbirine temas ederse ne olur?",
+  "options": [
+   "Isı alışverişi olmaz",
+   "Kaynar",
+   "Donar",
+   "Isı geçer",
+   "Erir"
+  ],
+  "answer": 0,
+  "explanation": "Isı yalnızca sıcaklık farkı varsa akar."
+ },
+ {
+  "id": "fn343",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun deniz seviyesinde kaynama sıcaklığı kaç °C'dir?",
+  "options": [
+   "90",
+   "80",
+   "100",
+   "120",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "Saf su deniz seviyesinde 100 °C'de kaynar."
+ },
+ {
+  "id": "fn344",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun deniz seviyesinde donma sıcaklığı kaç °C'dir?",
+  "options": [
+   "10",
+   "100",
+   "4",
+   "-10",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "Saf su 0 °C'de donar."
+ },
+ {
+  "id": "fn345",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldırma kuvvetinin yönü nasıldır?",
+  "options": [
+   "Sola doğru",
+   "Sağa doğru",
+   "Aşağı doğru",
+   "Yatay",
+   "Yukarı doğru"
+  ],
+  "answer": 4,
+  "explanation": "Sıvı içindeki cisme yukarı yönde kaldırma kuvveti etki eder."
+ },
+ {
+  "id": "fn346",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünme kuvveti hareketin yönüne göre nasıldır?",
+  "options": [
+   "Hep yukarı yönlüdür",
+   "Harekete aynı yönlüdür",
+   "Harekete zıt yönlüdür",
+   "Dik yönlüdür",
+   "Yoktur"
+  ],
+  "answer": 2,
+  "explanation": "Sürtünme harekete karşı koyar."
+ },
+ {
+  "id": "fn347",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrenin yönetim merkezi hangisidir?",
+  "options": [
+   "Kloroplast",
+   "Ribozom",
+   "Hücre duvarı",
+   "Koful",
+   "Çekirdek"
+  ],
+  "answer": 4,
+  "explanation": "Çekirdek kalıtsal materyali taşır ve hücreyi yönetir."
+ },
+ {
+  "id": "fn348",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede enerji üretiminden sorumlu organel hangisidir?",
+  "options": [
+   "Mitokondri",
+   "Koful",
+   "Lizozom",
+   "Golgi",
+   "Ribozom"
+  ],
+  "answer": 0,
+  "explanation": "Mitokondride hücre solunumuyla ATP üretilir."
+ },
+ {
+  "id": "fn349",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Protein sentezi hücrenin hangi organelinde yapılır?",
+  "options": [
+   "Ribozom",
+   "Golgi",
+   "Mitokondri",
+   "Lizozom",
+   "Koful"
+  ],
+  "answer": 0,
+  "explanation": "Ribozomlar protein sentezler."
+ },
+ {
+  "id": "fn350",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitki hücresinde bulunup hayvan hücresinde bulunmayan yapı hangisidir?",
+  "options": [
+   "Sitoplazma",
+   "Çekirdek",
+   "Ribozom",
+   "Hücre zarı",
+   "Hücre duvarı"
+  ],
+  "answer": 4,
+  "explanation": "Hücre duvarı ve kloroplast bitki hücresine özgüdür."
+ },
+ {
+  "id": "fn351",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA'nın açılımı nedir?",
+  "options": [
+   "Deoksiribonükleik asit",
+   "Yağ asidi",
+   "Amino asit",
+   "Nükleotit şeker",
+   "Ribonükleik asit"
+  ],
+  "answer": 0,
+  "explanation": "DNA kalıtsal bilgiyi taşıyan nükleik asittir."
+ },
+ {
+  "id": "fn352",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanda pıhtılaşmayı sağlayan yapılar hangileridir?",
+  "options": [
+   "Kan pulcukları",
+   "Lenf",
+   "Akyuvarlar",
+   "Plazma proteinleri yalnız",
+   "Alyuvarlar"
+  ],
+  "answer": 0,
+  "explanation": "Trombositler pıhtılaşmada görev alır."
+ },
+ {
+  "id": "fn353",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Vücudu mikroplara karşı koruyan kan hücreleri hangileridir?",
+  "options": [
+   "Alyuvarlar",
+   "Safra",
+   "Kan pulcukları",
+   "Akyuvarlar",
+   "Plazma"
+  ],
+  "answer": 3,
+  "explanation": "Akyuvarlar savunma görevi yapar."
+ },
+ {
+  "id": "fn354",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsulin hormonu hangi organda üretilir?",
+  "options": [
+   "Tiroit",
+   "Pankreas",
+   "Mide",
+   "Böbrek",
+   "Karaciğer"
+  ],
+  "answer": 1,
+  "explanation": "İnsülin kan şekerini düşürür, pankreasta üretilir."
+ },
+ {
+  "id": "fn355",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun pozitif yüklü taneciği hangisidir?",
+  "options": [
+   "Elektron",
+   "Proton",
+   "Nötron",
+   "İyon",
+   "Molekül"
+  ],
+  "answer": 1,
+  "explanation": "Proton +1 yüklüdür ve çekirdektedir."
+ },
+ {
+  "id": "fn356",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun yüksüz taneciği hangisidir?",
+  "options": [
+   "Katyon",
+   "Nötron",
+   "Proton",
+   "Anyon",
+   "Elektron"
+  ],
+  "answer": 1,
+  "explanation": "Nötron yüksüzdür."
+ },
+ {
+  "id": "fn357",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası neye eşittir?",
+  "options": [
+   "Kütle numarasına",
+   "Proton sayısına",
+   "Nötron sayısına",
+   "Katman sayısına",
+   "Değerlik elektronuna"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda proton sayısı atom numarasıdır."
+ },
+ {
+  "id": "fn358",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oksijen gazının sembolü nedir?",
+  "options": [
+   "Og",
+   "O",
+   "Ox",
+   "Ok",
+   "Oz"
+  ],
+  "answer": 1,
+  "explanation": "Oksijenin sembolü O'dur."
+ },
+ {
+  "id": "fn359",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Demirin sembolü nedir?",
+  "options": [
+   "Fe",
+   "Dm",
+   "De",
+   "Ir",
+   "Fr"
+  ],
+  "answer": 0,
+  "explanation": "Demirin sembolü Fe'dir (ferrum)."
  },
  {
   "id": "fg001",
