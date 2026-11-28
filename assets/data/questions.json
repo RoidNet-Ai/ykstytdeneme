@@ -7242,7 +7242,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "3! = 6."
+  "explanation": "Üç farklı rakam 3! = 3 · 2 · 1 = 6 farklı biçimde sıralanır."
  },
  {
   "id": "mt270",
@@ -7257,7 +7257,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "C(5, 2) = 5·4 / 2 = 10."
+  "explanation": "Sıra önemli olmadığı için C(5, 2) = (5 · 4) / (2 · 1) = 10 olur."
  },
  {
   "id": "mt271",

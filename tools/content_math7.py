@@ -49,9 +49,9 @@ add("Ortalama","Ortalaması 12 olan 6 sayının toplamı kaçtır?",
 add("Olasılık","Bir torbada 3 kırmızı ve 5 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
     "3/8",["1/3","3/5","5/8","1/2","1/8"],"Toplam 8 top vardır, 3’ü kırmızıdır. Olasılık 3/8.")
 add("Permütasyon","1, 2, 3 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılabilir?",
-    6,[3,4,8,9,27],"3! = 6.")
+    6,[3,4,8,9,27],"Üç farklı rakam 3! = 3 · 2 · 1 = 6 farklı biçimde sıralanır.")
 add("Kombinasyon","5 kişilik bir gruptan 2 kişi seçilecektir. Kaç farklı seçim yapılabilir?",
-    10,[5,8,12,20,25],"C(5, 2) = 5·4 / 2 = 10.")
+    10,[5,8,12,20,25],"Sıra önemli olmadığı için C(5, 2) = (5 · 4) / (2 · 1) = 10 olur.")
 add("Denklemler","2(x - 3) = x + 4 denkleminin çözümü kaçtır?",
     10,[1,6,7,8,14],"2x - 6 = x + 4 ise x = 10.")
 add("Eşitsizlikler","2x - 5 < 7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
