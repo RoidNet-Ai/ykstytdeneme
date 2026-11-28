@@ -68,6 +68,7 @@ def _apply_fixes(rows):
         _FIXED["n"] += 1
     return rows
 REMOVE_STEMS = (
+    "Karışımlardan tuzlu sudan tuzu ayırmak için",
     "Ses dalgalarının hangi ortamda yayılamadığı", "Bitkilerde fotosentezin gerçekleştiği hücre organeli", "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur",
     "“Ali okula giderken yolda eski bir arkadaşıyla",
     "Lozan Barış Antlaşması hangi tarihte", "İstanbul’un fethi hangi padişah döneminde", "Harf Devrimi (yeni Türk harflerinin",
@@ -93,7 +94,7 @@ REMOVE_STEMS = (
     "f(x) = 2x + 3 olduğuna göre f(f(1))",
 )
 _AUDIT = {"removed": 0}
-def _prune(rows, stem_i=1):
+def _prune(rows, stem_i=1, longcap=2):
     """Audit filter: drop listed stems, then cap template families (same stem
     once numbers are masked) so near-identical variants are not filler."""
     out, fam = [], {}
@@ -103,7 +104,7 @@ def _prune(rows, stem_i=1):
             _AUDIT["removed"] += 1
             continue
         key = re.sub(r"[\d.,]+", "#", re.sub(r"[−-]", "-", stem.lower()))
-        cap = 1 if len(key) < 34 else 2
+        cap = 1 if len(key) < 34 else longcap
         if fam.get(key, 0) >= cap:
             _AUDIT["removed"] += 1
             continue
@@ -140,7 +141,7 @@ for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + S
         opts = [ok] + wrong
         random.Random(i * 6151 + len(key)).shuffle(opts)
         out.append(dict(id=f"{pre}{i:03d}", subject=key, topic=topic, q=stem, options=opts, answer=opts.index(ok), explanation=expl))
-FB = _prune(FB)
+FB = _prune(FB, longcap=1)
 for i, (topic, stem, opts, val, expl) in enumerate(FB, 1):
     assert val in opts and len(opts) == 5 and len(set(opts)) == 5, stem
     out.append(dict(id=f"fg{i:03d}", subject="fen", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))

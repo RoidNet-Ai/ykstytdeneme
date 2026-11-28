@@ -12348,90 +12348,75 @@
   "id": "fn128",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Karışımlardan tuzlu sudan tuzu ayırmak için hangi yöntem kullanılır?",
+  "q": "Demir tozu ile kum karışımı en kolay nasıl ayrılır?",
   "options": [
-   "Ayrımsal damıtma yalnızca",
-   "Buharlaştırma",
-   "Eleme",
-   "Süzme",
-   "Mıknatısla ayırma"
+   "Çözerek",
+   "Mıknatısla",
+   "Damıtarak",
+   "Süzgeçle",
+   "Buharlaştırarak"
   ],
   "answer": 1,
-  "explanation": "Su buharlaştırılınca tuz geride kalır; bu yüzden buharlaştırma uygundur."
+  "explanation": "Demir mıknatıs tarafından çekilir, kum çekilmez."
  },
  {
   "id": "fn129",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Demir tozu ile kum karışımı en kolay nasıl ayrılır?",
-  "options": [
-   "Buharlaştırarak",
-   "Süzgeçle",
-   "Damıtarak",
-   "Çözerek",
-   "Mıknatısla"
-  ],
-  "answer": 4,
-  "explanation": "Demir mıknatıs tarafından çekilir, kum çekilmez."
- },
- {
-  "id": "fn130",
-  "subject": "fen",
-  "topic": "Kimya",
   "q": "Periyodik tabloda soy gazlar hangi grupta yer alır?",
   "options": [
-   "3A grubunda",
-   "1A grubunda",
    "2A grubunda",
+   "1A grubunda",
    "7A grubunda",
+   "3A grubunda",
    "8A grubunda"
   ],
   "answer": 4,
   "explanation": "Helyum, neon, argon gibi soy gazlar 8A grubundadır ve kararlı yapıdadır."
  },
  {
-  "id": "fn131",
+  "id": "fn130",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi bir elementtir?",
   "options": [
    "Hava",
-   "Demir",
-   "Tuz",
    "Su",
-   "Şeker"
+   "Tuz",
+   "Şeker",
+   "Demir"
+  ],
+  "answer": 4,
+  "explanation": "Demir tek tür atomdan oluşan saf bir elementtir. Diğerleri bileşik ya da karışımdır."
+ },
+ {
+  "id": "fn131",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir bileşiğin formülünde atom sayıları neyi gösterir?",
+  "options": [
+   "Maddenin hacmini",
+   "Bileşiği oluşturan atomların oranını",
+   "Maddenin rengini",
+   "Maddenin yoğunluğunu",
+   "Maddenin sıcaklığını"
   ],
   "answer": 1,
-  "explanation": "Demir tek tür atomdan oluşan saf bir elementtir. Diğerleri bileşik ya da karışımdır."
+  "explanation": "Formüldeki alt indisler bileşikteki atomların sayı oranını verir; örneğin H₂O’da 2 hidrojen, 1 oksijen vardır."
  },
  {
   "id": "fn132",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Bir bileşiğin formülünde atom sayıları neyi gösterir?",
-  "options": [
-   "Maddenin rengini",
-   "Maddenin hacmini",
-   "Bileşiği oluşturan atomların oranını",
-   "Maddenin sıcaklığını",
-   "Maddenin yoğunluğunu"
-  ],
-  "answer": 2,
-  "explanation": "Formüldeki alt indisler bileşikteki atomların sayı oranını verir; örneğin H₂O’da 2 hidrojen, 1 oksijen vardır."
- },
- {
-  "id": "fn133",
-  "subject": "fen",
-  "topic": "Kimya",
   "q": "Gazlarda sıcaklık sabitken hacim azaltılırsa basınç nasıl değişir?",
   "options": [
-   "Azalır",
    "Değişmez",
    "Önce azalır sonra artar",
    "Artar",
-   "Sıfır olur"
+   "Sıfır olur",
+   "Azalır"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Sabit sıcaklıkta gazın basıncı hacimle ters orantılıdır; hacim azalınca basınç artar."
  },
  {
@@ -12453,21 +12438,6 @@
   "id": "fg002",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Sabit 15 m/s hızla giden bir cisim 8 saniyede kaç metre yol alır?",
-  "options": [
-   "120",
-   "128",
-   "23",
-   "60",
-   "240"
-  ],
-  "answer": 0,
-  "explanation": "Yol = hız · zaman = 15 · 8 = 120 m."
- },
- {
-  "id": "fg003",
-  "subject": "fen",
-  "topic": "Fizik",
   "q": "Kütlesi 2 kg olan bir cisme 3 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
   "options": [
    "8",
@@ -12480,22 +12450,7 @@
   "explanation": "F = m · a = 2 · 3 = 6 N."
  },
  {
-  "id": "fg004",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kütlesi 5 kg olan bir cisme 4 m/s² ivme kazandırmak için gereken net kuvvet kaç N’dur?",
-  "options": [
-   "25",
-   "9",
-   "40",
-   "20",
-   "10"
-  ],
-  "answer": 3,
-  "explanation": "F = m · a = 5 · 4 = 20 N."
- },
- {
-  "id": "fg005",
+  "id": "fg003",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Uçları arasındaki potansiyel fark 12 V, üzerinden geçen akım 3 A olan direncin değeri kaç Ω’dur?",
@@ -12510,22 +12465,7 @@
   "explanation": "Ohm Yasası: R = V / I = 12 / 3 = 4 Ω."
  },
  {
-  "id": "fg006",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Uçları arasındaki potansiyel fark 24 V, üzerinden geçen akım 6 A olan direncin değeri kaç Ω’dur?",
-  "options": [
-   "4",
-   "144",
-   "6",
-   "18",
-   "30"
-  ],
-  "answer": 0,
-  "explanation": "Ohm Yasası: R = V / I = 24 / 6 = 4 Ω."
- },
- {
-  "id": "fg007",
+  "id": "fg004",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 2 kg olan bir cisim yerden 5 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
@@ -12540,22 +12480,7 @@
   "explanation": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
  },
  {
-  "id": "fg008",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kütlesi 4 kg olan bir cisim yerden 10 m yüksekliktedir. Yer çekimi potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
-  "options": [
-   "50",
-   "400",
-   "4000",
-   "40",
-   "200"
-  ],
-  "answer": 1,
-  "explanation": "Ep = m · g · h = 4 · 10 · 10 = 400 J."
- },
- {
-  "id": "fg009",
+  "id": "fg005",
   "subject": "fen",
   "topic": "Fizik",
   "q": "60 N’luk kuvvet 3 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
@@ -12570,22 +12495,7 @@
   "explanation": "Basınç = kuvvet / alan = 60 / 3 = 20 Pa."
  },
  {
-  "id": "fg010",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "100 N’luk kuvvet 5 m² yüzeye düzgün dağılarak etki ediyorsa basınç kaç Pa’dır?",
-  "options": [
-   "20",
-   "105",
-   "500",
-   "5",
-   "95"
-  ],
-  "answer": 0,
-  "explanation": "Basınç = kuvvet / alan = 100 / 5 = 20 Pa."
- },
- {
-  "id": "fg011",
+  "id": "fg006",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 2 kg olan cisim 3 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
@@ -12600,22 +12510,7 @@
   "explanation": "Ek = 1/2 · m · v² = 1/2 · 2 · 3² = 9 J."
  },
  {
-  "id": "fg012",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kütlesi 4 kg olan cisim 5 m/s hızla hareket ediyor. Kinetik enerjisi kaç J’dür?",
-  "options": [
-   "200",
-   "10",
-   "20",
-   "50",
-   "100"
-  ],
-  "answer": 3,
-  "explanation": "Ek = 1/2 · m · v² = 1/2 · 4 · 5² = 50 J."
- },
- {
-  "id": "fg013",
+  "id": "fg007",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 200 g, hacmi 50 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
@@ -12630,22 +12525,7 @@
   "explanation": "Yoğunluk = kütle / hacim = 200 / 50 = 4 g/cm³."
  },
  {
-  "id": "fg014",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kütlesi 120 g, hacmi 40 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
-  "options": [
-   "1/3",
-   "3",
-   "80",
-   "4800",
-   "160"
-  ],
-  "answer": 1,
-  "explanation": "Yoğunluk = kütle / hacim = 120 / 40 = 3 g/cm³."
- },
- {
-  "id": "fg015",
+  "id": "fg008",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Atom numarası 6 olan element aşağıdakilerden hangisidir?",
@@ -12660,22 +12540,7 @@
   "explanation": "Periyodik tabloda atom numarası 6 olan element karbon’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
  },
  {
-  "id": "fg016",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Atom numarası 8 olan element aşağıdakilerden hangisidir?",
-  "options": [
-   "Magnezyum",
-   "Klor",
-   "Sodyum",
-   "Oksijen",
-   "Karbon"
-  ],
-  "answer": 3,
-  "explanation": "Periyodik tabloda atom numarası 8 olan element oksijen’dir. Atom numarası, çekirdekteki proton sayısına eşittir."
- },
- {
-  "id": "fg017",
+  "id": "fg009",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Proton sayısı 6, nötron sayısı 6 olan nötr bir atomun kütle numarası kaçtır?",
@@ -12690,22 +12555,7 @@
   "explanation": "Kütle numarası = proton + nötron = 6 + 6 = 12."
  },
  {
-  "id": "fg018",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Proton sayısı 8, nötron sayısı 8 olan nötr bir atomun kütle numarası kaçtır?",
-  "options": [
-   "16",
-   "8",
-   "17",
-   "24",
-   "1"
-  ],
-  "answer": 0,
-  "explanation": "Kütle numarası = proton + nötron = 8 + 8 = 16."
- },
- {
-  "id": "fg019",
+  "id": "fg010",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Proton sayısı 11, elektron sayısı 10 olan taneciğin yükü nedir?",
@@ -12720,22 +12570,7 @@
   "explanation": "Yük = proton sayısı − elektron sayısı = 11 − 10 = +1."
  },
  {
-  "id": "fg020",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Proton sayısı 17, elektron sayısı 18 olan taneciğin yükü nedir?",
-  "options": [
-   "+1",
-   "0",
-   "+3",
-   "−1",
-   "−2"
-  ],
-  "answer": 3,
-  "explanation": "Yük = proton sayısı − elektron sayısı = 17 − 18 = −1."
- },
- {
-  "id": "fg021",
+  "id": "fg011",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Kütlesi 36 g olan bir maddenin mol kütlesi 18 g/mol ise kaç mol madde vardır?",
@@ -12750,22 +12585,7 @@
   "explanation": "Mol sayısı = kütle / mol kütlesi = 36 / 18 = 2."
  },
  {
-  "id": "fg022",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Kütlesi 44 g olan bir maddenin mol kütlesi 22 g/mol ise kaç mol madde vardır?",
-  "options": [
-   "22",
-   "968",
-   "1/2",
-   "2",
-   "66"
-  ],
-  "answer": 3,
-  "explanation": "Mol sayısı = kütle / mol kütlesi = 44 / 22 = 2."
- },
- {
-  "id": "fg023",
+  "id": "fg012",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Bir hücre mitozla 2 kez art arda bölünürse kaç hücre oluşur?",
@@ -12780,22 +12600,7 @@
   "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^2 = 4."
  },
  {
-  "id": "fg024",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Bir hücre mitozla 3 kez art arda bölünürse kaç hücre oluşur?",
-  "options": [
-   "8",
-   "6",
-   "7",
-   "9",
-   "16"
-  ],
-  "answer": 0,
-  "explanation": "Her bölünmede hücre sayısı iki katına çıkar: 2^3 = 8."
- },
- {
-  "id": "fg025",
+  "id": "fg013",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Kromozom sayısı 2n = 4 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
@@ -12808,20 +12613,5 @@
   ],
   "answer": 0,
   "explanation": "Mayozda kromozom sayısı yarıya iner: 4 / 2 = 2."
- },
- {
-  "id": "fg026",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Kromozom sayısı 2n = 6 olan bir hücre mayoz bölünme sonunda oluşan her yavru hücrede kaç kromozom bulunur?",
-  "options": [
-   "6",
-   "12",
-   "3",
-   "5",
-   "4"
-  ],
-  "answer": 2,
-  "explanation": "Mayozda kromozom sayısı yarıya iner: 6 / 2 = 3."
  }
 ]
