@@ -2615,11 +2615,11 @@
   "topic": "Sözcük Türleri",
   "q": "“Çocuklar için hazırlanan kitaplar çok sevildi.” cümlesindeki “için” sözcüğü hangi türdedir?",
   "options": [
-   "İsim (ad)",
    "Bağlaç",
+   "İsim",
    "Edat (ilgeç)",
-   "Sıfat (ön ad)",
-   "Zarf (belirteç)"
+   "Zarf",
+   "Sıfat"
   ],
   "answer": 2,
   "explanation": "“İçin”, kendinden önceki sözcükle birlikte anlam kazanan, tek başına anlamı olmayan bir edattır."
@@ -3673,6 +3673,201 @@
   ],
   "answer": 2,
   "explanation": "Parçada kelime hazinesi, düşünme, hayal gücü ve anlatım gücünden söz edilir; fiziksel güçten söz edilmez."
+ },
+ {
+  "id": "tr246",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki sözcüklerden hangisi eş seslidir (sesteş)?",
+  "options": [
+   "Yüz",
+   "Kitap",
+   "Defter",
+   "Okul",
+   "Masa"
+  ],
+  "answer": 0,
+  "explanation": "“Yüz” hem sayı hem vücut bölümü hem de eylem (yüzmek) anlamlarında kullanılan eş sesli bir sözcüktür."
+ },
+ {
+  "id": "tr247",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Çabuk” sözcüğünün eş anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Geç",
+   "Hızlı",
+   "Yavaş",
+   "Ağır",
+   "Sakin"
+  ],
+  "answer": 1,
+  "explanation": "“Çabuk” ve “hızlı” aynı anlamı taşır."
+ },
+ {
+  "id": "tr248",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Burnu havada olmak” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Kibirli davranmak",
+   "Çok koşmak",
+   "Yalnız kalmak",
+   "Hasta olmak",
+   "Uykusuz olmak"
+  ],
+  "answer": 0,
+  "explanation": "Bu deyim, kendini başkalarından üstün gören kibirli kişiler için kullanılır."
+ },
+ {
+  "id": "tr249",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Kulak vermek” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Söz vermek",
+   "Duymazdan gelmek",
+   "Fısıldamak",
+   "Bağırmak",
+   "Dikkatle dinlemek"
+  ],
+  "answer": 4,
+  "explanation": "“Kulak vermek”, birini ya da bir şeyi dikkatle dinlemek demektir."
+ },
+ {
+  "id": "tr250",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ağaç yaşken eğilir.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Yaşlılar eğitilemez.",
+   "Ağaçlar kolay kırılır.",
+   "Ağaçlar yağmurla büyür.",
+   "Bahçeler özenle sulanmalıdır.",
+   "Eğitim küçük yaşta verilirse kalıcı olur."
+  ],
+  "answer": 4,
+  "explanation": "Atasözü, bir insanın tutum ve alışkanlıklarının küçük yaşta kazanıldığında kalıcı olacağını anlatır."
+ },
+ {
+  "id": "tr251",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Bir elin nesi var, iki elin sesi var.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Sesli konuşmak iyidir.",
+   "Alkış tutmak herkese yakışır.",
+   "İş birliğiyle işler daha iyi yürür.",
+   "Her işi tek başına yapmak gerekir.",
+   "Eller dikkatle kullanılmalıdır."
+  ],
+  "answer": 2,
+  "explanation": "Atasözü, birlikte çalışmanın tek başına çalışmaktan daha verimli olduğunu anlatır."
+ },
+ {
+  "id": "tr252",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerin hangisinin sonuna ünlem işareti konmalıdır?",
+  "options": [
+   "Kitabı masaya bıraktı",
+   "Bugün hava çok sıcak değildi",
+   "Yarın okula gideceğim",
+   "Eyvah, otobüs kaçtı",
+   "Dün akşam sinemaya gittik"
+  ],
+  "answer": 3,
+  "explanation": "“Eyvah” ünlemiyle başlayan cümle şaşkınlık ve üzüntü bildirir; sonuna ünlem konur. Diğerleri haber cümlesidir."
+ },
+ {
+  "id": "tr253",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi birleşik cümledir?",
+  "options": [
+   "Ali dün okula gitmedi.",
+   "Yağmur yağınca eve girdik.",
+   "Bugün hava çok güzel.",
+   "Annem pazara gitti.",
+   "Çocuklar bahçede oynuyor."
+  ],
+  "answer": 1,
+  "explanation": "İlk cümlede “yağınca” zarf-fiil eki alan yardımcı yüklem ve “girdik” yüklemi vardır; iki yargı içerdiği için birleşiktir."
+ },
+ {
+  "id": "tr254",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi isim cümlesidir?",
+  "options": [
+   "Hava çok soğuk.",
+   "Kitabı dün okudu.",
+   "Gökte yıldızlar parlıyor.",
+   "Çocuk bahçede koşuyor.",
+   "Ali eve geldi."
+  ],
+  "answer": 0,
+  "explanation": "“Soğuk” sözcüğü isim soylu bir yüklemdir; yüklemi isim olan cümleye isim cümlesi denir."
+ },
+ {
+  "id": "tr255",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Bu kalemi sen mi aldın?” cümlesindeki “sen” sözcüğü hangi türdedir?",
+  "options": [
+   "Sıfat",
+   "Zamir",
+   "İsim",
+   "Zarf",
+   "Edat"
+  ],
+  "answer": 1,
+  "explanation": "“Sen”, ismin yerini tutan kişi zamiridir."
+ },
+ {
+  "id": "tr256",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Ali ve Ayşe yarın gelecek.” cümlesindeki “ve” sözcüğü hangi türdedir?",
+  "options": [
+   "Bağlaç",
+   "Zarf",
+   "Edat",
+   "Sıfat",
+   "Zamir"
+  ],
+  "answer": 0,
+  "explanation": "“Ve”, eş görevli iki sözcüğü birbirine bağladığı için bağlaçtır."
+ },
+ {
+  "id": "tr257",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Bu hediyeyi senin için aldım.” cümlesindeki “için” sözcüğü hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Edat",
+   "Bağlaç",
+   "Zamir",
+   "Sıfat"
+  ],
+  "answer": 1,
+  "explanation": "“İçin”, tek başına anlamı olmayan ve “senin” sözcüğüyle birlikte amaç bildiren edattır."
+ },
+ {
+  "id": "tr258",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Erken kalkmak, güne zaman kazanmış başlamaktır. Sabahın sessizliğinde yapılan işler daha verimli olur. Bu parçaya göre erken kalkmanın sonucu hangisidir?",
+  "options": [
+   "Daha az çalışmak",
+   "Güne verimli başlamak",
+   "Sessizlikten rahatsız olmak",
+   "İşleri ertelemek",
+   "Gece uyumamak"
+  ],
+  "answer": 1,
+  "explanation": "Parçada erken kalkmanın zaman kazandırdığı ve sabah yapılan işlerin verimli olduğu söylenir."
  },
  {
   "id": "mt001",
@@ -8205,6 +8400,306 @@
   "explanation": "Hacim = 3 · 3 · 3 = 27 cm³."
  },
  {
+  "id": "mt303",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x − 2| < 3 eşitsizliğini sağlayan kaç tam sayı vardır?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "−3 < x − 2 < 3 ⇒ −1 < x < 5. Tam sayılar 0, 1, 2, 3, 4’tür: 5 tane."
+ },
+ {
+  "id": "mt304",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^x = 1/8 ise x kaçtır?",
+  "options": [
+   "2",
+   "-3",
+   "3",
+   "-4",
+   "-2"
+  ],
+  "answer": 1,
+  "explanation": "1/8 = 2⁻³ olduğundan x = −3."
+ },
+ {
+  "id": "mt305",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√72 sayısının sadeleştirilmiş biçimi aşağıdakilerden hangisidir?",
+  "options": [
+   "12√2",
+   "6√3",
+   "8√3",
+   "6√2",
+   "4√2"
+  ],
+  "answer": 3,
+  "explanation": "72 = 36 · 2 olduğundan √72 = 6√2."
+ },
+ {
+  "id": "mt306",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "a + b = 7 ve a · b = 10 ise a² + b² kaçtır?",
+  "options": [
+   "17",
+   "39",
+   "24",
+   "29",
+   "49"
+  ],
+  "answer": 3,
+  "explanation": "a² + b² = (a + b)² − 2ab = 49 − 20 = 29."
+ },
+ {
+  "id": "mt307",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "a − b = 3 ve a · b = 4 ise a² + b² kaçtır?",
+  "options": [
+   "17",
+   "25",
+   "21",
+   "13",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "a² + b² = (a − b)² + 2ab = 9 + 8 = 17."
+ },
+ {
+  "id": "mt308",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "x/2 + x/3 = 10 ise x kaçtır?",
+  "options": [
+   "24",
+   "10",
+   "20",
+   "15",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "Payda eşitlenirse 5x/6 = 10 ve x = 12. Kontrol: 6 + 4 = 10."
+ },
+ {
+  "id": "mt309",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x − y = 7 ve x + y = 5 ise x kaçtır?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "4",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Taraf tarafa toplayınca 4x = 12 ve x = 3 bulunur. Bu durumda y = 2’dir."
+ },
+ {
+  "id": "mt310",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "3, 6, 12, 24, ... şeklindeki geometrik dizinin 7. terimi kaçtır?",
+  "options": [
+   "192",
+   "96",
+   "384",
+   "162",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "Ortak çarpan 2’dir. a₇ = 3 · 2⁶ = 192."
+ },
+ {
+  "id": "mt311",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Bir sınıfta 20 öğrencinin not ortalaması 70, diğer 10 öğrencinin 85’tir. Sınıfın ortalaması kaçtır?",
+  "options": [
+   "77",
+   "72",
+   "75",
+   "78",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "Toplam puan 20 · 70 + 10 · 85 = 2250’dir. 2250 / 30 = 75."
+ },
+ {
+  "id": "mt312",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 90 km hızla giden araç 2,5 saatte kaç km yol alır?",
+  "options": [
+   "250",
+   "200",
+   "270",
+   "225",
+   "180"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · zaman = 90 · 2,5 = 225 km."
+ },
+ {
+  "id": "mt313",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "6 işçi bir işi 10 günde bitiriyor. Aynı işi 15 işçi kaç günde bitirir?",
+  "options": [
+   "9",
+   "2",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "İşçi sayısı ve gün ters orantılıdır: 6 · 10 = 15 · x ⇒ x = 4."
+ },
+ {
+  "id": "mt314",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "200 TL’ye alınan bir mal %15 kârla satılırsa satış fiyatı kaç TL olur?",
+  "options": [
+   "240",
+   "215",
+   "250",
+   "220",
+   "230"
+  ],
+  "answer": 4,
+  "explanation": "Kâr 200 · 0,15 = 30 TL’dir. Satış fiyatı 230 TL."
+ },
+ {
+  "id": "mt315",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "5 erkek ve 4 kız öğrenci arasından 2 erkek ve 1 kız öğrenci kaç farklı biçimde seçilebilir?",
+  "options": [
+   "30",
+   "20",
+   "40",
+   "60",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "C(5, 2) · C(4, 1) = 10 · 4 = 40."
+ },
+ {
+  "id": "mt316",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "5 kişi yuvarlak bir masa etrafına kaç farklı biçimde oturabilir?",
+  "options": [
+   "120",
+   "60",
+   "24",
+   "720",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Dairesel dizilişte (n − 1)! kullanılır: 4! = 24."
+ },
+ {
+  "id": "mt317",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/2 + 1/4 + 1/8 işleminin sonucu kaçtır?",
+  "options": [
+   "5/8",
+   "7/8",
+   "3/4",
+   "3/8",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Payda 8’e eşitlenirse 4/8 + 2/8 + 1/8 = 7/8."
+ },
+ {
+  "id": "mt318",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "0,2 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "2/5",
+   "11/20",
+   "3/10",
+   "9/20",
+   "1/2"
+  ],
+  "answer": 3,
+  "explanation": "0,2 = 4/20 ve 1/4 = 5/20. Toplam 9/20."
+ },
+ {
+  "id": "mt319",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Çevresi 20π cm olan çemberin yarıçapı kaç cm’dir?",
+  "options": [
+   "5",
+   "40",
+   "10",
+   "100",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2πr = 20π ⇒ r = 10 cm."
+ },
+ {
+  "id": "mt320",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Ayrıtları 2 cm, 3 cm ve 4 cm olan dikdörtgenler prizmasının hacmi kaç cm³’tür?",
+  "options": [
+   "26",
+   "12",
+   "9",
+   "24",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "Hacim = 2 · 3 · 4 = 24 cm³."
+ },
+ {
+  "id": "mt321",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Köşegen uzunlukları 6 cm ve 8 cm olan eşkenar dörtgenin alanı kaç cm²’dir?",
+  "options": [
+   "14",
+   "96",
+   "28",
+   "24",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "Alan = köşegenlerin çarpımı / 2 = 6 · 8 / 2 = 24 cm²."
+ },
+ {
+  "id": "mt322",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir üçgenin iki iç açısı 50° ve 60° ise üçüncü köşedeki dış açı kaç derecedir?",
+  "options": [
+   "100",
+   "110",
+   "130",
+   "70",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 50 + 60 = 110°."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -11670,6 +12165,276 @@
   "explanation": "Zekât, belli miktarda malın ihtiyaç sahiplerine verilmesiyle yapıldığı için malî ibadettir."
  },
  {
+  "id": "sb232",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Balkan Savaşları hangi yıllar arasında yaşanmıştır?",
+  "options": [
+   "1908-1909",
+   "1912-1913",
+   "1877-1878",
+   "1919-1922",
+   "1914-1918"
+  ],
+  "answer": 1,
+  "explanation": "Birinci Balkan Savaşı 1912’de, İkinci Balkan Savaşı 1913’te yaşanmıştır."
+ },
+ {
+  "id": "sb233",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "II. Meşrutiyet hangi yılda ilan edilmiştir?",
+  "options": [
+   "1913",
+   "1876",
+   "1909",
+   "1918",
+   "1908"
+  ],
+  "answer": 4,
+  "explanation": "II. Abdülhamid, 1908’de Kanun-ı Esasi’yi yeniden yürürlüğe koyarak II. Meşrutiyet’i ilan etti."
+ },
+ {
+  "id": "sb234",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin ilk anayasası hangisidir?",
+  "options": [
+   "Islahat Fermanı",
+   "Teşkilat-ı Esasiye",
+   "Tanzimat Fermanı",
+   "Sened-i İttifak",
+   "Kanun-ı Esasi"
+  ],
+  "answer": 4,
+  "explanation": "Kanun-ı Esasi 1876’da ilan edilen ilk Osmanlı anayasasıdır."
+ },
+ {
+  "id": "sb235",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı’nda Bizans İmparatoru’nu esir alan Selçuklu sultanı kimdir?",
+  "options": [
+   "Tuğrul Bey",
+   "Kılıç Arslan",
+   "Melikşah",
+   "Çağrı Bey",
+   "Alp Arslan"
+  ],
+  "answer": 4,
+  "explanation": "Alp Arslan, 1071’de Malazgirt’te Bizans İmparatoru Romanos Diogenes’i yenip esir aldı."
+ },
+ {
+  "id": "sb236",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "1187’de Kudüs’ü Haçlılardan geri alan komutan kimdir?",
+  "options": [
+   "Alp Arslan",
+   "Selahaddin Eyyubi",
+   "Baybars",
+   "Nureddin Zengi",
+   "Kılıç Arslan"
+  ],
+  "answer": 1,
+  "explanation": "Selahaddin Eyyubi, 1187’deki Hıttin Savaşı’ndan sonra Kudüs’ü Haçlılardan geri aldı."
+ },
+ {
+  "id": "sb237",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Lale Devri hangi Osmanlı padişahı döneminde yaşanmıştır?",
+  "options": [
+   "II. Mustafa",
+   "I. Abdülhamid",
+   "II. Selim",
+   "III. Ahmed",
+   "IV. Murad"
+  ],
+  "answer": 3,
+  "explanation": "Lale Devri, Pasarofça Antlaşması’ndan sonra III. Ahmed döneminde (1718-1730) yaşanmıştır."
+ },
+ {
+  "id": "sb238",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Nizam-ı Cedid ordusunu hangi padişah kurmuştur?",
+  "options": [
+   "IV. Murad",
+   "II. Mahmud",
+   "Abdülmecid",
+   "III. Mustafa",
+   "III. Selim"
+  ],
+  "answer": 4,
+  "explanation": "III. Selim, Avrupa tarzı modern ordu olarak Nizam-ı Cedid’i kurdu."
+ },
+ {
+  "id": "sb239",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yeniçeri Ocağı hangi olayla ve hangi padişah döneminde kaldırılmıştır?",
+  "options": [
+   "Vaka-i Hayriye, III. Selim",
+   "Kabakçı İsyanı, II. Mahmud",
+   "Çaldıran Savaşı, Yavuz Selim",
+   "Vaka-i Vakvakiye, IV. Murad",
+   "Vaka-i Hayriye, II. Mahmud"
+  ],
+  "answer": 4,
+  "explanation": "Yeniçeri Ocağı 1826’da II. Mahmud döneminde Vaka-i Hayriye ile kaldırılmıştır."
+ },
+ {
+  "id": "sb240",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet döneminin ilk başbakanı kimdir?",
+  "options": [
+   "Kazım Özalp",
+   "Rauf Orbay",
+   "İsmet İnönü",
+   "Fethi Okyar",
+   "Celal Bayar"
+  ],
+  "answer": 2,
+  "explanation": "İsmet İnönü, 1923’te kurulan ilk Cumhuriyet hükümetinin başbakanıdır."
+ },
+ {
+  "id": "sb241",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ilkesi hangi belgede yer alır?",
+  "options": [
+   "Teşkilat-ı Esasiye Kanunu",
+   "Misak-ı Millî",
+   "Sevr Antlaşması",
+   "Amasya Genelgesi",
+   "Lozan Antlaşması"
+  ],
+  "answer": 3,
+  "explanation": "Bu ilke 1919’da yayımlanan Amasya Genelgesi’nde yer alır; Millî Mücadele’nin gerekçesini ve yöntemini belirler."
+ },
+ {
+  "id": "sb242",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en yüksek dağı hangisidir?",
+  "options": [
+   "Erciyes Dağı",
+   "Süphan Dağı",
+   "Ağrı Dağı",
+   "Kaçkar Dağı",
+   "Uludağ"
+  ],
+  "answer": 2,
+  "explanation": "Ağrı Dağı yaklaşık 5137 m yüksekliğiyle Türkiye’nin en yüksek dağıdır."
+ },
+ {
+  "id": "sb243",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en büyük okyanusu hangisidir?",
+  "options": [
+   "Büyük Okyanus",
+   "Hint Okyanusu",
+   "Arktik Okyanusu",
+   "Atlas Okyanusu",
+   "Güney Okyanusu"
+  ],
+  "answer": 0,
+  "explanation": "Büyük Okyanus (Pasifik) Dünya’nın en büyük ve en derin okyanusudur."
+ },
+ {
+  "id": "sb244",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en yüksek dağı hangisidir?",
+  "options": [
+   "Everest",
+   "Kilimanjaro",
+   "K2",
+   "Mont Blanc",
+   "Elbruz"
+  ],
+  "answer": 0,
+  "explanation": "Everest Dağı yaklaşık 8849 m ile deniz seviyesinden ölçülen en yüksek dağdır."
+ },
+ {
+  "id": "sb245",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Çukurova hangi coğrafi bölgemizde yer alır?",
+  "options": [
+   "Akdeniz Bölgesi",
+   "İç Anadolu Bölgesi",
+   "Marmara Bölgesi",
+   "Ege Bölgesi",
+   "Karadeniz Bölgesi"
+  ],
+  "answer": 0,
+  "explanation": "Çukurova, Adana ve çevresindeki verimli ova olup Akdeniz Bölgesi’ndedir."
+ },
+ {
+  "id": "sb246",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en büyük kıtası hangisidir?",
+  "options": [
+   "Avrupa",
+   "Afrika",
+   "Güney Amerika",
+   "Kuzey Amerika",
+   "Asya"
+  ],
+  "answer": 4,
+  "explanation": "Asya yaklaşık 44 milyon km² ile hem yüzölçümü hem nüfus bakımından en büyük kıtadır."
+ },
+ {
+  "id": "sb247",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon’un Atina’da kurduğu felsefe okulunun adı nedir?",
+  "options": [
+   "Bahçe",
+   "Akademia",
+   "Elea",
+   "Stoa",
+   "Lykeion"
+  ],
+  "answer": 1,
+  "explanation": "Platon, M.Ö. 387 civarında Atina’da Akademia’yı kurmuştur."
+ },
+ {
+  "id": "sb248",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles’in Atina’da kurduğu okulun adı nedir?",
+  "options": [
+   "Stoa",
+   "Lykeion",
+   "Akademia",
+   "Bahçe",
+   "Elea"
+  ],
+  "answer": 1,
+  "explanation": "Aristoteles, Atina’da Lykeion adlı okulu kurmuştur."
+ },
+ {
+  "id": "sb249",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Mantığı sistemli bir bilim olarak ilk kez ortaya koyan filozof kimdir?",
+  "options": [
+   "Thales",
+   "Platon",
+   "Sokrates",
+   "Herakleitos",
+   "Aristoteles"
+  ],
+  "answer": 4,
+  "explanation": "Aristoteles, çıkarım ve kıyas kurallarını sistemleştirerek mantığın kurucusu sayılır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -14293,6 +15058,366 @@
   ],
   "answer": 3,
   "explanation": "Hız değişmiyorsa ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
+ },
+ {
+  "id": "fn176",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aynı periyotta soldan sağa doğru gidildikçe elementlerin atom numarası nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Azalır",
+   "Önce artar sonra azalır",
+   "Değişmez",
+   "Artar"
+  ],
+  "answer": 4,
+  "explanation": "Periyodik tablo atom numarasına göre dizilir; bir periyotta soldan sağa her elementte bir proton fazlası vardır."
+ },
+ {
+  "id": "fn177",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Su ve zeytinyağı karışımı hangi yöntemle ayrılır?",
+  "options": [
+   "Ayırma hunisi ile",
+   "Mıknatısla ayırma ile",
+   "Eleme ile",
+   "Buharlaştırma ile",
+   "Süzme ile"
+  ],
+  "answer": 0,
+  "explanation": "Birbirine karışmayan sıvılar yoğunluk farkından yararlanılarak ayırma hunisiyle ayrılır."
+ },
+ {
+  "id": "fn178",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kum ve su karışımını ayırmak için hangi yöntem kullanılır?",
+  "options": [
+   "Mıknatısla ayırma",
+   "Süzme",
+   "Damıtma",
+   "Kristallendirme",
+   "Eleme"
+  ],
+  "answer": 1,
+  "explanation": "Çözünmeyen katı, süzgeç kâğıdında kalır; su ise geçer. Bu yüzden süzme uygundur."
+ },
+ {
+  "id": "fn179",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tuzlu suyu damıtarak içilebilir su elde etmek hangi özellik farkına dayanır?",
+  "options": [
+   "Tanecik boyutuna",
+   "Kaynama noktası farkına",
+   "Yoğunluk farkına",
+   "Mıknatıs çekimine",
+   "Renk farkına"
+  ],
+  "answer": 1,
+  "explanation": "Su düşük sıcaklıkta buharlaşır, tuz geride kalır; buhar yoğunlaştırılınca saf su elde edilir."
+ },
+ {
+  "id": "fn180",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asitlerin turnusol kâğıdı üzerindeki etkisi nasıldır?",
+  "options": [
+   "Mavi turnusolu kırmızıya çevirir",
+   "Her iki kâğıdı da renksiz yapar",
+   "Turnusol kâğıdını etkilemez",
+   "Her iki kâğıdı da yeşil yapar",
+   "Kırmızı turnusolu maviye çevirir"
+  ],
+  "answer": 0,
+  "explanation": "Asitler mavi turnusol kâğıdını kırmızıya çevirir; bazlar ise kırmızı turnusolu maviye çevirir."
+ },
+ {
+  "id": "fn181",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bazlar için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Ele kayganlık hissi verir",
+   "pH değeri 7’den küçüktür",
+   "Mavi turnusolu kırmızı yapar",
+   "Metalle hidrojen gazı çıkarır",
+   "Tadı ekşidir"
+  ],
+  "answer": 0,
+  "explanation": "Bazlar acımsı tada sahiptir, ele kayganlık hissi verir ve pH değerleri 7’den büyüktür."
+ },
+ {
+  "id": "fn182",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir mol maddede yaklaşık kaç tane tanecik bulunur?",
+  "options": [
+   "6,02 · 10²⁰",
+   "9,8 · 10⁰",
+   "3 · 10⁸",
+   "1,6 · 10⁻¹⁹",
+   "6,02 · 10²³"
+  ],
+  "answer": 4,
+  "explanation": "Avogadro sayısı yaklaşık 6,02 · 10²³’tür; bir mol maddede bu kadar tanecik vardır."
+ },
+ {
+  "id": "fn183",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bir bileşiktir?",
+  "options": [
+   "Oksijen",
+   "Altın",
+   "Demir",
+   "Azot",
+   "Su"
+  ],
+  "answer": 4,
+  "explanation": "Su, hidrojen ve oksijen elementlerinin belli oranda birleşmesiyle oluşan bir bileşiktir."
+ },
+ {
+  "id": "fn184",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mitoz bölünme sonunda oluşan yavru hücrelerin kromozom sayısı ana hücreye göre nasıldır?",
+  "options": [
+   "Sıfırdır",
+   "Dörtte biridir",
+   "Aynıdır",
+   "Yarısıdır",
+   "İki katıdır"
+  ],
+  "answer": 2,
+  "explanation": "Mitozda kromozom sayısı korunur; ana hücre 2n ise yavru hücreler de 2n’dir."
+ },
+ {
+  "id": "fn185",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mayoz bölünme canlı vücudunda hangi hücrelerde gerçekleşir?",
+  "options": [
+   "Deri hücrelerinde",
+   "Sinir hücrelerinde",
+   "Kemik hücrelerinde",
+   "Kas hücrelerinde",
+   "Eşey ana hücrelerinde"
+  ],
+  "answer": 4,
+  "explanation": "Mayoz, eşey (gamet) oluşumunu sağlar ve eşey ana hücrelerinde gerçekleşir."
+ },
+ {
+  "id": "fn186",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Evrensel alıcı olarak kabul edilen kan grubu hangisidir?",
+  "options": [
+   "B Rh−",
+   "A Rh−",
+   "AB Rh+",
+   "A Rh+",
+   "0 Rh−"
+  ],
+  "answer": 2,
+  "explanation": "AB Rh+ kan grubunun alyuvarında anti-A, anti-B ve anti-Rh antikoru olmadığından her gruptan kan alabilir."
+ },
+ {
+  "id": "fn187",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Evrensel verici olarak kabul edilen kan grubu hangisidir?",
+  "options": [
+   "0 Rh−",
+   "AB Rh+",
+   "AB Rh−",
+   "B Rh+",
+   "A Rh+"
+  ],
+  "answer": 0,
+  "explanation": "0 Rh− alyuvarında A, B ve Rh antijeni bulunmadığı için her gruba verilebilir."
+ },
+ {
+  "id": "fn188",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Nefron hangi organın yapı ve görev birimidir?",
+  "options": [
+   "Karaciğer",
+   "Kalp",
+   "Mide",
+   "Akciğer",
+   "Böbrek"
+  ],
+  "answer": 4,
+  "explanation": "Nefronlar böbreğin süzme işlemini yapan yapı ve görev birimleridir."
+ },
+ {
+  "id": "fn189",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Solunum sisteminde gaz alışverişinin gerçekleştiği yapı hangisidir?",
+  "options": [
+   "Gırtlak",
+   "Alveol",
+   "Bronş",
+   "Diyafram",
+   "Soluk borusu"
+  ],
+  "answer": 1,
+  "explanation": "Akciğerdeki alveoller ince duvarlı kılcal damarlarla sarılıdır; O₂ ve CO₂ burada değişir."
+ },
+ {
+  "id": "fn190",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsülin hormonu hangi organ tarafından salgılanır?",
+  "options": [
+   "Pankreas",
+   "Karaciğer",
+   "Mide",
+   "Tiroit bezi",
+   "Böbrek"
+  ],
+  "answer": 0,
+  "explanation": "İnsülin pankreastaki Langerhans adacıklarından salgılanır ve kan şekerini düşürür."
+ },
+ {
+  "id": "fn191",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücresel solunumla ATP üretimi yapılan organel hangisidir?",
+  "options": [
+   "Mitokondri",
+   "Kloroplast",
+   "Ribozom",
+   "Lizozom",
+   "Koful"
+  ],
+  "answer": 0,
+  "explanation": "Mitokondri hücrenin enerji santralidir; organik besinlerin oksijenli solunumla yıkılmasıyla ATP üretir."
+ },
+ {
+  "id": "fn192",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentezin gerçekleştiği organel hangisidir?",
+  "options": [
+   "Kloroplast",
+   "Çekirdekçik",
+   "Lizozom",
+   "Mitokondri",
+   "Golgi aygıtı"
+  ],
+  "answer": 0,
+  "explanation": "Kloroplast klorofil taşır ve ışık enerjisini kullanarak glikoz sentezler."
+ },
+ {
+  "id": "fn193",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 N’luk kuvvet bir cismi kuvvet doğrultusunda 5 m yer değiştirirse yapılan iş kaç J’dür?",
+  "options": [
+   "5",
+   "15",
+   "2",
+   "500",
+   "50"
+  ],
+  "answer": 4,
+  "explanation": "İş = kuvvet · yol = 10 · 5 = 50 J."
+ },
+ {
+  "id": "fn194",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 J’lük iş 4 saniyede yapılırsa gücü kaç W’tır?",
+  "options": [
+   "25",
+   "50",
+   "4",
+   "104",
+   "400"
+  ],
+  "answer": 0,
+  "explanation": "Güç = iş / zaman = 100 / 4 = 25 W."
+ },
+ {
+  "id": "fn195",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Direnci 6 Ω olan bir iletkenden 2 A akım geçiyorsa uçları arasındaki potansiyel fark kaç V’tur?",
+  "options": [
+   "4",
+   "24",
+   "3",
+   "8",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "Ohm Yasası: V = I · R = 2 · 6 = 12 V."
+ },
+ {
+  "id": "fn196",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun bir sıvıda derinlik arttıkça sıvı basıncı nasıl değişir?",
+  "options": [
+   "Artar",
+   "Önce artar sonra azalır",
+   "Değişmez",
+   "Önce azalır sonra artar",
+   "Azalır"
+  ],
+  "answer": 0,
+  "explanation": "Sıvı basıncı P = h · d · g bağıntısıyla derinlikle doğru orantılı olarak artar."
+ },
+ {
+  "id": "fn197",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gölge oluşumu ışığın hangi özelliğinin sonucudur?",
+  "options": [
+   "Yansıması",
+   "Doğrusal yayılması",
+   "Soğurulması",
+   "Kırılması",
+   "Kırınımı"
+  ],
+  "answer": 1,
+  "explanation": "Işık homojen ortamda doğrusal yayılır; ışığın önüne konan saydam olmayan cisim gölge oluşturur."
+ },
+ {
+  "id": "fn198",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ay tutulması sırasında Güneş, Dünya ve Ay’ın dizilişi nasıldır?",
+  "options": [
+   "Güneş, Dünya ile Ay’ın arasındadır",
+   "Dünya, Güneş’ten uzaklaşır",
+   "Üçü de dik açı yapar",
+   "Ay, Güneş ile Dünya’nın arasındadır",
+   "Dünya, Güneş ile Ay’ın arasındadır"
+  ],
+  "answer": 4,
+  "explanation": "Ay tutulmasında Dünya’nın gölgesi Ay’ın üzerine düşer; Dünya Güneş ile Ay’ın arasındadır."
+ },
+ {
+  "id": "fn199",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı alışverişinde ısı akışı hangi yönde olur?",
+  "options": [
+   "Sıcak cisimden soğuk cisme",
+   "Soğuk cisimden sıcak cisme",
+   "Her iki yönde eşit",
+   "Akış hiç olmaz",
+   "Büyük cisimden küçük cisme"
+  ],
+  "answer": 0,
+  "explanation": "Isı kendiliğinden her zaman sıcaklığı yüksek olandan düşük olana doğru akar."
  },
  {
   "id": "fg001",
