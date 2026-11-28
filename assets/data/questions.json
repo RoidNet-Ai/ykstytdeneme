@@ -7470,6 +7470,291 @@
   "explanation": "Satır sonunda hece bölümü."
  },
  {
+  "id": "tr499",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçekli” sözcüğündeki -li eki ne ekidir?",
+  "options": [
+   "Çekim eki",
+   "İyelik eki",
+   "Hal eki",
+   "Yapım eki",
+   "Çoğul eki"
+  ],
+  "answer": 3,
+  "explanation": "-li isimden sıfat yapar."
+ },
+ {
+  "id": "tr500",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Evlerimiz” sözcüğünde ekler sırasıyla hangisidir?",
+  "options": [
+   "Çekim, yapım",
+   "Yapım, çekim",
+   "Hal, çoğul",
+   "Çoğul, iyelik",
+   "İyelik, çoğul"
+  ],
+  "answer": 3,
+  "explanation": "ev-ler-imiz."
+ },
+ {
+  "id": "tr501",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gideceğim” sözcüğündeki kişi eki hangisidir?",
+  "options": [
+   "-im",
+   "-eceğ",
+   "-ecek",
+   "-ec",
+   "-ceğ"
+  ],
+  "answer": 0,
+  "explanation": "1. tekil kişi eki."
+ },
+ {
+  "id": "tr502",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yazarlar” sözcüğünde kök hangisidir?",
+  "options": [
+   "Ar",
+   "Yazarlar",
+   "Yazar",
+   "Lar",
+   "Yaz"
+  ],
+  "answer": 4,
+  "explanation": "Yaz-ar-lar."
+ },
+ {
+  "id": "tr503",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bilgisayar” sözcüğü hangi yolla oluşmuştur?",
+  "options": [
+   "Ses türemesi",
+   "Kısaltma",
+   "Birleşme",
+   "Yansıma",
+   "Türetme"
+  ],
+  "answer": 2,
+  "explanation": "Bilgi + say + ar."
+ },
+ {
+  "id": "tr504",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözyaşı” sözcüğü hangi türdendir?",
+  "options": [
+   "Yansıma",
+   "Kısaltma",
+   "Basit",
+   "Türemiş",
+   "Bileşik sözcük"
+  ],
+  "answer": 4,
+  "explanation": "Göz + yaş + ı."
+ },
+ {
+  "id": "tr505",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Karayolu” sözcüğü hangi tür bileşiktir?",
+  "options": [
+   "Kaynaşmış bileşik",
+   "Kaynaşmamış bileşik",
+   "Basit",
+   "Yansıma",
+   "Türemiş"
+  ],
+  "answer": 1,
+  "explanation": "Kara + yol + u, ses değişimi yok."
+ },
+ {
+  "id": "tr506",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hanımeli” sözcüğü hangi tür bileşiktir?",
+  "options": [
+   "Türemiş",
+   "Yansıma",
+   "Basit",
+   "Kaynaşmış bileşik",
+   "Kaynaşmamış bileşik"
+  ],
+  "answer": 3,
+  "explanation": "Hanım + eli kaynaşmıştır."
+ },
+ {
+  "id": "tr507",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Cık cık” sözü hangi türdendir?",
+  "options": [
+   "Zamir",
+   "Edat",
+   "Sıfat",
+   "Bağlaç",
+   "Yansıma"
+  ],
+  "answer": 4,
+  "explanation": "Ses taklidi."
+ },
+ {
+  "id": "tr508",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Altın” sözcüğü hangi cümlede mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Altın yüzük taktı.",
+   "Altın madeni açıldı.",
+   "Altın kolye aldı.",
+   "Altının fiyatı arttı.",
+   "Altın gibi bir kalbi var."
+  ],
+  "answer": 4,
+  "explanation": "Değerli olma anlamında mecaz."
+ },
+ {
+  "id": "tr509",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Taş gibi” sözü hangi anlamı verir?",
+  "options": [
+   "Çok hafif",
+   "Çok sert",
+   "Çok yumuşak",
+   "Çok renkli",
+   "Çok tatlı"
+  ],
+  "answer": 1,
+  "explanation": "Benzetme."
+ },
+ {
+  "id": "tr510",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Aslan gibi” sözü hangi anlamı verir?",
+  "options": [
+   "Çirkin",
+   "Korkak",
+   "Zayıf",
+   "Yavaş",
+   "Güçlü ve cesur"
+  ],
+  "answer": 4,
+  "explanation": "Cesaret ve güç."
+ },
+ {
+  "id": "tr511",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ayağını denk al.” sözünün anlamı nedir?",
+  "options": [
+   "Ayakkabı al",
+   "Dikkatli ol",
+   "Sakin kal",
+   "Dur",
+   "Koş"
+  ],
+  "answer": 1,
+  "explanation": "Uyarı sözüdür."
+ },
+ {
+  "id": "tr512",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gözü pek” deyimi neyi anlatır?",
+  "options": [
+   "Uykulu",
+   "Göz doktoru",
+   "Korkusuz",
+   "Gözü ağrıyan",
+   "Mutsuz"
+  ],
+  "answer": 2,
+  "explanation": "Cesaret."
+ },
+ {
+  "id": "tr513",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“El üstünde tutmak” deyimi ne demektir?",
+  "options": [
+   "El ele vermek",
+   "Dokunmak",
+   "Taşımak",
+   "Eli uzatmak",
+   "Çok değer vermek"
+  ],
+  "answer": 4,
+  "explanation": "Çok sevip saygı göstermek."
+ },
+ {
+  "id": "tr514",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kulağı delik” deyimi ne demektir?",
+  "options": [
+   "Her şeyi duyan",
+   "Sağır",
+   "Kulak hastalığı",
+   "Takı takan",
+   "Uykucu"
+  ],
+  "answer": 0,
+  "explanation": "Duyumlara açık."
+ },
+ {
+  "id": "tr515",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisinde abartma sanatı vardır?",
+  "options": [
+   "Bugün hava güzel.",
+   "Kapıyı kapattı.",
+   "Ders çalıştı.",
+   "Eve gitti.",
+   "Dünyayı başıma yıktılar."
+  ],
+  "answer": 4,
+  "explanation": "Aşırı büyütme."
+ },
+ {
+  "id": "tr516",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Anne, ben geldim.” cümlesinde virgülün görevi nedir?",
+  "options": [
+   "Sıralamak",
+   "Ünlem",
+   "Soru",
+   "Seslenme sözünü ayırmak",
+   "Alıntı"
+  ],
+  "answer": 3,
+  "explanation": "Hitap için virgül."
+ },
+ {
+  "id": "tr517",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümledeki sıralı sözcükleri ayırmak için hangi işaret kullanılır?",
+  "options": [
+   "Ünlem",
+   "Nokta",
+   "Soru işareti",
+   "Virgül",
+   "Tırnak"
+  ],
+  "answer": 3,
+  "explanation": "Elma, armut, muz."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -46155,6 +46440,351 @@
   "explanation": "Test edilebilirlik bilimselliğin ölçütüdür."
  },
  {
+  "id": "sb578",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'de çok partili hayata geçiş hangi yıllarda yaşanmıştır?",
+  "options": [
+   "1930",
+   "1946",
+   "1938",
+   "1960",
+   "1923"
+  ],
+  "answer": 1,
+  "explanation": "1946'da çok partili seçimlere girildi."
+ },
+ {
+  "id": "sb579",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'nin ilk Cumhurbaşkanı kimdir?",
+  "options": [
+   "Fevzi Çakmak",
+   "Mustafa Kemal Atatürk",
+   "Celal Bayar",
+   "Cemal Gürsel",
+   "İsmet İnönü"
+  ],
+  "answer": 1,
+  "explanation": "1923'te cumhurbaşkanı seçildi."
+ },
+ {
+  "id": "sb580",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ten sonra Cumhurbaşkanı seçilen kişi kimdir?",
+  "options": [
+   "Celal Bayar",
+   "İsmet İnönü",
+   "Adnan Menderes",
+   "Refik Saydam",
+   "Cemal Gürsel"
+  ],
+  "answer": 1,
+  "explanation": "1938'de seçildi."
+ },
+ {
+  "id": "sb581",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk Başbakan kimdir?",
+  "options": [
+   "Ali Fuat Cebesoy",
+   "Fethi Okyar",
+   "İsmet İnönü",
+   "Celal Bayar",
+   "Rauf Orbay"
+  ],
+  "answer": 2,
+  "explanation": "1923'te ilk hükümeti kurdu."
+ },
+ {
+  "id": "sb582",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet dönemi ilk anayasası hangi yıl kabul edildi?",
+  "options": [
+   "1923",
+   "1921",
+   "1982",
+   "1924",
+   "1961"
+  ],
+  "answer": 3,
+  "explanation": "1924 Anayasası."
+ },
+ {
+  "id": "sb583",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "1921 Anayasası'nın temel ilkesi hangisidir?",
+  "options": [
+   "Meclis yok",
+   "Egemenlik kayıtsız şartsız milletindir",
+   "Saltanat korunur",
+   "Mandacılık kabul",
+   "Yönetim padişahta"
+  ],
+  "answer": 1,
+  "explanation": "Millî egemenlik."
+ },
+ {
+  "id": "sb584",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Saltanat hangi yıl kaldırıldı?",
+  "options": [
+   "1923",
+   "1920",
+   "1921",
+   "1924",
+   "1922"
+  ],
+  "answer": 4,
+  "explanation": "1 Kasım 1922."
+ },
+ {
+  "id": "sb585",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'de ilk kez kadınlar belediye seçimlerine hangi yıl katıldı?",
+  "options": [
+   "1926",
+   "1923",
+   "1938",
+   "1930",
+   "1934"
+  ],
+  "answer": 3,
+  "explanation": "Belediye seçimlerinde 1930'da."
+ },
+ {
+  "id": "sb586",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Büyük Millet Meclisi'nin ilk başkanı kimdir?",
+  "options": [
+   "Kazım Karabekir",
+   "İsmet İnönü",
+   "Fevzi Çakmak",
+   "Refet Bele",
+   "Mustafa Kemal"
+  ],
+  "answer": 4,
+  "explanation": "TBMM'nin ilk başkanı Mustafa Kemal'dir."
+ },
+ {
+  "id": "sb587",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Gece-gündüz süresinin eşit olduğu tarih hangisidir?",
+  "options": [
+   "21 Mart",
+   "21 Haziran",
+   "1 Mayıs",
+   "22 Aralık",
+   "1 Ocak"
+  ],
+  "answer": 0,
+  "explanation": "Ekinoks 21 Mart ve 23 Eylül."
+ },
+ {
+  "id": "sb588",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Güneş ışınlarının Yengeç Dönencesi'ne dik geldiği tarih hangisidir?",
+  "options": [
+   "23 Eylül",
+   "21 Mart",
+   "1 Ocak",
+   "21 Haziran",
+   "22 Aralık"
+  ],
+  "answer": 3,
+  "explanation": "Yaz gündönümü."
+ },
+ {
+  "id": "sb589",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Oğlak Dönencesi hangi enlemdedir?",
+  "options": [
+   "23° 27' Kuzey",
+   "66° 33' Güney",
+   "23° 27' Güney",
+   "0°",
+   "90° Güney"
+  ],
+  "answer": 2,
+  "explanation": "Güney yarım kürede."
+ },
+ {
+  "id": "sb590",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Yengeç Dönencesi hangi enlemdedir?",
+  "options": [
+   "66° 33' Kuzey",
+   "0°",
+   "23° 27' Kuzey",
+   "23° 27' Güney",
+   "90° Kuzey"
+  ],
+  "answer": 2,
+  "explanation": "Kuzey yarım kürede."
+ },
+ {
+  "id": "sb591",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kutup dairesi kaç enlemdedir?",
+  "options": [
+   "23° 27'",
+   "90°",
+   "45°",
+   "66° 33'",
+   "0°"
+  ],
+  "answer": 3,
+  "explanation": "Kutup daireleri 66°33'tedir."
+ },
+ {
+  "id": "sb592",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kuzey Kutbu hangi enlemdedir?",
+  "options": [
+   "0°",
+   "45° Kuzey",
+   "23° 27' Kuzey",
+   "66° 33' Kuzey",
+   "90° Kuzey"
+  ],
+  "answer": 4,
+  "explanation": "En kuzey nokta."
+ },
+ {
+  "id": "sb593",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı boylamdaki iki noktanın yerel saati nasıldır?",
+  "options": [
+   "Farklıdır",
+   "Aynıdır",
+   "Sürekli değişir",
+   "Sıfırdır",
+   "Gece gündüz"
+  ],
+  "answer": 1,
+  "explanation": "Aynı meridyen aynı yerel saat."
+ },
+ {
+  "id": "sb594",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Boylam başına yerel saat farkı kaç dakikadır?",
+  "options": [
+   "2",
+   "1",
+   "15",
+   "4",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "1° = 4 dakika."
+ },
+ {
+  "id": "sb595",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "15° boylam farkı kaç saat fark yaratır?",
+  "options": [
+   "2",
+   "12",
+   "15",
+   "1",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "15 × 4 = 60 dakika."
+ },
+ {
+  "id": "sb596",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin orta noktası olarak genellikle hangi meridyen alınır?",
+  "options": [
+   "90° Doğu",
+   "180°",
+   "35° Doğu",
+   "0°",
+   "30° Batı"
+  ],
+  "answer": 2,
+  "explanation": "Ortalama 35° doğu."
+ },
+ {
+  "id": "sb597",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ezan hangi namaz vakitlerinde okunur?",
+  "options": [
+   "Yalnız bayram",
+   "Yalnız sabah",
+   "Her saat",
+   "Beş vakit",
+   "Yalnız cuma"
+  ],
+  "answer": 3,
+  "explanation": "Beş vakit namaz için okunur."
+ },
+ {
+  "id": "sb598",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'in vefat ettiği şehir hangisidir?",
+  "options": [
+   "Taif",
+   "Medine",
+   "Kudüs",
+   "Mekke",
+   "Şam"
+  ],
+  "answer": 1,
+  "explanation": "632'de Medine'de vefat etti."
+ },
+ {
+  "id": "sb599",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Gerçekliği duyularla algılanan dünyadan ayrı bir ‘idealar dünyası’ olarak açıklayan filozof kimdir?",
+  "options": [
+   "Aristoteles",
+   "Platon",
+   "Epiküros",
+   "Thales",
+   "Hume"
+  ],
+  "answer": 1,
+  "explanation": "İdealar kuramı Platon'undur."
+ },
+ {
+  "id": "sb600",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Bildiğim tek şey, hiçbir şey bilmediğimdir.” sözü kime aittir?",
+  "options": [
+   "Kant",
+   "Platon",
+   "Aristoteles",
+   "Sokrates",
+   "Descartes"
+  ],
+  "answer": 3,
+  "explanation": "Sokrates'in bilgelik anlayışı."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -54418,6 +55048,366 @@
   ],
   "answer": 2,
   "explanation": "Ametaller paylaşım yapar."
+ },
+ {
+  "id": "fn552",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 40 N kuvvetle 3 m çekiliyorsa yapılan iş kaç J'dür?",
+  "options": [
+   "1200",
+   "13",
+   "37",
+   "43",
+   "120"
+  ],
+  "answer": 4,
+  "explanation": "W = F · x = 40 · 3 = 120 J."
+ },
+ {
+  "id": "fn553",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "60 J işi 5 saniyede yapan gücün değeri kaç W'tır?",
+  "options": [
+   "300",
+   "65",
+   "12",
+   "55",
+   "0,08"
+  ],
+  "answer": 2,
+  "explanation": "P = W / t = 60 / 5 = 12 W."
+ },
+ {
+  "id": "fn554",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 10 m/s ve kütlesi 2 kg olan cismin kinetik enerjisi kaç J'dür?",
+  "options": [
+   "20",
+   "100",
+   "50",
+   "200",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Ek = ½ m v² = ½ · 2 · 100 = 100 J."
+ },
+ {
+  "id": "fn555",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cisim 5 m yükseğe çıkarılırsa potansiyel enerjisi kaç J'dür? (g = 10)",
+  "options": [
+   "200",
+   "50",
+   "10",
+   "100",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m g h = 2 · 10 · 5 = 100 J."
+ },
+ {
+  "id": "fn556",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 2 g/cm³, hacmi 5 cm³ olan cismin kütlesi kaç gramdır?",
+  "options": [
+   "25",
+   "0,4",
+   "7",
+   "2,5",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "m = d · V = 2 · 5 = 10 g."
+ },
+ {
+  "id": "fn557",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 20 g, hacmi 5 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+  "options": [
+   "0,25",
+   "15",
+   "100",
+   "25",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "d = 20 / 5 = 4."
+ },
+ {
+  "id": "fn558",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir kuvvetin 4 m²'lik yüzeye uyguladığı basınç 10 Pa ise kuvvet kaç N'dur?",
+  "options": [
+   "0,4",
+   "14",
+   "6",
+   "40",
+   "2,5"
+  ],
+  "answer": 3,
+  "explanation": "F = P · A = 10 · 4 = 40 N."
+ },
+ {
+  "id": "fn559",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 V gerilim ve 4 Ω dirençten geçen akım kaç A'dır?",
+  "options": [
+   "48",
+   "3",
+   "16",
+   "0,33",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "I = V / R = 12 / 4 = 3 A."
+ },
+ {
+  "id": "fn560",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı 2 Ω ve 3 Ω dirençlerin eşdeğeri kaç Ω'dur?",
+  "options": [
+   "1",
+   "2,5",
+   "6",
+   "1,2",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada toplanır."
+ },
+ {
+  "id": "fn561",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paralel bağlı 6 Ω ve 3 Ω dirençlerin eşdeğeri kaç Ω'dur?",
+  "options": [
+   "4,5",
+   "9",
+   "2",
+   "3",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "1/R = 1/6 + 1/3 = 1/2 ⇒ R = 2 Ω."
+ },
+ {
+  "id": "fn562",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi mayozla ilgili doğrudur?",
+  "options": [
+   "Kromozom sayısı yarıya iner",
+   "Yalnız vücut hücrelerinde olur",
+   "Kromozom sayısı iki katına çıkar",
+   "Hücre sayısı eşit kalır",
+   "Hücre ölür"
+  ],
+  "answer": 0,
+  "explanation": "Mayozda n kromozomlu gametler oluşur."
+ },
+ {
+  "id": "fn563",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mitoz bölünme sonucunda kaç hücre oluşur?",
+  "options": [
+   "16",
+   "8",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Bir hücre iki yavru hücre verir."
+ },
+ {
+  "id": "fn564",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mayoz bölünme sonucunda kaç hücre oluşur?",
+  "options": [
+   "2",
+   "8",
+   "4",
+   "1",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Bir hücreden dört hücre oluşur."
+ },
+ {
+  "id": "fn565",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi eşeysiz üreme yöntemidir?",
+  "options": [
+   "Tomurcuklanma",
+   "Döllenme",
+   "Gamet birleşmesi",
+   "Dış döllenme",
+   "Mayoz"
+  ],
+  "answer": 0,
+  "explanation": "Hidra tomurcuklanır."
+ },
+ {
+  "id": "fn566",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi canlı grupları binary fisyonla çoğalır?",
+  "options": [
+   "Bakteriler",
+   "Sürüngenler",
+   "Memeliler",
+   "Kuşlar",
+   "Çiçekli bitkiler"
+  ],
+  "answer": 0,
+  "explanation": "Basit bölünme yaparlar."
+ },
+ {
+  "id": "fn567",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda döllenme nerede gerçekleşir?",
+  "options": [
+   "Mide",
+   "Yumurtalık",
+   "Yumurta kanalı",
+   "Vajina",
+   "Rahim"
+  ],
+  "answer": 2,
+  "explanation": "Genellikle yumurta kanalında olur."
+ },
+ {
+  "id": "fn568",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Embriyonun geliştiği organ hangisidir?",
+  "options": [
+   "Yumurta kanalı",
+   "Mide",
+   "Rahim",
+   "Yumurtalık",
+   "Böbrek"
+  ],
+  "answer": 2,
+  "explanation": "Gelişme rahimde olur."
+ },
+ {
+  "id": "fn569",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde çiçeğin dişi organı hangisidir?",
+  "options": [
+   "Stamen",
+   "Pistil",
+   "Çanak yaprak",
+   "Taç yaprak",
+   "Polen"
+  ],
+  "answer": 1,
+  "explanation": "Pistil dişi organdır."
+ },
+ {
+  "id": "fn570",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Polenlerin taşınmasında hangisi rol oynar?",
+  "options": [
+   "Toprak",
+   "Böcekler ve rüzgar",
+   "Yağmur kar yalnız",
+   "Mineral",
+   "Işık"
+  ],
+  "answer": 1,
+  "explanation": "Tozlaşma bunlarla olur."
+ },
+ {
+  "id": "fn571",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir elementin kütle numarası neye eşittir?",
+  "options": [
+   "Nötron sayısı",
+   "Proton + nötron sayısı",
+   "Proton sayısı",
+   "Atom numarası",
+   "Elektron sayısı"
+  ],
+  "answer": 1,
+  "explanation": "Nükleon sayısıdır."
+ },
+ {
+  "id": "fn572",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "6 protonlu elementin sembolü nedir?",
+  "options": [
+   "N",
+   "C",
+   "H",
+   "B",
+   "O"
+  ],
+  "answer": 1,
+  "explanation": "Atom numarası 6 karbondur."
+ },
+ {
+  "id": "fn573",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "8 protonlu elementin sembolü nedir?",
+  "options": [
+   "F",
+   "Ne",
+   "C",
+   "N",
+   "O"
+  ],
+  "answer": 4,
+  "explanation": "Atom numarası 8 oksijendir."
+ },
+ {
+  "id": "fn574",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan element hangisidir?",
+  "options": [
+   "Potasyum",
+   "Lityum",
+   "Sodyum",
+   "Magnezyum",
+   "Neon"
+  ],
+  "answer": 2,
+  "explanation": "Na'nın atom numarası 11'dir."
+ },
+ {
+  "id": "fn575",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan element hangisidir?",
+  "options": [
+   "Flor",
+   "Argon",
+   "Kükürt",
+   "Brom",
+   "Klor"
+  ],
+  "answer": 4,
+  "explanation": "Cl'nin atom numarası 17'dir."
  },
  {
   "id": "fg001",
