@@ -6030,6 +6030,306 @@
   "explanation": "Bildirme cümlesi noktayla biter."
  },
  {
+  "id": "tr403",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitap okumayı severim.” cümlesinde yüklem hangisidir?",
+  "options": [
+   "Severim",
+   "Okumayı",
+   "Kitap okumayı",
+   "Yoktur",
+   "Kitap"
+  ],
+  "answer": 0,
+  "explanation": "Cümlenin yüklemi severim'dir."
+ },
+ {
+  "id": "tr404",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi birleşik cümledir?",
+  "options": [
+   "Yağmur yağınca eve gitti.",
+   "Kapı kapandı.",
+   "Eve gitti.",
+   "Çocuk oynuyor.",
+   "Hava güzel."
+  ],
+  "answer": 0,
+  "explanation": "Yan cümlecik içeren cümle birleşiktir."
+ },
+ {
+  "id": "tr405",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisi sıralı cümledir?",
+  "options": [
+   "Hava güzel.",
+   "Sınavı geçti.",
+   "Eve gitti.",
+   "Gelince oturdu.",
+   "Geldi, oturdu, bekledi."
+  ],
+  "answer": 4,
+  "explanation": "Birden fazla yargı virgüllerle sıralanmıştır."
+ },
+ {
+  "id": "tr406",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözlük” sözcüğü hangi yolla türemiştir?",
+  "options": [
+   "Yapım ekiyle",
+   "Birleşme",
+   "Ses türemesi",
+   "Kısaltma",
+   "Yansıma"
+  ],
+  "answer": 0,
+  "explanation": "Göz + lük yapım ekiyle türemiştir."
+ },
+ {
+  "id": "tr407",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Şırıl şırıl” sözü hangi türdendir?",
+  "options": [
+   "Yansıma sözcük",
+   "Zıt anlamlı",
+   "Eş anlamlı",
+   "Ünlem",
+   "Bileşik"
+  ],
+  "answer": 0,
+  "explanation": "Doğadaki sesi taklit eder."
+ },
+ {
+  "id": "tr408",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Annem çok güzel yemek yapar.” cümlesinde “çok” hangi görevdedir?",
+  "options": [
+   "Zamir",
+   "İsim",
+   "Edat",
+   "Sıfat",
+   "Zarf"
+  ],
+  "answer": 4,
+  "explanation": "Sıfatı niteleyen zarftır."
+ },
+ {
+  "id": "tr409",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hiç kimse gelmedi.” cümlesinde “kimse” hangi türdendir?",
+  "options": [
+   "Soru zamiri",
+   "Belgisiz zamir",
+   "Kişi zamiri",
+   "İşaret zamiri",
+   "Sıfat"
+  ],
+  "answer": 1,
+  "explanation": "Kimse belgisiz zamirdir."
+ },
+ {
+  "id": "tr410",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bunu kim yaptı?” cümlesinde “kim” hangi türdedir?",
+  "options": [
+   "Belgisiz zamir",
+   "Kişi zamiri",
+   "Sıfat",
+   "Soru zamiri",
+   "İşaret zamiri"
+  ],
+  "answer": 3,
+  "explanation": "Soru bildiren zamirdir."
+ },
+ {
+  "id": "tr411",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ağaç”, “kuş”, “masa” sözcükleri aşağıdakilerden hangisidir?",
+  "options": [
+   "Özel isim",
+   "Zamir",
+   "Somut isim",
+   "Topluluk ismi",
+   "Soyut isim"
+  ],
+  "answer": 2,
+  "explanation": "Duyularla algılanır."
+ },
+ {
+  "id": "tr412",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Sevgi”, “umut”, “korku” hangi tür isimdir?",
+  "options": [
+   "Zamir",
+   "Topluluk ismi",
+   "Özel isim",
+   "Soyut isim",
+   "Somut isim"
+  ],
+  "answer": 3,
+  "explanation": "Gözle görülmez, düşünülür."
+ },
+ {
+  "id": "tr413",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Yazarın ana düşünceyi verirken kullandığı yol” hangisidir?",
+  "options": [
+   "Dil bilgisi",
+   "Yazım",
+   "Ses olayı",
+   "Noktalama",
+   "Anlatım biçimi"
+  ],
+  "answer": 4,
+  "explanation": "Anlatım biçimi metin kurma yoludur."
+ },
+ {
+  "id": "tr414",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kış gelince bütün doğa sessizliğe büründü.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Kişileştirme",
+   "Abartma",
+   "Konuşturma",
+   "Benzetme",
+   "Karşıtlık"
+  ],
+  "answer": 0,
+  "explanation": "Doğaya insan özelliği verilmiştir."
+ },
+ {
+  "id": "tr415",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Bu ev bana zindan gibi geliyor.” cümlesinde “ev” neyle karşılaştırılmıştır?",
+  "options": [
+   "Oda",
+   "Zindan",
+   "Kule",
+   "Bahçe",
+   "Saray"
+  ],
+  "answer": 1,
+  "explanation": "Benzetmede benzeyen ev, kendisine benzetilen zindan."
+ },
+ {
+  "id": "tr416",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisi eleştiri içerir?",
+  "options": [
+   "Ali geldi.",
+   "Bu proje yeterince hazırlanmamış.",
+   "Su kaynadı.",
+   "Toplantı başladı.",
+   "Hava güzeldi."
+  ],
+  "answer": 1,
+  "explanation": "Olumsuz değerlendirme eleştiridir."
+ },
+ {
+  "id": "tr417",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gözlerinin içi gülüyordu.” sözü hangi anlamdadır?",
+  "options": [
+   "Güldü",
+   "Üzgündü",
+   "Bakıyordu",
+   "Çok mutluydu",
+   "Uyuyordu"
+  ],
+  "answer": 3,
+  "explanation": "Mecaz anlamdır."
+ },
+ {
+  "id": "tr418",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Elini taşın altına koymak” deyiminin anlamı nedir?",
+  "options": [
+   "Oyun oynamak",
+   "Kaçmak",
+   "Sorumluluk almak",
+   "Taş taşımak",
+   "Korkmak"
+  ],
+  "answer": 2,
+  "explanation": "Zor durumda sorumluluk üstlenmek."
+ },
+ {
+  "id": "tr419",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ağzı kulaklarına varmak” deyimi ne demektir?",
+  "options": [
+   "Çok üzülmek",
+   "Çok yemek",
+   "Çok konuşmak",
+   "Çok sevinmek",
+   "Çok korkmak"
+  ],
+  "answer": 3,
+  "explanation": "Büyük bir neşeyi gösterir."
+ },
+ {
+  "id": "tr420",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Göz yummak” deyimi ne anlama gelir?",
+  "options": [
+   "Bakmak",
+   "Uyumak",
+   "Kaçmak",
+   "Görmezden gelmek",
+   "Ağlamak"
+  ],
+  "answer": 3,
+  "explanation": "Bir hatayı bilerek fark etmemek."
+ },
+ {
+  "id": "tr421",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Bak, şimdi anlıyorum” cümlesinde virgülün görevi nedir?",
+  "options": [
+   "Alıntı yapmak",
+   "Soru sormak",
+   "Açıklamak",
+   "Hitap ve seslenme sözünü ayırmak",
+   "Sıralamak"
+  ],
+  "answer": 3,
+  "explanation": "Bak, seslenme/uyarı sözüdür."
+ },
+ {
+  "id": "tr422",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle içinde açıklayıcı bilgiyi ayırmak için kullanılan işaret hangisidir?",
+  "options": [
+   "İki nokta",
+   "Ünlem",
+   "Nokta",
+   "Parantez",
+   "Soru işareti"
+  ],
+  "answer": 3,
+  "explanation": "Parantez açıklayıcı bilgi için kullanılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -43005,6 +43305,351 @@
   "explanation": "Aristo mantığı sistemleştirdi."
  },
  {
+  "id": "sb464",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harzemşahlar hangi Moğol hükümdarı tarafından yıkıldı?",
+  "options": [
+   "Batu",
+   "Cengiz Han",
+   "Timur",
+   "Hülagü",
+   "Kubilay"
+  ],
+  "answer": 1,
+  "explanation": "Cengiz Han Harzemşahları yıktı."
+ },
+ {
+  "id": "sb465",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk Türk-İslam devleti kabul edilen Karahanlılar'ın başkenti hangisidir?",
+  "options": [
+   "Şam",
+   "Bursa",
+   "Kaşgar",
+   "Bağdat",
+   "Ankara"
+  ],
+  "answer": 2,
+  "explanation": "Karahanlılar Kaşgar ve Balasagun'da yönetildi."
+ },
+ {
+  "id": "sb466",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kutadgu Bilig kimin eseridir?",
+  "options": [
+   "Ahmet Yesevi",
+   "Farabi",
+   "Yusuf Has Hacib",
+   "Kaşgarlı Mahmut",
+   "Yunus Emre"
+  ],
+  "answer": 2,
+  "explanation": "Karahanlı döneminde yazıldı."
+ },
+ {
+  "id": "sb467",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Divanü Lügati't-Türk kimin eseridir?",
+  "options": [
+   "Kaşgarlı Mahmut",
+   "Yusuf Has Hacib",
+   "Nizamülmülk",
+   "Ali Şir Nevai",
+   "Gazali"
+  ],
+  "answer": 0,
+  "explanation": "İlk Türkçe sözlüktür."
+ },
+ {
+  "id": "sb468",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mevlana hangi şehirde yaşamıştır?",
+  "options": [
+   "Sivas",
+   "Edirne",
+   "Konya",
+   "Kayseri",
+   "Bursa"
+  ],
+  "answer": 2,
+  "explanation": "Mevlana Konya'da yaşadı."
+ },
+ {
+  "id": "sb469",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yunus Emre hangi dilde şiir yazmıştır?",
+  "options": [
+   "Latince",
+   "Arapça",
+   "Türkçe",
+   "Rumca",
+   "Farsça"
+  ],
+  "answer": 2,
+  "explanation": "Sade Türkçeyle yazdı."
+ },
+ {
+  "id": "sb470",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Rönesans hangi ülkede başlamıştır?",
+  "options": [
+   "İspanya",
+   "Fransa",
+   "Almanya",
+   "İtalya",
+   "İngiltere"
+  ],
+  "answer": 3,
+  "explanation": "Rönesans 14. yüzyılda İtalya'da başladı."
+ },
+ {
+  "id": "sb471",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Coğrafi Keşiflerde Amerika'yı keşfeden denizci kimdir?",
+  "options": [
+   "Macellan",
+   "Vasco da Gama",
+   "Kristof Kolomb",
+   "Marco Polo",
+   "Bartolomeu Dias"
+  ],
+  "answer": 2,
+  "explanation": "1492'de Amerika'ya ulaştı."
+ },
+ {
+  "id": "sb472",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Reform hareketini başlatan kişi kimdir?",
+  "options": [
+   "Kopernik",
+   "Martin Luther",
+   "Papa",
+   "Erasmus",
+   "Calvin"
+  ],
+  "answer": 1,
+  "explanation": "1517'de Luther reformu başlattı."
+ },
+ {
+  "id": "sb473",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet döneminde Medeni Kanun hangi yıl kabul edildi?",
+  "options": [
+   "1934",
+   "1924",
+   "1926",
+   "1923",
+   "1928"
+  ],
+  "answer": 2,
+  "explanation": "Medeni Kanun 1926'da kabul edildi."
+ },
+ {
+  "id": "sb474",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu hangi yıl çıkarıldı?",
+  "options": [
+   "1923",
+   "1928",
+   "1926",
+   "1934",
+   "1938"
+  ],
+  "answer": 3,
+  "explanation": "Atatürk soyadı 1934'te alındı."
+ },
+ {
+  "id": "sb475",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin yüzölçümü yaklaşık kaç km²'dir?",
+  "options": [
+   "1 milyon",
+   "500 bin",
+   "300 bin",
+   "780 bin",
+   "1,5 milyon"
+  ],
+  "answer": 3,
+  "explanation": "Yaklaşık 783 bin km²'dir."
+ },
+ {
+  "id": "sb476",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en fazla orman bulunan bölge hangisidir?",
+  "options": [
+   "Doğu Anadolu",
+   "Ege",
+   "Karadeniz",
+   "İç Anadolu",
+   "Güneydoğu"
+  ],
+  "answer": 2,
+  "explanation": "Karadeniz'de yağış ve orman çoktur."
+ },
+ {
+  "id": "sb477",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de sanayinin en yoğun olduğu bölge hangisidir?",
+  "options": [
+   "Karadeniz",
+   "Güneydoğu",
+   "İç Anadolu",
+   "Doğu Anadolu",
+   "Marmara"
+  ],
+  "answer": 4,
+  "explanation": "Marmara sanayinin merkezidir."
+ },
+ {
+  "id": "sb478",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de hayvancılık en çok hangi bölgede yapılır?",
+  "options": [
+   "Akdeniz kıyısı",
+   "Marmara",
+   "Doğu Anadolu",
+   "Karadeniz kıyısı",
+   "Ege"
+  ],
+  "answer": 2,
+  "explanation": "Geniş meralar vardır."
+ },
+ {
+  "id": "sb479",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de bor madeni hangi ilimizde çıkarılır?",
+  "options": [
+   "Rize",
+   "Antalya",
+   "Adana",
+   "Mersin",
+   "Balıkesir"
+  ],
+  "answer": 4,
+  "explanation": "Balıkesir ve Eskişehir bor ile bilinir."
+ },
+ {
+  "id": "sb480",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi enerji kaynağında Türkiye zengin sayılır?",
+  "options": [
+   "Kömür",
+   "Jeotermal",
+   "Uranyum",
+   "Doğalgaz",
+   "Petrol"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye jeotermalde Avrupa'nın ilk sıralarındadır."
+ },
+ {
+  "id": "sb481",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en önemli taşkömürü havzası hangisidir?",
+  "options": [
+   "Seyitömer",
+   "Zonguldak",
+   "Soma",
+   "Elbistan",
+   "Tunçbilek"
+  ],
+  "answer": 1,
+  "explanation": "Zonguldak taşkömürü çıkarır."
+ },
+ {
+  "id": "sb482",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya nüfusunun en kalabalık ülkesi Asya'da hangisidir?",
+  "options": [
+   "Japonya",
+   "Brezilya",
+   "Rusya",
+   "Hindistan",
+   "Mısır"
+  ],
+  "answer": 3,
+  "explanation": "Hindistan ve Çin dünyada en kalabalıktır."
+ },
+ {
+  "id": "sb483",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kadir Gecesi hangi ayda yer alır?",
+  "options": [
+   "Şaban",
+   "Receb",
+   "Zilhicce",
+   "Ramazan",
+   "Muharrem"
+  ],
+  "answer": 3,
+  "explanation": "Kur'an Kadir Gecesinde indirilmeye başlandı."
+ },
+ {
+  "id": "sb484",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İlk vahiy nerede gelmiştir?",
+  "options": [
+   "Arafat",
+   "Mescid-i Nebevi",
+   "Hira Mağarası",
+   "Sevr Mağarası",
+   "Kabe"
+  ],
+  "answer": 2,
+  "explanation": "İlk âyetler Hira'da geldi."
+ },
+ {
+  "id": "sb485",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Thales hangi maddeyi evrenin ilk maddesi sayar?",
+  "options": [
+   "Toprak",
+   "Ateş",
+   "Sayı",
+   "Hava",
+   "Su"
+  ],
+  "answer": 4,
+  "explanation": "Thales için arkhe sudur."
+ },
+ {
+  "id": "sb486",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon'un kurduğu okulun adı nedir?",
+  "options": [
+   "Akademia",
+   "Stoa",
+   "Atina meclisi",
+   "Lykeion",
+   "Bahçe"
+  ],
+  "answer": 0,
+  "explanation": "Platon Akademia'yı kurdu."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -49423,6 +50068,366 @@
   ],
   "answer": 0,
   "explanation": "Demir mıknatıs tarafından çekilir."
+ },
+ {
+  "id": "fn429",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin hızının zamanla düzgün artmasına ne denir?",
+  "options": [
+   "Düzgün hızlanan hareket",
+   "Dairesel hareket",
+   "Sabit hızlı hareket",
+   "Serbest bırakma",
+   "Yavaşlama"
+  ],
+  "answer": 0,
+  "explanation": "Hız eşit aralıklarla eşit miktarda artar."
+ },
+ {
+  "id": "fn430",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hız-zaman grafiğinin altında kalan alan neyi verir?",
+  "options": [
+   "Enerjiyi",
+   "Kütleyi",
+   "Kuvveti",
+   "İvmeyi",
+   "Yer değiştirmeyi"
+  ],
+  "answer": 4,
+  "explanation": "Alan yer değiştirmeye eşittir."
+ },
+ {
+  "id": "fn431",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İvme birimi hangisidir?",
+  "options": [
+   "kg",
+   "J",
+   "m/s",
+   "m/s²",
+   "N"
+  ],
+  "answer": 3,
+  "explanation": "İvme hızdaki değişimdir."
+ },
+ {
+  "id": "fn432",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Eşit kollu terazide kütleler eşitse terazi nasıl olur?",
+  "options": [
+   "Sağa yatar",
+   "Sola yatar",
+   "Kırılır",
+   "Dengede kalır",
+   "Döner"
+  ],
+  "answer": 3,
+  "explanation": "Eşit kütle eşit ağırlık demektir."
+ },
+ {
+  "id": "fn433",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldıraçta kuvvet kazancı neye bağlıdır?",
+  "options": [
+   "Kuvvet kolunun uzunluğuna",
+   "Rengine",
+   "Hacmine",
+   "Kütleye",
+   "Sıcaklığa"
+  ],
+  "answer": 0,
+  "explanation": "Kuvvet kolu uzadıkça gereken kuvvet azalır."
+ },
+ {
+  "id": "fn434",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit makara ne sağlar?",
+  "options": [
+   "Kuvvetin yönünü değiştirir",
+   "Enerji üretir",
+   "İşi azaltır",
+   "Hızı iki katına çıkarır",
+   "Kuvvet kazancı verir"
+  ],
+  "answer": 0,
+  "explanation": "Sabit makara yalnızca yön değiştirir."
+ },
+ {
+  "id": "fn435",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Eğik düzlemin amacı nedir?",
+  "options": [
+   "İş azaltmak",
+   "Yoldan kazanç sağlamak",
+   "Sürtünmeyi artırmak",
+   "Kuvvetten kazanç sağlamak",
+   "Enerji üretmek"
+  ],
+  "answer": 3,
+  "explanation": "Yol uzar, kuvvet azalır."
+ },
+ {
+  "id": "fn436",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik enerjisinin birimi günlük hayatta hangisidir?",
+  "options": [
+   "Pa",
+   "N",
+   "kg",
+   "kWh",
+   "m"
+  ],
+  "answer": 3,
+  "explanation": "Kilovatsaat elektrik sayacında kullanılır."
+ },
+ {
+  "id": "fn437",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş enerjisi hangi enerji kaynağı grubundadır?",
+  "options": [
+   "Kimyasal",
+   "Nükleer",
+   "Tükenir",
+   "Fosil",
+   "Yenilenebilir"
+  ],
+  "answer": 4,
+  "explanation": "Güneş enerjisi tükenmez."
+ },
+ {
+  "id": "fn438",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kömür ve petrol hangi enerji kaynağıdır?",
+  "options": [
+   "Fosil yakıt",
+   "Jeotermal",
+   "Rüzgar",
+   "Hidroelektrik",
+   "Yenilenebilir"
+  ],
+  "answer": 0,
+  "explanation": "Fosil yakıtlar tükenir ve karbon salar."
+ },
+ {
+  "id": "fn439",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentez hücrenin hangi organelinde gerçekleşir?",
+  "options": [
+   "Lizozom",
+   "Ribozom",
+   "Kloroplast",
+   "Golgi",
+   "Mitokondri"
+  ],
+  "answer": 2,
+  "explanation": "Kloroplastta klorofil bulunur."
+ },
+ {
+  "id": "fn440",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre solunumunun temel amacı nedir?",
+  "options": [
+   "Su üretmek",
+   "Protein yapmak",
+   "Oksijen üretmek",
+   "ATP üretmek",
+   "Glikoz üretmek"
+  ],
+  "answer": 3,
+  "explanation": "Besinlerden enerji elde edilir."
+ },
+ {
+  "id": "fn441",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi yenilenebilir doğal kaynaktır?",
+  "options": [
+   "Maden",
+   "Kömür",
+   "Doğalgaz",
+   "Petrol",
+   "Orman"
+  ],
+  "answer": 4,
+  "explanation": "Ormanlar uygun yönetimle yenilenebilir."
+ },
+ {
+  "id": "fn442",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinde enerji akışı nasıldır?",
+  "options": [
+   "Üreticiden tüketicilere",
+   "Ayrıştırıcıdan üreticiye",
+   "Eşit dağılır",
+   "Döngüsel kendi içinde",
+   "Tüketicilerden üreticiye"
+  ],
+  "answer": 0,
+  "explanation": "Enerji üreticilerden başlar."
+ },
+ {
+  "id": "fn443",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi biyolojik çeşitliliğe zarar verir?",
+  "options": [
+   "Koruma alanları",
+   "Ağaçlandırma",
+   "Geri dönüşüm",
+   "Habitat tahribi",
+   "Nesli tükenen türlerin korunması"
+  ],
+  "answer": 3,
+  "explanation": "Yaşam alanlarının yok edilmesi çeşitliliği azaltır."
+ },
+ {
+  "id": "fn444",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İklim değişikliğine yol açan başlıca gaz hangisidir?",
+  "options": [
+   "Oksijen",
+   "Karbondioksit",
+   "Azot",
+   "Helyum",
+   "Argon"
+  ],
+  "answer": 1,
+  "explanation": "Sera gazlarındandır."
+ },
+ {
+  "id": "fn445",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Canlıların çevreye uyumuna ne denir?",
+  "options": [
+   "Rekombinasyon",
+   "Mutasyon",
+   "Evrim",
+   "Fotosentez",
+   "Adaptasyon"
+  ],
+  "answer": 4,
+  "explanation": "Uyum canlının hayatta kalmasını sağlar."
+ },
+ {
+  "id": "fn446",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdaki canlılardan hangisi prokaryottur?",
+  "options": [
+   "Hayvan",
+   "Alg",
+   "Bakteri",
+   "Mantar",
+   "Bitki"
+  ],
+  "answer": 2,
+  "explanation": "Bakterilerde çekirdek zarı yoktur."
+ },
+ {
+  "id": "fn447",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomların elektron vererek pozitif yüklü hale gelmesiyle oluşan taneciğe ne denir?",
+  "options": [
+   "Anyon",
+   "Katyon",
+   "Nötron",
+   "Radikal",
+   "Molekül"
+  ],
+  "answer": 1,
+  "explanation": "Elektron veren atom pozitif yüklenir."
+ },
+ {
+  "id": "fn448",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomların elektron alarak negatif yüklenmesiyle oluşan taneciğe ne denir?",
+  "options": [
+   "Atom",
+   "Nötron",
+   "Proton",
+   "Anyon",
+   "Katyon"
+  ],
+  "answer": 3,
+  "explanation": "Elektron alan atom anyon olur."
+ },
+ {
+  "id": "fn449",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asitlerin tadı genellikle nasıldır?",
+  "options": [
+   "Tatlı",
+   "Ekşi",
+   "Sodyum",
+   "Tuzlu",
+   "Acı"
+  ],
+  "answer": 1,
+  "explanation": "Asitler ekşi tatlıdır."
+ },
+ {
+  "id": "fn450",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Turnusol kağıdı asitte hangi renge döner?",
+  "options": [
+   "Yeşil",
+   "Beyaz",
+   "Kırmızı",
+   "Sarı",
+   "Mavi"
+  ],
+  "answer": 2,
+  "explanation": "Mavi turnusol asitte kırmızılaşır."
+ },
+ {
+  "id": "fn451",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Nötrleşme tepkimesinde ne oluşur?",
+  "options": [
+   "Gaz ve metal",
+   "Asit ve baz",
+   "Yalnız su",
+   "Yalnız tuz",
+   "Tuz ve su"
+  ],
+  "answer": 4,
+  "explanation": "Asit + baz → tuz + su."
+ },
+ {
+  "id": "fn452",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi doğal bir polimerdir?",
+  "options": [
+   "Nişasta",
+   "Plastik",
+   "Polietilen",
+   "Naylon",
+   "Pvc"
+  ],
+  "answer": 0,
+  "explanation": "Nişasta doğal polimerdir."
  },
  {
   "id": "fg001",
