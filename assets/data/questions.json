@@ -9993,465 +9993,450 @@
   "id": "sb171",
   "subject": "sosyal",
   "topic": "Din",
-  "q": "Hz. Muhammed’in doğduğu şehir neresidir?",
+  "q": "İslam’ın şartlarından olan orucun tutulduğu ay hangisidir?",
   "options": [
-   "Kudüs",
-   "Mekke",
-   "Şam",
-   "Taif",
-   "Medine"
+   "Recep",
+   "Ramazan",
+   "Zilhicce",
+   "Şaban",
+   "Muharrem"
   ],
   "answer": 1,
-  "explanation": "Hz. Muhammed 571 yılında Mekke’de doğmuştur ve hicretle Medine’ye gitmiştir."
+  "explanation": "Oruç her yıl Hicri takvimin dokuzuncu ayı olan Ramazan’da tutulur."
  },
  {
   "id": "sb172",
   "subject": "sosyal",
-  "topic": "Din",
-  "q": "İslam’ın şartlarından olan orucun tutulduğu ay hangisidir?",
-  "options": [
-   "Zilhicce",
-   "Recep",
-   "Muharrem",
-   "Şaban",
-   "Ramazan"
-  ],
-  "answer": 4,
-  "explanation": "Oruç her yıl Hicri takvimin dokuzuncu ayı olan Ramazan’da tutulur."
- },
- {
-  "id": "sb173",
-  "subject": "sosyal",
   "topic": "Tarih",
   "q": "Kurtuluş Savaşı’nda Erzurum Kongresi hangi yıl toplanmıştır?",
   "options": [
-   "1921",
    "1923",
-   "1922",
+   "1921",
    "1920",
+   "1922",
    "1919"
   ],
   "answer": 4,
   "explanation": "Erzurum Kongresi 23 Temmuz - 7 Ağustos 1919’da toplanmış ve doğu illerinin savunmasını örgütlemiştir."
  },
  {
-  "id": "sb174",
+  "id": "sb173",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Amasya Genelgesi’nde vurgulanan temel düşünce aşağıdakilerden hangisidir?",
   "options": [
-   "Padişah yönetimine kesin bağlılık sürmelidir",
-   "Saltanatın hemen kaldırılması gerekir",
    "Manda ve himaye kabul edilmelidir",
    "Yabancı devletlerden yardım istenmelidir",
+   "Padişah yönetimine kesin bağlılık sürmelidir",
+   "Saltanatın hemen kaldırılması gerekir",
    "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır"
   ],
   "answer": 4,
   "explanation": "1919 Amasya Genelgesi’nde “Milletin istiklalini yine milletin azim ve kararı kurtaracaktır” denilerek ulusal egemenlik ilkesinin temeli atılmıştır."
  },
  {
-  "id": "sb175",
+  "id": "sb174",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Halifeliğin kaldırılması hangi yıl gerçekleşmiştir?",
   "options": [
-   "1923",
    "1925",
+   "1922",
+   "1923",
    "1928",
-   "1924",
-   "1922"
+   "1924"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Halifelik 3 Mart 1924’te kaldırılmış ve aynı gün Tevhid-i Tedrisat Kanunu çıkarılmıştır."
  },
  {
-  "id": "sb176",
+  "id": "sb175",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Türk Tarih Kurumu’nun kurulduğu yıl aşağıdakilerden hangisidir?",
   "options": [
    "1925",
-   "1931",
-   "1938",
    "1928",
+   "1938",
+   "1931",
    "1923"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Türk Tarih Kurumu 1931’de, Türk Dil Kurumu ise 1932’de kurulmuştur."
+ },
+ {
+  "id": "sb176",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kanuni Sultan Süleyman döneminde Osmanlı, 1538’de hangi deniz savaşını kazanmıştır?",
+  "options": [
+   "Midilli",
+   "Preveze",
+   "Çaldıran",
+   "Cidde",
+   "İnebahtı"
+  ],
+  "answer": 1,
+  "explanation": "Barbaros Hayreddin Paşa 1538 Preveze Deniz Savaşı’nda Haçlı donanmasını yenmiştir."
  },
  {
   "id": "sb177",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Kanuni Sultan Süleyman döneminde Osmanlı, 1538’de hangi deniz savaşını kazanmıştır?",
-  "options": [
-   "Preveze",
-   "Cidde",
-   "Midilli",
-   "Çaldıran",
-   "İnebahtı"
-  ],
-  "answer": 0,
-  "explanation": "Barbaros Hayreddin Paşa 1538 Preveze Deniz Savaşı’nda Haçlı donanmasını yenmiştir."
- },
- {
-  "id": "sb178",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Malazgirt Savaşı’nı kazanan Selçuklu hükümdarı kimdir?",
   "options": [
-   "Çağrı Bey",
-   "Melikşah",
-   "Tuğrul Bey",
+   "Alparslan",
    "Kılıçarslan",
-   "Alparslan"
+   "Tuğrul Bey",
+   "Çağrı Bey",
+   "Melikşah"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "1071’de Alparslan, Bizans İmparatoru Romen Diyojen’i yenerek Anadolu’nun kapılarını Türklere açmıştır."
  },
  {
-  "id": "sb179",
+  "id": "sb178",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Harita üzerinde 1/100.000 ölçekte 3 cm kaç kilometreyi gösterir?",
   "options": [
    "1 km",
-   "3 km",
    "0,3 km",
+   "30 km",
    "300 km",
-   "30 km"
+   "3 km"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "1 cm gerçekte 100.000 cm = 1 km’dir. 3 cm 3 km eder."
  },
  {
-  "id": "sb180",
+  "id": "sb179",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Dünya’nın dönme ekseninin yörünge düzlemine eğik olması aşağıdakilerden hangisine neden olur?",
   "options": [
-   "Depremlerin oluşmasına",
-   "Gece ile gündüzün oluşmasına",
    "Rüzgârların esmesine",
    "Mevsimlerin oluşmasına",
+   "Gece ile gündüzün oluşmasına",
+   "Depremlerin oluşmasına",
    "Gelgitlerin görülmesine"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Eksen eğikliği ve yıllık hareket birlikte mevsimleri oluşturur; gece-gündüz ise dönme hareketinin sonucudur."
  },
  {
-  "id": "sb181",
+  "id": "sb180",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi iç kuvvetlerle oluşan bir yer şeklidir?",
   "options": [
    "Kıyı çizgisi",
    "Delta",
-   "Volkanik dağ",
    "Mağara",
+   "Volkanik dağ",
    "Kum tepesi"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Volkanizma iç kuvvetlerin sonucudur. Delta ve kum tepesi dış kuvvetlerle oluşur."
  },
  {
-  "id": "sb182",
+  "id": "sb181",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Varlığı inceleyen felsefe dalı aşağıdakilerden hangisidir?",
   "options": [
-   "Etik",
-   "Ontoloji",
    "Estetik",
    "Epistemoloji",
-   "Mantık"
+   "Ontoloji",
+   "Mantık",
+   "Etik"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Ontoloji (varlık felsefesi) “varlık nedir?” sorusuyla ilgilenir."
  },
  {
-  "id": "sb183",
+  "id": "sb182",
   "subject": "sosyal",
   "topic": "Din",
   "q": "İslam’ın beş şartından biri aşağıdakilerden hangisidir?",
   "options": [
-   "Sadaka",
-   "Umre",
+   "Kurban",
    "Hac",
+   "Sadaka",
    "Cihat",
-   "Kurban"
+   "Umre"
+  ],
+  "answer": 1,
+  "explanation": "İslam’ın şartları kelime-i şehadet, namaz, oruç, zekât ve (gücü yetenler için) hacdır."
+ },
+ {
+  "id": "sb183",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mudanya Ateşkes Antlaşması hangi savaşın ardından imzalanmıştır?",
+  "options": [
+   "Çanakkale Savaşı",
+   "Sarıkamış Harekâtı",
+   "Büyük Taarruz",
+   "Sakarya Meydan Muharebesi",
+   "I. İnönü Savaşı"
   ],
   "answer": 2,
-  "explanation": "İslam’ın şartları kelime-i şehadet, namaz, oruç, zekât ve (gücü yetenler için) hacdır."
+  "explanation": "Büyük Taarruz zaferinden sonra Ekim 1922’de Mudanya Ateşkesi imzalanmış ve savaş sona ermiştir."
  },
  {
   "id": "sb184",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Mudanya Ateşkes Antlaşması hangi savaşın ardından imzalanmıştır?",
-  "options": [
-   "Büyük Taarruz",
-   "Sarıkamış Harekâtı",
-   "Çanakkale Savaşı",
-   "I. İnönü Savaşı",
-   "Sakarya Meydan Muharebesi"
-  ],
-  "answer": 0,
-  "explanation": "Büyük Taarruz zaferinden sonra Ekim 1922’de Mudanya Ateşkesi imzalanmış ve savaş sona ermiştir."
- },
- {
-  "id": "sb185",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Medeni Kanun hangi yıl kabul edilmiştir?",
   "options": [
    "1926",
-   "1928",
    "1934",
-   "1921",
-   "1924"
+   "1928",
+   "1924",
+   "1921"
   ],
   "answer": 0,
   "explanation": "Medeni Kanun 1926’da kabul edilmiş; kadın erkek eşitliğine ve hukukta birliğe önemli katkı sağlamıştır."
  },
  {
-  "id": "sb186",
+  "id": "sb185",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Misak-ı Millî’yi kabul eden meclis hangisidir?",
   "options": [
-   "İkinci TBMM",
-   "Heyet-i Temsiliye",
-   "Birinci TBMM",
    "Son Osmanlı Mebusan Meclisi",
-   "Sivas Kongresi"
+   "Heyet-i Temsiliye",
+   "Sivas Kongresi",
+   "Birinci TBMM",
+   "İkinci TBMM"
+  ],
+  "answer": 0,
+  "explanation": "Misak-ı Millî 28 Ocak 1920’de İstanbul’da toplanan son Osmanlı Mebusan Meclisi tarafından kabul edilmiştir."
+ },
+ {
+  "id": "sb186",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sevr Antlaşması hangi devletle imzalanmıştır?",
+  "options": [
+   "Yunanistan",
+   "Bulgaristan",
+   "Türkiye Büyük Millet Meclisi",
+   "Osmanlı Devleti",
+   "Rusya"
   ],
   "answer": 3,
-  "explanation": "Misak-ı Millî 28 Ocak 1920’de İstanbul’da toplanan son Osmanlı Mebusan Meclisi tarafından kabul edilmiştir."
+  "explanation": "Sevr Antlaşması 1920’de Osmanlı hükümeti tarafından imzalanmış, ancak TBMM tarafından kabul edilmemiş ve uygulanmamıştır."
  },
  {
   "id": "sb187",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Sevr Antlaşması hangi devletle imzalanmıştır?",
+  "q": "Sivas Kongresi’nin Kurtuluş Savaşı için en önemli sonucu hangisidir?",
   "options": [
-   "Rusya",
-   "Osmanlı Devleti",
-   "Türkiye Büyük Millet Meclisi",
-   "Yunanistan",
-   "Bulgaristan"
+   "Lozan’ın imzalanması",
+   "Ulusal direnişin tek merkezde birleşmesi",
+   "Saltanatın kaldırılması",
+   "Cumhuriyetin ilanı",
+   "Halifeliğin kaldırılması"
   ],
   "answer": 1,
-  "explanation": "Sevr Antlaşması 1920’de Osmanlı hükümeti tarafından imzalanmış, ancak TBMM tarafından kabul edilmemiş ve uygulanmamıştır."
+  "explanation": "Sivas Kongresi’nde Anadolu ve Rumeli direnişi tek bir örgüt altında birleşmiş, ulusal bir hareket oluşmuştur."
  },
  {
   "id": "sb188",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Sivas Kongresi’nin Kurtuluş Savaşı için en önemli sonucu hangisidir?",
+  "q": "Millî Mücadele’de düzensiz ve yerel direniş birliklerine ne ad verilir?",
   "options": [
-   "Lozan’ın imzalanması",
-   "Halifeliğin kaldırılması",
-   "Saltanatın kaldırılması",
-   "Cumhuriyetin ilanı",
-   "Ulusal direnişin tek merkezde birleşmesi"
+   "Akıncı",
+   "Tımarlı sipahi",
+   "Yeniçeri Ocağı",
+   "Sekban",
+   "Kuvâ-yi Millîye"
   ],
   "answer": 4,
-  "explanation": "Sivas Kongresi’nde Anadolu ve Rumeli direnişi tek bir örgüt altında birleşmiş, ulusal bir hareket oluşmuştur."
+  "explanation": "Kuvâ-yi Millîye, işgallere karşı yerel halk tarafından kurulan düzensiz direniş birlikleridir."
  },
  {
   "id": "sb189",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Millî Mücadele’de düzensiz ve yerel direniş birliklerine ne ad verilir?",
+  "q": "Orta Asya’da kurulan ilk Türk devletlerinden biri hangisidir?",
   "options": [
-   "Tımarlı sipahi",
-   "Kuvâ-yi Millîye",
-   "Yeniçeri Ocağı",
-   "Sekban",
-   "Akıncı"
+   "Karahanlı Devleti",
+   "Büyük Hun Devleti",
+   "Osmanlı Devleti",
+   "Selçuklu Devleti",
+   "Gazneliler"
   ],
   "answer": 1,
-  "explanation": "Kuvâ-yi Millîye, işgallere karşı yerel halk tarafından kurulan düzensiz direniş birlikleridir."
+  "explanation": "Büyük Hun Devleti Orta Asya’da kurulan ve bilinen ilk Türk devletlerindendir."
  },
  {
   "id": "sb190",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Orta Asya’da kurulan ilk Türk devletlerinden biri hangisidir?",
+  "q": "Türklerin Anadolu’daki ilk büyük devleti hangisidir?",
   "options": [
-   "Büyük Hun Devleti",
-   "Selçuklu Devleti",
+   "Anadolu Selçuklu Devleti",
+   "Karahanlılar",
+   "Eyyubiler",
    "Gazneliler",
-   "Karahanlı Devleti",
-   "Osmanlı Devleti"
+   "Büyük Selçuklu Devleti"
   ],
   "answer": 0,
-  "explanation": "Büyük Hun Devleti Orta Asya’da kurulan ve bilinen ilk Türk devletlerindendir."
+  "explanation": "Anadolu’da kurulan ilk büyük Türk devleti Anadolu Selçuklu Devleti’dir; Büyük Selçuklu Devleti Anadolu dışında kurulmuştur."
  },
  {
   "id": "sb191",
   "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Türklerin Anadolu’daki ilk büyük devleti hangisidir?",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi iklim elemanlarından biri değildir?",
   "options": [
-   "Karahanlılar",
-   "Eyyubiler",
-   "Büyük Selçuklu Devleti",
-   "Gazneliler",
-   "Anadolu Selçuklu Devleti"
+   "Yağış",
+   "Nem",
+   "Sıcaklık",
+   "Basınç",
+   "Yer şekilleri"
   ],
   "answer": 4,
-  "explanation": "Anadolu’da kurulan ilk büyük Türk devleti Anadolu Selçuklu Devleti’dir; Büyük Selçuklu Devleti Anadolu dışında kurulmuştur."
+  "explanation": "İklim elemanları sıcaklık, yağış, basınç, nem ve rüzgârdır. Yer şekilleri iklimi etkileyen faktörlerdendir."
  },
  {
   "id": "sb192",
   "subject": "sosyal",
   "topic": "Coğrafya",
-  "q": "Aşağıdakilerden hangisi iklim elemanlarından biri değildir?",
+  "q": "Yükseklik arttıkça sıcaklık genellikle nasıl değişir?",
   "options": [
-   "Basınç",
-   "Yer şekilleri",
-   "Yağış",
-   "Nem",
-   "Sıcaklık"
+   "Önce artar sonra sabit kalır",
+   "Azalır",
+   "Değişmez",
+   "Sıfıra eşit olur",
+   "Artar"
   ],
   "answer": 1,
-  "explanation": "İklim elemanları sıcaklık, yağış, basınç, nem ve rüzgârdır. Yer şekilleri iklimi etkileyen faktörlerdendir."
+  "explanation": "Her 100 metre yükseldikçe sıcaklık ortalama 0,5 °C azalır."
  },
  {
   "id": "sb193",
   "subject": "sosyal",
   "topic": "Coğrafya",
-  "q": "Yükseklik arttıkça sıcaklık genellikle nasıl değişir?",
+  "q": "Ekvator’dan kutuplara doğru gidildikçe yıllık ortalama sıcaklık genel olarak nasıl değişir?",
   "options": [
    "Değişmez",
-   "Önce artar sonra sabit kalır",
+   "Önce azalır sonra artar",
    "Azalır",
    "Artar",
-   "Sıfıra eşit olur"
+   "Düzensiz artar"
   ],
   "answer": 2,
-  "explanation": "Her 100 metre yükseldikçe sıcaklık ortalama 0,5 °C azalır."
+  "explanation": "Güneş ışınlarının geliş açısı küçüldüğü için sıcaklık ekvatordan kutuplara doğru azalır."
  },
  {
   "id": "sb194",
   "subject": "sosyal",
   "topic": "Coğrafya",
-  "q": "Ekvator’dan kutuplara doğru gidildikçe yıllık ortalama sıcaklık genel olarak nasıl değişir?",
+  "q": "Haritalarda eş yükselti (izohips) eğrilerinin sık olduğu yerde eğim nasıl olur?",
   "options": [
-   "Düzensiz artar",
-   "Azalır",
-   "Önce azalır sonra artar",
+   "Eğim belirlenemez",
+   "Fazladır",
    "Değişmez",
-   "Artar"
+   "Sıfırdır",
+   "Azdır"
   ],
   "answer": 1,
-  "explanation": "Güneş ışınlarının geliş açısı küçüldüğü için sıcaklık ekvatordan kutuplara doğru azalır."
+  "explanation": "Eğrilerin sık olması kısa mesafede yükseltinin hızla değiştiğini, yani eğimin fazla olduğunu gösterir."
  },
  {
   "id": "sb195",
   "subject": "sosyal",
   "topic": "Coğrafya",
-  "q": "Haritalarda eş yükselti (izohips) eğrilerinin sık olduğu yerde eğim nasıl olur?",
+  "q": "Türkiye’nin en büyük kapalı havzası olan Konya Havzası hangi bölgededir?",
   "options": [
-   "Eğim belirlenemez",
-   "Azdır",
-   "Değişmez",
-   "Sıfırdır",
-   "Fazladır"
+   "Karadeniz Bölgesi",
+   "Ege Bölgesi",
+   "Doğu Anadolu Bölgesi",
+   "Marmara Bölgesi",
+   "İç Anadolu Bölgesi"
   ],
   "answer": 4,
-  "explanation": "Eğrilerin sık olması kısa mesafede yükseltinin hızla değiştiğini, yani eğimin fazla olduğunu gösterir."
+  "explanation": "Konya Ovası İç Anadolu Bölgesi’nde yer alır."
  },
  {
   "id": "sb196",
   "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin en büyük kapalı havzası olan Konya Havzası hangi bölgededir?",
+  "topic": "Felsefe",
+  "q": "Sokrates’in kullandığı ve soru-cevapla ilerleyen yönteme ne ad verilir?",
   "options": [
-   "Doğu Anadolu Bölgesi",
-   "İç Anadolu Bölgesi",
-   "Ege Bölgesi",
-   "Karadeniz Bölgesi",
-   "Marmara Bölgesi"
+   "Gözlem yöntemi",
+   "Diyalektik (ebelik) yöntemi",
+   "Tümevarım yöntemi",
+   "Betimleme yöntemi",
+   "Deney yöntemi"
   ],
   "answer": 1,
-  "explanation": "Konya Ovası İç Anadolu Bölgesi’nde yer alır."
+  "explanation": "Sokrates soru sorarak karşısındakinin bilgiyi kendisinin bulmasını sağlar; buna ebelik (diyalog) yöntemi denir."
  },
  {
   "id": "sb197",
   "subject": "sosyal",
   "topic": "Felsefe",
-  "q": "Sokrates’in kullandığı ve soru-cevapla ilerleyen yönteme ne ad verilir?",
+  "q": "Mantığın kurucusu kabul edilen filozof kimdir?",
   "options": [
-   "Tümevarım yöntemi",
-   "Betimleme yöntemi",
-   "Diyalektik (ebelik) yöntemi",
-   "Gözlem yöntemi",
-   "Deney yöntemi"
+   "Platon",
+   "Heraklitos",
+   "Aristoteles",
+   "Thales",
+   "Sokrates"
   ],
   "answer": 2,
-  "explanation": "Sokrates soru sorarak karşısındakinin bilgiyi kendisinin bulmasını sağlar; buna ebelik (diyalog) yöntemi denir."
+  "explanation": "Aristoteles mantığı sistemli bir bilim olarak ilk kez ele almıştır."
  },
  {
   "id": "sb198",
   "subject": "sosyal",
   "topic": "Felsefe",
-  "q": "Mantığın kurucusu kabul edilen filozof kimdir?",
+  "q": "“Her şey akar” sözüyle bilinen filozof kimdir?",
   "options": [
    "Sokrates",
+   "Parmenides",
+   "Epiküros",
    "Platon",
-   "Heraklitos",
-   "Thales",
-   "Aristoteles"
+   "Herakleitos"
   ],
   "answer": 4,
-  "explanation": "Aristoteles mantığı sistemli bir bilim olarak ilk kez ele almıştır."
+  "explanation": "Herakleitos varlıkta sürekli bir değişim olduğunu savunmuş ve “her şey akar” demiştir."
  },
  {
   "id": "sb199",
   "subject": "sosyal",
-  "topic": "Felsefe",
-  "q": "“Her şey akar” sözüyle bilinen filozof kimdir?",
+  "topic": "Din",
+  "q": "İslam dininde bir yılda en çok oruç tutulan ay hangisidir?",
   "options": [
-   "Platon",
-   "Sokrates",
-   "Herakleitos",
-   "Epiküros",
-   "Parmenides"
+   "Şevval",
+   "Receb",
+   "Ramazan",
+   "Zilhicce",
+   "Şaban"
   ],
   "answer": 2,
-  "explanation": "Herakleitos varlıkta sürekli bir değişim olduğunu savunmuş ve “her şey akar” demiştir."
+  "explanation": "Ramazan ayında oruç farzdır; bu yüzden en çok oruç bu ayda tutulur."
  },
  {
   "id": "sb200",
   "subject": "sosyal",
   "topic": "Din",
-  "q": "İslam dininde bir yılda en çok oruç tutulan ay hangisidir?",
-  "options": [
-   "Şaban",
-   "Receb",
-   "Zilhicce",
-   "Ramazan",
-   "Şevval"
-  ],
-  "answer": 3,
-  "explanation": "Ramazan ayında oruç farzdır; bu yüzden en çok oruç bu ayda tutulur."
- },
- {
-  "id": "sb201",
-  "subject": "sosyal",
-  "topic": "Din",
   "q": "Hz. Muhammed’e ilk vahyin geldiği ayet grubu hangi surenin başındadır?",
   "options": [
-   "İhlas",
    "Fatiha",
+   "Bakara",
+   "İhlas",
    "Alak",
-   "Yasin",
-   "Bakara"
+   "Yasin"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "İlk vahiy Hira Mağarası’nda Alak suresinin ilk ayetleriyle başlamıştır."
  },
  {
@@ -11133,55 +11118,40 @@
   "id": "fn046",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur?",
+  "q": "Aşağıdakilerden hangisi karışım değil, saf maddedir?",
   "options": [
-   "Nötrdür",
-   "Tuz çözeltisidir",
-   "Bazdır",
-   "Asidiktir",
-   "Alkoldür"
+   "Çorba",
+   "Tuzlu su",
+   "Hava",
+   "Su",
+   "Çelik"
   ],
   "answer": 3,
-  "explanation": "pH 7’den küçükse çözelti asidiktir. pH 7 nötr, 7’den büyük ise baziktir."
+  "explanation": "Su, H2O formülüyle tek tür molekülden oluşan saf bir bileşiktir. Diğerleri birden fazla maddenin karışımıdır."
  },
  {
   "id": "fn047",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Aşağıdakilerden hangisi karışım değil, saf maddedir?",
+  "q": "Periyodik tabloda aynı grupta (dikey sütunda) bulunan elementler için hangisi doğrudur?",
   "options": [
-   "Hava",
-   "Çorba",
-   "Çelik",
-   "Tuzlu su",
-   "Su"
+   "Atom numaraları aynıdır",
+   "Periyot sayıları aynıdır",
+   "Hepsi gazdır",
+   "Kütle numaraları aynıdır",
+   "Değerlik elektron sayıları aynıdır"
   ],
   "answer": 4,
-  "explanation": "Su, H2O formülüyle tek tür molekülden oluşan saf bir bileşiktir. Diğerleri birden fazla maddenin karışımıdır."
+  "explanation": "Aynı gruptaki elementlerin son katmanındaki elektron sayısı aynıdır; bu nedenle kimyasal özellikleri benzerdir."
  },
  {
   "id": "fn048",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Periyodik tabloda aynı grupta (dikey sütunda) bulunan elementler için hangisi doğrudur?",
-  "options": [
-   "Kütle numaraları aynıdır",
-   "Hepsi gazdır",
-   "Değerlik elektron sayıları aynıdır",
-   "Periyot sayıları aynıdır",
-   "Atom numaraları aynıdır"
-  ],
-  "answer": 2,
-  "explanation": "Aynı gruptaki elementlerin son katmanındaki elektron sayısı aynıdır; bu nedenle kimyasal özellikleri benzerdir."
- },
- {
-  "id": "fn049",
-  "subject": "fen",
-  "topic": "Kimya",
   "q": "Asit ve bazın tepkimeye girerek tuz ve su oluşturmasına ne ad verilir?",
   "options": [
-   "Bozunma",
    "Erime",
+   "Bozunma",
    "Nötrleşme",
    "Çözünme",
    "Yanma"
@@ -11190,1357 +11160,1177 @@
   "explanation": "Asit ile baz tepkimesinde tuz ve su oluşur; bu tepkimeye nötrleşme denir."
  },
  {
-  "id": "fn050",
+  "id": "fn049",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdaki maddelerden hangisi iyonik bağlı bir bileşiktir?",
   "options": [
+   "Oksijen (O2)",
    "Metan (CH4)",
-   "Su (H2O)",
    "Sofra tuzu (NaCl)",
    "Karbondioksit (CO2)",
-   "Oksijen (O2)"
+   "Su (H2O)"
   ],
   "answer": 2,
   "explanation": "NaCl, metal (Na) ile ametal (Cl) arasında elektron alışverişiyle oluşan iyonik bileşiktir. Diğerleri ametal-ametal kovalent bağlıdır."
  },
  {
-  "id": "fn051",
+  "id": "fn050",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Hız ile sürat arasındaki temel fark aşağıdakilerden hangisidir?",
   "options": [
    "İkisi de skalerdir",
-   "Birimleri farklıdır",
    "Hız skaler, sürat vektöreldir",
+   "Hız vektörel, sürat skalerdir",
    "İkisi de vektöreldir",
-   "Hız vektörel, sürat skalerdir"
+   "Birimleri farklıdır"
+  ],
+  "answer": 2,
+  "explanation": "Hız yön bilgisi de içerdiğinden vektörel büyüklüktür. Sürat yalnızca büyüklüktür, yani skalerdir."
+ },
+ {
+  "id": "fn051",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden bir cisim için net kuvvet kaç N’dur?",
+  "options": [
+   "Sürekli artar",
+   "Kütlesine eşit",
+   "Cismin ağırlığına eşit",
+   "Hızına eşit",
+   "0"
   ],
   "answer": 4,
-  "explanation": "Hız yön bilgisi de içerdiğinden vektörel büyüklüktür. Sürat yalnızca büyüklüktür, yani skalerdir."
+  "explanation": "Hız sabit olduğundan ivme sıfırdır. Newton’ın ikinci yasasına göre net kuvvet de sıfır olur."
  },
  {
   "id": "fn052",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden bir cisim için net kuvvet kaç N’dur?",
+  "q": "Aşağıdakilerden hangisi iş birimidir?",
   "options": [
-   "Kütlesine eşit",
-   "Cismin ağırlığına eşit",
-   "0",
-   "Hızına eşit",
-   "Sürekli artar"
+   "Hertz",
+   "Newton",
+   "Joule",
+   "Watt",
+   "Pascal"
   ],
   "answer": 2,
-  "explanation": "Hız sabit olduğundan ivme sıfırdır. Newton’ın ikinci yasasına göre net kuvvet de sıfır olur."
+  "explanation": "İş ve enerji birimi joule’dür. Newton kuvvet, watt güç, pascal basınç, hertz frekans birimidir."
  },
  {
   "id": "fn053",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Aşağıdakilerden hangisi iş birimidir?",
+  "q": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesi olayına ne denir?",
   "options": [
-   "Watt",
-   "Joule",
-   "Pascal",
-   "Newton",
-   "Hertz"
+   "Soğurulma",
+   "Kırılma",
+   "Saçılma",
+   "Yansıma",
+   "Kırınım"
   ],
   "answer": 1,
-  "explanation": "İş ve enerji birimi joule’dür. Newton kuvvet, watt güç, pascal basınç, hertz frekans birimidir."
+  "explanation": "Işık farklı yoğunlukta ortama geçerken hız değiştirir ve yön değiştirir; bu olaya kırılma denir."
  },
  {
   "id": "fn054",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Ses dalgalarının hangi ortamda yayılamadığı söylenir?",
+  "q": "Düz aynadaki görüntü için aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Havada",
-   "Çelikte",
-   "Boşlukta",
-   "Camda",
-   "Suda"
+   "Gerçektir ve büyüktür",
+   "Sanaldır ve küçüktür",
+   "Sanaldır ve cisimle aynı büyüklüktedir",
+   "Ters ve gerçektir",
+   "Gerçektir ve küçüktür"
   ],
   "answer": 2,
-  "explanation": "Ses mekanik dalgadır ve yayılması için maddesel ortam gerekir. Boşlukta yayılamaz."
+  "explanation": "Düz aynada oluşan görüntü sanal, düz ve cisimle aynı boyutta, aynaya göre simetriktir."
  },
  {
   "id": "fn055",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesi olayına ne denir?",
-  "options": [
-   "Soğurulma",
-   "Kırınım",
-   "Saçılma",
-   "Kırılma",
-   "Yansıma"
-  ],
-  "answer": 3,
-  "explanation": "Işık farklı yoğunlukta ortama geçerken hız değiştirir ve yön değiştirir; bu olaya kırılma denir."
- },
- {
-  "id": "fn056",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Düz aynadaki görüntü için aşağıdakilerden hangisi doğrudur?",
-  "options": [
-   "Sanaldır ve cisimle aynı büyüklüktedir",
-   "Gerçektir ve büyüktür",
-   "Sanaldır ve küçüktür",
-   "Gerçektir ve küçüktür",
-   "Ters ve gerçektir"
-  ],
-  "answer": 0,
-  "explanation": "Düz aynada oluşan görüntü sanal, düz ve cisimle aynı boyutta, aynaya göre simetriktir."
- },
- {
-  "id": "fn057",
-  "subject": "fen",
-  "topic": "Fizik",
   "q": "Serbest bırakılan bir cisim havasız ortamda düşerken aşağıdakilerden hangisi doğrudur?",
   "options": [
    "Hafif olan daha hızlı düşer",
-   "Kütlesi büyük olan daha hızlı düşer",
    "İvmesi sıfırdır",
+   "Hızı sabit kalır",
    "Kütlesi ne olursa olsun aynı ivmeyle düşer",
-   "Hızı sabit kalır"
+   "Kütlesi büyük olan daha hızlı düşer"
   ],
   "answer": 3,
   "explanation": "Havasız ortamda yalnızca yerçekimi etkir ve ivme cismin kütlesinden bağımsızdır (yaklaşık 10 m/s²)."
  },
  {
-  "id": "fn058",
+  "id": "fn056",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Elektrik devresinde ampermetrenin devreye nasıl bağlanması gerekir?",
   "options": [
-   "Yalnızca üretece",
-   "Yalnızca dirençlere",
-   "Hem seri hem paralel",
    "Seri",
-   "Paralel"
+   "Paralel",
+   "Yalnızca üretece",
+   "Hem seri hem paralel",
+   "Yalnızca dirençlere"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Ampermetre akım şiddetini ölçer, bu nedenle ölçülecek koldan geçen akımı okumak için devreye seri bağlanır."
  },
  {
-  "id": "fn059",
+  "id": "fn057",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Bir cismin hızının zamanla değişme miktarına ne ad verilir?",
   "options": [
    "Kuvvet",
-   "Güç",
-   "Enerji",
    "Yol",
-   "İvme"
+   "Güç",
+   "İvme",
+   "Enerji"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "İvme, hızın birim zamandaki değişimidir (a = Δv / Δt)."
  },
  {
-  "id": "fn060",
+  "id": "fn058",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Newton’ın birinci yasasına (eylemsizlik) göre net kuvvet sıfır olan bir cisim için hangisi doğrudur?",
   "options": [
    "Yavaşlayarak durur",
-   "Mutlaka durur",
+   "Sürekli yön değiştirir",
    "Sürekli hızlanır",
    "Hareketsizse durmaya, hareketliyse sabit hızla gitmeye devam eder",
-   "Sürekli yön değiştirir"
+   "Mutlaka durur"
   ],
   "answer": 3,
   "explanation": "Net kuvvet sıfırsa cismin hareket durumu değişmez: durgun kalır veya sabit hızla doğrusal hareketine devam eder."
  },
  {
-  "id": "fn061",
+  "id": "fn059",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Bir cismin yerden yüksekliği arttıkça aşağıdakilerden hangisi artar?",
   "options": [
+   "Yoğunluğu",
    "Ağırlığı",
-   "Kütlesi",
    "Hacmi",
-   "Yerçekimi potansiyel enerjisi",
-   "Yoğunluğu"
+   "Kütlesi",
+   "Yerçekimi potansiyel enerjisi"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Potansiyel enerji Ep = m · g · h olduğundan yükseklik arttıkça artar. Kütle değişmez."
  },
  {
-  "id": "fn062",
+  "id": "fn060",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Aşağıdakilerden hangisi iletken bir maddedir?",
   "options": [
-   "Bakır",
-   "Cam",
-   "Tahta",
+   "Kauçuk",
    "Plastik",
-   "Kauçuk"
+   "Cam",
+   "Bakır",
+   "Tahta"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Metaller serbest elektron içerdiğinden elektriği iyi iletir. Bakır bunlardan biridir."
  },
  {
-  "id": "fn063",
+  "id": "fn061",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Basınç için aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Basınç kuvvetten bağımsızdır",
-   "Basıncın birimi joule’dür",
+   "Basınç skalerdir ve alandan bağımsızdır",
    "Alan büyüdükçe basınç artar",
+   "Basıncın birimi joule’dür",
    "Kuvvet sabitken yüzey alanı küçüldükçe basınç artar",
-   "Basınç skalerdir ve alandan bağımsızdır"
+   "Basınç kuvvetten bağımsızdır"
   ],
   "answer": 3,
   "explanation": "P = F / A olduğundan kuvvet sabitken alan küçüldükçe basınç artar. Bu yüzden çivi ucu sivridir."
  },
  {
-  "id": "fn064",
+  "id": "fn062",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Isı ile sıcaklık arasındaki fark aşağıdakilerden hangisidir?",
   "options": [
    "Isı bir enerji türüdür, sıcaklık ise taneciklerin ortalama kinetik enerjisinin ölçüsüdür",
    "Sıcaklık bir enerji türüdür",
+   "Isının birimi derece Celsius’tur",
    "Isı ve sıcaklık aynıdır",
-   "Isı termometreyle ölçülür",
-   "Isının birimi derece Celsius’tur"
+   "Isı termometreyle ölçülür"
   ],
   "answer": 0,
   "explanation": "Isı, sıcaklık farkından dolayı aktarılan enerjidir. Sıcaklık ise taneciklerin ortalama hareket enerjisini gösterir."
  },
  {
-  "id": "fn065",
+  "id": "fn063",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Su 100 °C’de kaynarken hâl değiştirme sırasında sıcaklığı için hangisi doğrudur?",
   "options": [
    "Sürekli azalır",
-   "Sıfıra düşer",
+   "Önce artar sonra azalır",
    "Sürekli artar",
    "Sabit kalır",
-   "Önce artar sonra azalır"
+   "Sıfıra düşer"
   ],
   "answer": 3,
   "explanation": "Hâl değişimi sırasında verilen ısı, sıcaklığı artırmak yerine tanecikler arası bağları koparmaya harcanır; sıcaklık sabit kalır."
  },
  {
-  "id": "fn066",
+  "id": "fn064",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi periyodik tabloda soygaz (asal gaz) grubunda yer alır?",
   "options": [
-   "Sodyum",
-   "Klor",
    "Neon",
-   "Karbon",
-   "Oksijen"
+   "Klor",
+   "Sodyum",
+   "Oksijen",
+   "Karbon"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Soygazlar (He, Ne, Ar, Kr, Xe, Rn) son katmanı dolu, kararlı elementlerdir."
  },
  {
-  "id": "fn067",
+  "id": "fn065",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Sodyum (Na) elementi hangi grupta yer alır?",
   "options": [
-   "Alkali metaller",
    "Soygazlar",
    "Geçiş metalleri",
-   "Toprak alkali metaller",
-   "Halojenler"
+   "Halojenler",
+   "Alkali metaller",
+   "Toprak alkali metaller"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Na, Li, K gibi 1A grubundaki elementler alkali metallerdir."
  },
  {
-  "id": "fn068",
+  "id": "fn066",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi bir element sembolüdür ve doğru eşleştirilmiştir?",
   "options": [
+   "Fe: Flor",
    "Na: Azot",
    "Fe: Demir",
    "K: Karbon",
-   "Fe: Flor",
    "Au: Gümüş"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Fe demirin, Na sodyumun, Au altının, K potasyumun sembolüdür. Flor F, azot N, gümüş Ag, karbon C’dir."
  },
  {
-  "id": "fn069",
+  "id": "fn067",
   "subject": "fen",
   "topic": "Kimya",
   "q": "H2O molekülünde kaç tane atom vardır?",
   "options": [
    "3",
    "1",
+   "5",
    "4",
-   "2",
-   "5"
+   "2"
   ],
   "answer": 0,
   "explanation": "H2O’da 2 hidrojen ve 1 oksijen olmak üzere toplam 3 atom vardır."
  },
  {
-  "id": "fn070",
+  "id": "fn068",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi katı bir maddenin özelliğidir?",
   "options": [
-   "Hacmi kolay değişir",
-   "Belirli şekle ve hacme sahiptir",
    "Her kaba yayılır",
+   "Belirli şekle ve hacme sahiptir",
    "Akışkandır",
-   "Belirli şekli yoktur"
+   "Belirli şekli yoktur",
+   "Hacmi kolay değişir"
   ],
   "answer": 1,
   "explanation": "Katıların taneciklerinin hareketi sınırlıdır; belirli şekli ve hacmi vardır."
  },
  {
-  "id": "fn071",
+  "id": "fn069",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Yoğunluk (d) kütle ve hacim arasında hangi bağıntıyla verilir?",
   "options": [
-   "d = m + V",
+   "d = m / V",
    "d = V / m",
+   "d = m + V",
    "d = m · V",
-   "d = m - V",
-   "d = m / V"
+   "d = m - V"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "Yoğunluk birim hacmin kütlesidir: d = m / V."
  },
  {
-  "id": "fn072",
+  "id": "fn070",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Kütlesi 60 g, hacmi 20 cm³ olan bir maddenin yoğunluğu kaç g/cm³’tür?",
   "options": [
    "40",
-   "2",
    "3",
    "4",
-   "80"
+   "80",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "d = m / V = 60 / 20 = 3 g/cm³ bulunur."
+ },
+ {
+  "id": "fn071",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kanın pıhtılaşmasında rol oynayan kan hücresi aşağıdakilerden hangisidir?",
+  "options": [
+   "Plazma",
+   "Akyuvar",
+   "Alyuvar",
+   "Lenfosit",
+   "Kan pulcukları (trombosit)"
+  ],
+  "answer": 4,
+  "explanation": "Trombositler yaralanmada pıhtı oluşumunu başlatan kan hücresi parçacıklarıdır."
+ },
+ {
+  "id": "fn072",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Alyuvarların temel görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Besin sindirmek",
+   "Mikroplarla savaşmak",
+   "Oksijen taşımak",
+   "Kan pıhtılaştırmak",
+   "Hormon üretmek"
   ],
   "answer": 2,
-  "explanation": "d = m / V = 60 / 20 = 3 g/cm³ bulunur."
+  "explanation": "Alyuvarlardaki hemoglobin oksijeni bağlayıp dokulara taşır."
  },
  {
   "id": "fn073",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "İnsanda kanın pıhtılaşmasında rol oynayan kan hücresi aşağıdakilerden hangisidir?",
+  "q": "İnsan vücudunda kalıtsal bilgiyi taşıyan molekül aşağıdakilerden hangisidir?",
   "options": [
-   "Akyuvar",
-   "Plazma",
-   "Lenfosit",
-   "Kan pulcukları (trombosit)",
-   "Alyuvar"
+   "ATP",
+   "Hemoglobin",
+   "Yağ asidi",
+   "DNA",
+   "Glikoz"
   ],
   "answer": 3,
-  "explanation": "Trombositler yaralanmada pıhtı oluşumunu başlatan kan hücresi parçacıklarıdır."
+  "explanation": "Kalıtsal bilgi DNA’da bulunur. Hücre bölünürken DNA eşlenir."
  },
  {
   "id": "fn074",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Alyuvarların temel görevi aşağıdakilerden hangisidir?",
+  "q": "Bitkilerde su ve mineral taşınmasını sağlayan doku hangisidir?",
   "options": [
-   "Oksijen taşımak",
-   "Mikroplarla savaşmak",
-   "Hormon üretmek",
-   "Kan pıhtılaştırmak",
-   "Besin sindirmek"
+   "Odun boruları",
+   "Soymuk boruları",
+   "Kök tüyleri",
+   "Örtü doku",
+   "Epidermis"
   ],
   "answer": 0,
-  "explanation": "Alyuvarlardaki hemoglobin oksijeni bağlayıp dokulara taşır."
+  "explanation": "Odun boruları (ksilem) kökten emilen su ve mineralleri gövde ve yapraklara taşır."
  },
  {
   "id": "fn075",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "İnsan vücudunda kalıtsal bilgiyi taşıyan molekül aşağıdakilerden hangisidir?",
-  "options": [
-   "ATP",
-   "Glikoz",
-   "Hemoglobin",
-   "Yağ asidi",
-   "DNA"
-  ],
-  "answer": 4,
-  "explanation": "Kalıtsal bilgi DNA’da bulunur. Hücre bölünürken DNA eşlenir."
- },
- {
-  "id": "fn076",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Bitkilerde su ve mineral taşınmasını sağlayan doku hangisidir?",
-  "options": [
-   "Soymuk boruları",
-   "Epidermis",
-   "Örtü doku",
-   "Kök tüyleri",
-   "Odun boruları"
-  ],
-  "answer": 4,
-  "explanation": "Odun boruları (ksilem) kökten emilen su ve mineralleri gövde ve yapraklara taşır."
- },
- {
-  "id": "fn077",
-  "subject": "fen",
-  "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi omurgalı canlı grubundan biri değildir?",
   "options": [
-   "Sürüngenler",
-   "Balıklar",
-   "Memeliler",
    "Kuşlar",
+   "Balıklar",
+   "Sürüngenler",
+   "Memeliler",
    "Böcekler"
   ],
   "answer": 4,
   "explanation": "Böcekler omurgasız canlılardır (eklem bacaklılar). Diğer gruplar omurgalıdır."
  },
  {
-  "id": "fn078",
+  "id": "fn076",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Biyolojik çeşitliliğin azalmasının önemli nedenlerinden biri aşağıdakilerden hangisidir?",
   "options": [
+   "Yağmur yağması",
    "Mevsimlerin değişmesi",
-   "Kuşların göç etmesi",
-   "Doğal yaşam alanlarının yok edilmesi",
    "Gündüzün uzaması",
-   "Yağmur yağması"
+   "Kuşların göç etmesi",
+   "Doğal yaşam alanlarının yok edilmesi"
+  ],
+  "answer": 4,
+  "explanation": "Habitat kaybı, avlanma ve kirlilik türlerin azalmasına neden olur."
+ },
+ {
+  "id": "fn077",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 20 m/s hızla 5 saniye boyunca sabit hızla giderse aldığı yol kaç metredir?",
+  "options": [
+   "15",
+   "4",
+   "200",
+   "25",
+   "100"
+  ],
+  "answer": 4,
+  "explanation": "Sabit hızlı harekette yol = hız · zaman = 20 · 5 = 100 m olur."
+ },
+ {
+  "id": "fn078",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun halden harekete geçen bir cismin ivmesi 4 m/s² ise 3 saniye sonra hızı kaç m/s olur?",
+  "options": [
+   "24",
+   "16",
+   "12",
+   "1",
+   "7"
   ],
   "answer": 2,
-  "explanation": "Habitat kaybı, avlanma ve kirlilik türlerin azalmasına neden olur."
+  "explanation": "v = a · t = 4 · 3 = 12 m/s’dir (ilk hız sıfır)."
  },
  {
   "id": "fn079",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Bir cisim 20 m/s hızla 5 saniye boyunca sabit hızla giderse aldığı yol kaç metredir?",
+  "q": "Kütlesi 2 kg olan bir cismin yer çekimi ağırlığı yaklaşık kaç N’dur? (g = 10 m/s²)",
   "options": [
-   "25",
-   "100",
+   "5",
+   "20",
    "200",
-   "15",
-   "4"
+   "10",
+   "2"
   ],
   "answer": 1,
-  "explanation": "Sabit hızlı harekette yol = hız · zaman = 20 · 5 = 100 m olur."
+  "explanation": "Ağırlık G = m · g = 2 · 10 = 20 N bulunur."
  },
  {
   "id": "fn080",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Durgun halden harekete geçen bir cismin ivmesi 4 m/s² ise 3 saniye sonra hızı kaç m/s olur?",
+  "q": "Bir ampulün gücü 60 W ise 2 saatte harcadığı enerji kaç Wh’tir?",
   "options": [
-   "12",
-   "24",
-   "1",
-   "7",
-   "16"
+   "120",
+   "58",
+   "62",
+   "30",
+   "240"
   ],
   "answer": 0,
-  "explanation": "v = a · t = 4 · 3 = 12 m/s’dir (ilk hız sıfır)."
+  "explanation": "Enerji = güç · zaman = 60 · 2 = 120 Wh’tir."
  },
  {
   "id": "fn081",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Kütlesi 2 kg olan bir cismin yer çekimi ağırlığı yaklaşık kaç N’dur? (g = 10 m/s²)",
+  "q": "Direnci 10 Ω olan bir iletkenin uçları arasındaki gerilim 20 V ise iletkenden geçen akım kaç A’dir?",
   "options": [
-   "200",
-   "5",
-   "20",
+   "30",
    "10",
-   "2"
+   "2",
+   "200",
+   "0,5"
   ],
   "answer": 2,
-  "explanation": "Ağırlık G = m · g = 2 · 10 = 20 N bulunur."
+  "explanation": "Ohm yasasına göre I = V / R = 20 / 10 = 2 A’dir."
  },
  {
   "id": "fn082",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Bir ampulün gücü 60 W ise 2 saatte harcadığı enerji kaç Wh’tir?",
+  "q": "Işık hangi ortamda en hızlı yayılır?",
   "options": [
-   "58",
-   "30",
-   "240",
-   "62",
-   "120"
+   "Havada",
+   "Suda",
+   "Elmasta",
+   "Camda",
+   "Boşlukta"
   ],
   "answer": 4,
-  "explanation": "Enerji = güç · zaman = 60 · 2 = 120 Wh’tir."
+  "explanation": "Işığın hızı boşlukta en büyüktür (yaklaşık 3 · 10⁸ m/s); ortam yoğunlaştıkça yavaşlar."
  },
  {
   "id": "fn083",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Direnci 10 Ω olan bir iletkenin uçları arasındaki gerilim 20 V ise iletkenden geçen akım kaç A’dir?",
+  "q": "Çukur aynada, cisim odak noktası ile ayna arasına konursa görüntü nasıl olur?",
   "options": [
-   "200",
-   "2",
-   "0,5",
-   "10",
-   "30"
+   "Sanal, ters ve küçük",
+   "Sanal, düz ve büyük",
+   "Gerçek, ters ve küçük",
+   "Gerçek, ters ve büyük",
+   "Görüntü oluşmaz"
   ],
   "answer": 1,
-  "explanation": "Ohm yasasına göre I = V / R = 20 / 10 = 2 A’dir."
+  "explanation": "Çukur aynada cisim odak ile ayna arasındayken görüntü sanal, düz ve büyük olur; diş hekimi aynaları bunun örneğidir."
  },
  {
   "id": "fn084",
   "subject": "fen",
-  "topic": "Fizik",
-  "q": "Işık hangi ortamda en hızlı yayılır?",
-  "options": [
-   "Suda",
-   "Havada",
-   "Boşlukta",
-   "Camda",
-   "Elmasta"
-  ],
-  "answer": 2,
-  "explanation": "Işığın hızı boşlukta en büyüktür (yaklaşık 3 · 10⁸ m/s); ortam yoğunlaştıkça yavaşlar."
- },
- {
-  "id": "fn085",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Çukur aynada, cisim odak noktası ile ayna arasına konursa görüntü nasıl olur?",
-  "options": [
-   "Sanal, düz ve büyük",
-   "Gerçek, ters ve küçük",
-   "Gerçek, ters ve büyük",
-   "Görüntü oluşmaz",
-   "Sanal, ters ve küçük"
-  ],
-  "answer": 0,
-  "explanation": "Çukur aynada cisim odak ile ayna arasındayken görüntü sanal, düz ve büyük olur; diş hekimi aynaları bunun örneğidir."
- },
- {
-  "id": "fn086",
-  "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi homojen karışımdır?",
   "options": [
+   "Zeytinyağı-su",
    "Çamurlu su",
-   "Kum-su",
    "Tuzlu su",
-   "Salata",
-   "Zeytinyağı-su"
+   "Kum-su",
+   "Salata"
   ],
   "answer": 2,
   "explanation": "Tuzlu su, her yerinde aynı bileşimde olan homojen (çözelti) bir karışımdır."
  },
  {
-  "id": "fn087",
+  "id": "fn085",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Karışımları birbirinden ayırmada tuzlu sudan suyu elde etmek için hangi yöntem kullanılır?",
   "options": [
    "Damıtma (buharlaştırma)",
-   "Mıknatısla ayırma",
    "Eleme",
+   "Süzme",
    "Ayırma hunisi",
-   "Süzme"
+   "Mıknatısla ayırma"
   ],
   "answer": 0,
   "explanation": "Tuzlu suyu buharlaştırıp yoğunlaştırarak (damıtma) saf su elde edilir; tuz kalır."
  },
  {
-  "id": "fn088",
+  "id": "fn086",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi bir bileşiktir?",
   "options": [
-   "Demir (Fe)",
-   "Oksijen (O2)",
-   "Karbondioksit (CO2)",
    "Azot (N2)",
-   "Altın (Au)"
+   "Demir (Fe)",
+   "Karbondioksit (CO2)",
+   "Altın (Au)",
+   "Oksijen (O2)"
   ],
   "answer": 2,
   "explanation": "CO2, iki farklı elementin (C ve O) belirli oranda birleşmesiyle oluşan bileşiktir."
  },
  {
-  "id": "fn089",
+  "id": "fn087",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Tepkimelerde kütlenin korunumu ne demektir?",
   "options": [
    "Tepkimeye giren maddelerin toplam kütlesi, ürünlerin toplam kütlesine eşittir",
-   "Yalnızca gaz kütlesi değişir",
-   "Kütle azalır",
    "Kütle bir kısmı yok olur",
-   "Kütle artar"
+   "Kütle artar",
+   "Yalnızca gaz kütlesi değişir",
+   "Kütle azalır"
   ],
   "answer": 0,
   "explanation": "Lavoisier’e göre kapalı sistemde kimyasal tepkimede toplam kütle korunur."
  },
  {
-  "id": "fn090",
+  "id": "fn088",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi bir asittir?",
   "options": [
-   "Su (H2O)",
-   "Amonyak (NH3)",
    "Sodyum klorür (NaCl)",
    "Sodyum hidroksit (NaOH)",
-   "Hidroklorik asit (HCl)"
+   "Hidroklorik asit (HCl)",
+   "Su (H2O)",
+   "Amonyak (NH3)"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "HCl suda H⁺ iyonu veren bir asittir. NaOH ve NH3 baz, NaCl tuzdur."
  },
  {
-  "id": "fn091",
+  "id": "fn089",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Bir elementin atom numarası 8 ise nötr atomunda kaç elektron bulunur?",
   "options": [
    "8",
+   "6",
    "16",
-   "4",
    "10",
-   "6"
+   "4"
   ],
   "answer": 0,
   "explanation": "Nötr atomda proton sayısı elektron sayısına eşittir; atom numarası 8 ise elektron sayısı da 8’dir."
  },
  {
-  "id": "fn092",
+  "id": "fn090",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Hücre zarının temel görevi aşağıdakilerden hangisidir?",
   "options": [
-   "Enerji üretmek",
-   "Madde alışverişini kontrol etmek",
    "Işık enerjisi toplamak",
    "Kalıtsal bilgiyi saklamak",
-   "Protein sentezlemek"
+   "Protein sentezlemek",
+   "Enerji üretmek",
+   "Madde alışverişini kontrol etmek"
+  ],
+  "answer": 4,
+  "explanation": "Hücre zarı seçici geçirgendir; hücreye giren ve çıkan maddeleri kontrol eder."
+ },
+ {
+  "id": "fn091",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımın temel birimi olan ve bir özelliği belirleyen DNA parçasına ne ad verilir?",
+  "options": [
+   "Gen",
+   "Hücre",
+   "Kromozom",
+   "Doku",
+   "Organ"
+  ],
+  "answer": 0,
+  "explanation": "Gen, bir özelliğin oluşmasını kontrol eden DNA bölümüdür. Genler kromozomlar üzerinde bulunur."
+ },
+ {
+  "id": "fn092",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudunda toplam kaç çift kromozom bulunur?",
+  "options": [
+   "46",
+   "23",
+   "44",
+   "24",
+   "22"
   ],
   "answer": 1,
-  "explanation": "Hücre zarı seçici geçirgendir; hücreye giren ve çıkan maddeleri kontrol eder."
+  "explanation": "İnsanda 46 kromozom, yani 23 çift kromozom vardır."
  },
  {
   "id": "fn093",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Bitkilerde fotosentezin gerçekleştiği hücre organeli hangisidir?",
+  "q": "Aşağıdakilerden hangisi sindirimin başladığı yerdir?",
   "options": [
-   "Koful",
-   "Ribozom",
-   "Mitokondri",
-   "Lizozom",
-   "Kloroplast"
+   "Yemek borusu",
+   "Kalın bağırsak",
+   "Mide",
+   "İnce bağırsak",
+   "Ağız"
   ],
   "answer": 4,
-  "explanation": "Fotosentez klorofil içeren kloroplastlarda gerçekleşir."
+  "explanation": "Mekanik ve kimyasal sindirim ağızda (çiğneme, tükürük amilazı) başlar."
  },
  {
   "id": "fn094",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Kalıtımın temel birimi olan ve bir özelliği belirleyen DNA parçasına ne ad verilir?",
+  "q": "Besin zincirinde enerji akışının yönü nasıldır?",
   "options": [
-   "Hücre",
-   "Kromozom",
-   "Doku",
-   "Organ",
-   "Gen"
+   "Ayrıştırıcıdan üreticiye",
+   "Tüketiciden üreticiye",
+   "Hep döngüsel",
+   "Yönü yoktur",
+   "Üreticiden tüketicilere doğru"
   ],
   "answer": 4,
-  "explanation": "Gen, bir özelliğin oluşmasını kontrol eden DNA bölümüdür. Genler kromozomlar üzerinde bulunur."
+  "explanation": "Enerji güneşten üreticilere, oradan otçul ve etçillere doğru tek yönlü akar."
  },
  {
   "id": "fn095",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "İnsan vücudunda toplam kaç çift kromozom bulunur?",
+  "q": "Fotosentezde oksijen gazı hangi madde kullanılarak açığa çıkar?",
   "options": [
-   "22",
-   "24",
-   "44",
-   "23",
-   "46"
+   "Karbondioksit",
+   "Azot",
+   "Nişasta",
+   "Su",
+   "Glikoz"
   ],
   "answer": 3,
-  "explanation": "İnsanda 46 kromozom, yani 23 çift kromozom vardır."
+  "explanation": "Işığa bağımlı tepkimelerde su parçalanır ve oksijen açığa çıkar. Karbondioksit ise glikoz yapımında kullanılır."
  },
  {
   "id": "fn096",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Aşağıdakilerden hangisi sindirimin başladığı yerdir?",
+  "q": "Mayoz bölünmenin canlılar için temel sonucu aşağıdakilerden hangisidir?",
   "options": [
-   "Mide",
-   "İnce bağırsak",
-   "Yemek borusu",
-   "Ağız",
-   "Kalın bağırsak"
+   "Vücut hücreleri yenilenir",
+   "Yaralar kapanır ve doku onarılır",
+   "Hücre sayısı aynı kromozomla artar",
+   "Kromozom sayısı yarıya inen eşey hücreleri oluşur",
+   "Bitkiler boy uzamasını sürdürür"
   ],
   "answer": 3,
-  "explanation": "Mekanik ve kimyasal sindirim ağızda (çiğneme, tükürük amilazı) başlar."
+  "explanation": "Mayozda kromozom sayısı yarıya iner (2n → n). Büyüme ve onarım ise mitoz bölünmeyle olur."
  },
  {
   "id": "fn097",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Besin zincirinde enerji akışının yönü nasıldır?",
+  "q": "Aşağıdakilerden hangisi omurgasız bir canlıdır?",
   "options": [
-   "Tüketiciden üreticiye",
-   "Hep döngüsel",
-   "Ayrıştırıcıdan üreticiye",
-   "Üreticiden tüketicilere doğru",
-   "Yönü yoktur"
+   "Kurbağa",
+   "Balina",
+   "Yılan",
+   "Ahtapot",
+   "Kartal"
   ],
   "answer": 3,
-  "explanation": "Enerji güneşten üreticilere, oradan otçul ve etçillere doğru tek yönlü akar."
+  "explanation": "Ahtapot yumuşakçalar grubundadır ve omurgası yoktur. Diğerleri omurgalıdır."
  },
  {
   "id": "fn098",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Fotosentezde oksijen gazı hangi madde kullanılarak açığa çıkar?",
-  "options": [
-   "Azot",
-   "Nişasta",
-   "Karbondioksit",
-   "Glikoz",
-   "Su"
-  ],
-  "answer": 4,
-  "explanation": "Işığa bağımlı tepkimelerde su parçalanır ve oksijen açığa çıkar. Karbondioksit ise glikoz yapımında kullanılır."
- },
- {
-  "id": "fn099",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "İnsanda kanın oksijenle zenginleştiği organ aşağıdakilerden hangisidir?",
-  "options": [
-   "Böbrek",
-   "Mide",
-   "Akciğer",
-   "Karaciğer",
-   "Pankreas"
-  ],
-  "answer": 2,
-  "explanation": "Gaz alışverişi akciğerlerdeki alveollerde gerçekleşir; kan burada oksijen alır ve karbondioksit verir."
- },
- {
-  "id": "fn100",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Aşağıdakilerden hangisi kalıtımın temel birimidir?",
-  "options": [
-   "Kan hücresi",
-   "Gen",
-   "Doku",
-   "Sistem",
-   "Organ"
-  ],
-  "answer": 1,
-  "explanation": "Kalıtsal özellikleri belirleyen DNA parçalarına gen denir ve gen kalıtımın temel birimidir."
- },
- {
-  "id": "fn101",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Besin zincirinde üreticilerin görevi aşağıdakilerden hangisidir?",
-  "options": [
-   "İnorganik maddelerden organik besin üretmek",
-   "Ölü canlıları ayrıştırmak",
-   "Otçul canlıları avlamak",
-   "Başka canlılardan besin almak",
-   "Artık maddeleri toprağa gömmek"
-  ],
-  "answer": 0,
-  "explanation": "Üreticiler (bitkiler, bazı bakteriler) fotosentez gibi olaylarla inorganik maddelerden organik besin yapar."
- },
- {
-  "id": "fn102",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Mayoz bölünmenin canlılar için temel sonucu aşağıdakilerden hangisidir?",
-  "options": [
-   "Hücre sayısı aynı kromozomla artar",
-   "Bitkiler boy uzamasını sürdürür",
-   "Yaralar kapanır ve doku onarılır",
-   "Vücut hücreleri yenilenir",
-   "Kromozom sayısı yarıya inen eşey hücreleri oluşur"
-  ],
-  "answer": 4,
-  "explanation": "Mayozda kromozom sayısı yarıya iner (2n → n). Büyüme ve onarım ise mitoz bölünmeyle olur."
- },
- {
-  "id": "fn103",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Bitkilerde suyun kökten yapraklara taşınmasını sağlayan doku hangisidir?",
-  "options": [
-   "Soymuk borusu",
-   "Üretim dokusu",
-   "Odun borusu",
-   "Örtü dokusu",
-   "Parankima"
-  ],
-  "answer": 2,
-  "explanation": "Su ve mineraller odun borularıyla (ksilem) yukarı taşınır. Soymuk borusu ise organik besini taşır."
- },
- {
-  "id": "fn104",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Aşağıdakilerden hangisi omurgasız bir canlıdır?",
-  "options": [
-   "Yılan",
-   "Kurbağa",
-   "Ahtapot",
-   "Balina",
-   "Kartal"
-  ],
-  "answer": 2,
-  "explanation": "Ahtapot yumuşakçalar grubundadır ve omurgası yoktur. Diğerleri omurgalıdır."
- },
- {
-  "id": "fn105",
-  "subject": "fen",
-  "topic": "Biyoloji",
   "q": "Hormon salgılayan ve kan şekerini düzenleyen bez hangisidir?",
   "options": [
-   "Tiroit",
-   "Hipofiz",
-   "Timus",
    "Tükürük bezi",
+   "Timus",
+   "Hipofiz",
+   "Tiroit",
    "Pankreas"
   ],
   "answer": 4,
   "explanation": "Pankreas insülin ve glukagon salgılayarak kan şekerini dengeler."
  },
  {
-  "id": "fn106",
+  "id": "fn099",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Sindirimde proteinlerin kimyasal sindirimi ilk olarak nerede başlar?",
   "options": [
-   "Ağızda",
-   "Midede",
-   "Kalın bağırsakta",
+   "İnce bağırsakta",
    "Yemek borusunda",
-   "İnce bağırsakta"
+   "Midede",
+   "Ağızda",
+   "Kalın bağırsakta"
+  ],
+  "answer": 2,
+  "explanation": "Mide özsuyundaki pepsin enzimi proteinlerin kimyasal sindirimini başlatır. Ağızda karbonhidrat sindirimi başlar."
+ },
+ {
+  "id": "fn100",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sesin boşlukta yayılmaması aşağıdakilerden hangisinin sonucudur?",
+  "options": [
+   "Ses kütlesiz bir dalgadır",
+   "Sesin yayılması için madde ortamı gerekir",
+   "Ses ışıktan daha hızlıdır",
+   "Ses yalnızca gazlarda yayılır",
+   "Ses enerji taşımaz"
   ],
   "answer": 1,
-  "explanation": "Mide özsuyundaki pepsin enzimi proteinlerin kimyasal sindirimini başlatır. Ağızda karbonhidrat sindirimi başlar."
+  "explanation": "Ses mekanik bir dalgadır; katı, sıvı veya gaz gibi bir madde ortamı olmadan yayılamaz."
+ },
+ {
+  "id": "fn101",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
+  "options": [
+   "Sıvının yoğunluğu ve batan hacim",
+   "Cismin rengi ve şekli",
+   "Cismin bulunduğu şehir",
+   "Kabın şekli ve rengi",
+   "Cismin sıcaklığı ve rengi"
+  ],
+  "answer": 0,
+  "explanation": "Kaldırma kuvveti F = sıvı yoğunluğu · batan hacim · g formülüyle bulunur."
+ },
+ {
+  "id": "fn102",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom numarası nasıl değişir?",
+  "options": [
+   "Önce artar sonra azalır",
+   "Sürekli yarıya iner",
+   "Değişmez",
+   "Azalır",
+   "Artar"
+  ],
+  "answer": 4,
+  "explanation": "Periyodik tablo atom numarasına göre dizilmiştir; soldan sağa gidildikçe atom numarası birer artar."
+ },
+ {
+  "id": "fn103",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdaki gazlardan hangisi havada en fazla bulunur?",
+  "options": [
+   "Oksijen",
+   "Argon",
+   "Azot",
+   "Karbondioksit",
+   "Hidrojen"
+  ],
+  "answer": 2,
+  "explanation": "Havanın yaklaşık yüzde 78’i azot, yüzde 21’i oksijendir."
+ },
+ {
+  "id": "fn104",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı bir maddenin doğrudan gaz hâline geçmesine ne denir?",
+  "options": [
+   "Donma",
+   "Erime",
+   "Süblimleşme",
+   "Yoğuşma",
+   "Kaynama"
+  ],
+  "answer": 2,
+  "explanation": "Naftalin gibi maddeler sıvı hâle geçmeden doğrudan gaza dönüşür; buna süblimleşme denir."
+ },
+ {
+  "id": "fn105",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sinir sisteminde bilgiyi beyne taşıyan nöron türü hangisidir?",
+  "options": [
+   "Motor nöron",
+   "Ara nöron",
+   "Kas hücresi",
+   "Glia hücresi",
+   "Duyu nöronu"
+  ],
+  "answer": 4,
+  "explanation": "Duyu nöronları uyarıları duyu organlarından merkezî sinir sistemine taşır; motor nöronlar ise tepkiyi organa götürür."
+ },
+ {
+  "id": "fn106",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir dalganın bir saniyedeki titreşim sayısına ne denir?",
+  "options": [
+   "Genlik",
+   "Frekans",
+   "Hız",
+   "Periyot",
+   "Dalga boyu"
+  ],
+  "answer": 1,
+  "explanation": "Frekans bir saniyedeki dalga sayısıdır ve birimi hertz’dir (Hz)."
  },
  {
   "id": "fn107",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden cisim için aşağıdakilerden hangisi doğrudur?",
+  "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
   "options": [
-   "İvmesi sürekli artar",
-   "İvmesi hızıyla aynıdır",
-   "Net kuvvet sürekli artar",
-   "Net kuvvet hız yönündedir",
-   "Net kuvvet sıfırdır"
+   "Enerji",
+   "Sıcaklık",
+   "Zaman",
+   "Kütle",
+   "Kuvvet"
   ],
   "answer": 4,
-  "explanation": "Sabit hızlı harekette ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
+  "explanation": "Kuvvetin hem büyüklüğü hem yönü vardır; diğerleri skalerdir."
  },
  {
   "id": "fn108",
   "subject": "fen",
-  "topic": "Fizik",
-  "q": "Sesin boşlukta yayılmaması aşağıdakilerden hangisinin sonucudur?",
-  "options": [
-   "Ses yalnızca gazlarda yayılır",
-   "Ses ışıktan daha hızlıdır",
-   "Ses kütlesiz bir dalgadır",
-   "Sesin yayılması için madde ortamı gerekir",
-   "Ses enerji taşımaz"
-  ],
-  "answer": 3,
-  "explanation": "Ses mekanik bir dalgadır; katı, sıvı veya gaz gibi bir madde ortamı olmadan yayılamaz."
- },
- {
-  "id": "fn109",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
-  "options": [
-   "Kabın şekli ve rengi",
-   "Cismin rengi ve şekli",
-   "Cismin sıcaklığı ve rengi",
-   "Cismin bulunduğu şehir",
-   "Sıvının yoğunluğu ve batan hacim"
-  ],
-  "answer": 4,
-  "explanation": "Kaldırma kuvveti F = sıvı yoğunluğu · batan hacim · g formülüyle bulunur."
- },
- {
-  "id": "fn110",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Bir cismin kütle çekim potansiyel enerjisi aşağıdakilerden hangisiyle artar?",
-  "options": [
-   "Hızının artmasıyla",
-   "Hacminin azalmasıyla",
-   "Yüksekliğinin artmasıyla",
-   "Renginin değişmesiyle",
-   "Sıcaklığının artmasıyla"
-  ],
-  "answer": 2,
-  "explanation": "Ep = m · g · h olduğundan yükseklik arttıkça kütle çekim potansiyel enerjisi artar."
- },
- {
-  "id": "fn111",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom numarası nasıl değişir?",
-  "options": [
-   "Sürekli yarıya iner",
-   "Önce artar sonra azalır",
-   "Artar",
-   "Değişmez",
-   "Azalır"
-  ],
-  "answer": 2,
-  "explanation": "Periyodik tablo atom numarasına göre dizilmiştir; soldan sağa gidildikçe atom numarası birer artar."
- },
- {
-  "id": "fn112",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Sofra tuzunun (NaCl) bağ türü aşağıdakilerden hangisidir?",
-  "options": [
-   "İyonik bağ",
-   "Hidrojen bağı",
-   "Van der Waals bağı",
-   "Metalik bağ",
-   "Kovalent bağ"
-  ],
-  "answer": 0,
-  "explanation": "Metal (Na) ile ametal (Cl) arasında elektron aktarılır ve iyonik bağ oluşur."
- },
- {
-  "id": "fn113",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Bir elementin atom numarası neyi gösterir?",
-  "options": [
-   "Değerlik elektronlarını",
-   "Nötron sayısını",
-   "Çekirdekteki proton sayısını",
-   "Elektron katmanlarını",
-   "Kütle numarasını"
-  ],
-  "answer": 2,
-  "explanation": "Atom numarası çekirdekteki proton sayısına eşittir; elementi tanımlayan özellik budur."
- },
- {
-  "id": "fn114",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Aşağıdaki gazlardan hangisi havada en fazla bulunur?",
-  "options": [
-   "Karbondioksit",
-   "Argon",
-   "Oksijen",
-   "Hidrojen",
-   "Azot"
-  ],
-  "answer": 4,
-  "explanation": "Havanın yaklaşık yüzde 78’i azot, yüzde 21’i oksijendir."
- },
- {
-  "id": "fn115",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Katı bir maddenin doğrudan gaz hâline geçmesine ne denir?",
-  "options": [
-   "Erime",
-   "Yoğuşma",
-   "Donma",
-   "Kaynama",
-   "Süblimleşme"
-  ],
-  "answer": 4,
-  "explanation": "Naftalin gibi maddeler sıvı hâle geçmeden doğrudan gaza dönüşür; buna süblimleşme denir."
- },
- {
-  "id": "fn116",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Sinir sisteminde bilgiyi beyne taşıyan nöron türü hangisidir?",
-  "options": [
-   "Kas hücresi",
-   "Motor nöron",
-   "Glia hücresi",
-   "Duyu nöronu",
-   "Ara nöron"
-  ],
-  "answer": 3,
-  "explanation": "Duyu nöronları uyarıları duyu organlarından merkezî sinir sistemine taşır; motor nöronlar ise tepkiyi organa götürür."
- },
- {
-  "id": "fn117",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Bir dalganın bir saniyedeki titreşim sayısına ne denir?",
-  "options": [
-   "Hız",
-   "Genlik",
-   "Frekans",
-   "Dalga boyu",
-   "Periyot"
-  ],
-  "answer": 2,
-  "explanation": "Frekans bir saniyedeki dalga sayısıdır ve birimi hertz’dir (Hz)."
- },
- {
-  "id": "fn118",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
-  "options": [
-   "Sıcaklık",
-   "Enerji",
-   "Zaman",
-   "Kuvvet",
-   "Kütle"
-  ],
-  "answer": 3,
-  "explanation": "Kuvvetin hem büyüklüğü hem yönü vardır; diğerleri skalerdir."
- },
- {
-  "id": "fn119",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Düz aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
-  "options": [
-   "Sanal ve ters çevrilmiştir",
-   "Gerçek ve büyüktür",
-   "Gerçek ve cisimle aynı boydadır",
-   "Gerçek ve küçüktür",
-   "Sanal ve cisimle aynı boydadır"
-  ],
-  "answer": 4,
-  "explanation": "Düz aynada görüntü sanaldır, cisimle aynı boyda ve aynadan aynı uzaklıktadır."
- },
- {
-  "id": "fn120",
-  "subject": "fen",
   "topic": "Biyoloji",
   "q": "Bitki hücresini hayvan hücresinden ayıran yapı aşağıdakilerden hangisidir?",
   "options": [
-   "Hücre zarı",
-   "Hücre çeperi",
-   "Mitokondri",
    "Ribozom",
+   "Hücre zarı",
+   "Mitokondri",
+   "Hücre çeperi",
    "Sitoplazma"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Bitki hücrelerinde zarın dışında selülozdan yapılmış hücre çeperi bulunur."
  },
  {
-  "id": "fn121",
+  "id": "fn109",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Dolaşım sisteminde kanı kalpten vücuda taşıyan kan damarı hangisidir?",
   "options": [
    "Lenf damarı",
-   "Atardamar",
    "Toplardamar",
+   "Safra kanalı",
    "Kılcal damar",
-   "Safra kanalı"
+   "Atardamar"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Atardamarlar kanı kalpten organlara taşır; toplardamarlar ise kalbe getirir."
  },
  {
-  "id": "fn122",
+  "id": "fn110",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi ekosistemdeki ayrıştırıcılardan biridir?",
   "options": [
-   "Ağaç",
-   "Kartal",
-   "Mantar",
    "Ot",
+   "Ağaç",
+   "Mantar",
+   "Kartal",
    "Tavşan"
   ],
   "answer": 2,
   "explanation": "Mantar ve bazı bakteriler ölü organik maddeleri ayrıştırarak doğaya geri kazandırır."
  },
  {
-  "id": "fn123",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Bir cisme etki eden net kuvvet 0 ise cismin hareket durumu için ne söylenebilir?",
-  "options": [
-   "Hızlanır",
-   "Durumunu korur",
-   "Dönmeye başlar",
-   "Yavaşlar",
-   "Yön değiştirir"
-  ],
-  "answer": 1,
-  "explanation": "Net kuvvet sıfırsa cisim durgunsa durgun kalır, hareketliyse sabit hızla gitmeye devam eder."
- },
- {
-  "id": "fn124",
+  "id": "fn111",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 3 kg olan cisme 12 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
   "options": [
    "36",
-   "9",
+   "15",
    "4",
-   "3",
-   "15"
+   "9",
+   "3"
   ],
   "answer": 2,
   "explanation": "a = F / m = 12 / 3 = 4 m/s²."
  },
  {
-  "id": "fn125",
+  "id": "fn112",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Ses dalgalarının yansımasıyla duyulan olaya ne ad verilir?",
   "options": [
-   "Soğurulma",
-   "Girişim",
    "Yankı",
-   "Kırılma",
-   "Rezonans"
+   "Soğurulma",
+   "Rezonans",
+   "Girişim",
+   "Kırılma"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Ses engele çarpıp geri dönerse yankı oluşur."
  },
  {
-  "id": "fn126",
+  "id": "fn113",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Güneş enerjisinin Dünya’ya ulaşma yolu aşağıdakilerden hangisidir?",
   "options": [
-   "Işıma",
-   "İletim",
    "Yoğuşma",
+   "İletim",
+   "Işıma",
    "Sürtünme",
    "Konveksiyon"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Güneş’ten gelen enerji boşlukta yayılabildiği için ışımayla ulaşır; iletim ve konveksiyon madde ister."
  },
  {
-  "id": "fn127",
+  "id": "fn114",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Asitlerin turnusol kâğıdına etkisi aşağıdakilerden hangisidir?",
   "options": [
-   "Kırmızı turnusolu maviye çevirir",
-   "Her iki turnusolu mora çevirir",
-   "Turnusolu yeşile çevirir",
    "Turnusolu hiç değiştirmez",
+   "Her iki turnusolu mora çevirir",
+   "Kırmızı turnusolu maviye çevirir",
+   "Turnusolu yeşile çevirir",
    "Mavi turnusolu kırmızıya çevirir"
   ],
   "answer": 4,
   "explanation": "Asitler mavi turnusol kâğıdını kırmızıya çevirir; bazlar ise kırmızıyı maviye çevirir."
  },
  {
-  "id": "fn128",
+  "id": "fn115",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Sıvı bir maddenin kaynama noktası dış basıncın azalmasıyla nasıl değişir?",
   "options": [
-   "Sıfır olur",
-   "Düşer",
-   "Önce yükselir sonra sabitlenir",
    "Yükselir",
-   "Değişmez"
+   "Önce yükselir sonra sabitlenir",
+   "Değişmez",
+   "Sıfır olur",
+   "Düşer"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Basınç azaldığında sıvının kaynaması kolaylaşır, kaynama noktası düşer."
  },
  {
-  "id": "fn129",
+  "id": "fn116",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Enzimler için aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Yalnızca bitki hücrelerinde bulunurlar",
-   "Tepkime sonunda tamamen harcanırlar",
    "Her sıcaklıkta aynı hızda çalışırlar",
+   "Tepkime sonunda tamamen harcanırlar",
    "Tüm enzimler her maddeye etki eder",
-   "Tepkime hızını artıran protein yapılı moleküllerdir"
+   "Tepkime hızını artıran protein yapılı moleküllerdir",
+   "Yalnızca bitki hücrelerinde bulunurlar"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Enzimler biyolojik katalizördür; tepkimeyi hızlandırır, tepkime sonunda harcanmaz ve genellikle belirli bir maddeye (substrat) özgüdür."
  },
  {
-  "id": "fn130",
+  "id": "fn117",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Böbreklerin temel görevi aşağıdakilerden hangisidir?",
   "options": [
    "Safra salgılayıp yağları parçalamak",
    "Besinleri kimyasal olarak sindirmek",
+   "Kanı süzerek atık maddeleri idrarla uzaklaştırmak",
    "Kanı vücuda pompalamak",
-   "Havadaki oksijeni kana geçirmek",
-   "Kanı süzerek atık maddeleri idrarla uzaklaştırmak"
+   "Havadaki oksijeni kana geçirmek"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "Böbrekler kanı süzer; üre gibi atıkları ve fazla suyu idrarla vücuttan uzaklaştırır."
  },
  {
-  "id": "fn131",
+  "id": "fn118",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Safra sıvısı hangi organda üretilir?",
   "options": [
+   "Böbrek",
    "Dalak",
-   "Karaciğer",
    "Mide",
-   "Pankreas",
-   "Böbrek"
+   "Karaciğer",
+   "Pankreas"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Safra karaciğerde üretilir, safra kesesinde depolanır ve yağların sindirimine yardım eder."
  },
  {
-  "id": "fn132",
+  "id": "fn119",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi bir kalıtsal hastalıktır?",
   "options": [
+   "Diş çürüğü",
    "Kızamık",
    "Sıtma",
-   "Renk körlüğü",
-   "Diş çürüğü",
-   "Grip"
+   "Grip",
+   "Renk körlüğü"
   ],
-  "answer": 2,
+  "answer": 4,
   "explanation": "Renk körlüğü genlerle aktarılan bir durumdur; diğerleri mikroorganizmalar ya da çevresel etkenlerle ortaya çıkar."
  },
  {
-  "id": "fn133",
+  "id": "fn120",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Bir ekosistemde canlı olmayan öğelere ne ad verilir?",
   "options": [
    "Biyotik faktörler",
-   "Üreticiler",
-   "Ayrıştırıcılar",
    "Abiyotik faktörler",
-   "Tüketiciler"
+   "Ayrıştırıcılar",
+   "Tüketiciler",
+   "Üreticiler"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Işık, sıcaklık, su ve toprak gibi cansız öğeler abiyotik faktörlerdir."
  },
  {
-  "id": "fn134",
+  "id": "fn121",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi bitkilerde eşeyli üremeye ait bir yapıdır?",
   "options": [
-   "Kök",
    "Yaprak",
    "Çiçek",
-   "Odun borusu",
-   "Gövde"
+   "Kök",
+   "Gövde",
+   "Odun borusu"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Çiçekli bitkilerde eşeyli üreme organı çiçektir; polen ve tohum taslağı burada oluşur."
  },
  {
-  "id": "fn135",
+  "id": "fn122",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Solunumda kana geçen oksijenin taşınmasını hangi kan hücresi sağlar?",
   "options": [
-   "Kan pulcuğu",
-   "Akyuvar",
    "Lenf hücresi",
+   "Plazma",
    "Alyuvar",
-   "Plazma"
+   "Akyuvar",
+   "Kan pulcuğu"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Alyuvarlar içerdiği hemoglobin sayesinde oksijeni dokulara taşır."
  },
  {
-  "id": "fn136",
+  "id": "fn123",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kuvvet birimi aşağıdakilerden hangisidir?",
   "options": [
-   "Volt",
    "Joule",
-   "Watt",
    "Newton",
+   "Volt",
+   "Watt",
    "Pascal"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Kuvvetin birimi newton (N)’dur."
  },
  {
-  "id": "fn137",
+  "id": "fn124",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Özdeş iki direnç seri bağlandığında eş değer direnç nasıl olur?",
   "options": [
-   "Dörtte birine düşer",
    "Sıfır olur",
    "Değişmez",
    "İki katına çıkar",
-   "Yarıya düşer"
+   "Yarıya düşer",
+   "Dörtte birine düşer"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Seri bağlı dirençlerin değerleri toplanır. Özdeş iki direncin toplamı bir direncin iki katıdır."
  },
  {
-  "id": "fn138",
+  "id": "fn125",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Mıknatısın aynı kutupları birbirine yaklaştırılırsa ne olur?",
   "options": [
    "Birbirine yapışır",
-   "Birbirini çeker",
    "Hiçbir etki olmaz",
-   "Kutupları değişir",
-   "Birbirini iter"
+   "Birbirini iter",
+   "Birbirini çeker",
+   "Kutupları değişir"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "Aynı cins kutuplar birbirini iter, farklı cins kutuplar çeker."
  },
  {
-  "id": "fn139",
+  "id": "fn126",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Sıcaklık ile ısı için aşağıdakilerden hangisi doğrudur?",
   "options": [
    "Sıcaklık ortalama tanecik hareketinin ölçüsüdür, ısı ise enerji aktarımıdır",
+   "Sıcaklık ve ısı aynı büyüklüktür",
    "Sıcaklığın birimi joule’dür",
    "Isı yalnızca katılarda vardır",
-   "Sıcaklık ve ısı aynı büyüklüktür",
    "Isı termometreyle ölçülür"
   ],
   "answer": 0,
   "explanation": "Sıcaklık tanecik hareketinin ortalamasını gösterir; ısı farklı sıcaklıktaki cisimler arasında geçen enerjidir."
  },
  {
-  "id": "fn140",
+  "id": "fn127",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 5 kg olan cismin 10 m yükseklikteki kütle çekim potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
@@ -12555,89 +12345,89 @@
   "explanation": "Ep = m · g · h = 5 · 10 · 10 = 500 J."
  },
  {
-  "id": "fn141",
+  "id": "fn128",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Karışımlardan tuzlu sudan tuzu ayırmak için hangi yöntem kullanılır?",
   "options": [
    "Ayrımsal damıtma yalnızca",
-   "Süzme",
-   "Mıknatısla ayırma",
+   "Buharlaştırma",
    "Eleme",
-   "Buharlaştırma"
+   "Süzme",
+   "Mıknatısla ayırma"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "Su buharlaştırılınca tuz geride kalır; bu yüzden buharlaştırma uygundur."
  },
  {
-  "id": "fn142",
+  "id": "fn129",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Demir tozu ile kum karışımı en kolay nasıl ayrılır?",
   "options": [
    "Buharlaştırarak",
-   "Mıknatısla",
    "Süzgeçle",
+   "Damıtarak",
    "Çözerek",
-   "Damıtarak"
+   "Mıknatısla"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Demir mıknatıs tarafından çekilir, kum çekilmez."
  },
  {
-  "id": "fn143",
+  "id": "fn130",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Periyodik tabloda soy gazlar hangi grupta yer alır?",
   "options": [
    "3A grubunda",
-   "8A grubunda",
-   "7A grubunda",
    "1A grubunda",
-   "2A grubunda"
+   "2A grubunda",
+   "7A grubunda",
+   "8A grubunda"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Helyum, neon, argon gibi soy gazlar 8A grubundadır ve kararlı yapıdadır."
  },
  {
-  "id": "fn144",
+  "id": "fn131",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdakilerden hangisi bir elementtir?",
   "options": [
-   "Şeker",
+   "Hava",
+   "Demir",
    "Tuz",
    "Su",
-   "Demir",
-   "Hava"
+   "Şeker"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Demir tek tür atomdan oluşan saf bir elementtir. Diğerleri bileşik ya da karışımdır."
  },
  {
-  "id": "fn145",
+  "id": "fn132",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Bir bileşiğin formülünde atom sayıları neyi gösterir?",
   "options": [
-   "Maddenin yoğunluğunu",
    "Maddenin rengini",
+   "Maddenin hacmini",
    "Bileşiği oluşturan atomların oranını",
    "Maddenin sıcaklığını",
-   "Maddenin hacmini"
+   "Maddenin yoğunluğunu"
   ],
   "answer": 2,
   "explanation": "Formüldeki alt indisler bileşikteki atomların sayı oranını verir; örneğin H₂O’da 2 hidrojen, 1 oksijen vardır."
  },
  {
-  "id": "fn146",
+  "id": "fn133",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Gazlarda sıcaklık sabitken hacim azaltılırsa basınç nasıl değişir?",
   "options": [
-   "Önce azalır sonra artar",
    "Azalır",
    "Değişmez",
+   "Önce azalır sonra artar",
    "Artar",
    "Sıfır olur"
   ],

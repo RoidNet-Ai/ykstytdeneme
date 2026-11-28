@@ -38,6 +38,8 @@ MATH = MATH + M2 + MB + M3 + M4 + M5 + M6 + M7
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9 + TR10
 import re
 NEW_DUP = (
+ "Hz. Muhammed’in doğduğu şehir neresidir",
+ "Aşağıdakilerden hangisi kalıtımın temel birimidir", "İnsanda kanın oksijenle zenginleştiği organ", "Bitkilerde suyun kökten yapraklara", "Sürtünmesiz yatay düzlemde sabit hızla giden cisim için aşağıdakilerden hangisi doğrudur", "Bir cismin kütle çekim potansiyel enerjisi", "Sofra tuzunun (NaCl) bağ türü", "Bir elementin atom numarası neyi gösterir", "Düz aynada oluşan görüntü için", "Bir cisme etki eden net kuvvet 0", "Besin zincirinde üreticilerin görevi",
  "Cumhuriyet hangi tarihte ilan", "Harf Devrimi ile Latin harflerine", "Soyadı Kanunu hangi yıl kabul",
  "Türkiye’nin en uzun akarsuyu hangisidir", "Türkiye’nin en yüksek dağı hangisidir", "Türkiye’nin yüzölçümü bakımından",
  "“Her şeyin ilk maddesi sudur”", "Osmanlı Devleti’nin kurucusu kabul edilen bey", "Türkiye’nin en kalabalık nüfuslu",
@@ -66,6 +68,7 @@ def _apply_fixes(rows):
         _FIXED["n"] += 1
     return rows
 REMOVE_STEMS = (
+    "Ses dalgalarının hangi ortamda yayılamadığı", "Bitkilerde fotosentezin gerçekleştiği hücre organeli", "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi doğrudur",
     "“Ali okula giderken yolda eski bir arkadaşıyla",
     "Lozan Barış Antlaşması hangi tarihte", "İstanbul’un fethi hangi padişah döneminde", "Harf Devrimi (yeni Türk harflerinin",
     "Türkiye’nin en büyük gölü aşağıdakilerden", "Güzellik, sanat ve zevk", "İslam’da günlük farz namaz",

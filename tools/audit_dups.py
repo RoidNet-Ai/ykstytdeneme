@@ -10,5 +10,5 @@ for i, a in enumerate(d):
         if ca in cb or cb in ca:
             ta, tb = tok(a['q']), tok(b['q'])
             j = len(ta & tb) / max(1, len(ta | tb))
-            if j >= 0.4:
+            if j >= 0.25:
                 print(round(j, 2), a['id'], b['id'], a['q'][:50], '|', b['q'][:50])
