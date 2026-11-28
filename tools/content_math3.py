@@ -18,7 +18,7 @@ add("Problemler","Bir sınıfta kız öğrenci sayısı erkek öğrenci sayısı
 add("Problemler","Ahmet’in parasının yarısı ile Burak’ın parasının üçte biri eşittir. Ahmet’in 60 TL’si varsa Burak’ın kaç TL’si vardır?",
     90, [20, 40, 80, 100, 120],
     "Ahmet’in parasının yarısı 30 TL’dir. Burak’ın parası b ise b/3 = 30 ⇒ b = 90 TL.")
-add("Problemler","Bir tren 360 km’lik yolun ilk yarısını 60 km/sa, ikinci yarısını 90 km/sa hızla alıyor. Trenin tüm yolu kaç saatte aldığı?",
+add("Problemler","Bir tren 360 km’lik yolun ilk yarısını 60 km/sa, ikinci yarısını 90 km/sa hızla alıyor. Tren tüm yolu kaç saatte alır?",
     F(180,60)+F(180,90), [4, 5, 6, F(9,2), F(11,2)],
     "İlk 180 km için 180 / 60 = 3 saat, ikinci 180 km için 180 / 90 = 2 saat gerekir. Toplam 5 saat.")
 add("Problemler","Bir havuzun 1/3’ü doludur. Havuza 40 litre su eklenince 1/2’si doluyor. Havuzun tamamı kaç litre alır?",
