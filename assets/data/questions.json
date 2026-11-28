@@ -6990,6 +6990,306 @@
   "explanation": "İki kare farkı özdeşliğinden x² - 9 = (x - 3)(x + 3)."
  },
  {
+  "id": "mt253",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenarları 6 cm ve 8 cm olan bir dikdörtgenin köşegeni kaç cm’dir?",
+  "options": [
+   "7",
+   "10",
+   "12",
+   "14",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Köşegen √(6² + 8²) = √100 = 10 cm."
+ },
+ {
+  "id": "mt254",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir kenarı 7 cm olan karenin alanı kaç cm²’dir?",
+  "options": [
+   "42",
+   "49",
+   "28",
+   "56",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 7 · 7 = 49 cm²."
+ },
+ {
+  "id": "mt255",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Ayrıtları 3 cm, 4 cm ve 5 cm olan dikdörtgenler prizmasının hacmi kaç cm³’tür?",
+  "options": [
+   "60",
+   "12",
+   "47",
+   "50",
+   "94"
+  ],
+  "answer": 0,
+  "explanation": "Hacim = 3 · 4 · 5 = 60 cm³."
+ },
+ {
+  "id": "mt256",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir kenarı 4 cm olan küpün yüzey alanı kaç cm²’dir?",
+  "options": [
+   "16",
+   "64",
+   "96",
+   "48",
+   "72"
+  ],
+  "answer": 2,
+  "explanation": "Küpün 6 yüzü vardır. Yüzey alanı 6 · 4² = 96 cm²."
+ },
+ {
+  "id": "mt257",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir düzgün altıgenin bir kenarı 5 cm ise çevresi kaç cm’dir?",
+  "options": [
+   "25",
+   "30",
+   "40",
+   "10",
+   "35"
+  ],
+  "answer": 1,
+  "explanation": "Düzgün altıgenin 6 kenarı eşittir. Çevre 6 · 5 = 30 cm."
+ },
+ {
+  "id": "mt258",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir paralelkenarın ardışık iki açısının toplamı kaç derecedir?",
+  "options": [
+   "120",
+   "90",
+   "180",
+   "360",
+   "270"
+  ],
+  "answer": 2,
+  "explanation": "Paralelkenarda komşu açılar bütünlerdir; toplamları 180°’dir."
+ },
+ {
+  "id": "mt259",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Ali’nin parasının 2/5’i ile 30 TL’lik bir kitap alınabiliyor. Ali’nin parası kaç TL’dir?",
+  "options": [
+   "80",
+   "70",
+   "60",
+   "45",
+   "75"
+  ],
+  "answer": 4,
+  "explanation": "Parasının 2/5’i 30 TL ise parası 30 · 5/2 = 75 TL’dir."
+ },
+ {
+  "id": "mt260",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir musluk bir havuzu 12 saatte, başka bir musluk 4 saatte doldurabiliyor. İkisi birlikte açılırsa havuz kaç saatte dolar?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Saatte dolan kısım 1/12 + 1/4 = 1/3. Havuz 3 saatte dolar."
+ },
+ {
+  "id": "mt261",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınavda 20 sorunun her doğrusu 5 puan, her yanlışı -2 puandır. Boş soru yoktur ve 58 puan alan biri kaç soruyu doğru yapmıştır?",
+  "options": [
+   "10",
+   "15",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": 4,
+  "explanation": "Doğru sayısı d ise yanlış 20 - d. 5d - 2(20 - d) = 58, 7d = 98 ve d = 14."
+ },
+ {
+  "id": "mt262",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir ürün 250 TL’ye alınıp 300 TL’ye satılıyor. Kâr yüzdesi kaçtır?",
+  "options": [
+   "10",
+   "20",
+   "30",
+   "15",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "Kâr 50 TL’dir. Kâr yüzdesi 50 / 250 · 100 = %20."
+ },
+ {
+  "id": "mt263",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir okuldaki 600 öğrencinin %35’i kız ise erkek öğrenci sayısı kaçtır?",
+  "options": [
+   "360",
+   "390",
+   "210",
+   "400",
+   "350"
+  ],
+  "answer": 1,
+  "explanation": "Erkekler %65’tir. 600 · 0,65 = 390."
+ },
+ {
+  "id": "mt264",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Rakamları toplamı 9 olan en küçük iki basamaklı doğal sayı kaçtır?",
+  "options": [
+   "36",
+   "27",
+   "9",
+   "18",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Rakam toplamı 9 olan iki basamaklı sayılar 18, 27, 36, … ’dir. En küçüğü 18’dir."
+ },
+ {
+  "id": "mt265",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1’den 20’ye kadar (20 dâhil) olan doğal sayıların içinde kaç tane asal sayı vardır?",
+  "options": [
+   "10",
+   "6",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Asallar 2, 3, 5, 7, 11, 13, 17, 19’dur; toplam 8 tanedir."
+ },
+ {
+  "id": "mt266",
+  "subject": "matematik",
+  "topic": "Bölme ve Bölünebilme",
+  "q": "47A üç basamaklı sayısının 3 ile tam bölünebilmesi için A’nın alabileceği en büyük rakam kaçtır?",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "4 + 7 + A = 11 + A, 3’ün katı olmalıdır. A = 1, 4, 7 olur. En büyüğü 7’dir."
+ },
+ {
+  "id": "mt267",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "2, 6, 18, 54, … dizisinin 5. terimi kaçtır?",
+  "options": [
+   "108",
+   "160",
+   "162",
+   "148",
+   "126"
+  ],
+  "answer": 2,
+  "explanation": "Ortak çarpan 3’tür. 5. terim 54 · 3 = 162."
+ },
+ {
+  "id": "mt268",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Ortalaması 12 olan 6 sayının toplamı kaçtır?",
+  "options": [
+   "66",
+   "72",
+   "60",
+   "18",
+   "70"
+  ],
+  "answer": 1,
+  "explanation": "Toplam = ortalama · adet = 12 · 6 = 72."
+ },
+ {
+  "id": "mt269",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "1, 2, 3 rakamlarıyla rakamları farklı üç basamaklı kaç sayı yazılabilir?",
+  "options": [
+   "8",
+   "9",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "3! = 6."
+ },
+ {
+  "id": "mt270",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "5 kişilik bir gruptan 2 kişi seçilecektir. Kaç farklı seçim yapılabilir?",
+  "options": [
+   "20",
+   "5",
+   "10",
+   "12",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "C(5, 2) = 5·4 / 2 = 10."
+ },
+ {
+  "id": "mt271",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2(x - 3) = x + 4 denkleminin çözümü kaçtır?",
+  "options": [
+   "6",
+   "1",
+   "10",
+   "8",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "2x - 6 = x + 4 ise x = 10."
+ },
+ {
+  "id": "mt272",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|2x - 4| = 6 denkleminin çözüm kümesindeki sayıların toplamı kaçtır?",
+  "options": [
+   "-4",
+   "4",
+   "5",
+   "2",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "2x - 4 = 6 ise x = 5; 2x - 4 = -6 ise x = -1. Toplam 4."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",

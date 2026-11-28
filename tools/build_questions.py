@@ -19,6 +19,7 @@ from content_math3 import M3
 from content_math4 import M4
 from content_math5 import M5
 from content_math6 import M6
+from content_math7 import M7
 from content_tr4 import TR4
 from content_fen2 import FEN2
 from content_fen3 import FEN3
@@ -30,7 +31,7 @@ from content_tr6 import TR6
 from content_tr7 import TR7
 from content_tr8 import TR8
 from content_tr9 import TR9
-MATH = MATH + M2 + MB + M3 + M4 + M5 + M6
+MATH = MATH + M2 + MB + M3 + M4 + M5 + M6 + M7
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9
 import re
 NEW_DUP = (
@@ -111,6 +112,8 @@ def _dedupe(rows, ans):
         seen.add(k)
         keep.append(r)
     return keep
+_M7D = [r for r in M7 if r[1].startswith(('Taban uzunluğu 10 cm, bu tabana','Bir sayının 3 katının 5 fazlası 29','Bir torbada 3 kırmızı ve 5 mavi top','Yarıçapı 6 cm olan çemberin','Bir ikizkenar üçgende taban açılarından','3 işçi bir işi 8 günde'))]
+MATH = [r for r in MATH if not any(r is x for x in _M7D)]
 MATH = _prune(_dedupe(MATH, 3))
 TR = _prune(_apply_fixes(_dedupe(TR, 2)))
 L = "ABCDE"
