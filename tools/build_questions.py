@@ -36,6 +36,7 @@ from content_new5 import FEN_N5, SOS_N5, TR_N5, MATH_N5
 from content_new6 import FEN_N6, SOS_N6, TR_N6, MATH_N6
 from content_new7 import FEN_N7, SOS_N7, TR_N7, MATH_N7
 from content_new8 import FEN_N8, SOS_N8, TR_N8, MATH_N8
+from content_gen import MATH_GEN
 from content_tr5 import TR5
 from content_tr6 import TR6
 from content_tr7 import TR7
@@ -131,6 +132,7 @@ def _dedupe(rows, ans):
 _M7D = [r for r in M7 if r[1].startswith(('Taban uzunluğu 10 cm, bu tabana','Bir sayının 3 katının 5 fazlası 29','Bir torbada 3 kırmızı ve 5 mavi top','Yarıçapı 6 cm olan çemberin','Bir ikizkenar üçgende taban açılarından','3 işçi bir işi 8 günde'))]
 MATH = [r for r in MATH if not any(r is x for x in _M7D)]
 MATH = _prune(_dedupe(MATH, 3))
+MATH = _dedupe(MATH + MATH_GEN, 3)
 TR = _prune(_apply_fixes(_dedupe(TR, 2)))
 L = "ABCDE"
 out = []
