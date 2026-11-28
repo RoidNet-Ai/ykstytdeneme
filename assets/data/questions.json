@@ -3030,6 +3030,186 @@
   "explanation": "“-arak” eki zarf-fiil yapar ve eylemin nasıl yapıldığını anlatır."
  },
  {
+  "id": "tr203",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bahçedeki çiçekler çok güzel kokuyor.” cümlesinin öznesi hangisidir?",
+  "options": [
+   "Güzel",
+   "Bahçedeki",
+   "Çok güzel",
+   "Çiçekler",
+   "Kokuyor"
+  ],
+  "answer": 3,
+  "explanation": "Yükleme sorulan “Ne kokuyor?” sorusunun cevabı “çiçekler”dir; özne budur."
+ },
+ {
+  "id": "tr204",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitapçı” sözcüğündeki ek aşağıdakilerden hangisidir?",
+  "options": [
+   "İyelik eki",
+   "Çokluk eki",
+   "Yapım eki",
+   "Durum eki",
+   "Çekim eki"
+  ],
+  "answer": 2,
+  "explanation": "“-cı” eki isimden yeni bir isim (meslek adı) türettiği için yapım ekidir."
+ },
+ {
+  "id": "tr205",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yarın erken kalkacağım.” cümlesinde yüklem hangisidir?",
+  "options": [
+   "Kalkacağım",
+   "Erken kalkacağım",
+   "Erken",
+   "Yarın",
+   "Yarın erken"
+  ],
+  "answer": 0,
+  "explanation": "Cümlenin yargı bildiren öğesi “kalkacağım” sözcüğüdür; yüklem budur."
+ },
+ {
+  "id": "tr206",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çok yorulduğu için erken uyudu.” cümlesindeki anlam ilişkisi nedir?",
+  "options": [
+   "Amaç-sonuç",
+   "Karşılaştırma",
+   "Koşul-sonuç",
+   "Neden-sonuç",
+   "Örnekleme"
+  ],
+  "answer": 3,
+  "explanation": "“Çok yorulmak” erken uyumanın nedenidir; bu yüzden neden-sonuç ilişkisi vardır."
+ },
+ {
+  "id": "tr207",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Başarılı olmak için çok çalıştı.” cümlesindeki anlam ilişkisi nedir?",
+  "options": [
+   "Koşul-sonuç",
+   "Benzetme",
+   "Amaç-sonuç",
+   "Neden-sonuç",
+   "Karşılaştırma"
+  ],
+  "answer": 2,
+  "explanation": "“Başarılı olmak” çalışmanın amacıdır; bu yüzden amaç-sonuç ilişkisi vardır."
+ },
+ {
+  "id": "tr208",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hava güzel olursa pikniğe gideriz.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Karşılaştırma",
+   "Neden-sonuç",
+   "Örnekleme",
+   "Amaç-sonuç",
+   "Koşul-sonuç"
+  ],
+  "answer": 4,
+  "explanation": "Pikniğe gitmek, havanın güzel olması koşuluna bağlıdır; bu yüzden koşul-sonuç ilişkisi vardır."
+ },
+ {
+  "id": "tr209",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ali, Ahmet’ten daha hızlı koşuyor.” cümlesinde hangi anlatım yolu kullanılmıştır?",
+  "options": [
+   "Örnekleme",
+   "Abartma",
+   "Karşılaştırma",
+   "Tanımlama",
+   "Benzetme"
+  ],
+  "answer": 2,
+  "explanation": "İki kişi hız bakımından karşılaştırılmıştır; bu yüzden karşılaştırma vardır."
+ },
+ {
+  "id": "tr210",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözleri iki çift kömür gibi parlıyordu.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Zıtlık",
+   "Konuşturma",
+   "Abartma",
+   "Kişileştirme"
+  ],
+  "answer": 0,
+  "explanation": "“Gibi” edatıyla gözler kömüre benzetilmiştir; bu yüzden benzetme vardır."
+ },
+ {
+  "id": "tr211",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Rüzgâr, ağaçların yapraklarını yavaşça okşadı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Abartma",
+   "Kişileştirme",
+   "Benzetme",
+   "Konuşturma",
+   "Zıtlık"
+  ],
+  "answer": 1,
+  "explanation": "Rüzgâra insana özgü “okşama” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
+ },
+ {
+  "id": "tr212",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “de” bitişik yazılmalıdır?",
+  "options": [
+   "Sen de bizimle gel.",
+   "Kitap da defter de burada.",
+   "Ben de geleceğim.",
+   "Sende kalem var mı?",
+   "O da yarın gelecek."
+  ],
+  "answer": 3,
+  "explanation": "“Sende” sözcüğündeki “-de” bulunma durumu ekidir ve bitişik yazılır. Diğer cümlelerde “de” bağlaçtır ve ayrı yazılır."
+ },
+ {
+  "id": "tr213",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde büyük harfle başlaması gereken bir özel ad vardır?",
+  "options": [
+   "Denizin kenarında yürüdük.",
+   "Dağın eteğinde konakladık.",
+   "Ormanın içinde dolaştık.",
+   "Kızılırmak’ın kenarında dinlendik.",
+   "Gölün kıyısında oturduk."
+  ],
+  "answer": 3,
+  "explanation": "Kızılırmak özel addır ve büyük harfle başlar; diğerleri tür adıdır."
+ },
+ {
+  "id": "tr214",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğü hangisinde isim olarak kullanılmıştır?",
+  "options": [
+   "Güzel şarkılar dinledik.",
+   "Çok güzel yazıyor.",
+   "Güzel çiçekler aldı.",
+   "Güzel, her zaman kazanır.",
+   "Güzel bir gün geçirdik."
+  ],
+  "answer": 3,
+  "explanation": "İlk cümlede “güzel” bir varlığı tek başına adlandırmıştır; bu yüzden isim olarak kullanılmıştır. Diğerlerinde sıfat veya zarftır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -8910,6 +9090,276 @@
   "explanation": "Ahlak, iyi-kötü, doğru-yanlış gibi değerleri ve davranış ilkelerini kapsar."
  },
  {
+  "id": "sb168",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sakarya Meydan Muharebesi sonrasında Mustafa Kemal’e hangi unvan verilmiştir?",
+  "options": [
+   "Mareşal",
+   "Başkomutan",
+   "Paşa",
+   "Hakan",
+   "Gazi"
+  ],
+  "answer": 4,
+  "explanation": "Sakarya Zaferi’nden sonra TBMM Mustafa Kemal’e Gazi unvanını ve Mareşal rütbesini vermiştir."
+ },
+ {
+  "id": "sb169",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf Devrimi ile Latin harflerine dayalı yeni Türk alfabesi hangi yıl kabul edilmiştir?",
+  "options": [
+   "1923",
+   "1934",
+   "1928",
+   "1930",
+   "1925"
+  ],
+  "answer": 2,
+  "explanation": "Yeni Türk harfleri 1 Kasım 1928’de kabul edilen kanunla kullanıma girmiştir."
+ },
+ {
+  "id": "sb170",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kadınlara milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+  "options": [
+   "1934",
+   "1930",
+   "1926",
+   "1923",
+   "1945"
+  ],
+  "answer": 0,
+  "explanation": "Kadınlara 1934’te milletvekili seçme ve seçilme hakkı verilmiştir."
+ },
+ {
+  "id": "sb171",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+  "options": [
+   "1928",
+   "1934",
+   "1938",
+   "1930",
+   "1926"
+  ],
+  "answer": 1,
+  "explanation": "Soyadı Kanunu 1934’te çıkmıştır ve Mustafa Kemal’e Atatürk soyadı verilmiştir."
+ },
+ {
+  "id": "sb172",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde ilk matbaayı kuran kişi kimdir?",
+  "options": [
+   "Mimar Sinan",
+   "Katip Çelebi",
+   "Evliya Çelebi",
+   "Piri Reis",
+   "İbrahim Müteferrika"
+  ],
+  "answer": 4,
+  "explanation": "İbrahim Müteferrika 1727’de İstanbul’da ilk Türk matbaasını kurmuştur."
+ },
+ {
+  "id": "sb173",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı’da Lale Devri hangi padişah döneminde yaşanmıştır?",
+  "options": [
+   "II. Abdülhamid",
+   "IV. Murad",
+   "Kanuni Sultan Süleyman",
+   "II. Mahmud",
+   "III. Ahmed"
+  ],
+  "answer": 4,
+  "explanation": "Lale Devri 1718-1730 arasında III. Ahmed ve Damat İbrahim Paşa döneminde yaşanmıştır."
+ },
+ {
+  "id": "sb174",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul’un fethi hangi padişah zamanında gerçekleşmiştir?",
+  "options": [
+   "I. Bayezid",
+   "I. Murad",
+   "Yavuz Sultan Selim",
+   "II. Murad",
+   "II. Mehmed"
+  ],
+  "answer": 4,
+  "explanation": "İstanbul 29 Mayıs 1453’te II. Mehmed (Fatih) tarafından fethedilmiştir."
+ },
+ {
+  "id": "sb175",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı hangi yıl ilan edilmiştir?",
+  "options": [
+   "1856",
+   "1876",
+   "1908",
+   "1839",
+   "1808"
+  ],
+  "answer": 3,
+  "explanation": "Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu) 1839’da Sultan Abdülmecid döneminde Mustafa Reşit Paşa tarafından okunmuştur."
+ },
+ {
+  "id": "sb176",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en uzun akarsuyu hangisidir?",
+  "options": [
+   "Sakarya",
+   "Kızılırmak",
+   "Gediz",
+   "Yeşilırmak",
+   "Fırat"
+  ],
+  "answer": 1,
+  "explanation": "Kızılırmak 1355 km ile Türkiye sınırları içinde doğup denize ulaşan en uzun akarsudur."
+ },
+ {
+  "id": "sb177",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en yüksek dağı hangisidir?",
+  "options": [
+   "Ağrı Dağı",
+   "Kaçkar Dağı",
+   "Uludağ",
+   "Süphan Dağı",
+   "Erciyes Dağı"
+  ],
+  "answer": 0,
+  "explanation": "Ağrı Dağı yaklaşık 5137 m ile Türkiye’nin en yüksek dağıdır."
+ },
+ {
+  "id": "sb178",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin yüzölçümü bakımından en büyük gölü hangisidir?",
+  "options": [
+   "Burdur Gölü",
+   "Tuz Gölü",
+   "Beyşehir Gölü",
+   "Eğirdir Gölü",
+   "Van Gölü"
+  ],
+  "answer": 4,
+  "explanation": "Van Gölü Türkiye’nin en büyük gölüdür ve sodalı sudan dolayı tuzludur."
+ },
+ {
+  "id": "sb179",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de en çok yağış alan bölge hangisidir?",
+  "options": [
+   "Güneydoğu Anadolu Bölgesi",
+   "Karadeniz Bölgesi",
+   "Akdeniz Bölgesi",
+   "Ege Bölgesi",
+   "İç Anadolu Bölgesi"
+  ],
+  "answer": 1,
+  "explanation": "Karadeniz kıyıları yıl boyu yağış alır ve ülkenin en çok yağış alan bölgesidir."
+ },
+ {
+  "id": "sb180",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın günlük hareketi (dönme) sonucunda aşağıdakilerden hangisi oluşur?",
+  "options": [
+   "Gelgit sınırı",
+   "Mevsimler",
+   "Kutup gecesi",
+   "Gece ve gündüz",
+   "Yıl uzunluğu"
+  ],
+  "answer": 3,
+  "explanation": "Dünya’nın kendi ekseni etrafındaki dönmesi gece ve gündüzün oluşmasına neden olur; mevsimler ise yıllık hareketle oluşur."
+ },
+ {
+  "id": "sb181",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi Türkiye’nin komşularından biri değildir?",
+  "options": [
+   "İran",
+   "Bulgaristan",
+   "Mısır",
+   "Irak",
+   "Gürcistan"
+  ],
+  "answer": 2,
+  "explanation": "Türkiye’nin kara komşuları Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan, İran, Irak ve Suriye’dir."
+ },
+ {
+  "id": "sb182",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağını hem akıl hem deney olarak gören Alman filozof kimdir?",
+  "options": [
+   "John Locke",
+   "Immanuel Kant",
+   "David Hume",
+   "René Descartes",
+   "Platon"
+  ],
+  "answer": 1,
+  "explanation": "Kant eleştirel felsefesinde bilginin akıl ve deneyin birlikte çalışmasıyla oluştuğunu savunmuştur."
+ },
+ {
+  "id": "sb183",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Her şeyin ilk maddesi sudur” diyen ilk çağ filozofu kimdir?",
+  "options": [
+   "Heraklitos",
+   "Pythagoras",
+   "Thales",
+   "Sokrates",
+   "Aristoteles"
+  ],
+  "answer": 2,
+  "explanation": "Miletli Thales ilk maddeyi (arkhe) su olarak görmüş, felsefenin ilk filozofu sayılmıştır."
+ },
+ {
+  "id": "sb184",
+  "subject": "sosyal",
+  "topic": "Din",
+  "q": "Hz. Muhammed’in doğduğu şehir neresidir?",
+  "options": [
+   "Mekke",
+   "Şam",
+   "Taif",
+   "Kudüs",
+   "Medine"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Muhammed 571 yılında Mekke’de doğmuştur ve hicretle Medine’ye gitmiştir."
+ },
+ {
+  "id": "sb185",
+  "subject": "sosyal",
+  "topic": "Din",
+  "q": "İslam’ın şartlarından olan orucun tutulduğu ay hangisidir?",
+  "options": [
+   "Ramazan",
+   "Şaban",
+   "Zilhicce",
+   "Muharrem",
+   "Recep"
+  ],
+  "answer": 0,
+  "explanation": "Oruç her yıl Hicri takvimin dokuzuncu ayı olan Ramazan’da tutulur."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -10363,6 +10813,426 @@
   ],
   "answer": 3,
   "explanation": "Enerji güneşten üreticilere, oradan otçul ve etçillere doğru tek yönlü akar."
+ },
+ {
+  "id": "fn098",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede protein sentezinin gerçekleştiği organel aşağıdakilerden hangisidir?",
+  "options": [
+   "Sentrozom",
+   "Koful",
+   "Lizozom",
+   "Golgi aygıtı",
+   "Ribozom"
+  ],
+  "answer": 4,
+  "explanation": "Proteinler ribozomlarda amino asitlerin birleştirilmesiyle sentezlenir. Golgi ise proteinleri paketler ve salgılar."
+ },
+ {
+  "id": "fn099",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentezde oksijen gazı hangi madde kullanılarak açığa çıkar?",
+  "options": [
+   "Karbondioksit",
+   "Nişasta",
+   "Su",
+   "Glikoz",
+   "Azot"
+  ],
+  "answer": 2,
+  "explanation": "Işığa bağımlı tepkimelerde su parçalanır ve oksijen açığa çıkar. Karbondioksit ise glikoz yapımında kullanılır."
+ },
+ {
+  "id": "fn100",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kanın oksijenle zenginleştiği organ aşağıdakilerden hangisidir?",
+  "options": [
+   "Pankreas",
+   "Akciğer",
+   "Karaciğer",
+   "Mide",
+   "Böbrek"
+  ],
+  "answer": 1,
+  "explanation": "Gaz alışverişi akciğerlerdeki alveollerde gerçekleşir; kan burada oksijen alır ve karbondioksit verir."
+ },
+ {
+  "id": "fn101",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi kalıtımın temel birimidir?",
+  "options": [
+   "Gen",
+   "Doku",
+   "Organ",
+   "Sistem",
+   "Kan hücresi"
+  ],
+  "answer": 0,
+  "explanation": "Kalıtsal özellikleri belirleyen DNA parçalarına gen denir ve gen kalıtımın temel birimidir."
+ },
+ {
+  "id": "fn102",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinde üreticilerin görevi aşağıdakilerden hangisidir?",
+  "options": [
+   "Başka canlılardan besin almak",
+   "Artık maddeleri toprağa gömmek",
+   "Otçul canlıları avlamak",
+   "Ölü canlıları ayrıştırmak",
+   "İnorganik maddelerden organik besin üretmek"
+  ],
+  "answer": 4,
+  "explanation": "Üreticiler (bitkiler, bazı bakteriler) fotosentez gibi olaylarla inorganik maddelerden organik besin yapar."
+ },
+ {
+  "id": "fn103",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mayoz bölünmenin canlılar için temel sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "Vücut hücreleri yenilenir",
+   "Hücre sayısı aynı kromozomla artar",
+   "Kromozom sayısı yarıya inen eşey hücreleri oluşur",
+   "Yaralar kapanır ve doku onarılır",
+   "Bitkiler boy uzamasını sürdürür"
+  ],
+  "answer": 2,
+  "explanation": "Mayozda kromozom sayısı yarıya iner (2n → n). Büyüme ve onarım ise mitoz bölünmeyle olur."
+ },
+ {
+  "id": "fn104",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde suyun kökten yapraklara taşınmasını sağlayan doku hangisidir?",
+  "options": [
+   "Örtü dokusu",
+   "Soymuk borusu",
+   "Odun borusu",
+   "Üretim dokusu",
+   "Parankima"
+  ],
+  "answer": 2,
+  "explanation": "Su ve mineraller odun borularıyla (ksilem) yukarı taşınır. Soymuk borusu ise organik besini taşır."
+ },
+ {
+  "id": "fn105",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi omurgasız bir canlıdır?",
+  "options": [
+   "Kurbağa",
+   "Yılan",
+   "Balina",
+   "Kartal",
+   "Ahtapot"
+  ],
+  "answer": 4,
+  "explanation": "Ahtapot yumuşakçalar grubundadır ve omurgası yoktur. Diğerleri omurgalıdır."
+ },
+ {
+  "id": "fn106",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hormon salgılayan ve kan şekerini düzenleyen bez hangisidir?",
+  "options": [
+   "Tiroit",
+   "Pankreas",
+   "Tükürük bezi",
+   "Timus",
+   "Hipofiz"
+  ],
+  "answer": 1,
+  "explanation": "Pankreas insülin ve glukagon salgılayarak kan şekerini dengeler."
+ },
+ {
+  "id": "fn107",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sindirimde proteinlerin kimyasal sindirimi ilk olarak nerede başlar?",
+  "options": [
+   "Kalın bağırsakta",
+   "Yemek borusunda",
+   "İnce bağırsakta",
+   "Ağızda",
+   "Midede"
+  ],
+  "answer": 4,
+  "explanation": "Mide özsuyundaki pepsin enzimi proteinlerin kimyasal sindirimini başlatır. Ağızda karbonhidrat sindirimi başlar."
+ },
+ {
+  "id": "fn108",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden cisim için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "İvmesi hızıyla aynıdır",
+   "Net kuvvet hız yönündedir",
+   "İvmesi sürekli artar",
+   "Net kuvvet sıfırdır",
+   "Net kuvvet sürekli artar"
+  ],
+  "answer": 3,
+  "explanation": "Sabit hızlı harekette ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
+ },
+ {
+  "id": "fn109",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesine ne denir?",
+  "options": [
+   "Saçılma",
+   "Yansıma",
+   "Girişim",
+   "Soğurulma",
+   "Kırılma"
+  ],
+  "answer": 4,
+  "explanation": "Işık farklı yoğunluktaki ortama geçerken hızı değişir ve yön değiştirir; buna kırılma denir."
+ },
+ {
+  "id": "fn110",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sesin boşlukta yayılmaması aşağıdakilerden hangisinin sonucudur?",
+  "options": [
+   "Ses ışıktan daha hızlıdır",
+   "Ses kütlesiz bir dalgadır",
+   "Sesin yayılması için madde ortamı gerekir",
+   "Ses yalnızca gazlarda yayılır",
+   "Ses enerji taşımaz"
+  ],
+  "answer": 2,
+  "explanation": "Ses mekanik bir dalgadır; katı, sıvı veya gaz gibi bir madde ortamı olmadan yayılamaz."
+ },
+ {
+  "id": "fn111",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde ampermetre nasıl bağlanır?",
+  "options": [
+   "Üreteçle ters",
+   "Ayrı kolda",
+   "Seri",
+   "Karışık",
+   "Paralel"
+  ],
+  "answer": 2,
+  "explanation": "Ampermetre devreden geçen akımı ölçtüğü için devreye seri bağlanır; voltmetre ise paralel bağlanır."
+ },
+ {
+  "id": "fn112",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
+  "options": [
+   "Sıvının yoğunluğu ve batan hacim",
+   "Kabın şekli ve rengi",
+   "Cismin sıcaklığı ve rengi",
+   "Cismin bulunduğu şehir",
+   "Cismin rengi ve şekli"
+  ],
+  "answer": 0,
+  "explanation": "Kaldırma kuvveti F = sıvı yoğunluğu · batan hacim · g formülüyle bulunur."
+ },
+ {
+  "id": "fn113",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin kütle çekim potansiyel enerjisi aşağıdakilerden hangisiyle artar?",
+  "options": [
+   "Renginin değişmesiyle",
+   "Hızının artmasıyla",
+   "Yüksekliğinin artmasıyla",
+   "Hacminin azalmasıyla",
+   "Sıcaklığının artmasıyla"
+  ],
+  "answer": 2,
+  "explanation": "Ep = m · g · h olduğundan yükseklik arttıkça kütle çekim potansiyel enerjisi artar."
+ },
+ {
+  "id": "fn114",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom numarası nasıl değişir?",
+  "options": [
+   "Değişmez",
+   "Önce artar sonra azalır",
+   "Azalır",
+   "Sürekli yarıya iner",
+   "Artar"
+  ],
+  "answer": 4,
+  "explanation": "Periyodik tablo atom numarasına göre dizilmiştir; soldan sağa gidildikçe atom numarası birer artar."
+ },
+ {
+  "id": "fn115",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi söylenebilir?",
+  "options": [
+   "Bazıktır",
+   "Tuzludur",
+   "Nötrdür",
+   "Alkoldür",
+   "Asidiktir"
+  ],
+  "answer": 4,
+  "explanation": "pH 7’den küçük çözeltiler asidiktir; 7 nötr, 7’den büyük olanlar baziktir."
+ },
+ {
+  "id": "fn116",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi saf madde değil, karışımdır?",
+  "options": [
+   "Altın",
+   "Su",
+   "Sofra tuzu",
+   "Hava",
+   "Oksijen"
+  ],
+  "answer": 3,
+  "explanation": "Hava azot, oksijen ve diğer gazların karışımıdır. Diğerleri saf maddedir."
+ },
+ {
+  "id": "fn117",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzunun (NaCl) bağ türü aşağıdakilerden hangisidir?",
+  "options": [
+   "Van der Waals bağı",
+   "Kovalent bağ",
+   "İyonik bağ",
+   "Metalik bağ",
+   "Hidrojen bağı"
+  ],
+  "answer": 2,
+  "explanation": "Metal (Na) ile ametal (Cl) arasında elektron aktarılır ve iyonik bağ oluşur."
+ },
+ {
+  "id": "fn118",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir elementin atom numarası neyi gösterir?",
+  "options": [
+   "Değerlik elektronlarını",
+   "Elektron katmanlarını",
+   "Kütle numarasını",
+   "Çekirdekteki proton sayısını",
+   "Nötron sayısını"
+  ],
+  "answer": 3,
+  "explanation": "Atom numarası çekirdekteki proton sayısına eşittir; elementi tanımlayan özellik budur."
+ },
+ {
+  "id": "fn119",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdaki gazlardan hangisi havada en fazla bulunur?",
+  "options": [
+   "Argon",
+   "Karbondioksit",
+   "Hidrojen",
+   "Oksijen",
+   "Azot"
+  ],
+  "answer": 4,
+  "explanation": "Havanın yaklaşık yüzde 78’i azot, yüzde 21’i oksijendir."
+ },
+ {
+  "id": "fn120",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı bir maddenin doğrudan gaz hâline geçmesine ne denir?",
+  "options": [
+   "Erime",
+   "Süblimleşme",
+   "Kaynama",
+   "Yoğuşma",
+   "Donma"
+  ],
+  "answer": 1,
+  "explanation": "Naftalin gibi maddeler sıvı hâle geçmeden doğrudan gaza dönüşür; buna süblimleşme denir."
+ },
+ {
+  "id": "fn121",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi DNA’nın yapısında bulunan bazlardan biri değildir?",
+  "options": [
+   "Sitozin",
+   "Urasil",
+   "Adenin",
+   "Guanin",
+   "Timin"
+  ],
+  "answer": 1,
+  "explanation": "Urasil RNA’da bulunur; DNA’da onun yerine timin yer alır."
+ },
+ {
+  "id": "fn122",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sinir sisteminde bilgiyi beyne taşıyan nöron türü hangisidir?",
+  "options": [
+   "Glia hücresi",
+   "Kas hücresi",
+   "Duyu nöronu",
+   "Motor nöron",
+   "Ara nöron"
+  ],
+  "answer": 2,
+  "explanation": "Duyu nöronları uyarıları duyu organlarından merkezî sinir sistemine taşır; motor nöronlar ise tepkiyi organa götürür."
+ },
+ {
+  "id": "fn123",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir dalganın bir saniyedeki titreşim sayısına ne denir?",
+  "options": [
+   "Genlik",
+   "Frekans",
+   "Hız",
+   "Dalga boyu",
+   "Periyot"
+  ],
+  "answer": 1,
+  "explanation": "Frekans bir saniyedeki dalga sayısıdır ve birimi hertz’dir (Hz)."
+ },
+ {
+  "id": "fn124",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
+  "options": [
+   "Enerji",
+   "Zaman",
+   "Kuvvet",
+   "Kütle",
+   "Sıcaklık"
+  ],
+  "answer": 2,
+  "explanation": "Kuvvetin hem büyüklüğü hem yönü vardır; diğerleri skalerdir."
+ },
+ {
+  "id": "fn125",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düz aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Sanal ve ters çevrilmiştir",
+   "Gerçek ve büyüktür",
+   "Sanal ve cisimle aynı boydadır",
+   "Gerçek ve küçüktür",
+   "Gerçek ve cisimle aynı boydadır"
+  ],
+  "answer": 2,
+  "explanation": "Düz aynada görüntü sanaldır, cisimle aynı boyda ve aynadan aynı uzaklıktadır."
  },
  {
   "id": "fg001",
