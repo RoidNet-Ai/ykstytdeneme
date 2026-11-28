@@ -3360,6 +3360,156 @@
   "explanation": "“Dönmek” eylemi zaten geriye gitmeyi anlatır; “geri” sözcüğü gereksizdir."
  },
  {
+  "id": "tr225",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “de” bağlaç olduğu için ayrı yazılmıştır?",
+  "options": [
+   "Evde kimse yoktu bugün.",
+   "Ben de seninle geleceğim.",
+   "Sokakta çocuklar oynuyor.",
+   "Yolda arkadaşımı gördüm.",
+   "Okulda toplantı yapılıyor."
+  ],
+  "answer": 1,
+  "explanation": "“Ben de” cümlesinde “de” ‘ben dahil’ anlamı katan bağlaçtır, ayrı yazılır. Diğerlerinde “-de” bulunma hâli ekidir ve bitişik yazılır."
+ },
+ {
+  "id": "tr226",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “ki” bağlaç olduğu için ayrı yazılmıştır?",
+  "options": [
+   "Bahçedeki çiçekler açtı.",
+   "Öyle yoruldum ki konuşamadım.",
+   "Masadaki kalem benim.",
+   "Dünkü ders çok güzeldi.",
+   "Sınıftaki öğrenciler sustu."
+  ],
+  "answer": 1,
+  "explanation": "İlk cümledeki “ki” iki cümleyi bağlayan bağlaçtır ve ayrı yazılır. Diğerlerinde “-ki” aitlik eki olduğundan bitişik yazılır."
+ },
+ {
+  "id": "tr227",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Kitap” sözcüğüne “-ı” eki gelince “kitabı” biçimine dönüşmesi hangi ses olayıdır?",
+  "options": [
+   "Ünlü daralması",
+   "Ünsüz yumuşaması",
+   "Ünlü düşmesi",
+   "Ses türemesi",
+   "Ünsüz benzeşmesi"
+  ],
+  "answer": 1,
+  "explanation": "Sert ünsüz “p”, ünlüyle başlayan ek gelince yumuşak “b” olur; bu olaya ünsüz yumuşaması denir."
+ },
+ {
+  "id": "tr228",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Ağız” sözcüğüne “-ı” eki gelince “ağzı” olması hangi ses olayıdır?",
+  "options": [
+   "Ünsüz düşmesi",
+   "Ünsüz yumuşaması",
+   "Ünlü daralması",
+   "Ünlü düşmesi",
+   "Ses türemesi"
+  ],
+  "answer": 3,
+  "explanation": "“Ağız” sözcüğünün ikinci hecesindeki “ı” ünlüsü ek gelince düşer; bu olay ünlü düşmesidir."
+ },
+ {
+  "id": "tr229",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "“Yavaş yavaş yürüdü.” cümlesindeki “yavaş yavaş” sözcük grubu hangi türdedir?",
+  "options": [
+   "Bağlaç",
+   "Edat",
+   "Zamir",
+   "Zarf",
+   "Sıfat"
+  ],
+  "answer": 3,
+  "explanation": "“Yavaş yavaş”, “yürüdü” eylemini nasıl sorusuyla niteler; eylemi niteleyen sözcükler zarftır."
+ },
+ {
+  "id": "tr230",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "Aşağıdaki sözcüklerden hangisi yapım eki almıştır?",
+  "options": [
+   "Kalemim",
+   "Gözlük",
+   "Okulda",
+   "Defterden",
+   "Kitaplar"
+  ],
+  "answer": 1,
+  "explanation": "“Gözlük”te “-lik” yapım eki yeni bir sözcük türetmiştir. Diğerlerinde çoğul, iyelik, bulunma ve çıkma hâli gibi çekim ekleri vardır."
+ },
+ {
+  "id": "tr231",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde belirtili nesne vardır?",
+  "options": [
+   "Ayşe bahçede oturdu.",
+   "Ayşe hızlı koştu.",
+   "Ayşe dün hastaydı.",
+   "Ayşe okula gitti.",
+   "Ayşe mektubu yazdı."
+  ],
+  "answer": 4,
+  "explanation": "“Mektubu” sözcüğü “-u” ekiyle belirtili nesnedir; yüklem “neyi” sorusuna cevap alır. Diğerlerinde nesne yoktur."
+ },
+ {
+  "id": "tr232",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımı vardır?",
+  "options": [
+   "Uzun süre birbirimizi bekledik.",
+   "Karşılıklı olarak birbirimize sarıldık.",
+   "Odanın penceresini yavaşça açtık.",
+   "Eski dostlarla yeniden buluştuk.",
+   "Toplantıya hep birlikte katıldık."
+  ],
+  "answer": 1,
+  "explanation": "“Karşılıklı” ve “birbirimize” aynı anlamı iki kez verdiği için gereksiz sözcük kullanımı vardır."
+ },
+ {
+  "id": "tr233",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Bilgi, paylaşıldıkça çoğalan nadir varlıklardandır. Para harcandıkça azalır; oysa bir bilgiyi başkasına anlatan kişi onu kaybetmez, aksine pekiştirir. Bu parçanın ana düşüncesi hangisidir?",
+  "options": [
+   "Bilgi paylaşıldıkça değer kazanır.",
+   "Harcamak insanı mutlu eder.",
+   "Para bilgiden daha değerlidir.",
+   "Bilgi yalnızca okulda öğrenilir.",
+   "Anlatmak bilgiyi eksiltir."
+  ],
+  "answer": 0,
+  "explanation": "Parça, bilginin paranın aksine paylaşıldıkça azalmadığını, pekiştiğini vurgular; ana düşünce budur."
+ },
+ {
+  "id": "tr234",
+  "subject": "turkce",
+  "topic": "Noktalama İşaretleri",
+  "q": "Aşağıdaki cümlelerden hangisinin sonuna nokta konmalıdır?",
+  "options": [
+   "Bu kitabı kim yazmış acaba",
+   "Saat kaçta buluşacağız",
+   "Ayşe bana nereye gittiğini sordu",
+   "Yarın bize gelir misin",
+   "Sen şimdi nereye gidiyorsun"
+  ],
+  "answer": 2,
+  "explanation": "İlk cümle dolaylı anlatım olduğu için haber cümlesidir ve nokta ile biter. Diğerleri doğrudan soru olduğundan soru işareti alır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -7440,6 +7590,201 @@
   "explanation": "2x - 4 = 6 ise x = 5; 2x - 4 = -6 ise x = -1. Toplam 4."
  },
  {
+  "id": "mt273",
+  "subject": "matematik",
+  "topic": "Faktöriyel",
+  "q": "(n + 1)! / n! = 8 ise n kaçtır?",
+  "options": [
+   "5",
+   "8",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "(n + 1)! = (n + 1) · n! olduğundan oran n + 1’dir. n + 1 = 8 ⇒ n = 7."
+ },
+ {
+  "id": "mt274",
+  "subject": "matematik",
+  "topic": "Birler Basamağı",
+  "q": "7^2026 sayısının birler basamağı kaçtır?",
+  "options": [
+   "1",
+   "9",
+   "3",
+   "7",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "7’nin kuvvetlerinin birler basamağı 7, 9, 3, 1 diye 4’lü döngü yapar. 2026 = 4 · 506 + 2 olduğundan ikinci terim olan 9 çıkar."
+ },
+ {
+  "id": "mt275",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "a / b = 2 / 3 ve b / c = 4 / 5 ise a / c kaçtır?",
+  "options": [
+   "8/9",
+   "5/6",
+   "3/5",
+   "8/15",
+   "2/5"
+  ],
+  "answer": 3,
+  "explanation": "a / c = (a / b) · (b / c) = 2/3 · 4/5 = 8/15."
+ },
+ {
+  "id": "mt276",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "Kütlece %20’lik 300 gram tuzlu suya kaç gram saf su eklenirse karışım %15’lik olur?",
+  "options": [
+   "150",
+   "100",
+   "120",
+   "75",
+   "50"
+  ],
+  "answer": 1,
+  "explanation": "Tuz 300 · 0,2 = 60 gramdır. Yeni toplam 60 / 0,15 = 400 gram olmalıdır. Eklenen su 400 − 300 = 100 gramdır."
+ },
+ {
+  "id": "mt277",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Anne 36, kızı 6 yaşındadır. Kaç yıl önce annenin yaşı kızının yaşının 11 katıydı?",
+  "options": [
+   "6",
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "x yıl önce 36 − x = 11(6 − x) olur. 36 − x = 66 − 11x ⇒ 10x = 30 ⇒ x = 3. Kontrol: 33 = 11 · 3."
+ },
+ {
+  "id": "mt278",
+  "subject": "matematik",
+  "topic": "Temel Kavramlar",
+  "q": "Çarpımları 156 olan iki ardışık pozitif tam sayının toplamı kaçtır?",
+  "options": [
+   "23",
+   "27",
+   "24",
+   "26",
+   "25"
+  ],
+  "answer": 4,
+  "explanation": "12 · 13 = 156 olduğundan sayılar 12 ve 13’tür. Toplamları 25’tir."
+ },
+ {
+  "id": "mt279",
+  "subject": "matematik",
+  "topic": "Sayı Problemleri",
+  "q": "İki sayının toplamı 40, farkı 12’dir. Büyük sayının küçük sayıya oranı kaçtır?",
+  "options": [
+   "13/7",
+   "3/2",
+   "7/13",
+   "2",
+   "5/4"
+  ],
+  "answer": 0,
+  "explanation": "Büyük (40 + 12) / 2 = 26, küçük (40 − 12) / 2 = 14’tür. Oran 26 / 14 = 13/7."
+ },
+ {
+  "id": "mt280",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir sayının %40’ı 48’dir. Aynı sayının %25’i kaçtır?",
+  "options": [
+   "24",
+   "60",
+   "30",
+   "36",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Sayı 48 / 0,4 = 120’dir. 120’nin %25’i 30’dur."
+ },
+ {
+  "id": "mt281",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Bir araç A’dan B’ye 60 km/sa, aynı yoldan dönüşte 40 km/sa hızla gidiyor. Tüm yolculuktaki ortalama hızı kaç km/sa’dir?",
+  "options": [
+   "52",
+   "48",
+   "45",
+   "50",
+   "56"
+  ],
+  "answer": 1,
+  "explanation": "Yol d olsun. Toplam yol 2d, süre d/60 + d/40 = d/24 olur. Ortalama hız 2d / (d/24) = 48 km/sa."
+ },
+ {
+  "id": "mt282",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "7 kişilik bir gruptan bir başkan ve bir başkan yardımcısı kaç farklı biçimde seçilebilir?",
+  "options": [
+   "49",
+   "84",
+   "14",
+   "21",
+   "42"
+  ],
+  "answer": 4,
+  "explanation": "Başkan 7, yardımcı kalan 6 kişiden seçilir: 7 · 6 = 42."
+ },
+ {
+  "id": "mt283",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Hilesiz bir madeni para 3 kez atılıyor. En az bir kez yazı gelme olasılığı kaçtır?",
+  "options": [
+   "3/4",
+   "7/8",
+   "1/8",
+   "1/2",
+   "5/8"
+  ],
+  "answer": 1,
+  "explanation": "Hiç yazı gelmemesi (3 tura) olasılığı (1/2)³ = 1/8’dir. İstenen 1 − 1/8 = 7/8."
+ },
+ {
+  "id": "mt284",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "2, 5, 8, 11, ... şeklinde devam eden aritmetik dizinin 20. terimi kaçtır?",
+  "options": [
+   "57",
+   "59",
+   "58",
+   "62",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "Ortak fark 3’tür. a₂₀ = 2 + 19 · 3 = 59."
+ },
+ {
+  "id": "mt285",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^(x + 1) = 64 ise x kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "64 = 2⁶ olduğundan x + 1 = 6 ve x = 5."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -10440,6 +10785,216 @@
   "explanation": "İlk vahiy Hira Mağarası’nda Alak suresinin ilk ayetleriyle başlamıştır."
  },
  {
+  "id": "sb201",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye sınırları içinde doğup yine Türkiye’de denize dökülen en uzun akarsu hangisidir?",
+  "options": [
+   "Gediz",
+   "Sakarya",
+   "Kızılırmak",
+   "Seyhan",
+   "Yeşilırmak"
+  ],
+  "answer": 2,
+  "explanation": "Kızılırmak yaklaşık 1355 km uzunluğuyla Karadeniz’e dökülür ve yolunun tamamı Türkiye sınırları içindedir."
+ },
+ {
+  "id": "sb202",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ölçeği 1/100 000 olan bir haritada 3 cm’lik uzaklık gerçekte kaç km’dir?",
+  "options": [
+   "1,5",
+   "0,3",
+   "30",
+   "3",
+   "300"
+  ],
+  "answer": 3,
+  "explanation": "1 cm harita üzerinde 100 000 cm = 1 km demektir. 3 cm gerçekte 3 km eder."
+ },
+ {
+  "id": "sb203",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın kendi ekseni etrafındaki dönüşünün sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "Yörünge düzleminin eğilmesi",
+   "Yılın 365 gün olması",
+   "Gece ile gündüzün oluşması",
+   "Gündüz sürelerinin yıl boyunca değişmesi",
+   "Mevsimlerin oluşması"
+  ],
+  "answer": 2,
+  "explanation": "Dünya 24 saatte bir kendi etrafında döner; Güneş’e dönük yüz gündüz, dönük olmayan yüz gece olur."
+ },
+ {
+  "id": "sb204",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de yıllık yağış miktarının en fazla olduğu kıyı bölümü hangisidir?",
+  "options": [
+   "Marmara kıyıları",
+   "Ege kıyıları",
+   "Doğu Akdeniz kıyıları",
+   "Doğu Karadeniz",
+   "Güneydoğu Anadolu"
+  ],
+  "answer": 3,
+  "explanation": "Doğu Karadeniz, dağların denize paralel uzanması ve nemli hava kütlelerini yükseltmesi nedeniyle en çok yağış alan bölümdür."
+ },
+ {
+  "id": "sb205",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde Orhan Bey döneminde kurulan ilk düzenli ordu birliği hangisidir?",
+  "options": [
+   "Yeniçeri Ocağı",
+   "Tımarlı sipahi",
+   "Nizam-ı Cedid",
+   "Yaya ve Müsellem",
+   "Sekban"
+  ],
+  "answer": 3,
+  "explanation": "Orhan Bey döneminde ücretli, düzenli piyade ve süvari birlikleri olan yaya ve müsellemler kuruldu."
+ },
+ {
+  "id": "sb206",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+  "options": [
+   "II. Abdülhamid",
+   "III. Selim",
+   "Abdülmecid",
+   "Abdülaziz",
+   "II. Mahmud"
+  ],
+  "answer": 2,
+  "explanation": "Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu) 1839’da Abdülmecid döneminde Mustafa Reşit Paşa tarafından okundu."
+ },
+ {
+  "id": "sb207",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Preveze Deniz Savaşı hangi yılda yapılmıştır?",
+  "options": [
+   "1538",
+   "1453",
+   "1517",
+   "1571",
+   "1683"
+  ],
+  "answer": 0,
+  "explanation": "Preveze Deniz Savaşı 1538’de Barbaros Hayreddin Paşa komutasındaki Osmanlı donanmasının zaferiyle sonuçlandı."
+ },
+ {
+  "id": "sb208",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu hangi yılda kabul edilmiştir?",
+  "options": [
+   "1934",
+   "1928",
+   "1938",
+   "1930",
+   "1926"
+  ],
+  "answer": 0,
+  "explanation": "Soyadı Kanunu 1934’te kabul edildi ve aynı yıl Mustafa Kemal’e “Atatürk” soyadı verildi."
+ },
+ {
+  "id": "sb209",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yılda verilmiştir?",
+  "options": [
+   "1945",
+   "1923",
+   "1930",
+   "1926",
+   "1934"
+  ],
+  "answer": 4,
+  "explanation": "Kadınlara belediye seçimlerinde hak 1930’da, milletvekili seçme ve seçilme hakkı ise 1934’te tanındı."
+ },
+ {
+  "id": "sb210",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kösedağ Savaşı hangi yılda yapılmıştır?",
+  "options": [
+   "1243",
+   "1402",
+   "1204",
+   "1176",
+   "1071"
+  ],
+  "answer": 0,
+  "explanation": "Kösedağ Savaşı’nda Moğollar 1243’te Anadolu Selçuklularını yendi; devlet Moğol egemenliğine girdi."
+ },
+ {
+  "id": "sb211",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin kaynağını, sınırını ve doğruluğunu inceleyen felsefe dalı hangisidir?",
+  "options": [
+   "Epistemoloji",
+   "Estetik",
+   "Ontoloji",
+   "Mantık",
+   "Etik"
+  ],
+  "answer": 0,
+  "explanation": "Epistemoloji, yani bilgi felsefesi bilginin imkânı, kaynağı ve doğruluk ölçütünü inceler."
+ },
+ {
+  "id": "sb212",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İyi ve kötü davranışları ahlaki açıdan inceleyen felsefe dalı hangisidir?",
+  "options": [
+   "Epistemoloji",
+   "Mantık",
+   "Estetik",
+   "Ontoloji",
+   "Etik"
+  ],
+  "answer": 4,
+  "explanation": "Etik (ahlak felsefesi), insan davranışlarının iyi ya da kötü oluşunu ve ahlaki değerleri inceler."
+ },
+ {
+  "id": "sb213",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an-ı Kerim’in ilk inen ayetleri hangi sûrenin başında yer alır?",
+  "options": [
+   "Fâtiha sûresi",
+   "Alak sûresi",
+   "Bakara sûresi",
+   "Yasin sûresi",
+   "İhlâs sûresi"
+  ],
+  "answer": 1,
+  "explanation": "İlk vahiy Hira Mağarası’nda gelen “Oku” emriyle başlayan Alak sûresinin ilk beş ayetidir."
+ },
+ {
+  "id": "sb214",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed’in Mekke’den hicret ettiği şehir hangisidir?",
+  "options": [
+   "Şam",
+   "Basra",
+   "Medine",
+   "Taif",
+   "Kudüs"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Muhammed 622’de Mekke’den Medine’ye hicret etti; İslam takvimi bu yılı başlangıç alır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -12418,6 +12973,306 @@
   ],
   "answer": 2,
   "explanation": "Sabit sıcaklıkta gazın basıncı hacimle ters orantılıdır; hacim azalınca basınç artar."
+ },
+ {
+  "id": "fn133",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektron dizilimi 2, 8, 1 olan nötr bir atomun atom numarası kaçtır?",
+  "options": [
+   "8",
+   "9",
+   "12",
+   "11",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir. 2 + 8 + 1 = 11 elektron olduğundan atom numarası 11’dir."
+ },
+ {
+  "id": "fn134",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
+  "options": [
+   "İzobar",
+   "Allotrop",
+   "İzotop",
+   "Katyon",
+   "İzoton"
+  ],
+  "answer": 2,
+  "explanation": "Aynı elementin nötron sayıları farklı atomlarına izotop denir; örneğin karbon-12 ve karbon-14."
+ },
+ {
+  "id": "fn135",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Metallerin genel özelliği aşağıdakilerden hangisidir?",
+  "options": [
+   "Elektriği iletmezler",
+   "Isıyı hiç iletmezler",
+   "Kırılgan ve matturlar",
+   "Isıyı ve elektriği iyi iletirler",
+   "Oda koşulunda gazdırlar"
+  ],
+  "answer": 3,
+  "explanation": "Metaller serbest elektronları sayesinde ısıyı ve elektriği iyi iletir; ayrıca işlenebilir ve parlaktır."
+ },
+ {
+  "id": "fn136",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kimyasal tepkimelerde kütlenin korunumu yasasını ortaya koyan bilim insanı kimdir?",
+  "options": [
+   "Avogadro",
+   "Dalton",
+   "Mendeleyev",
+   "Lavoisier",
+   "Rutherford"
+  ],
+  "answer": 3,
+  "explanation": "Lavoisier, kapalı kapta yapılan tepkimelerde toplam kütlenin değişmediğini göstermiştir."
+ },
+ {
+  "id": "fn137",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "İlk düzenli periyodik tabloyu elementleri atom kütlelerine göre sıralayarak yayımlayan bilim insanı kimdir?",
+  "options": [
+   "Curie",
+   "Rutherford",
+   "Thomson",
+   "Mendeleyev",
+   "Bohr"
+  ],
+  "answer": 3,
+  "explanation": "Mendeleyev 1869’da elementleri artan atom kütlesine ve benzer özelliklerine göre dizdi; henüz bulunmamış elementler için boşluk bıraktı."
+ },
+ {
+  "id": "fn138",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzu olan NaCl bileşiğinde atomlar arasındaki bağ türü hangisidir?",
+  "options": [
+   "Hidrojen bağı",
+   "Kovalent bağ",
+   "Metalik bağ",
+   "Van der Waals bağı",
+   "İyonik bağ"
+  ],
+  "answer": 4,
+  "explanation": "Metal olan sodyum elektron verir, ametal olan klor alır; zıt yüklü iyonlar arasında iyonik bağ oluşur."
+ },
+ {
+  "id": "fn139",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Demirin zamanla paslanması hangi tür değişimdir?",
+  "options": [
+   "Kimyasal değişim",
+   "Çözünme olayı",
+   "Erime olayı",
+   "Fiziksel değişim",
+   "Hal değişimi"
+  ],
+  "answer": 0,
+  "explanation": "Paslanmada demir oksijenle tepkimeye girip yeni bir madde oluşturur; yeni madde oluştuğu için kimyasal değişimdir."
+ },
+ {
+  "id": "fn140",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Mide özsuyunda bulunan ve tuz ruhu olarak da bilinen asit hangisidir?",
+  "options": [
+   "Sülfürik asit",
+   "Karbonik asit",
+   "Asetik asit",
+   "Nitrik asit",
+   "Hidroklorik asit"
+  ],
+  "answer": 4,
+  "explanation": "Mide özsuyunda bulunan asit HCl’dir ve halk arasında tuz ruhu olarak anılır."
+ },
+ {
+  "id": "fn141",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA’nın yapısındaki nükleotitlerde hangi şeker bulunur?",
+  "options": [
+   "Sakkaroz",
+   "Riboz",
+   "Glikoz",
+   "Früktoz",
+   "Deoksiriboz"
+  ],
+  "answer": 4,
+  "explanation": "DNA’da deoksiriboz şekeri, RNA’da ise riboz şekeri bulunur."
+ },
+ {
+  "id": "fn142",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Küçük moleküllerin enerji harcanmadan çok yoğun ortamdan az yoğun ortama geçişine ne ad verilir?",
+  "options": [
+   "Endositoz",
+   "Difüzyon",
+   "Aktif taşıma",
+   "Fagositoz",
+   "Ekzositoz"
+  ],
+  "answer": 1,
+  "explanation": "Difüzyon, derişim farkı yönünde gerçekleşen ve ATP gerektirmeyen pasif taşımadır."
+ },
+ {
+  "id": "fn143",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentezde ışık enerjisi hangi enerji türüne dönüştürülerek depolanır?",
+  "options": [
+   "Mekanik enerji",
+   "Kimyasal enerji",
+   "Elektrik enerjisi",
+   "Isı enerjisi",
+   "Ses enerjisi"
+  ],
+  "answer": 1,
+  "explanation": "Bitkiler ışık enerjisini glikozun kimyasal bağlarında depolar."
+ },
+ {
+  "id": "fn144",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudundaki en büyük organ aşağıdakilerden hangisidir?",
+  "options": [
+   "Kalp",
+   "Akciğer",
+   "Karaciğer",
+   "Deri",
+   "Beyin"
+  ],
+  "answer": 3,
+  "explanation": "Deri yüzey alanı ve ağırlığı bakımından vücudun en büyük organıdır."
+ },
+ {
+  "id": "fn145",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımda baskın özelliğin yanında ortaya çıkmayan özellik için ne denir?",
+  "options": [
+   "Eş baskın özellik",
+   "Ara özellik",
+   "Çekinik özellik",
+   "Kalıtsal özellik",
+   "Mutasyon"
+  ],
+  "answer": 2,
+  "explanation": "Baskın alel varlığında fenotipte görülmeyen, yalnızca iki çekinik alelle ortaya çıkan özelliğe çekinik denir."
+ },
+ {
+  "id": "fn146",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir insan vücut hücresinde kaç kromozom bulunur?",
+  "options": [
+   "92",
+   "23",
+   "44",
+   "46",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "İnsan vücut hücreleri 23 çift, yani 46 kromozom taşır; üreme hücreleri ise 23 kromozom taşır."
+ },
+ {
+  "id": "fn147",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin hızının zamana göre değişimine ne ad verilir?",
+  "options": [
+   "Kuvvet",
+   "İvme",
+   "Momentum",
+   "Yer değiştirme",
+   "Sürat"
+  ],
+  "answer": 1,
+  "explanation": "İvme, birim zamandaki hız değişimidir; birimi m/s²’dir."
+ },
+ {
+  "id": "fn148",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın boşluktaki yaklaşık hızı aşağıdakilerden hangisidir?",
+  "options": [
+   "30 000 km/s",
+   "150 000 km/s",
+   "300 000 km/s",
+   "340 000 km/s",
+   "3 000 km/s"
+  ],
+  "answer": 2,
+  "explanation": "Işığın boşluktaki hızı yaklaşık 3 · 10⁸ m/s, yani 300 000 km/s’dir."
+ },
+ {
+  "id": "fn149",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses aşağıdaki ortamların hangisinde en hızlı yayılır?",
+  "options": [
+   "Havada",
+   "Hidrojen gazında",
+   "Boşlukta",
+   "Su buharında",
+   "Çelik gibi katılarda"
+  ],
+  "answer": 4,
+  "explanation": "Ses, tanecikleri birbirine yakın olan katılarda daha hızlı yayılır; boşlukta hiç yayılmaz."
+ },
+ {
+  "id": "fn150",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı bir devrede ampullerden biri bozulursa ne olur?",
+  "options": [
+   "Hiçbir şey değişmez",
+   "Diğer ampuller de söner",
+   "Yalnızca yanındaki söner",
+   "Diğerleri daha parlak yanar",
+   "Devre akımı artar"
+  ],
+  "answer": 1,
+  "explanation": "Seri devrede tek bir yol vardır; bir ampul bozulunca akım kesilir ve hepsi söner."
+ },
+ {
+  "id": "fn151",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın bir ortamdan başka bir ortama geçerken doğrultu değiştirmesine ne ad verilir?",
+  "options": [
+   "Saçılma",
+   "Kırılma",
+   "Yayılma",
+   "Yansıma",
+   "Soğurulma"
+  ],
+  "answer": 1,
+  "explanation": "Işık yoğunluğu farklı iki ortam arasında geçerken hızı değiştiği için yön değiştirir; buna kırılma denir."
+ },
+ {
+  "id": "fn152",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kilovatsaat (kWh) hangi fiziksel büyüklüğün birimidir?",
+  "options": [
+   "Akım şiddeti",
+   "Kuvvet",
+   "Enerji",
+   "Gerilim",
+   "Güç"
+  ],
+  "answer": 2,
+  "explanation": "Güç (kW) ile zaman (saat) çarpılınca enerji elde edilir; elektrik faturaları kWh üzerinden hesaplanır."
  },
  {
   "id": "fg001",
