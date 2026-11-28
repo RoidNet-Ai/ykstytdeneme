@@ -5475,6 +5475,276 @@
   "explanation": "Duygu bildiren cümleye ünlem konur."
  },
  {
+  "id": "tr366",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Masa” sözcüğü hangi türdendir?",
+  "options": [
+   "Sıfat",
+   "Özel isim",
+   "Zamir",
+   "Edat",
+   "Cins isim"
+  ],
+  "answer": 4,
+  "explanation": "Aynı türden varlıkların ortak adıdır."
+ },
+ {
+  "id": "tr367",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi özel isimdir?",
+  "options": [
+   "Deniz",
+   "Nehir",
+   "Şehir",
+   "Ankara",
+   "Dağ"
+  ],
+  "answer": 3,
+  "explanation": "Tek bir varlığı adlandırır."
+ },
+ {
+  "id": "tr368",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuklar” sözcüğünde çoğul eki hangisidir?",
+  "options": [
+   "-lar",
+   "-ar",
+   "-çoc",
+   "-cuk",
+   "-uk"
+  ],
+  "answer": 0,
+  "explanation": "Sözcük çocuk + lar şeklindedir."
+ },
+ {
+  "id": "tr369",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gittiler” sözcüğünde kişi ekini taşıyan yapı hangisidir?",
+  "options": [
+   "gi-",
+   "git-",
+   "-ler",
+   "-tiler",
+   "-ti"
+  ],
+  "answer": 2,
+  "explanation": "3. çoğul şahıs eki -ler'dir."
+ },
+ {
+  "id": "tr370",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi iyelik eki almıştır?",
+  "options": [
+   "Kalemler",
+   "Kalemim",
+   "Kalemde",
+   "Kalemi",
+   "Kalemden"
+  ],
+  "answer": 1,
+  "explanation": "-im benim anlamında iyeliktir."
+ },
+ {
+  "id": "tr371",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Çirkin",
+   "Tatlı",
+   "Sevimli",
+   "Şirin",
+   "Hoş"
+  ],
+  "answer": 0,
+  "explanation": "Karşıt anlamdır."
+ },
+ {
+  "id": "tr372",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hızlı” sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Çevik",
+   "Yavaş",
+   "Tez",
+   "Süratli",
+   "Atik"
+  ],
+  "answer": 1,
+  "explanation": "Hızlının karşıtı yavaştır."
+ },
+ {
+  "id": "tr373",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Büyük” sözcüğü aşağıdaki cümlelerin hangisinde isim olarak kullanılmıştır?",
+  "options": [
+   "Büyük ev satıldı.",
+   "Çok büyük bir ağaç var.",
+   "Büyük kardeşim geldi.",
+   "Büyükler küçüklere örnek olmalı.",
+   "Büyük bir sorun çıktı."
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki alıp özne olmuştur."
+ },
+ {
+  "id": "tr374",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bu iş bitmez.” cümlesinde yüklem hangi anlam özelliğine sahiptir?",
+  "options": [
+   "Olumsuz",
+   "Olumlu",
+   "Soru",
+   "Emir",
+   "Dilek"
+  ],
+  "answer": 0,
+  "explanation": "-mez olumsuzluk ekidir."
+ },
+ {
+  "id": "tr375",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi ses olayına örnektir? (ünsüz yumuşaması)",
+  "options": [
+   "Kitabı",
+   "Odayı",
+   "Evi",
+   "Masayı",
+   "Kapıyı"
+  ],
+  "answer": 0,
+  "explanation": "Kitap → kitabı: p ünsüzü b'ye dönüşmüştür."
+ },
+ {
+  "id": "tr376",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Tatlı dil yılanı deliğinden çıkarır.” sözünün anlamı nedir?",
+  "options": [
+   "Güzel sözle her şey elde edilir",
+   "Dil zordur",
+   "Yılanlardan kaçınılır",
+   "Yılan tatlıdır",
+   "Konuşmamak iyidir"
+  ],
+  "answer": 0,
+  "explanation": "Tatlı söz insanı etkiler."
+ },
+ {
+  "id": "tr377",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Damlaya damlaya göl olur.” sözü neyi anlatır?",
+  "options": [
+   "Küçük birikimler büyük sonuç doğurur",
+   "Göller su dolar",
+   "Yağmur gerekli",
+   "Çabucak sonuç alınır",
+   "Su israfı iyidir"
+  ],
+  "answer": 0,
+  "explanation": "Tasarruf ve birikim önemlidir."
+ },
+ {
+  "id": "tr378",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Her şeyin başı sağlık.” sözü hangi anlamdadır?",
+  "options": [
+   "Sağlıkla uğraşmamalı",
+   "Her şey başlar",
+   "Sağlık en önemli değerdir",
+   "Sağlık hep kötüdür",
+   "Baş ağrısı önemlidir"
+  ],
+  "answer": 2,
+  "explanation": "Sağlık diğer her şeyden önce gelir."
+ },
+ {
+  "id": "tr379",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisinde “hem...hem de” ile ikili ilişki kurulmuştur?",
+  "options": [
+   "Çalıştığı için kazandı.",
+   "Hem çalışıyor hem de okuyor.",
+   "Kazanmak için çalıştı.",
+   "Çalıştı ama kazanamadı.",
+   "Çalışırsa kazanır."
+  ],
+  "answer": 1,
+  "explanation": "Hem ... hem de ekleme bağlacıdır."
+ },
+ {
+  "id": "tr380",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çiçekler bile onu görünce güldü.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Karşıtlık",
+   "Konuşturma",
+   "Kişileştirme",
+   "Abartma"
+  ],
+  "answer": 3,
+  "explanation": "İnsana özgü özellik çiçeğe verilmiştir."
+ },
+ {
+  "id": "tr381",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir yazıda düşünceyi kanıtlamak için örnek verilmesi hangi anlatım biçimidir?",
+  "options": [
+   "Şiirsel",
+   "Betimleyici",
+   "Açıklayıcı anlatım",
+   "Öyküleyici",
+   "Eleştirel"
+  ],
+  "answer": 2,
+  "explanation": "Açıklayıcı anlatım örneklemeye başvurur."
+ },
+ {
+  "id": "tr382",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde iki nokta doğru kullanılmıştır?",
+  "options": [
+   "Şunları: aldım elma armut muz.",
+   "Sınav: yarın yapıldı.",
+   "Gel: dedi.",
+   "Ali: eve geldi.",
+   "Şunları aldım: elma, armut, muz."
+  ],
+  "answer": 4,
+  "explanation": "Açıklama ve sıralama öncesinde iki nokta kullanılır."
+ },
+ {
+  "id": "tr383",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle içinde ara söz ya da ara cümleyi ayırmak için ne kullanılır?",
+  "options": [
+   "Tırnak",
+   "Virgül",
+   "İki nokta",
+   "Nokta",
+   "Soru işareti"
+  ],
+  "answer": 1,
+  "explanation": "Ara sözler virgülle ayrılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -41775,6 +42045,336 @@
   "explanation": "Aristoteles, Platon'un öğrencisidir."
  },
  {
+  "id": "sb419",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orta Asya'da kurulan Uygur Devleti'nin yerleşik hayata geçmesi neyi gösterir?",
+  "options": [
+   "Savaşların bittiğini",
+   "Göçebeliğin arttığını",
+   "Ticaretin durduğunu",
+   "Dinin kalktığını",
+   "Tarımın ve şehirciliğin geliştiğini"
+  ],
+  "answer": 4,
+  "explanation": "Uygurlar şehir kurup tarımla uğraştı."
+ },
+ {
+  "id": "sb420",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk tarihinde ilk düzenli ordu hangi devlette kurulmuştur?",
+  "options": [
+   "Selçuklular",
+   "Göktürkler",
+   "Büyük Hun Devleti",
+   "Osmanlı",
+   "Karahanlılar"
+  ],
+  "answer": 2,
+  "explanation": "Mete Han ordu teşkilatını düzenledi."
+ },
+ {
+  "id": "sb421",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Selçuklu Devleti'nin kurucusu kimdir?",
+  "options": [
+   "Çağrı Bey",
+   "Tuğrul Bey",
+   "Sencer",
+   "Alparslan",
+   "Melikşah"
+  ],
+  "answer": 1,
+  "explanation": "Tuğrul Bey 1040 Dandanakan zaferiyle devleti kurdu."
+ },
+ {
+  "id": "sb422",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Haçlı Seferleri hangi yüzyılda başlamıştır?",
+  "options": [
+   "7. yüzyıl",
+   "13. yüzyıl",
+   "11. yüzyıl",
+   "15. yüzyıl",
+   "9. yüzyıl"
+  ],
+  "answer": 2,
+  "explanation": "İlk Haçlı Seferi 1096'da başladı."
+ },
+ {
+  "id": "sb423",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk düzenli ordu birliği hangisidir?",
+  "options": [
+   "Yaya ve müsellem",
+   "Redif",
+   "Levent",
+   "Nizam-ı Cedit",
+   "Sekban"
+  ],
+  "answer": 0,
+  "explanation": "Orhan Bey zamanında kuruldu."
+ },
+ {
+  "id": "sb424",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın Rumeli'ye geçişini sağlayan ilk kalesi hangisidir?",
+  "options": [
+   "Bursa",
+   "Çimpe Kalesi",
+   "Gelibolu",
+   "Edirne",
+   "İznik"
+  ],
+  "answer": 1,
+  "explanation": "Çimpe Kalesi 1352 civarında alındı."
+ },
+ {
+  "id": "sb425",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ankara Savaşı'nda Yıldırım Bayezid kime yenildi?",
+  "options": [
+   "Tokhtamış",
+   "Timur",
+   "Hülagü",
+   "Cengiz Han",
+   "Uzun Hasan"
+  ],
+  "answer": 1,
+  "explanation": "1402 Ankara Savaşı'nda Timur kazandı."
+ },
+ {
+  "id": "sb426",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fetret Devri'ne son veren padişah kimdir?",
+  "options": [
+   "II. Murat",
+   "II. Mehmet",
+   "Yavuz Selim",
+   "I. Mehmet (Çelebi)",
+   "I. Bayezid"
+  ],
+  "answer": 3,
+  "explanation": "Çelebi Mehmet birliği yeniden sağladı."
+ },
+ {
+  "id": "sb427",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da lale devri hangi padişah dönemindedir?",
+  "options": [
+   "IV. Mehmet",
+   "I. Ahmet",
+   "III. Ahmet",
+   "II. Mustafa",
+   "III. Selim"
+  ],
+  "answer": 2,
+  "explanation": "Lale Devri 1718-1730."
+ },
+ {
+  "id": "sb428",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Bir yerin denizden yüksekliğine ne denir?",
+  "options": [
+   "Rakım",
+   "Eğim",
+   "Ölçek",
+   "Boylam",
+   "Enlem"
+  ],
+  "answer": 0,
+  "explanation": "Yükselti ya da rakım denir."
+ },
+ {
+  "id": "sb429",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı yükselti noktalarını birleştiren çizgilere ne denir?",
+  "options": [
+   "İzohiyet",
+   "İzobar",
+   "İzoterm",
+   "İzohips (eş yükselti eğrisi)",
+   "Paralel"
+  ],
+  "answer": 3,
+  "explanation": "İzohips eş yükselti eğrisidir."
+ },
+ {
+  "id": "sb430",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı sıcaklık noktalarını birleştiren çizgiler hangisidir?",
+  "options": [
+   "Meridyen",
+   "İzoterm",
+   "İzohips",
+   "İzohiyet",
+   "İzobar"
+  ],
+  "answer": 1,
+  "explanation": "İzoterm eş sıcaklık eğrisidir."
+ },
+ {
+  "id": "sb431",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeni hangi şehirden geçer?",
+  "options": [
+   "Berlin",
+   "Paris",
+   "Roma",
+   "Madrid",
+   "Greenwich"
+  ],
+  "answer": 4,
+  "explanation": "0° boylam Greenwich'ten geçer."
+ },
+ {
+  "id": "sb432",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de yerel saat farkı hangi yöne gidildikçe artar?",
+  "options": [
+   "Değişmez",
+   "Kuzeye",
+   "Batıya",
+   "Doğuya",
+   "Güneye"
+  ],
+  "answer": 3,
+  "explanation": "Doğuda Güneş erken doğar."
+ },
+ {
+  "id": "sb433",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın yörünge hareketi kaç günde tamamlanır?",
+  "options": [
+   "30 gün",
+   "12 gün",
+   "24 saat",
+   "Yaklaşık 365 gün",
+   "730 gün"
+  ],
+  "answer": 3,
+  "explanation": "Bir yıl yaklaşık 365 gündür."
+ },
+ {
+  "id": "sb434",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya kendi çevresinde bir turu kaç saatte tamamlar?",
+  "options": [
+   "365",
+   "6",
+   "12",
+   "48",
+   "24"
+  ],
+  "answer": 4,
+  "explanation": "Bir gün 24 saattir."
+ },
+ {
+  "id": "sb435",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ege Bölgesi'nin en büyük şehri hangisidir?",
+  "options": [
+   "Aydın",
+   "Manisa",
+   "Denizli",
+   "İzmir",
+   "Muğla"
+  ],
+  "answer": 3,
+  "explanation": "İzmir Ege'nin en kalabalık şehridir."
+ },
+ {
+  "id": "sb436",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Doğu Anadolu'nun en kalabalık şehirlerinden biri hangisidir?",
+  "options": [
+   "Konya",
+   "Antalya",
+   "Edirne",
+   "Erzurum",
+   "Sinop"
+  ],
+  "answer": 3,
+  "explanation": "Erzurum Doğu Anadolu'dadır."
+ },
+ {
+  "id": "sb437",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan ayında tutulan ibadet hangisidir?",
+  "options": [
+   "Zekat",
+   "Namaz",
+   "Hac",
+   "Oruç",
+   "Kurban"
+  ],
+  "answer": 3,
+  "explanation": "Ramazanda oruç tutulur."
+ },
+ {
+  "id": "sb438",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hac ibadeti hangi şehirde yapılır?",
+  "options": [
+   "Şam",
+   "Medine",
+   "Mekke",
+   "Kahire",
+   "Kudüs"
+  ],
+  "answer": 2,
+  "explanation": "Hac Mekke'de yapılır."
+ },
+ {
+  "id": "sb439",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Sokrates'in kullandığı yönteme ne ad verilir?",
+  "options": [
+   "Şüphe yöntemi",
+   "Ebe yöntemi (diyalog)",
+   "Tümevarım",
+   "Deney yöntemi",
+   "Ölçme yöntemi"
+  ],
+  "answer": 1,
+  "explanation": "Sokrates soru-cevapla bilgiyi doğurtmaya çalışırdı."
+ },
+ {
+  "id": "sb440",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Etik hangi alanı inceler?",
+  "options": [
+   "Siyaset",
+   "Ahlak",
+   "Bilgi",
+   "Güzellik",
+   "Varlık"
+  ],
+  "answer": 1,
+  "explanation": "Etik ahlak felsefesidir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -47503,6 +48103,351 @@
   ],
   "answer": 4,
   "explanation": "pH 7 nötrdür."
+ },
+ {
+  "id": "fn383",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde seri bağlı iki özdeş direncin eşdeğeri nasıl bulunur?",
+  "options": [
+   "Fark alınır",
+   "Dirençler toplanır",
+   "Dirençler çarpılır",
+   "Eşdeğer direnç sıfırdır",
+   "Biri ikiye bölünür"
+  ],
+  "answer": 1,
+  "explanation": "Seri bağlamada R = R1 + R2."
+ },
+ {
+  "id": "fn384",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paralel bağlı iki özdeş R direncin eşdeğeri kaçtır?",
+  "options": [
+   "2R",
+   "R²",
+   "0",
+   "R/2",
+   "R"
+  ],
+  "answer": 3,
+  "explanation": "Paralelde eşdeğer direnç azalır; özdeş ikisi için R/2."
+ },
+ {
+  "id": "fn385",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Evlerimizde kullanılan şebeke gerilimi Türkiye'de kaç volttur?",
+  "options": [
+   "220",
+   "110",
+   "12",
+   "380 tek faz",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkiye'de tek faz şebeke gerilimi 220 V'tur."
+ },
+ {
+  "id": "fn386",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mıknatısın aynı kutupları birbirini nasıl etkiler?",
+  "options": [
+   "İter",
+   "Yüklenir",
+   "Etkilemez",
+   "Çeker",
+   "Nötrler"
+  ],
+  "answer": 0,
+  "explanation": "Aynı kutuplar iter, farklı kutuplar çeker."
+ },
+ {
+  "id": "fn387",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Pusula iğnesi hangi etkiyle yön gösterir?",
+  "options": [
+   "Elektrik alanı",
+   "Dünya'nın manyetik alanı",
+   "Atmosfer basıncı",
+   "Güneş ışığı",
+   "Yer çekimi"
+  ],
+  "answer": 1,
+  "explanation": "İğne manyetik alanla hizalanır."
+ },
+ {
+  "id": "fn388",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıcaklığı ölçen alet hangisidir?",
+  "options": [
+   "Barometre",
+   "Termometre",
+   "Dinamometre",
+   "Higrometre",
+   "Ampermetre"
+  ],
+  "answer": 1,
+  "explanation": "Termometre sıcaklığı ölçer."
+ },
+ {
+  "id": "fn389",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Atmosfer basıncını ölçen alet hangisidir?",
+  "options": [
+   "Termometre",
+   "Barometre",
+   "Dinamometre",
+   "Manometre",
+   "Higrometre"
+  ],
+  "answer": 1,
+  "explanation": "Barometre açık hava basıncını ölçer."
+ },
+ {
+  "id": "fn390",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kuvveti ölçen alet hangisidir?",
+  "options": [
+   "Dinamometre",
+   "Terazi",
+   "Barometre",
+   "Voltmetre",
+   "Termometre"
+  ],
+  "answer": 0,
+  "explanation": "Dinamometre yaylı kuvvet ölçerdir."
+ },
+ {
+  "id": "fn391",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses hangi ortamda en hızlı yayılır?",
+  "options": [
+   "Sıvı",
+   "Boşluk",
+   "Gaz",
+   "Katı",
+   "Hepsinde aynı"
+  ],
+  "answer": 3,
+  "explanation": "Ses katılarda en hızlı yayılır."
+ },
+ {
+  "id": "fn392",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yankı olayı sesin hangi özelliğiyle ilgilidir?",
+  "options": [
+   "Frekansı",
+   "Yansıması",
+   "Kırılması",
+   "Şiddeti",
+   "Soğurulması"
+  ],
+  "answer": 1,
+  "explanation": "Ses engelden yansıyıp tekrar duyulur."
+ },
+ {
+  "id": "fn393",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdaki hormonlardan hangisi kan şekerini yükseltir?",
+  "options": [
+   "Glukagon",
+   "Büyüme hormonu",
+   "İnsülin",
+   "Östrojen",
+   "Tiroksin"
+  ],
+  "answer": 0,
+  "explanation": "Glukagon kan şekerini artırır."
+ },
+ {
+  "id": "fn394",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Büyüme hormonu hangi bezde üretilir?",
+  "options": [
+   "Böbreküstü",
+   "Tiroit",
+   "Pankreas",
+   "Timus",
+   "Hipofiz"
+  ],
+  "answer": 4,
+  "explanation": "Hipofiz büyüme hormonunu salgılar."
+ },
+ {
+  "id": "fn395",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde su ve mineral taşıyan doku hangisidir?",
+  "options": [
+   "Epidermis",
+   "Odun borusu",
+   "Soymuk borusu",
+   "Kambiyum",
+   "Parankima"
+  ],
+  "answer": 1,
+  "explanation": "Odun borusu (ksilem) suyu taşır."
+ },
+ {
+  "id": "fn396",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Çiçekli bitkilerde üreme organı hangisidir?",
+  "options": [
+   "Meyve",
+   "Kök",
+   "Çiçek",
+   "Yaprak",
+   "Gövde"
+  ],
+  "answer": 2,
+  "explanation": "Çiçek üreme organıdır."
+ },
+ {
+  "id": "fn397",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tohumun çimlenmesi için aşağıdakilerden hangisi gerekli değildir?",
+  "options": [
+   "Oksijen",
+   "Su",
+   "Işık",
+   "Uygun sıcaklık",
+   "Canlı tohum"
+  ],
+  "answer": 2,
+  "explanation": "Çoğu tohum için ışık gerekli değildir."
+ },
+ {
+  "id": "fn398",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre zarının temel görevi nedir?",
+  "options": [
+   "Madde alışverişini denetlemek",
+   "Protein yapmak",
+   "Fotosentez yapmak",
+   "Enerji üretmek",
+   "Kalıtım bilgisini taşımak"
+  ],
+  "answer": 0,
+  "explanation": "Zar seçici geçirgendir."
+ },
+ {
+  "id": "fn399",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Antikor hangi sistemin parçasıdır?",
+  "options": [
+   "Solunum sistemi",
+   "Boşaltım sistemi",
+   "Bağışıklık sistemi",
+   "Kas sistemi",
+   "Sindirim sistemi"
+  ],
+  "answer": 2,
+  "explanation": "Antikorlar mikroplara karşı üretilir."
+ },
+ {
+  "id": "fn400",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşı ile ne sağlanır?",
+  "options": [
+   "Görme artar",
+   "Kan şekeri düşer",
+   "Vücut ısısı artar",
+   "Bağışıklık kazanılır",
+   "Kemikler güçlenir"
+  ],
+  "answer": 3,
+  "explanation": "Aşı yapay bağışıklık sağlar."
+ },
+ {
+  "id": "fn401",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda aynı düşey sütundaki elementlere ne denir?",
+  "options": [
+   "İzotop",
+   "Molekül",
+   "Periyot",
+   "Grup (aile)",
+   "Katman"
+  ],
+  "answer": 3,
+  "explanation": "Düşey sütunlar grup, yatay sıralar periyottur."
+ },
+ {
+  "id": "fn402",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda yatay sıralara ne denir?",
+  "options": [
+   "Aile",
+   "Grup",
+   "İzotop",
+   "Katman",
+   "Periyot"
+  ],
+  "answer": 4,
+  "explanation": "Yatay sıralar periyottur."
+ },
+ {
+  "id": "fn403",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyum (Na) hangi element sınıfındadır?",
+  "options": [
+   "Soygaz",
+   "Ametal",
+   "Halojen",
+   "Metal",
+   "Yarı metal"
+  ],
+  "answer": 3,
+  "explanation": "Sodyum alkali metaldir."
+ },
+ {
+  "id": "fn404",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbondioksitin formülü hangisidir?",
+  "options": [
+   "H2O",
+   "C2O",
+   "O3",
+   "CO2",
+   "CO"
+  ],
+  "answer": 3,
+  "explanation": "Bir karbon, iki oksijen atomu içerir."
+ },
+ {
+  "id": "fn405",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi kimyasal değişimdir?",
+  "options": [
+   "Buharlaşma",
+   "Suyun donması",
+   "Şekerin suda çözünmesi",
+   "Demirin paslanması",
+   "Camın kırılması"
+  ],
+  "answer": 3,
+  "explanation": "Yeni madde oluşur."
  },
  {
   "id": "fg001",
