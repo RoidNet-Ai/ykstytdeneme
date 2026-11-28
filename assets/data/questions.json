@@ -5190,6 +5190,291 @@
   "explanation": "Sıralı sözcükler arasına virgül konur; ve'den önce konmaz."
  },
  {
+  "id": "tr347",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yarın erken kalkacağım.” cümlesinde “yarın” hangi görevdedir?",
+  "options": [
+   "Sıfat",
+   "Zarf",
+   "Zamir",
+   "İsim",
+   "Edat"
+  ],
+  "answer": 1,
+  "explanation": "Zaman bildiren yarın fiili niteler."
+ },
+ {
+  "id": "tr348",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi basit sözcüktür?",
+  "options": [
+   "Gözlü",
+   "Gözcü",
+   "Gözlük",
+   "Gözlem",
+   "Göz"
+  ],
+  "answer": 4,
+  "explanation": "Göz, ek almamış basit sözcüktür."
+ },
+ {
+  "id": "tr349",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi türemiş sözcüktür?",
+  "options": [
+   "Kapı",
+   "Çiçek",
+   "Çiçekçi",
+   "Masa",
+   "Ev"
+  ],
+  "answer": 2,
+  "explanation": "Çiçek + çi yapım ekiyle türemiştir."
+ },
+ {
+  "id": "tr350",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kardeşim” sözcüğünde “-im” eki ne ekidir?",
+  "options": [
+   "İyelik eki",
+   "Fiil eki",
+   "Yapım eki",
+   "Hal eki",
+   "Çoğul eki"
+  ],
+  "answer": 0,
+  "explanation": "-im iyelik ekidir."
+ },
+ {
+  "id": "tr351",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bahçedeki çiçekler soldu.” cümlesinde yüklem hangisidir?",
+  "options": [
+   "Yoktur",
+   "Bahçedeki çiçekler",
+   "Çiçekler",
+   "Soldu",
+   "Bahçedeki"
+  ],
+  "answer": 3,
+  "explanation": "Cümlenin yüklemi fiil olan soldu'dur."
+ },
+ {
+  "id": "tr352",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitabı dün aldım.” cümlesinde zarf tümleci hangisidir?",
+  "options": [
+   "Aldım",
+   "Kitabı dün",
+   "Yoktur",
+   "Kitabı",
+   "Dün"
+  ],
+  "answer": 4,
+  "explanation": "Dün zaman zarf tümlecidir."
+ },
+ {
+  "id": "tr353",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Annem bana bir hediye aldı.” cümlesinde dolaylı tümleç hangisidir?",
+  "options": [
+   "Hediye",
+   "Bir hediye",
+   "Aldı",
+   "Annem",
+   "Bana"
+  ],
+  "answer": 4,
+  "explanation": "-e hali alan bana dolaylı tümleçtir."
+ },
+ {
+  "id": "tr354",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisi olumsuzdur?",
+  "options": [
+   "Gelsene!",
+   "Neden gelmedin?",
+   "Yarın gelecek.",
+   "Hiç gelmedi.",
+   "Gelmiş miydi?"
+  ],
+  "answer": 3,
+  "explanation": "Hiç gelmedi fiili olumsuzdur."
+ },
+ {
+  "id": "tr355",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Sınıfa girince herkes sustu.” cümlesindeki fiilimsi hangisidir?",
+  "options": [
+   "Sınıfa",
+   "Yoktur",
+   "Herkes",
+   "Sustu",
+   "Girince"
+  ],
+  "answer": 4,
+  "explanation": "-ince zarf-fiil ekidir."
+ },
+ {
+  "id": "tr356",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi emir kipindedir?",
+  "options": [
+   "Gelecek",
+   "Gelmiş",
+   "Gel",
+   "Gelir",
+   "Geldi"
+  ],
+  "answer": 2,
+  "explanation": "Gel emir kipidir."
+ },
+ {
+  "id": "tr357",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Herkes bir yana çekti, iş yarım kaldı.” cümlesinin ana fikri nedir?",
+  "options": [
+   "İş bitmez",
+   "Ortak hareket edilmezse iş yürümez",
+   "Çekmek zordur",
+   "Yarım iş olmaz",
+   "Herkes iyidir"
+  ],
+  "answer": 1,
+  "explanation": "Ortak çaba eksikliği işi aksatır."
+ },
+ {
+  "id": "tr358",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdakilerden hangisi betimleme yapılan bir cümledir?",
+  "options": [
+   "Dün eve geldim.",
+   "Kütüphaneye gittik.",
+   "Kırmızı çatılı küçük ev, çam ağaçlarının arasında duruyordu.",
+   "Su 100 derecede kaynar.",
+   "Sınav yarın yapılacak."
+  ],
+  "answer": 2,
+  "explanation": "Görünüşü anlatan cümle betimlemedir."
+ },
+ {
+  "id": "tr359",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hastalık, sağlığın değerini anlatır.” sözü hangi söz sanatını içerir?",
+  "options": [
+   "Karşıtlık",
+   "Abartma",
+   "Kişileştirme",
+   "Konuşturma",
+   "Benzetme"
+  ],
+  "answer": 0,
+  "explanation": "Hastalık ile sağlık zıt kavramlardır."
+ },
+ {
+  "id": "tr360",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdakilerden hangisi bir öyküleyici anlatım örneğidir?",
+  "options": [
+   "Suyun formülü H2O'dur.",
+   "Gökyüzü masmaviydi.",
+   "Okul çok büyüktür.",
+   "Sabah kalktı, kahvaltı yaptı ve yola çıktı.",
+   "Matematik zor bir derstir."
+  ],
+  "answer": 3,
+  "explanation": "Olayları sırayla anlatan metin öyküleyicidir."
+ },
+ {
+  "id": "tr361",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Cümlede “ancak” sözcüğü hangi ilişkiyi kurar?",
+  "options": [
+   "Koşul",
+   "Amaç",
+   "Karşıtlık",
+   "Neden",
+   "Örnekleme"
+  ],
+  "answer": 2,
+  "explanation": "Ancak, karşıt anlam bağı kurar."
+ },
+ {
+  "id": "tr362",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çalıştığı için başardı.” cümlesinde “için” hangi ilişkiyi kurar?",
+  "options": [
+   "Amaç",
+   "Koşul",
+   "Örnekleme",
+   "Neden-sonuç",
+   "Karşılaştırma"
+  ],
+  "answer": 3,
+  "explanation": "Çalışma başarının nedenidir."
+ },
+ {
+  "id": "tr363",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Sanki bir kuş gibi hafifti.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Tekrir",
+   "Abartma",
+   "Zıtlık",
+   "Benzetme",
+   "Konuşturma"
+  ],
+  "answer": 3,
+  "explanation": "Gibi ile benzetme yapılmıştır."
+ },
+ {
+  "id": "tr364",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "Aşağıdakilerden hangisinde büyük harf yanlış kullanılmıştır?",
+  "options": [
+   "Ankara başkenttir.",
+   "Ayşe İzmir'e gitti.",
+   "Atatürk 1881'de doğdu.",
+   "Ali dün okula gitti.",
+   "Ali Dün okula gitti."
+  ],
+  "answer": 4,
+  "explanation": "Cümle içinde gün zarfı büyük yazılmaz."
+ },
+ {
+  "id": "tr365",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdakilerden hangisinde ünlem işareti kullanılması en uygundur?",
+  "options": [
+   "Ali eve geldi",
+   "Yarın okul açık",
+   "Dün nereye gittin",
+   "Kitap masanın üstünde",
+   "Ne kadar güzel bir manzara"
+  ],
+  "answer": 4,
+  "explanation": "Duygu bildiren cümleye ünlem konur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -41160,6 +41445,336 @@
   "explanation": "Ontoloji varlığın ne olduğunu inceler."
  },
  {
+  "id": "sb397",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kanuni Sultan Süleyman döneminde Osmanlı hangi savaşla Macaristan'a hakim oldu?",
+  "options": [
+   "Ridaniye",
+   "Niğbolu",
+   "Preveze",
+   "Mohaç Meydan Muharebesi",
+   "Çaldıran"
+  ],
+  "answer": 3,
+  "explanation": "Mohaç Savaşı 1526'da kazanıldı."
+ },
+ {
+  "id": "sb398",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Preveze Deniz Savaşı'nı kazanan Osmanlı denizcisi kimdir?",
+  "options": [
+   "Seydi Ali Reis",
+   "Turgut Reis",
+   "Barbaros Hayreddin Paşa",
+   "Piri Reis",
+   "Kemal Reis"
+  ],
+  "answer": 2,
+  "explanation": "1538'de Haçlı donanması yenildi."
+ },
+ {
+  "id": "sb399",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da Divan-ı Hümayun'un başkanı kimdir?",
+  "options": [
+   "Kazasker",
+   "Sadrazam",
+   "Defterdar",
+   "Nişancı",
+   "Şeyhülislam"
+  ],
+  "answer": 1,
+  "explanation": "Padişah adına divana sadrazam başkanlık eder."
+ },
+ {
+  "id": "sb400",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da toprağın geliri karşılığı asker besleyen sistem hangisidir?",
+  "options": [
+   "Mukataa",
+   "Vakıf",
+   "Tımar sistemi",
+   "Malikâne",
+   "İltizam"
+  ],
+  "answer": 2,
+  "explanation": "Tımar sipahilere verilen dirlik sistemidir."
+ },
+ {
+  "id": "sb401",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Devşirme sisteminin amacı nedir?",
+  "options": [
+   "Vergi toplamak",
+   "Ticaret yapmak",
+   "Devlet hizmeti için asker ve yönetici yetiştirmek",
+   "Din eğitimi vermek",
+   "Toprak dağıtmak"
+  ],
+  "answer": 2,
+  "explanation": "Devşirilen gençler yeniçeri ve devlet adamı olarak yetişirdi."
+ },
+ {
+  "id": "sb402",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı hangi padişah döneminde ilan edildi?",
+  "options": [
+   "II. Mahmut",
+   "III. Selim",
+   "Abdülaziz",
+   "Abdülmecit",
+   "II. Abdülhamit"
+  ],
+  "answer": 3,
+  "explanation": "Tanzimat Fermanı 1839'da ilan edildi."
+ },
+ {
+  "id": "sb403",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mondros Ateşkes Antlaşması hangi yıl imzalandı?",
+  "options": [
+   "1918",
+   "1923",
+   "1914",
+   "1920",
+   "1922"
+  ],
+  "answer": 0,
+  "explanation": "30 Ekim 1918'de imzalandı."
+ },
+ {
+  "id": "sb404",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mustafa Kemal'in Samsun'a çıktığı tarih hangisidir?",
+  "options": [
+   "23 Nisan 1920",
+   "30 Ağustos 1922",
+   "29 Ekim 1923",
+   "9 Eylül 1922",
+   "19 Mayıs 1919"
+  ],
+  "answer": 4,
+  "explanation": "Kurtuluş Savaşı'nın başlangıcı kabul edilir."
+ },
+ {
+  "id": "sb405",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sivas Kongresi hangi yıl toplanmıştır?",
+  "options": [
+   "1920",
+   "1919",
+   "1922",
+   "1923",
+   "1921"
+  ],
+  "answer": 1,
+  "explanation": "Sivas Kongresi Eylül 1919'da toplandı."
+ },
+ {
+  "id": "sb406",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+  "options": [
+   "3 Mart 1924",
+   "24 Temmuz 1923",
+   "23 Nisan 1920",
+   "30 Ağustos 1922",
+   "29 Ekim 1923"
+  ],
+  "answer": 4,
+  "explanation": "29 Ekim 1923'te Cumhuriyet ilan edildi."
+ },
+ {
+  "id": "sb407",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Halifeliğin kaldırıldığı yıl hangisidir?",
+  "options": [
+   "1922",
+   "1923",
+   "1924",
+   "1928",
+   "1925"
+  ],
+  "answer": 2,
+  "explanation": "3 Mart 1924'te kaldırıldı."
+ },
+ {
+  "id": "sb408",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk kadınına seçme ve seçilme hakkı hangi yıl verilmiştir?",
+  "options": [
+   "1934",
+   "1930",
+   "1926",
+   "1938",
+   "1923"
+  ],
+  "answer": 0,
+  "explanation": "Milletvekili seçme-seçilme hakkı 1934'te verildi."
+ },
+ {
+  "id": "sb409",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Karasal iklim en çok hangi bölgemizde görülür?",
+  "options": [
+   "Akdeniz",
+   "Ege",
+   "Karadeniz",
+   "İç Anadolu",
+   "Marmara kıyısı"
+  ],
+  "answer": 3,
+  "explanation": "İç Anadolu'da yazlar sıcak ve kurak, kışlar soğuktur."
+ },
+ {
+  "id": "sb410",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Akdeniz ikliminin özelliği hangisidir?",
+  "options": [
+   "Her mevsim yağışlıdır",
+   "Yağış hiç olmaz",
+   "Kışlar çok soğuktur",
+   "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır",
+   "Yazlar serin geçer"
+  ],
+  "answer": 3,
+  "explanation": "Akdeniz iklimi bu şekildedir."
+ },
+ {
+  "id": "sb411",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de zeytin en çok hangi bölgede yetişir?",
+  "options": [
+   "Güneydoğu Anadolu kuzeyi",
+   "Doğu Anadolu",
+   "İç Anadolu",
+   "Ege",
+   "Karadeniz"
+  ],
+  "answer": 3,
+  "explanation": "Zeytin Ege ve Akdeniz kıyılarında yetişir."
+ },
+ {
+  "id": "sb412",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en büyük barajı olan Atatürk Barajı hangi nehir üzerindedir?",
+  "options": [
+   "Fırat",
+   "Dicle",
+   "Sakarya",
+   "Kızılırmak",
+   "Seyhan"
+  ],
+  "answer": 0,
+  "explanation": "Atatürk Barajı Fırat üzerindedir."
+ },
+ {
+  "id": "sb413",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en doğusunda bulunan şehir veya bölgesi hangi bölgedir?",
+  "options": [
+   "Akdeniz",
+   "Doğu Anadolu",
+   "Karadeniz",
+   "Marmara",
+   "Ege"
+  ],
+  "answer": 1,
+  "explanation": "En doğu noktamız Doğu Anadolu'dadır."
+ },
+ {
+  "id": "sb414",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Boğazlar Türkiye'de hangi iki denizi birleştirir?",
+  "options": [
+   "Karadeniz ve Hazar",
+   "Akdeniz ve Hazar",
+   "Ege ve Akdeniz",
+   "Akdeniz ve Kızıldeniz",
+   "Karadeniz ve Ege (Marmara üzerinden)"
+  ],
+  "answer": 4,
+  "explanation": "İstanbul ve Çanakkale boğazları Karadeniz'i Akdeniz'e bağlar."
+ },
+ {
+  "id": "sb415",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en büyük çölü olan Büyük Sahra hangi kıtadadır?",
+  "options": [
+   "Güney Amerika",
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Avustralya"
+  ],
+  "answer": 1,
+  "explanation": "Sahra Afrika'dadır."
+ },
+ {
+  "id": "sb416",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'in doğduğu şehir hangisidir?",
+  "options": [
+   "Mekke",
+   "Taif",
+   "Şam",
+   "Medine",
+   "Kudüs"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Muhammed 571 civarında Mekke'de doğdu."
+ },
+ {
+  "id": "sb417",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hicret hangi iki şehir arasında gerçekleşmiştir?",
+  "options": [
+   "Mekke'den Taif'e",
+   "Medine'den Şam'a",
+   "Medine'den Mekke'ye",
+   "Kudüs'ten Mekke'ye",
+   "Mekke'den Medine'ye"
+  ],
+  "answer": 4,
+  "explanation": "Hicret 622'de Mekke'den Medine'ye yapıldı."
+ },
+ {
+  "id": "sb418",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles'in hocası kimdir?",
+  "options": [
+   "Herakleitos",
+   "Thales",
+   "Descartes",
+   "Sokrates",
+   "Platon"
+  ],
+  "answer": 4,
+  "explanation": "Aristoteles, Platon'un öğrencisidir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -46543,6 +47158,351 @@
   ],
   "answer": 0,
   "explanation": "Demirin sembolü Fe'dir (ferrum)."
+ },
+ {
+  "id": "fn360",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yer çekimi ivmesi yaklaşık kaç m/s²'dir?",
+  "options": [
+   "1",
+   "5",
+   "10",
+   "100",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "Yeryüzünde g yaklaşık 9,8 ≈ 10 m/s²'dir."
+ },
+ {
+  "id": "fn361",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hareketsiz bir cisme etki eden net kuvvet için hangisi doğrudur?",
+  "options": [
+   "Küçüktür ama sıfırdan farklı",
+   "Hızla orantılıdır",
+   "Sıfırdır",
+   "Büyüktür",
+   "Ağırlığa eşittir"
+  ],
+  "answer": 2,
+  "explanation": "Denge halinde net kuvvet sıfırdır."
+ },
+ {
+  "id": "fn362",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Newton'un 1. yasası hangi kavramla ilgilidir?",
+  "options": [
+   "İvme",
+   "Eylemsizlik",
+   "Basınç",
+   "Aksiyon-reaksiyon",
+   "Kütle çekimi"
+  ],
+  "answer": 1,
+  "explanation": "Eylemsizlik ilkesi: net kuvvet yoksa hareket durumu değişmez."
+ },
+ {
+  "id": "fn363",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "F = m · a ifadesinde a neyi gösterir?",
+  "options": [
+   "Alanı",
+   "Hızı",
+   "Enerjiyi",
+   "Ağırlığı",
+   "İvmeyi"
+  ],
+  "answer": 4,
+  "explanation": "Kuvvet kütle ile ivmenin çarpımıdır."
+ },
+ {
+  "id": "fn364",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kinetik enerji hangi nicelikle ilgilidir?",
+  "options": [
+   "Hacim",
+   "Sıcaklık",
+   "Yükseklik",
+   "Yoğunluk",
+   "Hareket"
+  ],
+  "answer": 4,
+  "explanation": "Kinetik enerji hareketten kaynaklanır."
+ },
+ {
+  "id": "fn365",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yükseklikten dolayı depolanan enerji hangisidir?",
+  "options": [
+   "Işık enerjisi",
+   "Elastik enerji",
+   "Isı enerjisi",
+   "Çekim potansiyel enerjisi",
+   "Kinetik enerji"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m·g·h."
+ },
+ {
+  "id": "fn366",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluk formülü hangisidir?",
+  "options": [
+   "Hacim / kütle",
+   "İş / zaman",
+   "Kütle / hacim",
+   "Kütle · hacim",
+   "Kuvvet / alan"
+  ],
+  "answer": 2,
+  "explanation": "d = m / V."
+ },
+ {
+  "id": "fn367",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mercekler için hangisi doğrudur?",
+  "options": [
+   "Kalın kenarlı mercek ışığı toplar",
+   "Mercekler ışık üretir",
+   "Mercekler ışığı yansıtır",
+   "İnce kenarlı mercek ışığı dağıtır",
+   "İnce kenarlı mercek ışığı toplar"
+  ],
+  "answer": 4,
+  "explanation": "İnce kenarlı (yakınsak) mercek ışık ışınlarını toplar."
+ },
+ {
+  "id": "fn368",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın bir ortamdan başka ortama geçerken yön değiştirmesine ne denir?",
+  "options": [
+   "Saçılma",
+   "Girişim",
+   "Soğurulma",
+   "Kırılma",
+   "Yansıma"
+  ],
+  "answer": 3,
+  "explanation": "Işık ortam değişince kırılır."
+ },
+ {
+  "id": "fn369",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gökkuşağı hangi olayla oluşur?",
+  "options": [
+   "Işığın yansıması yalnızca",
+   "Bulutların renkli olması",
+   "Ay ışığının yansıması",
+   "Işığın kırılması ve renklere ayrılması",
+   "Işığın soğurulması"
+  ],
+  "answer": 3,
+  "explanation": "Su damlalarında beyaz ışık renklerine ayrılır."
+ },
+ {
+  "id": "fn370",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Solunum sisteminde gaz alışverişinin yapıldığı yapılar hangileridir?",
+  "options": [
+   "Gırtlak",
+   "Alveoller",
+   "Bronşlar",
+   "Diyafram",
+   "Soluk borusu"
+  ],
+  "answer": 1,
+  "explanation": "Alveollerde O2 ve CO2 alışverişi olur."
+ },
+ {
+  "id": "fn371",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Boşaltım sisteminin ana organı hangisidir?",
+  "options": [
+   "Akciğer",
+   "Mide",
+   "Böbrek",
+   "Pankreas",
+   "Karaciğer"
+  ],
+  "answer": 2,
+  "explanation": "Böbrekler kanı süzerek idrar oluşturur."
+ },
+ {
+  "id": "fn372",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Safrayı üreten organ hangisidir?",
+  "options": [
+   "Karaciğer",
+   "Mide",
+   "Pankreas",
+   "Dalak",
+   "Safra kesesi"
+  ],
+  "answer": 0,
+  "explanation": "Safra karaciğerde üretilir, safra kesesinde depolanır."
+ },
+ {
+  "id": "fn373",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sinir sisteminin temel birimi hangisidir?",
+  "options": [
+   "Alveol",
+   "Villus",
+   "Nöron",
+   "Nefron",
+   "Kas lifi"
+  ],
+  "answer": 2,
+  "explanation": "Sinir hücresine nöron denir."
+ },
+ {
+  "id": "fn374",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi omurgasız hayvandır?",
+  "options": [
+   "Kurbağa",
+   "Kuş",
+   "Böcek",
+   "Balık",
+   "Sürüngen"
+  ],
+  "answer": 2,
+  "explanation": "Böcekler eklembacaklı omurgasızlardır."
+ },
+ {
+  "id": "fn375",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Memeliler için hangisi doğrudur?",
+  "options": [
+   "Soğukkanlıdır",
+   "Yavrularını sütle besler",
+   "Solungaçla solur",
+   "Yumurtayla çoğalır hepsi",
+   "Kanatlıdır"
+  ],
+  "answer": 1,
+  "explanation": "Memeliler yavrularını süt ile besler."
+ },
+ {
+  "id": "fn376",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Canlıları sınıflandırma biliminin adı nedir?",
+  "options": [
+   "Ekoloji",
+   "Sistematik (taksonomi)",
+   "Genetik",
+   "Anatomi",
+   "Fizyoloji"
+  ],
+  "answer": 1,
+  "explanation": "Canlılar benzerliklerine göre gruplandırılır."
+ },
+ {
+  "id": "fn377",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Ekosistemde ayrıştırıcılar hangileridir?",
+  "options": [
+   "Otçullar",
+   "Yeşil bitkiler",
+   "Bakteri ve mantarlar",
+   "Algler",
+   "Etçiller"
+  ],
+  "answer": 2,
+  "explanation": "Ayrıştırıcılar ölü organik maddeleri parçalar."
+ },
+ {
+  "id": "fn378",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi saf maddedir?",
+  "options": [
+   "Su",
+   "Tuzlu su",
+   "Çorba",
+   "Deniz suyu",
+   "Hava"
+  ],
+  "answer": 0,
+  "explanation": "Su tek tür molekülden oluşur."
+ },
+ {
+  "id": "fn379",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi karışımdır?",
+  "options": [
+   "Karbondioksit",
+   "Hava",
+   "Altın",
+   "Oksijen",
+   "Su"
+  ],
+  "answer": 1,
+  "explanation": "Hava gazların homojen karışımıdır."
+ },
+ {
+  "id": "fn380",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı bir maddenin doğrudan gaz hale geçmesine ne denir?",
+  "options": [
+   "Yoğuşma",
+   "Buharlaşma",
+   "Donma",
+   "Süblimleşme",
+   "Erime"
+  ],
+  "answer": 3,
+  "explanation": "Naftalin süblimleşir."
+ },
+ {
+  "id": "fn381",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Gazın sıvı hale geçmesine ne denir?",
+  "options": [
+   "Süblimleşme",
+   "Yoğuşma",
+   "Donma",
+   "Erime",
+   "Buharlaşma"
+  ],
+  "answer": 1,
+  "explanation": "Isı vererek gaz sıvıya dönüşür."
+ },
+ {
+  "id": "fn382",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 7 olan çözelti nasıldır?",
+  "options": [
+   "Tuzlu",
+   "Asidik",
+   "Bazik",
+   "Aşındırıcı",
+   "Nötr"
+  ],
+  "answer": 4,
+  "explanation": "pH 7 nötrdür."
  },
  {
   "id": "fg001",
