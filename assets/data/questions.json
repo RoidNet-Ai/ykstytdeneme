@@ -2720,11 +2720,11 @@
   "topic": "Sözcükte Anlam",
   "q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi vurgular?",
   "options": [
+   "Yağmur sık yağar",
+   "Su kıttır",
+   "Küçük birikimler zamanla büyük sonuç verir",
    "Su israf edilmelidir",
-   "Su çok kıttır",
-   "Küçük birikimler büyük sonuç verir",
-   "Göllerde su çoktur",
-   "Yağmur çok sık yağar"
+   "Gölde su çoktur"
   ],
   "answer": 2,
   "explanation": "Küçük şeylerin birikmesiyle büyük sonuçlar elde edilebileceğini anlatır."
@@ -3508,6 +3508,171 @@
   ],
   "answer": 2,
   "explanation": "İlk cümle dolaylı anlatım olduğu için haber cümlesidir ve nokta ile biter. Diğerleri doğrudan soru olduğundan soru işareti alır."
+ },
+ {
+  "id": "tr235",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “keskin” sözcüğü mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Keskin kenarlı taşa dikkat et.",
+   "Keskin bıçak elini kesti.",
+   "Ekmeği keskin bıçakla doğradı.",
+   "Bıçağın keskin yanı sivridir.",
+   "Keskin zekâsıyla herkesi şaşırttı."
+  ],
+  "answer": 4,
+  "explanation": "İlk cümlede “keskin” zekâyı niteler ve “çok güçlü” anlamında kullanılmıştır; diğerlerinde bıçağın ya da taşın gerçek özelliğini bildirir."
+ },
+ {
+  "id": "tr236",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Gözden düşmek” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Sevgi ve saygısını yitirmek",
+   "Bir şeyi çok sevmek",
+   "Bir yeri terk etmek",
+   "Uykusuz kalmak",
+   "Çok ağlamak"
+  ],
+  "answer": 0,
+  "explanation": "“Gözden düşmek” bir kişinin başkalarının gözünde değerini kaybetmesi demektir."
+ },
+ {
+  "id": "tr237",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ayağını yorganına göre uzat.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Başkalarına yük olma.",
+   "Yatağını sık sık değiştir.",
+   "Rahat bir yaşam sür.",
+   "Uzun süre uyuma.",
+   "Gelirine göre harcama yap."
+  ],
+  "answer": 4,
+  "explanation": "Atasözü, kişinin imkânlarının sınırlarını aşmadan harcama yapması gerektiğini söyler."
+ },
+ {
+  "id": "tr238",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Damlaya damlaya göl olur.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Göller yağmurla oluşur.",
+   "Su israf edilmemelidir.",
+   "Her iş hemen sonuç verir.",
+   "Acele işe şeytan karışır.",
+   "Küçük birikimler zamanla büyür."
+  ],
+  "answer": 4,
+  "explanation": "Küçük şeylerin sabırla birikmesiyle büyük sonuçlar elde edileceği anlatılır."
+ },
+ {
+  "id": "tr239",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+  "options": [
+   "Sınav bitince eve döndük.",
+   "Çalışırsan sınavı kazanırsın.",
+   "Sınavı kazanmak için gece gündüz çalıştı.",
+   "Sınavı kazandı ve çok sevindi.",
+   "Hava soğuduğu için içeri girdik."
+  ],
+  "answer": 2,
+  "explanation": "İlk cümlede çalışmanın amacı sınavı kazanmaktır. Diğerleri neden, koşul, art arda olay ve zaman bildirir."
+ },
+ {
+  "id": "tr240",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi birleşik sözcüktür?",
+  "options": [
+   "Gözlük",
+   "Kalemlik",
+   "Hanımeli",
+   "Evlerde",
+   "Güzelce"
+  ],
+  "answer": 2,
+  "explanation": "“Hanımeli”, “hanım” ve “eli” sözcüklerinin birleşmesiyle yeni bir anlam kazanmıştır; birleşik sözcüktür."
+ },
+ {
+  "id": "tr241",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi türemiş sözcüktür?",
+  "options": [
+   "Kapı",
+   "Pencere",
+   "Okul",
+   "Defter",
+   "Çalışkan"
+  ],
+  "answer": 4,
+  "explanation": "“Çalışkan”, “çalış-” kökünden “-kan” yapım ekiyle türetilmiştir. Diğerleri yapım eki almamış basit sözcüklerdir."
+ },
+ {
+  "id": "tr242",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi basit sözcüktür?",
+  "options": [
+   "Denizlik",
+   "Denizanası",
+   "Deniz",
+   "Denizaltı",
+   "Denizci"
+  ],
+  "answer": 2,
+  "explanation": "“Deniz” yapım eki almamış, birleşik de olmayan basit bir sözcüktür."
+ },
+ {
+  "id": "tr243",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerden hangisinde yazım yanlışı vardır?",
+  "options": [
+   "Herşeyi yeniden düşündü.",
+   "Ali’yle yarın buluşacağız.",
+   "Her şeyi yeniden düşündü.",
+   "Ankara’ya gece vardık.",
+   "Pazar günü bize gelirsin."
+  ],
+  "answer": 0,
+  "explanation": "“Her şey” ayrı yazılır; “herşey” biçimi yanlıştır. Diğer cümlelerde yazım yanlışı yoktur."
+ },
+ {
+  "id": "tr244",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Su, yeryüzündeki yaşamın temelidir. Ancak temiz su kaynakları her geçen yıl azalmaktadır. Bu nedenle suyu tasarruflu kullanmak herkesin sorumluluğudur. Bu parçanın ana düşüncesi hangisidir?",
+  "options": [
+   "Yeryüzünün büyük bölümü sudur.",
+   "Temiz su kaynakları artmaktadır.",
+   "Suyu tasarruflu kullanmalıyız.",
+   "Yaşam sudan bağımsız sürer.",
+   "Su yalnızca içmek için kullanılır."
+  ],
+  "answer": 2,
+  "explanation": "Parça, temiz suyun azaldığını söyleyip sonunda herkese tasarruf sorumluluğu yükler; ana düşünce budur."
+ },
+ {
+  "id": "tr245",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kitap okumak kişinin kelime hazinesini genişletir, düşünme becerisini geliştirir ve hayal gücünü besler. Ayrıca anlatım gücünü de artırır. Bu parçada kitap okumanın aşağıdakilerden hangisine etkisinden söz edilmemiştir?",
+  "options": [
+   "Düşünme becerisini geliştirmesine",
+   "Anlatım gücünü artırmasına",
+   "Fiziksel gücü artırmasına",
+   "Kelime hazinesini genişletmesine",
+   "Hayal gücünü beslemesine"
+  ],
+  "answer": 2,
+  "explanation": "Parçada kelime hazinesi, düşünme, hayal gücü ve anlatım gücünden söz edilir; fiziksel güçten söz edilmez."
  },
  {
   "id": "mt001",
@@ -7785,6 +7950,261 @@
   "explanation": "64 = 2⁶ olduğundan x + 1 = 6 ve x = 5."
  },
  {
+  "id": "mt286",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "3 elemanlı bir kümenin kaç tane öz alt kümesi vardır?",
+  "options": [
+   "6",
+   "3",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "3 elemanlı kümenin 2³ = 8 alt kümesi vardır. Kendisi öz alt küme sayılmadığından 8 − 1 = 7 öz alt küme vardır."
+ },
+ {
+  "id": "mt287",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "5 sayının aritmetik ortalaması 8’dir. Her sayı 3 artırılırsa yeni ortalama kaç olur?",
+  "options": [
+   "13",
+   "3",
+   "8",
+   "11",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Her sayı 3 arttığında ortalama da 3 artar: 8 + 3 = 11."
+ },
+ {
+  "id": "mt288",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|2x − 4| = 6 denkleminin çözüm kümesindeki sayıların toplamı kaçtır?",
+  "options": [
+   "2",
+   "8",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "2x − 4 = 6 ⇒ x = 5, 2x − 4 = −6 ⇒ x = −1. Toplam 5 + (−1) = 4."
+ },
+ {
+  "id": "mt289",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = x² − 3x ise f(4) kaçtır?",
+  "options": [
+   "8",
+   "7",
+   "12",
+   "4",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "f(4) = 16 − 12 = 4."
+ },
+ {
+  "id": "mt290",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 3x − 2 ise f⁻¹(7) kaçtır?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "f(x) = 7 ⇒ 3x − 2 = 7 ⇒ x = 3. Dolayısıyla f⁻¹(7) = 3."
+ },
+ {
+  "id": "mt291",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 7x + 12 = 0 denkleminin kökleri çarpımı kaçtır?",
+  "options": [
+   "-7",
+   "7",
+   "-12",
+   "4",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "Kökler çarpımı c/a = 12’dir (kökler 3 ve 4)."
+ },
+ {
+  "id": "mt292",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 6x + 9 = 0 denkleminin kökü kaçtır?",
+  "options": [
+   "6",
+   "0",
+   "3",
+   "-3",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "x² − 6x + 9 = (x − 3)² olduğundan çift katlı kök x = 3’tür."
+ },
+ {
+  "id": "mt293",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Hilesiz bir zar atıldığında üst yüzdeki sayının asal olma olasılığı kaçtır?",
+  "options": [
+   "1/3",
+   "1/6",
+   "2/3",
+   "5/6",
+   "1/2"
+  ],
+  "answer": 4,
+  "explanation": "Asal sayılar 2, 3, 5’tir. Olasılık 3/6 = 1/2."
+ },
+ {
+  "id": "mt294",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Torbada 3 kırmızı ve 2 mavi top vardır. Rastgele 2 top aynı anda çekiliyor. İkisinin aynı renk olma olasılığı kaçtır?",
+  "options": [
+   "3/5",
+   "1/2",
+   "2/5",
+   "3/10",
+   "1/5"
+  ],
+  "answer": 2,
+  "explanation": "Toplam seçim C(5, 2) = 10’dur. İkisi kırmızı C(3, 2) = 3, ikisi mavi C(2, 2) = 1 yolla olur. Olasılık 4/10 = 2/5."
+ },
+ {
+  "id": "mt295",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "MASA sözcüğünün harfleri ile anlamlı ya da anlamsız 4 harfli kaç farklı sözcük yazılabilir?",
+  "options": [
+   "6",
+   "12",
+   "16",
+   "24",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "4 harf vardır ve A iki kez geçer. 4! / 2! = 24 / 2 = 12."
+ },
+ {
+  "id": "mt296",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Etiket fiyatı 40 TL olan bir kitap %25 indirimle satılıyor. İndirimli fiyat kaç TL’dir?",
+  "options": [
+   "10",
+   "32",
+   "15",
+   "35",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "İndirim 40 · 0,25 = 10 TL’dir. Fiyat 40 − 10 = 30 TL."
+ },
+ {
+  "id": "mt297",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "A ile B sayıları 3 : 4 oranındadır. A + B = 56 ise A kaçtır?",
+  "options": [
+   "21",
+   "24",
+   "42",
+   "28",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 7 paydır. 1 pay 56 / 7 = 8, A = 3 · 8 = 24."
+ },
+ {
+  "id": "mt298",
+  "subject": "matematik",
+  "topic": "Sayı Basamakları",
+  "q": "Rakamları toplamı 9 olan iki basamaklı ab sayısı ile ba sayısının farkı 27’dir (ab > ba). ab kaçtır?",
+  "options": [
+   "54",
+   "72",
+   "36",
+   "81",
+   "63"
+  ],
+  "answer": 4,
+  "explanation": "9(a − b) = 27 ⇒ a − b = 3 ve a + b = 9 ⇒ a = 6, b = 3. Sayı 63; 63 − 36 = 27."
+ },
+ {
+  "id": "mt299",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 7 cm olan dairenin alanı kaç cm²’dir? (π = 22/7 alınız.)",
+  "options": [
+   "196",
+   "49",
+   "308",
+   "154",
+   "44"
+  ],
+  "answer": 3,
+  "explanation": "Alan = π r² = 22/7 · 49 = 154 cm²."
+ },
+ {
+  "id": "mt300",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Tepe açısı 40° olan bir ikizkenar üçgenin taban açılarından biri kaç derecedir?",
+  "options": [
+   "50",
+   "80",
+   "60",
+   "40",
+   "70"
+  ],
+  "answer": 4,
+  "explanation": "Taban açıları eşittir. 180 − 40 = 140 ve 140 / 2 = 70°."
+ },
+ {
+  "id": "mt301",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Tabanları 6 cm ve 10 cm, yüksekliği 4 cm olan yamuğun alanı kaç cm²’dir?",
+  "options": [
+   "24",
+   "16",
+   "64",
+   "40",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "Alan = (6 + 10) · 4 / 2 = 32 cm²."
+ },
+ {
+  "id": "mt302",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir ayrıtı 3 cm olan küpün hacmi kaç cm³’tür?",
+  "options": [
+   "27",
+   "9",
+   "81",
+   "54",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "Hacim = 3 · 3 · 3 = 27 cm³."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -10995,6 +11415,261 @@
   "explanation": "Hz. Muhammed 622’de Mekke’den Medine’ye hicret etti; İslam takvimi bu yılı başlangıç alır."
  },
  {
+  "id": "sb215",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mudanya Ateşkes Antlaşması hangi yılda imzalanmıştır?",
+  "options": [
+   "1921",
+   "1924",
+   "1922",
+   "1923",
+   "1920"
+  ],
+  "answer": 2,
+  "explanation": "Mudanya Ateşkesi Ekim 1922’de imzalanarak Batı Cephesi’ndeki savaşı sona erdirdi."
+ },
+ {
+  "id": "sb216",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Lozan Barış Antlaşması ile kapitülasyonlara ne olmuştur?",
+  "options": [
+   "Yenilenmiştir",
+   "Yalnızca ertelenmiştir",
+   "Kaldırılmıştır",
+   "Aynen sürdürülmüştür",
+   "Genişletilmiştir"
+  ],
+  "answer": 2,
+  "explanation": "Lozan’da kapitülasyonlar kaldırılarak Türkiye’nin tam bağımsızlığı uluslararası alanda kabul edildi."
+ },
+ {
+  "id": "sb217",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Saltanat hangi yılda kaldırılmıştır?",
+  "options": [
+   "1926",
+   "1923",
+   "1924",
+   "1922",
+   "1920"
+  ],
+  "answer": 3,
+  "explanation": "Saltanat 1 Kasım 1922’de TBMM kararıyla kaldırılmıştır."
+ },
+ {
+  "id": "sb218",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Halifelik hangi yılda kaldırılmıştır?",
+  "options": [
+   "1920",
+   "1924",
+   "1926",
+   "1922",
+   "1923"
+  ],
+  "answer": 1,
+  "explanation": "Halifelik 3 Mart 1924’te kaldırılmış, aynı gün Tevhid-i Tedrisat Kanunu da kabul edilmiştir."
+ },
+ {
+  "id": "sb219",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Dünya Savaşı sonunda Osmanlı Devleti hangi ateşkes antlaşmasını imzalamıştır?",
+  "options": [
+   "Ankara Antlaşması",
+   "Mondros Ateşkes Antlaşması",
+   "Mudanya Ateşkes Antlaşması",
+   "Sevr Antlaşması",
+   "Lozan Antlaşması"
+  ],
+  "answer": 1,
+  "explanation": "Osmanlı Devleti, 30 Ekim 1918’de Mondros Ateşkes Antlaşması’nı imzalayarak savaştan çekildi."
+ },
+ {
+  "id": "sb220",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çaldıran Savaşı’nda Osmanlı Devleti hangi devletle savaşmıştır?",
+  "options": [
+   "Memlük Devleti",
+   "Safevi Devleti",
+   "Avusturya",
+   "Bizans İmparatorluğu",
+   "Venedik Cumhuriyeti"
+  ],
+  "answer": 1,
+  "explanation": "Yavuz Sultan Selim, 1514’te Çaldıran’da Safevi Devleti’ni yenmiştir."
+ },
+ {
+  "id": "sb221",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin kurucusu kimdir?",
+  "options": [
+   "Osman Bey",
+   "Yıldırım Bayezid",
+   "Ertuğrul Gazi",
+   "I. Murad",
+   "Orhan Bey"
+  ],
+  "answer": 0,
+  "explanation": "Osmanlı Devleti, Osman Bey tarafından 1299 civarında Söğüt çevresinde kurulmuştur."
+ },
+ {
+  "id": "sb222",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "“Hattı müdafaa yoktur, sath-ı müdafaa vardır. O satıh bütün vatandır.” sözünü kim söylemiştir?",
+  "options": [
+   "Mustafa Kemal Atatürk",
+   "Fevzi Çakmak",
+   "İsmet İnönü",
+   "Refet Bele",
+   "Kazım Karabekir"
+  ],
+  "answer": 0,
+  "explanation": "Bu söz Sakarya Meydan Muharebesi öncesinde Mustafa Kemal tarafından söylenmiştir."
+ },
+ {
+  "id": "sb223",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en büyük adası hangisidir?",
+  "options": [
+   "Gökçeada",
+   "Marmara Adası",
+   "Büyükada",
+   "Bozcaada",
+   "Avşa Adası"
+  ],
+  "answer": 0,
+  "explanation": "Gökçeada yaklaşık 290 km² ile Türkiye’nin en büyük adasıdır."
+ },
+ {
+  "id": "sb224",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kuzey Yarım Küre’de gündüzün en uzun olduğu tarih hangisidir?",
+  "options": [
+   "23 Eylül",
+   "21 Mart",
+   "23 Nisan",
+   "21 Haziran",
+   "21 Aralık"
+  ],
+  "answer": 3,
+  "explanation": "21 Haziran’da Güneş ışınları Yengeç Dönencesi’ne dik gelir; Kuzey Yarım Küre’de en uzun gündüz yaşanır."
+ },
+ {
+  "id": "sb225",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator’un uzunluğu yaklaşık kaç km’dir?",
+  "options": [
+   "20 000",
+   "30 000",
+   "12 700",
+   "50 000",
+   "40 000"
+  ],
+  "answer": 4,
+  "explanation": "Dünya’nın çevresi Ekvator’da yaklaşık 40 000 km’dir."
+ },
+ {
+  "id": "sb226",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de nüfus yoğunluğunun en fazla olduğu coğrafi bölge hangisidir?",
+  "options": [
+   "Karadeniz Bölgesi",
+   "İç Anadolu Bölgesi",
+   "Ege Bölgesi",
+   "Doğu Anadolu Bölgesi",
+   "Marmara Bölgesi"
+  ],
+  "answer": 4,
+  "explanation": "Sanayi ve ticaret imkânlarının yoğunluğu nedeniyle nüfus yoğunluğu en fazla Marmara Bölgesi’ndedir."
+ },
+ {
+  "id": "sb227",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Felsefe” sözcüğünün Yunanca kökeninin anlamı nedir?",
+  "options": [
+   "Düşünce kuramı",
+   "Kanıt aramak",
+   "Bilgi toplamak",
+   "Doğa bilgisi",
+   "Bilgelik sevgisi"
+  ],
+  "answer": 4,
+  "explanation": "Felsefe, Yunanca philo (sevgi) ve sophia (bilgelik) sözcüklerinden gelir: bilgelik sevgisi."
+ },
+ {
+  "id": "sb228",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Sokrates’in karşısındakine sorular sorarak doğruyu buldurma yöntemine ne ad verilir?",
+  "options": [
+   "Şüphe yöntemi",
+   "Diyalektik hesaplama",
+   "Tümevarım yöntemi",
+   "Deney yöntemi",
+   "Ebelik (doğurtma) yöntemi"
+  ],
+  "answer": 4,
+  "explanation": "Sokrates, annesinin mesleğinden esinlenerek bilgiyi karşısındakinin zihninden doğurtmaya çalıştığı için yöntemine ebelik adı verilir."
+ },
+ {
+  "id": "sb229",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan ayında yerine getirilen farz ibadet hangisidir?",
+  "options": [
+   "Umre",
+   "Kurban",
+   "Oruç",
+   "Zekât",
+   "Hac"
+  ],
+  "answer": 2,
+  "explanation": "Ramazan ayında her gün tutulan oruç İslam’ın beş şartından biridir."
+ },
+ {
+  "id": "sb230",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hac ibadetinde Kâbe’nin etrafında yedi tur dönmeye ne ad verilir?",
+  "options": [
+   "Sa’y",
+   "İhram",
+   "Tavaf",
+   "Telbiye",
+   "Vakfe"
+  ],
+  "answer": 2,
+  "explanation": "Kâbe etrafında yedi kez dönmeye tavaf denir; Safa ile Merve arasında gidip gelmeye ise sa’y denir."
+ },
+ {
+  "id": "sb231",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Zekât ibadeti hangi ibadet türüne girer?",
+  "options": [
+   "Sosyal sözleşme",
+   "Kalbî ibadet",
+   "Hem bedenî hem malî ibadet",
+   "Bedenî ibadet",
+   "Malî ibadet"
+  ],
+  "answer": 4,
+  "explanation": "Zekât, belli miktarda malın ihtiyaç sahiplerine verilmesiyle yapıldığı için malî ibadettir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -13273,6 +13948,351 @@
   ],
   "answer": 2,
   "explanation": "Güç (kW) ile zaman (saat) çarpılınca enerji elde edilir; elektrik faturaları kWh üzerinden hesaplanır."
+ },
+ {
+  "id": "fn153",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan klor elementi periyodik tabloda hangi grupta yer alır?",
+  "options": [
+   "8A (soy gazlar)",
+   "1A (alkali metaller)",
+   "2A (toprak alkali)",
+   "7A (halojenler)",
+   "3A (toprak metalleri)"
+  ],
+  "answer": 3,
+  "explanation": "Klorun elektron dizilimi 2, 8, 7’dir. Son katmanında 7 elektron bulunduğundan 7A grubundadır; bu gruba halojenler denir."
+ },
+ {
+  "id": "fn154",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Lityum, sodyum ve potasyum gibi elementler periyodik tabloda hangi grupta yer alır?",
+  "options": [
+   "2A grubunda",
+   "1A grubunda",
+   "7A grubunda",
+   "8A grubunda",
+   "3A grubunda"
+  ],
+  "answer": 1,
+  "explanation": "Lityum, sodyum ve potasyum alkali metallerdir ve 1A grubunda bulunur."
+ },
+ {
+  "id": "fn155",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 7’den küçük olan çözeltiler nasıl adlandırılır?",
+  "options": [
+   "Tuzlu çözelti",
+   "Bazik çözelti",
+   "Asidik çözelti",
+   "Nötr çözelti",
+   "Çözünmüş çözelti"
+  ],
+  "answer": 2,
+  "explanation": "pH 7’den küçükse asidik, 7’ye eşitse nötr, 7’den büyükse bazik çözeltidir."
+ },
+ {
+  "id": "fn156",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "25 °C’deki saf suyun pH değeri kaçtır?",
+  "options": [
+   "1",
+   "0",
+   "14",
+   "10",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "Saf su nötrdür ve oda sıcaklığında pH değeri 7’dir."
+ },
+ {
+  "id": "fn157",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Su donarken hacmi nasıl değişir?",
+  "options": [
+   "Önce azalır sonra artar",
+   "Artar",
+   "Azalır",
+   "Sıfır olur",
+   "Değişmez"
+  ],
+  "answer": 1,
+  "explanation": "Buz kristal yapısında su moleküllerinin arası açıldığı için buzun hacmi sudan büyüktür; bu yüzden buz suda yüzer."
+ },
+ {
+  "id": "fn158",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Saf maddeler için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Belirli erime ve kaynama noktaları vardır",
+   "Her zaman birden çok element içerir",
+   "Erime noktası karışım oranına bağlıdır",
+   "Her zaman heterojen görünür",
+   "Bileşenleri fiziksel yöntemle ayrılır"
+  ],
+  "answer": 0,
+  "explanation": "Saf maddelerin erime ve kaynama noktaları sabittir; bu özellik onları karışımlardan ayırır."
+ },
+ {
+  "id": "fn159",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyum elementinin simgesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Sd",
+   "So",
+   "Na",
+   "S",
+   "N"
+  ],
+  "answer": 2,
+  "explanation": "Sodyumun simgesi Latince natrium adından gelen Na’dır."
+ },
+ {
+  "id": "fn160",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Demir elementinin simgesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Dm",
+   "F",
+   "Ir",
+   "Fr",
+   "Fe"
+  ],
+  "answer": 4,
+  "explanation": "Demirin simgesi Latince ferrum adından gelen Fe’dir."
+ },
+ {
+  "id": "fn161",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrenin yönetim merkezi olarak kabul edilen organel hangisidir?",
+  "options": [
+   "Çekirdek",
+   "Koful",
+   "Ribozom",
+   "Mitokondri",
+   "Golgi aygıtı"
+  ],
+  "answer": 0,
+  "explanation": "Çekirdek, kalıtım maddesini (DNA) taşır ve hücrenin tüm faaliyetlerini yönetir."
+ },
+ {
+  "id": "fn162",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Protein sentezinin yapıldığı organel hangisidir?",
+  "options": [
+   "Kloroplast",
+   "Koful",
+   "Ribozom",
+   "Golgi aygıtı",
+   "Lizozom"
+  ],
+  "answer": 2,
+  "explanation": "Ribozomlar amino asitleri birleştirerek protein sentezler."
+ },
+ {
+  "id": "fn163",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi bitki hücresinde bulunup hayvan hücresinde bulunmaz?",
+  "options": [
+   "Mitokondri",
+   "Hücre zarı",
+   "Hücre duvarı",
+   "Ribozom",
+   "Çekirdek"
+  ],
+  "answer": 2,
+  "explanation": "Hücre duvarı ve kloroplast bitki hücresine özgüdür; hayvan hücresinde bulunmaz."
+ },
+ {
+  "id": "fn164",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanı kalpten akciğerlere taşıyan damar hangisidir?",
+  "options": [
+   "Alt ana toplardamar",
+   "Kalp toplardamarı",
+   "Akciğer toplardamarı",
+   "Akciğer atardamarı",
+   "Ana atardamar"
+  ],
+  "answer": 3,
+  "explanation": "Kalbin sağ karıncığından çıkan akciğer atardamarı oksijenden fakir kanı akciğerlere taşır."
+ },
+ {
+  "id": "fn165",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besinlerin sindirim sonunda kana geçtiği (emildiği) bölüm hangisidir?",
+  "options": [
+   "Karaciğer",
+   "Kalın bağırsak",
+   "İnce bağırsak",
+   "Yemek borusu",
+   "Mide"
+  ],
+  "answer": 2,
+  "explanation": "Bağırsak yüzeyindeki villuslar sayesinde besinlerin büyük bölümü ince bağırsakta kana geçer."
+ },
+ {
+  "id": "fn166",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinde üretici konumunda olan canlılar hangileridir?",
+  "options": [
+   "Parazitler",
+   "Otçullar",
+   "Ayrıştırıcılar",
+   "Etçiller",
+   "Yeşil bitkiler"
+  ],
+  "answer": 4,
+  "explanation": "Yeşil bitkiler fotosentezle inorganik maddelerden besin üretir; bu yüzden üreticidir."
+ },
+ {
+  "id": "fn167",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşıların temel amacı aşağıdakilerden hangisidir?",
+  "options": [
+   "Kan şekerini düşürmek",
+   "Hastalığı iyileştirmek",
+   "Besin ihtiyacını karşılamak",
+   "Hastalığa karşı bağışıklık kazandırmak",
+   "Vücut ısısını artırmak"
+  ],
+  "answer": 3,
+  "explanation": "Aşılar vücudun hastalık etkenine karşı hafızalı bir bağışıklık geliştirmesini sağlar."
+ },
+ {
+  "id": "fn168",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akım şiddetinin SI birimi hangisidir?",
+  "options": [
+   "Joule",
+   "Volt",
+   "Amper",
+   "Ohm",
+   "Watt"
+  ],
+  "answer": 2,
+  "explanation": "Akım şiddeti amper (A) ile ölçülür."
+ },
+ {
+  "id": "fn169",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektriksel potansiyel farkın (gerilimin) birimi hangisidir?",
+  "options": [
+   "Ohm",
+   "Newton",
+   "Amper",
+   "Volt",
+   "Watt"
+  ],
+  "answer": 3,
+  "explanation": "Gerilim volt (V) ile ölçülür; voltmetre devreye paralel bağlanır."
+ },
+ {
+  "id": "fn170",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Basıncın SI birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Newton",
+   "Watt",
+   "Joule",
+   "Pascal",
+   "Amper"
+  ],
+  "answer": 3,
+  "explanation": "Basınç = kuvvet / yüzey alanıdır; birimi N/m² yani pascal (Pa)’dır."
+ },
+ {
+  "id": "fn171",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düzlem aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Cisimle aynı boyda ve sanaldır",
+   "Cisimden küçük ve gerçektir",
+   "Cisimden büyük ve gerçektir",
+   "Cisimden büyük ve ters",
+   "Cisimden küçük ve ters"
+  ],
+  "answer": 0,
+  "explanation": "Düzlem aynada görüntü sanaldır, cisimle aynı boydadır ve aynanın arkasında eşit uzaklıkta oluşur."
+ },
+ {
+  "id": "fn172",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yer çekimi ivmesi yeryüzünde yaklaşık kaç m/s² alınır?",
+  "options": [
+   "5",
+   "10",
+   "1",
+   "100",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Sınav sorularında yer çekimi ivmesi yaklaşık g = 10 m/s² alınır (gerçek değer 9,8)."
+ },
+ {
+  "id": "fn173",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kalın kenarlı (ıraksak) mercek paralel ışınları nasıl etkiler?",
+  "options": [
+   "Iraksatır",
+   "Soğurur",
+   "Yansıtır",
+   "Hiç değiştirmez",
+   "Tek noktada toplar"
+  ],
+  "answer": 0,
+  "explanation": "Kalın kenarlı mercek ışınları yayar (ıraksatır); ince kenarlı mercek toplar (yakınsatır)."
+ },
+ {
+  "id": "fn174",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlenin SI birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Newton",
+   "Kilogram",
+   "Gram",
+   "Litre",
+   "Joule"
+  ],
+  "answer": 1,
+  "explanation": "SI birim sisteminde kütlenin temel birimi kilogramdır; ağırlığın birimi ise newton’dur."
+ },
+ {
+  "id": "fn175",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit hızla giden bir cisim için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "İvmesi sabit ve sıfırdan büyüktür",
+   "Sürekli kuvvet etki eder",
+   "Kütlesi giderek azalır",
+   "Net kuvvet sıfırdır",
+   "Hızı giderek artar"
+  ],
+  "answer": 3,
+  "explanation": "Hız değişmiyorsa ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
  },
  {
   "id": "fg001",
