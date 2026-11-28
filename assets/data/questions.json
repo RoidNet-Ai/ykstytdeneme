@@ -6585,6 +6585,411 @@
   "explanation": "999 - 10 = 989."
  },
  {
+  "id": "mt226",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir kitabın önce 1/4’ü, sonra kalanın 1/3’ü okunuyor. Geriye 60 sayfa kaldıysa kitap kaç sayfadır?",
+  "options": [
+   "100",
+   "120",
+   "90",
+   "180",
+   "150"
+  ],
+  "answer": 1,
+  "explanation": "İlk okumadan sonra kalan 3/4’tür. Kalanın 1/3’ü okununca geriye 2/3 · 3/4 = 1/2 kalır. 60 sayfa kitabın yarısıdır, kitap 120 sayfadır."
+ },
+ {
+  "id": "mt227",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sınıftaki öğrencilerin 3/8’i kızdır. Sınıfta 15 kız varsa erkek öğrenci sayısı kaçtır?",
+  "options": [
+   "25",
+   "24",
+   "35",
+   "20",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Kız sayısı 15 ve bu sayı sınıfın 3/8’idir. Sınıf 15 · 8/3 = 40 kişidir. Erkekler 40 - 15 = 25 kişidir."
+ },
+ {
+  "id": "mt228",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 72 km hızla giden bir araç 150 dakikada kaç km yol alır?",
+  "options": [
+   "144",
+   "160",
+   "200",
+   "180",
+   "175"
+  ],
+  "answer": 3,
+  "explanation": "150 dakika 2,5 saattir. Yol = 72 · 2,5 = 180 km."
+ },
+ {
+  "id": "mt229",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Bir araç gideceği yolun yarısını saatte 40 km, kalan yarısını saatte 60 km hızla gidiyor. Ortalama hızı saatte kaç km’dir?",
+  "options": [
+   "54",
+   "50",
+   "48",
+   "45",
+   "52"
+  ],
+  "answer": 2,
+  "explanation": "Yarı yol d olsun. Süre d/40 + d/60 = 5d/120 = d/24. Toplam yol 2d olduğundan ortalama hız 2d / (d/24) = 48 km/sa."
+ },
+ {
+  "id": "mt230",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Fiyatı 400 TL olan bir ürüne önce %25 zam, sonra %20 indirim yapılıyor. Son fiyat kaç TL olur?",
+  "options": [
+   "450",
+   "420",
+   "300",
+   "400",
+   "380"
+  ],
+  "answer": 3,
+  "explanation": "Zamdan sonra 400 · 1,25 = 500 TL olur. %20 indirimle 500 · 0,8 = 400 TL olur."
+ },
+ {
+  "id": "mt231",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "Bir sayının %40’ı 18 ise bu sayının %70’i kaçtır?",
+  "options": [
+   "31,5",
+   "36",
+   "28",
+   "30",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "Sayı 18 / 0,4 = 45’tir. 45’in %70’i 31,5 olur."
+ },
+ {
+  "id": "mt232",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "Bir işi 6 işçi 10 günde bitiriyor. Aynı işi 4 işçi kaç günde bitirir?",
+  "options": [
+   "18",
+   "14",
+   "16",
+   "15",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "İş miktarı 6 · 10 = 60 işçi-gündür. 4 işçi bu işi 60 / 4 = 15 günde bitirir."
+ },
+ {
+  "id": "mt233",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "a/b = 3/5 ve b = 20 ise a kaçtır?",
+  "options": [
+   "18",
+   "15",
+   "12",
+   "8",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "a = 3/5 · 20 = 12."
+ },
+ {
+  "id": "mt234",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Ardışık üç tek sayının toplamı 57 ise en büyük sayı kaçtır?",
+  "options": [
+   "17",
+   "19",
+   "21",
+   "25",
+   "23"
+  ],
+  "answer": 2,
+  "explanation": "Ortadaki sayı 57/3 = 19’dur. Sayılar 17, 19, 21 olur; en büyüğü 21’dir."
+ },
+ {
+  "id": "mt235",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "İki sayının toplamı 30, farkı 8 ise büyük sayı kaçtır?",
+  "options": [
+   "11",
+   "19",
+   "15",
+   "22",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Büyük sayı (30 + 8) / 2 = 19’dur, küçük sayı 11’dir."
+ },
+ {
+  "id": "mt236",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "12 ile 18’in EKOK’u kaçtır?",
+  "options": [
+   "72",
+   "24",
+   "36",
+   "48",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "12 = 2²·3 ve 18 = 2·3². EKOK = 2²·3² = 36."
+ },
+ {
+  "id": "mt237",
+  "subject": "matematik",
+  "topic": "EBOB - EKOK",
+  "q": "Boyutları 24 cm ve 36 cm olan dikdörtgen biçimli bir zemin, kenarı tam sayı olan kareler kullanılarak boşluksuz döşenecektir. En az kaç kare gerekir?",
+  "options": [
+   "4",
+   "12",
+   "9",
+   "6",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "En büyük kare kenarı EBOB(24, 36) = 12 cm’dir. (24/12) · (36/12) = 2 · 3 = 6 kare gerekir."
+ },
+ {
+  "id": "mt238",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2⁵ + 2⁴ işleminin sonucu kaçtır?",
+  "options": [
+   "48",
+   "64",
+   "32",
+   "36",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "2⁵ = 32 ve 2⁴ = 16. Toplam 48."
+ },
+ {
+  "id": "mt239",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√50 + √18 işleminin sonucu aşağıdakilerden hangisine eşittir?",
+  "options": [
+   "6√2",
+   "8√2",
+   "5√2",
+   "9√2",
+   "7√2"
+  ],
+  "answer": 1,
+  "explanation": "√50 = 5√2 ve √18 = 3√2. Toplam 8√2."
+ },
+ {
+  "id": "mt240",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x - 7 = 2x + 5 denkleminin çözümü kaçtır?",
+  "options": [
+   "7",
+   "5",
+   "2",
+   "12",
+   "-12"
+  ],
+  "answer": 3,
+  "explanation": "3x - 2x = 5 + 7, buradan x = 12."
+ },
+ {
+  "id": "mt241",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir üçgenin iki iç açısı 50° ve 70° ise üçüncü açısı kaç derecedir?",
+  "options": [
+   "80",
+   "70",
+   "60",
+   "50",
+   "40"
+  ],
+  "answer": 2,
+  "explanation": "İç açılar toplamı 180°’dir. 180 - 50 - 70 = 60°."
+ },
+ {
+  "id": "mt242",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 5 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+  "options": [
+   "11",
+   "14",
+   "15",
+   "17",
+   "13"
+  ],
+  "answer": 4,
+  "explanation": "Pisagor teoremine göre 5² + 12² = 25 + 144 = 169, hipotenüs √169 = 13 cm."
+ },
+ {
+  "id": "mt243",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kısa kenarı 6 cm, uzun kenarı 9 cm olan dikdörtgenin çevresi kaç cm’dir?",
+  "options": [
+   "36",
+   "15",
+   "27",
+   "30",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2 · (6 + 9) = 30 cm."
+ },
+ {
+  "id": "mt244",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "4 farklı kitap bir rafa kaç farklı biçimde sıralanabilir?",
+  "options": [
+   "12",
+   "24",
+   "20",
+   "16",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "4! = 4 · 3 · 2 · 1 = 24."
+ },
+ {
+  "id": "mt245",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "7 kişilik bir gruptan 3 kişilik bir ekip kaç farklı biçimde seçilebilir?",
+  "options": [
+   "35",
+   "21",
+   "70",
+   "30",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "C(7, 3) = 7·6·5 / (3·2·1) = 35."
+ },
+ {
+  "id": "mt246",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "Beş sayının aritmetik ortalaması 14’tür. Bu sayılara 20 eklenirse yeni ortalama kaç olur?",
+  "options": [
+   "14",
+   "18",
+   "15",
+   "17",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 5 · 14 = 70 olur. Yeni toplam 90, sayı adedi 6’dır. 90 / 6 = 15."
+ },
+ {
+  "id": "mt247",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|x - 3| = 5 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+  "options": [
+   "{-2, 5}",
+   "{2, 8}",
+   "{3, 5}",
+   "{-8, 2}",
+   "{-2, 8}"
+  ],
+  "answer": 4,
+  "explanation": "x - 3 = 5 ise x = 8; x - 3 = -5 ise x = -2."
+ },
+ {
+  "id": "mt248",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = 2x² - 3 olduğuna göre f(3) kaçtır?",
+  "options": [
+   "18",
+   "15",
+   "12",
+   "3",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "f(3) = 2 · 9 - 3 = 15."
+ },
+ {
+  "id": "mt249",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "A kümesinin 5 elemanı varsa A’nın kaç alt kümesi vardır?",
+  "options": [
+   "31",
+   "10",
+   "16",
+   "25",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "n elemanlı bir kümenin 2ⁿ alt kümesi vardır. 2⁵ = 32."
+ },
+ {
+  "id": "mt250",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "3, 7, 11, 15, … aritmetik dizisinin 10. terimi kaçtır?",
+  "options": [
+   "39",
+   "35",
+   "40",
+   "41",
+   "37"
+  ],
+  "answer": 0,
+  "explanation": "İlk terim 3, ortak fark 4. 10. terim 3 + 9 · 4 = 39."
+ },
+ {
+  "id": "mt251",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Anne 36, kızı 6 yaşındadır. Kaç yıl sonra anne kızının yaşının 3 katı olur?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "x yıl sonra 36 + x = 3 · (6 + x) olur. 36 + x = 18 + 3x ve x = 9."
+ },
+ {
+  "id": "mt252",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x² - 9 ifadesinin çarpanlara ayrılmış hâli aşağıdakilerden hangisidir?",
+  "options": [
+   "(x - 9)(x + 9)",
+   "(x - 3)²",
+   "(x - 9)(x + 1)",
+   "(x + 3)²",
+   "(x - 3)(x + 3)"
+  ],
+  "answer": 4,
+  "explanation": "İki kare farkı özdeşliğinden x² - 9 = (x - 3)(x + 3)."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",

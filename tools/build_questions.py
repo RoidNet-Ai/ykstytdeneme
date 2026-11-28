@@ -17,6 +17,7 @@ from content_sos7 import SOS7
 from content_math3 import M3
 from content_math4 import M4
 from content_math5 import M5
+from content_math6 import M6
 from content_tr4 import TR4
 from content_fen2 import FEN2
 from content_fen3 import FEN3
@@ -27,7 +28,7 @@ from content_tr6 import TR6
 from content_tr7 import TR7
 from content_tr8 import TR8
 from content_tr9 import TR9
-MATH = MATH + M2 + MB + M3 + M4 + M5
+MATH = MATH + M2 + MB + M3 + M4 + M5 + M6
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9
 import re
 from audit_fixes import FIXES
