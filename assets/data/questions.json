@@ -6615,6 +6615,306 @@
   "explanation": "Özel isimlerde ek kesme ile ayrılır."
  },
  {
+  "id": "tr442",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okunmak” sözcüğünde çatı eki hangisidir?",
+  "options": [
+   "-un",
+   "-uk",
+   "-ok",
+   "-mak",
+   "-ıl / -n"
+  ],
+  "answer": 4,
+  "explanation": "Edilgen çatı eki."
+ },
+ {
+  "id": "tr443",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gülümsedi” fiili hangi çatıdadır?",
+  "options": [
+   "Edilgen",
+   "Oldurgan",
+   "Ettirgen",
+   "Dönüşlü",
+   "Öznesi eylemi yapan"
+  ],
+  "answer": 4,
+  "explanation": "Özne eylemi yapar."
+ },
+ {
+  "id": "tr444",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitap okundu.” cümlesinde fiil hangi çatıdadır?",
+  "options": [
+   "Ettirgen",
+   "Etken",
+   "İşteş",
+   "Edilgen",
+   "Dönüşlü"
+  ],
+  "answer": 3,
+  "explanation": "Özne eylemi yapmaz."
+ },
+ {
+  "id": "tr445",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yıkandı” fiili hangi çatıdadır?",
+  "options": [
+   "Dönüşlü",
+   "Edilgen",
+   "İşteş",
+   "Geçişsiz",
+   "Ettirgen"
+  ],
+  "answer": 0,
+  "explanation": "Yıka-n: kendi kendine."
+ },
+ {
+  "id": "tr446",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güldürdü” fiili hangi çatıdadır?",
+  "options": [
+   "İşteş",
+   "Dönüşlü",
+   "Etken değil",
+   "Ettirgen",
+   "Edilgen"
+  ],
+  "answer": 3,
+  "explanation": "Gül-dür: başkasına yaptırma."
+ },
+ {
+  "id": "tr447",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Karşılıklı yardımlaştılar.” sözünde fiilin çatısı nedir?",
+  "options": [
+   "Etken",
+   "Edilgen",
+   "Ettirgen",
+   "İşteş",
+   "Dönüşlü"
+  ],
+  "answer": 3,
+  "explanation": "Karşılıklı eylemdir."
+ },
+ {
+  "id": "tr448",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuğu uyuttu.” fiilindeki “-t” eki ne ekidir?",
+  "options": [
+   "İşteşlik",
+   "Ettirgenlik eki",
+   "Dönüşlülük",
+   "Çoğul",
+   "Edilgenlik"
+  ],
+  "answer": 1,
+  "explanation": "Başkasına uyutma."
+ },
+ {
+  "id": "tr449",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde yüklem geçişlidir?",
+  "options": [
+   "Kitabı okudu.",
+   "Uyudu.",
+   "Düştü.",
+   "Koştu.",
+   "Ağladı."
+  ],
+  "answer": 0,
+  "explanation": "Nesne alır."
+ },
+ {
+  "id": "tr450",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde yüklem geçişsizdir?",
+  "options": [
+   "Yemeği yedi.",
+   "Kitabı aldı.",
+   "Çocuk uyudu.",
+   "Suyu içti.",
+   "Kapıyı açtı."
+  ],
+  "answer": 2,
+  "explanation": "Nesne almaz."
+ },
+ {
+  "id": "tr451",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğünün yapım eki almış hali hangisidir?",
+  "options": [
+   "Güzeller",
+   "Güzellik",
+   "Güzelden",
+   "Güzeli",
+   "Güzelde"
+  ],
+  "answer": 1,
+  "explanation": "-lik yapım ekidir."
+ },
+ {
+  "id": "tr452",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir metindeki yan düşünceler neye hizmet eder?",
+  "options": [
+   "Metni bitirmeye",
+   "Başlığı yazmaya",
+   "Okuyucuyu uyutmaya",
+   "Dilbilgisini düzeltmeye",
+   "Ana düşünceyi desteklemeye"
+  ],
+  "answer": 4,
+  "explanation": "Yan düşünceler ana fikri destekler."
+ },
+ {
+  "id": "tr453",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çiçek gibi bir kız” sözünde benzeyen nedir?",
+  "options": [
+   "Kız",
+   "Yoktur",
+   "Gibi",
+   "Benzetme edatı",
+   "Çiçek"
+  ],
+  "answer": 0,
+  "explanation": "Kız çiçeğe benzetilmiştir."
+ },
+ {
+  "id": "tr454",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Roman hangi anlatım türüdür?",
+  "options": [
+   "Makale",
+   "Olay çevresinde gelişen uzun anlatı",
+   "Tiyatro",
+   "Mektup",
+   "Şiir"
+  ],
+  "answer": 1,
+  "explanation": "Olay örgüsü vardır."
+ },
+ {
+  "id": "tr455",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Öyküde olay örgüsünün bölümlerinden biri hangisidir?",
+  "options": [
+   "Bölüm",
+   "Mısra",
+   "Kıta",
+   "Düğüm",
+   "Dize"
+  ],
+  "answer": 3,
+  "explanation": "Giriş-gelişme-düğüm-çözüm."
+ },
+ {
+  "id": "tr456",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Şiirde bir dizenin adı nedir?",
+  "options": [
+   "Kıta",
+   "Bent değil",
+   "Paragraf",
+   "Mısra",
+   "Mektup"
+  ],
+  "answer": 3,
+  "explanation": "Şiirin satırına mısra denir."
+ },
+ {
+  "id": "tr457",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Şiirde dörtlüğe ne denir?",
+  "options": [
+   "Mısra",
+   "Beyit",
+   "Paragraf",
+   "Hece",
+   "Dörtlük (bent)"
+  ],
+  "answer": 4,
+  "explanation": "Dört mısra dörtlüktür."
+ },
+ {
+  "id": "tr458",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Şiirde iki mısralık bölüme ne denir?",
+  "options": [
+   "Beyit",
+   "Kıta",
+   "Hece",
+   "Dörtlük",
+   "Bent"
+  ],
+  "answer": 0,
+  "explanation": "İki mısra beyittir."
+ },
+ {
+  "id": "tr459",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Tiyatro eserinde sahne talimatları için hangi bölüm kullanılır?",
+  "options": [
+   "Prolog",
+   "Didaskali",
+   "Epilog",
+   "Diyalog",
+   "Monolog"
+  ],
+  "answer": 1,
+  "explanation": "Sahne yönergeleridir."
+ },
+ {
+  "id": "tr460",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Alıntı yapılan sözün ardından hangi işaret kullanılır?",
+  "options": [
+   "Tırnak kapatma",
+   "Parantez",
+   "Soru",
+   "Noktalı virgül",
+   "Ünlem"
+  ],
+  "answer": 0,
+  "explanation": "Alıntı tırnakla kapatılır."
+ },
+ {
+  "id": "tr461",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Kısaltma sonuna ne konur?",
+  "options": [
+   "Ünlem",
+   "Nokta",
+   "Tırnak",
+   "İki nokta",
+   "Virgül"
+  ],
+  "answer": 1,
+  "explanation": "Kısaltmalarda nokta kullanılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -44280,6 +44580,321 @@
   "explanation": "Thales ile İyonya'da başladı."
  },
  {
+  "id": "sb510",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin ilk başkenti neresidir?",
+  "options": [
+   "Söğüt",
+   "Edirne",
+   "İstanbul",
+   "Konya",
+   "Bursa"
+  ],
+  "answer": 0,
+  "explanation": "Söğüt ilk merkezdir."
+ },
+ {
+  "id": "sb511",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın 2. başkenti hangisidir?",
+  "options": [
+   "Bursa",
+   "İznik",
+   "Edirne",
+   "Söğüt",
+   "İstanbul"
+  ],
+  "answer": 0,
+  "explanation": "Bursa 1326'da alındı."
+ },
+ {
+  "id": "sb512",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın Avrupa'daki ilk başkenti hangisidir?",
+  "options": [
+   "Edirne",
+   "Bursa",
+   "Belgrad",
+   "Selanik",
+   "İstanbul"
+  ],
+  "answer": 0,
+  "explanation": "Edirne 1363'te alındı."
+ },
+ {
+  "id": "sb513",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kosova Savaşı hangi padişah döneminde yapıldı?",
+  "options": [
+   "I. Murat",
+   "Orhan",
+   "Fatih",
+   "Yıldırım Bayezid",
+   "II. Murat"
+  ],
+  "answer": 0,
+  "explanation": "1389'da yapıldı."
+ },
+ {
+  "id": "sb514",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Niğbolu Savaşı kimin döneminde yapıldı?",
+  "options": [
+   "Yıldırım Bayezid",
+   "Yavuz",
+   "Kanuni",
+   "I. Murat",
+   "Fatih"
+  ],
+  "answer": 0,
+  "explanation": "1396'da Haçlı ordusu yenildi."
+ },
+ {
+  "id": "sb515",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Varna Savaşı hangi padişah döneminde yapıldı?",
+  "options": [
+   "I. Murat",
+   "Fatih",
+   "Yavuz",
+   "Kanuni",
+   "II. Murat"
+  ],
+  "answer": 4,
+  "explanation": "1444'te Varna Savaşı kazanıldı."
+ },
+ {
+  "id": "sb516",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çaldıran Savaşı Osmanlı ile hangi devlet arasında yapıldı?",
+  "options": [
+   "Bizans",
+   "Memlükler",
+   "Venedik",
+   "Timurlular",
+   "Safeviler"
+  ],
+  "answer": 4,
+  "explanation": "1514'te Yavuz Selim kazandı."
+ },
+ {
+  "id": "sb517",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mercidabık ve Ridaniye savaşları hangi devlete karşı yapıldı?",
+  "options": [
+   "Safeviler",
+   "Bizans",
+   "Memlükler",
+   "Venedik",
+   "Habsburg"
+  ],
+  "answer": 2,
+  "explanation": "1516-1517."
+ },
+ {
+  "id": "sb518",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Küçük Kaynarca Antlaşması hangi yıldadır?",
+  "options": [
+   "1571",
+   "1856",
+   "1774",
+   "1699",
+   "1913"
+  ],
+  "answer": 2,
+  "explanation": "Kırım bağımsızlığı."
+ },
+ {
+  "id": "sb519",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kuzey Yarım Küre'de 21 Haziran'da gündüz nasıldır?",
+  "options": [
+   "Değişmez",
+   "Gündüz yoktur",
+   "En uzun",
+   "En kısa",
+   "Gece ile eşit"
+  ],
+  "answer": 2,
+  "explanation": "Yaz gündönümü."
+ },
+ {
+  "id": "sb520",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "21 Aralık'ta Kuzey Yarım Küre'de ne olur?",
+  "options": [
+   "Güneş dik",
+   "En uzun gece",
+   "Gece gündüz eşit",
+   "En uzun gündüz",
+   "Mevsim yaz"
+  ],
+  "answer": 1,
+  "explanation": "Kış gündönümü."
+ },
+ {
+  "id": "sb521",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en büyük adası hangisidir?",
+  "options": [
+   "Sumatra",
+   "Madagaskar",
+   "Borneo",
+   "Grönland",
+   "Hawaii"
+  ],
+  "answer": 3,
+  "explanation": "Grönland en büyük adadır."
+ },
+ {
+  "id": "sb522",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en yüksek dağı hangisidir?",
+  "options": [
+   "Mont Blanc",
+   "Everest",
+   "Kilimanjaro",
+   "Elbrus",
+   "K2"
+  ],
+  "answer": 1,
+  "explanation": "Himalayalar'dadır."
+ },
+ {
+  "id": "sb523",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en uzun nehri genellikle hangisi sayılır?",
+  "options": [
+   "Tuna",
+   "Nil",
+   "Amazon",
+   "Mississippi",
+   "Yangtze"
+  ],
+  "answer": 1,
+  "explanation": "Nil yaklaşık 6650 km'dir."
+ },
+ {
+  "id": "sb524",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Amazon Nehri hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Güney Amerika",
+   "Avrupa",
+   "Afrika",
+   "Avustralya"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Güney Amerika'dadır."
+ },
+ {
+  "id": "sb525",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kızıldeniz ve Akdeniz'i bağlayan kanal hangisidir?",
+  "options": [
+   "Korint",
+   "Süveyş Kanalı",
+   "Panama Kanalı",
+   "Basra",
+   "Kiel Kanalı"
+  ],
+  "answer": 1,
+  "explanation": "Süveyş Kanalı Mısır'dadır."
+ },
+ {
+  "id": "sb526",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Atlas ve Pasifik'i bağlayan kanal hangisidir?",
+  "options": [
+   "Volga",
+   "Panama Kanalı",
+   "Kiel",
+   "Korint",
+   "Süveyş Kanalı"
+  ],
+  "answer": 1,
+  "explanation": "Panama Kanalı Orta Amerika'dadır."
+ },
+ {
+  "id": "sb527",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ahlak ile ilgili Kur'an ayeti en çok neyi öğütler?",
+  "options": [
+   "Kibir",
+   "Bencillik",
+   "Düşmanlık",
+   "Savaş",
+   "Adalet ve iyilik"
+  ],
+  "answer": 4,
+  "explanation": "İslam adalet ve iyiliği öğütler."
+ },
+ {
+  "id": "sb528",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'in ilk eşi kimdir?",
+  "options": [
+   "Hz. Hafsa",
+   "Hz. Fatıma",
+   "Hz. Hatice",
+   "Hz. Aişe",
+   "Hz. Zeynep"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Hatice ilk eşidir."
+ },
+ {
+  "id": "sb529",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilim felsefesinde teori hangi anlama gelir?",
+  "options": [
+   "Hayal",
+   "Kanıtsız inanç",
+   "Efsane",
+   "Olguları açıklayan düşünce sistemi",
+   "Tek bir deney"
+  ],
+  "answer": 3,
+  "explanation": "Teori olguları açıklar."
+ },
+ {
+  "id": "sb530",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Hume hangi görüşün temsilcisidir?",
+  "options": [
+   "İdealizm yalnız",
+   "Pozitivizm",
+   "Rasyonalizm",
+   "Varoluşçuluk",
+   "Empirizm"
+  ],
+  "answer": 4,
+  "explanation": "Hume deneyciliği savunur."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -51433,6 +52048,366 @@
   ],
   "answer": 2,
   "explanation": "Gümüş: Ag (argentum)."
+ },
+ {
+  "id": "fn478",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir ampermetrenin iç direnci nasıl olmalıdır?",
+  "options": [
+   "Çok küçük",
+   "Sonsuz",
+   "Hiç fark etmez",
+   "Çok büyük",
+   "Değişken"
+  ],
+  "answer": 0,
+  "explanation": "Devreyi etkilememesi için direnci küçüktür."
+ },
+ {
+  "id": "fn479",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Voltmetrenin iç direnci nasıl olmalıdır?",
+  "options": [
+   "Çok küçük",
+   "Hiç fark etmez",
+   "Çok büyük",
+   "Sabit 1 Ω",
+   "Sıfır"
+  ],
+  "answer": 2,
+  "explanation": "Devreden akım çekmemesi için büyüktür."
+ },
+ {
+  "id": "fn480",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akımı iletkenlerde neyin hareketidir?",
+  "options": [
+   "Atomların",
+   "İyonların yalnız",
+   "Protonların",
+   "Elektronların",
+   "Nötronların"
+  ],
+  "answer": 3,
+  "explanation": "Metallerde serbest elektronlar akar."
+ },
+ {
+  "id": "fn481",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yalıtkan madde örneği hangisidir?",
+  "options": [
+   "Bakır",
+   "Demir",
+   "Alüminyum",
+   "Plastik",
+   "Gümüş"
+  ],
+  "answer": 3,
+  "explanation": "Plastik elektriği iletmez."
+ },
+ {
+  "id": "fn482",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İletken madde örneği hangisidir?",
+  "options": [
+   "Bakır",
+   "Tahta",
+   "Plastik",
+   "Kauçuk",
+   "Cam"
+  ],
+  "answer": 0,
+  "explanation": "Bakır iyi iletkendir."
+ },
+ {
+  "id": "fn483",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünerek elektriklenmede cisimler ne kazanır?",
+  "options": [
+   "Renk",
+   "Isı yalnız",
+   "Yük",
+   "Hacim",
+   "Kütle"
+  ],
+  "answer": 2,
+  "explanation": "Elektron alışverişi yük oluşturur."
+ },
+ {
+  "id": "fn484",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paratonerin görevi nedir?",
+  "options": [
+   "Elektrik toplamak",
+   "Su ısıtmak",
+   "Sinyal göndermek",
+   "Yıldırımı yere iletmek",
+   "Yıldırım üretmek"
+  ],
+  "answer": 3,
+  "explanation": "Yıldırımın zarar vermesini önler."
+ },
+ {
+  "id": "fn485",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Atom altı parçacıklardan hangisi çekirdekte bulunmaz?",
+  "options": [
+   "Kuark",
+   "Elektron",
+   "Nükleon",
+   "Proton",
+   "Nötron"
+  ],
+  "answer": 1,
+  "explanation": "Elektronlar çekirdek dışındadır."
+ },
+ {
+  "id": "fn486",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıvılarda basınç neye bağlıdır?",
+  "options": [
+   "Derinliğe ve sıvı yoğunluğuna",
+   "Sıvının hacmine tek başına",
+   "Sıcaklığa yalnız",
+   "Kabın şekline yalnız",
+   "Kabın rengine"
+  ],
+  "answer": 0,
+  "explanation": "P = h·d·g."
+ },
+ {
+  "id": "fn487",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hava basıncı yükseklere çıkıldıkça nasıl değişir?",
+  "options": [
+   "Sıfırdan başlar",
+   "Değişmez",
+   "Önce artar sonra sabit",
+   "Azalır",
+   "Artar"
+  ],
+  "answer": 3,
+  "explanation": "Hava seyrekleşir."
+ },
+ {
+  "id": "fn488",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hayvanlarda sinirsel koordinasyonun merkezi hangisidir?",
+  "options": [
+   "Karaciğer",
+   "Kalp",
+   "Böbrek",
+   "Mide",
+   "Beyin"
+  ],
+  "answer": 4,
+  "explanation": "Beyin merkezi sinir sisteminin parçasıdır."
+ },
+ {
+  "id": "fn489",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Refleks hareketlerde merkez hangisidir?",
+  "options": [
+   "Böbrek",
+   "Omurilik",
+   "Kalp",
+   "Beyin",
+   "Mide"
+  ],
+  "answer": 1,
+  "explanation": "Basit refleksler omurilikle gerçekleşir."
+ },
+ {
+  "id": "fn490",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Gözde ışığı algılayan tabaka hangisidir?",
+  "options": [
+   "Ağ tabaka",
+   "Sert tabaka",
+   "Mercek",
+   "İris",
+   "Kornea"
+  ],
+  "answer": 0,
+  "explanation": "Retina ışığa duyarlı hücreler içerir."
+ },
+ {
+  "id": "fn491",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kulakta dengeyi sağlayan bölüm hangisidir?",
+  "options": [
+   "Orta kulak",
+   "İç kulak",
+   "Kulak zarı",
+   "Dış kulak",
+   "Kulak kepçesi"
+  ],
+  "answer": 1,
+  "explanation": "Yarım daire kanalları denge sağlar."
+ },
+ {
+  "id": "fn492",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tat alma duyu organı hangisidir?",
+  "options": [
+   "Deri",
+   "Burun",
+   "Dil",
+   "Göz",
+   "Kulak"
+  ],
+  "answer": 2,
+  "explanation": "Dilde tat tomurcukları vardır."
+ },
+ {
+  "id": "fn493",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan derisinin görevlerinden biri nedir?",
+  "options": [
+   "Gaz üretimi",
+   "Protein sentezi",
+   "Kan üretimi",
+   "Sindirim",
+   "Vücut sıcaklığını düzenlemek"
+  ],
+  "answer": 4,
+  "explanation": "Terleme ısı dengesini sağlar."
+ },
+ {
+  "id": "fn494",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kasların kemiklere bağlandığı yapıya ne denir?",
+  "options": [
+   "Tendon",
+   "Kıkırdak",
+   "Eklem",
+   "Damar",
+   "Ligament"
+  ],
+  "answer": 0,
+  "explanation": "Kas-kemik bağlantısı tendonla olur."
+ },
+ {
+  "id": "fn495",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kemikleri birbirine bağlayan yapı hangisidir?",
+  "options": [
+   "Damar",
+   "Kas",
+   "Bağ (ligament)",
+   "Tendon",
+   "Sinir"
+  ],
+  "answer": 2,
+  "explanation": "Eklemde kemikleri bağ tutar."
+ },
+ {
+  "id": "fn496",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Ağır su neyin ağır izotopunu içerir?",
+  "options": [
+   "Karbon",
+   "Hidrojen (döteryum)",
+   "Oksijen",
+   "Azot",
+   "Klor"
+  ],
+  "answer": 1,
+  "explanation": "D2O ağır sudur."
+ },
+ {
+  "id": "fn497",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Çözeltide çözünen madde için hangisi doğrudur?",
+  "options": [
+   "Az miktarda bulunur",
+   "Yoktur",
+   "Her zaman gazdır",
+   "Çok miktarda bulunur",
+   "Her zaman katıdır"
+  ],
+  "answer": 0,
+  "explanation": "Çözünen genelde azdır."
+ },
+ {
+  "id": "fn498",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Çözücü örnek olarak hangisidir?",
+  "options": [
+   "Şeker",
+   "Kum",
+   "Su",
+   "Toz",
+   "Tuz"
+  ],
+  "answer": 2,
+  "explanation": "Su evrensel çözücüdür."
+ },
+ {
+  "id": "fn499",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Doymuş çözelti nedir?",
+  "options": [
+   "Daha fazla çözünen madde çözemeyen çözelti",
+   "Çok seyreltik",
+   "Soğuk çözelti",
+   "Boş çözelti",
+   "Rengi olmayan"
+  ],
+  "answer": 0,
+  "explanation": "Çözünürlük sınırına ulaşmıştır."
+ },
+ {
+  "id": "fn500",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sıcaklık artınca katıların sudaki çözünürlüğü genellikle nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Artar",
+   "Azalır",
+   "Önce azalır",
+   "Değişmez"
+  ],
+  "answer": 1,
+  "explanation": "Genellikle artar."
+ },
+ {
+  "id": "fn501",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Alaşım nedir?",
+  "options": [
+   "Soygaz",
+   "Bileşik",
+   "Gazların karışımı",
+   "Metallerin karışımı",
+   "Asit"
+  ],
+  "answer": 3,
+  "explanation": "Bronz, pirinç alaşımdır."
  },
  {
   "id": "fg001",
