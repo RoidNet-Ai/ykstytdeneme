@@ -4020,6 +4020,186 @@
   "explanation": "Parçada sporun vücuda, ruh haline ve uykuya faydaları sıralanır."
  },
  {
+  "id": "tr269",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki cümlelerin hangisinde “soğuk” sözcüğü mecaz anlamda kullanılmıştır?",
+  "options": [
+   "Beni soğuk bir bakışla karşıladı.",
+   "Buzdolabı yiyecekleri soğuk tutar.",
+   "Soğuk su içtim.",
+   "Soğuk çorbayı ısıttı.",
+   "Hava çok soğuktu."
+  ],
+  "answer": 0,
+  "explanation": "İlk cümlede “soğuk”, ilgisiz ve mesafeli anlamında kullanılmıştır; diğerlerinde sıcaklık bildirir."
+ },
+ {
+  "id": "tr270",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“İçini dökmek” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Sinirlenip bağırmak",
+   "Su içmek",
+   "Derdini anlatıp rahatlamak",
+   "Eşyaları boşaltmak",
+   "Çok yemek yemek"
+  ],
+  "answer": 2,
+  "explanation": "“İçini dökmek”, bir kimseye dert ya da sırlarını anlatarak rahatlamak demektir."
+ },
+ {
+  "id": "tr271",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Göz yummak” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Görmezden gelmek",
+   "Gözünü korumak",
+   "Uyumak",
+   "Dikkatle bakmak",
+   "Göz kırpmak"
+  ],
+  "answer": 0,
+  "explanation": "“Göz yummak”, bir yanlışı ya da eksikliği bilerek görmezden gelmektir."
+ },
+ {
+  "id": "tr272",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Sakla samanı, gelir zamanı.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Saman çok değerlidir.",
+   "Her şey hemen harcanmalıdır.",
+   "Zamanı boşa harcamamak gerekir.",
+   "Hayvanlar iyi beslenmelidir.",
+   "Bugün işe yaramayan şey ileride lazım olabilir."
+  ],
+  "answer": 4,
+  "explanation": "Atasözü, şimdilik gereksiz görünen şeylerin ileride işe yarayabileceğini anlatır."
+ },
+ {
+  "id": "tr273",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Üzüm üzüme baka baka kararır.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Üzümler güneşte olgunlaşır.",
+   "Herkes aynı işi yapmalıdır.",
+   "İnsan çevresindekilerden etkilenir.",
+   "Renkler zamanla değişir.",
+   "Bağ bakımı önemlidir."
+  ],
+  "answer": 2,
+  "explanation": "Atasözü, insanların birlikte olduğu kişilerin huy ve davranışlarını benimsediğini anlatır."
+ },
+ {
+  "id": "tr274",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Sokakta” sözcüğünde hangi ses olayı vardır?",
+  "options": [
+   "Ünsüz benzeşmesi",
+   "Ünsüz yumuşaması",
+   "Ünlü daralması",
+   "Ünlü düşmesi",
+   "Ulama"
+  ],
+  "answer": 0,
+  "explanation": "“Sokak” sert ünsüzle (k) bittiği için “-da” eki “-ta” olmuştur; bu olaya ünsüz benzeşmesi denir."
+ },
+ {
+  "id": "tr275",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Bekliyor” sözcüğünde (bekle + -yor) hangi ses olayı vardır?",
+  "options": [
+   "Ünlü düşmesi",
+   "Ünlü daralması",
+   "Ses türemesi",
+   "Ünsüz benzeşmesi",
+   "Ünsüz yumuşaması"
+  ],
+  "answer": 1,
+  "explanation": "“Bekle-” fiilinin sonundaki “e” ünlüsü “-yor” ekinden önce daralarak “i” olmuştur."
+ },
+ {
+  "id": "tr276",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde kesme işareti yanlış kullanılmıştır?",
+  "options": [
+   "Kitap’ı masaya koydu.",
+   "Atatürk’ü andık.",
+   "1923’te kuruldu.",
+   "Ali’nin evi uzak.",
+   "Ankara’ya gittik."
+  ],
+  "answer": 0,
+  "explanation": "Kesme işareti özel adlardan sonra gelen eklerde kullanılır; “kitap” cins isimdir, doğrusu “kitabı”dır."
+ },
+ {
+  "id": "tr277",
+  "subject": "turkce",
+  "topic": "Sözcük Türleri",
+  "q": "Aşağıdaki cümlelerin hangisinde “çok” sözcüğü zarf olarak kullanılmıştır?",
+  "options": [
+   "Sepete çok elma koydu.",
+   "Çok insan geldi.",
+   "Bugün çok yoruldum.",
+   "Çok kitap aldı.",
+   "Çok çocuk vardı."
+  ],
+  "answer": 2,
+  "explanation": "İlk cümlede “çok”, “yoruldum” eylemini niteler; zarftır. Diğerlerinde isimleri niteleyen sıfattır."
+ },
+ {
+  "id": "tr278",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi sıfat tamlamasıdır?",
+  "options": [
+   "Bahçe kapısı",
+   "Kırmızı elma",
+   "Annemin eli",
+   "Elma ağacı",
+   "Okulun bahçesi"
+  ],
+  "answer": 1,
+  "explanation": "“Kırmızı elma”da ilk sözcük ikinciyi niteler; sıfat tamlamasıdır."
+ },
+ {
+  "id": "tr279",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi belirtili isim tamlamasıdır?",
+  "options": [
+   "Okulun bahçesi",
+   "Güzel ev",
+   "Büyük bahçe",
+   "Kırmızı elma",
+   "Yüksek dağ"
+  ],
+  "answer": 0,
+  "explanation": "“Okulun bahçesi”nde tamlayan “-ın”, tamlanan “-si” ekini almıştır; belirtili isim tamlamasıdır."
+ },
+ {
+  "id": "tr280",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Çocuklar oyunla öğrenir. Oyun, onların dünyayı keşfetmesinin en doğal yoludur. Bu parçanın konusu aşağıdakilerden hangisidir?",
+  "options": [
+   "Oyuncak seçimi",
+   "Çocuk beslenmesi",
+   "Okul kuralları",
+   "Çocukların uyku düzeni",
+   "Çocukların oyun yoluyla öğrenmesi"
+  ],
+  "answer": 4,
+  "explanation": "Parça oyunun çocuklar için öğrenme yolu olduğunu anlatır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -9090,6 +9270,246 @@
   "explanation": "25 · 0,2 = 5."
  },
  {
+  "id": "mt339",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "x² − 9 = 0 denkleminin kökleri toplamı kaçtır?",
+  "options": [
+   "3",
+   "9",
+   "-9",
+   "0",
+   "-3"
+  ],
+  "answer": 3,
+  "explanation": "Kökler 3 ve −3’tür. Toplamları 0’dır."
+ },
+ {
+  "id": "mt340",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "(−3)² − 2³ işleminin sonucu kaçtır?",
+  "options": [
+   "1",
+   "-1",
+   "17",
+   "5",
+   "-17"
+  ],
+  "answer": 0,
+  "explanation": "(−3)² = 9 ve 2³ = 8’dir. 9 − 8 = 1."
+ },
+ {
+  "id": "mt341",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√16 + ∛27 işleminin sonucu kaçtır?",
+  "options": [
+   "8",
+   "43",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "√16 = 4 ve ∛27 = 3’tür. Toplam 7."
+ },
+ {
+  "id": "mt342",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "Sayı doğrusunda −3 ile 5 arasındaki uzaklık kaç birimdir?",
+  "options": [
+   "15",
+   "2",
+   "8",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Uzaklık |5 − (−3)| = 8 birimdir."
+ },
+ {
+  "id": "mt343",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "2, 4, 6, 8 ve x sayılarının aritmetik ortalaması 6 ise x kaçtır?",
+  "options": [
+   "12",
+   "11",
+   "9",
+   "10",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 5 · 6 = 30’dur. 2 + 4 + 6 + 8 = 20 olduğundan x = 10."
+ },
+ {
+  "id": "mt344",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "2, 9, 4, 7, 5 sayılarının ortancası (medyanı) kaçtır?",
+  "options": [
+   "7",
+   "4",
+   "2",
+   "5",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Sayılar sıralanınca 2, 4, 5, 7, 9 olur. Ortadaki sayı 5’tir."
+ },
+ {
+  "id": "mt345",
+  "subject": "matematik",
+  "topic": "İkinci Dereceden Denklemler",
+  "q": "y = x² − 4x + 3 parabolünün alabileceği en küçük değer kaçtır?",
+  "options": [
+   "-3",
+   "3",
+   "-1",
+   "1",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "Tepe noktasının apsisi x = 4/2 = 2’dir. y = 4 − 8 + 3 = −1."
+ },
+ {
+  "id": "mt346",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "İç açıları 2x, 3x ve 4x olan üçgenin en küçük açısı kaç derecedir?",
+  "options": [
+   "60",
+   "40",
+   "90",
+   "20",
+   "80"
+  ],
+  "answer": 1,
+  "explanation": "9x = 180° ⇒ x = 20°. En küçük açı 2x = 40°."
+ },
+ {
+  "id": "mt347",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir çemberde bir yayı gören merkez açı 80° ise aynı yayı gören çevre açı kaç derecedir?",
+  "options": [
+   "80",
+   "160",
+   "40",
+   "20",
+   "100"
+  ],
+  "answer": 2,
+  "explanation": "Çevre açı, aynı yayı gören merkez açının yarısıdır: 80 / 2 = 40°."
+ },
+ {
+  "id": "mt348",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenarı 6 cm olan eşkenar üçgenin alanı kaç cm²’dir?",
+  "options": [
+   "9√2",
+   "9√3",
+   "6√3",
+   "18√3",
+   "12√3"
+  ],
+  "answer": 1,
+  "explanation": "Alan = a²√3 / 4 = 36√3 / 4 = 9√3 cm²."
+ },
+ {
+  "id": "mt349",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Yarıçapı 2 cm, yüksekliği 5 cm olan silindirin hacmi kaç cm³’tür? (π = 3 alınız.)",
+  "options": [
+   "20",
+   "30",
+   "120",
+   "60",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "V = π r² h = 3 · 4 · 5 = 60 cm³."
+ },
+ {
+  "id": "mt350",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "C(6, 3) değeri kaçtır?",
+  "options": [
+   "10",
+   "15",
+   "120",
+   "20",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "C(6, 3) = 6 · 5 · 4 / (3 · 2 · 1) = 20."
+ },
+ {
+  "id": "mt351",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "1’den 10’a kadar numaralanmış kartlardan rastgele çekilen kartın çift ya da 3’ün katı olma olasılığı kaçtır?",
+  "options": [
+   "1/2",
+   "4/5",
+   "9/10",
+   "7/10",
+   "3/5"
+  ],
+  "answer": 3,
+  "explanation": "Çiftler 2, 4, 6, 8, 10 ve 3’ün tek katları 3, 9 olmak üzere 7 kart uygundur. Olasılık 7/10."
+ },
+ {
+  "id": "mt352",
+  "subject": "matematik",
+  "topic": "Problemler",
+  "q": "Bir sayının 1/3’ü 12 ise bu sayı kaçtır?",
+  "options": [
+   "36",
+   "24",
+   "4",
+   "48",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "Sayı 12 · 3 = 36’dır."
+ },
+ {
+  "id": "mt353",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "A / B = 2 / 3 ve B / C = 3 / 5 ise A / C kaçtır?",
+  "options": [
+   "5/2",
+   "3/5",
+   "2/3",
+   "1/3",
+   "2/5"
+  ],
+  "answer": 4,
+  "explanation": "A / C = (A / B) · (B / C) = 2/3 · 3/5 = 2/5."
+ },
+ {
+  "id": "mt354",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 2 = 17 ise x kaçtır?",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "3",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "3x = 15 ⇒ x = 5."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -13110,6 +13530,291 @@
   "explanation": "Bilimsel bilgi gözlem ve deneyle sınanabilir; yeni kanıtlarla gelişebilir."
  },
  {
+  "id": "sb269",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kıbrıs Barış Harekâtı hangi yılda yapılmıştır?",
+  "options": [
+   "1980",
+   "1974",
+   "1964",
+   "1983",
+   "1968"
+  ],
+  "answer": 1,
+  "explanation": "Kıbrıs Barış Harekâtı Temmuz 1974’te gerçekleştirilmiştir."
+ },
+ {
+  "id": "sb270",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye NATO’ya hangi yılda üye olmuştur?",
+  "options": [
+   "1949",
+   "1955",
+   "1960",
+   "1945",
+   "1952"
+  ],
+  "answer": 4,
+  "explanation": "Türkiye 1952’de Yunanistan’la birlikte NATO’ya üye olmuştur."
+ },
+ {
+  "id": "sb271",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Demokrat Parti hangi yılda kurulmuştur?",
+  "options": [
+   "1960",
+   "1950",
+   "1930",
+   "1923",
+   "1946"
+  ],
+  "answer": 4,
+  "explanation": "Demokrat Parti 1946’da Celal Bayar, Adnan Menderes ve arkadaşlarınca kurulmuş, çok partili hayatın başlangıcı sayılmıştır."
+ },
+ {
+  "id": "sb272",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nde kapitülasyonlar ilk kez hangi devlete verilmiştir?",
+  "options": [
+   "Almanya",
+   "İngiltere",
+   "İspanya",
+   "Rusya",
+   "Fransa"
+  ],
+  "answer": 4,
+  "explanation": "Kapitülasyonlar ilk kez 1535’te Kanuni döneminde Fransa’ya verilmiştir."
+ },
+ {
+  "id": "sb273",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin ilk büyük toprak kaybına yol açan antlaşma hangisidir?",
+  "options": [
+   "Bükreş Antlaşması",
+   "Küçük Kaynarca Antlaşması",
+   "Karlofça Antlaşması",
+   "Yaş Antlaşması",
+   "Edirne Antlaşması"
+  ],
+  "answer": 2,
+  "explanation": "1699’da imzalanan Karlofça Antlaşması ile Osmanlı Devleti ilk kez büyük çapta toprak kaybetmiştir."
+ },
+ {
+  "id": "sb274",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fransız İhtilali hangi yılda başlamıştır?",
+  "options": [
+   "1815",
+   "1776",
+   "1799",
+   "1848",
+   "1789"
+  ],
+  "answer": 4,
+  "explanation": "Fransız İhtilali 1789’da başladı; özgürlük, eşitlik ve ulusal egemenlik fikirlerini yaydı."
+ },
+ {
+  "id": "sb275",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Amerikan Bağımsızlık Bildirgesi hangi yılda yayımlanmıştır?",
+  "options": [
+   "1789",
+   "1763",
+   "1865",
+   "1776",
+   "1812"
+  ],
+  "answer": 3,
+  "explanation": "Amerika’daki on üç koloni 1776’da bağımsızlıklarını ilan etti."
+ },
+ {
+  "id": "sb276",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Rönesans hareketi hangi ülkede başlamıştır?",
+  "options": [
+   "Fransa",
+   "İngiltere",
+   "İspanya",
+   "Almanya",
+   "İtalya"
+  ],
+  "answer": 4,
+  "explanation": "Rönesans 14. yüzyılda İtalya’da başlayıp Avrupa’ya yayıldı."
+ },
+ {
+  "id": "sb277",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hareketli harflerle matbaayı Avrupa’da geliştiren kişi kimdir?",
+  "options": [
+   "Leonardo da Vinci",
+   "Gutenberg",
+   "Galileo",
+   "Newton",
+   "Kopernik"
+  ],
+  "answer": 1,
+  "explanation": "Gutenberg 15. yüzyılda hareketli metal harflerle matbaayı geliştirdi; bilgi daha geniş kitlelere ulaştı."
+ },
+ {
+  "id": "sb278",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kristof Kolomb Amerika kıtasına hangi yılda ulaşmıştır?",
+  "options": [
+   "1453",
+   "1571",
+   "1487",
+   "1519",
+   "1492"
+  ],
+  "answer": 4,
+  "explanation": "Kolomb, İspanya adına çıktığı seferde 1492’de Amerika’ya ulaştı."
+ },
+ {
+  "id": "sb279",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Gece ile gündüzün eşit olduğu tarihlerden biri hangisidir?",
+  "options": [
+   "21 Aralık",
+   "1 Ocak",
+   "21 Haziran",
+   "21 Mart",
+   "23 Nisan"
+  ],
+  "answer": 3,
+  "explanation": "21 Mart ve 23 Eylül’de Güneş ışınları Ekvator’a dik gelir; gece ve gündüz eşittir."
+ },
+ {
+  "id": "sb280",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Akarsuyun denize döküldüğü yerde taşıdığı malzemeleri biriktirmesiyle oluşan şekle ne ad verilir?",
+  "options": [
+   "Falez",
+   "Kanyon",
+   "Delta",
+   "Vadi",
+   "Peneplen"
+  ],
+  "answer": 2,
+  "explanation": "Akarsu hızını kaybedince denize ulaştığında malzemeyi biriktirir ve delta ovası oluşur."
+ },
+ {
+  "id": "sb281",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en soğuk kıtası hangisidir?",
+  "options": [
+   "Kuzey Amerika",
+   "Asya",
+   "Avrupa",
+   "Antarktika",
+   "Avustralya"
+  ],
+  "answer": 3,
+  "explanation": "Antarktika, kutup bölgesinde olduğu için en soğuk kıtadır."
+ },
+ {
+  "id": "sb282",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin ilk entegre demir-çelik tesisi hangi ilde kurulmuştur?",
+  "options": [
+   "Kayseri",
+   "İzmir",
+   "Ereğli",
+   "Karabük",
+   "İskenderun"
+  ],
+  "answer": 3,
+  "explanation": "Türkiye’nin ilk entegre demir-çelik tesisi 1939’da Karabük’te kurulmuştur."
+ },
+ {
+  "id": "sb283",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İlk filozof olarak kabul edilen ve ilk maddenin su olduğunu söyleyen düşünür kimdir?",
+  "options": [
+   "Pisagor",
+   "Demokritos",
+   "Thales",
+   "Anaksimenes",
+   "Herakleitos"
+  ],
+  "answer": 2,
+  "explanation": "Thales evrenin ilk maddesinin (arkhe) su olduğunu söyleyerek açıklamayı mitolojiden akla taşıdı."
+ },
+ {
+  "id": "sb284",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Evrenin temel maddesinin ateş olduğunu savunan filozof kimdir?",
+  "options": [
+   "Anaksimenes",
+   "Thales",
+   "Empedokles",
+   "Demokritos",
+   "Herakleitos"
+  ],
+  "answer": 4,
+  "explanation": "Herakleitos, her şeyin sürekli değiştiğini ve temel maddenin ateş olduğunu savundu."
+ },
+ {
+  "id": "sb285",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kurban kesme olayında adı geçen Hz. İbrahim’in oğlu kimdir?",
+  "options": [
+   "Hz. İsmail",
+   "Hz. Musa",
+   "Hz. İshak",
+   "Hz. Yakup",
+   "Hz. Yusuf"
+  ],
+  "answer": 0,
+  "explanation": "Kurban Bayramı, Hz. İbrahim’in oğlu Hz. İsmail’i Allah’a teslimiyetle kurban etmeye hazırlanmasını anar."
+ },
+ {
+  "id": "sb286",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Zebur hangi peygambere indirilmiştir?",
+  "options": [
+   "Hz. Davud",
+   "Hz. İbrahim",
+   "Hz. İsa",
+   "Hz. Muhammed",
+   "Hz. Musa"
+  ],
+  "answer": 0,
+  "explanation": "Tevrat Hz. Musa’ya, Zebur Hz. Davud’a, İncil Hz. İsa’ya, Kur’an Hz. Muhammed’e indirilmiştir."
+ },
+ {
+  "id": "sb287",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Allah’tan peygamberlere vahiy getiren melek hangisidir?",
+  "options": [
+   "Cebrail",
+   "Mikail",
+   "İsrafil",
+   "Münker",
+   "Azrail"
+  ],
+  "answer": 0,
+  "explanation": "Vahiy meleği Cebrail’dir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -16468,6 +17173,351 @@
   ],
   "answer": 2,
   "explanation": "Işık yılı, ışığın bir yılda aldığı yoldur; bir uzaklık birimidir."
+ },
+ {
+  "id": "fn225",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi homojen bir karışımdır?",
+  "options": [
+   "Çamurlu su",
+   "Zeytinyağı-su karışımı",
+   "Salata",
+   "Tuzlu su",
+   "Kum-su karışımı"
+  ],
+  "answer": 3,
+  "explanation": "Tuzlu su her yerinde aynı özelliği gösterdiği için homojendir; diğerlerinde bileşenler ayrı ayrı görülür."
+ },
+ {
+  "id": "fn226",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi heterojen bir karışımdır?",
+  "options": [
+   "Çamurlu su",
+   "Şekerli su",
+   "Tuzlu su",
+   "Hava",
+   "Çay"
+  ],
+  "answer": 0,
+  "explanation": "Çamurlu suda katı parçacıklar çözünmeden bulunur; karışım her yerinde aynı görünmez."
+ },
+ {
+  "id": "fn227",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun çekirdeğinde hangi tanecikler bulunur?",
+  "options": [
+   "Proton ve elektron",
+   "Yalnızca elektron",
+   "Proton ve nötron",
+   "Yalnızca proton",
+   "Nötron ve elektron"
+  ],
+  "answer": 2,
+  "explanation": "Proton ve nötron çekirdekte, elektronlar ise çekirdek çevresindeki katmanlarda bulunur."
+ },
+ {
+  "id": "fn228",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektronun yükü nasıldır?",
+  "options": [
+   "Pozitiftir",
+   "Yüksüzdür",
+   "Değişkendir",
+   "Sıfırdır",
+   "Negatiftir"
+  ],
+  "answer": 4,
+  "explanation": "Proton pozitif, elektron negatif yüklüdür; nötron yüksüzdür."
+ },
+ {
+  "id": "fn229",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı bir maddenin sıvı hâle geçmeden doğrudan gaz hâle geçmesine ne ad verilir?",
+  "options": [
+   "Erime",
+   "Yoğuşma",
+   "Donma",
+   "Süblimleşme",
+   "Buharlaşma"
+  ],
+  "answer": 3,
+  "explanation": "Naftalin ve iyot gibi maddeler ısınınca sıvılaşmadan gaza geçer; buna süblimleşme denir."
+ },
+ {
+  "id": "fn230",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Gaz hâlindeki maddenin sıvı hâle geçmesine ne ad verilir?",
+  "options": [
+   "Süblimleşme",
+   "Erime",
+   "Yoğuşma",
+   "Donma",
+   "Buharlaşma"
+  ],
+  "answer": 2,
+  "explanation": "Soğuk bir bardağın dışında oluşan su damlaları, havadaki su buharının yoğuşmasıdır."
+ },
+ {
+  "id": "fn231",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektron vererek pozitif yüklü hâle gelen taneciğe ne ad verilir?",
+  "options": [
+   "İzotop",
+   "Element",
+   "Molekül",
+   "Katyon",
+   "Anyon"
+  ],
+  "answer": 3,
+  "explanation": "Elektron kaybeden atom pozitif yüklü iyon, yani katyon olur."
+ },
+ {
+  "id": "fn232",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentez sırasında açığa çıkan gaz hangisidir?",
+  "options": [
+   "Metan",
+   "Oksijen",
+   "Hidrojen",
+   "Azot",
+   "Karbondioksit"
+  ],
+  "answer": 1,
+  "explanation": "Fotosentezde su ayrışır ve oksijen gazı açığa çıkar."
+ },
+ {
+  "id": "fn233",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "C vitamini eksikliğinde ortaya çıkan hastalık hangisidir?",
+  "options": [
+   "Raşitizm",
+   "Guatr",
+   "Gece körlüğü",
+   "Kansızlık",
+   "Iskorbüt"
+  ],
+  "answer": 4,
+  "explanation": "C vitamini eksikliği diş etlerinde kanama ve yara iyileşmesinde gecikmeyle görülen iskorbüte yol açar."
+ },
+ {
+  "id": "fn234",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "D vitamini eksikliğinde çocuklarda görülen hastalık hangisidir?",
+  "options": [
+   "Guatr",
+   "Raşitizm",
+   "Kansızlık",
+   "Gece körlüğü",
+   "Iskorbüt"
+  ],
+  "answer": 1,
+  "explanation": "D vitamini kalsiyum emilimini sağlar; eksikliğinde kemik gelişimi bozulur ve raşitizm görülür."
+ },
+ {
+  "id": "fn235",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İyot eksikliğinde tiroit bezinin büyümesiyle ortaya çıkan hastalık hangisidir?",
+  "options": [
+   "Şeker hastalığı",
+   "Raşitizm",
+   "Iskorbüt",
+   "Guatr",
+   "Kansızlık"
+  ],
+  "answer": 3,
+  "explanation": "İyot tiroit hormonunun yapısında bulunur; eksikliğinde bez büyür ve guatr oluşur."
+ },
+ {
+  "id": "fn236",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Proteinlerin yapı taşı aşağıdakilerden hangisidir?",
+  "options": [
+   "Glikoz",
+   "Nükleotit",
+   "Amino asit",
+   "Vitamin",
+   "Yağ asidi"
+  ],
+  "answer": 2,
+  "explanation": "Proteinler amino asitlerin birleşmesiyle oluşur."
+ },
+ {
+  "id": "fn237",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Heyecan ve korku anında salgılanan hormon hangisidir?",
+  "options": [
+   "Tiroksin",
+   "Adrenalin",
+   "Östrojen",
+   "Büyüme hormonu",
+   "İnsülin"
+  ],
+  "answer": 1,
+  "explanation": "Adrenalin, böbrek üstü bezlerinden salgılanır; kalp atışını ve kan şekerini artırır."
+ },
+ {
+  "id": "fn238",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Balıkların solunum organı hangisidir?",
+  "options": [
+   "Soluk borusu",
+   "Akciğer",
+   "Hava kesesi",
+   "Deri",
+   "Solungaç"
+  ],
+  "answer": 4,
+  "explanation": "Balıklar suda çözünmüş oksijeni solungaçlarıyla alır."
+ },
+ {
+  "id": "fn239",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Eylemsizlik ilkesine göre net kuvvetin sıfır olduğu bir cisim ne yapar?",
+  "options": [
+   "Hareket durumunu korur",
+   "Yön değiştirir",
+   "Mutlaka durur",
+   "Kütlesi artar",
+   "Sürekli hızlanır"
+  ],
+  "answer": 0,
+  "explanation": "Net kuvvet sıfırsa durgun cisim durur, hareketli cisim sabit hızla doğrusal hareketini sürdürür."
+ },
+ {
+  "id": "fn240",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Newton’un üçüncü yasasına (etki-tepki) göre aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Tepki her zaman etkiden büyüktür",
+   "Tepki yalnızca hareketli cisimlerde olur",
+   "Etkiye eşit büyüklükte ve zıt yönde tepki oluşur",
+   "Etki ve tepki aynı cisme etki eder",
+   "Tepki etkiyle aynı yöndedir"
+  ],
+  "answer": 2,
+  "explanation": "Etki ve tepki kuvvetleri eşit büyüklükte, zıt yönlüdür ve farklı cisimlere uygulanır."
+ },
+ {
+  "id": "fn241",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünme kuvvetinin yönü hareket yönüne göre nasıldır?",
+  "options": [
+   "Yukarı doğrudur",
+   "Yönü yoktur",
+   "Hareketle aynı yöndedir",
+   "Harekete zıt yöndedir",
+   "Harekete diktir"
+  ],
+  "answer": 3,
+  "explanation": "Sürtünme kuvveti hareketi engellemeye çalışır; bu yüzden harekete zıt yöndedir."
+ },
+ {
+  "id": "fn242",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 6 kg olan cismin ağırlığı kaç N’dur? (g = 10 m/s²)",
+  "options": [
+   "16",
+   "600",
+   "36",
+   "60",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ağırlık = m · g = 6 · 10 = 60 N."
+ },
+ {
+  "id": "fn243",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düzlem aynada yansıma kanununa göre aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Gelme açısı yansıma açısından büyüktür",
+   "Gelme açısı yansıma açısına eşittir",
+   "Yansıma açısı hep 90° olur",
+   "Gelme açısı yansıma açısından küçüktür",
+   "Açılar birbirinden bağımsızdır"
+  ],
+  "answer": 1,
+  "explanation": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir; ışınlar normalle aynı düzlemdedir."
+ },
+ {
+  "id": "fn244",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ampermetre devreye nasıl bağlanır?",
+  "options": [
+   "Hem seri hem paralel",
+   "Yalnızca üretece paralel",
+   "Paralel",
+   "Devreye bağlanmaz",
+   "Seri"
+  ],
+  "answer": 4,
+  "explanation": "Ampermetre akımı ölçtüğü için ölçülecek koldan geçen akımın içinden geçmesi gerekir; seri bağlanır."
+ },
+ {
+  "id": "fn245",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Voltmetre devreye nasıl bağlanır?",
+  "options": [
+   "Yalnızca anahtara seri",
+   "Devreye bağlanmaz",
+   "Hem seri hem paralel",
+   "Paralel",
+   "Seri"
+  ],
+  "answer": 3,
+  "explanation": "Voltmetre iki nokta arasındaki potansiyel farkı ölçtüğü için o noktalara paralel bağlanır."
+ },
+ {
+  "id": "fn246",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mıknatıs aşağıdakilerden hangisini çeker?",
+  "options": [
+   "Bakır",
+   "Cam",
+   "Alüminyum",
+   "Plastik",
+   "Demir"
+  ],
+  "answer": 4,
+  "explanation": "Demir, nikel ve kobalt gibi maddeler mıknatıs tarafından çekilir."
+ },
+ {
+  "id": "fn247",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı enerjisinin SI birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Newton",
+   "Pascal",
+   "Joule",
+   "Watt",
+   "Volt"
+  ],
+  "answer": 2,
+  "explanation": "Isı da bir enerji türüdür; SI birimi joule (J)’dür."
  },
  {
   "id": "fg001",
