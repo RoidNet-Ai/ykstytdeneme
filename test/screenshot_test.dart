@@ -100,7 +100,7 @@ void main() {
     );
     final key = GlobalKey();
 
-    Future<void> show(Widget home) async {
+    Future<void> show(Widget home, {Brightness brightness = Brightness.light}) async {
       await tester.pumpWidget(RepaintBoundary(
         key: key,
         child: AppScope(
@@ -108,7 +108,7 @@ void main() {
           bank: bank,
           child: MaterialApp(
             debugShowCheckedModeBanner: false,
-            theme: AppTheme.build(Brightness.light),
+            theme: AppTheme.build(brightness),
             home: home,
           ),
         ),
@@ -134,6 +134,8 @@ void main() {
 
     await show(PlanPage(now: DateTime(2026, 11, 28)));
     await _shot(tester, key, '09_plan');
+    await show(const AppShell(), brightness: Brightness.dark);
+    await _shot(tester, key, '10_dark_home');
 
     // Quiz states
     final para = qFind('Kitap okuma alışkanlığı');
