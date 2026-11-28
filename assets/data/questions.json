@@ -4530,6 +4530,156 @@
   "explanation": "Atasözü, gerçek dostun hoşa gitmese bile doğruyu söyleyeceğini anlatır."
  },
  {
+  "id": "tr303",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Dün gece çok yağmur yağdı.” cümlesinde “dün gece” hangi ögedir?",
+  "options": [
+   "Özne",
+   "Nesne",
+   "Yüklem",
+   "Dolaylı tümleç",
+   "Zarf tümleci"
+  ],
+  "answer": 4,
+  "explanation": "“Dün gece” eylemin zamanını bildirir; bu nedenle zarf tümlecidir."
+ },
+ {
+  "id": "tr304",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Ali okula gitti.” cümlesinde “okula” hangi ögedir?",
+  "options": [
+   "Zarf tümleci",
+   "Dolaylı tümleç",
+   "Yüklem",
+   "Özne",
+   "Belirtili nesne"
+  ],
+  "answer": 1,
+  "explanation": "“Okula” yönelme hâli ekiyle “nereye?” sorusuna cevap verir; dolaylı tümleçtir."
+ },
+ {
+  "id": "tr305",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi koşul bildirir?",
+  "options": [
+   "Çalıştı ve başardı.",
+   "Çalışırken şarkı söyledi.",
+   "Çalıştığı için başardı.",
+   "Çalışırsan başarırsın.",
+   "Başarmak için çalıştı."
+  ],
+  "answer": 3,
+  "explanation": "“-sa/-se” eki koşul bildirir; başarı çalışmaya bağlanmıştır."
+ },
+ {
+  "id": "tr306",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerden hangisinde karşılaştırma vardır?",
+  "options": [
+   "Ali, Veli’den daha uzundur.",
+   "Ali dün okula gitti.",
+   "Ali hasta olduğu için gelmedi.",
+   "Ali yarın gelecek.",
+   "Ali kitap okumayı sever."
+  ],
+  "answer": 0,
+  "explanation": "“Daha uzundur” ifadesiyle iki kişi boy yönünden karşılaştırılmıştır."
+ },
+ {
+  "id": "tr307",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ateş pahası” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Yanıcı",
+   "Sıcak",
+   "Kullanışlı",
+   "Çok ucuz",
+   "Çok pahalı"
+  ],
+  "answer": 4,
+  "explanation": "“Ateş pahası”, fiyatı çok yüksek olan şey için kullanılır."
+ },
+ {
+  "id": "tr308",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Çam devirmek” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Yersiz ve ters bir söz söylemek",
+   "Sert yürümek",
+   "Çok çalışmak",
+   "Ormanı korumak",
+   "Odun kesmek"
+  ],
+  "answer": 0,
+  "explanation": "“Çam devirmek”, yerinde olmayan, kırıcı bir söz söylemek demektir."
+ },
+ {
+  "id": "tr309",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“İşleyen demir ışıldar.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Dinlenmek gerekir.",
+   "Demir parlak bir madendir.",
+   "Her iş kolaydır.",
+   "Çalışan insan gelişir ve değer kazanır.",
+   "Demir işlemek zordur."
+  ],
+  "answer": 3,
+  "explanation": "Atasözü, çalışmaya devam eden kişinin yeteneklerinin geliştiğini anlatır."
+ },
+ {
+  "id": "tr310",
+  "subject": "turkce",
+  "topic": "Ses Bilgisi",
+  "q": "“Çocuklar” sözcüğü kaç heceden oluşur?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "6",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Sözcük ço-cuk-lar biçiminde üç heceye ayrılır."
+ },
+ {
+  "id": "tr311",
+  "subject": "turkce",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerden hangisinde büyük harf kullanımı yanlıştır?",
+  "options": [
+   "Dedem Mehmet Bey’e uğradı.",
+   "Atatürk Barajı çok büyüktür.",
+   "İstanbul’da hava soğuk.",
+   "Ankara Türkiye’nin başkentidir.",
+   "Pazartesi günü Okula gittim."
+  ],
+  "answer": 4,
+  "explanation": "“Okul” cins isim olduğu için cümle içinde büyük harfle yazılmaz."
+ },
+ {
+  "id": "tr312",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Sabır acıdır ama meyvesi tatlıdır.” sözü ne anlatır?",
+  "options": [
+   "Her iş çabuk biter.",
+   "Sabrın sonunda iyi sonuç alınır.",
+   "Meyve ağaçları hızlı büyür.",
+   "Acı yemek sağlıklıdır.",
+   "Sabırsız olmak iyidir."
+  ],
+  "answer": 1,
+  "explanation": "Söz, sabırla beklemenin zahmetli olduğunu ama sonunda tatlı bir sonuç getirdiğini anlatır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -10365,6 +10515,276 @@
   "explanation": "Üsler toplanır: 10^(3 − 1) = 10² = 100."
  },
  {
+  "id": "mt390",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "0,5 · 0,4 işleminin sonucu kaçtır?",
+  "options": [
+   "1/5",
+   "9/10",
+   "2/5",
+   "1/10",
+   "1/2"
+  ],
+  "answer": 0,
+  "explanation": "5 · 4 = 20 ve iki ondalık basamak olduğundan 0,20 = 1/5."
+ },
+ {
+  "id": "mt391",
+  "subject": "matematik",
+  "topic": "Temel Kavramlar",
+  "q": "3 − 2 · (4 − 6) işleminin sonucu kaçtır?",
+  "options": [
+   "-1",
+   "-7",
+   "5",
+   "7",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Parantez: 4 − 6 = −2. 2 · (−2) = −4. 3 − (−4) = 7."
+ },
+ {
+  "id": "mt392",
+  "subject": "matematik",
+  "topic": "Temel Kavramlar",
+  "q": "−3 + (−5) − (−2) işleminin sonucu kaçtır?",
+  "options": [
+   "6",
+   "-4",
+   "-10",
+   "-6",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "−3 − 5 + 2 = −6."
+ },
+ {
+  "id": "mt393",
+  "subject": "matematik",
+  "topic": "Temel Kavramlar",
+  "q": "(−2) · (−3) · (−4) işleminin sonucu kaçtır?",
+  "options": [
+   "24",
+   "-9",
+   "-12",
+   "12",
+   "-24"
+  ],
+  "answer": 4,
+  "explanation": "İki negatifin çarpımı pozitiftir: 6. 6 · (−4) = −24."
+ },
+ {
+  "id": "mt394",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "Ardışık üç doğal sayının toplamı 72’dir. Bu sayıların en büyüğü kaçtır?",
+  "options": [
+   "23",
+   "26",
+   "27",
+   "24",
+   "25"
+  ],
+  "answer": 4,
+  "explanation": "Ortadaki sayı 72 / 3 = 24’tür. Sayılar 23, 24, 25; en büyüğü 25."
+ },
+ {
+  "id": "mt395",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "x³ = −27 ise x kaçtır?",
+  "options": [
+   "3",
+   "-27",
+   "-3",
+   "-9",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "(−3)³ = −27 olduğundan x = −3."
+ },
+ {
+  "id": "mt396",
+  "subject": "matematik",
+  "topic": "Fonksiyonlar",
+  "q": "f(x) = x² − 1 ise f(−3) kaçtır?",
+  "options": [
+   "2",
+   "-10",
+   "8",
+   "-8",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "f(−3) = 9 − 1 = 8."
+ },
+ {
+  "id": "mt397",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x − 3y = 1 denkleminde x = 2 ise y kaçtır?",
+  "options": [
+   "-1",
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "4 − 3y = 1 ⇒ y = 1."
+ },
+ {
+  "id": "mt398",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "4 sayının ortalaması 9’dur. Bu sayılara bir sayı eklenince ortalama 10 oluyor. Eklenen sayı kaçtır?",
+  "options": [
+   "12",
+   "10",
+   "15",
+   "14",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "İlk toplam 36, yeni toplam 5 · 10 = 50. Eklenen sayı 50 − 36 = 14."
+ },
+ {
+  "id": "mt399",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "300 km’lik yolu 4 saatte alan aracın ortalama hızı kaç km/sa’tir?",
+  "options": [
+   "70",
+   "80",
+   "75",
+   "60",
+   "100"
+  ],
+  "answer": 2,
+  "explanation": "Hız = yol / zaman = 300 / 4 = 75 km/sa."
+ },
+ {
+  "id": "mt400",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A tek başına 15 günde, B tek başına 10 günde bitirir. İkisi birlikte kaç günde bitirir?",
+  "options": [
+   "25",
+   "7",
+   "6",
+   "12",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Günlük iş 1/15 + 1/10 = 5/30 = 1/6. Birlikte 6 günde biter."
+ },
+ {
+  "id": "mt401",
+  "subject": "matematik",
+  "topic": "Oran - Orantı",
+  "q": "24 elma iki kişi arasında 3 : 5 oranında paylaştırılıyor. Büyük pay kaç elmadır?",
+  "options": [
+   "15",
+   "18",
+   "16",
+   "9",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 8 paydır. 1 pay 3 elmadır. Büyük pay 5 · 3 = 15."
+ },
+ {
+  "id": "mt402",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Hilesiz bir madeni para iki kez atılıyor. Birinin yazı, diğerinin tura gelme olasılığı kaçtır?",
+  "options": [
+   "1/3",
+   "1/4",
+   "1/8",
+   "3/4",
+   "1/2"
+  ],
+  "answer": 4,
+  "explanation": "YT ve TY olmak üzere 2 durum vardır; toplam 4 durum. Olasılık 2/4 = 1/2."
+ },
+ {
+  "id": "mt403",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "1, 2, 3 rakamları birer kez kullanılarak üç basamaklı kaç farklı sayı yazılabilir?",
+  "options": [
+   "12",
+   "6",
+   "3",
+   "9",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "3! = 6 farklı sayı yazılır."
+ },
+ {
+  "id": "mt404",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir açının tümleyeni 35° ise bu açı kaç derecedir?",
+  "options": [
+   "45",
+   "55",
+   "65",
+   "125",
+   "145"
+  ],
+  "answer": 1,
+  "explanation": "Tümler açıların toplamı 90°’dir. 90 − 35 = 55°."
+ },
+ {
+  "id": "mt405",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Bir açının bütünleyeni 65° ise bu açı kaç derecedir?",
+  "options": [
+   "105",
+   "125",
+   "25",
+   "65",
+   "115"
+  ],
+  "answer": 4,
+  "explanation": "Bütünler açıların toplamı 180°’dir. 180 − 65 = 115°."
+ },
+ {
+  "id": "mt406",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Köşegeni 10√2 cm olan karenin alanı kaç cm²’dir?",
+  "options": [
+   "50",
+   "20",
+   "100",
+   "10",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "Köşegen = kenar · √2 olduğundan kenar 10 cm’dir. Alan 100 cm²."
+ },
+ {
+  "id": "mt407",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Tabanı 9 cm, yüksekliği 4 cm olan paralelkenarın alanı kaç cm²’dir?",
+  "options": [
+   "13",
+   "72",
+   "26",
+   "36",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban · yükseklik = 9 · 4 = 36 cm²."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -15360,6 +15780,336 @@
   "explanation": "Kur’an-ı Kerim, okumayı kolaylaştırmak için 30 cüze ayrılmıştır."
  },
  {
+  "id": "sb334",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mustafa Kemal Atatürk Samsun’a hangi tarihte çıkmıştır?",
+  "options": [
+   "4 Eylül 1919",
+   "29 Ekim 1923",
+   "19 Mayıs 1919",
+   "30 Ağustos 1922",
+   "23 Nisan 1920"
+  ],
+  "answer": 2,
+  "explanation": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıkarak Millî Mücadele’yi başlattı."
+ },
+ {
+  "id": "sb335",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sivas Kongresi hangi tarihte toplanmıştır?",
+  "options": [
+   "1 Kasım 1922",
+   "23 Nisan 1920",
+   "4 Eylül 1919",
+   "19 Mayıs 1919",
+   "23 Temmuz 1919"
+  ],
+  "answer": 2,
+  "explanation": "Sivas Kongresi 4 Eylül 1919’da toplanmıştır."
+ },
+ {
+  "id": "sb336",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Doğu Cephesi’nde Ermenilerle yapılan antlaşma hangisidir?",
+  "options": [
+   "Mudanya Ateşkesi",
+   "Ankara Antlaşması",
+   "Sevr Antlaşması",
+   "Moskova Antlaşması",
+   "Gümrü Antlaşması"
+  ],
+  "answer": 4,
+  "explanation": "Gümrü Antlaşması 1920’de TBMM’nin imzaladığı ilk antlaşmadır."
+ },
+ {
+  "id": "sb337",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sakarya Zaferi’nden sonra TBMM, Mustafa Kemal’e hangi unvanı ve rütbeyi vermiştir?",
+  "options": [
+   "Cumhurbaşkanlığı ve Başbakanlık",
+   "Müşirlik ve Vezirlik",
+   "Paşalık ve Beylik",
+   "Halifelik ve Gazilik",
+   "Gazilik unvanı ve Mareşallik rütbesi"
+  ],
+  "answer": 4,
+  "explanation": "Sakarya Meydan Muharebesi’nden sonra Mustafa Kemal’e Gazi unvanı ve Mareşal rütbesi verildi."
+ },
+ {
+  "id": "sb338",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "TBMM’nin kabul ettiği ilk anayasa hangisidir?",
+  "options": [
+   "Teşkilat-ı Esasiye Kanunu",
+   "Kanun-ı Esasi",
+   "1924 Anayasası",
+   "Sened-i İttifak",
+   "1961 Anayasası"
+  ],
+  "answer": 0,
+  "explanation": "Teşkilat-ı Esasiye Kanunu 1921’de kabul edilen ve millî egemenliği esas alan ilk anayasadır."
+ },
+ {
+  "id": "sb339",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Şapka Kanunu hangi yılda kabul edilmiştir?",
+  "options": [
+   "1924",
+   "1928",
+   "1926",
+   "1925",
+   "1923"
+  ],
+  "answer": 3,
+  "explanation": "Şapka Kanunu 1925’te kabul edilmiş, kıyafet alanındaki yeniliklerin başlangıcı olmuştur."
+ },
+ {
+  "id": "sb340",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Dil Kurumu hangi yılda kurulmuştur?",
+  "options": [
+   "1930",
+   "1934",
+   "1928",
+   "1936",
+   "1932"
+  ],
+  "answer": 4,
+  "explanation": "Türk Dil Kurumu 1932’de Türkçeyi araştırmak ve geliştirmek amacıyla kurulmuştur."
+ },
+ {
+  "id": "sb341",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye II. Dünya Savaşı’nda genel olarak hangi politikayı izlemiştir?",
+  "options": [
+   "Sömürgecilik",
+   "Saldırganlık",
+   "Tarafsızlık",
+   "Yayılmacılık",
+   "İttifak"
+  ],
+  "answer": 2,
+  "explanation": "Türkiye savaşın büyük bölümünde tarafsız kalmaya çalışmış, 1945’te savaşa sembolik olarak katılmıştır."
+ },
+ {
+  "id": "sb342",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birleşmiş Milletler hangi yılda kurulmuştur?",
+  "options": [
+   "1960",
+   "1939",
+   "1945",
+   "1919",
+   "1950"
+  ],
+  "answer": 2,
+  "explanation": "Birleşmiş Milletler II. Dünya Savaşı sonrasında 1945’te kurulmuştur."
+ },
+ {
+  "id": "sb343",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye hangi iki kıtada toprağa sahiptir?",
+  "options": [
+   "Avrupa ve Afrika",
+   "Asya ve Amerika",
+   "Asya ve Avrupa",
+   "Asya ve Afrika",
+   "Avrupa ve Amerika"
+  ],
+  "answer": 2,
+  "explanation": "Türkiye’nin büyük bölümü Asya’da, Trakya bölümü Avrupa’dadır."
+ },
+ {
+  "id": "sb344",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en derin okyanus çukuru hangisidir?",
+  "options": [
+   "Java Çukuru",
+   "Kuril Çukuru",
+   "Mariana Çukuru",
+   "Peru-Şili Çukuru",
+   "Puerto Riko Çukuru"
+  ],
+  "answer": 2,
+  "explanation": "Mariana Çukuru Büyük Okyanus’ta yer alır ve yaklaşık 11 bin metre derindir."
+ },
+ {
+  "id": "sb345",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın en büyük sıcak çölü hangisidir?",
+  "options": [
+   "Kalahari Çölü",
+   "Thar Çölü",
+   "Sahra Çölü",
+   "Gobi Çölü",
+   "Atacama Çölü"
+  ],
+  "answer": 2,
+  "explanation": "Sahra Çölü Kuzey Afrika’da yer alır ve en büyük sıcak çöldür."
+ },
+ {
+  "id": "sb346",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Amazon Nehri hangi kıtada yer alır?",
+  "options": [
+   "Afrika",
+   "Avustralya",
+   "Asya",
+   "Güney Amerika",
+   "Avrupa"
+  ],
+  "answer": 3,
+  "explanation": "Amazon, Güney Amerika’da akar ve dünyanın en çok su taşıyan nehridir."
+ },
+ {
+  "id": "sb347",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Bir yerde uzun yıllar boyunca görülen hava olaylarının ortalamasına ne ad verilir?",
+  "options": [
+   "Mevsim",
+   "Basınç",
+   "Hava durumu",
+   "İklim",
+   "Sıcaklık"
+  ],
+  "answer": 3,
+  "explanation": "Hava durumu kısa süreli, iklim ise uzun yıllar boyunca ortalama hava koşullarıdır."
+ },
+ {
+  "id": "sb348",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hava basıncı hangi aletle ölçülür?",
+  "options": [
+   "Higrometre",
+   "Pluviyometre",
+   "Anemometre",
+   "Barometre",
+   "Termometre"
+  ],
+  "answer": 3,
+  "explanation": "Barometre hava basıncını ölçer; termometre sıcaklığı, anemometre rüzgâr hızını ölçer."
+ },
+ {
+  "id": "sb349",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Depremin büyüklüğünü ölçmek için kullanılan ölçek hangisidir?",
+  "options": [
+   "Celsius ölçeği",
+   "Mohs ölçeği",
+   "Kelvin ölçeği",
+   "Richter ölçeği",
+   "Beaufort ölçeği"
+  ],
+  "answer": 3,
+  "explanation": "Richter ölçeği depremin yaydığı enerjiye göre büyüklüğünü ifade eder."
+ },
+ {
+  "id": "sb350",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Deprem dalgalarını kaydeden alet hangisidir?",
+  "options": [
+   "Anemometre",
+   "Higrometre",
+   "Barometre",
+   "Sismograf",
+   "Termometre"
+  ],
+  "answer": 3,
+  "explanation": "Sismograf, yer sarsıntılarını kaydeden alettir."
+ },
+ {
+  "id": "sb351",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Genelden özele doğru giden akıl yürütme yöntemi hangisidir?",
+  "options": [
+   "Tümdengelim",
+   "Tümevarım",
+   "Karşılaştırma",
+   "Sezgi",
+   "Analoji"
+  ],
+  "answer": 0,
+  "explanation": "Tümdengelimde genel bir ilkeden yola çıkılarak özel sonuçlara varılır."
+ },
+ {
+  "id": "sb352",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Özel örneklerden genel bir sonuca giden akıl yürütme yöntemi hangisidir?",
+  "options": [
+   "Tümevarım",
+   "Sezgi",
+   "Tümdengelim",
+   "Analoji",
+   "Diyalektik"
+  ],
+  "answer": 0,
+  "explanation": "Tümevarımda gözlenen özel örneklerden genel bir yargıya ulaşılır."
+ },
+ {
+  "id": "sb353",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Güzel ve sanat üzerine düşünen felsefe dalı hangisidir?",
+  "options": [
+   "Ontoloji",
+   "Etik",
+   "Mantık",
+   "Estetik",
+   "Epistemoloji"
+  ],
+  "answer": 3,
+  "explanation": "Estetik, güzellik, sanat ve sanat eserlerinin değeri üzerine düşünür."
+ },
+ {
+  "id": "sb354",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam tarihinde ilk müezzin kimdir?",
+  "options": [
+   "Hz. Ömer",
+   "Hz. Hamza",
+   "Hz. Bilâl",
+   "Hz. Osman",
+   "Hz. Ali"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Bilâl-i Habeşî ezanı ilk okuyan müezzin olarak bilinir."
+ },
+ {
+  "id": "sb355",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların namazda yöneldiği yön neresidir?",
+  "options": [
+   "Kâbe",
+   "Medine",
+   "Mescid-i Nebevî",
+   "Mescid-i Aksâ",
+   "Arafat"
+  ],
+  "answer": 0,
+  "explanation": "Namazda yönelinen yöne kıble denir; kıble Mekke’deki Kâbe’dir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -19768,6 +20518,396 @@
   ],
   "answer": 2,
   "explanation": "Çukur aynanın odağına konan ışık kaynağından çıkan ışınlar yansıyınca paralel gider."
+ },
+ {
+  "id": "fn295",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi asidik özelliktedir?",
+  "options": [
+   "Kireç suyu",
+   "Karbonatlı su",
+   "Sabunlu su",
+   "Çamaşır suyu",
+   "Limon suyu"
+  ],
+  "answer": 4,
+  "explanation": "Limon suyunda sitrik asit bulunur ve pH değeri 7’den küçüktür."
+ },
+ {
+  "id": "fn296",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi bazik özelliktedir?",
+  "options": [
+   "Limon suyu",
+   "Sabunlu su",
+   "Sirke",
+   "Gazoz",
+   "Mide özsuyu"
+  ],
+  "answer": 1,
+  "explanation": "Sabunlu su bazik çözeltidir ve ele kayganlık hissi verir."
+ },
+ {
+  "id": "fn297",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sirkenin içindeki asit hangisidir?",
+  "options": [
+   "Karbonik asit",
+   "Hidroklorik asit",
+   "Asetik asit",
+   "Sitrik asit",
+   "Sülfürik asit"
+  ],
+  "answer": 2,
+  "explanation": "Sirkede asetik asit bulunur ve ekşi tadı bundandır."
+ },
+ {
+  "id": "fn298",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda kaç periyot (yatay sıra) bulunur?",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "Periyodik tabloda 7 periyot ve 18 grup vardır."
+ },
+ {
+  "id": "fn299",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Amonyağın formülü hangisidir?",
+  "options": [
+   "N₂H",
+   "NH₂",
+   "N₃H",
+   "NO₃",
+   "NH₃"
+  ],
+  "answer": 4,
+  "explanation": "Amonyak bir azot ve üç hidrojen atomundan oluşur."
+ },
+ {
+  "id": "fn300",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Doğal gazın ana bileşeni hangisidir?",
+  "options": [
+   "Karbonmonoksit",
+   "Propan",
+   "Hidrojen",
+   "Metan",
+   "Bütan"
+  ],
+  "answer": 3,
+  "explanation": "Doğal gazın büyük bölümü metan (CH₄) gazından oluşur."
+ },
+ {
+  "id": "fn301",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzunun kimyasal adı nedir?",
+  "options": [
+   "Sodyum karbonat",
+   "Sodyum hidroksit",
+   "Kalsiyum klorür",
+   "Potasyum klorür",
+   "Sodyum klorür"
+  ],
+  "answer": 4,
+  "explanation": "Sofra tuzu sodyum ve klordan oluşan sodyum klorür (NaCl) bileşiğidir."
+ },
+ {
+  "id": "fn302",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mitoz bölünme geçirdiğinde kaç yavru hücre oluşur?",
+  "options": [
+   "2",
+   "8",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Mitoz bölünmede bir ana hücreden iki yavru hücre oluşur."
+ },
+ {
+  "id": "fn303",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir hücre mayoz bölünme sonunda kaç yavru hücre oluşturur?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Mayozda iki ardışık bölünme gerçekleşir ve dört yavru hücre oluşur."
+ },
+ {
+  "id": "fn304",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Döllenme sonucunda oluşan ilk hücreye ne ad verilir?",
+  "options": [
+   "Spor",
+   "Embriyo",
+   "Zigot",
+   "Gamet",
+   "Tohum"
+  ],
+  "answer": 2,
+  "explanation": "Sperm ile yumurtanın birleşmesiyle oluşan hücre zigottur."
+ },
+ {
+  "id": "fn305",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Çiçekli bitkilerde polenlerin dişi organın tepeciğine ulaşmasına ne ad verilir?",
+  "options": [
+   "Döllenme",
+   "Terleme",
+   "Çimlenme",
+   "Tozlaşma",
+   "Fotosentez"
+  ],
+  "answer": 3,
+  "explanation": "Polenin dişi organa taşınması tozlaşmadır; döllenmeden önce gerçekleşir."
+ },
+ {
+  "id": "fn306",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi tohumun çimlenmesi için gerekli koşullardan biri değildir?",
+  "options": [
+   "Oksijen",
+   "Uygun sıcaklık",
+   "Tohumun canlı olması",
+   "Su",
+   "Güneş ışığı"
+  ],
+  "answer": 4,
+  "explanation": "Çimlenme için su, oksijen ve uygun sıcaklık gerekir; ışık çoğu tohum için şart değildir."
+ },
+ {
+  "id": "fn307",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kolun biseps kası kasıldığında triseps kası nasıl davranır?",
+  "options": [
+   "Kopar",
+   "Gevşer",
+   "Kemikleşir",
+   "Aynı kalır",
+   "Kasılır"
+  ],
+  "answer": 1,
+  "explanation": "Kaslar karşılıklı çalışır; biseps kasılınca triseps gevşer ve kol bükülür."
+ },
+ {
+  "id": "fn308",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan şekerini artıran hormon hangisidir?",
+  "options": [
+   "Tiroksin",
+   "Östrojen",
+   "İnsülin",
+   "Büyüme hormonu",
+   "Glukagon"
+  ],
+  "answer": 4,
+  "explanation": "Glukagon karaciğerdeki glikojenin yıkılmasını sağlayarak kan şekerini yükseltir."
+ },
+ {
+  "id": "fn309",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Metabolizma hızını düzenleyen hormon hangisidir?",
+  "options": [
+   "Testosteron",
+   "Östrojen",
+   "Tiroksin",
+   "Adrenalin",
+   "İnsülin"
+  ],
+  "answer": 2,
+  "explanation": "Tiroit bezinden salgılanan tiroksin, vücudun metabolizma hızını ayarlar."
+ },
+ {
+  "id": "fn310",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Denge ve koordinasyonu sağlayan beyin bölümü hangisidir?",
+  "options": [
+   "Omurilik",
+   "Beyincik",
+   "Omurilik soğanı",
+   "Hipotalamus",
+   "Büyük beyin"
+  ],
+  "answer": 1,
+  "explanation": "Beyincik kasların uyumlu çalışmasını ve vücut dengesini sağlar."
+ },
+ {
+  "id": "fn311",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "300 km’lik yolu 4 saatte alan aracın ortalama hızı kaç km/sa’tir?",
+  "options": [
+   "75",
+   "100",
+   "80",
+   "70",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "Hız = yol / zaman = 300 / 4 = 75 km/sa."
+ },
+ {
+  "id": "fn312",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun hâlden harekete başlayan cisim 5 saniyede 20 m/s hıza ulaşırsa ivmesi kaç m/s² olur?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "100",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "İvme = hız değişimi / zaman = 20 / 5 = 4 m/s²."
+ },
+ {
+  "id": "fn313",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yük kolu 20 cm olan kaldıraçta 50 N’luk yük, kuvvet kolu 50 cm iken kaç N’luk kuvvetle dengelenir?",
+  "options": [
+   "20",
+   "125",
+   "10",
+   "30",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "Kaldıraç dengesi: kuvvet · kuvvet kolu = yük · yük kolu ⇒ F · 50 = 50 · 20 ⇒ F = 20 N."
+ },
+ {
+  "id": "fn314",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Basit makinelerle ilgili hangisi doğrudur?",
+  "options": [
+   "İşten kazanç sağlarlar",
+   "Hem kuvvetten hem işten kazandırırlar",
+   "İşten kazanç sağlamazlar",
+   "Enerji üretirler",
+   "Sürtünmeyi tamamen yok ederler"
+  ],
+  "answer": 2,
+  "explanation": "Basit makineler kuvvetten ya da yoldan kazandırır ama işten kazanç sağlamaz."
+ },
+ {
+  "id": "fn315",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit makara ne işe yarar?",
+  "options": [
+   "Kuvvetten kazandırır",
+   "İşten kazandırır",
+   "Enerji üretir",
+   "Yoldan kazandırır",
+   "Kuvvetin yönünü değiştirir"
+  ],
+  "answer": 4,
+  "explanation": "Sabit makara kuvvetten kazanç sağlamaz, yalnızca uygulanan kuvvetin yönünü değiştirir."
+ },
+ {
+  "id": "fn316",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 400 g, hacmi 200 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+  "options": [
+   "200",
+   "1",
+   "0,5",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Yoğunluk = kütle / hacim = 400 / 200 = 2 g/cm³."
+ },
+ {
+  "id": "fn317",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "0 °C kaç kelvin (K) eder?",
+  "options": [
+   "273",
+   "173",
+   "373",
+   "100",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "Kelvin = Celsius + 273 olduğundan 0 °C yaklaşık 273 K’dir."
+ },
+ {
+  "id": "fn318",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Frekansı yüksek olan ses nasıl algılanır?",
+  "options": [
+   "Yavaş",
+   "Kalın",
+   "Şiddetli",
+   "Hiç duyulmaz",
+   "İnce"
+  ],
+  "answer": 4,
+  "explanation": "Frekans arttıkça sesin tonu incelir; frekans azaldıkça ses kalınlaşır."
+ },
+ {
+  "id": "fn319",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İnsan kulağı yaklaşık hangi frekans aralığındaki sesleri duyabilir?",
+  "options": [
+   "2000-200 000 Hz",
+   "20-2000 Hz",
+   "200-2000 Hz",
+   "20-20 000 Hz",
+   "2-200 Hz"
+  ],
+  "answer": 3,
+  "explanation": "İnsan kulağı yaklaşık 20 Hz ile 20 000 Hz arasındaki sesleri duyar."
+ },
+ {
+  "id": "fn320",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Tarakla sürtülen kâğıt parçalarını çeken plastik tarakta hangi elektriklenme türü görülür?",
+  "options": [
+   "Etki ile elektriklenme",
+   "Dokunma ile elektriklenme",
+   "Isıtma ile elektriklenme",
+   "Sürtünme ile elektriklenme",
+   "Topraklama ile elektriklenme"
+  ],
+  "answer": 3,
+  "explanation": "Plastik tarak saça sürtününce elektron alıp negatif yüklenir; bu sürtünme ile elektriklenmedir."
  },
  {
   "id": "fg001",

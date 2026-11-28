@@ -35,14 +35,15 @@ from content_new4 import FEN_N4, SOS_N4, TR_N4, MATH_N4
 from content_new5 import FEN_N5, SOS_N5, TR_N5, MATH_N5
 from content_new6 import FEN_N6, SOS_N6, TR_N6, MATH_N6
 from content_new7 import FEN_N7, SOS_N7, TR_N7, MATH_N7
+from content_new8 import FEN_N8, SOS_N8, TR_N8, MATH_N8
 from content_tr5 import TR5
 from content_tr6 import TR6
 from content_tr7 import TR7
 from content_tr8 import TR8
 from content_tr9 import TR9
 from content_tr10 import TR10
-MATH = MATH + M2 + MB + M3 + M4 + M5 + M6 + M7 + MATH_N1 + MATH_N2 + MATH_N3 + MATH_N4 + MATH_N5 + MATH_N6 + MATH_N7
-TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9 + TR10 + TR_N1 + TR_N2 + TR_N3 + TR_N4 + TR_N5 + TR_N6 + TR_N7
+MATH = MATH + M2 + MB + M3 + M4 + M5 + M6 + M7 + MATH_N1 + MATH_N2 + MATH_N3 + MATH_N4 + MATH_N5 + MATH_N6 + MATH_N7 + MATH_N8
+TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9 + TR10 + TR_N1 + TR_N2 + TR_N3 + TR_N4 + TR_N5 + TR_N6 + TR_N7 + TR_N8
 import re
 NEW_DUP = (
  "Hz. Muhammed’in doğduğu şehir neresidir",
@@ -142,7 +143,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8 + SOS9 + SOS_N1 + SOS_N2 + SOS_N3 + SOS_N4 + SOS_N5 + SOS_N6 + SOS_N7, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6 + FEN7 + FEN_N1 + FEN_N2 + FEN_N3 + FEN_N4 + FEN_N5 + FEN_N6 + FEN_N7, 2)))):
+for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8 + SOS9 + SOS_N1 + SOS_N2 + SOS_N3 + SOS_N4 + SOS_N5 + SOS_N6 + SOS_N7 + SOS_N8, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6 + FEN7 + FEN_N1 + FEN_N2 + FEN_N3 + FEN_N4 + FEN_N5 + FEN_N6 + FEN_N7 + FEN_N8, 2)))):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong
