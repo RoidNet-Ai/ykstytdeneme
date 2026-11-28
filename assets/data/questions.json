@@ -10200,6 +10200,261 @@
   "explanation": "Büyük Taarruz zaferinden sonra Ekim 1922’de Mudanya Ateşkesi imzalanmış ve savaş sona ermiştir."
  },
  {
+  "id": "sb185",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Medeni Kanun hangi yıl kabul edilmiştir?",
+  "options": [
+   "1926",
+   "1928",
+   "1934",
+   "1921",
+   "1924"
+  ],
+  "answer": 0,
+  "explanation": "Medeni Kanun 1926’da kabul edilmiş; kadın erkek eşitliğine ve hukukta birliğe önemli katkı sağlamıştır."
+ },
+ {
+  "id": "sb186",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Misak-ı Millî’yi kabul eden meclis hangisidir?",
+  "options": [
+   "İkinci TBMM",
+   "Heyet-i Temsiliye",
+   "Birinci TBMM",
+   "Son Osmanlı Mebusan Meclisi",
+   "Sivas Kongresi"
+  ],
+  "answer": 3,
+  "explanation": "Misak-ı Millî 28 Ocak 1920’de İstanbul’da toplanan son Osmanlı Mebusan Meclisi tarafından kabul edilmiştir."
+ },
+ {
+  "id": "sb187",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sevr Antlaşması hangi devletle imzalanmıştır?",
+  "options": [
+   "Rusya",
+   "Osmanlı Devleti",
+   "Türkiye Büyük Millet Meclisi",
+   "Yunanistan",
+   "Bulgaristan"
+  ],
+  "answer": 1,
+  "explanation": "Sevr Antlaşması 1920’de Osmanlı hükümeti tarafından imzalanmış, ancak TBMM tarafından kabul edilmemiş ve uygulanmamıştır."
+ },
+ {
+  "id": "sb188",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sivas Kongresi’nin Kurtuluş Savaşı için en önemli sonucu hangisidir?",
+  "options": [
+   "Lozan’ın imzalanması",
+   "Halifeliğin kaldırılması",
+   "Saltanatın kaldırılması",
+   "Cumhuriyetin ilanı",
+   "Ulusal direnişin tek merkezde birleşmesi"
+  ],
+  "answer": 4,
+  "explanation": "Sivas Kongresi’nde Anadolu ve Rumeli direnişi tek bir örgüt altında birleşmiş, ulusal bir hareket oluşmuştur."
+ },
+ {
+  "id": "sb189",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Millî Mücadele’de düzensiz ve yerel direniş birliklerine ne ad verilir?",
+  "options": [
+   "Tımarlı sipahi",
+   "Kuvâ-yi Millîye",
+   "Yeniçeri Ocağı",
+   "Sekban",
+   "Akıncı"
+  ],
+  "answer": 1,
+  "explanation": "Kuvâ-yi Millîye, işgallere karşı yerel halk tarafından kurulan düzensiz direniş birlikleridir."
+ },
+ {
+  "id": "sb190",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orta Asya’da kurulan ilk Türk devletlerinden biri hangisidir?",
+  "options": [
+   "Büyük Hun Devleti",
+   "Selçuklu Devleti",
+   "Gazneliler",
+   "Karahanlı Devleti",
+   "Osmanlı Devleti"
+  ],
+  "answer": 0,
+  "explanation": "Büyük Hun Devleti Orta Asya’da kurulan ve bilinen ilk Türk devletlerindendir."
+ },
+ {
+  "id": "sb191",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin Anadolu’daki ilk büyük devleti hangisidir?",
+  "options": [
+   "Karahanlılar",
+   "Eyyubiler",
+   "Büyük Selçuklu Devleti",
+   "Gazneliler",
+   "Anadolu Selçuklu Devleti"
+  ],
+  "answer": 4,
+  "explanation": "Anadolu’da kurulan ilk büyük Türk devleti Anadolu Selçuklu Devleti’dir; Büyük Selçuklu Devleti Anadolu dışında kurulmuştur."
+ },
+ {
+  "id": "sb192",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi iklim elemanlarından biri değildir?",
+  "options": [
+   "Basınç",
+   "Yer şekilleri",
+   "Yağış",
+   "Nem",
+   "Sıcaklık"
+  ],
+  "answer": 1,
+  "explanation": "İklim elemanları sıcaklık, yağış, basınç, nem ve rüzgârdır. Yer şekilleri iklimi etkileyen faktörlerdendir."
+ },
+ {
+  "id": "sb193",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Yükseklik arttıkça sıcaklık genellikle nasıl değişir?",
+  "options": [
+   "Değişmez",
+   "Önce artar sonra sabit kalır",
+   "Azalır",
+   "Artar",
+   "Sıfıra eşit olur"
+  ],
+  "answer": 2,
+  "explanation": "Her 100 metre yükseldikçe sıcaklık ortalama 0,5 °C azalır."
+ },
+ {
+  "id": "sb194",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator’dan kutuplara doğru gidildikçe yıllık ortalama sıcaklık genel olarak nasıl değişir?",
+  "options": [
+   "Düzensiz artar",
+   "Azalır",
+   "Önce azalır sonra artar",
+   "Değişmez",
+   "Artar"
+  ],
+  "answer": 1,
+  "explanation": "Güneş ışınlarının geliş açısı küçüldüğü için sıcaklık ekvatordan kutuplara doğru azalır."
+ },
+ {
+  "id": "sb195",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritalarda eş yükselti (izohips) eğrilerinin sık olduğu yerde eğim nasıl olur?",
+  "options": [
+   "Eğim belirlenemez",
+   "Azdır",
+   "Değişmez",
+   "Sıfırdır",
+   "Fazladır"
+  ],
+  "answer": 4,
+  "explanation": "Eğrilerin sık olması kısa mesafede yükseltinin hızla değiştiğini, yani eğimin fazla olduğunu gösterir."
+ },
+ {
+  "id": "sb196",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en büyük kapalı havzası olan Konya Havzası hangi bölgededir?",
+  "options": [
+   "Doğu Anadolu Bölgesi",
+   "İç Anadolu Bölgesi",
+   "Ege Bölgesi",
+   "Karadeniz Bölgesi",
+   "Marmara Bölgesi"
+  ],
+  "answer": 1,
+  "explanation": "Konya Ovası İç Anadolu Bölgesi’nde yer alır."
+ },
+ {
+  "id": "sb197",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Sokrates’in kullandığı ve soru-cevapla ilerleyen yönteme ne ad verilir?",
+  "options": [
+   "Tümevarım yöntemi",
+   "Betimleme yöntemi",
+   "Diyalektik (ebelik) yöntemi",
+   "Gözlem yöntemi",
+   "Deney yöntemi"
+  ],
+  "answer": 2,
+  "explanation": "Sokrates soru sorarak karşısındakinin bilgiyi kendisinin bulmasını sağlar; buna ebelik (diyalog) yöntemi denir."
+ },
+ {
+  "id": "sb198",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Mantığın kurucusu kabul edilen filozof kimdir?",
+  "options": [
+   "Sokrates",
+   "Platon",
+   "Heraklitos",
+   "Thales",
+   "Aristoteles"
+  ],
+  "answer": 4,
+  "explanation": "Aristoteles mantığı sistemli bir bilim olarak ilk kez ele almıştır."
+ },
+ {
+  "id": "sb199",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Her şey akar” sözüyle bilinen filozof kimdir?",
+  "options": [
+   "Platon",
+   "Sokrates",
+   "Herakleitos",
+   "Epiküros",
+   "Parmenides"
+  ],
+  "answer": 2,
+  "explanation": "Herakleitos varlıkta sürekli bir değişim olduğunu savunmuş ve “her şey akar” demiştir."
+ },
+ {
+  "id": "sb200",
+  "subject": "sosyal",
+  "topic": "Din",
+  "q": "İslam dininde bir yılda en çok oruç tutulan ay hangisidir?",
+  "options": [
+   "Şaban",
+   "Receb",
+   "Zilhicce",
+   "Ramazan",
+   "Şevval"
+  ],
+  "answer": 3,
+  "explanation": "Ramazan ayında oruç farzdır; bu yüzden en çok oruç bu ayda tutulur."
+ },
+ {
+  "id": "sb201",
+  "subject": "sosyal",
+  "topic": "Din",
+  "q": "Hz. Muhammed’e ilk vahyin geldiği ayet grubu hangi surenin başındadır?",
+  "options": [
+   "İhlas",
+   "Fatiha",
+   "Alak",
+   "Yasin",
+   "Bakara"
+  ],
+  "answer": 2,
+  "explanation": "İlk vahiy Hira Mağarası’nda Alak suresinin ilk ayetleriyle başlamıştır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
