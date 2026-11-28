@@ -2328,176 +2328,161 @@
   "id": "tr156",
   "subject": "turkce",
   "topic": "Cümle Bilgisi",
-  "q": "“Ali okula giderken yolda eski bir arkadaşıyla karşılaştı.” cümlesinde kaç yargı vardır?",
+  "q": "Aşağıdaki cümlelerden hangisi olumsuz cümledir?",
   "options": [
-   "4",
-   "2",
-   "0",
-   "1",
-   "3"
+   "Yarın sınav var.",
+   "Bu akşam eve gitmeyeceğiz.",
+   "Kitabı okudum.",
+   "Bu akşam eve gideceğiz.",
+   "Okula gidiyoruz."
   ],
   "answer": 1,
-  "explanation": "“Giderken” ve “karşılaştı” iki ayrı eylem bildirir; bu nedenle cümlede iki yargı vardır."
+  "explanation": "“Gitmeyeceğiz” yüklemi olumsuzluk eki “-me” taşıdığından cümle olumsuzdur."
  },
  {
   "id": "tr157",
   "subject": "turkce",
-  "topic": "Cümle Bilgisi",
-  "q": "Aşağıdaki cümlelerden hangisi olumsuz cümledir?",
+  "topic": "Paragraf",
+  "q": "Deniz kıyısında yaşayan insanlar, havanın değişeceğini bulutlara bakmadan rüzgârın kokusundan anlar. Bu bilgi kitaplarda yazmaz; kuşaktan kuşağa, tekneyle çıkılan her sabah öğrenilir.\n\nBu parçada hangi tür bilgi vurgulanmaktadır?",
   "options": [
-   "Bu akşam eve gideceğiz.",
-   "Okula gidiyoruz.",
-   "Bu akşam eve gitmeyeceğiz.",
-   "Yarın sınav var.",
-   "Kitabı okudum."
+   "Kitaplardan edinilen bilgi",
+   "Bilimsel deneylerle elde edilen bilgi",
+   "Deneyimle kazanılan, yaşayarak öğrenilen bilgi",
+   "Yalnızca bulutlara bakarak öğrenilen bilgi",
+   "Okulda öğretilen bilgi"
   ],
   "answer": 2,
-  "explanation": "“Gitmeyeceğiz” yüklemi olumsuzluk eki “-me” taşıdığından cümle olumsuzdur."
+  "explanation": "Parçada bilginin “kitaplarda yazmadığı”, her sabah tekneyle çıkılarak öğrenildiği söylenir. Vurgulanan, yaşantıyla kazanılan bilgidir."
  },
  {
   "id": "tr158",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Deniz kıyısında yaşayan insanlar, havanın değişeceğini bulutlara bakmadan rüzgârın kokusundan anlar. Bu bilgi kitaplarda yazmaz; kuşaktan kuşağa, tekneyle çıkılan her sabah öğrenilir.\n\nBu parçada hangi tür bilgi vurgulanmaktadır?",
+  "q": "Bir takımın başarısı, en yetenekli oyuncusunun yeteneğiyle değil, oyuncuların birbirine ne kadar güvendiğiyle ölçülür. Güvenin olmadığı yerde pas verilmez, pas verilmeyen yerde gol olmaz.\n\nBu parçadan hangi sonuca ulaşılabilir?",
   "options": [
-   "Deneyimle kazanılan, yaşayarak öğrenilen bilgi",
-   "Bilimsel deneylerle elde edilen bilgi",
-   "Yalnızca bulutlara bakarak öğrenilen bilgi",
-   "Okulda öğretilen bilgi",
-   "Kitaplardan edinilen bilgi"
+   "Takım başarısında güven belirleyicidir",
+   "Yetenekli oyuncular takıma zarar verir",
+   "Gol atmak çok kolay bir iştir",
+   "Takım oyunu hiç gerekli değildir",
+   "Bireysel başarı her zaman yetersizdir"
   ],
   "answer": 0,
-  "explanation": "Parçada bilginin “kitaplarda yazmadığı”, her sabah tekneyle çıkılarak öğrenildiği söylenir. Vurgulanan, yaşantıyla kazanılan bilgidir."
+  "explanation": "Parça, başarıyı “yetenek”ten çok “güven”le ilişkilendirir. Bu nedenle güvenin belirleyici olduğu sonucuna varılır."
  },
  {
   "id": "tr159",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Bir takımın başarısı, en yetenekli oyuncusunun yeteneğiyle değil, oyuncuların birbirine ne kadar güvendiğiyle ölçülür. Güvenin olmadığı yerde pas verilmez, pas verilmeyen yerde gol olmaz.\n\nBu parçadan hangi sonuca ulaşılabilir?",
+  "q": "Yazı yazmak, düşünceyi düzenlemenin en iyi yoludur. Zihinde dağınık duran fikirler, kâğıda dökülünce sıraya girer; eksikler görünür, gereksizler ayıklanır.\n\nParçada yazı yazmanın hangi yönü öne çıkarılmaktadır?",
   "options": [
-   "Takım oyunu hiç gerekli değildir",
-   "Bireysel başarı her zaman yetersizdir",
-   "Takım başarısında güven belirleyicidir",
-   "Yetenekli oyuncular takıma zarar verir",
-   "Gol atmak çok kolay bir iştir"
+   "Başkalarına yardım etmesi",
+   "Eğlendirici olması",
+   "Düşünceyi düzenleyip netleştirmesi",
+   "Zaman geçirmesi",
+   "Güzel el yazısı geliştirmesi"
   ],
   "answer": 2,
-  "explanation": "Parça, başarıyı “yetenek”ten çok “güven”le ilişkilendirir. Bu nedenle güvenin belirleyici olduğu sonucuna varılır."
+  "explanation": "Parça, yazmanın zihindeki dağınık fikirleri sıraya koyduğunu ve eksikleri gösterdiğini söyler."
  },
  {
   "id": "tr160",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Yazı yazmak, düşünceyi düzenlemenin en iyi yoludur. Zihinde dağınık duran fikirler, kâğıda dökülünce sıraya girer; eksikler görünür, gereksizler ayıklanır.\n\nParçada yazı yazmanın hangi yönü öne çıkarılmaktadır?",
-  "options": [
-   "Düşünceyi düzenleyip netleştirmesi",
-   "Güzel el yazısı geliştirmesi",
-   "Başkalarına yardım etmesi",
-   "Eğlendirici olması",
-   "Zaman geçirmesi"
-  ],
-  "answer": 0,
-  "explanation": "Parça, yazmanın zihindeki dağınık fikirleri sıraya koyduğunu ve eksikleri gösterdiğini söyler."
- },
- {
-  "id": "tr161",
-  "subject": "turkce",
-  "topic": "Paragraf",
   "q": "İyi bir okuyucu, metinde yazılanlarla yetinmez; yazarın söylemediklerini de sezer. Satır aralarını okumak, cümlelerin altındaki asıl anlamı bulmaktır.\n\nBu parçadaki “satır aralarını okumak” sözü ne anlama gelir?",
   "options": [
    "Metinde söylenmeyen anlamı çıkarmak",
+   "Metindeki boşlukları saymak",
    "Her satırı ezberlemeye çalışmak",
    "Yalnızca başlığı okumakla yetinmek",
-   "Yazıyı çok hızlı okumak",
-   "Metindeki boşlukları saymak"
+   "Yazıyı çok hızlı okumak"
   ],
   "answer": 0,
   "explanation": "Parça, ifadeyi “asıl anlamı bulmak” olarak açıklar; yani söylenmeyeni sezmektir."
  },
  {
-  "id": "tr162",
+  "id": "tr161",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "Çocuklar oyun oynarken yalnızca eğlenmez; kural koymayı, kaybetmeyi kabullenmeyi ve paylaşmayı da öğrenir. Bu nedenle oyun, çocuğun toplumsal hayata hazırlanmasında önemli bir araçtır.\n\nParçanın ana düşüncesi aşağıdakilerden hangisidir?",
   "options": [
-   "Çocuklar sadece eğlenmek ister",
-   "Paylaşmak oyunu bozar",
    "Oyun, çocuğun toplumsal becerilerini geliştirir",
-   "Kaybetmek çocuklara zarar verir",
-   "Oyunun kuralı olmamalıdır"
+   "Paylaşmak oyunu bozar",
+   "Çocuklar sadece eğlenmek ister",
+   "Oyunun kuralı olmamalıdır",
+   "Kaybetmek çocuklara zarar verir"
+  ],
+  "answer": 0,
+  "explanation": "Parçada oyunun eğlence dışında kural, kaybetmeyi kabullenme ve paylaşma gibi toplumsal beceriler kazandırdığı anlatılır."
+ },
+ {
+  "id": "tr162",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Kentlerde artan trafik, yalnızca zaman kaybı değil, aynı zamanda hava kirliliği demektir. Her gün binlerce araç egzoz salar; toplu taşımayı tercih etmek hem cebimize hem de solumamıza iyi gelir.\n\nBu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+  "options": [
+   "Trafik hava kirliliğine yol açar",
+   "Trafik zaman kaybettirir",
+   "Toplu taşıma, trafiği tamamen ortadan kaldırır",
+   "Araçlar egzoz salar",
+   "Toplu taşıma ekonomik olabilir"
   ],
   "answer": 2,
-  "explanation": "Parçada oyunun eğlence dışında kural, kaybetmeyi kabullenme ve paylaşma gibi toplumsal beceriler kazandırdığı anlatılır."
+  "explanation": "Parça, toplu taşımanın cebe ve solunuma iyi geldiğini söyler; trafiği tamamen ortadan kaldırdığını söylemez."
  },
  {
   "id": "tr163",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Kentlerde artan trafik, yalnızca zaman kaybı değil, aynı zamanda hava kirliliği demektir. Her gün binlerce araç egzoz salar; toplu taşımayı tercih etmek hem cebimize hem de solumamıza iyi gelir.\n\nBu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+  "q": "(I) Bir dilin sözcük hazinesi, o dili konuşanların yaşam biçimini yansıtır. (II) Denizcilerin dilinde rüzgâr için onlarca sözcük bulunması bu yüzdendir. (III) Dağda yaşayan topluluklarda ise kar için farklı adlandırmalar görülür. (IV) Kitap fiyatları son yıllarda çok arttı. (V) Bu durum, dilin yaşamla iç içe olduğunu gösterir.\n\nNumaralanmış cümlelerden hangisi parçanın anlam bütünlüğünü bozmaktadır?",
   "options": [
-   "Toplu taşıma, trafiği tamamen ortadan kaldırır",
-   "Toplu taşıma ekonomik olabilir",
-   "Trafik hava kirliliğine yol açar",
-   "Araçlar egzoz salar",
-   "Trafik zaman kaybettirir"
+   "IV",
+   "II",
+   "I",
+   "III",
+   "V"
   ],
   "answer": 0,
-  "explanation": "Parça, toplu taşımanın cebe ve solunuma iyi geldiğini söyler; trafiği tamamen ortadan kaldırdığını söylemez."
+  "explanation": "Parça, dilin yaşam biçimini yansıttığı fikrini işler. IV. cümle kitap fiyatlarından söz ederek konudan ayrılır."
  },
  {
   "id": "tr164",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "(I) Bir dilin sözcük hazinesi, o dili konuşanların yaşam biçimini yansıtır. (II) Denizcilerin dilinde rüzgâr için onlarca sözcük bulunması bu yüzdendir. (III) Dağda yaşayan topluluklarda ise kar için farklı adlandırmalar görülür. (IV) Kitap fiyatları son yıllarda çok arttı. (V) Bu durum, dilin yaşamla iç içe olduğunu gösterir.\n\nNumaralanmış cümlelerden hangisi parçanın anlam bütünlüğünü bozmaktadır?",
+  "q": "(I) Sporcu olmak yalnızca yetenekle değil, disiplinle de ilgilidir. (II) Düzenli antrenman yapmayan sporcu, yeteneğini zamanla kaybeder. (III) Ülkemizde pek çok kentte açık havada spor alanları yapılıyor. (IV) Disiplinli bir yaşam, sporcunun performansını sürekli yüksek tutar.\n\nBu parçadaki numaralanmış cümlelerden hangisi ana düşünceye hizmet etmez?",
   "options": [
-   "V",
+   "Hiçbiri",
    "II",
-   "III",
+   "IV",
    "I",
-   "IV"
+   "III"
   ],
   "answer": 4,
-  "explanation": "Parça, dilin yaşam biçimini yansıttığı fikrini işler. IV. cümle kitap fiyatlarından söz ederek konudan ayrılır."
+  "explanation": "Parça, sporcunun başarısında disiplinin önemini anlatır. III. cümle spor alanlarını anlatarak ana düşünceyle ilgisiz kalır."
  },
  {
   "id": "tr165",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "(I) Sporcu olmak yalnızca yetenekle değil, disiplinle de ilgilidir. (II) Düzenli antrenman yapmayan sporcu, yeteneğini zamanla kaybeder. (III) Ülkemizde pek çok kentte açık havada spor alanları yapılıyor. (IV) Disiplinli bir yaşam, sporcunun performansını sürekli yüksek tutar.\n\nBu parçadaki numaralanmış cümlelerden hangisi ana düşünceye hizmet etmez?",
-  "options": [
-   "IV",
-   "Hiçbiri",
-   "I",
-   "III",
-   "II"
-  ],
-  "answer": 3,
-  "explanation": "Parça, sporcunun başarısında disiplinin önemini anlatır. III. cümle spor alanlarını anlatarak ana düşünceyle ilgisiz kalır."
- },
- {
-  "id": "tr166",
-  "subject": "turkce",
-  "topic": "Paragraf",
   "q": "“Her sabah aynı otobüse biner, aynı koltuğa otururdu. Bir gün o koltukta başka biri oturuyordu; adam, nedenini bilmeden huzursuz oldu.” parçasında anlatılan durumun ana fikri nedir?",
   "options": [
-   "Koltukların rahatsız olması",
-   "Her gün erken kalkmak gerektiği",
    "Başkalarına saygı gösterilmesi gerektiği",
+   "Her gün erken kalkmak gerektiği",
+   "Otobüslerin geç kalması",
    "İnsan alıştığı düzenin bozulmasından rahatsız olur",
-   "Otobüslerin geç kalması"
+   "Koltukların rahatsız olması"
   ],
   "answer": 3,
   "explanation": "Adam, yalnızca koltuğunun değişmesiyle huzursuz olur. Bu da insanın alışkanlıklarının bozulmasından rahatsız olduğunu gösterir."
  },
  {
-  "id": "tr167",
+  "id": "tr166",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "Aşağıdaki cümlelerin hangisi “Okuma alışkanlığı, çocukluk yıllarında kazanılır.” cümlesinin anlamını destekler?",
   "options": [
+   "Kitaplar artık oldukça pahalıdır.",
    "Büyüklerin kitapla ilgisi yoktur.",
    "Çocuklar oyun oynamayı çok sever.",
-   "Kitaplar artık oldukça pahalıdır.",
    "Erken yaşta kitapla tanışan çocuk, okumayı sürdürür.",
    "Okul sayısı yıllar içinde artmıştır."
   ],
@@ -2505,82 +2490,82 @@
   "explanation": "Seçenek, okuma alışkanlığının erken yaşta kazanıldığını ve sürdüğünü söyleyerek ana cümleyi destekler."
  },
  {
-  "id": "tr168",
+  "id": "tr167",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "“İnsanlar, güzel bir söz karşısında bazen bir ödül kazanmış gibi sevinir.” cümlesinde hangi söz sanatı vardır?",
   "options": [
-   "Abartma",
    "Zıtlık",
+   "Konuşturma",
    "Kişileştirme",
    "Benzetme",
-   "Konuşturma"
+   "Abartma"
   ],
   "answer": 3,
   "explanation": "“-mış gibi” kalıbı benzetme (teşbih) oluşturur: güzel söze sevinme, ödül kazanmaya benzetilir."
  },
  {
-  "id": "tr169",
+  "id": "tr168",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "“Rüzgâr, sokak boyunca bütün yaprakları kovaladı.” cümlesinde hangi söz sanatı vardır?",
   "options": [
    "Benzetme",
-   "Kişileştirme",
    "Konuşturma",
-   "Zıtlık",
-   "Abartma"
+   "Abartma",
+   "Kişileştirme",
+   "Zıtlık"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Rüzgâr, insana özgü “kovalama” eylemini yaptığı için kişileştirme (teşhis) vardır."
  },
  {
-  "id": "tr170",
+  "id": "tr169",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "“Bir damla gözyaşı, bin cümleden daha çok şey anlattı.” cümlesinde hangi söz sanatı bulunur?",
   "options": [
-   "Abartma",
    "Kişileştirme",
-   "Benzetme",
+   "Abartma",
+   "Karşıtlık",
    "Konuşturma",
-   "Karşıtlık"
+   "Benzetme"
+  ],
+  "answer": 1,
+  "explanation": "Bir damla gözyaşının bin cümleden çok şey anlatması bilerek büyütülmüş bir anlatımdır; abartma sanatıdır."
+ },
+ {
+  "id": "tr170",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "Aşağıdaki cümlelerin hangisinde özne-yüklem uyumsuzluğu vardır?",
+  "options": [
+   "Ben ve arkadaşım dün sinemaya gitti.",
+   "Ali ve Veli birlikte geldi.",
+   "Kuşlar ağaçta ötüyordu.",
+   "Kitap masanın üstünde duruyor.",
+   "Sen ve ben yarın gideriz."
   ],
   "answer": 0,
-  "explanation": "Bir damla gözyaşının bin cümleden çok şey anlatması bilerek büyütülmüş bir anlatımdır; abartma sanatıdır."
+  "explanation": "“Ben ve arkadaşım” öznesi 1. çokluk kişidir; yüklem “gittik” olmalıdır. Diğer cümlelerde özne ile yüklem uyumludur."
  },
  {
   "id": "tr171",
   "subject": "turkce",
   "topic": "Anlatım Bozukluğu",
-  "q": "Aşağıdaki cümlelerin hangisinde özne-yüklem uyumsuzluğu vardır?",
-  "options": [
-   "Sen ve ben yarın gideriz.",
-   "Ben ve arkadaşım dün sinemaya gitti.",
-   "Ali ve Veli birlikte geldi.",
-   "Kuşlar ağaçta ötüyordu.",
-   "Kitap masanın üstünde duruyor."
-  ],
-  "answer": 1,
-  "explanation": "“Ben ve arkadaşım” öznesi 1. çokluk kişidir; yüklem “gittik” olmalıdır. Diğer cümlelerde özne ile yüklem uyumludur."
- },
- {
-  "id": "tr172",
-  "subject": "turkce",
-  "topic": "Anlatım Bozukluğu",
   "q": "“Bu konuyu ayrıntılı bir şekilde detaylandırmak istiyorum.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
   "options": [
-   "Gereksiz sözcük kullanımı",
-   "Özne-yüklem uyumsuzluğu",
    "Anlamca yanlış sözcük kullanımı",
+   "Gereksiz sözcük kullanımı",
    "Mantık hatası",
-   "Zaman uyumsuzluğu"
+   "Zaman uyumsuzluğu",
+   "Özne-yüklem uyumsuzluğu"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "“Ayrıntılı” ve “detay” aynı anlamdadır. İkisinin birlikte kullanılması gereksiz yinelemedir."
  },
  {
-  "id": "tr173",
+  "id": "tr172",
   "subject": "turkce",
   "topic": "Anlatım Bozukluğu",
   "q": "“Dün akşam sinemaya gidip film izlemeyi planlıyoruz.” cümlesindeki anlatım bozukluğunun nedeni nedir?",
@@ -2588,434 +2573,434 @@
    "Zaman uyumsuzluğu",
    "Özne-yüklem uyumsuzluğu",
    "Ek eksikliği",
-   "Mantık hatası",
-   "Gereksiz sözcük kullanımı"
+   "Gereksiz sözcük kullanımı",
+   "Mantık hatası"
   ],
   "answer": 0,
   "explanation": "“Dün akşam” geçmiş zamanı, “planlıyoruz” şimdiki/gelecek zamanı gösterir; zaman uyumsuzluğu vardır."
  },
  {
-  "id": "tr174",
+  "id": "tr173",
   "subject": "turkce",
   "topic": "Sözcük Türleri",
   "q": "“Ali yarın okula erken gidecek.” cümlesinde kaç tane zarf vardır?",
   "options": [
-   "1",
-   "0",
    "2",
    "4",
-   "3"
+   "0",
+   "3",
+   "1"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "“Yarın” zaman, “erken” durum bildiren zarflardır. Bu cümlede 2 zarf vardır."
  },
  {
-  "id": "tr175",
+  "id": "tr174",
   "subject": "turkce",
   "topic": "Sözcük Türleri",
   "q": "“Bu kitap benimdir.” cümlesindeki “bu” sözcüğü hangi türdedir?",
   "options": [
-   "Zarf (belirteç)",
-   "İsim (ad)",
-   "Sıfat (işaret sıfatı)",
    "Bağlaç (ve, ama)",
+   "Zarf (belirteç)",
+   "Sıfat (işaret sıfatı)",
+   "İsim (ad)",
    "Edat (ilgeç)"
   ],
   "answer": 2,
   "explanation": "“Bu”, “kitap” adının önünde durarak onu işaret eder; işaret sıfatıdır."
  },
  {
-  "id": "tr176",
+  "id": "tr175",
   "subject": "turkce",
   "topic": "Sözcük Türleri",
   "q": "“Çocuklar için hazırlanan kitaplar çok sevildi.” cümlesindeki “için” sözcüğü hangi türdedir?",
   "options": [
-   "Zarf (belirteç)",
-   "Sıfat (ön ad)",
    "İsim (ad)",
+   "Bağlaç",
    "Edat (ilgeç)",
-   "Bağlaç"
+   "Sıfat (ön ad)",
+   "Zarf (belirteç)"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "“İçin”, kendinden önceki sözcükle birlikte anlam kazanan, tek başına anlamı olmayan bir edattır."
  },
  {
-  "id": "tr177",
+  "id": "tr176",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
   "q": "“Yüreği ağzına gelmek” deyimi aşağıdakilerden hangisini anlatır?",
   "options": [
-   "Hızlı hızlı koşmak",
-   "Çok üzülüp ağlamak",
    "Çok yemek yemek",
+   "Çok üzülüp ağlamak",
+   "Çok sevinmek",
    "Çok korkmak ya da heyecanlanmak",
-   "Çok sevinmek"
+   "Hızlı hızlı koşmak"
   ],
   "answer": 3,
   "explanation": "“Yüreği ağzına gelmek”, ani korku veya yoğun heyecan yaşamak anlamındadır."
  },
  {
-  "id": "tr178",
+  "id": "tr177",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
   "q": "“Ak” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
   "options": [
-   "Temiz",
-   "Kara",
-   "Beyaz",
    "Parlak",
-   "Açık"
+   "Beyaz",
+   "Açık",
+   "Kara",
+   "Temiz"
+  ],
+  "answer": 3,
+  "explanation": "“Ak” (beyaz) sözcüğünün karşıtı “kara” (siyah) sözcüğüdür."
+ },
+ {
+  "id": "tr178",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "Aşağıdaki sözcüklerden hangisi “yazar” ile eş anlamlıdır?",
+  "options": [
+   "Eleştirmen",
+   "Muharrir",
+   "Okur",
+   "Seyirci",
+   "Dinleyici"
   ],
   "answer": 1,
-  "explanation": "“Ak” (beyaz) sözcüğünün karşıtı “kara” (siyah) sözcüğüdür."
+  "explanation": "“Muharrir”, yazar anlamına gelen eski bir sözcüktür."
  },
  {
   "id": "tr179",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
-  "q": "Aşağıdaki sözcüklerden hangisi “yazar” ile eş anlamlıdır?",
-  "options": [
-   "Okur",
-   "Eleştirmen",
-   "Muharrir",
-   "Dinleyici",
-   "Seyirci"
-  ],
-  "answer": 2,
-  "explanation": "“Muharrir”, yazar anlamına gelen eski bir sözcüktür."
- },
- {
-  "id": "tr180",
-  "subject": "turkce",
-  "topic": "Sözcükte Anlam",
   "q": "“Kalbi kırılmak” deyimi hangi anlama gelir?",
   "options": [
-   "Çok acıkmak",
    "Şaşırıp kalmak",
+   "Çok acıkmak",
    "Gücenmek, üzülmek",
-   "Çok sevinmek",
-   "Hasta düşmek"
+   "Hasta düşmek",
+   "Çok sevinmek"
   ],
   "answer": 2,
   "explanation": "“Kalbi kırılmak”, birinin sözü veya davranışı yüzünden incinmek demektir."
  },
  {
-  "id": "tr181",
+  "id": "tr180",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
   "q": "“Keskin” sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
   "options": [
-   "Keskin bir zekâsı vardı.",
    "Balta keskin değildi.",
    "Bıçak çok keskindi.",
+   "Keskin bir zekâsı vardı.",
    "Kılıcın keskin ucu parladı.",
    "Keskin kenarlı bir taş buldu."
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "“Keskin zekâ”, hızlı ve isabetli düşünme anlamında mecazdır. Diğerlerinde gerçek anlam vardır."
+ },
+ {
+  "id": "tr181",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Ayağını yorganına göre uzat.” atasözü ne anlatır?",
+  "options": [
+   "Gücüne göre harcama yapmayı",
+   "Eşyaya dikkat etmeyi",
+   "Rahat uyumayı",
+   "Erken yatmayı",
+   "Soğukta üşümemeyi"
+  ],
+  "answer": 0,
+  "explanation": "Atasözü, olanaklara göre davranmayı, geliri aşan harcama yapmamayı öğütler."
  },
  {
   "id": "tr182",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
-  "q": "“Ayağını yorganına göre uzat.” atasözü ne anlatır?",
-  "options": [
-   "Soğukta üşümemeyi",
-   "Erken yatmayı",
-   "Gücüne göre harcama yapmayı",
-   "Eşyaya dikkat etmeyi",
-   "Rahat uyumayı"
-  ],
-  "answer": 2,
-  "explanation": "Atasözü, olanaklara göre davranmayı, geliri aşan harcama yapmamayı öğütler."
- },
- {
-  "id": "tr183",
-  "subject": "turkce",
-  "topic": "Sözcükte Anlam",
   "q": "“Damlaya damlaya göl olur.” atasözü hangi düşünceyi vurgular?",
   "options": [
    "Su israf edilmelidir",
+   "Su çok kıttır",
    "Küçük birikimler büyük sonuç verir",
    "Göllerde su çoktur",
-   "Su çok kıttır",
    "Yağmur çok sık yağar"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Küçük şeylerin birikmesiyle büyük sonuçlar elde edilebileceğini anlatır."
  },
  {
-  "id": "tr184",
+  "id": "tr183",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
   "q": "“Bu soruyu çözmek için çok uğraştı; sonunda başardı.” cümlesi hangi anlamı taşır?",
   "options": [
    "Büyük bir şaşkınlık",
    "Çabayla elde edilen başarı",
-   "Derin bir pişmanlık",
+   "Yarıda vazgeçme",
    "Nezaketle özür dileme",
-   "Yarıda vazgeçme"
+   "Derin bir pişmanlık"
   ],
   "answer": 1,
   "explanation": "Cümle, “çok uğraştı” ve “sonunda başardı” ifadeleriyle emek sonucunda başarıyı anlatır."
  },
  {
-  "id": "tr185",
+  "id": "tr184",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
   "q": "“Çalışmasaydı sınavı geçemezdi.” cümlesinde hangi anlam vardır?",
   "options": [
-   "Abartma yapma",
+   "Karşılaştırma yapma",
    "Koşul ilişkisi",
    "Örnekleme yapma",
-   "Amaç belirtme",
-   "Karşılaştırma yapma"
+   "Abartma yapma",
+   "Amaç belirtme"
   ],
   "answer": 1,
   "explanation": "“-saydı” kipi, çalışma koşuluna bağlı bir sonucu (sınavı geçmeyi) anlatır."
  },
  {
-  "id": "tr186",
+  "id": "tr185",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
   "q": "“Eğer yağmur yağarsa pikniği ertelerim.” cümlesindeki yargı hangi türdendir?",
   "options": [
    "Karşılaştırma",
-   "Öznel",
-   "Neden",
    "Koşul",
-   "Amaç"
+   "Amaç",
+   "Öznel",
+   "Neden"
+  ],
+  "answer": 1,
+  "explanation": "“Eğer ... -sa” kalıbı bir koşul belirtir; yağmur yağma şartına bağlı olarak erteleme söylenir."
+ },
+ {
+  "id": "tr186",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "“Ali, Veli’den daha hızlı koşar.” cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Koşul",
+   "Örnekleme",
+   "Amaç-sonuç",
+   "Karşılaştırma",
+   "Neden-sonuç"
   ],
   "answer": 3,
-  "explanation": "“Eğer ... -sa” kalıbı bir koşul belirtir; yağmur yağma şartına bağlı olarak erteleme söylenir."
+  "explanation": "“-den daha” kalıbı iki kişiyi hızlıları açısından kıyaslar."
  },
  {
   "id": "tr187",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
-  "q": "“Ali, Veli’den daha hızlı koşar.” cümlesinde hangi anlam ilişkisi vardır?",
-  "options": [
-   "Örnekleme",
-   "Koşul",
-   "Neden-sonuç",
-   "Amaç-sonuç",
-   "Karşılaştırma"
-  ],
-  "answer": 4,
-  "explanation": "“-den daha” kalıbı iki kişiyi hızlıları açısından kıyaslar."
- },
- {
-  "id": "tr188",
-  "subject": "turkce",
-  "topic": "Cümlede Anlam",
   "q": "“Hava soğuk olduğu için paltomu giydim.” cümlesinde hangi anlam ilişkisi vardır?",
   "options": [
-   "Neden-sonuç",
-   "Karşılaştırma",
-   "Koşul",
    "Örnekleme",
-   "Amaç-sonuç"
+   "Karşılaştırma",
+   "Amaç-sonuç",
+   "Koşul",
+   "Neden-sonuç"
   ],
-  "answer": 0,
+  "answer": 4,
   "explanation": "Hava soğuk olduğu için palto giyme eylemi yapılmıştır; neden-sonuç ilişkisi vardır."
  },
  {
-  "id": "tr189",
+  "id": "tr188",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
   "q": "“Yarın sınavım var, bu yüzden bu akşam çalışacağım.” cümlesindeki “bu yüzden” bağlacı hangi ilişkiyi kurar?",
   "options": [
    "Neden-sonuç",
    "Örnekleme",
-   "Amaç",
    "Koşul",
+   "Amaç",
    "Karşıtlık"
   ],
   "answer": 0,
   "explanation": "“Bu yüzden”, önceki yargıyı sonraki yargının nedeni olarak bağlar."
  },
  {
-  "id": "tr190",
+  "id": "tr189",
   "subject": "turkce",
   "topic": "Cümlede Anlam",
   "q": "“Güzel konuşmak bir sanattır; üstelik herkes bunu öğrenebilir.” cümlesinde “üstelik” sözcüğü ne işe yarar?",
   "options": [
+   "Önceki yargıya ek bilgi ekler",
+   "Karşıtlık kurmaya yarar",
    "Koşul bildirmeye yarar",
    "Neden bildirmeye yarar",
-   "Soru sormaya yarar",
-   "Karşıtlık kurmaya yarar",
-   "Önceki yargıya ek bilgi ekler"
+   "Soru sormaya yarar"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "“Üstelik”, önceki cümleye ek bilgi ekleyen bir bağlaç görevindedir."
  },
  {
-  "id": "tr191",
+  "id": "tr190",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "İnsan, kendini anlatabildiği ölçüde anlaşılır. Duygularını ve düşüncelerini açık söyleyemeyen biri, çoğu zaman yanlış anlaşılır; bu yüzden anlatım becerisi geliştirilmesi gereken önemli bir yetenektir.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
   "options": [
    "Konuşmak yerine susmak daha iyidir",
-   "Yanlış anlaşılmak istenmelidir",
+   "Herkes aynı düşünür",
    "Duygular saklanmalıdır",
-   "Anlatım becerisi, anlaşılmak için gereklidir",
-   "Herkes aynı düşünür"
+   "Yanlış anlaşılmak istenmelidir",
+   "Anlatım becerisi, anlaşılmak için gereklidir"
+  ],
+  "answer": 4,
+  "explanation": "Parçada anlatım becerisinin anlaşılmayı sağladığı ve geliştirilmesi gerektiği vurgulanır."
+ },
+ {
+  "id": "tr191",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Doğada hiçbir canlı tek başına var olamaz. Arılar çiçekleri tozlaştırır, çiçekler de arılara besin sağlar. Bu karşılıklı bağımlılık, ekosistemin dengesini korur.\n\nParçada ekosistemin dengesi neye bağlanmaktadır?",
+  "options": [
+   "Besin kaynaklarının azlığına",
+   "Çiçeklerin renk çeşitliliğine",
+   "Arıların sayıca çokluğuna",
+   "Canlıların karşılıklı bağımlılığına",
+   "İklimin yavaş değişmesine"
   ],
   "answer": 3,
-  "explanation": "Parçada anlatım becerisinin anlaşılmayı sağladığı ve geliştirilmesi gerektiği vurgulanır."
+  "explanation": "Parçada dengenin canlılar arasındaki “karşılıklı bağımlılık” sayesinde korunduğu söylenir."
  },
  {
   "id": "tr192",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Doğada hiçbir canlı tek başına var olamaz. Arılar çiçekleri tozlaştırır, çiçekler de arılara besin sağlar. Bu karşılıklı bağımlılık, ekosistemin dengesini korur.\n\nParçada ekosistemin dengesi neye bağlanmaktadır?",
+  "q": "Eskiden mektup beklemek bir heyecandı; zarfın üzerindeki yazıyı görünce kalp çarpardı. Bugün mesajlar anında geliyor ama o bekleyişin tadı yok. Hız kazandık, ama bir şeyleri de kaybettik.\n\nYazar bu parçada neyi dile getirmektedir?",
   "options": [
-   "Arıların sayıca çokluğuna",
-   "Çiçeklerin renk çeşitliliğine",
-   "Canlıların karşılıklı bağımlılığına",
-   "İklimin yavaş değişmesine",
-   "Besin kaynaklarının azlığına"
+   "Herkesin mutlaka mektup yazması gerektiğini",
+   "Postacıların sayıca yetersiz kaldığını",
+   "Hızın getirdiği kazançla birlikte bir kayıp da yaşandığını",
+   "Mesajlaşmanın mektuptan çok pahalı olduğunu",
+   "Mektupların her zaman kötü olduğunu"
   ],
   "answer": 2,
-  "explanation": "Parçada dengenin canlılar arasındaki “karşılıklı bağımlılık” sayesinde korunduğu söylenir."
+  "explanation": "Yazar, hız kazandığımızı ama bekleyişin heyecanını kaybettiğimizi söyleyerek kazanç ve kaybı birlikte anlatır."
  },
  {
   "id": "tr193",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "Eskiden mektup beklemek bir heyecandı; zarfın üzerindeki yazıyı görünce kalp çarpardı. Bugün mesajlar anında geliyor ama o bekleyişin tadı yok. Hız kazandık, ama bir şeyleri de kaybettik.\n\nYazar bu parçada neyi dile getirmektedir?",
-  "options": [
-   "Mektupların her zaman kötü olduğunu",
-   "Mesajlaşmanın mektuptan çok pahalı olduğunu",
-   "Postacıların sayıca yetersiz kaldığını",
-   "Hızın getirdiği kazançla birlikte bir kayıp da yaşandığını",
-   "Herkesin mutlaka mektup yazması gerektiğini"
-  ],
-  "answer": 3,
-  "explanation": "Yazar, hız kazandığımızı ama bekleyişin heyecanını kaybettiğimizi söyleyerek kazanç ve kaybı birlikte anlatır."
- },
- {
-  "id": "tr194",
-  "subject": "turkce",
-  "topic": "Paragraf",
   "q": "Bir dili öğrenmek yalnızca kelime ezberlemek değildir; o dili konuşanların düşünme biçimini de öğrenmektir. Bu yüzden bir dili iyi bilen, o kültüre de yakınlaşır.\n\nParçadan aşağıdakilerden hangisine ulaşılır?",
   "options": [
-   "Yabancı dil gereksizdir",
+   "Düşünme biçimi herkeste aynıdır",
    "Kültür dilden bağımsızdır",
-   "Kelime ezberi yeterlidir",
+   "Yabancı dil gereksizdir",
    "Dil öğrenmek kültürü anlamayı da sağlar",
-   "Düşünme biçimi herkeste aynıdır"
+   "Kelime ezberi yeterlidir"
   ],
   "answer": 3,
   "explanation": "Parça, dil öğrenmenin düşünme biçimini ve kültürü de kapsadığını söyler."
  },
  {
-  "id": "tr195",
+  "id": "tr194",
   "subject": "turkce",
   "topic": "Paragraf",
   "q": "(I) Uyku, yalnızca dinlenmek değil, belleğin yenilendiği bir süreçtir. (II) Uykusuz kalan bir öğrenci öğrendiklerini hatırlamakta zorlanır. (III) Her sabah erken uyanan kişiler daha mutlu olur. (IV) Bu yüzden sınav öncesi yeterli uyumak, çalışmak kadar önemlidir.\n\nNumaralanmış cümlelerden hangisi parçanın konu bütünlüğünü bozar?",
   "options": [
-   "I",
    "IV",
+   "II",
+   "I",
    "III",
-   "I ve II",
-   "II"
+   "I ve II"
+  ],
+  "answer": 3,
+  "explanation": "Parçanın konusu uyku ile bellek ve sınav başarısı arasındaki ilişkidir. III. cümle erken uyanma ve mutluluktan söz ederek konudan ayrılır."
+ },
+ {
+  "id": "tr195",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "“Bu kitap, bir gençlik romanı olmasının ötesinde, bir dönemin toplumsal belgesidir.” cümlesinde yazar kitap için ne söylemektedir?",
+  "options": [
+   "Hiçbir değerinin bulunmadığını",
+   "Okunmayacak kadar sıkıcı olduğunu",
+   "Hem edebî hem tarihî değer taşıdığını",
+   "Gereğinden çok kısa olduğunu",
+   "Yalnızca gençlere uygun olduğunu"
   ],
   "answer": 2,
-  "explanation": "Parçanın konusu uyku ile bellek ve sınav başarısı arasındaki ilişkidir. III. cümle erken uyanma ve mutluluktan söz ederek konudan ayrılır."
+  "explanation": "“... olmasının ötesinde ... belgesidir” ifadesi, kitabın roman olmanın yanı sıra toplumsal belge değeri taşıdığını söyler."
  },
  {
   "id": "tr196",
   "subject": "turkce",
   "topic": "Paragraf",
-  "q": "“Bu kitap, bir gençlik romanı olmasının ötesinde, bir dönemin toplumsal belgesidir.” cümlesinde yazar kitap için ne söylemektedir?",
-  "options": [
-   "Hem edebî hem tarihî değer taşıdığını",
-   "Gereğinden çok kısa olduğunu",
-   "Hiçbir değerinin bulunmadığını",
-   "Yalnızca gençlere uygun olduğunu",
-   "Okunmayacak kadar sıkıcı olduğunu"
-  ],
-  "answer": 0,
-  "explanation": "“... olmasının ötesinde ... belgesidir” ifadesi, kitabın roman olmanın yanı sıra toplumsal belge değeri taşıdığını söyler."
- },
- {
-  "id": "tr197",
-  "subject": "turkce",
-  "topic": "Paragraf",
   "q": "“Sabır, acı bir köktür ama meyvesi tatlıdır.” sözünde asıl anlatılmak istenen nedir?",
   "options": [
-   "Meyvelerin acı olduğu",
+   "Sabrın zor olduğu ama güzel sonuç verdiği",
    "Tatlı yemenin sağlıksız olduğu",
+   "Meyvelerin acı olduğu",
    "Köklerin yararsız olduğu",
-   "Sabırsız insanların mutlu olduğu",
-   "Sabrın zor olduğu ama güzel sonuç verdiği"
+   "Sabırsız insanların mutlu olduğu"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "Söz, benzetmeyle sabrın zorluğunu (acı kök) ve sonucunun güzelliğini (tatlı meyve) anlatır."
  },
  {
-  "id": "tr198",
+  "id": "tr197",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Çocuklar bahçede top oynadı.” cümlesinin yüklemi nedir?",
   "options": [
    "Çocuklar",
-   "Oynadı",
    "Çocuklar bahçede",
+   "Bahçede",
    "Top",
-   "Bahçede"
+   "Oynadı"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Cümlenin yüklemi yargıyı bildiren “oynadı” sözcüğüdür."
  },
  {
-  "id": "tr199",
+  "id": "tr198",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Kitabı masaya koydu.” cümlesinde “masaya” sözcüğü hangi görevdedir?",
   "options": [
    "Özne (fail)",
    "Dolaylı tümleç",
-   "Nesne (belirtili)",
+   "Zarf tümleci",
    "Yüklem (fiil)",
-   "Zarf tümleci"
+   "Nesne (belirtili)"
   ],
   "answer": 1,
   "explanation": "“Nereye koydu?” sorusunun cevabı olan “masaya” yönelme durumundaki dolaylı tümleçtir."
  },
  {
-  "id": "tr200",
+  "id": "tr199",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Aniden yağmur başladı.” cümlesinde “aniden” sözcüğü hangi görevdedir?",
   "options": [
-   "Sıfat (ön ad)",
-   "İsim (ad)",
+   "Bağlaç (ve, ama)",
    "Zarf (durum zarfı)",
+   "İsim (ad)",
    "Edat (ilgeç)",
-   "Bağlaç (ve, ama)"
+   "Sıfat (ön ad)"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "“Aniden”, eylemin nasıl gerçekleştiğini bildiren durum zarfıdır."
  },
  {
-  "id": "tr201",
+  "id": "tr200",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "Aşağıdakilerden hangisi bir isim tamlamasıdır?",
   "options": [
-   "Okulun bahçesi",
-   "Güzel çiçek",
-   "Kitap okumak",
    "Çok güzel",
-   "Hızlı koşmak"
+   "Hızlı koşmak",
+   "Okulun bahçesi",
+   "Kitap okumak",
+   "Güzel çiçek"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "İsim tamlaması, tamlayan ve tamlananın ek aldığı yapıdır: “okul-un bahçe-si”."
  },
  {
-  "id": "tr202",
+  "id": "tr201",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Koşarak gelen çocuk” söz grubunda “koşarak” hangi eylemsi türündedir?",
@@ -3023,171 +3008,171 @@
    "Zarf-fiil",
    "İsim-fiil",
    "Çekimli fiil",
-   "Sıfat-fiil",
-   "Edat"
+   "Edat",
+   "Sıfat-fiil"
   ],
   "answer": 0,
   "explanation": "“-arak” eki zarf-fiil yapar ve eylemin nasıl yapıldığını anlatır."
  },
  {
-  "id": "tr203",
+  "id": "tr202",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Bahçedeki çiçekler çok güzel kokuyor.” cümlesinin öznesi hangisidir?",
   "options": [
-   "Güzel",
-   "Bahçedeki",
-   "Çok güzel",
    "Çiçekler",
-   "Kokuyor"
+   "Bahçedeki",
+   "Kokuyor",
+   "Güzel",
+   "Çok güzel"
+  ],
+  "answer": 0,
+  "explanation": "Yükleme sorulan “Ne kokuyor?” sorusunun cevabı “çiçekler”dir; özne budur."
+ },
+ {
+  "id": "tr203",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitapçı” sözcüğündeki ek aşağıdakilerden hangisidir?",
+  "options": [
+   "Çokluk eki",
+   "Çekim eki",
+   "Durum eki",
+   "Yapım eki",
+   "İyelik eki"
   ],
   "answer": 3,
-  "explanation": "Yükleme sorulan “Ne kokuyor?” sorusunun cevabı “çiçekler”dir; özne budur."
+  "explanation": "“-cı” eki isimden yeni bir isim (meslek adı) türettiği için yapım ekidir."
  },
  {
   "id": "tr204",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Kitapçı” sözcüğündeki ek aşağıdakilerden hangisidir?",
+  "q": "“Yarın erken kalkacağım.” cümlesinde yüklem hangisidir?",
   "options": [
-   "İyelik eki",
-   "Çokluk eki",
-   "Yapım eki",
-   "Durum eki",
-   "Çekim eki"
+   "Yarın erken",
+   "Erken",
+   "Kalkacağım",
+   "Erken kalkacağım",
+   "Yarın"
   ],
   "answer": 2,
-  "explanation": "“-cı” eki isimden yeni bir isim (meslek adı) türettiği için yapım ekidir."
+  "explanation": "Cümlenin yargı bildiren öğesi “kalkacağım” sözcüğüdür; yüklem budur."
  },
  {
   "id": "tr205",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Yarın erken kalkacağım.” cümlesinde yüklem hangisidir?",
+  "q": "“Çok yorulduğu için erken uyudu.” cümlesindeki anlam ilişkisi nedir?",
   "options": [
-   "Kalkacağım",
-   "Erken kalkacağım",
-   "Erken",
-   "Yarın",
-   "Yarın erken"
+   "Neden-sonuç",
+   "Örnekleme",
+   "Koşul-sonuç",
+   "Amaç-sonuç",
+   "Karşılaştırma"
   ],
   "answer": 0,
-  "explanation": "Cümlenin yargı bildiren öğesi “kalkacağım” sözcüğüdür; yüklem budur."
+  "explanation": "“Çok yorulmak” erken uyumanın nedenidir; bu yüzden neden-sonuç ilişkisi vardır."
  },
  {
   "id": "tr206",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Çok yorulduğu için erken uyudu.” cümlesindeki anlam ilişkisi nedir?",
+  "q": "“Başarılı olmak için çok çalıştı.” cümlesindeki anlam ilişkisi nedir?",
   "options": [
-   "Amaç-sonuç",
+   "Neden-sonuç",
    "Karşılaştırma",
    "Koşul-sonuç",
-   "Neden-sonuç",
-   "Örnekleme"
+   "Amaç-sonuç",
+   "Benzetme"
   ],
   "answer": 3,
-  "explanation": "“Çok yorulmak” erken uyumanın nedenidir; bu yüzden neden-sonuç ilişkisi vardır."
+  "explanation": "“Başarılı olmak” çalışmanın amacıdır; bu yüzden amaç-sonuç ilişkisi vardır."
  },
  {
   "id": "tr207",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Başarılı olmak için çok çalıştı.” cümlesindeki anlam ilişkisi nedir?",
+  "q": "“Hava güzel olursa pikniğe gideriz.” cümlesinde hangi anlam ilişkisi vardır?",
   "options": [
-   "Koşul-sonuç",
-   "Benzetme",
    "Amaç-sonuç",
+   "Örnekleme",
+   "Koşul-sonuç",
    "Neden-sonuç",
    "Karşılaştırma"
   ],
   "answer": 2,
-  "explanation": "“Başarılı olmak” çalışmanın amacıdır; bu yüzden amaç-sonuç ilişkisi vardır."
+  "explanation": "Pikniğe gitmek, havanın güzel olması koşuluna bağlıdır; bu yüzden koşul-sonuç ilişkisi vardır."
  },
  {
   "id": "tr208",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Hava güzel olursa pikniğe gideriz.” cümlesinde hangi anlam ilişkisi vardır?",
+  "q": "“Ali, Ahmet’ten daha hızlı koşuyor.” cümlesinde hangi anlatım yolu kullanılmıştır?",
   "options": [
-   "Karşılaştırma",
-   "Neden-sonuç",
    "Örnekleme",
-   "Amaç-sonuç",
-   "Koşul-sonuç"
+   "Benzetme",
+   "Tanımlama",
+   "Abartma",
+   "Karşılaştırma"
   ],
   "answer": 4,
-  "explanation": "Pikniğe gitmek, havanın güzel olması koşuluna bağlıdır; bu yüzden koşul-sonuç ilişkisi vardır."
+  "explanation": "İki kişi hız bakımından karşılaştırılmıştır; bu yüzden karşılaştırma vardır."
  },
  {
   "id": "tr209",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Ali, Ahmet’ten daha hızlı koşuyor.” cümlesinde hangi anlatım yolu kullanılmıştır?",
+  "q": "“Gözleri iki çift kömür gibi parlıyordu.” cümlesinde hangi söz sanatı vardır?",
   "options": [
-   "Örnekleme",
+   "Konuşturma",
+   "Zıtlık",
+   "Benzetme",
    "Abartma",
-   "Karşılaştırma",
-   "Tanımlama",
-   "Benzetme"
+   "Kişileştirme"
   ],
   "answer": 2,
-  "explanation": "İki kişi hız bakımından karşılaştırılmıştır; bu yüzden karşılaştırma vardır."
+  "explanation": "“Gibi” edatıyla gözler kömüre benzetilmiştir; bu yüzden benzetme vardır."
  },
  {
   "id": "tr210",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "“Gözleri iki çift kömür gibi parlıyordu.” cümlesinde hangi söz sanatı vardır?",
+  "q": "“Rüzgâr, ağaçların yapraklarını yavaşça okşadı.” cümlesinde hangi söz sanatı vardır?",
   "options": [
-   "Benzetme",
+   "Kişileştirme",
    "Zıtlık",
-   "Konuşturma",
    "Abartma",
-   "Kişileştirme"
+   "Konuşturma",
+   "Benzetme"
   ],
   "answer": 0,
-  "explanation": "“Gibi” edatıyla gözler kömüre benzetilmiştir; bu yüzden benzetme vardır."
+  "explanation": "Rüzgâra insana özgü “okşama” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
  },
  {
   "id": "tr211",
   "subject": "turkce",
-  "topic": "Dil Bilgisi",
-  "q": "“Rüzgâr, ağaçların yapraklarını yavaşça okşadı.” cümlesinde hangi söz sanatı vardır?",
+  "topic": "Yazım Kuralları",
+  "q": "Aşağıdaki cümlelerin hangisinde “de” bitişik yazılmalıdır?",
   "options": [
-   "Abartma",
-   "Kişileştirme",
-   "Benzetme",
-   "Konuşturma",
-   "Zıtlık"
+   "Kitap da defter de burada.",
+   "Sende kalem var mı?",
+   "Sen de bizimle gel.",
+   "O da yarın gelecek.",
+   "Ben de geleceğim."
   ],
   "answer": 1,
-  "explanation": "Rüzgâra insana özgü “okşama” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
+  "explanation": "“Sende” sözcüğündeki “-de” bulunma durumu ekidir ve bitişik yazılır. Diğer cümlelerde “de” bağlaçtır ve ayrı yazılır."
  },
  {
   "id": "tr212",
   "subject": "turkce",
   "topic": "Yazım Kuralları",
-  "q": "Aşağıdaki cümlelerin hangisinde “de” bitişik yazılmalıdır?",
-  "options": [
-   "Sen de bizimle gel.",
-   "Kitap da defter de burada.",
-   "Ben de geleceğim.",
-   "Sende kalem var mı?",
-   "O da yarın gelecek."
-  ],
-  "answer": 3,
-  "explanation": "“Sende” sözcüğündeki “-de” bulunma durumu ekidir ve bitişik yazılır. Diğer cümlelerde “de” bağlaçtır ve ayrı yazılır."
- },
- {
-  "id": "tr213",
-  "subject": "turkce",
-  "topic": "Yazım Kuralları",
   "q": "Aşağıdaki cümlelerin hangisinde büyük harfle başlaması gereken bir özel ad vardır?",
   "options": [
-   "Denizin kenarında yürüdük.",
    "Dağın eteğinde konakladık.",
    "Ormanın içinde dolaştık.",
+   "Denizin kenarında yürüdük.",
    "Kızılırmak’ın kenarında dinlendik.",
    "Gölün kıyısında oturduk."
   ],
@@ -3195,183 +3180,183 @@
   "explanation": "Kızılırmak özel addır ve büyük harfle başlar; diğerleri tür adıdır."
  },
  {
-  "id": "tr214",
+  "id": "tr213",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
   "q": "“Güzel” sözcüğü hangisinde isim olarak kullanılmıştır?",
   "options": [
    "Güzel şarkılar dinledik.",
+   "Güzel bir gün geçirdik.",
    "Çok güzel yazıyor.",
-   "Güzel çiçekler aldı.",
    "Güzel, her zaman kazanır.",
-   "Güzel bir gün geçirdik."
+   "Güzel çiçekler aldı."
   ],
   "answer": 3,
   "explanation": "İlk cümlede “güzel” bir varlığı tek başına adlandırmıştır; bu yüzden isim olarak kullanılmıştır. Diğerlerinde sıfat veya zarftır."
  },
  {
-  "id": "tr215",
+  "id": "tr214",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
   "q": "“Dünkü toplantıda herkes fikrini açıkça söyledi.” cümlesinde “açıkça” sözcüğünün yakın anlamlısı hangisidir?",
   "options": [
-   "Çekinmeden",
    "Alçak sesle",
    "Sonradan",
    "Zorunlu olarak",
+   "Çekinmeden",
    "Gizlice"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "“Açıkça” sözcüğü saklamadan, çekinmeden anlamına gelir; bu yüzden “çekinmeden” yakın anlamlıdır."
+ },
+ {
+  "id": "tr215",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Sönük” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Parlak",
+   "Mat",
+   "Karanlık",
+   "Silik",
+   "Soluk"
+  ],
+  "answer": 0,
+  "explanation": "Sönük sözcüğünün karşıtı canlı ve ışıltılı anlamındaki “parlak”tır."
  },
  {
   "id": "tr216",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
-  "q": "“Sönük” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "q": "“Cömert” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
   "options": [
-   "Soluk",
-   "Parlak",
-   "Karanlık",
-   "Silik",
-   "Mat"
+   "Zengin",
+   "Cimri",
+   "Bilgin",
+   "Çalışkan",
+   "Nazik"
   ],
   "answer": 1,
-  "explanation": "Sönük sözcüğünün karşıtı canlı ve ışıltılı anlamındaki “parlak”tır."
+  "explanation": "Cömert, vermekten çekinmeyen kişidir; karşıtı elindekini harcamak istemeyen “cimri”dir."
  },
  {
   "id": "tr217",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
-  "q": "“Cömert” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "q": "“Kalbi çok temizdir.” cümlesinde “temiz” sözcüğü hangi anlamda kullanılmıştır?",
   "options": [
-   "Çalışkan",
-   "Nazik",
-   "Bilgin",
-   "Zengin",
-   "Cimri"
+   "Zıt anlamlı olarak",
+   "Terim anlamında",
+   "Eş sesli olarak",
+   "Gerçek anlamda",
+   "Mecaz anlamda"
   ],
   "answer": 4,
-  "explanation": "Cömert, vermekten çekinmeyen kişidir; karşıtı elindekini harcamak istemeyen “cimri”dir."
+  "explanation": "Burada “temiz”, kirsiz değil “iyi niyetli” anlamında kullanılmıştır; bu yüzden mecaz anlamdır."
  },
  {
   "id": "tr218",
   "subject": "turkce",
   "topic": "Sözcükte Anlam",
-  "q": "“Kalbi çok temizdir.” cümlesinde “temiz” sözcüğü hangi anlamda kullanılmıştır?",
+  "q": "“Baharın gelmesiyle doğa uyandı.” cümlesinde hangi söz sanatı vardır?",
   "options": [
-   "Zıt anlamlı olarak",
-   "Eş sesli olarak",
-   "Mecaz anlamda",
-   "Terim anlamında",
-   "Gerçek anlamda"
+   "Konuşturma",
+   "Abartma",
+   "Kişileştirme",
+   "Karşıtlık",
+   "Benzetme"
   ],
   "answer": 2,
-  "explanation": "Burada “temiz”, kirsiz değil “iyi niyetli” anlamında kullanılmıştır; bu yüzden mecaz anlamdır."
+  "explanation": "Doğaya insana özgü “uyanma” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
  },
  {
   "id": "tr219",
   "subject": "turkce",
-  "topic": "Sözcükte Anlam",
-  "q": "“Baharın gelmesiyle doğa uyandı.” cümlesinde hangi söz sanatı vardır?",
+  "topic": "Cümle Bilgisi",
+  "q": "“Yarın hava soğuk olacakmış.” cümlesi anlamca hangisidir?",
   "options": [
-   "Kişileştirme",
-   "Karşıtlık",
-   "Benzetme",
-   "Abartma",
-   "Konuşturma"
+   "Öğrenilen bir bilgiyi aktarır",
+   "Bir istek bildirir",
+   "Kesin bir emir verir",
+   "Bir şart ortaya koyar",
+   "Bir soru sorar"
   ],
   "answer": 0,
-  "explanation": "Doğaya insana özgü “uyanma” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
+  "explanation": "“-mış” eki duyulan ya da öğrenilen bir bilginin aktarıldığını gösterir."
  },
  {
   "id": "tr220",
   "subject": "turkce",
   "topic": "Cümle Bilgisi",
-  "q": "“Yarın hava soğuk olacakmış.” cümlesi anlamca hangisidir?",
+  "q": "“Lütfen kapıyı kapatır mısın?” cümlesi hangi anlamı taşır?",
   "options": [
-   "Bir soru sorar",
-   "Bir istek bildirir",
-   "Kesin bir emir verir",
-   "Bir şart ortaya koyar",
-   "Öğrenilen bir bilgiyi aktarır"
+   "Övgü",
+   "Emir",
+   "Soru",
+   "Şart",
+   "İstek"
   ],
   "answer": 4,
-  "explanation": "“-mış” eki duyulan ya da öğrenilen bir bilginin aktarıldığını gösterir."
+  "explanation": "Soru biçimi taşısa da cümleyle nazik bir istek bildirilmiştir."
  },
  {
   "id": "tr221",
   "subject": "turkce",
   "topic": "Cümle Bilgisi",
-  "q": "“Lütfen kapıyı kapatır mısın?” cümlesi hangi anlamı taşır?",
+  "q": "“Kitabı okuyup bitirince bana ver.” cümlesinde kaç yüklem vardır?",
   "options": [
-   "İstek",
-   "Övgü",
-   "Şart",
-   "Emir",
-   "Soru"
+   "1",
+   "0",
+   "4",
+   "3",
+   "2"
   ],
   "answer": 0,
-  "explanation": "Soru biçimi taşısa da cümleyle nazik bir istek bildirilmiştir."
+  "explanation": "“Okuyup” ve “bitirince” zarf-fiildir, yüklem değildir. Cümlenin tek yüklemi “ver”dir."
  },
  {
   "id": "tr222",
   "subject": "turkce",
   "topic": "Cümle Bilgisi",
-  "q": "“Kitabı okuyup bitirince bana ver.” cümlesinde kaç yüklem vardır?",
+  "q": "“Çocuklar bahçede oynarken yağmur başladı.” cümlesi yapısına göre nasıl bir cümledir?",
   "options": [
-   "4",
-   "0",
-   "1",
-   "3",
-   "2"
+   "Bağlı cümle",
+   "Eksiltili cümle",
+   "Birleşik cümle",
+   "Sıralı cümle",
+   "Basit cümle"
   ],
   "answer": 2,
-  "explanation": "“Okuyup” ve “bitirince” zarf-fiildir, yüklem değildir. Cümlenin tek yüklemi “ver”dir."
+  "explanation": "Zarf-fiil ekiyle kurulan yan cümle (oynarken) taşıdığı için birleşik cümledir."
  },
  {
   "id": "tr223",
   "subject": "turkce",
-  "topic": "Cümle Bilgisi",
-  "q": "“Çocuklar bahçede oynarken yağmur başladı.” cümlesi yapısına göre nasıl bir cümledir?",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Bu konuda daha detaylı bilgi almak istiyorum.” cümlesinde hangi sorun vardır?",
   "options": [
-   "Sıralı cümle",
-   "Eksiltili cümle",
-   "Basit cümle",
-   "Bağlı cümle",
-   "Birleşik cümle"
+   "Gereksiz sözcük kullanımı",
+   "Anlam belirsizliği",
+   "Özne-yüklem uyumsuzluğu",
+   "Mantık hatası",
+   "Yabancı sözcük kullanımı"
   ],
   "answer": 4,
-  "explanation": "Zarf-fiil ekiyle kurulan yan cümle (oynarken) taşıdığı için birleşik cümledir."
+  "explanation": "“Detay” yabancı kökenli bir sözcüktür; Türkçe karşılığı “ayrıntı”dır."
  },
  {
   "id": "tr224",
   "subject": "turkce",
   "topic": "Anlatım Bozukluğu",
-  "q": "“Bu konuda daha detaylı bilgi almak istiyorum.” cümlesinde hangi sorun vardır?",
+  "q": "“Yarın okula geri dönmeliyiz.” cümlesindeki bozukluk nedir?",
   "options": [
-   "Yabancı sözcük kullanımı",
-   "Gereksiz sözcük kullanımı",
-   "Mantık hatası",
+   "Gereksiz sözcük",
+   "Yanlış sözcük seçimi",
+   "Ek eksikliği",
    "Anlam belirsizliği",
    "Özne-yüklem uyumsuzluğu"
   ],
   "answer": 0,
-  "explanation": "“Detay” yabancı kökenli bir sözcüktür; Türkçe karşılığı “ayrıntı”dır."
- },
- {
-  "id": "tr225",
-  "subject": "turkce",
-  "topic": "Anlatım Bozukluğu",
-  "q": "“Yarın okula geri dönmeliyiz.” cümlesindeki bozukluk nedir?",
-  "options": [
-   "Özne-yüklem uyumsuzluğu",
-   "Gereksiz sözcük",
-   "Anlam belirsizliği",
-   "Ek eksikliği",
-   "Yanlış sözcük seçimi"
-  ],
-  "answer": 1,
   "explanation": "“Dönmek” eylemi zaten geriye gitmeyi anlatır; “geri” sözcüğü gereksizdir."
  },
  {

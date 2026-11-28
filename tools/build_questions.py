@@ -65,6 +65,7 @@ def _apply_fixes(rows):
         _FIXED["n"] += 1
     return rows
 REMOVE_STEMS = (
+    "“Ali okula giderken yolda eski bir arkadaşıyla",
     "Lozan Barış Antlaşması hangi tarihte", "İstanbul’un fethi hangi padişah döneminde", "Harf Devrimi (yeni Türk harflerinin",
     "Türkiye’nin en büyük gölü aşağıdakilerden", "Güzellik, sanat ve zevk", "İslam’da günlük farz namaz",
     "Aşağıdakilerden hangisi doğru yazılmıştır?",
