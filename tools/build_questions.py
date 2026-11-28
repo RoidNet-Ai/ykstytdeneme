@@ -33,6 +33,20 @@ from content_tr9 import TR9
 MATH = MATH + M2 + MB + M3 + M4 + M5 + M6
 TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9
 import re
+NEW_DUP = (
+ "Cumhuriyet hangi tarihte ilan", "Harf Devrimi ile Latin harflerine", "Soyadı Kanunu hangi yıl kabul",
+ "Türkiye’nin en uzun akarsuyu hangisidir", "Türkiye’nin en yüksek dağı hangisidir", "Türkiye’nin yüzölçümü bakımından",
+ "“Her şeyin ilk maddesi sudur”", "Osmanlı Devleti’nin kurucusu kabul edilen bey", "Türkiye’nin en kalabalık nüfuslu",
+ "Güzellik ve sanat sorunlarıyla", "Birinci Dünya Savaşı’nı sona erdiren", "İstanbul’un fethi hangi padişah zamanında",
+ "Türkiye Büyük Millet Meclisi hangi tarihte",  "Bir atomun çekirdeğinde bulunan yüksüz", "Atomun çekirdeğinde bulunan yüksüz",
+ "Aşağıdakilerden hangisi saf madde değil, karışımdır", "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi söylenebilir",
+ "Aşağıdakilerden hangisi DNA’nın yapısında bulunan bazlardan biri değildir", "Hücrede enerji üretiminin gerçekleştiği organel",
+ "Hücrede protein sentezinin gerçekleştiği", "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesine",
+ "Elektrik devresinde ampermetre nasıl",
+)
+def _nd(rows, dup_ok=()):
+    return [r for r in rows if not any(r[1].startswith(s) for s in NEW_DUP)]
+SOS7 = _nd(SOS7); SOS8 = _nd(SOS8); FEN5 = _nd(FEN5); FEN6 = _nd(FEN6)
 from audit_fixes import FIXES
 _FIXED = {"n": 0, "miss": []}
 def _apply_fixes(rows):
@@ -48,6 +62,8 @@ def _apply_fixes(rows):
         _FIXED["n"] += 1
     return rows
 REMOVE_STEMS = (
+    "Lozan Barış Antlaşması hangi tarihte", "İstanbul’un fethi hangi padişah döneminde", "Harf Devrimi (yeni Türk harflerinin",
+    "Türkiye’nin en büyük gölü aşağıdakilerden", "Güzellik, sanat ve zevk", "İslam’da günlük farz namaz",
     "Aşağıdakilerden hangisi doğru yazılmıştır?",
     "Aşağıdaki sözcüklerin hangisi doğru yazılmıştır?",
     "Aşağıdaki sözcüklerden hangisi doğru yazılmıştır?",

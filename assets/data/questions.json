@@ -8238,1106 +8238,1016 @@
   "id": "sb084",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "İstanbul’un fethi hangi padişah döneminde gerçekleşmiştir?",
-  "options": [
-   "I. Bayezid",
-   "II. Mehmet (Fatih)",
-   "I. Murat",
-   "Yavuz Sultan Selim",
-   "Kanuni Sultan Süleyman"
-  ],
-  "answer": 1,
-  "explanation": "İstanbul 29 Mayıs 1453’te II. Mehmet tarafından fethedilmiştir. Bu olay genellikle Orta Çağ’ın sonu ve Yeni Çağ’ın başlangıcı sayılır."
- },
- {
-  "id": "sb085",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Aşağıdakilerden hangisi Osmanlı’da Lale Devri’nde görülen gelişmelerden biridir?",
   "options": [
-   "Tanzimat Fermanı’nın ilanı",
-   "İlk matbaanın kurulması",
-   "Cumhuriyet’in ilanı",
    "Sened-i İttifak’ın imzalanması",
-   "Kanun-i Esasi’nin ilanı"
+   "İlk matbaanın kurulması",
+   "Tanzimat Fermanı’nın ilanı",
+   "Kanun-i Esasi’nin ilanı",
+   "Cumhuriyet’in ilanı"
   ],
   "answer": 1,
   "explanation": "Lale Devri’nde (1718 - 1730) İbrahim Müteferrika, Osmanlı’da Türkçe ilk matbaayı kurmuştur."
  },
  {
-  "id": "sb086",
+  "id": "sb085",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Birinci Dünya Savaşı sonunda Osmanlı Devleti’nin imzaladığı ateşkes antlaşması aşağıdakilerden hangisidir?",
   "options": [
-   "Ankara Antlaşması",
-   "Lozan Antlaşması",
    "Sevr Antlaşması",
    "Mondros Ateşkes Antlaşması",
-   "Mudanya Ateşkesi"
+   "Mudanya Ateşkesi",
+   "Ankara Antlaşması",
+   "Lozan Antlaşması"
+  ],
+  "answer": 1,
+  "explanation": "Osmanlı Devleti 30 Ekim 1918’de Mondros Ateşkes Antlaşması’nı imzaladı. Sevr 1920, Lozan 1923 tarihlidir."
+ },
+ {
+  "id": "sb086",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tarih bilimi, olayları incelerken hangi yöntemi kullanır?",
+  "options": [
+   "Yalnızca efsanelere dayanır",
+   "Yalnızca tahmin yürütür",
+   "Yalnızca deney yaparak inceler",
+   "Belgeleri karşılaştırarak yorumlar",
+   "Yalnızca gözleme dayanır"
   ],
   "answer": 3,
-  "explanation": "Osmanlı Devleti 30 Ekim 1918’de Mondros Ateşkes Antlaşması’nı imzaladı. Sevr 1920, Lozan 1923 tarihlidir."
+  "explanation": "Tarihçi, yazılı ve sözlü kaynakları, kalıntıları ve belgeleri karşılaştırarak geçmişi yorumlar. Olaylar yeniden deneylenemediğinden deney yöntemi kullanılamaz."
  },
  {
   "id": "sb087",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Lozan Barış Antlaşması hangi tarihte imzalanmıştır?",
+  "q": "Aşağıdakilerden hangisi “birincil (asıl) kaynak” sayılır?",
   "options": [
-   "10 Ağustos 1920",
-   "30 Ekim 1918",
-   "11 Ekim 1922",
-   "24 Temmuz 1923",
-   "29 Ekim 1923"
+   "Olayla ilgili bir roman",
+   "Sonradan yazılmış ders kitabı",
+   "Bir belgesel filmin yorumu",
+   "Olayı yaşayan birinin yazdığı günlük",
+   "Bir gazete köşe yazısı"
   ],
   "answer": 3,
-  "explanation": "Lozan Barış Antlaşması 24 Temmuz 1923’te imzalanmıştır. Türkiye’nin tam bağımsızlığı bu antlaşmayla uluslararası alanda kabul edilmiştir."
+  "explanation": "Olay döneminde, olayı yaşayanlar tarafından üretilen belgeler birincil kaynaktır. Sonradan yazılmış eserler ikincil kaynaktır."
  },
  {
   "id": "sb088",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Tarih bilimi, olayları incelerken hangi yöntemi kullanır?",
-  "options": [
-   "Belgeleri karşılaştırarak yorumlar",
-   "Yalnızca deney yaparak inceler",
-   "Yalnızca tahmin yürütür",
-   "Yalnızca efsanelere dayanır",
-   "Yalnızca gözleme dayanır"
-  ],
-  "answer": 0,
-  "explanation": "Tarihçi, yazılı ve sözlü kaynakları, kalıntıları ve belgeleri karşılaştırarak geçmişi yorumlar. Olaylar yeniden deneylenemediğinden deney yöntemi kullanılamaz."
- },
- {
-  "id": "sb089",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Aşağıdakilerden hangisi “birincil (asıl) kaynak” sayılır?",
-  "options": [
-   "Sonradan yazılmış ders kitabı",
-   "Olayı yaşayan birinin yazdığı günlük",
-   "Bir gazete köşe yazısı",
-   "Bir belgesel filmin yorumu",
-   "Olayla ilgili bir roman"
-  ],
-  "answer": 1,
-  "explanation": "Olay döneminde, olayı yaşayanlar tarafından üretilen belgeler birincil kaynaktır. Sonradan yazılmış eserler ikincil kaynaktır."
- },
- {
-  "id": "sb090",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Yazının icadı ile başlayan döneme ne ad verilir?",
   "options": [
    "Tarih çağları",
-   "Cilalı taş devri",
    "Tarih öncesi",
    "Neolitik",
+   "Cilalı taş devri",
    "Paleolitik"
   ],
   "answer": 0,
   "explanation": "İnsanlığın yazıyı kullanmaya başlamasıyla tarih çağları başlar. Öncesi tarih öncesi dönemdir. Sümerlerin yazıyı icadı bu başlangıç olarak kabul edilir."
  },
  {
-  "id": "sb091",
+  "id": "sb089",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "İnsanın yerleşik hayata geçişi ve tarıma başlaması hangi dönemde gerçekleşmiştir?",
   "options": [
    "Paleolitik Dönem",
    "Neolitik (Cilalı Taş) Dönemi",
-   "Tunç Çağı",
    "Orta Çağ",
-   "Demir Çağı"
+   "Demir Çağı",
+   "Tunç Çağı"
   ],
   "answer": 1,
   "explanation": "Tarımın başlaması, hayvanların evcilleştirilmesi ve yerleşik hayat Neolitik dönemde görülür."
  },
  {
-  "id": "sb092",
+  "id": "sb090",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Aşağıdakilerden hangisi Anadolu’da kurulan ilk uygarlıklardan biridir?",
   "options": [
-   "Mısırlılar",
    "Hititler",
    "Fenikeliler",
-   "Persler",
-   "Sümerler"
+   "Sümerler",
+   "Mısırlılar",
+   "Persler"
+  ],
+  "answer": 0,
+  "explanation": "Hititler MÖ 2. binyılda Anadolu’da (Hattuşa) devlet kurmuştur. Sümerler Mezopotamya’da, Mısırlılar Nil’de gelişmiştir."
+ },
+ {
+  "id": "sb091",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tarihte ilk yazılı antlaşma olarak bilinen Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Sümerler ile Akadlar",
+   "Hititler ile Mısırlılar",
+   "Persler ile Yunanlılar",
+   "Asurlular ile Babilliler",
+   "Romalılar ile Kartacalılar"
   ],
   "answer": 1,
-  "explanation": "Hititler MÖ 2. binyılda Anadolu’da (Hattuşa) devlet kurmuştur. Sümerler Mezopotamya’da, Mısırlılar Nil’de gelişmiştir."
+  "explanation": "Kadeş Antlaşması (MÖ 1280 civarı) Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses arasında yapılmıştır."
+ },
+ {
+  "id": "sb092",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Para ilk olarak hangi uygarlık tarafından kullanılmıştır?",
+  "options": [
+   "Frigler",
+   "Lidyalılar",
+   "İyonlar",
+   "Urartular",
+   "Hititler"
+  ],
+  "answer": 1,
+  "explanation": "Anadolu’da Lidyalılar madeni parayı ilk kullanan uygarlıktır. Ayrıca Kral Yolu’nu da inşa etmişlerdir."
  },
  {
   "id": "sb093",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Tarihte ilk yazılı antlaşma olarak bilinen Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+  "q": "Osmanlı Devleti’nde devlet adamı yetiştirmek amacıyla kurulan ve devşirme çocukların eğitildiği saray okulu aşağıdakilerden hangisidir?",
   "options": [
-   "Persler ile Yunanlılar",
-   "Romalılar ile Kartacalılar",
-   "Hititler ile Mısırlılar",
-   "Asurlular ile Babilliler",
-   "Sümerler ile Akadlar"
+   "Sıbyan mektebi",
+   "Darülfünun",
+   "Enderun",
+   "Rüştiye",
+   "Medrese"
   ],
   "answer": 2,
-  "explanation": "Kadeş Antlaşması (MÖ 1280 civarı) Hitit Kralı III. Hattuşili ile Mısır Firavunu II. Ramses arasında yapılmıştır."
+  "explanation": "Enderun, Osmanlı’da devlet adamı ve saray görevlisi yetiştiren saray okuludur."
  },
  {
   "id": "sb094",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Para ilk olarak hangi uygarlık tarafından kullanılmıştır?",
-  "options": [
-   "İyonlar",
-   "Urartular",
-   "Hititler",
-   "Frigler",
-   "Lidyalılar"
-  ],
-  "answer": 4,
-  "explanation": "Anadolu’da Lidyalılar madeni parayı ilk kullanan uygarlıktır. Ayrıca Kral Yolu’nu da inşa etmişlerdir."
- },
- {
-  "id": "sb095",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Osmanlı Devleti’nde devlet adamı yetiştirmek amacıyla kurulan ve devşirme çocukların eğitildiği saray okulu aşağıdakilerden hangisidir?",
-  "options": [
-   "Rüştiye",
-   "Enderun",
-   "Medrese",
-   "Darülfünun",
-   "Sıbyan mektebi"
-  ],
-  "answer": 1,
-  "explanation": "Enderun, Osmanlı’da devlet adamı ve saray görevlisi yetiştiren saray okuludur."
- },
- {
-  "id": "sb096",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Osmanlı’da ilk kez bir fermanla vatandaşlara can, mal ve ırz güvenliği sağlayan padişah fermanı hangisidir?",
   "options": [
-   "Sened-i İttifak",
    "Mudanya Mütarekesi",
-   "Kanun-i Esasi",
+   "Sened-i İttifak",
    "Islahat Fermanı",
+   "Kanun-i Esasi",
    "Tanzimat Fermanı"
   ],
   "answer": 4,
   "explanation": "Tanzimat Fermanı (1839) can, mal ve namus güvenliği ile vergi ve askerlik düzenlemeleri getirmiştir."
  },
  {
-  "id": "sb097",
+  "id": "sb095",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Osmanlı’da ilk anayasa olan Kanun-i Esasi hangi padişah zamanında ilan edilmiştir?",
   "options": [
-   "Abdülmecit",
-   "Mehmet Reşat",
-   "II. Mahmut",
    "Abdülaziz",
-   "II. Abdülhamit"
+   "II. Abdülhamit",
+   "II. Mahmut",
+   "Mehmet Reşat",
+   "Abdülmecit"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "Kanun-i Esasi 1876’da II. Abdülhamit döneminde ilan edilmiştir ve I. Meşrutiyet’i başlatmıştır."
  },
  {
-  "id": "sb098",
+  "id": "sb096",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Cumhuriyet’in ilan edildiği tarih aşağıdakilerden hangisidir?",
   "options": [
    "24 Temmuz 1923",
-   "23 Nisan 1920",
-   "29 Ekim 1923",
    "3 Mart 1924",
-   "30 Ağustos 1922"
+   "30 Ağustos 1922",
+   "23 Nisan 1920",
+   "29 Ekim 1923"
   ],
-  "answer": 2,
+  "answer": 4,
   "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923’te ilan edilmiş ve Mustafa Kemal ilk Cumhurbaşkanı seçilmiştir."
  },
  {
-  "id": "sb099",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Harf Devrimi (yeni Türk harflerinin kabulü) hangi yıl yapılmıştır?",
-  "options": [
-   "1934",
-   "1938",
-   "1928",
-   "1923",
-   "1925"
-  ],
-  "answer": 2,
-  "explanation": "Yeni Türk harflerini kabul eden kanun 1 Kasım 1928’de çıkarılmıştır."
- },
- {
-  "id": "sb100",
+  "id": "sb097",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Soyadı Kanunu hangi yılda çıkarılmıştır?",
   "options": [
-   "1938",
+   "1925",
    "1928",
    "1923",
-   "1925",
+   "1938",
    "1934"
   ],
   "answer": 4,
   "explanation": "Soyadı Kanunu 1934’te kabul edilmiş ve Mustafa Kemal’e “Atatürk” soyadı verilmiştir."
  },
  {
-  "id": "sb101",
+  "id": "sb098",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "23 Nisan 1920’de Ankara’da hangi önemli gelişme yaşanmıştır?",
   "options": [
-   "Cumhuriyet ilan edilmiştir",
    "Sakarya Savaşı yapılmıştır",
-   "Saltanat kaldırılmıştır",
+   "Cumhuriyet ilan edilmiştir",
    "TBMM açılmıştır",
+   "Saltanat kaldırılmıştır",
    "Lozan imzalanmıştır"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Büyük Millet Meclisi 23 Nisan 1920’de Ankara’da açılmıştır ve millî egemenlik anlayışı kurumsallaşmıştır."
  },
  {
-  "id": "sb102",
-  "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin en büyük gölü aşağıdakilerden hangisidir?",
-  "options": [
-   "Van Gölü",
-   "Eğirdir Gölü",
-   "Beyşehir Gölü",
-   "İznik Gölü",
-   "Tuz Gölü"
-  ],
-  "answer": 0,
-  "explanation": "Yüzölçümü bakımından Türkiye’nin en büyük gölü Van Gölü’dür. Tuz Gölü ikincidir."
- },
- {
-  "id": "sb103",
+  "id": "sb099",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Türkiye’nin üç tarafı denizlerle çevrilidir. Aşağıdakilerden hangisi bu denizlerden biri değildir?",
   "options": [
-   "Akdeniz",
+   "Ege Denizi",
+   "Marmara Denizi",
    "Kızıldeniz",
    "Karadeniz",
-   "Ege Denizi",
-   "Marmara Denizi"
+   "Akdeniz"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Türkiye kuzeyde Karadeniz, batıda Ege, güneyde Akdeniz kıyılarına sahiptir. Kızıldeniz sınırında değildir; Marmara iç denizdir."
  },
  {
-  "id": "sb104",
+  "id": "sb100",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’nin yer altı kaynaklarından biri olarak bilinen bor madeninin bol bulunduğu ilimizdir?",
   "options": [
-   "Rize",
-   "Eskişehir",
-   "Edirne",
    "Hatay",
-   "Trabzon"
+   "Edirne",
+   "Rize",
+   "Trabzon",
+   "Eskişehir"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Türkiye dünya bor rezervlerinin büyük bölümüne sahiptir; Eskişehir (Kırka) bor madeninin çıkarıldığı yerlerdendir."
  },
  {
-  "id": "sb105",
+  "id": "sb101",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Tarım ürünlerinden “çay” Türkiye’de en çok hangi bölgede yetişir?",
   "options": [
-   "Karadeniz Bölgesi",
-   "İç Anadolu Bölgesi",
+   "Marmara Bölgesi",
    "Güneydoğu Anadolu Bölgesi",
-   "Doğu Anadolu Bölgesi",
-   "Marmara Bölgesi"
+   "İç Anadolu Bölgesi",
+   "Karadeniz Bölgesi",
+   "Doğu Anadolu Bölgesi"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Çay, bol yağış ve nemli ılıman iklim ister; Doğu Karadeniz kıyılarında (Rize, Trabzon) yetiştirilir."
  },
  {
-  "id": "sb106",
+  "id": "sb102",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi kıta adı değildir?",
   "options": [
    "Akdeniz",
    "Afrika",
-   "Avrupa",
+   "Asya",
    "Avustralya",
-   "Asya"
+   "Avrupa"
   ],
   "answer": 0,
   "explanation": "Akdeniz bir denizdir. Avrupa, Asya, Afrika ve Avustralya kıtalardır."
  },
  {
-  "id": "sb107",
+  "id": "sb103",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Ekvator çizgisi için aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Dünya’yı dikey keser",
-   "Kutup noktalarından geçer",
    "90° enlem çizgisidir",
    "Enlemlerin başlangıç çizgisidir ve 0°dir",
-   "Boylamların başlangıç çizgisidir"
+   "Boylamların başlangıç çizgisidir",
+   "Kutup noktalarından geçer",
+   "Dünya’yı dikey keser"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Ekvator 0° enlem çizgisidir; Dünya’yı kuzey ve güney yarım küre olarak ikiye ayırır."
  },
  {
-  "id": "sb108",
+  "id": "sb104",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Dünya’da Güneş ışınlarının yıl boyunca en dik geldiği kuşak aşağıdakilerden hangisidir?",
   "options": [
-   "Orta kuşak",
    "Kutup daireleri",
    "Ekvator çevresi (Tropikal kuşak)",
    "Güney kutup dairesi",
-   "Kuzey kutbu"
+   "Kuzey kutbu",
+   "Orta kuşak"
   ],
-  "answer": 2,
+  "answer": 1,
   "explanation": "Güneş ışınları dönenceler arasında dik ya da dike yakın gelir; ekvator çevresi yıl boyunca en çok ısı alır."
  },
  {
-  "id": "sb109",
+  "id": "sb105",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Felsefi düşüncenin Antik Yunan’da doğduğu kabul edilen bölge hangisidir?",
   "options": [
-   "Hindistan",
-   "Mısır",
    "İyonya",
    "Çin",
+   "Hindistan",
+   "Mısır",
    "Mezopotamya"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Felsefenin ilk adımları İyonya’da (Anadolu’nun batı kıyıları) Thales ile başlamış sayılır."
  },
  {
-  "id": "sb110",
+  "id": "sb106",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "“Her şeyin ilk maddesi sudur.” diyen ilk çağ filozofu kimdir?",
   "options": [
    "Thales",
-   "Herakleitos",
-   "Platon",
+   "Aristoteles",
    "Sokrates",
-   "Aristoteles"
+   "Herakleitos",
+   "Platon"
   ],
   "answer": 0,
   "explanation": "Thales evrenin ilk maddesinin (arkhe) su olduğunu savunan ilk filozoflardandır."
  },
  {
-  "id": "sb111",
+  "id": "sb107",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Aşağıdakilerden hangisi “mantık” biliminin konusudur?",
   "options": [
    "Evrenin oluşumu",
    "Toplumsal olaylar",
+   "Güzellik anlayışı",
    "Doğru düşünme kurallarının incelenmesi",
-   "Ahlak kuralları",
-   "Güzellik anlayışı"
+   "Ahlak kuralları"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Mantık, doğru akıl yürütmenin ve düşünce kurallarının incelendiği felsefe alanıdır."
  },
  {
-  "id": "sb112",
+  "id": "sb108",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "“Bilmediğimi bilirim.” sözüyle bilinen filozof kimdir?",
   "options": [
+   "Aristoteles",
    "Platon",
    "Sokrates",
    "Thales",
-   "Aristoteles",
    "Pisagor"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Sokrates, bilgisizliğinin farkında olmanın bilgeliğin başlangıcı olduğunu savunmuştur."
  },
  {
-  "id": "sb113",
+  "id": "sb109",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Hz. Muhammed’in Mekke’den Medine’ye göçüne ne ad verilir?",
   "options": [
+   "Mevlid",
    "Bi’setle",
-   "Fetih",
-   "Miraç",
    "Hicret",
-   "Mevlid"
+   "Fetih",
+   "Miraç"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Hz. Muhammed’in 622’de Mekke’den Medine’ye göçüne hicret denir ve Hicri takvimin başlangıcıdır."
  },
  {
-  "id": "sb114",
+  "id": "sb110",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Müslümanların yönelerek namaz kıldıkları yön aşağıdakilerden hangisidir?",
   "options": [
-   "Arafat",
    "Kâbe (kıble)",
+   "Kudüs",
    "Mescid-i Nebevi",
    "Mescid-i Aksa",
-   "Kudüs"
+   "Arafat"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Müslümanlar namazı Mekke’deki Kâbe’ye (kıble) yönelerek kılar."
  },
  {
-  "id": "sb115",
+  "id": "sb111",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Zekât ile ilgili aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Zenginin malından verilen mali bir ibadettir",
-   "Bir tür namaz ibadetidir",
    "Yalnızca oruç ibadetidir",
-   "Sadece Kadir Gecesi’nde verilir",
-   "Yalnızca hac sırasında yapılır"
+   "Bir tür namaz ibadetidir",
+   "Zenginin malından verilen mali bir ibadettir",
+   "Yalnızca hac sırasında yapılır",
+   "Sadece Kadir Gecesi’nde verilir"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation": "Zekât, belli bir miktarın üzerinde malı olan Müslümanların ihtiyaç sahiplerine verdiği mali ibadettir."
  },
  {
-  "id": "sb116",
+  "id": "sb112",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Ramazan ayında tutulan oruç hangi vakitler arasında yapılır?",
   "options": [
    "Öğle ile ikindi arası",
    "İmsak ile akşam (iftar) arası",
-   "Gün batımı ile sabah arası",
    "Yatsı ile sabah arası",
+   "Gün batımı ile sabah arası",
    "Sadece gece"
   ],
   "answer": 1,
   "explanation": "Oruç, imsak vaktinden güneş batıncaya kadar yeme, içme ve yasaklardan uzak durmaktır."
  },
  {
-  "id": "sb117",
+  "id": "sb113",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Göktürk Devleti’nin yazılı belgeleri olan ve Türkçenin bilinen en eski yazılı metinleri sayılan eserler hangileridir?",
   "options": [
-   "Atabetü’l-Hakayık",
-   "Kutadgu Bilig",
    "Divanü Lügati’t-Türk",
+   "Dede Korkut Hikâyeleri",
+   "Kutadgu Bilig",
    "Orhun Yazıtları",
-   "Dede Korkut Hikâyeleri"
+   "Atabetü’l-Hakayık"
   ],
   "answer": 3,
   "explanation": "Göktürklerin dikilen Orhun Yazıtları (Kül Tigin, Bilge Kağan, Tonyukuk), Türkçenin bilinen en eski yazılı belgelerindendir."
  },
  {
-  "id": "sb118",
+  "id": "sb114",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Büyük Hun Devleti’nin ilk kurucusu olarak bilinen hükümdar kimdir?",
   "options": [
-   "Alp Er Tunga",
    "Bumin Kağan",
-   "Attila",
    "Teoman",
-   "Mete Han"
+   "Attila",
+   "Mete Han",
+   "Alp Er Tunga"
+  ],
+  "answer": 1,
+  "explanation": "Büyük Hun Devleti’nin kurucusu Teoman, devleti büyüten ise oğlu Mete Han’dır."
+ },
+ {
+  "id": "sb115",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin Anadolu’ya yerleşmesini başlatan ve kalıcı hâle getiren savaş hangisidir?",
+  "options": [
+   "Malazgirt Savaşı",
+   "Çaldıran Savaşı",
+   "Kosova Savaşı",
+   "Pasinler Savaşı",
+   "Dandanakan Savaşı"
+  ],
+  "answer": 0,
+  "explanation": "1071 Malazgirt Zaferi ile Anadolu kapıları Türklere açılmıştır; sonrasında yerleşme hızlanmıştır."
+ },
+ {
+  "id": "sb116",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu Selçuklu Devleti’nin kurucusu kimdir?",
+  "options": [
+   "Alparslan",
+   "Kutalmışoğlu Süleymanşah",
+   "Melikşah",
+   "Tuğrul Bey",
+   "Çağrı Bey"
+  ],
+  "answer": 1,
+  "explanation": "Anadolu Selçuklu Devleti 1075’te Kutalmışoğlu Süleymanşah tarafından kurulmuştur."
+ },
+ {
+  "id": "sb117",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu’da Türk beyliklerinin ortaya çıkmasında en önemli etken aşağıdakilerden hangisidir?",
+  "options": [
+   "Coğrafi Keşiflerin yapılması",
+   "Matbaanın kurulması ve yayılması",
+   "Sanayi Devrimi’nin başlaması",
+   "Selçuklu’nun zayıflaması ve Moğol baskısı",
+   "Cumhuriyet’in ilan edilmesi"
   ],
   "answer": 3,
-  "explanation": "Büyük Hun Devleti’nin kurucusu Teoman, devleti büyüten ise oğlu Mete Han’dır."
+  "explanation": "Kösedağ Savaşı (1243) sonrası Anadolu Selçuklu zayıflamış, beylikler bağımsızlaşmaya başlamıştır."
+ },
+ {
+  "id": "sb118",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin Balkanlar’daki ilk kalıcı toprak edinmesi hangi beyin dönemindedir?",
+  "options": [
+   "II. Mehmet",
+   "Yıldırım Bayezid",
+   "I. Murat",
+   "Orhan Bey",
+   "Osman Bey"
+  ],
+  "answer": 3,
+  "explanation": "Orhan Bey döneminde Gelibolu (Çimpe Kalesi) alınarak Rumeli’ye geçiş sağlanmıştır."
  },
  {
   "id": "sb119",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Türklerin Anadolu’ya yerleşmesini başlatan ve kalıcı hâle getiren savaş hangisidir?",
+  "q": "Osmanlı Devleti’nde Divan-ı Hümayun’un başkanı kimdir?",
   "options": [
-   "Dandanakan Savaşı",
-   "Kosova Savaşı",
-   "Pasinler Savaşı",
-   "Çaldıran Savaşı",
-   "Malazgirt Savaşı"
+   "Şeyhülislam (müftü)",
+   "Nişancı (tuğra)",
+   "Kazasker (kadı)",
+   "Defterdar (maliye)",
+   "Sadrazam (vezir-i azam)"
   ],
   "answer": 4,
-  "explanation": "1071 Malazgirt Zaferi ile Anadolu kapıları Türklere açılmıştır; sonrasında yerleşme hızlanmıştır."
+  "explanation": "Divan-ı Hümayun’un başkanı sadrazamdır. Padişah adına devlet işlerini yürütür."
  },
  {
   "id": "sb120",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Anadolu Selçuklu Devleti’nin kurucusu kimdir?",
+  "q": "Osmanlı’da toprakların devlet adına işlenmesi ve vergi toplanması için asker ve memurlara verilen gelir kaynağına ne denir?",
   "options": [
-   "Kutalmışoğlu Süleymanşah",
-   "Tuğrul Bey",
-   "Çağrı Bey",
-   "Alparslan",
-   "Melikşah"
+   "Dirlik (tımar)",
+   "Mukataa",
+   "Avarız",
+   "Vakıf",
+   "Cizye"
   ],
   "answer": 0,
-  "explanation": "Anadolu Selçuklu Devleti 1075’te Kutalmışoğlu Süleymanşah tarafından kurulmuştur."
+  "explanation": "Tımar, sipahilere görev karşılığı verilen toprak gelirleridir; Osmanlı’nın toprak ve askerlik sisteminin temelidir."
  },
  {
   "id": "sb121",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Anadolu’da Türk beyliklerinin ortaya çıkmasında en önemli etken aşağıdakilerden hangisidir?",
+  "q": "Osmanlı’da devşirme usulüyle toplanan çocukların yetiştirilerek ordu ve saray görevlerine alınma sistemi hangisidir?",
   "options": [
-   "Sanayi Devrimi’nin başlaması",
-   "Coğrafi Keşiflerin yapılması",
-   "Selçuklu’nun zayıflaması ve Moğol baskısı",
-   "Cumhuriyet’in ilan edilmesi",
-   "Matbaanın kurulması ve yayılması"
+   "İltizam sistemi",
+   "Mukataa sistemi",
+   "Devşirme sistemi",
+   "Vakıf sistemi",
+   "Tımar sistemi"
   ],
   "answer": 2,
-  "explanation": "Kösedağ Savaşı (1243) sonrası Anadolu Selçuklu zayıflamış, beylikler bağımsızlaşmaya başlamıştır."
+  "explanation": "Devşirme, Hristiyan çocukların alınıp Enderun’da yetiştirilmesi ve yeniçeri ocağına katılması sistemidir."
  },
  {
   "id": "sb122",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Osmanlı Devleti’nin Balkanlar’daki ilk kalıcı toprak edinmesi hangi beyin dönemindedir?",
+  "q": "Coğrafi Keşiflerin Osmanlı ekonomisine olumsuz etkisi aşağıdakilerden hangisidir?",
   "options": [
-   "Yıldırım Bayezid",
-   "Orhan Bey",
-   "I. Murat",
-   "Osman Bey",
-   "II. Mehmet"
+   "Tımar sisteminin güçlenmesi",
+   "Ticaret yollarının değişmesi",
+   "Nüfusun hızla artması",
+   "Matbaanın yaygınlaşması",
+   "Toprakların genişlemesi"
   ],
   "answer": 1,
-  "explanation": "Orhan Bey döneminde Gelibolu (Çimpe Kalesi) alınarak Rumeli’ye geçiş sağlanmıştır."
+  "explanation": "Ticaret yolları Akdeniz’den Atlas Okyanusu’na kaydığından Osmanlı’nın gümrük gelirleri azaldı."
  },
  {
   "id": "sb123",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Osmanlı Devleti’nde Divan-ı Hümayun’un başkanı kimdir?",
+  "q": "Osmanlı’da XVIII. yüzyılda kurulan, Batı tarzı teknik eğitim veren askerî mühendis okulu hangisidir?",
   "options": [
-   "Sadrazam (vezir-i azam)",
-   "Şeyhülislam (müftü)",
-   "Kazasker (kadı)",
-   "Nişancı (tuğra)",
-   "Defterdar (maliye)"
+   "Mühendishane-i Humayun",
+   "Enderun",
+   "Darülfünun",
+   "Rüştiye",
+   "Mülkiye"
   ],
   "answer": 0,
-  "explanation": "Divan-ı Hümayun’un başkanı sadrazamdır. Padişah adına devlet işlerini yürütür."
+  "explanation": "Mühendishane-i Humayun (XVIII. yy sonu) Batı tarzı teknik askerî eğitim veren okullardandır. Bu yüzden ordu modernleşmesinin ilk adımlarından biri sayılır."
  },
  {
   "id": "sb124",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Osmanlı’da toprakların devlet adına işlenmesi ve vergi toplanması için asker ve memurlara verilen gelir kaynağına ne denir?",
+  "q": "Millî Mücadele döneminde, düzenli ordunun kuruluşu ile ilgili aşağıdakilerden hangisi doğrudur?",
   "options": [
-   "Cizye",
-   "Dirlik (tımar)",
-   "Vakıf",
-   "Avarız",
-   "Mukataa"
+   "Düzenli ordu hiç kurulmamıştır",
+   "Kuvâ-yi Milliye’nin yerini düzenli ordu almıştır",
+   "Kuvâ-yi Milliye düzenli ordudur",
+   "Yalnızca yabancı komutanlar savaşmıştır",
+   "Kuvâ-yi Milliye tüm cepheleri tek başına kazanmıştır"
   ],
   "answer": 1,
-  "explanation": "Tımar, sipahilere görev karşılığı verilen toprak gelirleridir; Osmanlı’nın toprak ve askerlik sisteminin temelidir."
+  "explanation": "TBMM, Kuvâ-yi Milliye’nin dağınık yapısı yerine düzenli ordu kurmuş; Batı Cephesi’nde bu ordu savaşmıştır."
  },
  {
   "id": "sb125",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Osmanlı’da devşirme usulüyle toplanan çocukların yetiştirilerek ordu ve saray görevlerine alınma sistemi hangisidir?",
+  "q": "Atatürk’ün “Yurtta sulh, cihanda sulh” sözü hangi ilkeyi vurgular?",
   "options": [
-   "Mukataa sistemi",
-   "Devşirme sistemi",
-   "Tımar sistemi",
-   "İltizam sistemi",
-   "Vakıf sistemi"
+   "Halkçılık",
+   "Barışçılık",
+   "Laiklik",
+   "Devletçilik",
+   "İnkılapçılık"
   ],
   "answer": 1,
-  "explanation": "Devşirme, Hristiyan çocukların alınıp Enderun’da yetiştirilmesi ve yeniçeri ocağına katılması sistemidir."
+  "explanation": "Söz, ülkede ve dünyada barışı hedefleyen dış politikanın temelini, yani barışçılığı anlatır."
  },
  {
   "id": "sb126",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Coğrafi Keşiflerin Osmanlı ekonomisine olumsuz etkisi aşağıdakilerden hangisidir?",
-  "options": [
-   "Matbaanın yaygınlaşması",
-   "Tımar sisteminin güçlenmesi",
-   "Toprakların genişlemesi",
-   "Ticaret yollarının değişmesi",
-   "Nüfusun hızla artması"
-  ],
-  "answer": 3,
-  "explanation": "Ticaret yolları Akdeniz’den Atlas Okyanusu’na kaydığından Osmanlı’nın gümrük gelirleri azaldı."
- },
- {
-  "id": "sb127",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Osmanlı’da XVIII. yüzyılda kurulan, Batı tarzı teknik eğitim veren askerî mühendis okulu hangisidir?",
-  "options": [
-   "Darülfünun",
-   "Mülkiye",
-   "Enderun",
-   "Rüştiye",
-   "Mühendishane-i Humayun"
-  ],
-  "answer": 4,
-  "explanation": "Mühendishane-i Humayun (XVIII. yy sonu) Batı tarzı teknik askerî eğitim veren okullardandır. Bu yüzden ordu modernleşmesinin ilk adımlarından biri sayılır."
- },
- {
-  "id": "sb128",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Millî Mücadele döneminde, düzenli ordunun kuruluşu ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "options": [
-   "Kuvâ-yi Milliye tüm cepheleri tek başına kazanmıştır",
-   "Yalnızca yabancı komutanlar savaşmıştır",
-   "Düzenli ordu hiç kurulmamıştır",
-   "Kuvâ-yi Milliye’nin yerini düzenli ordu almıştır",
-   "Kuvâ-yi Milliye düzenli ordudur"
-  ],
-  "answer": 3,
-  "explanation": "TBMM, Kuvâ-yi Milliye’nin dağınık yapısı yerine düzenli ordu kurmuş; Batı Cephesi’nde bu ordu savaşmıştır."
- },
- {
-  "id": "sb129",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Atatürk’ün “Yurtta sulh, cihanda sulh” sözü hangi ilkeyi vurgular?",
-  "options": [
-   "Barışçılık",
-   "İnkılapçılık",
-   "Halkçılık",
-   "Laiklik",
-   "Devletçilik"
-  ],
-  "answer": 0,
-  "explanation": "Söz, ülkede ve dünyada barışı hedefleyen dış politikanın temelini, yani barışçılığı anlatır."
- },
- {
-  "id": "sb130",
-  "subject": "sosyal",
-  "topic": "Tarih",
   "q": "Cumhuriyet döneminde “Medeni Kanun”un kabul edilmesi hangi alanda yapılan bir inkılaptır?",
   "options": [
-   "Askerî",
-   "Ekonomi",
    "Eğitim",
+   "Kültür",
+   "Askerî",
    "Hukuk",
-   "Kültür"
+   "Ekonomi"
   ],
   "answer": 3,
   "explanation": "Medeni Kanun (1926) hukuk alanında inkılaptır; kadın erkek eşitliğini ve laikliği güçlendirir."
  },
  {
-  "id": "sb131",
+  "id": "sb127",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Türkiye’de iklim çeşitliliğinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?",
   "options": [
-   "Ekvatora çok yakın olması",
    "Nüfusun fazla olması",
+   "Yüzölçümünün küçük olması",
    "Yağış rejiminin tek olması",
-   "Yer şekillerinin çeşitli olması",
-   "Yüzölçümünün küçük olması"
+   "Ekvatora çok yakın olması",
+   "Yer şekillerinin çeşitli olması"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Dağların uzanışı, yükselti farkları ve üç tarafın denizlerle çevrili olması farklı iklim tiplerine yol açar."
  },
  {
-  "id": "sb132",
+  "id": "sb128",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "İç Anadolu Bölgesi’nde görülen karasal iklimin özelliği aşağıdakilerden hangisidir?",
   "options": [
    "Her mevsim bol yağış alır",
-   "Yaz ile kış arasında sıcaklık farkı fazladır",
+   "Yıl boyunca sıcaklık aynıdır",
    "Kışlar ılık ve yağışlı geçer",
-   "Yazlar serin ve nemli geçer",
-   "Yıl boyunca sıcaklık aynıdır"
+   "Yaz ile kış arasında sıcaklık farkı fazladır",
+   "Yazlar serin ve nemli geçer"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Karasal iklimde denizin etkisi azdır; yazlar sıcak, kışlar soğuk olur ve yıllık sıcaklık farkı fazladır."
  },
  {
-  "id": "sb133",
+  "id": "sb129",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Türkiye’de nüfusun en yoğun olduğu bölge aşağıdakilerden hangisidir?",
   "options": [
-   "Karadeniz Bölgesi",
-   "Güneydoğu Anadolu Bölgesi",
-   "Doğu Anadolu Bölgesi",
    "Marmara Bölgesi",
-   "Akdeniz Bölgesi"
+   "Akdeniz Bölgesi",
+   "Karadeniz Bölgesi",
+   "Doğu Anadolu Bölgesi",
+   "Güneydoğu Anadolu Bölgesi"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Sanayi, ticaret ve hizmetlerin yoğun olduğu Marmara Bölgesi nüfusu en kalabalık bölgedir."
  },
  {
-  "id": "sb134",
+  "id": "sb130",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi doğal afet sayılmaz?",
   "options": [
-   "Deprem",
-   "Sel",
-   "Heyelan",
    "Çığ",
-   "Trafik kazası"
+   "Sel",
+   "Deprem",
+   "Trafik kazası",
+   "Heyelan"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Doğal afetler doğa olaylarından kaynaklanır. Trafik kazası insan kaynaklı bir olaydır."
  },
  {
-  "id": "sb135",
+  "id": "sb131",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’nin komşu ülkelerinden biridir?",
   "options": [
    "Portekiz",
-   "Mısır",
-   "Libya",
    "Suudi Arabistan",
-   "Gürcistan"
+   "Mısır",
+   "Gürcistan",
+   "Libya"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Türkiye’nin komşuları: Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan (Azerbaycan), İran, Irak, Suriye."
  },
  {
-  "id": "sb136",
+  "id": "sb132",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Kuzey Yarım Küre’de en uzun gece hangi tarihte yaşanır?",
   "options": [
-   "21 Mart",
-   "21-22 Aralık",
-   "1 Ocak",
    "23 Eylül",
-   "21 Haziran"
+   "21-22 Aralık",
+   "21 Haziran",
+   "21 Mart",
+   "1 Ocak"
   ],
   "answer": 1,
   "explanation": "Güneş ışınları 21-22 Aralık’ta Oğlak Dönencesi’ne dik gelir; Kuzey Yarım Küre’de en uzun gece olur."
  },
  {
-  "id": "sb137",
+  "id": "sb133",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Ege Bölgesi’nde yaygın olarak yetiştirilen ürünlerden biri aşağıdakilerden hangisidir?",
   "options": [
    "Muz",
-   "Kayısı",
    "Fındık",
+   "Çay",
    "İncir",
-   "Çay"
+   "Kayısı"
   ],
   "answer": 3,
   "explanation": "İncir, zeytin ve üzüm Ege’nin simgesi tarım ürünlerindendir. Çay ve fındık Karadeniz’de yetişir."
  },
  {
-  "id": "sb138",
+  "id": "sb134",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’de turizmin gelişmesinde etkili olan doğal faktörlerden biridir?",
   "options": [
-   "Yüksek nüfus yoğunluğu",
-   "Uzun sahil şeridi ve ılıman iklim",
-   "Çok sayıda sanayi tesisi",
    "Zengin yer altı kaynakları",
-   "Gelişmiş demir yolu ağı"
+   "Gelişmiş demir yolu ağı",
+   "Yüksek nüfus yoğunluğu",
+   "Çok sayıda sanayi tesisi",
+   "Uzun sahil şeridi ve ılıman iklim"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Kıyılarda deniz-kum-güneş turizmi, ılıman iklim ve uzun sahil şeridi sayesinde gelişmiştir."
  },
  {
-  "id": "sb139",
+  "id": "sb135",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Bilgiyi doğrudan akla dayandıran görüşe ne denir?",
   "options": [
-   "Sofizm (safsata)",
    "Pragmatizm (faydacılık)",
    "Septisizm (şüphecilik)",
    "Ampirizm (deneycilik)",
+   "Sofizm (safsata)",
    "Rasyonalizm (akılcılık)"
   ],
   "answer": 4,
   "explanation": "Rasyonalistler gerçek bilginin kaynağını akıl olarak görür. Ampiristler ise deneyi esas alır."
  },
  {
-  "id": "sb140",
+  "id": "sb136",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Bilginin kaynağını duyu deneyimi olarak gören görüşe ne ad verilir?",
   "options": [
-   "Entüisyonizm",
    "Rasyonalizm",
-   "Septisizm",
    "Ampirizm (deneycilik)",
-   "İdealizm"
+   "Entüisyonizm",
+   "İdealizm",
+   "Septisizm"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Ampirizm, bilginin kaynağının duyular ve gözlem olduğunu savunur."
  },
  {
-  "id": "sb141",
+  "id": "sb137",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Bilginin mümkün olmadığını ya da kesin olamayacağını savunan görüş hangisidir?",
   "options": [
-   "Pozitivizm",
-   "Rasyonalizm",
    "Realizm",
+   "Pozitivizm",
+   "Dogmatizm",
    "Septisizm (şüphecilik)",
-   "Dogmatizm"
+   "Rasyonalizm"
   ],
   "answer": 3,
   "explanation": "Septisizm, kesin bilgiye ulaşmanın imkânsız olduğunu savunur ve şüpheyi esas alır."
  },
  {
-  "id": "sb142",
+  "id": "sb138",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Aşağıdakilerden hangisi “etik” sorulara örnektir?",
   "options": [
-   "Başkasına yalan söylemek doğru mudur?",
    "Güzel nedir?",
-   "Bilgi nasıl elde edilir?",
+   "Başkasına yalan söylemek doğru mudur?",
+   "Hangi çiçek daha hızlı büyür?",
    "Evren neden vardır?",
-   "Hangi çiçek daha hızlı büyür?"
+   "Bilgi nasıl elde edilir?"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Doğru-yanlış, iyi-kötü gibi değer yargılarını sorgulayan sorular etiğin konusudur."
  },
  {
-  "id": "sb143",
-  "subject": "sosyal",
-  "topic": "Felsefe",
-  "q": "Güzellik, sanat ve zevk yargılarını inceleyen felsefe dalı hangisidir?",
-  "options": [
-   "Epistemoloji",
-   "Ontoloji",
-   "Estetik",
-   "Mantık",
-   "Etik"
-  ],
-  "answer": 2,
-  "explanation": "Estetik (güzellik felsefesi), sanat ve güzel kavramlarını inceler."
- },
- {
-  "id": "sb144",
+  "id": "sb139",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Müslümanların yılda bir kez Mekke’de yaptıkları, belirli şartları taşıyanlara farz olan ibadet hangisidir?",
   "options": [
-   "Namaz",
-   "Zekât",
    "Oruç",
    "Kurban",
+   "Namaz",
+   "Zekât",
    "Hac"
   ],
   "answer": 4,
   "explanation": "Hac, belirli zaman ve yerde (Zilhicce, Mekke), sağlık ve mali gücü yetenlere farz olan ibadettir."
  },
  {
-  "id": "sb145",
-  "subject": "sosyal",
-  "topic": "Din Kültürü",
-  "q": "İslam’da günlük farz namaz sayısı kaçtır?",
-  "options": [
-   "5",
-   "6",
-   "4",
-   "7",
-   "3"
-  ],
-  "answer": 0,
-  "explanation": "Günlük farz namazlar: sabah, öğle, ikindi, akşam ve yatsıdır."
- },
- {
-  "id": "sb146",
+  "id": "sb140",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Aşağıdakilerden hangisi “ahlaki bir değer” sayılır?",
   "options": [
-   "Gıybet",
-   "Yalan",
    "İsraf",
+   "Yalan",
    "Hırsızlık",
-   "Doğruluk"
+   "Doğruluk",
+   "Gıybet"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Doğruluk, dürüstlük ve adalet evrensel ahlaki değerlerdir. Diğerleri istenmeyen davranışlardır."
  },
  {
-  "id": "sb147",
+  "id": "sb141",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Atatürk ilkelerinden “halkçılık” aşağıdakilerden hangisini ifade eder?",
   "options": [
-   "Dinin devlet işlerinden ayrılması",
-   "Devletin ekonomiye müdahalesi",
    "Millî egemenlik",
+   "Devletin ekonomiye müdahalesi",
    "Yeniliklere açık olmak",
-   "Hukuk önünde herkesin eşit olması"
+   "Hukuk önünde herkesin eşit olması",
+   "Dinin devlet işlerinden ayrılması"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Halkçılık, sınıf ve ayrıcalık tanımadan herkesin kanun önünde eşit sayılmasıdır."
  },
  {
-  "id": "sb148",
+  "id": "sb142",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Atatürk ilkelerinden “laiklik” aşağıdakilerden hangisini ifade eder?",
   "options": [
-   "Devletin her alanda üretim yapması",
    "Din ve devlet işlerinin ayrılması",
-   "Halkın eşitliği",
    "Millî ekonominin korunması",
+   "Halkın eşitliği",
+   "Devletin her alanda üretim yapması",
    "Barışçı dış politika"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Laiklik, din ve devlet işlerinin birbirinden ayrılması ve vicdan özgürlüğüdür."
  },
  {
-  "id": "sb149",
+  "id": "sb143",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Cumhuriyet döneminde “Tevhid-i Tedrisat Kanunu” hangi ilkeyle doğrudan ilgilidir?",
   "options": [
-   "Barışçılık",
    "Halkçılık",
-   "Devletçilik",
+   "Barışçılık",
    "Laiklik ve eğitimde birlik",
-   "Milliyetçilik"
+   "Milliyetçilik",
+   "Devletçilik"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Tevhid-i Tedrisat, bütün okulları Millî Eğitim Bakanlığı’na bağlayarak eğitimde birlik ve laiklik sağlamıştır."
  },
  {
-  "id": "sb150",
+  "id": "sb144",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "I. Dünya Savaşı’nda Osmanlı Devleti hangi ittifakın yanında yer almıştır?",
   "options": [
-   "Bağdat Paktı",
-   "İtilaf Devletleri",
    "Varşova Paktı",
-   "İttifak Devletleri",
-   "Balkan Antantı"
+   "İtilaf Devletleri",
+   "Balkan Antantı",
+   "Bağdat Paktı",
+   "İttifak Devletleri"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Osmanlı, 1914’te Almanya ve Avusturya-Macaristan’ın yanında savaşa girmiştir."
  },
  {
-  "id": "sb151",
+  "id": "sb145",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Çanakkale Savaşları’nda Türk ordusunun kazandığı başarı sonucunda aşağıdakilerden hangisi gerçekleşmiştir?",
   "options": [
-   "Mondros imzalanmıştır",
-   "Osmanlı savaştan çekilmiştir",
-   "Sevr Antlaşması uygulanmıştır",
    "Boğazlar geçilememiştir",
+   "Mondros imzalanmıştır",
+   "Sevr Antlaşması uygulanmıştır",
+   "Osmanlı savaştan çekilmiştir",
    "Yunan ordusu yenilmiştir"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "1915 Çanakkale Savaşları’nda İtilaf donanması boğazı geçememiş, İstanbul korunmuştur."
  },
  {
-  "id": "sb152",
+  "id": "sb146",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Kurtuluş Savaşı’nın Doğu Cephesi’nde hangi devletle savaşılmıştır?",
   "options": [
    "İngiltere",
    "Yunanistan",
+   "İtalya",
    "Fransa",
-   "Ermenistan",
-   "İtalya"
+   "Ermenistan"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Doğu Cephesi’nde Kâzım Karabekir komutasındaki ordu Ermenistan’a karşı savaşmış, Gümrü Antlaşması imzalanmıştır."
  },
  {
-  "id": "sb153",
+  "id": "sb147",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Batı Cephesi’nde Yunan ordusuna karşı yapılan ve Türk zaferiyle sonuçlanan son büyük meydan savaşı hangisidir?",
   "options": [
+   "Kütahya-Eskişehir Savaşları",
    "Sakarya Meydan Muharebesi",
    "II. İnönü Savaşı",
-   "Kütahya-Eskişehir Savaşları",
-   "Büyük Taarruz",
-   "I. İnönü Savaşı"
+   "I. İnönü Savaşı",
+   "Büyük Taarruz"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "26 Ağustos 1922’de başlayan Büyük Taarruz, 30 Ağustos’ta Başkomutanlık Meydan Muharebesi ile kazanılmıştır."
  },
  {
-  "id": "sb154",
+  "id": "sb148",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Mudanya Ateşkes Antlaşması hangi savaşın sonunda imzalanmıştır?",
   "options": [
    "I. Dünya Savaşı",
-   "Balkan Savaşları",
-   "Çanakkale Savaşı",
    "Kurtuluş Savaşı",
-   "Kırım Savaşı"
+   "Balkan Savaşları",
+   "Kırım Savaşı",
+   "Çanakkale Savaşı"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "11 Ekim 1922’de imzalanan Mudanya Ateşkesi ile askerî mücadele sona ermiş, Doğu Trakya geri alınmıştır."
  },
  {
-  "id": "sb155",
+  "id": "sb149",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aynı boylam üzerinde bulunan iki yerin yerel saatleri hakkında ne söylenebilir?",
   "options": [
-   "Aynıdır",
    "Biri diğerinden 12 saat ileridir",
    "Tarih çizgisi vardır",
-   "Kutuplarda farklıdır",
-   "Farklıdır"
+   "Farklıdır",
+   "Aynıdır",
+   "Kutuplarda farklıdır"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Aynı boylam üzerindeki yerlere Güneş aynı anda doğar; yerel saatleri aynıdır."
  },
  {
-  "id": "sb156",
+  "id": "sb150",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi tabii (doğal) bir göldür?",
   "options": [
    "Karakaya Baraj Gölü",
+   "Hirfanlı Baraj Gölü",
    "Atatürk Barajı Gölü",
    "Van Gölü",
-   "Keban Baraj Gölü",
-   "Hirfanlı Baraj Gölü"
+   "Keban Baraj Gölü"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Van Gölü tektonik kökenli doğal bir göldür. Diğerleri insan yapımı baraj gölleridir."
  },
  {
-  "id": "sb157",
+  "id": "sb151",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Yeryüzünde en geniş alanı kaplayan okyanus hangisidir?",
   "options": [
+   "Arktik Okyanusu",
    "Atlas Okyanusu",
    "Hint Okyanusu",
-   "Arktik Okyanusu",
    "Pasifik (Büyük Okyanus)",
    "Güney Okyanusu"
   ],
@@ -9345,678 +9255,498 @@
   "explanation": "Pasifik Okyanusu, yeryüzünün en geniş ve en derin okyanusudur."
  },
  {
-  "id": "sb158",
+  "id": "sb152",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’nin ihracatında önemli yer tutan tarım ürünlerindendir?",
   "options": [
-   "Baharat",
+   "Kakao",
    "Kauçuk",
    "Hurma",
    "Fındık",
-   "Kakao"
+   "Baharat"
   ],
   "answer": 3,
   "explanation": "Türkiye dünyanın en büyük fındık üreticilerindendir ve fındık ihracatında öne çıkar."
  },
  {
-  "id": "sb159",
+  "id": "sb153",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi yenilenemeyen enerji kaynağıdır?",
   "options": [
    "Güneş",
+   "Biyokütle",
    "Rüzgâr",
-   "Jeotermal",
    "Taş kömürü",
-   "Biyokütle"
+   "Jeotermal"
   ],
   "answer": 3,
   "explanation": "Taş kömürü fosil yakıttır ve milyonlarca yılda oluştuğundan kısa sürede yenilenemez."
  },
  {
-  "id": "sb160",
+  "id": "sb154",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Dağların oluşumunda kıvrılma ve kırılma hareketlerinin etkili olduğu kuvvetler hangileridir?",
   "options": [
    "Dış kuvvetler",
-   "Buzul",
-   "Akarsu",
    "Rüzgâr",
-   "İç kuvvetler"
+   "Buzul",
+   "İç kuvvetler",
+   "Akarsu"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Kıvrılma, kırılma, volkanizma gibi olaylar yerin içinden gelen iç kuvvetlerin sonucudur."
  },
  {
-  "id": "sb161",
+  "id": "sb155",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Platon’un felsefesinde gerçek bilgi nasıl elde edilir?",
   "options": [
-   "Yalnızca duyuları kullanarak",
+   "İdealar âlemini akılla kavrayarak",
    "Deney ve gözlem yaparak",
    "Hayal kurup düşleyerek",
-   "İdealar âlemini akılla kavrayarak",
+   "Yalnızca duyuları kullanarak",
    "Çoğunluğun görüşüne uyarak"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Platon, değişmeyen idealar dünyasının akılla kavranabileceğini savunur."
  },
  {
-  "id": "sb162",
+  "id": "sb156",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Aristoteles’e göre felsefenin başlangıcı nedir?",
   "options": [
-   "Korku",
-   "Zorunluluk",
    "Alışkanlık",
+   "Korku",
    "Şaşma (merak)",
-   "Hırs"
+   "Hırs",
+   "Zorunluluk"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Aristoteles ve Platon, felsefenin “şaşma, merak” ile başladığını söylemiştir."
  },
  {
-  "id": "sb163",
+  "id": "sb157",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Aşağıdakilerden hangisi felsefenin ilk dönemi olan “İlk Çağ” filozoflarından biridir?",
   "options": [
-   "Descartes",
-   "Herakleitos",
    "Hegel",
+   "Kant",
    "Nietzsche",
-   "Kant"
+   "Herakleitos",
+   "Descartes"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Herakleitos, MÖ 6-5. yüzyıl İyonya’lı İlk Çağ filozoflarındandır. Diğerleri modern dönem filozoflarıdır."
  },
  {
-  "id": "sb164",
+  "id": "sb158",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Müslümanların ibadet ettiği yapıya ne ad verilir?",
   "options": [
-   "Mescit (cami)",
    "Tapınak",
-   "Sinagog",
    "Kilise",
-   "Havra"
+   "Havra",
+   "Mescit (cami)",
+   "Sinagog"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Müslümanların toplu ibadet yeri cami ya da mescittir."
  },
  {
-  "id": "sb165",
+  "id": "sb159",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Kur’an’ın tamamının yazılı hâle getirildiği (mushaf hâline getirildiği) dönem hangi halife zamanındadır?",
   "options": [
-   "Hz. Ebû Bekir",
-   "Hz. Hasan",
    "Hz. Muhammed",
    "Hz. Ali",
+   "Hz. Hasan",
+   "Hz. Ebû Bekir",
    "Hz. Muaviye"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation": "Kur’an, Hz. Ebû Bekir döneminde bir araya toplanmış, Hz. Osman döneminde çoğaltılmıştır."
  },
  {
-  "id": "sb166",
+  "id": "sb160",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Hz. Muhammed’in ilk vahyi aldığı yer neresidir?",
   "options": [
-   "Hira Mağarası",
+   "Sevr Mağarası",
+   "Arafat",
    "Medine Mescidi",
    "Kâbe",
-   "Sevr Mağarası",
-   "Arafat"
+   "Hira Mağarası"
   ],
-  "answer": 0,
+  "answer": 4,
   "explanation": "İlk vahiy, Mekke yakınındaki Nur Dağı’nda bulunan Hira Mağarası’nda gelmiştir."
  },
  {
-  "id": "sb167",
+  "id": "sb161",
   "subject": "sosyal",
   "topic": "Din Kültürü",
   "q": "Kur’an’da emredilen ve “güzel davranış, doğruluk, adalet” gibi ilkeleri kapsayan değerler bütününe ne denir?",
   "options": [
    "Moda",
    "Siyaset",
+   "Gelenek",
    "Ahlak",
-   "Hukuk",
-   "Gelenek"
+   "Hukuk"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Ahlak, iyi-kötü, doğru-yanlış gibi değerleri ve davranış ilkelerini kapsar."
  },
  {
-  "id": "sb168",
+  "id": "sb162",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Sakarya Meydan Muharebesi sonrasında Mustafa Kemal’e hangi unvan verilmiştir?",
   "options": [
    "Mareşal",
    "Başkomutan",
-   "Paşa",
    "Hakan",
-   "Gazi"
+   "Gazi",
+   "Paşa"
   ],
-  "answer": 4,
+  "answer": 3,
   "explanation": "Sakarya Zaferi’nden sonra TBMM Mustafa Kemal’e Gazi unvanını ve Mareşal rütbesini vermiştir."
  },
  {
-  "id": "sb169",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Harf Devrimi ile Latin harflerine dayalı yeni Türk alfabesi hangi yıl kabul edilmiştir?",
-  "options": [
-   "1923",
-   "1934",
-   "1928",
-   "1930",
-   "1925"
-  ],
-  "answer": 2,
-  "explanation": "Yeni Türk harfleri 1 Kasım 1928’de kabul edilen kanunla kullanıma girmiştir."
- },
- {
-  "id": "sb170",
+  "id": "sb163",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Kadınlara milletvekili seçme ve seçilme hakkı hangi yıl tanınmıştır?",
   "options": [
-   "1934",
-   "1930",
-   "1926",
    "1923",
-   "1945"
-  ],
-  "answer": 0,
-  "explanation": "Kadınlara 1934’te milletvekili seçme ve seçilme hakkı verilmiştir."
- },
- {
-  "id": "sb171",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
-  "options": [
-   "1928",
    "1934",
-   "1938",
+   "1945",
    "1930",
    "1926"
   ],
   "answer": 1,
-  "explanation": "Soyadı Kanunu 1934’te çıkmıştır ve Mustafa Kemal’e Atatürk soyadı verilmiştir."
+  "explanation": "Kadınlara 1934’te milletvekili seçme ve seçilme hakkı verilmiştir."
  },
  {
-  "id": "sb172",
+  "id": "sb164",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Osmanlı Devleti’nde ilk matbaayı kuran kişi kimdir?",
   "options": [
+   "İbrahim Müteferrika",
    "Mimar Sinan",
-   "Katip Çelebi",
-   "Evliya Çelebi",
    "Piri Reis",
-   "İbrahim Müteferrika"
+   "Evliya Çelebi",
+   "Katip Çelebi"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "İbrahim Müteferrika 1727’de İstanbul’da ilk Türk matbaasını kurmuştur."
  },
  {
-  "id": "sb173",
+  "id": "sb165",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Osmanlı’da Lale Devri hangi padişah döneminde yaşanmıştır?",
   "options": [
-   "II. Abdülhamid",
-   "IV. Murad",
+   "III. Ahmed",
    "Kanuni Sultan Süleyman",
    "II. Mahmud",
-   "III. Ahmed"
+   "II. Abdülhamid",
+   "IV. Murad"
   ],
-  "answer": 4,
+  "answer": 0,
   "explanation": "Lale Devri 1718-1730 arasında III. Ahmed ve Damat İbrahim Paşa döneminde yaşanmıştır."
  },
  {
-  "id": "sb174",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "İstanbul’un fethi hangi padişah zamanında gerçekleşmiştir?",
-  "options": [
-   "I. Bayezid",
-   "I. Murad",
-   "Yavuz Sultan Selim",
-   "II. Murad",
-   "II. Mehmed"
-  ],
-  "answer": 4,
-  "explanation": "İstanbul 29 Mayıs 1453’te II. Mehmed (Fatih) tarafından fethedilmiştir."
- },
- {
-  "id": "sb175",
+  "id": "sb166",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Tanzimat Fermanı hangi yıl ilan edilmiştir?",
   "options": [
-   "1856",
-   "1876",
-   "1908",
    "1839",
-   "1808"
+   "1876",
+   "1856",
+   "1808",
+   "1908"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu) 1839’da Sultan Abdülmecid döneminde Mustafa Reşit Paşa tarafından okunmuştur."
  },
  {
-  "id": "sb176",
-  "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin en uzun akarsuyu hangisidir?",
-  "options": [
-   "Sakarya",
-   "Kızılırmak",
-   "Gediz",
-   "Yeşilırmak",
-   "Fırat"
-  ],
-  "answer": 1,
-  "explanation": "Kızılırmak 1355 km ile Türkiye sınırları içinde doğup denize ulaşan en uzun akarsudur."
- },
- {
-  "id": "sb177",
-  "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin en yüksek dağı hangisidir?",
-  "options": [
-   "Ağrı Dağı",
-   "Kaçkar Dağı",
-   "Uludağ",
-   "Süphan Dağı",
-   "Erciyes Dağı"
-  ],
-  "answer": 0,
-  "explanation": "Ağrı Dağı yaklaşık 5137 m ile Türkiye’nin en yüksek dağıdır."
- },
- {
-  "id": "sb178",
-  "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin yüzölçümü bakımından en büyük gölü hangisidir?",
-  "options": [
-   "Burdur Gölü",
-   "Tuz Gölü",
-   "Beyşehir Gölü",
-   "Eğirdir Gölü",
-   "Van Gölü"
-  ],
-  "answer": 4,
-  "explanation": "Van Gölü Türkiye’nin en büyük gölüdür ve sodalı sudan dolayı tuzludur."
- },
- {
-  "id": "sb179",
+  "id": "sb167",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Türkiye’de en çok yağış alan bölge hangisidir?",
   "options": [
    "Güneydoğu Anadolu Bölgesi",
+   "İç Anadolu Bölgesi",
    "Karadeniz Bölgesi",
    "Akdeniz Bölgesi",
-   "Ege Bölgesi",
-   "İç Anadolu Bölgesi"
+   "Ege Bölgesi"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Karadeniz kıyıları yıl boyu yağış alır ve ülkenin en çok yağış alan bölgesidir."
  },
  {
-  "id": "sb180",
+  "id": "sb168",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Dünya’nın günlük hareketi (dönme) sonucunda aşağıdakilerden hangisi oluşur?",
   "options": [
-   "Gelgit sınırı",
    "Mevsimler",
+   "Gelgit sınırı",
+   "Yıl uzunluğu",
    "Kutup gecesi",
-   "Gece ve gündüz",
-   "Yıl uzunluğu"
+   "Gece ve gündüz"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Dünya’nın kendi ekseni etrafındaki dönmesi gece ve gündüzün oluşmasına neden olur; mevsimler ise yıllık hareketle oluşur."
  },
  {
-  "id": "sb181",
+  "id": "sb169",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi Türkiye’nin komşularından biri değildir?",
   "options": [
-   "İran",
    "Bulgaristan",
-   "Mısır",
    "Irak",
+   "Mısır",
+   "İran",
    "Gürcistan"
   ],
   "answer": 2,
   "explanation": "Türkiye’nin kara komşuları Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Nahçıvan, İran, Irak ve Suriye’dir."
  },
  {
-  "id": "sb182",
+  "id": "sb170",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Bilginin kaynağını hem akıl hem deney olarak gören Alman filozof kimdir?",
   "options": [
-   "John Locke",
    "Immanuel Kant",
    "David Hume",
+   "John Locke",
    "René Descartes",
    "Platon"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Kant eleştirel felsefesinde bilginin akıl ve deneyin birlikte çalışmasıyla oluştuğunu savunmuştur."
  },
  {
-  "id": "sb183",
-  "subject": "sosyal",
-  "topic": "Felsefe",
-  "q": "“Her şeyin ilk maddesi sudur” diyen ilk çağ filozofu kimdir?",
-  "options": [
-   "Heraklitos",
-   "Pythagoras",
-   "Thales",
-   "Sokrates",
-   "Aristoteles"
-  ],
-  "answer": 2,
-  "explanation": "Miletli Thales ilk maddeyi (arkhe) su olarak görmüş, felsefenin ilk filozofu sayılmıştır."
- },
- {
-  "id": "sb184",
+  "id": "sb171",
   "subject": "sosyal",
   "topic": "Din",
   "q": "Hz. Muhammed’in doğduğu şehir neresidir?",
   "options": [
+   "Kudüs",
    "Mekke",
    "Şam",
    "Taif",
-   "Kudüs",
    "Medine"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Hz. Muhammed 571 yılında Mekke’de doğmuştur ve hicretle Medine’ye gitmiştir."
  },
  {
-  "id": "sb185",
+  "id": "sb172",
   "subject": "sosyal",
   "topic": "Din",
   "q": "İslam’ın şartlarından olan orucun tutulduğu ay hangisidir?",
   "options": [
-   "Ramazan",
-   "Şaban",
    "Zilhicce",
+   "Recep",
    "Muharrem",
-   "Recep"
+   "Şaban",
+   "Ramazan"
   ],
-  "answer": 0,
+  "answer": 4,
   "explanation": "Oruç her yıl Hicri takvimin dokuzuncu ayı olan Ramazan’da tutulur."
  },
  {
-  "id": "sb186",
+  "id": "sb173",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Kurtuluş Savaşı’nda Erzurum Kongresi hangi yıl toplanmıştır?",
   "options": [
    "1921",
+   "1923",
    "1922",
    "1920",
-   "1919",
-   "1923"
+   "1919"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Erzurum Kongresi 23 Temmuz - 7 Ağustos 1919’da toplanmış ve doğu illerinin savunmasını örgütlemiştir."
  },
  {
-  "id": "sb187",
+  "id": "sb174",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Amasya Genelgesi’nde vurgulanan temel düşünce aşağıdakilerden hangisidir?",
   "options": [
-   "Yabancı devletlerden yardım istenmelidir",
-   "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır",
+   "Padişah yönetimine kesin bağlılık sürmelidir",
    "Saltanatın hemen kaldırılması gerekir",
    "Manda ve himaye kabul edilmelidir",
-   "Padişah yönetimine kesin bağlılık sürmelidir"
+   "Yabancı devletlerden yardım istenmelidir",
+   "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "1919 Amasya Genelgesi’nde “Milletin istiklalini yine milletin azim ve kararı kurtaracaktır” denilerek ulusal egemenlik ilkesinin temeli atılmıştır."
  },
  {
-  "id": "sb188",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
-  "options": [
-   "3 Mart 1924",
-   "1 Kasım 1922",
-   "23 Nisan 1920",
-   "30 Ağustos 1922",
-   "29 Ekim 1923"
-  ],
-  "answer": 4,
-  "explanation": "Cumhuriyet 29 Ekim 1923’te ilan edilmiş ve Mustafa Kemal ilk cumhurbaşkanı seçilmiştir."
- },
- {
-  "id": "sb189",
+  "id": "sb175",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Halifeliğin kaldırılması hangi yıl gerçekleşmiştir?",
   "options": [
-   "1925",
-   "1924",
-   "1922",
    "1923",
-   "1928"
+   "1925",
+   "1928",
+   "1924",
+   "1922"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Halifelik 3 Mart 1924’te kaldırılmış ve aynı gün Tevhid-i Tedrisat Kanunu çıkarılmıştır."
  },
  {
-  "id": "sb190",
+  "id": "sb176",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Türk Tarih Kurumu’nun kurulduğu yıl aşağıdakilerden hangisidir?",
   "options": [
-   "1931",
    "1925",
+   "1931",
    "1938",
    "1928",
    "1923"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation": "Türk Tarih Kurumu 1931’de, Türk Dil Kurumu ise 1932’de kurulmuştur."
  },
  {
-  "id": "sb191",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Osmanlı Devleti’nin kurucusu kabul edilen bey kimdir?",
-  "options": [
-   "Ertuğrul Gazi",
-   "Yıldırım Bayezid",
-   "Orhan Bey",
-   "I. Murad",
-   "Osman Bey"
-  ],
-  "answer": 4,
-  "explanation": "Osmanlı Beyliği, Söğüt çevresinde Osman Bey tarafından kurulmuştur."
- },
- {
-  "id": "sb192",
+  "id": "sb177",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Kanuni Sultan Süleyman döneminde Osmanlı, 1538’de hangi deniz savaşını kazanmıştır?",
   "options": [
-   "Cidde",
    "Preveze",
+   "Cidde",
    "Midilli",
    "Çaldıran",
    "İnebahtı"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanation": "Barbaros Hayreddin Paşa 1538 Preveze Deniz Savaşı’nda Haçlı donanmasını yenmiştir."
  },
  {
-  "id": "sb193",
+  "id": "sb178",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Malazgirt Savaşı’nı kazanan Selçuklu hükümdarı kimdir?",
   "options": [
+   "Çağrı Bey",
+   "Melikşah",
    "Tuğrul Bey",
    "Kılıçarslan",
-   "Alparslan",
-   "Melikşah",
-   "Çağrı Bey"
+   "Alparslan"
   ],
-  "answer": 2,
+  "answer": 4,
   "explanation": "1071’de Alparslan, Bizans İmparatoru Romen Diyojen’i yenerek Anadolu’nun kapılarını Türklere açmıştır."
  },
  {
-  "id": "sb194",
-  "subject": "sosyal",
-  "topic": "Coğrafya",
-  "q": "Türkiye’nin en kalabalık nüfuslu ili hangisidir?",
-  "options": [
-   "Konya",
-   "İstanbul",
-   "Bursa",
-   "İzmir",
-   "Ankara"
-  ],
-  "answer": 1,
-  "explanation": "İstanbul nüfus bakımından Türkiye’nin en büyük ilidir."
- },
- {
-  "id": "sb195",
+  "id": "sb179",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Harita üzerinde 1/100.000 ölçekte 3 cm kaç kilometreyi gösterir?",
   "options": [
    "1 km",
+   "3 km",
    "0,3 km",
    "300 km",
-   "30 km",
-   "3 km"
+   "30 km"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "1 cm gerçekte 100.000 cm = 1 km’dir. 3 cm 3 km eder."
  },
  {
-  "id": "sb196",
+  "id": "sb180",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Dünya’nın dönme ekseninin yörünge düzlemine eğik olması aşağıdakilerden hangisine neden olur?",
   "options": [
    "Depremlerin oluşmasına",
-   "Mevsimlerin oluşmasına",
    "Gece ile gündüzün oluşmasına",
    "Rüzgârların esmesine",
+   "Mevsimlerin oluşmasına",
    "Gelgitlerin görülmesine"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanation": "Eksen eğikliği ve yıllık hareket birlikte mevsimleri oluşturur; gece-gündüz ise dönme hareketinin sonucudur."
  },
  {
-  "id": "sb197",
+  "id": "sb181",
   "subject": "sosyal",
   "topic": "Coğrafya",
   "q": "Aşağıdakilerden hangisi iç kuvvetlerle oluşan bir yer şeklidir?",
   "options": [
-   "Delta",
-   "Mağara",
-   "Volkanik dağ",
    "Kıyı çizgisi",
+   "Delta",
+   "Volkanik dağ",
+   "Mağara",
    "Kum tepesi"
   ],
   "answer": 2,
   "explanation": "Volkanizma iç kuvvetlerin sonucudur. Delta ve kum tepesi dış kuvvetlerle oluşur."
  },
  {
-  "id": "sb198",
+  "id": "sb182",
   "subject": "sosyal",
   "topic": "Felsefe",
   "q": "Varlığı inceleyen felsefe dalı aşağıdakilerden hangisidir?",
   "options": [
    "Etik",
-   "Epistemoloji",
-   "Mantık",
+   "Ontoloji",
    "Estetik",
-   "Ontoloji"
+   "Epistemoloji",
+   "Mantık"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "Ontoloji (varlık felsefesi) “varlık nedir?” sorusuyla ilgilenir."
  },
  {
-  "id": "sb199",
-  "subject": "sosyal",
-  "topic": "Felsefe",
-  "q": "Güzellik ve sanat sorunlarıyla ilgilenen felsefe dalı aşağıdakilerden hangisidir?",
-  "options": [
-   "Siyaset felsefesi",
-   "Etik",
-   "Estetik",
-   "Mantık",
-   "Ontoloji"
-  ],
-  "answer": 2,
-  "explanation": "Estetik güzel, sanat ve sanat eseri konularını inceler."
- },
- {
-  "id": "sb200",
+  "id": "sb183",
   "subject": "sosyal",
   "topic": "Din",
   "q": "İslam’ın beş şartından biri aşağıdakilerden hangisidir?",
   "options": [
-   "Cihat",
-   "Kurban",
+   "Sadaka",
    "Umre",
    "Hac",
-   "Sadaka"
+   "Cihat",
+   "Kurban"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "İslam’ın şartları kelime-i şehadet, namaz, oruç, zekât ve (gücü yetenler için) hacdır."
  },
  {
-  "id": "sb201",
-  "subject": "sosyal",
-  "topic": "Tarih",
-  "q": "Birinci Dünya Savaşı’nı sona erdiren ve Osmanlı’nın imzaladığı ateşkes anlaşması hangisidir?",
-  "options": [
-   "Kars",
-   "Sevr",
-   "Mondros",
-   "Mudanya",
-   "Lozan"
-  ],
-  "answer": 2,
-  "explanation": "30 Ekim 1918’de imzalanan Mondros Ateşkes Antlaşması Osmanlı’nın savaştan çekilmesini sağlamıştır."
- },
- {
-  "id": "sb202",
+  "id": "sb184",
   "subject": "sosyal",
   "topic": "Tarih",
   "q": "Mudanya Ateşkes Antlaşması hangi savaşın ardından imzalanmıştır?",
   "options": [
-   "Sarıkamış Harekâtı",
-   "I. İnönü Savaşı",
-   "Sakarya Meydan Muharebesi",
    "Büyük Taarruz",
-   "Çanakkale Savaşı"
+   "Sarıkamış Harekâtı",
+   "Çanakkale Savaşı",
+   "I. İnönü Savaşı",
+   "Sakarya Meydan Muharebesi"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Büyük Taarruz zaferinden sonra Ekim 1922’de Mudanya Ateşkesi imzalanmış ve savaş sona ermiştir."
  },
  {
@@ -11478,585 +11208,465 @@
   "id": "fn098",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Hücrede protein sentezinin gerçekleştiği organel aşağıdakilerden hangisidir?",
+  "q": "Fotosentezde oksijen gazı hangi madde kullanılarak açığa çıkar?",
   "options": [
-   "Sentrozom",
-   "Koful",
-   "Lizozom",
-   "Golgi aygıtı",
-   "Ribozom"
+   "Azot",
+   "Nişasta",
+   "Karbondioksit",
+   "Glikoz",
+   "Su"
   ],
   "answer": 4,
-  "explanation": "Proteinler ribozomlarda amino asitlerin birleştirilmesiyle sentezlenir. Golgi ise proteinleri paketler ve salgılar."
+  "explanation": "Işığa bağımlı tepkimelerde su parçalanır ve oksijen açığa çıkar. Karbondioksit ise glikoz yapımında kullanılır."
  },
  {
   "id": "fn099",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Fotosentezde oksijen gazı hangi madde kullanılarak açığa çıkar?",
+  "q": "İnsanda kanın oksijenle zenginleştiği organ aşağıdakilerden hangisidir?",
   "options": [
-   "Karbondioksit",
-   "Nişasta",
-   "Su",
-   "Glikoz",
-   "Azot"
+   "Böbrek",
+   "Mide",
+   "Akciğer",
+   "Karaciğer",
+   "Pankreas"
   ],
   "answer": 2,
-  "explanation": "Işığa bağımlı tepkimelerde su parçalanır ve oksijen açığa çıkar. Karbondioksit ise glikoz yapımında kullanılır."
+  "explanation": "Gaz alışverişi akciğerlerdeki alveollerde gerçekleşir; kan burada oksijen alır ve karbondioksit verir."
  },
  {
   "id": "fn100",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "İnsanda kanın oksijenle zenginleştiği organ aşağıdakilerden hangisidir?",
+  "q": "Aşağıdakilerden hangisi kalıtımın temel birimidir?",
   "options": [
-   "Pankreas",
-   "Akciğer",
-   "Karaciğer",
-   "Mide",
-   "Böbrek"
+   "Kan hücresi",
+   "Gen",
+   "Doku",
+   "Sistem",
+   "Organ"
   ],
   "answer": 1,
-  "explanation": "Gaz alışverişi akciğerlerdeki alveollerde gerçekleşir; kan burada oksijen alır ve karbondioksit verir."
+  "explanation": "Kalıtsal özellikleri belirleyen DNA parçalarına gen denir ve gen kalıtımın temel birimidir."
  },
  {
   "id": "fn101",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Aşağıdakilerden hangisi kalıtımın temel birimidir?",
+  "q": "Besin zincirinde üreticilerin görevi aşağıdakilerden hangisidir?",
   "options": [
-   "Gen",
-   "Doku",
-   "Organ",
-   "Sistem",
-   "Kan hücresi"
+   "İnorganik maddelerden organik besin üretmek",
+   "Ölü canlıları ayrıştırmak",
+   "Otçul canlıları avlamak",
+   "Başka canlılardan besin almak",
+   "Artık maddeleri toprağa gömmek"
   ],
   "answer": 0,
-  "explanation": "Kalıtsal özellikleri belirleyen DNA parçalarına gen denir ve gen kalıtımın temel birimidir."
+  "explanation": "Üreticiler (bitkiler, bazı bakteriler) fotosentez gibi olaylarla inorganik maddelerden organik besin yapar."
  },
  {
   "id": "fn102",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Besin zincirinde üreticilerin görevi aşağıdakilerden hangisidir?",
+  "q": "Mayoz bölünmenin canlılar için temel sonucu aşağıdakilerden hangisidir?",
   "options": [
-   "Başka canlılardan besin almak",
-   "Artık maddeleri toprağa gömmek",
-   "Otçul canlıları avlamak",
-   "Ölü canlıları ayrıştırmak",
-   "İnorganik maddelerden organik besin üretmek"
+   "Hücre sayısı aynı kromozomla artar",
+   "Bitkiler boy uzamasını sürdürür",
+   "Yaralar kapanır ve doku onarılır",
+   "Vücut hücreleri yenilenir",
+   "Kromozom sayısı yarıya inen eşey hücreleri oluşur"
   ],
   "answer": 4,
-  "explanation": "Üreticiler (bitkiler, bazı bakteriler) fotosentez gibi olaylarla inorganik maddelerden organik besin yapar."
+  "explanation": "Mayozda kromozom sayısı yarıya iner (2n → n). Büyüme ve onarım ise mitoz bölünmeyle olur."
  },
  {
   "id": "fn103",
   "subject": "fen",
   "topic": "Biyoloji",
-  "q": "Mayoz bölünmenin canlılar için temel sonucu aşağıdakilerden hangisidir?",
-  "options": [
-   "Vücut hücreleri yenilenir",
-   "Hücre sayısı aynı kromozomla artar",
-   "Kromozom sayısı yarıya inen eşey hücreleri oluşur",
-   "Yaralar kapanır ve doku onarılır",
-   "Bitkiler boy uzamasını sürdürür"
-  ],
-  "answer": 2,
-  "explanation": "Mayozda kromozom sayısı yarıya iner (2n → n). Büyüme ve onarım ise mitoz bölünmeyle olur."
- },
- {
-  "id": "fn104",
-  "subject": "fen",
-  "topic": "Biyoloji",
   "q": "Bitkilerde suyun kökten yapraklara taşınmasını sağlayan doku hangisidir?",
   "options": [
-   "Örtü dokusu",
    "Soymuk borusu",
-   "Odun borusu",
    "Üretim dokusu",
+   "Odun borusu",
+   "Örtü dokusu",
    "Parankima"
   ],
   "answer": 2,
   "explanation": "Su ve mineraller odun borularıyla (ksilem) yukarı taşınır. Soymuk borusu ise organik besini taşır."
  },
  {
-  "id": "fn105",
+  "id": "fn104",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi omurgasız bir canlıdır?",
   "options": [
-   "Kurbağa",
    "Yılan",
+   "Kurbağa",
+   "Ahtapot",
    "Balina",
-   "Kartal",
-   "Ahtapot"
+   "Kartal"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "Ahtapot yumuşakçalar grubundadır ve omurgası yoktur. Diğerleri omurgalıdır."
  },
  {
-  "id": "fn106",
+  "id": "fn105",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Hormon salgılayan ve kan şekerini düzenleyen bez hangisidir?",
   "options": [
    "Tiroit",
-   "Pankreas",
-   "Tükürük bezi",
+   "Hipofiz",
    "Timus",
-   "Hipofiz"
+   "Tükürük bezi",
+   "Pankreas"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Pankreas insülin ve glukagon salgılayarak kan şekerini dengeler."
  },
  {
-  "id": "fn107",
+  "id": "fn106",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Sindirimde proteinlerin kimyasal sindirimi ilk olarak nerede başlar?",
   "options": [
+   "Ağızda",
+   "Midede",
    "Kalın bağırsakta",
    "Yemek borusunda",
-   "İnce bağırsakta",
-   "Ağızda",
-   "Midede"
+   "İnce bağırsakta"
+  ],
+  "answer": 1,
+  "explanation": "Mide özsuyundaki pepsin enzimi proteinlerin kimyasal sindirimini başlatır. Ağızda karbonhidrat sindirimi başlar."
+ },
+ {
+  "id": "fn107",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden cisim için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "İvmesi sürekli artar",
+   "İvmesi hızıyla aynıdır",
+   "Net kuvvet sürekli artar",
+   "Net kuvvet hız yönündedir",
+   "Net kuvvet sıfırdır"
   ],
   "answer": 4,
-  "explanation": "Mide özsuyundaki pepsin enzimi proteinlerin kimyasal sindirimini başlatır. Ağızda karbonhidrat sindirimi başlar."
+  "explanation": "Sabit hızlı harekette ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
  },
  {
   "id": "fn108",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Sürtünmesiz yatay düzlemde sabit hızla giden cisim için aşağıdakilerden hangisi doğrudur?",
+  "q": "Sesin boşlukta yayılmaması aşağıdakilerden hangisinin sonucudur?",
   "options": [
-   "İvmesi hızıyla aynıdır",
-   "Net kuvvet hız yönündedir",
-   "İvmesi sürekli artar",
-   "Net kuvvet sıfırdır",
-   "Net kuvvet sürekli artar"
+   "Ses yalnızca gazlarda yayılır",
+   "Ses ışıktan daha hızlıdır",
+   "Ses kütlesiz bir dalgadır",
+   "Sesin yayılması için madde ortamı gerekir",
+   "Ses enerji taşımaz"
   ],
   "answer": 3,
-  "explanation": "Sabit hızlı harekette ivme sıfırdır; Newton’un ikinci yasasına göre net kuvvet de sıfırdır."
+  "explanation": "Ses mekanik bir dalgadır; katı, sıvı veya gaz gibi bir madde ortamı olmadan yayılamaz."
  },
  {
   "id": "fn109",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesine ne denir?",
+  "q": "Kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
   "options": [
-   "Saçılma",
-   "Yansıma",
-   "Girişim",
-   "Soğurulma",
-   "Kırılma"
+   "Kabın şekli ve rengi",
+   "Cismin rengi ve şekli",
+   "Cismin sıcaklığı ve rengi",
+   "Cismin bulunduğu şehir",
+   "Sıvının yoğunluğu ve batan hacim"
   ],
   "answer": 4,
-  "explanation": "Işık farklı yoğunluktaki ortama geçerken hızı değişir ve yön değiştirir; buna kırılma denir."
+  "explanation": "Kaldırma kuvveti F = sıvı yoğunluğu · batan hacim · g formülüyle bulunur."
  },
  {
   "id": "fn110",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Sesin boşlukta yayılmaması aşağıdakilerden hangisinin sonucudur?",
-  "options": [
-   "Ses ışıktan daha hızlıdır",
-   "Ses kütlesiz bir dalgadır",
-   "Sesin yayılması için madde ortamı gerekir",
-   "Ses yalnızca gazlarda yayılır",
-   "Ses enerji taşımaz"
-  ],
-  "answer": 2,
-  "explanation": "Ses mekanik bir dalgadır; katı, sıvı veya gaz gibi bir madde ortamı olmadan yayılamaz."
- },
- {
-  "id": "fn111",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Elektrik devresinde ampermetre nasıl bağlanır?",
-  "options": [
-   "Üreteçle ters",
-   "Ayrı kolda",
-   "Seri",
-   "Karışık",
-   "Paralel"
-  ],
-  "answer": 2,
-  "explanation": "Ampermetre devreden geçen akımı ölçtüğü için devreye seri bağlanır; voltmetre ise paralel bağlanır."
- },
- {
-  "id": "fn112",
-  "subject": "fen",
-  "topic": "Fizik",
-  "q": "Kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
-  "options": [
-   "Sıvının yoğunluğu ve batan hacim",
-   "Kabın şekli ve rengi",
-   "Cismin sıcaklığı ve rengi",
-   "Cismin bulunduğu şehir",
-   "Cismin rengi ve şekli"
-  ],
-  "answer": 0,
-  "explanation": "Kaldırma kuvveti F = sıvı yoğunluğu · batan hacim · g formülüyle bulunur."
- },
- {
-  "id": "fn113",
-  "subject": "fen",
-  "topic": "Fizik",
   "q": "Bir cismin kütle çekim potansiyel enerjisi aşağıdakilerden hangisiyle artar?",
   "options": [
-   "Renginin değişmesiyle",
    "Hızının artmasıyla",
-   "Yüksekliğinin artmasıyla",
    "Hacminin azalmasıyla",
+   "Yüksekliğinin artmasıyla",
+   "Renginin değişmesiyle",
    "Sıcaklığının artmasıyla"
   ],
   "answer": 2,
   "explanation": "Ep = m · g · h olduğundan yükseklik arttıkça kütle çekim potansiyel enerjisi artar."
  },
  {
-  "id": "fn114",
+  "id": "fn111",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom numarası nasıl değişir?",
   "options": [
-   "Değişmez",
-   "Önce artar sonra azalır",
-   "Azalır",
    "Sürekli yarıya iner",
-   "Artar"
+   "Önce artar sonra azalır",
+   "Artar",
+   "Değişmez",
+   "Azalır"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "Periyodik tablo atom numarasına göre dizilmiştir; soldan sağa gidildikçe atom numarası birer artar."
  },
  {
-  "id": "fn115",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "pH değeri 3 olan bir çözelti için aşağıdakilerden hangisi söylenebilir?",
-  "options": [
-   "Bazıktır",
-   "Tuzludur",
-   "Nötrdür",
-   "Alkoldür",
-   "Asidiktir"
-  ],
-  "answer": 4,
-  "explanation": "pH 7’den küçük çözeltiler asidiktir; 7 nötr, 7’den büyük olanlar baziktir."
- },
- {
-  "id": "fn116",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Aşağıdakilerden hangisi saf madde değil, karışımdır?",
-  "options": [
-   "Altın",
-   "Su",
-   "Sofra tuzu",
-   "Hava",
-   "Oksijen"
-  ],
-  "answer": 3,
-  "explanation": "Hava azot, oksijen ve diğer gazların karışımıdır. Diğerleri saf maddedir."
- },
- {
-  "id": "fn117",
+  "id": "fn112",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Sofra tuzunun (NaCl) bağ türü aşağıdakilerden hangisidir?",
   "options": [
-   "Van der Waals bağı",
-   "Kovalent bağ",
    "İyonik bağ",
+   "Hidrojen bağı",
+   "Van der Waals bağı",
    "Metalik bağ",
-   "Hidrojen bağı"
+   "Kovalent bağ"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "Metal (Na) ile ametal (Cl) arasında elektron aktarılır ve iyonik bağ oluşur."
  },
  {
-  "id": "fn118",
+  "id": "fn113",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Bir elementin atom numarası neyi gösterir?",
   "options": [
    "Değerlik elektronlarını",
-   "Elektron katmanlarını",
-   "Kütle numarasını",
+   "Nötron sayısını",
    "Çekirdekteki proton sayısını",
-   "Nötron sayısını"
+   "Elektron katmanlarını",
+   "Kütle numarasını"
   ],
-  "answer": 3,
+  "answer": 2,
   "explanation": "Atom numarası çekirdekteki proton sayısına eşittir; elementi tanımlayan özellik budur."
  },
  {
-  "id": "fn119",
+  "id": "fn114",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Aşağıdaki gazlardan hangisi havada en fazla bulunur?",
   "options": [
-   "Argon",
    "Karbondioksit",
-   "Hidrojen",
+   "Argon",
    "Oksijen",
+   "Hidrojen",
    "Azot"
   ],
   "answer": 4,
   "explanation": "Havanın yaklaşık yüzde 78’i azot, yüzde 21’i oksijendir."
  },
  {
-  "id": "fn120",
+  "id": "fn115",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Katı bir maddenin doğrudan gaz hâline geçmesine ne denir?",
   "options": [
    "Erime",
-   "Süblimleşme",
-   "Kaynama",
    "Yoğuşma",
-   "Donma"
+   "Donma",
+   "Kaynama",
+   "Süblimleşme"
   ],
-  "answer": 1,
+  "answer": 4,
   "explanation": "Naftalin gibi maddeler sıvı hâle geçmeden doğrudan gaza dönüşür; buna süblimleşme denir."
  },
  {
-  "id": "fn121",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Aşağıdakilerden hangisi DNA’nın yapısında bulunan bazlardan biri değildir?",
-  "options": [
-   "Sitozin",
-   "Urasil",
-   "Adenin",
-   "Guanin",
-   "Timin"
-  ],
-  "answer": 1,
-  "explanation": "Urasil RNA’da bulunur; DNA’da onun yerine timin yer alır."
- },
- {
-  "id": "fn122",
+  "id": "fn116",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Sinir sisteminde bilgiyi beyne taşıyan nöron türü hangisidir?",
   "options": [
-   "Glia hücresi",
    "Kas hücresi",
-   "Duyu nöronu",
    "Motor nöron",
+   "Glia hücresi",
+   "Duyu nöronu",
    "Ara nöron"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Duyu nöronları uyarıları duyu organlarından merkezî sinir sistemine taşır; motor nöronlar ise tepkiyi organa götürür."
  },
  {
-  "id": "fn123",
+  "id": "fn117",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Bir dalganın bir saniyedeki titreşim sayısına ne denir?",
   "options": [
+   "Hız",
    "Genlik",
    "Frekans",
-   "Hız",
    "Dalga boyu",
    "Periyot"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "Frekans bir saniyedeki dalga sayısıdır ve birimi hertz’dir (Hz)."
  },
  {
-  "id": "fn124",
+  "id": "fn118",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
   "options": [
+   "Sıcaklık",
    "Enerji",
    "Zaman",
    "Kuvvet",
-   "Kütle",
-   "Sıcaklık"
+   "Kütle"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanation": "Kuvvetin hem büyüklüğü hem yönü vardır; diğerleri skalerdir."
  },
  {
-  "id": "fn125",
+  "id": "fn119",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Düz aynada oluşan görüntü için aşağıdakilerden hangisi doğrudur?",
   "options": [
    "Sanal ve ters çevrilmiştir",
    "Gerçek ve büyüktür",
-   "Sanal ve cisimle aynı boydadır",
+   "Gerçek ve cisimle aynı boydadır",
    "Gerçek ve küçüktür",
-   "Gerçek ve cisimle aynı boydadır"
+   "Sanal ve cisimle aynı boydadır"
   ],
-  "answer": 2,
+  "answer": 4,
   "explanation": "Düz aynada görüntü sanaldır, cisimle aynı boyda ve aynadan aynı uzaklıktadır."
  },
  {
-  "id": "fn126",
-  "subject": "fen",
-  "topic": "Biyoloji",
-  "q": "Hücrede enerji üretiminin gerçekleştiği organel hangisidir?",
-  "options": [
-   "Mitokondri",
-   "Ribozom",
-   "Koful",
-   "Sentrozom",
-   "Golgi aygıtı"
-  ],
-  "answer": 0,
-  "explanation": "Mitokondri hücresel solunumla besinden ATP üretir."
- },
- {
-  "id": "fn127",
+  "id": "fn120",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Bitki hücresini hayvan hücresinden ayıran yapı aşağıdakilerden hangisidir?",
   "options": [
    "Hücre zarı",
-   "Ribozom",
+   "Hücre çeperi",
    "Mitokondri",
-   "Sitoplazma",
-   "Hücre çeperi"
+   "Ribozom",
+   "Sitoplazma"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "Bitki hücrelerinde zarın dışında selülozdan yapılmış hücre çeperi bulunur."
  },
  {
-  "id": "fn128",
+  "id": "fn121",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Dolaşım sisteminde kanı kalpten vücuda taşıyan kan damarı hangisidir?",
   "options": [
-   "Safra kanalı",
-   "Atardamar",
    "Lenf damarı",
+   "Atardamar",
    "Toplardamar",
-   "Kılcal damar"
+   "Kılcal damar",
+   "Safra kanalı"
   ],
   "answer": 1,
   "explanation": "Atardamarlar kanı kalpten organlara taşır; toplardamarlar ise kalbe getirir."
  },
  {
-  "id": "fn129",
+  "id": "fn122",
   "subject": "fen",
   "topic": "Biyoloji",
   "q": "Aşağıdakilerden hangisi ekosistemdeki ayrıştırıcılardan biridir?",
   "options": [
-   "Tavşan",
-   "Ot",
-   "Kartal",
    "Ağaç",
-   "Mantar"
+   "Kartal",
+   "Mantar",
+   "Ot",
+   "Tavşan"
   ],
-  "answer": 4,
+  "answer": 2,
   "explanation": "Mantar ve bazı bakteriler ölü organik maddeleri ayrıştırarak doğaya geri kazandırır."
  },
  {
-  "id": "fn130",
+  "id": "fn123",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Bir cisme etki eden net kuvvet 0 ise cismin hareket durumu için ne söylenebilir?",
   "options": [
-   "Dönmeye başlar",
    "Hızlanır",
+   "Durumunu korur",
+   "Dönmeye başlar",
    "Yavaşlar",
-   "Yön değiştirir",
-   "Durumunu korur"
+   "Yön değiştirir"
   ],
-  "answer": 4,
+  "answer": 1,
   "explanation": "Net kuvvet sıfırsa cisim durgunsa durgun kalır, hareketliyse sabit hızla gitmeye devam eder."
  },
  {
-  "id": "fn131",
+  "id": "fn124",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Kütlesi 3 kg olan cisme 12 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
   "options": [
    "36",
-   "4",
    "9",
+   "4",
    "3",
    "15"
   ],
-  "answer": 1,
+  "answer": 2,
   "explanation": "a = F / m = 12 / 3 = 4 m/s²."
  },
  {
-  "id": "fn132",
+  "id": "fn125",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Ses dalgalarının yansımasıyla duyulan olaya ne ad verilir?",
   "options": [
-   "Girişim",
-   "Rezonans",
-   "Yankı",
    "Soğurulma",
-   "Kırılma"
+   "Girişim",
+   "Yankı",
+   "Kırılma",
+   "Rezonans"
   ],
   "answer": 2,
   "explanation": "Ses engele çarpıp geri dönerse yankı oluşur."
  },
  {
-  "id": "fn133",
+  "id": "fn126",
   "subject": "fen",
   "topic": "Fizik",
   "q": "Güneş enerjisinin Dünya’ya ulaşma yolu aşağıdakilerden hangisidir?",
   "options": [
-   "İletim",
-   "Konveksiyon",
-   "Sürtünme",
    "Işıma",
-   "Yoğuşma"
+   "İletim",
+   "Yoğuşma",
+   "Sürtünme",
+   "Konveksiyon"
   ],
-  "answer": 3,
+  "answer": 0,
   "explanation": "Güneş’ten gelen enerji boşlukta yayılabildiği için ışımayla ulaşır; iletim ve konveksiyon madde ister."
  },
  {
-  "id": "fn134",
-  "subject": "fen",
-  "topic": "Kimya",
-  "q": "Atomun çekirdeğinde bulunan yüksüz tanecik hangisidir?",
-  "options": [
-   "Proton",
-   "İyon",
-   "Nötron",
-   "Katyon",
-   "Elektron"
-  ],
-  "answer": 2,
-  "explanation": "Nötronlar yüksüzdür; protonlar pozitif yüklüdür."
- },
- {
-  "id": "fn135",
+  "id": "fn127",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Asitlerin turnusol kâğıdına etkisi aşağıdakilerden hangisidir?",
   "options": [
-   "Turnusolu hiç değiştirmez",
    "Kırmızı turnusolu maviye çevirir",
+   "Her iki turnusolu mora çevirir",
    "Turnusolu yeşile çevirir",
-   "Mavi turnusolu kırmızıya çevirir",
-   "Her iki turnusolu mora çevirir"
+   "Turnusolu hiç değiştirmez",
+   "Mavi turnusolu kırmızıya çevirir"
   ],
-  "answer": 3,
+  "answer": 4,
   "explanation": "Asitler mavi turnusol kâğıdını kırmızıya çevirir; bazlar ise kırmızıyı maviye çevirir."
  },
  {
-  "id": "fn136",
+  "id": "fn128",
   "subject": "fen",
   "topic": "Kimya",
   "q": "Sıvı bir maddenin kaynama noktası dış basıncın azalmasıyla nasıl değişir?",
   "options": [
    "Sıfır olur",
-   "Yükselir",
-   "Değişmez",
    "Düşer",
-   "Önce yükselir sonra sabitlenir"
+   "Önce yükselir sonra sabitlenir",
+   "Yükselir",
+   "Değişmez"
   ],
-  "answer": 3,
+  "answer": 1,
   "explanation": "Basınç azaldığında sıvının kaynaması kolaylaşır, kaynama noktası düşer."
  },
  {
