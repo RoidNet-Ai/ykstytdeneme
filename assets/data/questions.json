@@ -6915,6 +6915,306 @@
   "explanation": "Kısaltmalarda nokta kullanılır."
  },
  {
+  "id": "tr462",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzel” sözcüğünün çoğul hali hangisidir?",
+  "options": [
+   "Güzeller",
+   "Güzelci",
+   "Güzelde",
+   "Güzelce",
+   "Güzelliğ"
+  ],
+  "answer": 0,
+  "explanation": "-ler çoğul ekidir."
+ },
+ {
+  "id": "tr463",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözlük, gözcü, gözlem” sözcüklerinin ortak kökü hangisidir?",
+  "options": [
+   "Göz",
+   "Gözlem",
+   "Gözl",
+   "Gözc",
+   "Gözlü"
+  ],
+  "answer": 0,
+  "explanation": "Kök göz."
+ },
+ {
+  "id": "tr464",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kalemlik” sözcüğünün kökü hangisidir?",
+  "options": [
+   "Lik",
+   "Kalem",
+   "Kal",
+   "Kalemlik",
+   "Kalemli"
+  ],
+  "answer": 1,
+  "explanation": "Kök kalem."
+ },
+ {
+  "id": "tr465",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelecek” sözcüğünün kökü hangisidir?",
+  "options": [
+   "Elec",
+   "Gele",
+   "Ecek",
+   "Gel",
+   "Gelecek"
+  ],
+  "answer": 3,
+  "explanation": "Gel-ecek: kök gel."
+ },
+ {
+  "id": "tr466",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güzelleşmek” sözcüğünde kaç ek vardır?",
+  "options": [
+   "1",
+   "0",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Güzel-leş-mek."
+ },
+ {
+  "id": "tr467",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ev” sözcüğünün yönelme hali hangisidir?",
+  "options": [
+   "Evde",
+   "Eve",
+   "Evin",
+   "Evi",
+   "Evden"
+  ],
+  "answer": 1,
+  "explanation": "-e yönelme hali."
+ },
+ {
+  "id": "tr468",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Evde” sözcüğündeki hal eki hangisidir?",
+  "options": [
+   "Çıkma",
+   "Bulunma",
+   "Yönelme",
+   "Tamlayan",
+   "Belirtme"
+  ],
+  "answer": 1,
+  "explanation": "-de bulunma hali."
+ },
+ {
+  "id": "tr469",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Evden” sözcüğündeki hal eki hangisidir?",
+  "options": [
+   "Yönelme",
+   "Bulunma",
+   "Çıkma",
+   "Belirtme",
+   "İlgi"
+  ],
+  "answer": 2,
+  "explanation": "-den çıkma hali."
+ },
+ {
+  "id": "tr470",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Evin” sözcüğünde -in hangi ektir?",
+  "options": [
+   "Yapım",
+   "İlgi (tamlayan) eki",
+   "Bulunma",
+   "Çıkma",
+   "Yönelme"
+  ],
+  "answer": 1,
+  "explanation": "Tamlayan eki."
+ },
+ {
+  "id": "tr471",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okula gidiyorum.” cümlesinde “okula” hangi ögedir?",
+  "options": [
+   "Dolaylı tümleç",
+   "Özne",
+   "Yüklem",
+   "Zarf",
+   "Nesne"
+  ],
+  "answer": 0,
+  "explanation": "Yönelme hali alan tümleç."
+ },
+ {
+  "id": "tr472",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ay” sözcüğü hangi cümlede gerçek anlamdadır?",
+  "options": [
+   "Aylar geçti.",
+   "Ay gibi yüzü vardı.",
+   "Ay yüzlü çocuk.",
+   "Bu ay çok yoğunum.",
+   "Ay gece gökyüzünü aydınlattı."
+  ],
+  "answer": 4,
+  "explanation": "Gökcismi olarak gerçek anlam."
+ },
+ {
+  "id": "tr473",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kafayı yemek” deyimi ne demektir?",
+  "options": [
+   "Korkmak",
+   "Akıl dengesini yitirmek",
+   "Sevinmek",
+   "Çok yemek",
+   "Kafa yiyecek"
+  ],
+  "answer": 1,
+  "explanation": "Deliye dönmek."
+ },
+ {
+  "id": "tr474",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Burnundan kıl aldırmamak” ne demektir?",
+  "options": [
+   "Hasta olmak",
+   "Berber olmak",
+   "Çok korkmak",
+   "Uyumak",
+   "Çok kibirli olmak"
+  ],
+  "answer": 4,
+  "explanation": "Tavizsiz ve gururlu olmak."
+ },
+ {
+  "id": "tr475",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Baş göz etmek” deyimi hangisidir?",
+  "options": [
+   "Baş ağrıtmak",
+   "Göz yummak",
+   "Çok bakmak",
+   "Evlendirmek",
+   "Baş eğmek"
+  ],
+  "answer": 3,
+  "explanation": "Evlenmesine yardım etmek."
+ },
+ {
+  "id": "tr476",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kulak vermek” ne demektir?",
+  "options": [
+   "Kulak ağrısı çekmek",
+   "Kulak çekmek",
+   "Susmak",
+   "Gürültü yapmak",
+   "Dikkatle dinlemek"
+  ],
+  "answer": 4,
+  "explanation": "Dinleme anlamındadır."
+ },
+ {
+  "id": "tr477",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gözden çıkarmak” deyimi ne demektir?",
+  "options": [
+   "Göz kırpmak",
+   "Göz boyamak",
+   "Göz doktoru",
+   "Önemsememek, vazgeçmek",
+   "Gözden yaş"
+  ],
+  "answer": 3,
+  "explanation": "Kaybetmeyi göze almak."
+ },
+ {
+  "id": "tr478",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Dili damağı kurumak” hangi durumu anlatır?",
+  "options": [
+   "Gülmek",
+   "Çok konuşup yorulmak",
+   "Yemek yemek",
+   "Susuzluk yok",
+   "Uyumak"
+  ],
+  "answer": 1,
+  "explanation": "Çok konuşmaktan yorulmak."
+ },
+ {
+  "id": "tr479",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gül gibi geçinmek” ne demektir?",
+  "options": [
+   "Çiçek yetiştirmek",
+   "Güzel olmak",
+   "Zor yaşamak",
+   "Kavga etmek",
+   "Sorunsuz geçinmek"
+  ],
+  "answer": 4,
+  "explanation": "Uyum içinde yaşamak."
+ },
+ {
+  "id": "tr480",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümlede duygu ve heyecan bildiren sözden sonra ne konur?",
+  "options": [
+   "Soru işareti",
+   "Ünlem işareti",
+   "Nokta",
+   "Virgül",
+   "İki nokta"
+  ],
+  "answer": 1,
+  "explanation": "Duygu bildirir."
+ },
+ {
+  "id": "tr481",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Sayıların yazımında binlik ayracı için ne kullanılır?",
+  "options": [
+   "Tırnak",
+   "Virgül",
+   "Nokta",
+   "Kesme",
+   "İki nokta"
+  ],
+  "answer": 2,
+  "explanation": "Türkçe'de 1.000 şeklinde."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -44895,6 +45195,351 @@
   "explanation": "Hume deneyciliği savunur."
  },
  {
+  "id": "sb531",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orta Çağ'da Avrupa'da toprağa bağlı yönetim sistemine ne denir?",
+  "options": [
+   "Monarşi yok",
+   "Cumhuriyet",
+   "Demokrasi",
+   "Feodalite",
+   "Liberalizm"
+  ],
+  "answer": 3,
+  "explanation": "Feodal düzende lordlar toprağa sahipti."
+ },
+ {
+  "id": "sb532",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Magna Carta hangi ülkede kabul edilmiştir?",
+  "options": [
+   "Almanya",
+   "İtalya",
+   "İngiltere",
+   "Fransa",
+   "İspanya"
+  ],
+  "answer": 2,
+  "explanation": "1215'te kral yetkileri sınırlandı."
+ },
+ {
+  "id": "sb533",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk Türk-İslam devletlerinde bilim adamı olan İbn Sina hangi alanda ünlüdür?",
+  "options": [
+   "Savaş",
+   "Şiir yalnız",
+   "Denizcilik",
+   "Tıp",
+   "Hukuk"
+  ],
+  "answer": 3,
+  "explanation": "El-Kanun fi't-Tıb eserinin yazarıdır."
+ },
+ {
+  "id": "sb534",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Farabi hangi alanda ünlüdür?",
+  "options": [
+   "Felsefe ve mantık",
+   "Denizcilik",
+   "Askerlik",
+   "Mimarlık",
+   "Tarım"
+  ],
+  "answer": 0,
+  "explanation": "İkinci Muallim olarak anılır."
+ },
+ {
+  "id": "sb535",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "El-Harezmi hangi alanda ünlüdür?",
+  "options": [
+   "Mimarlık",
+   "Resim",
+   "Hukuk",
+   "Matematik",
+   "Edebiyat"
+  ],
+  "answer": 3,
+  "explanation": "Cebir biliminin kurucusudur."
+ },
+ {
+  "id": "sb536",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ahilik teşkilatı hangi alanla ilgilidir?",
+  "options": [
+   "Esnaf ve meslek",
+   "Ordu",
+   "Deniz",
+   "Maliye",
+   "Din"
+  ],
+  "answer": 0,
+  "explanation": "Anadolu'da esnaf teşkilatı idi."
+ },
+ {
+  "id": "sb537",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da vakıfların temel amacı nedir?",
+  "options": [
+   "Savaş",
+   "Yönetim",
+   "Ticaret yasağı",
+   "Vergi",
+   "Sosyal hizmet"
+  ],
+  "answer": 4,
+  "explanation": "Cami, medrese, çeşme vakıflarla yapılırdı."
+ },
+ {
+  "id": "sb538",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da millet sistemi neyi düzenler?",
+  "options": [
+   "Ordu",
+   "Eğitim",
+   "Ticaret",
+   "Vergi",
+   "Gayrimüslim toplulukların dini özerkliği"
+  ],
+  "answer": 4,
+  "explanation": "Din esaslı topluluklar kendi hukukunu uygulardı."
+ },
+ {
+  "id": "sb539",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Lozan Antlaşması hangi devletlerle imzalandı?",
+  "options": [
+   "Japonya yalnız",
+   "İtilaf devletleri",
+   "Osmanlı",
+   "Almanya",
+   "Rusya yalnız"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye İtilaf devletleriyle imzaladı."
+ },
+ {
+  "id": "sb540",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'de laiklik hangi yıl anayasaya girmiştir?",
+  "options": [
+   "1928",
+   "1923",
+   "1924",
+   "1934",
+   "1937"
+  ],
+  "answer": 4,
+  "explanation": "1937'de anayasaya girdi."
+ },
+ {
+  "id": "sb541",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en batı ucu hangi ildedir?",
+  "options": [
+   "Edirne",
+   "Muğla",
+   "İzmir",
+   "Çanakkale (Gökçeada)",
+   "Kars"
+  ],
+  "answer": 3,
+  "explanation": "En batı nokta Gökçeada'dadır."
+ },
+ {
+  "id": "sb542",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en güney noktası hangi ildedir?",
+  "options": [
+   "Mardin",
+   "Mersin",
+   "Şanlıurfa",
+   "Hatay",
+   "Antalya"
+  ],
+  "answer": 3,
+  "explanation": "Güneyi Hatay'dır."
+ },
+ {
+  "id": "sb543",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en kuzey ucu hangi ildedir?",
+  "options": [
+   "Zonguldak",
+   "Rize",
+   "Samsun",
+   "Sinop",
+   "Trabzon"
+  ],
+  "answer": 3,
+  "explanation": "İnceburun Sinop'tadır."
+ },
+ {
+  "id": "sb544",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de enlem farkı yaklaşık kaç derecedir?",
+  "options": [
+   "6",
+   "10",
+   "20",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "36°-42° arası."
+ },
+ {
+  "id": "sb545",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin sınır komşusu olan denizlerden biri hangisidir?",
+  "options": [
+   "Kızıldeniz",
+   "Ege Denizi",
+   "Adriyatik",
+   "Baltık Denizi",
+   "Hazar Denizi"
+  ],
+  "answer": 1,
+  "explanation": "Ege batıdadır."
+ },
+ {
+  "id": "sb546",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye ile sınırı olmayan ülke hangisidir?",
+  "options": [
+   "Yunanistan",
+   "İran",
+   "Suriye",
+   "Irak",
+   "Mısır"
+  ],
+  "answer": 4,
+  "explanation": "Mısır kara sınırımız değildir."
+ },
+ {
+  "id": "sb547",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi bir kıta değildir?",
+  "options": [
+   "Asya",
+   "Grönland",
+   "Avrupa",
+   "Afrika",
+   "Antarktika"
+  ],
+  "answer": 1,
+  "explanation": "Grönland bir adadır."
+ },
+ {
+  "id": "sb548",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvatordan kutuplara doğru sıcaklık genellikle nasıl değişir?",
+  "options": [
+   "Aynı kalır",
+   "Azalır",
+   "Sıfır olur",
+   "Artar",
+   "Önce artar"
+  ],
+  "answer": 1,
+  "explanation": "Kutuplarda güneş ışınları eğiktir."
+ },
+ {
+  "id": "sb549",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. İbrahim hangi peygamberlerin atasıdır?",
+  "options": [
+   "Hz. İsa",
+   "Hz. Nuh",
+   "Hz. İshak ve Hz. İsmail",
+   "Hz. Musa",
+   "Hz. Muhammed yalnız"
+  ],
+  "answer": 2,
+  "explanation": "İbrahim kalıt ataydır."
+ },
+ {
+  "id": "sb550",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kurban Bayramı hangi peygamberin olayını hatırlatır?",
+  "options": [
+   "Hz. İbrahim",
+   "Hz. Yunus",
+   "Hz. Yusuf",
+   "Hz. Musa",
+   "Hz. Nuh"
+  ],
+  "answer": 0,
+  "explanation": "İbrahim ile İsmail'in teslimiyeti."
+ },
+ {
+  "id": "sb551",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Siyaset felsefesinde adil devlet kuramını anlatan Platon'un eseri hangisidir?",
+  "options": [
+   "Devlet",
+   "Kanunlar yok",
+   "Etik",
+   "Metafizik",
+   "Organon"
+  ],
+  "answer": 0,
+  "explanation": "Platon Devlet kitabında idealist devleti anlatır."
+ },
+ {
+  "id": "sb552",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Etik sorusu hangisidir?",
+  "options": [
+   "Doğru davranış nedir?",
+   "Güzellik nedir?",
+   "Evren nasıl oluştu?",
+   "Bilgi nedir?",
+   "Zaman nedir?"
+  ],
+  "answer": 0,
+  "explanation": "Etik doğru-yanlış davranışı inceler."
+ },
+ {
+  "id": "sb553",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Estetik hangi alanı inceler?",
+  "options": [
+   "Siyaset",
+   "Bilgi",
+   "Varlık",
+   "Güzellik ve sanat",
+   "Ahlak"
+  ],
+  "answer": 3,
+  "explanation": "Güzellik felsefesidir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -52408,6 +53053,381 @@
   ],
   "answer": 3,
   "explanation": "Bronz, pirinç alaşımdır."
+ },
+ {
+  "id": "fn502",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hız vektörel bir büyüklük müdür?",
+  "options": [
+   "Hayır, yalnız sayıdır",
+   "Evet, yalnız büyüklüktür",
+   "Hiçbiri",
+   "Hayır, kütledir",
+   "Evet, yönü de vardır"
+  ],
+  "answer": 4,
+  "explanation": "Hız yön ve büyüklük taşır."
+ },
+ {
+  "id": "fn503",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangisi skaler büyüklüktür?",
+  "options": [
+   "Kütle",
+   "Hız",
+   "İvme",
+   "Kuvvet",
+   "Yer değiştirme"
+  ],
+  "answer": 0,
+  "explanation": "Kütlenin yönü yoktur."
+ },
+ {
+  "id": "fn504",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangisi vektörel büyüklüktür?",
+  "options": [
+   "Hacim",
+   "Kütle",
+   "Zaman",
+   "Sıcaklık",
+   "Kuvvet"
+  ],
+  "answer": 4,
+  "explanation": "Kuvvetin yönü vardır."
+ },
+ {
+  "id": "fn505",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıcaklık birimi SI'da hangisidir?",
+  "options": [
+   "Watt",
+   "Joule",
+   "Kelvin",
+   "Celsius",
+   "Fahrenheit"
+  ],
+  "answer": 2,
+  "explanation": "SI birimi kelvindir."
+ },
+ {
+  "id": "fn506",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hacmin SI birimi hangisidir?",
+  "options": [
+   "Gram",
+   "Newton",
+   "Metreküp",
+   "Litre",
+   "Pascal"
+  ],
+  "answer": 2,
+  "explanation": "SI hacim birimi m³'tür."
+ },
+ {
+  "id": "fn507",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Zamanın SI birimi hangisidir?",
+  "options": [
+   "Dakika",
+   "Saat",
+   "Gün",
+   "Hertz",
+   "Saniye"
+  ],
+  "answer": 4,
+  "explanation": "SI birimi saniyedir."
+ },
+ {
+  "id": "fn508",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Frekansın birimi hangisidir?",
+  "options": [
+   "Newton",
+   "Watt",
+   "Hertz",
+   "Volt",
+   "Joule"
+  ],
+  "answer": 2,
+  "explanation": "Saniyedeki titreşim sayısıdır."
+ },
+ {
+  "id": "fn509",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uzunluğun SI birimi hangisidir?",
+  "options": [
+   "Litre",
+   "Gram",
+   "Metre",
+   "Kilometre",
+   "Santimetre"
+  ],
+  "answer": 2,
+  "explanation": "SI birimi metredir."
+ },
+ {
+  "id": "fn510",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Maddenin yoğunluğu 1 g/cm³ ise hangi maddedir?",
+  "options": [
+   "Altın",
+   "Cıva",
+   "Demir",
+   "Su",
+   "Yağ"
+  ],
+  "answer": 3,
+  "explanation": "Suyun yoğunluğu 1 g/cm³'tür."
+ },
+ {
+  "id": "fn511",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu suyunkinden küçük cisim suda ne yapar?",
+  "options": [
+   "Batar",
+   "Donar",
+   "Yüzer",
+   "Buharlaşır",
+   "Eriyip gider"
+  ],
+  "answer": 2,
+  "explanation": "Yoğunluk küçükse yüzer."
+ },
+ {
+  "id": "fn512",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangisi dolaşım sistemi parçasıdır?",
+  "options": [
+   "Soluk borusu",
+   "Pankreas",
+   "Mide",
+   "Safra yolu",
+   "Atardamar"
+  ],
+  "answer": 4,
+  "explanation": "Atardamar kalpten kan taşır."
+ },
+ {
+  "id": "fn513",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalbin kaç odacığı vardır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "İki kulakçık, iki karıncık."
+ },
+ {
+  "id": "fn514",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Temiz kanı akciğerlerden kalbe getiren damar hangisidir?",
+  "options": [
+   "Şah damarı",
+   "Aort",
+   "Ana toplardamar",
+   "Akciğer atardamarı",
+   "Akciğer toplardamarı"
+  ],
+  "answer": 4,
+  "explanation": "Akciğer toplardamarı temiz kan taşır."
+ },
+ {
+  "id": "fn515",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanın sıvı kısmına ne denir?",
+  "options": [
+   "Hemoglobin",
+   "Lenf",
+   "Serum yalnız",
+   "Plazma",
+   "Trombosit"
+  ],
+  "answer": 3,
+  "explanation": "Plazma kanın sıvı kısmıdır."
+ },
+ {
+  "id": "fn516",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hemoglobin hangi elementi içerir?",
+  "options": [
+   "Demir",
+   "Potasyum",
+   "Kalsiyum",
+   "Sodyum",
+   "İyot"
+  ],
+  "answer": 0,
+  "explanation": "Demir oksijen taşınmasında önemlidir."
+ },
+ {
+  "id": "fn517",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanın sindirim sisteminde besinlerin emildiği asıl yer neresidir?",
+  "options": [
+   "İnce bağırsak",
+   "Ağız",
+   "Mide",
+   "Kalın bağırsak",
+   "Yemek borusu"
+  ],
+  "answer": 0,
+  "explanation": "Villuslarla emilim olur."
+ },
+ {
+  "id": "fn518",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalın bağırsakta ne emilir?",
+  "options": [
+   "Karbonhidrat",
+   "Vitamin B",
+   "Su",
+   "Protein",
+   "Yağ"
+  ],
+  "answer": 2,
+  "explanation": "Kalın bağırsak su emer."
+ },
+ {
+  "id": "fn519",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mide özsuyunda hangi asit bulunur?",
+  "options": [
+   "Sitrik asit",
+   "Karbonik asit",
+   "Hidroklorik asit",
+   "Sülfürik asit",
+   "Asetik asit"
+  ],
+  "answer": 2,
+  "explanation": "HCl mide asididir."
+ },
+ {
+  "id": "fn520",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Karaciğerin görevlerinden biri nedir?",
+  "options": [
+   "Hormon yutmak",
+   "Kan pompalamak",
+   "Işık algılamak",
+   "Zararlı maddeleri zararsızlaştırmak",
+   "Gaz alışverişi"
+  ],
+  "answer": 3,
+  "explanation": "Detoksifikasyon yapar."
+ },
+ {
+  "id": "fn521",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangi gaz yanmayı destekler?",
+  "options": [
+   "Karbondioksit",
+   "Azot",
+   "Oksijen",
+   "Neon",
+   "Helyum"
+  ],
+  "answer": 2,
+  "explanation": "Yanma için oksijen gerekir."
+ },
+ {
+  "id": "fn522",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Havada en çok bulunan gaz hangisidir?",
+  "options": [
+   "Azot",
+   "Karbondioksit",
+   "Oksijen",
+   "Argon",
+   "Hidrojen"
+  ],
+  "answer": 0,
+  "explanation": "Havanın yaklaşık %78'i azottur."
+ },
+ {
+  "id": "fn523",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asit yağmurlarına neden olan gaz hangisidir?",
+  "options": [
+   "Helyum",
+   "Kükürt dioksit",
+   "Oksijen",
+   "Azot",
+   "Neon"
+  ],
+  "answer": 1,
+  "explanation": "SO2 asit yağmuru oluşturur."
+ },
+ {
+  "id": "fn524",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Ozon tabakasına zarar veren madde hangisidir?",
+  "options": [
+   "Helyum",
+   "Azot",
+   "Su",
+   "Oksijen",
+   "CFC"
+  ],
+  "answer": 4,
+  "explanation": "Klorflorokarbonlar ozonu aşındırır."
+ },
+ {
+  "id": "fn525",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kimyasal tepkimede kütle için hangisi doğrudur?",
+  "options": [
+   "Artar",
+   "Sıfırlanır",
+   "Yok olur",
+   "Korunur",
+   "Azalır"
+  ],
+  "answer": 3,
+  "explanation": "Kütlenin korunumu yasası."
+ },
+ {
+  "id": "fn526",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yanma tepkimesi sonucunda genellikle ne oluşur?",
+  "options": [
+   "Yalnız azot",
+   "Baz",
+   "CO2 ve su",
+   "Yalnız oksijen",
+   "Asit"
+  ],
+  "answer": 2,
+  "explanation": "Hidrokarbon yanınca CO2 ve H2O çıkar."
  },
  {
   "id": "fg001",
