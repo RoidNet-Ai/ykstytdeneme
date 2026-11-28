@@ -1,4 +1,4 @@
-YKS TYT'ye hazırlanıyorsan soru çözmek, yanlışlarını görmek ve netlerini takip etmek için tek uygulama: YKS TYT Deneme ve Soru Bankası.
+YKS TYT'ye hazırlanıyorsan soru çözmek, yanlışlarını görmek ve netlerini takip etmek için tek uygulama: YKS TYT 2027 Soru Bankası.
 
 TYT Türkçe, TYT Matematik, TYT Sosyal Bilimler ve TYT Fen Bilimleri sorularını konu konu çöz. Her sorunun açıklamalı çözümü var. Yanlış yaptığında nedenini hemen oku, aynı hatayı sınavda tekrarlama.
 
@@ -20,7 +20,6 @@ NELER VAR?
 • Aralıklı tekrar: yanlışların 1, 3, 7 ve 14 gün sonra tekrar önüne gelir
 • İnternet gerekmez, hesap gerekmez; verilerin sadece telefonunda kalır
 • Koyu tema desteği
-• İnternet gerekmez, verilerin yalnızca cihazında kalır
 
 NASIL ÇALIŞIR?
 1. Dersini seç: Türkçe, Sosyal, Matematik veya Fen.
