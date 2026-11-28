@@ -9765,6 +9765,261 @@
   "explanation": "Oruç her yıl Hicri takvimin dokuzuncu ayı olan Ramazan’da tutulur."
  },
  {
+  "id": "sb186",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kurtuluş Savaşı’nda Erzurum Kongresi hangi yıl toplanmıştır?",
+  "options": [
+   "1921",
+   "1922",
+   "1920",
+   "1919",
+   "1923"
+  ],
+  "answer": 3,
+  "explanation": "Erzurum Kongresi 23 Temmuz - 7 Ağustos 1919’da toplanmış ve doğu illerinin savunmasını örgütlemiştir."
+ },
+ {
+  "id": "sb187",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Amasya Genelgesi’nde vurgulanan temel düşünce aşağıdakilerden hangisidir?",
+  "options": [
+   "Yabancı devletlerden yardım istenmelidir",
+   "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır",
+   "Saltanatın hemen kaldırılması gerekir",
+   "Manda ve himaye kabul edilmelidir",
+   "Padişah yönetimine kesin bağlılık sürmelidir"
+  ],
+  "answer": 1,
+  "explanation": "1919 Amasya Genelgesi’nde “Milletin istiklalini yine milletin azim ve kararı kurtaracaktır” denilerek ulusal egemenlik ilkesinin temeli atılmıştır."
+ },
+ {
+  "id": "sb188",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+  "options": [
+   "3 Mart 1924",
+   "1 Kasım 1922",
+   "23 Nisan 1920",
+   "30 Ağustos 1922",
+   "29 Ekim 1923"
+  ],
+  "answer": 4,
+  "explanation": "Cumhuriyet 29 Ekim 1923’te ilan edilmiş ve Mustafa Kemal ilk cumhurbaşkanı seçilmiştir."
+ },
+ {
+  "id": "sb189",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Halifeliğin kaldırılması hangi yıl gerçekleşmiştir?",
+  "options": [
+   "1925",
+   "1924",
+   "1922",
+   "1923",
+   "1928"
+  ],
+  "answer": 1,
+  "explanation": "Halifelik 3 Mart 1924’te kaldırılmış ve aynı gün Tevhid-i Tedrisat Kanunu çıkarılmıştır."
+ },
+ {
+  "id": "sb190",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Tarih Kurumu’nun kurulduğu yıl aşağıdakilerden hangisidir?",
+  "options": [
+   "1931",
+   "1925",
+   "1938",
+   "1928",
+   "1923"
+  ],
+  "answer": 0,
+  "explanation": "Türk Tarih Kurumu 1931’de, Türk Dil Kurumu ise 1932’de kurulmuştur."
+ },
+ {
+  "id": "sb191",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti’nin kurucusu kabul edilen bey kimdir?",
+  "options": [
+   "Ertuğrul Gazi",
+   "Yıldırım Bayezid",
+   "Orhan Bey",
+   "I. Murad",
+   "Osman Bey"
+  ],
+  "answer": 4,
+  "explanation": "Osmanlı Beyliği, Söğüt çevresinde Osman Bey tarafından kurulmuştur."
+ },
+ {
+  "id": "sb192",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kanuni Sultan Süleyman döneminde Osmanlı, 1538’de hangi deniz savaşını kazanmıştır?",
+  "options": [
+   "Cidde",
+   "Preveze",
+   "Midilli",
+   "Çaldıran",
+   "İnebahtı"
+  ],
+  "answer": 1,
+  "explanation": "Barbaros Hayreddin Paşa 1538 Preveze Deniz Savaşı’nda Haçlı donanmasını yenmiştir."
+ },
+ {
+  "id": "sb193",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı’nı kazanan Selçuklu hükümdarı kimdir?",
+  "options": [
+   "Tuğrul Bey",
+   "Kılıçarslan",
+   "Alparslan",
+   "Melikşah",
+   "Çağrı Bey"
+  ],
+  "answer": 2,
+  "explanation": "1071’de Alparslan, Bizans İmparatoru Romen Diyojen’i yenerek Anadolu’nun kapılarını Türklere açmıştır."
+ },
+ {
+  "id": "sb194",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’nin en kalabalık nüfuslu ili hangisidir?",
+  "options": [
+   "Konya",
+   "İstanbul",
+   "Bursa",
+   "İzmir",
+   "Ankara"
+  ],
+  "answer": 1,
+  "explanation": "İstanbul nüfus bakımından Türkiye’nin en büyük ilidir."
+ },
+ {
+  "id": "sb195",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Harita üzerinde 1/100.000 ölçekte 3 cm kaç kilometreyi gösterir?",
+  "options": [
+   "1 km",
+   "0,3 km",
+   "300 km",
+   "30 km",
+   "3 km"
+  ],
+  "answer": 4,
+  "explanation": "1 cm gerçekte 100.000 cm = 1 km’dir. 3 cm 3 km eder."
+ },
+ {
+  "id": "sb196",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya’nın dönme ekseninin yörünge düzlemine eğik olması aşağıdakilerden hangisine neden olur?",
+  "options": [
+   "Depremlerin oluşmasına",
+   "Mevsimlerin oluşmasına",
+   "Gece ile gündüzün oluşmasına",
+   "Rüzgârların esmesine",
+   "Gelgitlerin görülmesine"
+  ],
+  "answer": 1,
+  "explanation": "Eksen eğikliği ve yıllık hareket birlikte mevsimleri oluşturur; gece-gündüz ise dönme hareketinin sonucudur."
+ },
+ {
+  "id": "sb197",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi iç kuvvetlerle oluşan bir yer şeklidir?",
+  "options": [
+   "Delta",
+   "Mağara",
+   "Volkanik dağ",
+   "Kıyı çizgisi",
+   "Kum tepesi"
+  ],
+  "answer": 2,
+  "explanation": "Volkanizma iç kuvvetlerin sonucudur. Delta ve kum tepesi dış kuvvetlerle oluşur."
+ },
+ {
+  "id": "sb198",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Varlığı inceleyen felsefe dalı aşağıdakilerden hangisidir?",
+  "options": [
+   "Etik",
+   "Epistemoloji",
+   "Mantık",
+   "Estetik",
+   "Ontoloji"
+  ],
+  "answer": 4,
+  "explanation": "Ontoloji (varlık felsefesi) “varlık nedir?” sorusuyla ilgilenir."
+ },
+ {
+  "id": "sb199",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Güzellik ve sanat sorunlarıyla ilgilenen felsefe dalı aşağıdakilerden hangisidir?",
+  "options": [
+   "Siyaset felsefesi",
+   "Etik",
+   "Estetik",
+   "Mantık",
+   "Ontoloji"
+  ],
+  "answer": 2,
+  "explanation": "Estetik güzel, sanat ve sanat eseri konularını inceler."
+ },
+ {
+  "id": "sb200",
+  "subject": "sosyal",
+  "topic": "Din",
+  "q": "İslam’ın beş şartından biri aşağıdakilerden hangisidir?",
+  "options": [
+   "Cihat",
+   "Kurban",
+   "Umre",
+   "Hac",
+   "Sadaka"
+  ],
+  "answer": 3,
+  "explanation": "İslam’ın şartları kelime-i şehadet, namaz, oruç, zekât ve (gücü yetenler için) hacdır."
+ },
+ {
+  "id": "sb201",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birinci Dünya Savaşı’nı sona erdiren ve Osmanlı’nın imzaladığı ateşkes anlaşması hangisidir?",
+  "options": [
+   "Kars",
+   "Sevr",
+   "Mondros",
+   "Mudanya",
+   "Lozan"
+  ],
+  "answer": 2,
+  "explanation": "30 Ekim 1918’de imzalanan Mondros Ateşkes Antlaşması Osmanlı’nın savaştan çekilmesini sağlamıştır."
+ },
+ {
+  "id": "sb202",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mudanya Ateşkes Antlaşması hangi savaşın ardından imzalanmıştır?",
+  "options": [
+   "Sarıkamış Harekâtı",
+   "I. İnönü Savaşı",
+   "Sakarya Meydan Muharebesi",
+   "Büyük Taarruz",
+   "Çanakkale Savaşı"
+  ],
+  "answer": 3,
+  "explanation": "Büyük Taarruz zaferinden sonra Ekim 1922’de Mudanya Ateşkesi imzalanmış ve savaş sona ermiştir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -11638,6 +11893,171 @@
   ],
   "answer": 2,
   "explanation": "Düz aynada görüntü sanaldır, cisimle aynı boyda ve aynadan aynı uzaklıktadır."
+ },
+ {
+  "id": "fn126",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede enerji üretiminin gerçekleştiği organel hangisidir?",
+  "options": [
+   "Mitokondri",
+   "Ribozom",
+   "Koful",
+   "Sentrozom",
+   "Golgi aygıtı"
+  ],
+  "answer": 0,
+  "explanation": "Mitokondri hücresel solunumla besinden ATP üretir."
+ },
+ {
+  "id": "fn127",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitki hücresini hayvan hücresinden ayıran yapı aşağıdakilerden hangisidir?",
+  "options": [
+   "Hücre zarı",
+   "Ribozom",
+   "Mitokondri",
+   "Sitoplazma",
+   "Hücre çeperi"
+  ],
+  "answer": 4,
+  "explanation": "Bitki hücrelerinde zarın dışında selülozdan yapılmış hücre çeperi bulunur."
+ },
+ {
+  "id": "fn128",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Dolaşım sisteminde kanı kalpten vücuda taşıyan kan damarı hangisidir?",
+  "options": [
+   "Safra kanalı",
+   "Atardamar",
+   "Lenf damarı",
+   "Toplardamar",
+   "Kılcal damar"
+  ],
+  "answer": 1,
+  "explanation": "Atardamarlar kanı kalpten organlara taşır; toplardamarlar ise kalbe getirir."
+ },
+ {
+  "id": "fn129",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşağıdakilerden hangisi ekosistemdeki ayrıştırıcılardan biridir?",
+  "options": [
+   "Tavşan",
+   "Ot",
+   "Kartal",
+   "Ağaç",
+   "Mantar"
+  ],
+  "answer": 4,
+  "explanation": "Mantar ve bazı bakteriler ölü organik maddeleri ayrıştırarak doğaya geri kazandırır."
+ },
+ {
+  "id": "fn130",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisme etki eden net kuvvet 0 ise cismin hareket durumu için ne söylenebilir?",
+  "options": [
+   "Dönmeye başlar",
+   "Hızlanır",
+   "Yavaşlar",
+   "Yön değiştirir",
+   "Durumunu korur"
+  ],
+  "answer": 4,
+  "explanation": "Net kuvvet sıfırsa cisim durgunsa durgun kalır, hareketliyse sabit hızla gitmeye devam eder."
+ },
+ {
+  "id": "fn131",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan cisme 12 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+  "options": [
+   "36",
+   "4",
+   "9",
+   "3",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "a = F / m = 12 / 3 = 4 m/s²."
+ },
+ {
+  "id": "fn132",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses dalgalarının yansımasıyla duyulan olaya ne ad verilir?",
+  "options": [
+   "Girişim",
+   "Rezonans",
+   "Yankı",
+   "Soğurulma",
+   "Kırılma"
+  ],
+  "answer": 2,
+  "explanation": "Ses engele çarpıp geri dönerse yankı oluşur."
+ },
+ {
+  "id": "fn133",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş enerjisinin Dünya’ya ulaşma yolu aşağıdakilerden hangisidir?",
+  "options": [
+   "İletim",
+   "Konveksiyon",
+   "Sürtünme",
+   "Işıma",
+   "Yoğuşma"
+  ],
+  "answer": 3,
+  "explanation": "Güneş’ten gelen enerji boşlukta yayılabildiği için ışımayla ulaşır; iletim ve konveksiyon madde ister."
+ },
+ {
+  "id": "fn134",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun çekirdeğinde bulunan yüksüz tanecik hangisidir?",
+  "options": [
+   "Proton",
+   "İyon",
+   "Nötron",
+   "Katyon",
+   "Elektron"
+  ],
+  "answer": 2,
+  "explanation": "Nötronlar yüksüzdür; protonlar pozitif yüklüdür."
+ },
+ {
+  "id": "fn135",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asitlerin turnusol kâğıdına etkisi aşağıdakilerden hangisidir?",
+  "options": [
+   "Turnusolu hiç değiştirmez",
+   "Kırmızı turnusolu maviye çevirir",
+   "Turnusolu yeşile çevirir",
+   "Mavi turnusolu kırmızıya çevirir",
+   "Her iki turnusolu mora çevirir"
+  ],
+  "answer": 3,
+  "explanation": "Asitler mavi turnusol kâğıdını kırmızıya çevirir; bazlar ise kırmızıyı maviye çevirir."
+ },
+ {
+  "id": "fn136",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sıvı bir maddenin kaynama noktası dış basıncın azalmasıyla nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Yükselir",
+   "Değişmez",
+   "Düşer",
+   "Önce yükselir sonra sabitlenir"
+  ],
+  "answer": 3,
+  "explanation": "Basınç azaldığında sıvının kaynaması kolaylaşır, kaynama noktası düşer."
  },
  {
   "id": "fg001",

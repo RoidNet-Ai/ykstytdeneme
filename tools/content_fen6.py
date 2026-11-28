@@ -1,0 +1,15 @@
+FEN6 = [
+("Biyoloji","Hücre zarının temel görevi aşağıdakilerden hangisidir?","Madde alışverişini kontrol etmek",["Protein sentezlemek","Kalıtım bilgisini taşımak","Enerji üretmek","Hücreye şekil vermek"],"Hücre zarı seçici geçirgendir; hücreye giren ve çıkan maddeleri denetler."),
+("Biyoloji","Hücrede enerji üretiminin gerçekleştiği organel hangisidir?","Mitokondri",["Ribozom","Golgi aygıtı","Koful","Sentrozom"],"Mitokondri hücresel solunumla besinden ATP üretir."),
+("Biyoloji","Bitki hücresini hayvan hücresinden ayıran yapı aşağıdakilerden hangisidir?","Hücre çeperi",["Hücre zarı","Sitoplazma","Ribozom","Mitokondri"],"Bitki hücrelerinde zarın dışında selülozdan yapılmış hücre çeperi bulunur."),
+("Biyoloji","Dolaşım sisteminde kanı kalpten vücuda taşıyan kan damarı hangisidir?","Atardamar",["Toplardamar","Kılcal damar","Lenf damarı","Safra kanalı"],"Atardamarlar kanı kalpten organlara taşır; toplardamarlar ise kalbe getirir."),
+("Biyoloji","Aşağıdakilerden hangisi ekosistemdeki ayrıştırıcılardan biridir?","Mantar",["Ot","Tavşan","Kartal","Ağaç"],"Mantar ve bazı bakteriler ölü organik maddeleri ayrıştırarak doğaya geri kazandırır."),
+("Fizik","Bir cisme etki eden net kuvvet 0 ise cismin hareket durumu için ne söylenebilir?","Durumunu korur",["Hızlanır","Yavaşlar","Yön değiştirir","Dönmeye başlar"],"Net kuvvet sıfırsa cisim durgunsa durgun kalır, hareketliyse sabit hızla gitmeye devam eder."),
+("Fizik","Kütlesi 3 kg olan cisme 12 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?","4",["3","9","15","36"],"a = F / m = 12 / 3 = 4 m/s²."),
+("Fizik","Ses dalgalarının yansımasıyla duyulan olaya ne ad verilir?","Yankı",["Kırılma","Girişim","Soğurulma","Rezonans"],"Ses engele çarpıp geri dönerse yankı oluşur."),
+("Fizik","Güneş enerjisinin Dünya’ya ulaşma yolu aşağıdakilerden hangisidir?","Işıma",["İletim","Konveksiyon","Yoğuşma","Sürtünme"],"Güneş’ten gelen enerji boşlukta yayılabildiği için ışımayla ulaşır; iletim ve konveksiyon madde ister."),
+("Kimya","Suyun kimyasal formülü aşağıdakilerden hangisidir?","H₂O",["CO₂","NaCl","O₂","H₂O₂"],"Su molekülü iki hidrojen ve bir oksijen atomundan oluşur."),
+("Kimya","Atomun çekirdeğinde bulunan yüksüz tanecik hangisidir?","Nötron",["Proton","Elektron","İyon","Katyon"],"Nötronlar yüksüzdür; protonlar pozitif yüklüdür."),
+("Kimya","Asitlerin turnusol kâğıdına etkisi aşağıdakilerden hangisidir?","Mavi turnusolu kırmızıya çevirir",["Kırmızı turnusolu maviye çevirir","Turnusolu hiç değiştirmez","Her iki turnusolu mora çevirir","Turnusolu yeşile çevirir"],"Asitler mavi turnusol kâğıdını kırmızıya çevirir; bazlar ise kırmızıyı maviye çevirir."),
+("Kimya","Sıvı bir maddenin kaynama noktası dış basıncın azalmasıyla nasıl değişir?","Düşer",["Yükselir","Değişmez","Önce yükselir sonra sabitlenir","Sıfır olur"],"Basınç azaldığında sıvının kaynaması kolaylaşır, kaynama noktası düşer."),
+]
