@@ -4380,6 +4380,156 @@
   "explanation": "Parça, kurallara uymanın asıl amacının can güvenliği olduğunu söyler."
  },
  {
+  "id": "tr293",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi fiilden türemiş bir isimdir?",
+  "options": [
+   "Evler",
+   "Göz",
+   "Kapı",
+   "Gidiş",
+   "Kitaplık"
+  ],
+  "answer": 3,
+  "explanation": "“Gidiş”, “git-” fiil kökünden “-iş” yapım ekiyle türemiş isimdir."
+ },
+ {
+  "id": "tr294",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki fiillerden hangisi isimden türemiştir?",
+  "options": [
+   "Koşmak",
+   "Gelmek",
+   "Okumak",
+   "Sulamak",
+   "Yazmak"
+  ],
+  "answer": 3,
+  "explanation": "“Sulamak”, “su” isminden “-la” yapım ekiyle türemiş fiildir; diğerleri kök fiildir."
+ },
+ {
+  "id": "tr295",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okumak insanı geliştirir.” cümlesindeki “okumak” sözcüğü hangi tür fiilimsidir?",
+  "options": [
+   "Sıfat-fiil",
+   "Edat",
+   "Çekimli fiil",
+   "İsim-fiil",
+   "Zarf-fiil"
+  ],
+  "answer": 3,
+  "explanation": "“-mak” eki fiili isim gibi kullanılır; bu sözcük isim-fiildir ve cümlenin özne görevindedir."
+ },
+ {
+  "id": "tr296",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Koşan çocuk yoruldu.” cümlesindeki “koşan” sözcüğü hangi tür fiilimsidir?",
+  "options": [
+   "Sıfat-fiil",
+   "Çekimli fiil",
+   "İsim-fiil",
+   "Zarf-fiil",
+   "Bağlaç"
+  ],
+  "answer": 0,
+  "explanation": "“-an” eki fiili sıfat gibi kullanır; “koşan” sözcüğü “çocuk” ismini niteler."
+ },
+ {
+  "id": "tr297",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerden hangisi öznel (kişisel) bir yargı taşır?",
+  "options": [
+   "Film dün gösterime girdi.",
+   "Filmde üç oyuncu var.",
+   "Bu film çok sıkıcıydı.",
+   "Film Türkiye’de çekildi.",
+   "Film iki saat sürdü."
+  ],
+  "answer": 2,
+  "explanation": "“Sıkıcı” sözcüğü kişiden kişiye değişen bir değerlendirmedir; diğerleri doğrulanabilir bilgidir."
+ },
+ {
+  "id": "tr298",
+  "subject": "turkce",
+  "topic": "Cümlede Anlam",
+  "q": "Aşağıdaki cümlelerden hangisi nesnel bir yargı taşır?",
+  "options": [
+   "Ankara’da yaşamak çok keyiflidir.",
+   "Ankara en güzel şehirdir.",
+   "Türkiye’nin başkenti Ankara’dır.",
+   "Ankara’nın sonbaharı en iyisidir.",
+   "Ankara herkese göre sıkıcıdır."
+  ],
+  "answer": 2,
+  "explanation": "Başkentin Ankara olduğu doğrulanabilir bir bilgidir; diğerleri kişisel beğeni bildirir."
+ },
+ {
+  "id": "tr299",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Okumak yalnızca bilgi edinmek değil, farklı hayatlar yaşamaktır. Her kitap bizi başka bir dünyaya götürür. Bu parçanın ana düşüncesi hangisidir?",
+  "options": [
+   "Herkes aynı kitabı okumalıdır.",
+   "Okumak vakit kaybıdır.",
+   "Kitaplar pahalıdır.",
+   "Okumak bizi farklı dünyalarla tanıştırır.",
+   "Bilgi yalnızca kitaptan edinilir."
+  ],
+  "answer": 3,
+  "explanation": "Parça, okumanın bilgi vermenin yanı sıra farklı yaşamları tanıtmasını vurgular."
+ },
+ {
+  "id": "tr300",
+  "subject": "turkce",
+  "topic": "Paragraf",
+  "q": "Teknoloji hayatımızı kolaylaştırıyor; ancak aşırı kullanımı insanları birbirinden uzaklaştırıyor. Bu parçaya göre yazarın görüşü hangisidir?",
+  "options": [
+   "Teknoloji bırakılmalıdır.",
+   "Teknoloji bilinçli kullanılmalıdır.",
+   "Teknoloji hiçbir zaman zararlı değildir.",
+   "Teknoloji yalnızca eğlence içindir.",
+   "İnsanlar yalnız kalmalıdır."
+  ],
+  "answer": 1,
+  "explanation": "Yazar teknolojinin yararını kabul eder ama aşırı kullanımın zararına dikkat çeker; bu nedenle bilinçli kullanımı önerir."
+ },
+ {
+  "id": "tr301",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Gönül almak” deyiminin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Kırılan birini hoş tutmak",
+   "Çok yemek yemek",
+   "Birinin parasını almak",
+   "Bir şey satın almak",
+   "Kalp ameliyatı olmak"
+  ],
+  "answer": 0,
+  "explanation": "“Gönül almak”, üzülen ya da kırılan kişiyi iyi sözlerle yatıştırmaktır."
+ },
+ {
+  "id": "tr302",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Dost acı söyler.” atasözünün anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Dostlar sert konuşur.",
+   "Arkadaşlık zordur.",
+   "Gerçek dost doğruyu söylemekten çekinmez.",
+   "Herkes dostuna kızar.",
+   "Acı yemek sağlıklıdır."
+  ],
+  "answer": 2,
+  "explanation": "Atasözü, gerçek dostun hoşa gitmese bile doğruyu söyleyeceğini anlatır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -9945,6 +10095,276 @@
   "explanation": "Musluk saatte havuzun 1/6’sını doldurur. 2 saatte 2/6 = 1/3’ü dolar."
  },
  {
+  "id": "mt372",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "a² − b² = 21 ve a − b = 3 ise a + b kaçtır?",
+  "options": [
+   "18",
+   "63",
+   "4",
+   "7",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "a² − b² = (a − b)(a + b) olduğundan 21 = 3 · (a + b) ve a + b = 7."
+ },
+ {
+  "id": "mt373",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x² + y² = 25 ve x · y = 12 ise (x + y)² kaçtır?",
+  "options": [
+   "13",
+   "25",
+   "61",
+   "37",
+   "49"
+  ],
+  "answer": 4,
+  "explanation": "(x + y)² = x² + y² + 2xy = 25 + 24 = 49."
+ },
+ {
+  "id": "mt374",
+  "subject": "matematik",
+  "topic": "Çarpanlara Ayırma",
+  "q": "x + y = 10 ve x · y = 21 ise x² + y² kaçtır?",
+  "options": [
+   "79",
+   "47",
+   "42",
+   "58",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58."
+ },
+ {
+  "id": "mt375",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "√50 − √2 işleminin sonucu aşağıdakilerden hangisidir?",
+  "options": [
+   "2√2",
+   "4√2",
+   "√48",
+   "3√2",
+   "5√2"
+  ],
+  "answer": 1,
+  "explanation": "√50 = 5√2 olduğundan 5√2 − √2 = 4√2."
+ },
+ {
+  "id": "mt376",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/3 : 4/9 işleminin sonucu kaçtır?",
+  "options": [
+   "4/3",
+   "9/8",
+   "8/27",
+   "3/2",
+   "2/3"
+  ],
+  "answer": 3,
+  "explanation": "Bölme, tersiyle çarpmadır: 2/3 · 9/4 = 18/12 = 3/2."
+ },
+ {
+  "id": "mt377",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "(x − 1) / 2 = (x + 3) / 4 ise x kaçtır?",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "7",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "İçler dışlar çarpımı: 4(x − 1) = 2(x + 3) ⇒ 4x − 4 = 2x + 6 ⇒ x = 5."
+ },
+ {
+  "id": "mt378",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "−2 < x ≤ 3 eşitsizliğini sağlayan kaç tam sayı vardır?",
+  "options": [
+   "7",
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "x = −1, 0, 1, 2, 3 değerleri uygundur: 5 tam sayı."
+ },
+ {
+  "id": "mt379",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "52’lik bir iskambil destesinden rastgele çekilen bir kartın as olma olasılığı kaçtır?",
+  "options": [
+   "1/4",
+   "4/13",
+   "1/52",
+   "1/26",
+   "1/13"
+  ],
+  "answer": 4,
+  "explanation": "Destede 4 as vardır. Olasılık 4/52 = 1/13."
+ },
+ {
+  "id": "mt380",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "4 kişi arasından bir birinci ve bir ikinci seçilecektir. Kaç farklı sonuç olabilir?",
+  "options": [
+   "24",
+   "16",
+   "6",
+   "12",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Birinciyi 4, ikinciyi kalan 3 kişiden seçeriz: 4 · 3 = 12."
+ },
+ {
+  "id": "mt381",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "10 sayının aritmetik ortalaması 7 ise bu sayıların toplamı kaçtır?",
+  "options": [
+   "17",
+   "70",
+   "63",
+   "49",
+   "77"
+  ],
+  "answer": 1,
+  "explanation": "Toplam = ortalama · sayı adedi = 7 · 10 = 70."
+ },
+ {
+  "id": "mt382",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Boyu 150 m olan bir tren 30 m/s sabit hızla giderken bir direği kaç saniyede geçer?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "10",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Tren direği geçerken kendi boyu kadar yol alır: 150 / 30 = 5 s."
+ },
+ {
+  "id": "mt383",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Baba ile oğlun yaşları toplamı 50’dir. Babanın yaşı oğlunun yaşının 4 katı ise oğul kaç yaşındadır?",
+  "options": [
+   "15",
+   "10",
+   "40",
+   "8",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Oğul x yaşındaysa x + 4x = 50 ⇒ x = 10."
+ },
+ {
+  "id": "mt384",
+  "subject": "matematik",
+  "topic": "Karışım Problemleri",
+  "q": "Hacmece %30’luk 20 litrelik alkollü çözeltide kaç litre alkol vardır?",
+  "options": [
+   "6",
+   "10",
+   "3",
+   "14",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "20 · 0,30 = 6 litre alkol vardır."
+ },
+ {
+  "id": "mt385",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Beşgenin iç açıları toplamı kaç derecedir?",
+  "options": [
+   "360",
+   "540",
+   "900",
+   "720",
+   "450"
+  ],
+  "answer": 1,
+  "explanation": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180’dir. (5 − 2) · 180 = 540°."
+ },
+ {
+  "id": "mt386",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Düzgün altıgenin bir iç açısı kaç derecedir?",
+  "options": [
+   "60",
+   "135",
+   "108",
+   "120",
+   "90"
+  ],
+  "answer": 3,
+  "explanation": "Altıgenin iç açıları toplamı 720° olduğundan bir iç açı 720 / 6 = 120°."
+ },
+ {
+  "id": "mt387",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Köşegeni 5 cm, bir kenarı 3 cm olan dikdörtgenin alanı kaç cm²’dir?",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "12",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Diğer kenar √(25 − 9) = 4 cm’dir. Alan 3 · 4 = 12 cm²."
+ },
+ {
+  "id": "mt388",
+  "subject": "matematik",
+  "topic": "Köklü Sayılar",
+  "q": "∛64 + √9 işleminin sonucu kaçtır?",
+  "options": [
+   "5",
+   "8",
+   "6",
+   "12",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "∛64 = 4 ve √9 = 3’tür. Toplam 7."
+ },
+ {
+  "id": "mt389",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "10³ · 10⁻¹ işleminin sonucu kaçtır?",
+  "options": [
+   "100",
+   "1",
+   "0",
+   "1000",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Üsler toplanır: 10^(3 − 1) = 10² = 100."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
@@ -14595,6 +15015,351 @@
   "explanation": "Ahmet Yesevi, Divan-ı Hikmet’i yazarak Türk dünyasında tasavvufu yaymıştır."
  },
  {
+  "id": "sb311",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yazıyı ilk kullanan uygarlık olarak kabul edilen topluluk hangisidir?",
+  "options": [
+   "Sümerler",
+   "Fenikeliler",
+   "Persler",
+   "Mısırlılar",
+   "Hititler"
+  ],
+  "answer": 0,
+  "explanation": "Sümerler M.Ö. 3200 civarında çivi yazısını geliştirmiştir."
+ },
+ {
+  "id": "sb312",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Alfabeyi geliştirerek Akdeniz çevresinde yayan uygarlık hangisidir?",
+  "options": [
+   "Sümerler",
+   "Hititler",
+   "Lidyalılar",
+   "Mısırlılar",
+   "Fenikeliler"
+  ],
+  "answer": 4,
+  "explanation": "Ticaretle uğraşan Fenikeliler harf temelli alfabeyi yaymıştır."
+ },
+ {
+  "id": "sb313",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu’da ilk parayı basan uygarlık hangisidir?",
+  "options": [
+   "Frigler",
+   "Urartular",
+   "Persler",
+   "Lidyalılar",
+   "Hititler"
+  ],
+  "answer": 3,
+  "explanation": "Lidyalılar M.Ö. 7. yüzyılda ilk parayı bastı ve ticareti kolaylaştırdı."
+ },
+ {
+  "id": "sb314",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tarih öncesi ile tarih çağlarını birbirinden ayıran olay hangisidir?",
+  "options": [
+   "Madenlerin bulunması",
+   "Yazının bulunması",
+   "Tekerleğin icadı",
+   "Tarımın başlaması",
+   "Ateşin bulunması"
+  ],
+  "answer": 1,
+  "explanation": "Yazının bulunuşundan önceki dönem tarih öncesi, sonrası tarih çağlarıdır."
+ },
+ {
+  "id": "sb315",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çatalhöyük yerleşimi hangi döneme aittir?",
+  "options": [
+   "Paleolitik Dönem",
+   "Tunç Çağı",
+   "Orta Çağ",
+   "Neolitik (Cilalı Taş) Dönem",
+   "Demir Çağı"
+  ],
+  "answer": 3,
+  "explanation": "Konya’daki Çatalhöyük, tarıma geçişin görüldüğü Neolitik döneme ait bir yerleşimdir."
+ },
+ {
+  "id": "sb316",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Troya (Truva) antik kenti hangi ilimizdedir?",
+  "options": [
+   "Balıkesir",
+   "İzmir",
+   "Aydın",
+   "Çanakkale",
+   "Muğla"
+  ],
+  "answer": 3,
+  "explanation": "Troya antik kenti Çanakkale’nin Tevfikiye köyü yakınlarındadır."
+ },
+ {
+  "id": "sb317",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Göbeklitepe hangi ilimizdedir?",
+  "options": [
+   "Adıyaman",
+   "Diyarbakır",
+   "Şanlıurfa",
+   "Mardin",
+   "Gaziantep"
+  ],
+  "answer": 2,
+  "explanation": "Göbeklitepe, Şanlıurfa’da bulunan ve yaklaşık 12 bin yıllık bir tapınak alanıdır."
+ },
+ {
+  "id": "sb318",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mimar Sinan’ın ustalık eseri olarak kabul edilen yapı hangisidir?",
+  "options": [
+   "Selimiye Camii",
+   "Şehzade Camii",
+   "Süleymaniye Camii",
+   "Sultanahmet Camii",
+   "Yeşil Cami"
+  ],
+  "answer": 0,
+  "explanation": "Edirne’deki Selimiye Camii, Mimar Sinan’ın ustalık eseri olarak bilinir."
+ },
+ {
+  "id": "sb319",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sarıkamış Harekâtı I. Dünya Savaşı’nda hangi cephede yapılmıştır?",
+  "options": [
+   "Çanakkale Cephesi",
+   "Kafkas Cephesi",
+   "Irak Cephesi",
+   "Filistin Cephesi",
+   "Galiçya Cephesi"
+  ],
+  "answer": 1,
+  "explanation": "Sarıkamış Harekâtı 1914-1915 kışında Kafkas Cephesi’nde yapılmıştır."
+ },
+ {
+  "id": "sb320",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Savaşları hangi yılda yaşanmıştır?",
+  "options": [
+   "1912",
+   "1918",
+   "1914",
+   "1922",
+   "1915"
+  ],
+  "answer": 4,
+  "explanation": "Çanakkale Savaşları 1915’te İtilaf devletlerinin Boğazlar’ı geçme girişimine karşı yapıldı."
+ },
+ {
+  "id": "sb321",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Nemrut Dağı’ndaki dev heykellerle ünlü anıt mezar hangi ilimizdedir?",
+  "options": [
+   "Malatya",
+   "Bitlis",
+   "Şanlıurfa",
+   "Adıyaman",
+   "Elazığ"
+  ],
+  "answer": 3,
+  "explanation": "Kommagene Krallığı’na ait Nemrut Dağı Anıt Mezarı Adıyaman’dadır."
+ },
+ {
+  "id": "sb322",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Travertenleriyle ünlü Pamukkale hangi ilimizdedir?",
+  "options": [
+   "Aydın",
+   "Muğla",
+   "Denizli",
+   "Manisa",
+   "Uşak"
+  ],
+  "answer": 2,
+  "explanation": "Pamukkale travertenleri Denizli’dedir."
+ },
+ {
+  "id": "sb323",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Peribacalarıyla ünlü Kapadokya bölgesi hangi ilimizin sınırları içinde yer alır?",
+  "options": [
+   "Sivas",
+   "Nevşehir",
+   "Çorum",
+   "Kırşehir",
+   "Yozgat"
+  ],
+  "answer": 1,
+  "explanation": "Kapadokya’nın merkezi Nevşehir’dir; Göreme ve Ürgüp bu ildedir."
+ },
+ {
+  "id": "sb324",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Sümela Manastırı hangi ilimizdedir?",
+  "options": [
+   "Trabzon",
+   "Giresun",
+   "Samsun",
+   "Rize",
+   "Ordu"
+  ],
+  "answer": 0,
+  "explanation": "Sümela Manastırı Trabzon’un Maçka ilçesinde kayalıklar üzerine kurulmuştur."
+ },
+ {
+  "id": "sb325",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye’de muz tarımı en çok hangi kıyı bölgesinde yapılır?",
+  "options": [
+   "Doğu Anadolu",
+   "Akdeniz kıyıları",
+   "İç Anadolu",
+   "Karadeniz kıyıları",
+   "Marmara kıyıları"
+  ],
+  "answer": 1,
+  "explanation": "Muz, kışları ılık geçen Akdeniz kıyılarında (Anamur gibi) yetiştirilir."
+ },
+ {
+  "id": "sb326",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya bor rezervlerinin en büyük bölümü hangi ülkede bulunur?",
+  "options": [
+   "Şili",
+   "Türkiye",
+   "ABD",
+   "Rusya",
+   "Çin"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye, dünya bor rezervlerinin yaklaşık yarısına sahiptir."
+ },
+ {
+  "id": "sb327",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ege kıyılarının girintili çıkıntılı olmasının temel nedeni nedir?",
+  "options": [
+   "Rüzgârların şiddeti",
+   "Dağların denize paralel uzanması",
+   "Akarsuların azlığı",
+   "Dağların denize dik uzanması",
+   "Yağışın çok olması"
+  ],
+  "answer": 3,
+  "explanation": "Ege Bölgesi’nde dağlar ve ovalar denize dik uzandığı için kıyı girintili çıkıntılıdır."
+ },
+ {
+  "id": "sb328",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Bildiğim tek şey hiçbir şey bilmediğimdir.” sözü kime aittir?",
+  "options": [
+   "Thales",
+   "Platon",
+   "Sokrates",
+   "Descartes",
+   "Aristoteles"
+  ],
+  "answer": 2,
+  "explanation": "Bu söz, Sokrates’in bilgelik ve alçakgönüllülük anlayışını anlatır."
+ },
+ {
+  "id": "sb329",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Mağara alegorisi ile gerçek ve görünüş ayrımını anlatan filozof kimdir?",
+  "options": [
+   "Thales",
+   "Sokrates",
+   "Aristoteles",
+   "Herakleitos",
+   "Platon"
+  ],
+  "answer": 4,
+  "explanation": "Platon, Devlet adlı eserinde mağara alegorisiyle idealar dünyasını anlatır."
+ },
+ {
+  "id": "sb330",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "El-Kanun fi’t-Tıb adlı tıp eserinin yazarı kimdir?",
+  "options": [
+   "İbn-i Sina",
+   "Gazali",
+   "İbn-i Rüşd",
+   "Kindi",
+   "Farabi"
+  ],
+  "answer": 0,
+  "explanation": "İbn-i Sina’nın bu eseri yüzyıllarca Avrupa’da tıp okullarında okutulmuştur."
+ },
+ {
+  "id": "sb331",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“İkinci Öğretmen” unvanıyla anılan Türk-İslam düşünürü kimdir?",
+  "options": [
+   "Biruni",
+   "Gazali",
+   "Kindi",
+   "İbn-i Sina",
+   "Farabi"
+  ],
+  "answer": 4,
+  "explanation": "Farabi, Aristoteles’ten sonra mantığı ve felsefeyi sistemleştirdiği için “İkinci Öğretmen” diye anılır."
+ },
+ {
+  "id": "sb332",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Ebû Bekir’den sonra halife olan kişi kimdir?",
+  "options": [
+   "Hz. Osman",
+   "Hz. Bilâl",
+   "Hz. Hamza",
+   "Hz. Ali",
+   "Hz. Ömer"
+  ],
+  "answer": 4,
+  "explanation": "Dört halife sırasıyla Hz. Ebû Bekir, Hz. Ömer, Hz. Osman ve Hz. Ali’dir."
+ },
+ {
+  "id": "sb333",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur’an-ı Kerim kaç cüzden oluşur?",
+  "options": [
+   "40",
+   "60",
+   "30",
+   "20",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Kur’an-ı Kerim, okumayı kolaylaştırmak için 30 cüze ayrılmıştır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -18643,6 +19408,366 @@
   ],
   "answer": 4,
   "explanation": "Eksen eğikliği nedeniyle Güneş ışınlarının geliş açısı yıl boyunca değişir; bu da mevsimleri oluşturur."
+ },
+ {
+  "id": "fn271",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asit yağmurlarına en çok neden olan gazlardan biri hangisidir?",
+  "options": [
+   "Azot",
+   "Helyum",
+   "Kükürt dioksit",
+   "Argon",
+   "Oksijen"
+  ],
+  "answer": 2,
+  "explanation": "Kükürt dioksit (SO₂) havadaki suyla birleşerek asit oluşturur ve asit yağmurlarına yol açar."
+ },
+ {
+  "id": "fn272",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Küresel ısınmaya yol açan sera gazlarından biri hangisidir?",
+  "options": [
+   "Azot",
+   "Oksijen",
+   "Karbondioksit",
+   "Helyum",
+   "Argon"
+  ],
+  "answer": 2,
+  "explanation": "Karbondioksit atmosferde ısıyı tutarak sera etkisini artıran gazdır."
+ },
+ {
+  "id": "fn273",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Ozon tabakası Güneş’ten gelen hangi ışınları büyük ölçüde tutar?",
+  "options": [
+   "Mor ötesi ışınları",
+   "Ses dalgalarını",
+   "Radyo dalgalarını",
+   "Kızıl ötesi ışınları",
+   "Görünür ışığı"
+  ],
+  "answer": 0,
+  "explanation": "Ozon tabakası canlılar için zararlı mor ötesi (UV) ışınlarının büyük bölümünü süzer."
+ },
+ {
+  "id": "fn274",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bronz hangi elementlerin alaşımıdır?",
+  "options": [
+   "Bakır ve kalay",
+   "Altın ve gümüş",
+   "Demir ve karbon",
+   "Bakır ve çinko",
+   "Alüminyum ve demir"
+  ],
+  "answer": 0,
+  "explanation": "Bronz bakır ile kalayın, pirinç ise bakır ile çinkonun alaşımıdır."
+ },
+ {
+  "id": "fn275",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Çelik hangi elementlerin alaşımıdır?",
+  "options": [
+   "Altın ve bakır",
+   "Bakır ve çinko",
+   "Bakır ve kalay",
+   "Demir ve karbon",
+   "Alüminyum ve çinko"
+  ],
+  "answer": 3,
+  "explanation": "Çelik, demire az miktarda karbon katılarak elde edilir."
+ },
+ {
+  "id": "fn276",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Belirli bir sıcaklıkta daha fazla madde çözemeyen çözeltiye ne ad verilir?",
+  "options": [
+   "Doymamış çözelti",
+   "Doymuş çözelti",
+   "Asidik çözelti",
+   "Nötr çözelti",
+   "Seyreltik çözelti"
+  ],
+  "answer": 1,
+  "explanation": "Çözebileceği en fazla miktarda maddeyi çözmüş olan çözelti doymuştur."
+ },
+ {
+  "id": "fn277",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı maddelerin çözünürlüğü sıcaklık artınca genellikle nasıl değişir?",
+  "options": [
+   "Değişmez",
+   "Sıfır olur",
+   "Önce azalır sonra değişmez",
+   "Artar",
+   "Azalır"
+  ],
+  "answer": 3,
+  "explanation": "Çoğu katı madde, sıcak suda soğuk sudan daha fazla çözünür."
+ },
+ {
+  "id": "fn278",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Enerji piramidinde üst basamaklara çıkıldıkça enerji miktarı nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Değişmez",
+   "Artar",
+   "Azalır",
+   "Önce artar sonra azalır"
+  ],
+  "answer": 3,
+  "explanation": "Her basamakta enerjinin büyük bölümü ısı olarak kaybolur; üst basamaklara az enerji aktarılır."
+ },
+ {
+  "id": "fn279",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitki ile hayvanın bulunduğu bir besin zincirinde otçul canlılar hangi basamaktadır?",
+  "options": [
+   "İkinci dereceden tüketici",
+   "Ayrıştırıcı",
+   "Üretici",
+   "Birinci dereceden tüketici",
+   "Üçüncü dereceden tüketici"
+  ],
+  "answer": 3,
+  "explanation": "Doğrudan bitkilerle beslenen otçullar birinci dereceden tüketicidir."
+ },
+ {
+  "id": "fn280",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İki canlının da birbirinden yarar sağladığı ilişkiye ne ad verilir?",
+  "options": [
+   "Parazitlik",
+   "Rekabet",
+   "Avcılık",
+   "Kommensalizm",
+   "Mutualizm"
+  ],
+  "answer": 4,
+  "explanation": "Baklagiller ile azot bağlayan bakteriler arasındaki gibi karşılıklı yarar ilişkisine mutualizm denir."
+ },
+ {
+  "id": "fn281",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir canlının başka bir canlıdan besin alıp ona zarar verdiği ilişkiye ne ad verilir?",
+  "options": [
+   "Mutualizm",
+   "Rekabet",
+   "Kommensalizm",
+   "Parazitlik",
+   "Simbiyoz"
+  ],
+  "answer": 3,
+  "explanation": "Parazit, konağından beslenir ve ona zarar verir; bit ve tenya örnektir."
+ },
+ {
+  "id": "fn282",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Belirli bir bölgede yaşayan aynı türe ait bireyler topluluğuna ne ad verilir?",
+  "options": [
+   "Biyosfer",
+   "Popülasyon",
+   "Ekosistem",
+   "Habitat",
+   "Komünite"
+  ],
+  "answer": 1,
+  "explanation": "Aynı türden bireylerin belli bir yerde oluşturduğu topluluğa popülasyon denir."
+ },
+ {
+  "id": "fn283",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Nefes alırken diyafram kası nasıl değişir?",
+  "options": [
+   "Kemikleşir",
+   "Değişmez",
+   "İki parçaya ayrılır",
+   "Gevşer ve kubbeleşir",
+   "Kasılır ve düzleşir"
+  ],
+  "answer": 4,
+  "explanation": "Diyafram kasılıp düzleşince göğüs boşluğu genişler ve hava akciğerlere dolar."
+ },
+ {
+  "id": "fn284",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan derisinin rengini belirleyen pigment hangisidir?",
+  "options": [
+   "Keratin",
+   "Klorofil",
+   "Melanin",
+   "Kollajen",
+   "Hemoglobin"
+  ],
+  "answer": 2,
+  "explanation": "Deride üretilen melanin, ten rengini belirler ve mor ötesi ışınlara karşı korur."
+ },
+ {
+  "id": "fn285",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Direnci 4 Ω olan bir iletkenin uçlarına 12 V gerilim uygulanırsa akım şiddeti kaç A olur?",
+  "options": [
+   "3",
+   "4",
+   "48",
+   "2",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Ohm Yasası: I = V / R = 12 / 4 = 3 A."
+ },
+ {
+  "id": "fn286",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 Ω ve 5 Ω’luk iki direnç seri bağlandığında eş değer direnç kaç Ω olur?",
+  "options": [
+   "4",
+   "15",
+   "2",
+   "8",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "Seri bağlı dirençler toplanır: 3 + 5 = 8 Ω."
+ },
+ {
+  "id": "fn287",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özdeş 6 Ω’luk iki direnç paralel bağlandığında eş değer direnç kaç Ω olur?",
+  "options": [
+   "3",
+   "0",
+   "12",
+   "6",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Özdeş n direnç paralel bağlanınca eş değer direnç R / n olur: 6 / 2 = 3 Ω."
+ },
+ {
+  "id": "fn288",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gücü 2 kW olan bir cihaz 3 saat çalışırsa kaç kWh enerji harcar?",
+  "options": [
+   "12",
+   "5",
+   "6",
+   "9",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Enerji = güç · zaman = 2 · 3 = 6 kWh."
+ },
+ {
+  "id": "fn289",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ay’da yer çekimi ivmesi Dünya’dakine göre nasıldır?",
+  "options": [
+   "Daha küçüktür",
+   "Daha büyüktür",
+   "Aynıdır",
+   "Sıfırdır",
+   "Dört kat fazladır"
+  ],
+  "answer": 0,
+  "explanation": "Ay’ın kütlesi Dünya’dan küçük olduğu için yer çekimi ivmesi yaklaşık altıda bire eşittir."
+ },
+ {
+  "id": "fn290",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kuvvet sabitken temas yüzey alanı yarıya indirilirse basınç nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Yarıya iner",
+   "Dört katına çıkar",
+   "İki katına çıkar",
+   "Değişmez"
+  ],
+  "answer": 3,
+  "explanation": "Basınç P = F / A olduğundan alan yarıya inince basınç iki katına çıkar."
+ },
+ {
+  "id": "fn291",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu suyunkinden küçük olan bir cisim suya bırakılırsa ne olur?",
+  "options": [
+   "Erir",
+   "Batar",
+   "Yüzer",
+   "Buharlaşır",
+   "Askıda kalır"
+  ],
+  "answer": 2,
+  "explanation": "Yoğunluğu sudan küçük olan cisimlerde kaldırma kuvveti ağırlığı yener; cisim yüzer."
+ },
+ {
+  "id": "fn292",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 N’luk net kuvvetin etkisindeki 4 kg’lık cismin ivmesi kaç m/s² olur?",
+  "options": [
+   "4",
+   "24",
+   "80",
+   "16",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "a = F / m = 20 / 4 = 5 m/s²."
+ },
+ {
+  "id": "fn293",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Periyodu 0,5 s olan bir dalganın frekansı kaç Hz’dir?",
+  "options": [
+   "2",
+   "5",
+   "0,5",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Frekans periyodun tersidir: f = 1 / T = 1 / 0,5 = 2 Hz."
+ },
+ {
+  "id": "fn294",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Araç farlarında ışığı paralel demet hâline getirmek için hangi ayna kullanılır?",
+  "options": [
+   "Prizma",
+   "Kalın kenarlı mercek",
+   "Çukur ayna",
+   "Tümsek ayna",
+   "Düzlem ayna"
+  ],
+  "answer": 2,
+  "explanation": "Çukur aynanın odağına konan ışık kaynağından çıkan ışınlar yansıyınca paralel gider."
  },
  {
   "id": "fg001",
