@@ -3210,6 +3210,171 @@
   "explanation": "İlk cümlede “güzel” bir varlığı tek başına adlandırmıştır; bu yüzden isim olarak kullanılmıştır. Diğerlerinde sıfat veya zarftır."
  },
  {
+  "id": "tr215",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Dünkü toplantıda herkes fikrini açıkça söyledi.” cümlesinde “açıkça” sözcüğünün yakın anlamlısı hangisidir?",
+  "options": [
+   "Çekinmeden",
+   "Alçak sesle",
+   "Sonradan",
+   "Zorunlu olarak",
+   "Gizlice"
+  ],
+  "answer": 0,
+  "explanation": "“Açıkça” sözcüğü saklamadan, çekinmeden anlamına gelir; bu yüzden “çekinmeden” yakın anlamlıdır."
+ },
+ {
+  "id": "tr216",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Sönük” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Soluk",
+   "Parlak",
+   "Karanlık",
+   "Silik",
+   "Mat"
+  ],
+  "answer": 1,
+  "explanation": "Sönük sözcüğünün karşıtı canlı ve ışıltılı anlamındaki “parlak”tır."
+ },
+ {
+  "id": "tr217",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Cömert” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?",
+  "options": [
+   "Çalışkan",
+   "Nazik",
+   "Bilgin",
+   "Zengin",
+   "Cimri"
+  ],
+  "answer": 4,
+  "explanation": "Cömert, vermekten çekinmeyen kişidir; karşıtı elindekini harcamak istemeyen “cimri”dir."
+ },
+ {
+  "id": "tr218",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Kalbi çok temizdir.” cümlesinde “temiz” sözcüğü hangi anlamda kullanılmıştır?",
+  "options": [
+   "Zıt anlamlı olarak",
+   "Eş sesli olarak",
+   "Mecaz anlamda",
+   "Terim anlamında",
+   "Gerçek anlamda"
+  ],
+  "answer": 2,
+  "explanation": "Burada “temiz”, kirsiz değil “iyi niyetli” anlamında kullanılmıştır; bu yüzden mecaz anlamdır."
+ },
+ {
+  "id": "tr219",
+  "subject": "turkce",
+  "topic": "Sözcükte Anlam",
+  "q": "“Baharın gelmesiyle doğa uyandı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Kişileştirme",
+   "Karşıtlık",
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "answer": 0,
+  "explanation": "Doğaya insana özgü “uyanma” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."
+ },
+ {
+  "id": "tr220",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Yarın hava soğuk olacakmış.” cümlesi anlamca hangisidir?",
+  "options": [
+   "Bir soru sorar",
+   "Bir istek bildirir",
+   "Kesin bir emir verir",
+   "Bir şart ortaya koyar",
+   "Öğrenilen bir bilgiyi aktarır"
+  ],
+  "answer": 4,
+  "explanation": "“-mış” eki duyulan ya da öğrenilen bir bilginin aktarıldığını gösterir."
+ },
+ {
+  "id": "tr221",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Lütfen kapıyı kapatır mısın?” cümlesi hangi anlamı taşır?",
+  "options": [
+   "İstek",
+   "Övgü",
+   "Şart",
+   "Emir",
+   "Soru"
+  ],
+  "answer": 0,
+  "explanation": "Soru biçimi taşısa da cümleyle nazik bir istek bildirilmiştir."
+ },
+ {
+  "id": "tr222",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Kitabı okuyup bitirince bana ver.” cümlesinde kaç yüklem vardır?",
+  "options": [
+   "4",
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "“Okuyup” ve “bitirince” zarf-fiildir, yüklem değildir. Cümlenin tek yüklemi “ver”dir."
+ },
+ {
+  "id": "tr223",
+  "subject": "turkce",
+  "topic": "Cümle Bilgisi",
+  "q": "“Çocuklar bahçede oynarken yağmur başladı.” cümlesi yapısına göre nasıl bir cümledir?",
+  "options": [
+   "Sıralı cümle",
+   "Eksiltili cümle",
+   "Basit cümle",
+   "Bağlı cümle",
+   "Birleşik cümle"
+  ],
+  "answer": 4,
+  "explanation": "Zarf-fiil ekiyle kurulan yan cümle (oynarken) taşıdığı için birleşik cümledir."
+ },
+ {
+  "id": "tr224",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Bu konuda daha detaylı bilgi almak istiyorum.” cümlesinde hangi sorun vardır?",
+  "options": [
+   "Yabancı sözcük kullanımı",
+   "Gereksiz sözcük kullanımı",
+   "Mantık hatası",
+   "Anlam belirsizliği",
+   "Özne-yüklem uyumsuzluğu"
+  ],
+  "answer": 0,
+  "explanation": "“Detay” yabancı kökenli bir sözcüktür; Türkçe karşılığı “ayrıntı”dır."
+ },
+ {
+  "id": "tr225",
+  "subject": "turkce",
+  "topic": "Anlatım Bozukluğu",
+  "q": "“Yarın okula geri dönmeliyiz.” cümlesindeki bozukluk nedir?",
+  "options": [
+   "Özne-yüklem uyumsuzluğu",
+   "Gereksiz sözcük",
+   "Anlam belirsizliği",
+   "Ek eksikliği",
+   "Yanlış sözcük seçimi"
+  ],
+  "answer": 1,
+  "explanation": "“Dönmek” eylemi zaten geriye gitmeyi anlatır; “geri” sözcüğü gereksizdir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",

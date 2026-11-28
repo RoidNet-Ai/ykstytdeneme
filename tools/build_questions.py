@@ -31,8 +31,9 @@ from content_tr6 import TR6
 from content_tr7 import TR7
 from content_tr8 import TR8
 from content_tr9 import TR9
+from content_tr10 import TR10
 MATH = MATH + M2 + MB + M3 + M4 + M5 + M6 + M7
-TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9
+TR = TR + TR2 + TR3 + TR4 + TR5 + TR6 + TR7 + TR8 + TR9 + TR10
 import re
 NEW_DUP = (
  "Cumhuriyet hangi tarihte ilan", "Harf Devrimi ile Latin harflerine", "Soyadı Kanunu hangi yıl kabul",

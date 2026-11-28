@@ -1,0 +1,13 @@
+TR10 = [
+("Sözcükte Anlam","“Dünkü toplantıda herkes fikrini açıkça söyledi.” cümlesinde “açıkça” sözcüğünün yakın anlamlısı hangisidir?","Çekinmeden",["Gizlice","Alçak sesle","Sonradan","Zorunlu olarak"],"“Açıkça” sözcüğü saklamadan, çekinmeden anlamına gelir; bu yüzden “çekinmeden” yakın anlamlıdır."),
+("Sözcükte Anlam","“Sönük” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?","Parlak",["Soluk","Mat","Karanlık","Silik"],"Sönük sözcüğünün karşıtı canlı ve ışıltılı anlamındaki “parlak”tır."),
+("Sözcükte Anlam","“Cömert” sözcüğünün zıt anlamlısı aşağıdakilerden hangisidir?","Cimri",["Zengin","Nazik","Bilgin","Çalışkan"],"Cömert, vermekten çekinmeyen kişidir; karşıtı elindekini harcamak istemeyen “cimri”dir."),
+("Sözcükte Anlam","“Kalbi çok temizdir.” cümlesinde “temiz” sözcüğü hangi anlamda kullanılmıştır?","Mecaz anlamda",["Gerçek anlamda","Terim anlamında","Eş sesli olarak","Zıt anlamlı olarak"],"Burada “temiz”, kirsiz değil “iyi niyetli” anlamında kullanılmıştır; bu yüzden mecaz anlamdır."),
+("Sözcükte Anlam","“Baharın gelmesiyle doğa uyandı.” cümlesinde hangi söz sanatı vardır?","Kişileştirme",["Benzetme","Karşıtlık","Abartma","Konuşturma"],"Doğaya insana özgü “uyanma” eylemi yüklenmiştir; bu yüzden kişileştirme vardır."),
+("Cümle Bilgisi","“Yarın hava soğuk olacakmış.” cümlesi anlamca hangisidir?","Öğrenilen bir bilgiyi aktarır",["Kesin bir emir verir","Bir istek bildirir","Bir şart ortaya koyar","Bir soru sorar"],"“-mış” eki duyulan ya da öğrenilen bir bilginin aktarıldığını gösterir."),
+("Cümle Bilgisi","“Lütfen kapıyı kapatır mısın?” cümlesi hangi anlamı taşır?","İstek",["Soru","Emir","Şart","Övgü"],"Soru biçimi taşısa da cümleyle nazik bir istek bildirilmiştir."),
+("Cümle Bilgisi","“Kitabı okuyup bitirince bana ver.” cümlesinde kaç yüklem vardır?","1",["2","3","4","0"],"“Okuyup” ve “bitirince” zarf-fiildir, yüklem değildir. Cümlenin tek yüklemi “ver”dir."),
+("Cümle Bilgisi","“Çocuklar bahçede oynarken yağmur başladı.” cümlesi yapısına göre nasıl bir cümledir?","Birleşik cümle",["Basit cümle","Sıralı cümle","Bağlı cümle","Eksiltili cümle"],"Zarf-fiil ekiyle kurulan yan cümle (oynarken) taşıdığı için birleşik cümledir."),
+("Anlatım Bozukluğu","“Bu konuda daha detaylı bilgi almak istiyorum.” cümlesinde hangi sorun vardır?","Yabancı sözcük kullanımı",["Özne-yüklem uyumsuzluğu","Gereksiz sözcük kullanımı","Mantık hatası","Anlam belirsizliği"],"“Detay” yabancı kökenli bir sözcüktür; Türkçe karşılığı “ayrıntı”dır."),
+("Anlatım Bozukluğu","“Yarın okula geri dönmeliyiz.” cümlesindeki bozukluk nedir?","Gereksiz sözcük",["Özne-yüklem uyumsuzluğu","Yanlış sözcük seçimi","Ek eksikliği","Anlam belirsizliği"],"“Dönmek” eylemi zaten geriye gitmeyi anlatır; “geri” sözcüğü gereksizdir."),
+]
