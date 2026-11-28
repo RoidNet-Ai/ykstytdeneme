@@ -7215,6 +7215,261 @@
   "explanation": "Türkçe'de 1.000 şeklinde."
  },
  {
+  "id": "tr482",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gittikçe” sözcüğündeki -dikçe eki hangi anlamı verir?",
+  "options": [
+   "Sürerlik",
+   "Neden",
+   "Amaç",
+   "Koşul",
+   "Karşılaştırma"
+  ],
+  "answer": 0,
+  "explanation": "Gittikçe: devamlı olarak."
+ },
+ {
+  "id": "tr483",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçekler açtı.” cümlesinde “çiçekler” için hangisi doğrudur?",
+  "options": [
+   "Nesne",
+   "Özne",
+   "Zarf",
+   "Yüklem",
+   "Dolaylı tümleç"
+  ],
+  "answer": 1,
+  "explanation": "Eylemi yapan öznedir."
+ },
+ {
+  "id": "tr484",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Sabah erkenden kalktım.” cümlesinde zarf tümleçleri hangisidir?",
+  "options": [
+   "Sabah erkenden kalktım",
+   "Erkenden kalktım",
+   "Yoktur",
+   "Sabah, erkenden",
+   "Kalktım"
+  ],
+  "answer": 3,
+  "explanation": "İki zaman zarfı vardır."
+ },
+ {
+  "id": "tr485",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kapıyı açtım.” cümlesindeki öge dizilişi hangisidir?",
+  "options": [
+   "Yüklem-nesne",
+   "Nesne-yüklem",
+   "Zarf-yüklem",
+   "Özne-yüklem",
+   "Özne-nesne"
+  ],
+  "answer": 1,
+  "explanation": "Özne gizli: ben."
+ },
+ {
+  "id": "tr486",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Devrik cümle nedir?",
+  "options": [
+   "Yüklemi sonda olan",
+   "Yüklemi sonda olmayan cümle",
+   "Soru cümlesi",
+   "Olumsuz cümle",
+   "Kurallı cümle"
+  ],
+  "answer": 1,
+  "explanation": "Yüklem sonda değilse devriktir."
+ },
+ {
+  "id": "tr487",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Geldi sonunda.” cümlesi hangi türdendir?",
+  "options": [
+   "Kurallı cümle",
+   "Sıralı cümle",
+   "Eksiltili cümle",
+   "Birleşik cümle",
+   "Devrik cümle"
+  ],
+  "answer": 4,
+  "explanation": "Yüklem sonda değildir."
+ },
+ {
+  "id": "tr488",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hayır!” sözü hangi cümle türüdür?",
+  "options": [
+   "Kurallı cümle",
+   "Devrik cümle",
+   "Eksiltili cümle",
+   "Sıralı cümle",
+   "Birleşik cümle"
+  ],
+  "answer": 2,
+  "explanation": "Yüklem yoktur."
+ },
+ {
+  "id": "tr489",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi kurallı cümledir?",
+  "options": [
+   "Gel sen.",
+   "Evet!",
+   "Çocuk bahçede oynuyor.",
+   "Bahçede, çocuk.",
+   "Oynuyor çocuk bahçede."
+  ],
+  "answer": 2,
+  "explanation": "Özne başta, yüklem sondadır."
+ },
+ {
+  "id": "tr490",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Su akar, yolunu bulur.” sözü neyi anlatır?",
+  "options": [
+   "Su akıp gider",
+   "Kararlı olan sonuca ulaşır",
+   "Su kıymetli",
+   "Yolculuk iyidir",
+   "Yol bulmak zor"
+  ],
+  "answer": 1,
+  "explanation": "Azimle engeller aşılır."
+ },
+ {
+  "id": "tr491",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Yuvarlanan taş yosun tutmaz.” sözü neyi anlatır?",
+  "options": [
+   "Çalışmak iyi",
+   "Yosun bitmez",
+   "Taşlar kayar",
+   "Sürekli değişen birikim yapamaz",
+   "Taş kıymetli"
+  ],
+  "answer": 3,
+  "explanation": "Istikrarsızlık birikimi engeller."
+ },
+ {
+  "id": "tr492",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Komşu komşunun külüne muhtaçtır.” sözü neyi anlatır?",
+  "options": [
+   "Ateş yakmalı",
+   "Yalnız yaşamalı",
+   "Kül önemli",
+   "İnsanlar birbirine ihtiyaç duyar",
+   "Komşuluk kötü"
+  ],
+  "answer": 3,
+  "explanation": "Dayanışma gerekir."
+ },
+ {
+  "id": "tr493",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Bugünün işini yarına bırakma.” sözü neyi öğütler?",
+  "options": [
+   "Yarını beklemeyi",
+   "Çok uyumayı",
+   "İşleri zamanında yapmayı",
+   "Dinlenmeyi",
+   "Gezmeyi"
+  ],
+  "answer": 2,
+  "explanation": "Ertelememek."
+ },
+ {
+  "id": "tr494",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisinde “gerçek anlam” vardır?",
+  "options": [
+   "Soğuk bir ses",
+   "Soğuk davrandı",
+   "Soğuk savaş",
+   "Soğuk bakışlar",
+   "Su soğuk olduğu için içemedi."
+  ],
+  "answer": 4,
+  "explanation": "Su soğuktu, mecaz yok."
+ },
+ {
+  "id": "tr495",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çok sert bir bakış” ifadesinde “sert” hangi anlamdadır?",
+  "options": [
+   "Terim",
+   "Yan",
+   "Mecaz",
+   "Deyim",
+   "Gerçek"
+  ],
+  "answer": 2,
+  "explanation": "Bakış sert olmaz, mecazdır."
+ },
+ {
+  "id": "tr496",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Açıklama yapmak için hangi anlatım biçimi kullanılır?",
+  "options": [
+   "Öyküleme",
+   "Açıklayıcı anlatım",
+   "Tartışma",
+   "Betimleme",
+   "Düzyazı yok"
+  ],
+  "answer": 1,
+  "explanation": "Bilgi vermek içindir."
+ },
+ {
+  "id": "tr497",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde noktalı virgül kullanımı doğrudur?",
+  "options": [
+   "Ali okula gitti;",
+   "Ali okula; gitti.",
+   "Ali okula gitti; Veli eve döndü.",
+   "Ali; okula gitti.",
+   "Ali, okula; gitti."
+  ],
+  "answer": 2,
+  "explanation": "Bağımsız yargılar noktalı virgülle ayrılır."
+ },
+ {
+  "id": "tr498",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Kısa çizgi hangi durumda kullanılır?",
+  "options": [
+   "Alıntı yaparken",
+   "Cümleyi bitirirken",
+   "Seslenirken",
+   "Soru sorarken",
+   "Satır sonunda sözcüğü bölerken"
+  ],
+  "answer": 4,
+  "explanation": "Satır sonunda hece bölümü."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -45540,6 +45795,366 @@
   "explanation": "Güzellik felsefesidir."
  },
  {
+  "id": "sb554",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk hangi yıl doğmuştur?",
+  "options": [
+   "1881",
+   "1879",
+   "1883",
+   "1880",
+   "1882"
+  ],
+  "answer": 0,
+  "explanation": "Selanik'te 1881'de doğdu."
+ },
+ {
+  "id": "sb555",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün vefat tarihi hangisidir?",
+  "options": [
+   "23 Nisan 1938",
+   "10 Kasım 1938",
+   "10 Kasım 1937",
+   "29 Ekim 1938",
+   "19 Mayıs 1938"
+  ],
+  "answer": 1,
+  "explanation": "1938 yılında vefat etti."
+ },
+ {
+  "id": "sb556",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Tarih Kurumu hangi yıl kuruldu?",
+  "options": [
+   "1928",
+   "1934",
+   "1923",
+   "1938",
+   "1931"
+  ],
+  "answer": 4,
+  "explanation": "1931'de kuruldu."
+ },
+ {
+  "id": "sb557",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Dil Kurumu hangi yıl kuruldu?",
+  "options": [
+   "1923",
+   "1938",
+   "1928",
+   "1931",
+   "1932"
+  ],
+  "answer": 4,
+  "explanation": "1932'de kuruldu."
+ },
+ {
+  "id": "sb558",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ankara hangi yıl başkent oldu?",
+  "options": [
+   "1928",
+   "1920",
+   "1921",
+   "1924",
+   "1923"
+  ],
+  "answer": 4,
+  "explanation": "13 Ekim 1923."
+ },
+ {
+  "id": "sb559",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Köy Enstitüleri hangi yıl kuruldu?",
+  "options": [
+   "1928",
+   "1934",
+   "1940",
+   "1950",
+   "1923"
+  ],
+  "answer": 2,
+  "explanation": "1940'ta kuruldu."
+ },
+ {
+  "id": "sb560",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk döneminde tarım alanında kurulan banka hangisidir?",
+  "options": [
+   "Halkbank yalnız",
+   "Etibank",
+   "Sümerbank",
+   "Ziraat Bankası",
+   "İş Bankası"
+  ],
+  "answer": 3,
+  "explanation": "Ziraat Bankası çiftçiyi destekler."
+ },
+ {
+  "id": "sb561",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tevhid-i Tedrisat Kanunu hangi yıl çıkarıldı?",
+  "options": [
+   "1926",
+   "1924",
+   "1923",
+   "1928",
+   "1934"
+  ],
+  "answer": 1,
+  "explanation": "Eğitimde birlik sağlandı."
+ },
+ {
+  "id": "sb562",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Şapka Kanunu hangi yıl çıkarıldı?",
+  "options": [
+   "1928",
+   "1925",
+   "1923",
+   "1924",
+   "1934"
+  ],
+  "answer": 1,
+  "explanation": "Kıyafet devrimi."
+ },
+ {
+  "id": "sb563",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Birleşmiş Milletler'e hangi yıl katılmıştır?",
+  "options": [
+   "1952",
+   "1960",
+   "1939",
+   "1945",
+   "1923"
+  ],
+  "answer": 3,
+  "explanation": "Kurucu üyedir."
+ },
+ {
+  "id": "sb564",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye NATO'ya hangi yıl katılmıştır?",
+  "options": [
+   "1945",
+   "1949",
+   "1974",
+   "1960",
+   "1952"
+  ],
+  "answer": 4,
+  "explanation": "1952'de katıldı."
+ },
+ {
+  "id": "sb565",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Doğal afetlerden biri olan heyelan neyle ilgilidir?",
+  "options": [
+   "Su baskını",
+   "Don",
+   "Yer kayması",
+   "Rüzgar",
+   "Yangın"
+  ],
+  "answer": 2,
+  "explanation": "Eğimli yamaçlarda kütle hareketi."
+ },
+ {
+  "id": "sb566",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi dış kuvvetlerden biridir?",
+  "options": [
+   "Akarsu",
+   "Volkan",
+   "Kırılma",
+   "Deprem",
+   "Kıvrılma"
+  ],
+  "answer": 0,
+  "explanation": "Akarsu aşındırır ve biriktirir."
+ },
+ {
+  "id": "sb567",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi iç kuvvetlerden biridir?",
+  "options": [
+   "Volkanizma",
+   "Akarsu",
+   "Yağış",
+   "Buzul",
+   "Rüzgar"
+  ],
+  "answer": 0,
+  "explanation": "Magma hareketidir."
+ },
+ {
+  "id": "sb568",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Karstik şekillere hangisi örnektir?",
+  "options": [
+   "Mantar kaya",
+   "Yarma vadi",
+   "Mağara",
+   "Delta",
+   "Kum tepesi"
+  ],
+  "answer": 2,
+  "explanation": "Kireçtaşının erimesiyle oluşur."
+ },
+ {
+  "id": "sb569",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Buzulların oluşturduğu şekillere hangisi örnektir?",
+  "options": [
+   "Peri bacası",
+   "Delta",
+   "Sirk gölü",
+   "Mağara",
+   "Dune"
+  ],
+  "answer": 2,
+  "explanation": "Buzul aşındırması."
+ },
+ {
+  "id": "sb570",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en önemli bakır madeni bölgesi hangisidir?",
+  "options": [
+   "Güneydoğu",
+   "Doğu Karadeniz",
+   "Akdeniz kıyısı",
+   "Marmara",
+   "Ege batı"
+  ],
+  "answer": 1,
+  "explanation": "Artvin, Giresun, Rize çevresi."
+ },
+ {
+  "id": "sb571",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin başlıca tahıl ambarı olan bölge hangisidir?",
+  "options": [
+   "Akdeniz",
+   "Marmara",
+   "Karadeniz",
+   "İç Anadolu",
+   "Ege"
+  ],
+  "answer": 3,
+  "explanation": "Buğday tarımı yaygındır."
+ },
+ {
+  "id": "sb572",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ürün Türkiye'de Karadeniz'e özgü sayılır?",
+  "options": [
+   "Muz",
+   "Pamuk",
+   "Zeytin",
+   "Fındık",
+   "Turunçgil"
+  ],
+  "answer": 3,
+  "explanation": "Fındık dünya liderliği yapar."
+ },
+ {
+  "id": "sb573",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de turizmin en yoğun olduğu kıyı hangisidir?",
+  "options": [
+   "Akdeniz",
+   "Marmara",
+   "Karadeniz",
+   "Ege dağları",
+   "Güneydoğu"
+  ],
+  "answer": 0,
+  "explanation": "Antalya turizmde önde."
+ },
+ {
+  "id": "sb574",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Musa'ya verilen kitap hangisidir?",
+  "options": [
+   "Suhuf",
+   "Kur'an",
+   "İncil",
+   "Zebur",
+   "Tevrat"
+  ],
+  "answer": 4,
+  "explanation": "Tevrat Hz. Musa'ya verildi."
+ },
+ {
+  "id": "sb575",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. İsa'ya verilen kitap hangisidir?",
+  "options": [
+   "Suhuf",
+   "Zebur",
+   "Tevrat",
+   "Kur'an",
+   "İncil"
+  ],
+  "answer": 4,
+  "explanation": "İncil Hz. İsa'ya verildi."
+ },
+ {
+  "id": "sb576",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Davud'a verilen kitap hangisidir?",
+  "options": [
+   "Suhuf",
+   "Kur'an",
+   "Zebur",
+   "Tevrat",
+   "İncil"
+  ],
+  "answer": 2,
+  "explanation": "Zebur Hz. Davud'a verildi."
+ },
+ {
+  "id": "sb577",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilgi türlerinden biri olan bilimsel bilgi nasıldır?",
+  "options": [
+   "Kişisel inançtır",
+   "Yalnız hayal ürünüdür",
+   "Deney ve gözlemle test edilebilir",
+   "Efsane temellidir",
+   "Kesinlikle değişmez"
+  ],
+  "answer": 2,
+  "explanation": "Test edilebilirlik bilimselliğin ölçütüdür."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -53428,6 +54043,381 @@
   ],
   "answer": 2,
   "explanation": "Hidrokarbon yanınca CO2 ve H2O çıkar."
+ },
+ {
+  "id": "fn527",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde sigortanın görevi nedir?",
+  "options": [
+   "Enerji depolamak",
+   "Aşırı akımda devreyi kesmek",
+   "Akımı artırmak",
+   "Gerilimi yükseltmek",
+   "Direnci azaltmak"
+  ],
+  "answer": 1,
+  "explanation": "Sigorta aşırı akımda erir ve devreyi açar."
+ },
+ {
+  "id": "fn528",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ev tipi elektrik tüketimi hangi cihazla ölçülür?",
+  "options": [
+   "Ampermetre",
+   "Dinamometre",
+   "Elektrik sayacı",
+   "Barometre",
+   "Termometre"
+  ],
+  "answer": 2,
+  "explanation": "Sayaç kWh cinsinden ölçer."
+ },
+ {
+  "id": "fn529",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir ampulde elektrik enerjisi hangi enerjilere dönüşür?",
+  "options": [
+   "Nükleer",
+   "Işık ve ısı",
+   "Kimyasal",
+   "Ses ve hareket",
+   "Potansiyel"
+  ],
+  "answer": 1,
+  "explanation": "Akkor ampul ısı ve ışık verir."
+ },
+ {
+  "id": "fn530",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir pil hangi enerjiyi elektrik enerjisine çevirir?",
+  "options": [
+   "Kimyasal enerji",
+   "Işık enerjisi",
+   "Isı enerjisi",
+   "Nükleer enerji",
+   "Rüzgar enerjisi"
+  ],
+  "answer": 0,
+  "explanation": "Pillerde kimyasal tepkime olur."
+ },
+ {
+  "id": "fn531",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş pili hangi enerjiyi elektriğe çevirir?",
+  "options": [
+   "Ses",
+   "Işık enerjisi",
+   "Kimyasal",
+   "Mekanik",
+   "Nükleer"
+  ],
+  "answer": 1,
+  "explanation": "Fotovoltaik hücreler ışığı elektriğe çevirir."
+ },
+ {
+  "id": "fn532",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Jeneratör hangi dönüşümü yapar?",
+  "options": [
+   "Işığı sese",
+   "Elektriği harekete",
+   "Hareket enerjisini elektrik enerjisine",
+   "Sesi hareket",
+   "Isıyı ışığa"
+  ],
+  "answer": 2,
+  "explanation": "Dönen bobin elektrik üretir."
+ },
+ {
+  "id": "fn533",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik motoru hangi dönüşümü yapar?",
+  "options": [
+   "Sesi ışığa",
+   "Hareketi elektriğe",
+   "Işığı ısıya",
+   "Elektrik enerjisini hareket enerjisine",
+   "Isıyı elektriğe"
+  ],
+  "answer": 3,
+  "explanation": "Motor elektrikle döner."
+ },
+ {
+  "id": "fn534",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin enerjisi 100 J, yaptığı iş en fazla kaç J olabilir?",
+  "options": [
+   "0",
+   "50",
+   "200",
+   "10",
+   "100"
+  ],
+  "answer": 4,
+  "explanation": "İş enerjiden büyük olamaz."
+ },
+ {
+  "id": "fn535",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Enerji korunumu ne söyler?",
+  "options": [
+   "Enerji yoktan var, vardan yok edilemez",
+   "Enerji artar",
+   "Enerji taşınmaz",
+   "Enerji ısıya dönüşmez",
+   "Enerji yok olur"
+  ],
+  "answer": 0,
+  "explanation": "Enerji sadece dönüşür."
+ },
+ {
+  "id": "fn536",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gölge oluşumunun nedeni nedir?",
+  "options": [
+   "Işığın kırılması",
+   "Işığın dağılması",
+   "Işığın soğurulması",
+   "Işığın doğrusal yayılması",
+   "Işığın yansıması"
+  ],
+  "answer": 3,
+  "explanation": "Işık doğrusal yayıldığı için gölge oluşur."
+ },
+ {
+  "id": "fn537",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Ekosistemde enerjinin kaynağı nedir?",
+  "options": [
+   "Toprak",
+   "Güneş",
+   "Ay",
+   "Bitkiler",
+   "Su"
+  ],
+  "answer": 1,
+  "explanation": "Güneş ışığı ekosistemin enerji kaynağıdır."
+ },
+ {
+  "id": "fn538",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Birbirine yarar sağlayan canlı ilişkisine ne denir?",
+  "options": [
+   "Mutualizm",
+   "Yırtıcılık",
+   "Avcılık",
+   "Rekabet",
+   "Parazitlik"
+  ],
+  "answer": 0,
+  "explanation": "Karşılıklı fayda vardır."
+ },
+ {
+  "id": "fn539",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bir canlının diğerine zarar vererek beslenmesine ne denir?",
+  "options": [
+   "Parazitlik",
+   "Ortak yaşam",
+   "Simbiyoz",
+   "Mutualizm",
+   "Kommensalizm"
+  ],
+  "answer": 0,
+  "explanation": "Parazit konaktan zarar verir."
+ },
+ {
+  "id": "fn540",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Ekolojik döngülerde karbon dönüşümünü hangi canlılar yapar?",
+  "options": [
+   "Taşlar",
+   "Yalnız hayvanlar",
+   "Mineraller",
+   "Gazlar",
+   "Bitkiler ve ayrıştırıcılar"
+  ],
+  "answer": 4,
+  "explanation": "Fotosentez ve ayrışma."
+ },
+ {
+  "id": "fn541",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Azot döngüsünde rol alan bakteriler neyi sağlar?",
+  "options": [
+   "Tuzun çözünmesini",
+   "Suyun kaynamasını",
+   "Azotun bitkilere yararlı hale gelmesini",
+   "Işık yutumunu",
+   "Oksijen üretimini"
+  ],
+  "answer": 2,
+  "explanation": "Azot bağlayıcı bakteriler."
+ },
+ {
+  "id": "fn542",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Popülasyon nedir?",
+  "options": [
+   "Bir bölgenin iklimi",
+   "Tek bir birey",
+   "Aynı türün belirli bölgedeki bireyleri",
+   "Besin zinciri",
+   "Farklı türlerin tümü"
+  ],
+  "answer": 2,
+  "explanation": "Aynı türün toplamıdır."
+ },
+ {
+  "id": "fn543",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Biyosfer nedir?",
+  "options": [
+   "Yalnız okyanus",
+   "Yalnız orman",
+   "Yeryüzündeki tüm canlıların yaşadığı bölge",
+   "Atmosferin tümü",
+   "Bir gölün sularında"
+  ],
+  "answer": 2,
+  "explanation": "Tüm yaşam alanıdır."
+ },
+ {
+  "id": "fn544",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi canlı grubu fotosentez yapabilir?",
+  "options": [
+   "Bitkiler ve algler",
+   "İnsanlar",
+   "Mantarlar",
+   "Hayvanlar",
+   "Böcekler"
+  ],
+  "answer": 0,
+  "explanation": "Klorofil taşırlar."
+ },
+ {
+  "id": "fn545",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hidrojenin yanması sonucunda ne oluşur?",
+  "options": [
+   "Metan",
+   "Su",
+   "Amonyak",
+   "CO2",
+   "Azot"
+  ],
+  "answer": 1,
+  "explanation": "2H2 + O2 → 2H2O."
+ },
+ {
+  "id": "fn546",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Pasın temel nedeni nedir?",
+  "options": [
+   "Demirin donması",
+   "Demirin oksijen ve nemle tepkimesi",
+   "Demirin eşit dağılması",
+   "Demirin erimesi",
+   "Demirin ısınması"
+  ],
+  "answer": 1,
+  "explanation": "Oksitlenme olur."
+ },
+ {
+  "id": "fn547",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Fiziksel özellik aşağıdakilerden hangisidir?",
+  "options": [
+   "Paslanma",
+   "Erime noktası",
+   "Yanıcılık",
+   "Asitlik",
+   "Tepkimeye girme"
+  ],
+  "answer": 1,
+  "explanation": "Madde özelliği değişmeden ölçülebilir."
+ },
+ {
+  "id": "fn548",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kimyasal özellik aşağıdakilerden hangisidir?",
+  "options": [
+   "Yanıcılık",
+   "Erime noktası",
+   "Kaynama noktası",
+   "Renk",
+   "Yoğunluk"
+  ],
+  "answer": 0,
+  "explanation": "Maddenin tepkimeye girme yeteneği."
+ },
+ {
+  "id": "fn549",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Molekül nedir?",
+  "options": [
+   "Nötron",
+   "Çekirdek",
+   "Proton",
+   "Elektron",
+   "Atomların bir araya gelmesiyle oluşan yapı"
+  ],
+  "answer": 4,
+  "explanation": "Bağlı atom topluluğu."
+ },
+ {
+  "id": "fn550",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi iyonik bağlı bileşiktir?",
+  "options": [
+   "NaCl",
+   "H2O",
+   "O2",
+   "CO2",
+   "CH4"
+  ],
+  "answer": 0,
+  "explanation": "Metal ve ametal arasında iyonik bağ."
+ },
+ {
+  "id": "fn551",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi kovalent bağlıdır?",
+  "options": [
+   "CaO",
+   "MgO",
+   "H2O",
+   "NaCl",
+   "KCl"
+  ],
+  "answer": 2,
+  "explanation": "Ametaller paylaşım yapar."
  },
  {
   "id": "fg001",
