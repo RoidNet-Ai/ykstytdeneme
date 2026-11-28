@@ -6330,6 +6330,291 @@
   "explanation": "Parantez açıklayıcı bilgi için kullanılır."
  },
  {
+  "id": "tr423",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde özne gizlidir?",
+  "options": [
+   "Eve gittim.",
+   "Kuş uçtu.",
+   "Sen oturdun.",
+   "Ali eve gitti.",
+   "Ben geldim."
+  ],
+  "answer": 0,
+  "explanation": "Gittim fiili öznenin ben olduğunu gösterir."
+ },
+ {
+  "id": "tr424",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okula gitmedi.” cümlesinde yüklem hangi kipi taşır?",
+  "options": [
+   "Geniş zaman",
+   "Emir",
+   "Gelecek zaman",
+   "Şimdiki zaman",
+   "Görülen geçmiş zaman"
+  ],
+  "answer": 4,
+  "explanation": "-di eki."
+ },
+ {
+  "id": "tr425",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitabı okuyacak.” cümlesindeki fiil hangi zamandadır?",
+  "options": [
+   "Şimdiki zaman",
+   "Gelecek zaman",
+   "Geniş zaman",
+   "Emir",
+   "Geçmiş zaman"
+  ],
+  "answer": 1,
+  "explanation": "-acak eki."
+ },
+ {
+  "id": "tr426",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gidiyor” sözcüğündeki zaman eki hangisidir?",
+  "options": [
+   "-ir",
+   "-ecek",
+   "-yor",
+   "-di",
+   "-miş"
+  ],
+  "answer": 2,
+  "explanation": "Şimdiki zaman eki -yor."
+ },
+ {
+  "id": "tr427",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi birleşik zamanlı fiildir?",
+  "options": [
+   "Gelecek",
+   "Gelir",
+   "Gelmişti",
+   "Gelsin",
+   "Geldi"
+  ],
+  "answer": 2,
+  "explanation": "Hikâye birleşik zaman: gelmiş + idi."
+ },
+ {
+  "id": "tr428",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yarın gelirsem seni ararım.” cümlesinde koşul bildiren ek hangisidir?",
+  "options": [
+   "-se (gelirsem)",
+   "-ar",
+   "-yor",
+   "-ım",
+   "-im"
+  ],
+  "answer": 0,
+  "explanation": "-sa/-se koşul ekidir."
+ },
+ {
+  "id": "tr429",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Keşke gelseydi.” cümlesinde hangi anlam vardır?",
+  "options": [
+   "Emir",
+   "Haber",
+   "Dilek-istek",
+   "Zorunluluk",
+   "Soru"
+  ],
+  "answer": 2,
+  "explanation": "Keşke pişmanlık/dilek bildirir."
+ },
+ {
+  "id": "tr430",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi sıfattır?",
+  "options": [
+   "Okul",
+   "Biz",
+   "Kırmızı",
+   "Gitmek",
+   "Koşmak"
+  ],
+  "answer": 2,
+  "explanation": "Kırmızı niteleme sıfatıdır."
+ },
+ {
+  "id": "tr431",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisinde ünlü daralması vardır?",
+  "options": [
+   "Okuyor",
+   "Koşuyor",
+   "Geliyor",
+   "Gidiyor",
+   "Yapıyor"
+  ],
+  "answer": 3,
+  "explanation": "Gid-e-yor → gidiyor: e → i."
+ },
+ {
+  "id": "tr432",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çok yaşa!” sözü hangi cümle türüdür?",
+  "options": [
+   "Ünlem cümlesi",
+   "Bildirme cümlesi",
+   "Dilek cümlesi",
+   "Soru cümlesi",
+   "Emir cümlesi"
+  ],
+  "answer": 2,
+  "explanation": "Dilek bildirir."
+ },
+ {
+  "id": "tr433",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Aç ayı oynamaz.” atasözünün anlamı hangisidir?",
+  "options": [
+   "Yemek yemeli",
+   "Oyun çok önemli",
+   "İhtiyaçlar karşılanmadan iş yapılamaz",
+   "Ayı tehlikelidir",
+   "Ayılar oyun sever"
+  ],
+  "answer": 2,
+  "explanation": "Geçimi sağlanmayan kişi çalışmaz."
+ },
+ {
+  "id": "tr434",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Üzüm üzüme baka baka kararır.” sözü neyi anlatır?",
+  "options": [
+   "Çok bakmak kötüdür",
+   "İnsanlar çevresinden etkilenir",
+   "Bağbozumu gelir",
+   "Meyve karardı",
+   "Üzüm meyvedir"
+  ],
+  "answer": 1,
+  "explanation": "Çevre etkisi."
+ },
+ {
+  "id": "tr435",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ne ekersen onu biçersin.” sözü hangi anlamı taşır?",
+  "options": [
+   "Tarım önemli",
+   "Zaman değerli",
+   "Tohum pahalı",
+   "Davranışlarımızın sonucuyla karşılaşırız",
+   "Çiftçilik zordur"
+  ],
+  "answer": 3,
+  "explanation": "Yaptığımızın karşılığını alırız."
+ },
+ {
+  "id": "tr436",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“İşten artmaz, dişten artar.” sözü neyi anlatır?",
+  "options": [
+   "Yemek az olmalı",
+   "Çok iş yapmalı",
+   "Tasarruf yapılmalıdır",
+   "Diş önemli",
+   "İş artar"
+  ],
+  "answer": 2,
+  "explanation": "Kazancı biriktirmek."
+ },
+ {
+  "id": "tr437",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerden hangisi bir tanım cümlesidir?",
+  "options": [
+   "Roman çok okundu.",
+   "Roman, uzun anlatı türüdür.",
+   "Roman yarın gelecek.",
+   "Roman masada.",
+   "Roman bana sıkıcı geldi."
+  ],
+  "answer": 1,
+  "explanation": "Bir kavramı açıklar."
+ },
+ {
+  "id": "tr438",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerin hangisinde varsayım (olasılık) vardır?",
+  "options": [
+   "Yağmur yağdı.",
+   "Yağmur yağabilir.",
+   "Yağmur yağıyor.",
+   "Yağmur durdu.",
+   "Yağmur çok güzeldi."
+  ],
+  "answer": 1,
+  "explanation": "Olasılık bildirir."
+ },
+ {
+  "id": "tr439",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Tatlı su, sakin akar.” cümlesi hangi anlatım türüne uygundur?",
+  "options": [
+   "Mektup",
+   "Biyografi",
+   "Gezi yazısı",
+   "Anı",
+   "Özdeyiş"
+  ],
+  "answer": 4,
+  "explanation": "Kısa ve öğüt veren sözdür."
+ },
+ {
+  "id": "tr440",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde noktalama doğrudur?",
+  "options": [
+   "Gelecek misin.",
+   "Gelecek misin,",
+   "Gelecek misin!",
+   "Gelecek misin?",
+   "Gelecek misin;"
+  ],
+  "answer": 3,
+  "explanation": "Soru cümlesinin sonuna soru işareti konur."
+ },
+ {
+  "id": "tr441",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdakilerden hangisinde kesme işareti doğru kullanılmıştır?",
+  "options": [
+   "Atatürk’ün",
+   "Atatürk'ün'",
+   "Atatürkün",
+   "Atatürk ün",
+   "Atatürk-ün"
+  ],
+  "answer": 0,
+  "explanation": "Özel isimlerde ek kesme ile ayrılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -43650,6 +43935,351 @@
   "explanation": "Platon Akademia'yı kurdu."
  },
  {
+  "id": "sb487",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk resmi gazete hangisidir?",
+  "options": [
+   "Ceride-i Havadis",
+   "Servet-i Fünun",
+   "Sabah",
+   "Tercüman-ı Ahval",
+   "Takvim-i Vekayi"
+  ],
+  "answer": 4,
+  "explanation": "1831'de çıkarıldı."
+ },
+ {
+  "id": "sb488",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk modern üniversite hangisidir?",
+  "options": [
+   "Harbiye",
+   "Darülfünun",
+   "Mülkiye",
+   "Medrese",
+   "Enderun"
+  ],
+  "answer": 1,
+  "explanation": "Darülfünun yüksek eğitim kurumudur."
+ },
+ {
+  "id": "sb489",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Islahat Fermanı hangi yıl ilan edildi?",
+  "options": [
+   "1908",
+   "1923",
+   "1856",
+   "1876",
+   "1839"
+  ],
+  "answer": 2,
+  "explanation": "Islahat Fermanı 1856'dadır."
+ },
+ {
+  "id": "sb490",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kırım Savaşı hangi yıllar arasında yapıldı?",
+  "options": [
+   "1853-1856",
+   "1914-1918",
+   "1911-1912",
+   "1877-1878",
+   "1789-1792"
+  ],
+  "answer": 0,
+  "explanation": "Osmanlı müttefiklerle Rusya'ya karşı savaştı."
+ },
+ {
+  "id": "sb491",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "93 Harbi hangi devletle yapılmıştır?",
+  "options": [
+   "Avusturya",
+   "Fransa",
+   "Rusya",
+   "İngiltere",
+   "İtalya"
+  ],
+  "answer": 2,
+  "explanation": "1877-1878 Osmanlı-Rus Savaşı."
+ },
+ {
+  "id": "sb492",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Balkan Savaşları hangi yıllar arasındadır?",
+  "options": [
+   "1914-1918",
+   "1877-1878",
+   "1911-1912",
+   "1919-1922",
+   "1912-1913"
+  ],
+  "answer": 4,
+  "explanation": "Balkan devletleri Osmanlı'ya karşı birleşti."
+ },
+ {
+  "id": "sb493",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Trablusgarp Savaşı'nda Osmanlı hangi devletle savaştı?",
+  "options": [
+   "İtalya",
+   "Rusya",
+   "İngiltere",
+   "Yunanistan",
+   "Fransa"
+  ],
+  "answer": 0,
+  "explanation": "1911-1912."
+ },
+ {
+  "id": "sb494",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kuva-yi Milliye hangi dönemde ortaya çıktı?",
+  "options": [
+   "Tanzimat",
+   "Lale Devri",
+   "Kurtuluş Savaşı",
+   "Kuruluş",
+   "Duraklama"
+  ],
+  "answer": 2,
+  "explanation": "Düzensiz direniş birlikleridir."
+ },
+ {
+  "id": "sb495",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Erzurum Kongresi hangi yılda toplandı?",
+  "options": [
+   "1923",
+   "1920",
+   "1921",
+   "1919",
+   "1922"
+  ],
+  "answer": 3,
+  "explanation": "Temmuz 1919'da toplandı."
+ },
+ {
+  "id": "sb496",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Misak-ı Millî hangi meclis tarafından kabul edildi?",
+  "options": [
+   "Amasya Genelgesi",
+   "Son Osmanlı Mebusan Meclisi",
+   "TBMM",
+   "Erzurum Kongresi",
+   "Sivas Kongresi"
+  ],
+  "answer": 1,
+  "explanation": "Ocak 1920'de kabul edildi."
+ },
+ {
+  "id": "sb497",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Amasya Genelgesi'nde hangi ilke vurgulanır?",
+  "options": [
+   "Milletin istiklalini yine milletin azim ve kararı kurtaracaktır",
+   "Saltanatın güçlenmesi",
+   "Mandanın kabulü",
+   "Ateşkesin sürdürülmesi",
+   "Halifeliğin korunması"
+  ],
+  "answer": 0,
+  "explanation": "Millî egemenliğe vurgu yapar."
+ },
+ {
+  "id": "sb498",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İzmir hangi bölgemizde yer alır?",
+  "options": [
+   "Marmara",
+   "Ege",
+   "İç Anadolu",
+   "Akdeniz",
+   "Karadeniz"
+  ],
+  "answer": 1,
+  "explanation": "İzmir Ege'dedir."
+ },
+ {
+  "id": "sb499",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Trabzon hangi bölgemizdedir?",
+  "options": [
+   "Akdeniz",
+   "İç Anadolu",
+   "Ege",
+   "Marmara",
+   "Karadeniz"
+  ],
+  "answer": 4,
+  "explanation": "Trabzon Karadeniz'dedir."
+ },
+ {
+  "id": "sb500",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Konya hangi bölgemizdedir?",
+  "options": [
+   "Karadeniz",
+   "Akdeniz",
+   "Marmara",
+   "İç Anadolu",
+   "Ege"
+  ],
+  "answer": 3,
+  "explanation": "Konya İç Anadolu'dadır."
+ },
+ {
+  "id": "sb501",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Gaziantep hangi bölgemizdedir?",
+  "options": [
+   "İç Anadolu",
+   "Ege",
+   "Akdeniz",
+   "Marmara",
+   "Güneydoğu Anadolu"
+  ],
+  "answer": 4,
+  "explanation": "Gaziantep Güneydoğu'dadır."
+ },
+ {
+  "id": "sb502",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Antalya hangi bölgemizdedir?",
+  "options": [
+   "Marmara",
+   "Ege",
+   "İç Anadolu",
+   "Karadeniz",
+   "Akdeniz"
+  ],
+  "answer": 4,
+  "explanation": "Antalya Akdeniz'dedir."
+ },
+ {
+  "id": "sb503",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Edirne hangi bölgemizdedir?",
+  "options": [
+   "Ege",
+   "Akdeniz",
+   "Karadeniz",
+   "İç Anadolu",
+   "Marmara"
+  ],
+  "answer": 4,
+  "explanation": "Edirne Marmara'dadır."
+ },
+ {
+  "id": "sb504",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Erzurum'un en belirgin iklim özelliği nedir?",
+  "options": [
+   "Soğuk ve uzun kışlar",
+   "Her mevsim yağış",
+   "Ilık kışlar",
+   "Sıcak kış",
+   "Kurak yaz yok"
+  ],
+  "answer": 0,
+  "explanation": "Doğu Anadolu karasal iklimlidir."
+ },
+ {
+  "id": "sb505",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi akarsu Karadeniz'e dökülür?",
+  "options": [
+   "Ceyhan",
+   "Gediz",
+   "Seyhan",
+   "Kızılırmak",
+   "Menderes"
+  ],
+  "answer": 3,
+  "explanation": "Kızılırmak Karadeniz'e dökülür."
+ },
+ {
+  "id": "sb506",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Büyük Menderes hangi denize dökülür?",
+  "options": [
+   "Hazar",
+   "Ege Denizi",
+   "Marmara",
+   "Akdeniz",
+   "Karadeniz"
+  ],
+  "answer": 1,
+  "explanation": "Ege'ye dökülür."
+ },
+ {
+  "id": "sb507",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam'da dinin kaynağı nedir?",
+  "options": [
+   "Efsaneler",
+   "Yalnız örf",
+   "Adetler",
+   "Yalnız akıl",
+   "Kur'an ve Sünnet"
+  ],
+  "answer": 4,
+  "explanation": "Temel kaynaklar bunlardır."
+ },
+ {
+  "id": "sb508",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Bayram namazı yılda kaç kez kılınır?",
+  "options": [
+   "12",
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ramazan ve Kurban bayramı."
+ },
+ {
+  "id": "sb509",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefi düşüncenin ilk ortaya çıktığı yer neresidir?",
+  "options": [
+   "Hindistan",
+   "Roma",
+   "Çin",
+   "İyonya",
+   "Mısır"
+  ],
+  "answer": 3,
+  "explanation": "Thales ile İyonya'da başladı."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -50428,6 +51058,381 @@
   ],
   "answer": 0,
   "explanation": "Nişasta doğal polimerdir."
+ },
+ {
+  "id": "fn453",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hava direnci olmayan ortamda serbest bırakılan farklı kütleli iki cisim için hangisi doğrudur?",
+  "options": [
+   "Aynı anda yere düşerler",
+   "Hafif olan önce düşer",
+   "Hızları sürekli artmaz",
+   "Ağır olan önce düşer",
+   "Hiç düşmezler"
+  ],
+  "answer": 0,
+  "explanation": "Serbest düşmede ivme kütleden bağımsızdır."
+ },
+ {
+  "id": "fn454",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dünya'nın çekim kuvveti hangi kuvvet türüdür?",
+  "options": [
+   "Temassız kuvvet",
+   "Sürtünme",
+   "Temaslı kuvvet",
+   "Yay kuvveti",
+   "İtme kuvveti"
+  ],
+  "answer": 0,
+  "explanation": "Çekim uzaktan etki eder."
+ },
+ {
+  "id": "fn455",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Esnek bir yayın uzaması neyle orantılıdır?",
+  "options": [
+   "Sıcaklığıyla",
+   "Kütlesiyle yalnız",
+   "Boyuyla ters",
+   "Rengiyle",
+   "Uygulanan kuvvetle"
+  ],
+  "answer": 4,
+  "explanation": "Hooke yasası: F = k·x."
+ },
+ {
+  "id": "fn456",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses dalgası hangi tür dalgadır?",
+  "options": [
+   "Enine dalga",
+   "Işık dalgası",
+   "Yüzey dalgası",
+   "Boyuna dalga",
+   "Elektromanyetik dalga"
+  ],
+  "answer": 3,
+  "explanation": "Ses boyuna mekanik dalgadır."
+ },
+ {
+  "id": "fn457",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık hangi tür dalgadır?",
+  "options": [
+   "Ses dalgası",
+   "Mekanik dalga",
+   "Boyuna dalga",
+   "Elektromanyetik dalga",
+   "Kütle dalgası"
+  ],
+  "answer": 3,
+  "explanation": "Işık boşlukta yayılır."
+ },
+ {
+  "id": "fn458",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Beyaz ışık prizmadan geçince ne olur?",
+  "options": [
+   "Renklere ayrılır",
+   "Sese dönüşür",
+   "Hızlanır",
+   "Siyah olur",
+   "Kaybolur"
+  ],
+  "answer": 0,
+  "explanation": "Dispersiyon olayıdır."
+ },
+ {
+  "id": "fn459",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş tutulması hangi sırayla oluşur?",
+  "options": [
+   "Ay-Güneş-Dünya",
+   "Güneş-Ay-Dünya",
+   "Dünya-Ay-Güneş",
+   "Güneş-Dünya-Ay",
+   "Dünya-Güneş-Ay"
+  ],
+  "answer": 1,
+  "explanation": "Ay Güneş'i örter."
+ },
+ {
+  "id": "fn460",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ay tutulması hangi sırayla oluşur?",
+  "options": [
+   "Ay-Güneş-Dünya",
+   "Ay-Dünya-Güneş",
+   "Güneş-Ay-Dünya",
+   "Güneş-Dünya-Ay",
+   "Dünya-Güneş-Ay"
+  ],
+  "answer": 3,
+  "explanation": "Dünya'nın gölgesi Ay'a düşer."
+ },
+ {
+  "id": "fn461",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı alan bir cismin sıcaklığı için hangisi söylenebilir?",
+  "options": [
+   "Sürekli sabit kalır",
+   "Değişmez",
+   "Genellikle artar",
+   "Her zaman azalır",
+   "Sıfır olur"
+  ],
+  "answer": 2,
+  "explanation": "Hal değişimi dışında sıcaklık artar."
+ },
+ {
+  "id": "fn462",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı iletiminin en iyi gerçekleştiği madde türü hangisidir?",
+  "options": [
+   "Köpük",
+   "Cam",
+   "Plastik",
+   "Tahta",
+   "Metaller"
+  ],
+  "answer": 4,
+  "explanation": "Metaller iyi iletkendir."
+ },
+ {
+  "id": "fn463",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kan grupları hangi sistemle belirlenir?",
+  "options": [
+   "Rh yalnız",
+   "XY sistemi",
+   "DNA sistemi",
+   "ABO sistemi",
+   "Mayoz sistemi"
+  ],
+  "answer": 3,
+  "explanation": "A, B, AB ve 0 grupları vardır."
+ },
+ {
+  "id": "fn464",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Her insanda kaç çift kromozom vardır?",
+  "options": [
+   "46",
+   "23",
+   "24",
+   "22",
+   "44"
+  ],
+  "answer": 1,
+  "explanation": "46 kromozom = 23 çift."
+ },
+ {
+  "id": "fn465",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Erkekte cinsiyet kromozomları nasıldır?",
+  "options": [
+   "XXY",
+   "YY",
+   "XX",
+   "XO",
+   "XY"
+  ],
+  "answer": 4,
+  "explanation": "Erkek XY'dir."
+ },
+ {
+  "id": "fn466",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Dişide cinsiyet kromozomları nasıldır?",
+  "options": [
+   "YY",
+   "XX",
+   "XO",
+   "XXY",
+   "XY"
+  ],
+  "answer": 1,
+  "explanation": "Dişi XX'tir."
+ },
+ {
+  "id": "fn467",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Gen, hangi molekülün parçasıdır?",
+  "options": [
+   "Şeker",
+   "RNA",
+   "Yağ",
+   "Protein",
+   "DNA"
+  ],
+  "answer": 4,
+  "explanation": "Gen DNA'nın bir bölümüdür."
+ },
+ {
+  "id": "fn468",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtsal özelliğin görünür hale gelmesine ne denir?",
+  "options": [
+   "Alel",
+   "Genotip",
+   "Fenotip",
+   "Gamet",
+   "Kromozom"
+  ],
+  "answer": 2,
+  "explanation": "Fenotip dışa yansıyan özelliktir."
+ },
+ {
+  "id": "fn469",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Baskın genler heterozigot durumda ne yapar?",
+  "options": [
+   "Gizlenir",
+   "Kendini gösterir",
+   "Ölür",
+   "Eş değer olur",
+   "Yok olur"
+  ],
+  "answer": 1,
+  "explanation": "Baskın gen kendini gösterir."
+ },
+ {
+  "id": "fn470",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Canlılarda genetik çeşitliliği artıran olay hangisidir?",
+  "options": [
+   "Terleme",
+   "Solunum",
+   "Fotosentez",
+   "Mayozda çaprazlama",
+   "Mitoz"
+  ],
+  "answer": 3,
+  "explanation": "Genetik rekombinasyon çeşitlilik sağlar."
+ },
+ {
+  "id": "fn471",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektronların bulunduğu bölgelere ne denir?",
+  "options": [
+   "Çekirdek",
+   "Katman (yörünge)",
+   "Nötron",
+   "Proton",
+   "İyon"
+  ],
+  "answer": 1,
+  "explanation": "Elektronlar katmanlarda bulunur."
+ },
+ {
+  "id": "fn472",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir atomun 1. katmanı en çok kaç elektron alır?",
+  "options": [
+   "32",
+   "1",
+   "18",
+   "8",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "1. katman 2 elektron alır."
+ },
+ {
+  "id": "fn473",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir atomun 2. katmanı en çok kaç elektron alır?",
+  "options": [
+   "32",
+   "4",
+   "2",
+   "8",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "2. katman 8 elektron alır."
+ },
+ {
+  "id": "fn474",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Halojenler periyodik tabloda hangi grupta yer alır?",
+  "options": [
+   "8A",
+   "6A",
+   "7A",
+   "1A",
+   "2A"
+  ],
+  "answer": 2,
+  "explanation": "Flor, klor, brom, iyot halojendir."
+ },
+ {
+  "id": "fn475",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Alkali metaller hangi gruptadır?",
+  "options": [
+   "7A",
+   "8A",
+   "3A",
+   "1A",
+   "2A"
+  ],
+  "answer": 3,
+  "explanation": "Li, Na, K alkali metaldir."
+ },
+ {
+  "id": "fn476",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi altının sembolüdür?",
+  "options": [
+   "At",
+   "Ag",
+   "Au",
+   "Ar",
+   "Al"
+  ],
+  "answer": 2,
+  "explanation": "Altın: Au (aurum)."
+ },
+ {
+  "id": "fn477",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi gümüşün sembolüdür?",
+  "options": [
+   "Al",
+   "Au",
+   "Ag",
+   "Ar",
+   "At"
+  ],
+  "answer": 2,
+  "explanation": "Gümüş: Ag (argentum)."
  },
  {
   "id": "fg001",
