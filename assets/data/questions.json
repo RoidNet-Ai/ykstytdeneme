@@ -12180,6 +12180,261 @@
   "explanation": "Sıkıcı bunaltıcıdır."
  },
  {
+  "id": "tr813",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Hem güldü hem ağladı.\" cümlesinde \"hem...hem\" nedir?",
+  "options": [
+   "Zamir",
+   "Zarf",
+   "Edat",
+   "Bağlaç",
+   "Sıfat"
+  ],
+  "answer": 3,
+  "explanation": "Eş görevli ögeleri bağlar."
+ },
+ {
+  "id": "tr814",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çünkü\" sözcüğü hangi türdendir?",
+  "options": [
+   "Edat",
+   "Bağlaç",
+   "Zamir",
+   "Ünlem",
+   "Zarf"
+  ],
+  "answer": 1,
+  "explanation": "Neden bağlacıdır."
+ },
+ {
+  "id": "tr815",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ancak\" sözcüğü hangi türdendir?",
+  "options": [
+   "Bağlaç",
+   "Edat",
+   "Zarf",
+   "Sıfat",
+   "Fiil"
+  ],
+  "answer": 0,
+  "explanation": "Karşıtlık bildirir."
+ },
+ {
+  "id": "tr816",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Dağ evi\" tamlaması hangi türdendir?",
+  "options": [
+   "Belirtisiz isim tamlaması",
+   "Yok",
+   "Sıfat tamlaması",
+   "Belirtili isim tamlaması",
+   "Zarf tamlaması"
+  ],
+  "answer": 0,
+  "explanation": "Tamlayan eki yoktur."
+ },
+ {
+  "id": "tr817",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Güzel çiçek\" tamlaması hangi türdendir?",
+  "options": [
+   "Sıfat tamlaması",
+   "Belirtisiz isim tamlaması",
+   "Zincirleme",
+   "Adlaşma",
+   "Belirtili isim tamlaması"
+  ],
+  "answer": 0,
+  "explanation": "Sıfat + isim."
+ },
+ {
+  "id": "tr818",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okuyucu\" sözcüğündeki ek türü nedir?",
+  "options": [
+   "Çekim eki",
+   "Hâl eki",
+   "Yapım eki",
+   "İyelik ek",
+   "Çoğul ek"
+  ],
+  "answer": 2,
+  "explanation": "-ıcı yapım ekidir."
+ },
+ {
+  "id": "tr819",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ev-ler-imiz-de\" sözcüğünde kaç çekim eki vardır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "-ler, -imiz, -de."
+ },
+ {
+  "id": "tr820",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kalemim\" sözcüğündeki -im ne ekidir?",
+  "options": [
+   "Hâl",
+   "Yapım",
+   "Zaman",
+   "Çoğul",
+   "İyelik eki"
+  ],
+  "answer": 4,
+  "explanation": "Birinci tekil iyelik."
+ },
+ {
+  "id": "tr821",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kalemler\" sözcüğündeki -ler ne ekidir?",
+  "options": [
+   "Çoğul eki",
+   "Hâl",
+   "İyelik",
+   "Zaman",
+   "Yapım"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul çekim eki."
+ },
+ {
+  "id": "tr822",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle hangi harfle başlar?",
+  "options": [
+   "Rakamla",
+   "Tırnakla",
+   "Noktayla",
+   "Küçük harfle",
+   "Büyük harfle"
+  ],
+  "answer": 4,
+  "explanation": "Cümleler büyük harfle başlar."
+ },
+ {
+  "id": "tr823",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Su akar, yolunu bulur.\" sözünün anlamı nedir?",
+  "options": [
+   "Yol yoktur",
+   "Su akmaz",
+   "Su içilmez",
+   "Engeller aşılır, çözüm bulunur",
+   "Dere kurur"
+  ],
+  "answer": 3,
+  "explanation": "Sorunlar çözülür."
+ },
+ {
+  "id": "tr824",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bir fincan kahvenin kırk yıl hatırı vardır.\" sözü ne anlatır?",
+  "options": [
+   "Fincan almak",
+   "Kahve içmenin yararı",
+   "Kırk yıl beklemek",
+   "Yapılan iyiliğin unutulmaması",
+   "Kahve sevmek"
+  ],
+  "answer": 3,
+  "explanation": "İyilik hatırlanır."
+ },
+ {
+  "id": "tr825",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sütten ağzı yanan yoğurdu üfleyerek yer.\" sözü ne anlatır?",
+  "options": [
+   "Süt içilmez",
+   "Yoğurt sıcaktır",
+   "Aç kalınır",
+   "Üflemek yararlı",
+   "Bir kez zarar gören tedbirli olur"
+  ],
+  "answer": 4,
+  "explanation": "Tedbirli davranış."
+ },
+ {
+  "id": "tr826",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Üzüm üzüme baka baka kararır.\" sözü ne anlatır?",
+  "options": [
+   "Çevrenin etkisi",
+   "Çok yemek",
+   "Üzüm yetişir",
+   "Üzüm kararır",
+   "Meyve yenir"
+  ],
+  "answer": 0,
+  "explanation": "İnsanlar çevresinden etkilenir."
+ },
+ {
+  "id": "tr827",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Cömert\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Eli açık",
+   "Yardımsever",
+   "Eli bol",
+   "Paylaşımcı",
+   "Cimri"
+  ],
+  "answer": 4,
+  "explanation": "Cömertin karşıtı cimridir."
+ },
+ {
+  "id": "tr828",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Doğru\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Hakiki",
+   "Dürüst",
+   "Gerçek",
+   "Sahih",
+   "Yanlış"
+  ],
+  "answer": 4,
+  "explanation": "Doğrunun karşıtı yanlıştır."
+ },
+ {
+  "id": "tr829",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Aydınlık\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Açık",
+   "Işıklı",
+   "Karanlık",
+   "Gündüz",
+   "Parlak"
+  ],
+  "answer": 2,
+  "explanation": "Aydınlığın karşıtı karanlıktır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -56160,6 +56415,276 @@
   "explanation": "İbn Sina Şeyhürreis olarak anılır."
  },
  {
+  "id": "sb931",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İsmet İnönü'nün komutanı olduğu savaş hangisidir?",
+  "options": [
+   "Dumlupınar",
+   "Kut'ül Amare",
+   "Çanakkale",
+   "Sakarya",
+   "I. ve II. İnönü Savaşları"
+  ],
+  "answer": 4,
+  "explanation": "İnönü Savaşları 1921'dedir."
+ },
+ {
+  "id": "sb932",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kut'ül Amare Zaferi hangi yıl kazanılmıştır?",
+  "options": [
+   "1917",
+   "1916",
+   "1918",
+   "1915",
+   "1920"
+  ],
+  "answer": 1,
+  "explanation": "1916 Osmanlı zaferi."
+ },
+ {
+  "id": "sb933",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kafkas Cephesi'nde Sarıkamış harekâtı hangi yıl yapılmıştır?",
+  "options": [
+   "1916-1917",
+   "1920",
+   "1912",
+   "1914-1915",
+   "1918"
+  ],
+  "answer": 3,
+  "explanation": "Sarıkamış kışında yaşandı."
+ },
+ {
+  "id": "sb934",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Balkan Savaşları hangi yıllarda yapılmıştır?",
+  "options": [
+   "1914-1915",
+   "1908-1909",
+   "1912-1913",
+   "1920",
+   "1911-1912"
+  ],
+  "answer": 2,
+  "explanation": "1912-1913'te yapıldı."
+ },
+ {
+  "id": "sb935",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+  "options": [
+   "1913",
+   "1876",
+   "1923",
+   "1909",
+   "1908"
+  ],
+  "answer": 4,
+  "explanation": "1908'de ilan edildi."
+ },
+ {
+  "id": "sb936",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet hangi padişah döneminde ilan edilmiştir?",
+  "options": [
+   "Selim III",
+   "II. Abdülhamid",
+   "Mahmud II",
+   "V. Murad",
+   "Abdülaziz"
+  ],
+  "answer": 1,
+  "explanation": "Kanun-i Esasi 1876'da ilan edildi."
+ },
+ {
+  "id": "sb937",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Nizam-ı Cedid ordusunu kuran padişah kimdir?",
+  "options": [
+   "III. Selim",
+   "II. Mahmud",
+   "Abdülmecid",
+   "II. Abdülhamid",
+   "Abdülaziz"
+  ],
+  "answer": 0,
+  "explanation": "Nizam-ı Cedid ordusu III. Selim eseridir."
+ },
+ {
+  "id": "sb938",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yeniçeri Ocağı'nı kaldıran padişah kimdir?",
+  "options": [
+   "I. Mahmud",
+   "Abdülmecid",
+   "III. Selim",
+   "II. Mahmud",
+   "Abdülaziz"
+  ],
+  "answer": 3,
+  "explanation": "1826'da Vaka-i Hayriye ile kaldırıldı."
+ },
+ {
+  "id": "sb939",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Islahat Fermanı hangi yıl ilan edilmiştir?",
+  "options": [
+   "1908",
+   "1856",
+   "1876",
+   "1923",
+   "1839"
+  ],
+  "answer": 1,
+  "explanation": "1856'da ilan edildi."
+ },
+ {
+  "id": "sb940",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
+  "options": [
+   "Abdülaziz",
+   "II. Abdülhamid",
+   "III. Selim",
+   "II. Mahmud",
+   "I. Mahmud"
+  ],
+  "answer": 3,
+  "explanation": "1808 yılında imzalandı."
+ },
+ {
+  "id": "sb941",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en derin okyanus çukuru hangisidir?",
+  "options": [
+   "Puerto Riko Çukuru",
+   "Atakama",
+   "Mariana Çukuru",
+   "Java Çukuru",
+   "Kuril Çukuru"
+  ],
+  "answer": 2,
+  "explanation": "Mariana Çukuru en derindir."
+ },
+ {
+  "id": "sb942",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Asya ve Avrupa'yı ayıran dağ sırası hangisidir?",
+  "options": [
+   "Karpatlar",
+   "Kafkaslar",
+   "Pireneler",
+   "Ural Dağları",
+   "Alpler"
+  ],
+  "answer": 3,
+  "explanation": "Ural Dağları sınırdır."
+ },
+ {
+  "id": "sb943",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en büyük çölü hangisidir (sıcak)?",
+  "options": [
+   "Kalahari",
+   "Thar",
+   "Atakama",
+   "Sahra",
+   "Gobi"
+  ],
+  "answer": 3,
+  "explanation": "Sahra en büyük sıcak çöldür."
+ },
+ {
+  "id": "sb944",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en soğuk kıtası hangisidir?",
+  "options": [
+   "Afrika",
+   "Antarktika",
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika"
+  ],
+  "answer": 1,
+  "explanation": "Antarktika en soğuktur."
+ },
+ {
+  "id": "sb945",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hac ibadeti hangi ayda yapılır?",
+  "options": [
+   "Muharrem",
+   "Ramazan",
+   "Receb",
+   "Zilhicce",
+   "Şevval"
+  ],
+  "answer": 3,
+  "explanation": "Hac Zilhicce ayındadır."
+ },
+ {
+  "id": "sb946",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hicri takvimde kaç ay vardır?",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Hicri takvim 12 aydır."
+ },
+ {
+  "id": "sb947",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles'in kurduğu okul hangisidir?",
+  "options": [
+   "Akademia",
+   "Stoa",
+   "Mouseion",
+   "Bahçe",
+   "Lykeion"
+  ],
+  "answer": 4,
+  "explanation": "Lykeion Aristoteles'in okuludur."
+ },
+ {
+  "id": "sb948",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon'un kurduğu okul hangisidir?",
+  "options": [
+   "Lykeion",
+   "Bahçe",
+   "Stoa",
+   "Mouseion",
+   "Akademia"
+  ],
+  "answer": 4,
+  "explanation": "Akademia Platon'undur."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -70468,6 +70993,291 @@
   ],
   "answer": 2,
   "explanation": "CO₂ sera gazıdır."
+ },
+ {
+  "id": "fn955",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "180 m yolu 9 saniyede alan cismin hızı kaç m/s'dir?",
+  "options": [
+   "189",
+   "1620",
+   "20",
+   "171",
+   "0,05"
+  ],
+  "answer": 2,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn956",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun halden 5 m/s² ivmeyle hızlanan cismin 4 saniye sonra hızı kaç m/s'dir?",
+  "options": [
+   "9",
+   "54",
+   "1,25",
+   "20",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "v = a · t."
+ },
+ {
+  "id": "fn957",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Birim zamanda yapılan işe ne denir?",
+  "options": [
+   "Kuvvet",
+   "Verim",
+   "Basınç",
+   "Güç",
+   "Enerji"
+  ],
+  "answer": 3,
+  "explanation": "Güç = iş / zaman."
+ },
+ {
+  "id": "fn958",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Verim bağıntısı hangisidir?",
+  "options": [
+   "Faydalı enerji / verilen enerji",
+   "Faydalı − verilen",
+   "Faydalı enerji · verilen enerji",
+   "Verilen enerji / faydalı enerji",
+   "Verilen + faydalı"
+  ],
+  "answer": 0,
+  "explanation": "Verim oranıdır."
+ },
+ {
+  "id": "fn959",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangi enerji türü hareket halindeki cisimde bulunur?",
+  "options": [
+   "Nükleer enerji",
+   "Işık enerjisi",
+   "Kinetik enerji",
+   "Kimyasal enerji",
+   "Potansiyel enerji"
+  ],
+  "answer": 2,
+  "explanation": "Hareket enerjisidir."
+ },
+ {
+  "id": "fn960",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir yay sıkıştırıldığında hangi enerjiyi depolar?",
+  "options": [
+   "Kinetik enerji",
+   "Nükleer enerji",
+   "Işık enerjisi",
+   "Esneklik potansiyel enerjisi",
+   "Ses enerjisi"
+  ],
+  "answer": 3,
+  "explanation": "Yay potansiyel enerji depolar."
+ },
+ {
+  "id": "fn961",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık hızı yaklaşık kaç km/s'dir?",
+  "options": [
+   "3 000",
+   "3 000 000",
+   "340",
+   "30 000",
+   "300 000"
+  ],
+  "answer": 4,
+  "explanation": "Işık saniyede yaklaşık 300 000 km gider."
+ },
+ {
+  "id": "fn962",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ses havada yaklaşık kaç m/s hızla yayılır?",
+  "options": [
+   "3 400",
+   "34",
+   "300 000",
+   "340",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Havada yaklaşık 340 m/s."
+ },
+ {
+  "id": "fn963",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hidrojenin atom numarası kaçtır?",
+  "options": [
+   "2",
+   "8",
+   "0",
+   "3",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Hidrojenin atom numarası 1'dir."
+ },
+ {
+  "id": "fn964",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Helyumun atom numarası kaçtır?",
+  "options": [
+   "1",
+   "4",
+   "2",
+   "3",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "Helyum 2'dir."
+ },
+ {
+  "id": "fn965",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Lityumun atom numarası kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Lityum 3'tür."
+ },
+ {
+  "id": "fn966",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Neonun atom numarası kaçtır?",
+  "options": [
+   "10",
+   "8",
+   "20",
+   "11",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Neon 10'dur."
+ },
+ {
+  "id": "fn967",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyumun atom numarası kaçtır?",
+  "options": [
+   "1",
+   "10",
+   "23",
+   "11",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Sodyum 11'dir."
+ },
+ {
+  "id": "fn968",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Halojenler hangi gruptadır?",
+  "options": [
+   "6A",
+   "2A",
+   "7A",
+   "8A",
+   "1A"
+  ],
+  "answer": 2,
+  "explanation": "7A grubudur."
+ },
+ {
+  "id": "fn969",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrenin yönetim merkezi hangi organeldir?",
+  "options": [
+   "Mitokondri",
+   "Çekirdek",
+   "Golgi",
+   "Koful",
+   "Ribozom"
+  ],
+  "answer": 1,
+  "explanation": "Çekirdek hücreyi yönetir."
+ },
+ {
+  "id": "fn970",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Proteinleri paketleyip salgılayan organel hangisidir?",
+  "options": [
+   "Golgi aygıtı",
+   "Ribozom",
+   "Koful",
+   "Lizozom",
+   "Mitokondri"
+  ],
+  "answer": 0,
+  "explanation": "Golgi paketleme yapar."
+ },
+ {
+  "id": "fn971",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre içi sindirimi yapan organel hangisidir?",
+  "options": [
+   "Çekirdek",
+   "Lizozom",
+   "Koful",
+   "Ribozom",
+   "Golgi"
+  ],
+  "answer": 1,
+  "explanation": "Lizozom sindirir."
+ },
+ {
+  "id": "fn972",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Difüzyon nedir?",
+  "options": [
+   "Hücre bölünmesi",
+   "Az yoğundan çok yoğuna geçiş",
+   "Maddelerin çok yoğundan az yoğuna geçişi",
+   "Fotosentez",
+   "Enerji ile geçiş"
+  ],
+  "answer": 2,
+  "explanation": "Enerji harcamadan olur."
+ },
+ {
+  "id": "fn973",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Osmoz nedir?",
+  "options": [
+   "Isı geçişi",
+   "Suyun yarı geçirgen zardan geçişi",
+   "Katı geçişi",
+   "Yağ geçişi",
+   "Gaz geçişi"
+  ],
+  "answer": 1,
+  "explanation": "Su geçişidir."
  },
  {
   "id": "fg001",
