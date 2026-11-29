@@ -10260,6 +10260,276 @@
   "explanation": "Başlamanın karşıtı bitirmektir."
  },
  {
+  "id": "tr685",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dün hava çok güzeldi, o yüzden parka gittik.\" cümlesinde neden-sonuç ilişkisi var mıdır?",
+  "options": [
+   "Evet, hava güzel olduğu için gidildi",
+   "Koşul vardır",
+   "Yalnızca karşılaştırma var",
+   "Yalnızca amaç var",
+   "Hayır, ilişki yok"
+  ],
+  "answer": 0,
+  "explanation": "Hava güzel olduğu için parka gidilmiştir."
+ },
+ {
+  "id": "tr686",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Ders çalışırsa başarılı olur.\" cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Neden-sonuç",
+   "Amaç-sonuç",
+   "Koşul-sonuç",
+   "Karşılaştırma",
+   "Örnekleme"
+  ],
+  "answer": 2,
+  "explanation": "-sa koşul bildirir."
+ },
+ {
+  "id": "tr687",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sınavı kazanmak için çok çalıştı.\" cümlesinde hangi anlam ilişkisi vardır?",
+  "options": [
+   "Neden-sonuç",
+   "Amaç-sonuç",
+   "Benzetme",
+   "Koşul-sonuç",
+   "Karşılaştırma"
+  ],
+  "answer": 1,
+  "explanation": "-mek için amaç bildirir."
+ },
+ {
+  "id": "tr688",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Kardeşim ağabeyimden daha uzun.\" cümlesinde hangi anlatım vardır?",
+  "options": [
+   "Koşul",
+   "Neden",
+   "Karşılaştırma",
+   "Amaç",
+   "Örnekleme"
+  ],
+  "answer": 2,
+  "explanation": "daha ile karşılaştırma yapılır."
+ },
+ {
+  "id": "tr689",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Meyveler, örneğin elma ve armut, sağlıklıdır.\" cümlesinde hangi anlatım vardır?",
+  "options": [
+   "Neden",
+   "Amaç",
+   "Koşul",
+   "Örnekleme",
+   "Karşılaştırma"
+  ],
+  "answer": 3,
+  "explanation": "örneğin ile örnek verilir."
+ },
+ {
+  "id": "tr690",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bu çocuk bir aslan gibi.\" cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Abartma",
+   "Karşıtlık",
+   "Konuşturma",
+   "Kişileştirme"
+  ],
+  "answer": 0,
+  "explanation": "gibi ile benzetme yapılır."
+ },
+ {
+  "id": "tr691",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Güneş bugün çok yorgun doğdu.\" cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Konuşturma",
+   "Kişileştirme",
+   "Karşıtlık",
+   "Benzetme",
+   "Abartma"
+  ],
+  "answer": 1,
+  "explanation": "Güneş'e insan özelliği verilmiştir."
+ },
+ {
+  "id": "tr692",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Yüz kere söyledim.\" cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Konuşturma",
+   "Karşıtlık",
+   "Abartma",
+   "Kişileştirme",
+   "Benzetme"
+  ],
+  "answer": 2,
+  "explanation": "Gerçekten fazla bir ifade vardır."
+ },
+ {
+  "id": "tr693",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Paragrafın ilk cümlesine ne ad verilir?",
+  "options": [
+   "Özet",
+   "Sonuç cümlesi",
+   "Giriş cümlesi",
+   "Ana düşünce",
+   "Başlık"
+  ],
+  "answer": 2,
+  "explanation": "Paragraf giriş, gelişme, sonuç bölümlerinden oluşur."
+ },
+ {
+  "id": "tr694",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Paragrafta yazarın okura vermek istediği temel mesaja ne denir?",
+  "options": [
+   "Örnek",
+   "Yan düşünce",
+   "Başlık",
+   "Ana düşünce",
+   "Konu"
+  ],
+  "answer": 3,
+  "explanation": "Ana düşünce paragrafın temel mesajıdır."
+ },
+ {
+  "id": "tr695",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir paragrafın en uygun başlığı ne olmalıdır?",
+  "options": [
+   "Çok uzun olmalıdır",
+   "Rastgele olmalıdır",
+   "İlgisiz olmalıdır",
+   "Yalnızca bir sözcük olmalıdır",
+   "Paragrafın konusunu yansıtmalıdır"
+  ],
+  "answer": 4,
+  "explanation": "Başlık içeriği özetler."
+ },
+ {
+  "id": "tr696",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Dost\" sözcüğünün çoğulu hangisidir?",
+  "options": [
+   "Dostler",
+   "Dostum",
+   "Dostlarlar",
+   "Dostlerim",
+   "Dostlar"
+  ],
+  "answer": 4,
+  "explanation": "-lar çoğul ekidir."
+ },
+ {
+  "id": "tr697",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"-ci\" eki hangi tür ektir?",
+  "options": [
+   "Hal eki",
+   "Çoğul eki",
+   "Yapım eki",
+   "Çekim eki",
+   "Zaman eki"
+  ],
+  "answer": 2,
+  "explanation": "Meslek adı türetir."
+ },
+ {
+  "id": "tr698",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Elma\" sözcüğündeki hece sayısı kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "El-ma."
+ },
+ {
+  "id": "tr699",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okul\" sözcüğündeki hece sayısı kaçtır?",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "o-kul."
+ },
+ {
+  "id": "tr700",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kalemlik\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "ka-lem-lik."
+ },
+ {
+  "id": "tr701",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Üç nokta (...) hangi durumda kullanılır?",
+  "options": [
+   "Cümle yarım bırakıldığında",
+   "Soru sorulduğunda",
+   "Cümle bittiğinde",
+   "Seslenmede",
+   "Ad yazılırken"
+  ],
+  "answer": 0,
+  "explanation": "Üç nokta bırakılan sözleri gösterir."
+ },
+ {
+  "id": "tr702",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Kısaltmalardan sonra genellikle hangi işaret konur?",
+  "options": [
+   "Ünlem",
+   "Tırnak",
+   "Virgül",
+   "Nokta",
+   "Soru işareti"
+  ],
+  "answer": 3,
+  "explanation": "Dr. gibi kısaltmalar noktayla biter."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -52200,6 +52470,306 @@
   "explanation": "Bu söz Descartes'a aittir."
  },
  {
+  "id": "sb795",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk yazının icat edildiği uygarlık hangisidir?",
+  "options": [
+   "Sümerler",
+   "Hititler",
+   "Lidyalılar",
+   "Mısırlılar",
+   "Frigler"
+  ],
+  "answer": 0,
+  "explanation": "Çivi yazısı Sümerlerce bulundu."
+ },
+ {
+  "id": "sb796",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sümerlerin kullandığı yazı hangisidir?",
+  "options": [
+   "Rün yazısı",
+   "Orhun yazısı",
+   "Çivi yazısı",
+   "Alfabe",
+   "Hiyeroglif"
+  ],
+  "answer": 2,
+  "explanation": "Sümerler çivi yazısını kullandı."
+ },
+ {
+  "id": "sb797",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'da kullanılan yazı hangisidir?",
+  "options": [
+   "Arap alfabesi",
+   "Göktürk yazısı",
+   "Latin alfabesi",
+   "Çivi yazısı",
+   "Hiyeroglif"
+  ],
+  "answer": 4,
+  "explanation": "Eski Mısır hiyerogliflerle yazdı."
+ },
+ {
+  "id": "sb798",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Parayı ilk kullanan Anadolu uygarlığı hangisidir?",
+  "options": [
+   "Frigler",
+   "Urartular",
+   "Hititler",
+   "İyonlar",
+   "Lidyalılar"
+  ],
+  "answer": 4,
+  "explanation": "Lidyalılar parayı ilk kullananlardandır."
+ },
+ {
+  "id": "sb799",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Frigler ve Lidyalılar",
+   "Hititler ve Mısır",
+   "Mısır ve Sümerler",
+   "Hititler ve Asurlar",
+   "Urartu ve Asur"
+  ],
+  "answer": 1,
+  "explanation": "İlk yazılı antlaşma Kadeş'tir."
+ },
+ {
+  "id": "sb800",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hititlerin başkenti neresidir?",
+  "options": [
+   "Hattuşa",
+   "Truva",
+   "Gordion",
+   "Sardes",
+   "Efes"
+  ],
+  "answer": 0,
+  "explanation": "Hattuşa Çorum'dadır."
+ },
+ {
+  "id": "sb801",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Göktürk yazıtları hangi alfabeyle yazılmıştır?",
+  "options": [
+   "Uygur",
+   "Kiril",
+   "Arap",
+   "Latin",
+   "Orhun alfabesi"
+  ],
+  "answer": 4,
+  "explanation": "Orhun yazıtları Göktürk alfabesindedir."
+ },
+ {
+  "id": "sb802",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İslam takvimi olan Hicri takvim hangi olayla başlar?",
+  "options": [
+   "Miraç",
+   "Hicret",
+   "Bedir Savaşı",
+   "Veda Haccı",
+   "Fetih"
+  ],
+  "answer": 1,
+  "explanation": "Başlangıç hicrettir."
+ },
+ {
+  "id": "sb803",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Dört Halife döneminin ilk halifesi kimdir?",
+  "options": [
+   "Hz. Osman",
+   "Hz. Hasan",
+   "Hz. Ali",
+   "Hz. Ömer",
+   "Hz. Ebubekir"
+  ],
+  "answer": 4,
+  "explanation": "İlk halife Hz. Ebubekir'dir."
+ },
+ {
+  "id": "sb804",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Emeviler'in başkenti neresidir?",
+  "options": [
+   "Medine",
+   "Şam",
+   "Bağdat",
+   "Mekke",
+   "Kahire"
+  ],
+  "answer": 1,
+  "explanation": "Emevi başkenti Şam'dır."
+ },
+ {
+  "id": "sb805",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Abbasilerin başkenti neresidir?",
+  "options": [
+   "Şam",
+   "Kufe",
+   "Kahire",
+   "Medine",
+   "Bağdat"
+  ],
+  "answer": 4,
+  "explanation": "Abbasiler Bağdat'ı kurdu."
+ },
+ {
+  "id": "sb806",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'yi Avrupa'dan Asya'dan ayıran boğaz hangisidir?",
+  "options": [
+   "Çanakkale Boğazı",
+   "Cebelitarık",
+   "Bering",
+   "İstanbul Boğazı",
+   "Hürmüz"
+  ],
+  "answer": 3,
+  "explanation": "İstanbul ve Çanakkale boğazları kıtaları ayırır."
+ },
+ {
+  "id": "sb807",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Marmara Denizi'ni Ege'ye bağlayan boğaz hangisidir?",
+  "options": [
+   "İstanbul Boğazı",
+   "Bering",
+   "Çanakkale Boğazı",
+   "Malakka",
+   "Hürmüz"
+  ],
+  "answer": 2,
+  "explanation": "Çanakkale Boğazı Marmara ile Ege'yi bağlar."
+ },
+ {
+  "id": "sb808",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en büyük yüzölçümlü ili hangisidir?",
+  "options": [
+   "Van",
+   "Sivas",
+   "Konya",
+   "Ankara",
+   "Erzurum"
+  ],
+  "answer": 2,
+  "explanation": "Konya yüzölçümü bakımından birincidir."
+ },
+ {
+  "id": "sb809",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de yer alan deniz hangisi değildir?",
+  "options": [
+   "Kızıldeniz",
+   "Karadeniz",
+   "Ege Denizi",
+   "Marmara Denizi",
+   "Akdeniz"
+  ],
+  "answer": 0,
+  "explanation": "Kızıldeniz Türkiye kıyısında değildir."
+ },
+ {
+  "id": "sb810",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en uzun nehri genellikle hangisi kabul edilir?",
+  "options": [
+   "Nil",
+   "Tuna",
+   "Seine",
+   "Fırat",
+   "Amazon"
+  ],
+  "answer": 0,
+  "explanation": "Nil yaygın olarak en uzun kabul edilir."
+ },
+ {
+  "id": "sb811",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların kıblesi neresidir?",
+  "options": [
+   "Ayasofya",
+   "Mescid-i Aksa",
+   "Kâbe",
+   "Süleymaniye",
+   "Mescid-i Nebevi"
+  ],
+  "answer": 2,
+  "explanation": "Namazda Kâbe'ye dönülür."
+ },
+ {
+  "id": "sb812",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefenin kelime anlamı nedir?",
+  "options": [
+   "Bilgelik sevgisi",
+   "Güç arzusu",
+   "Din bilgisi",
+   "Sanat sevgisi",
+   "Para sevgisi"
+  ],
+  "answer": 0,
+  "explanation": "Yunanca philo ve sophia'dan gelir."
+ },
+ {
+  "id": "sb813",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefenin ilk kez ortaya çıktığı yer neresidir?",
+  "options": [
+   "Antik Yunan (İyonya)",
+   "Hindistan",
+   "Çin",
+   "Roma",
+   "Mısır"
+  ],
+  "answer": 0,
+  "explanation": "Thales ile İyonya'da başladığı kabul edilir."
+ },
+ {
+  "id": "sb814",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İlk filozof olarak anılan kişi kimdir?",
+  "options": [
+   "Thales",
+   "Hegel",
+   "Kant",
+   "Platon",
+   "Sokrates"
+  ],
+  "answer": 0,
+  "explanation": "Thales ilk filozof kabul edilir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -64033,6 +64603,366 @@
   ],
   "answer": 0,
   "explanation": "Su ve mineraller odun borularıyla taşınır."
+ },
+ {
+  "id": "fn790",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun donma noktası deniz seviyesinde kaç °C'dir?",
+  "options": [
+   "4",
+   "-10",
+   "10",
+   "100",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "Saf su 0 °C'de donar."
+ },
+ {
+  "id": "fn791",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun kaynama noktası deniz seviyesinde kaç °C'dir?",
+  "options": [
+   "50",
+   "0",
+   "90",
+   "100",
+   "212"
+  ],
+  "answer": 3,
+  "explanation": "Saf su deniz seviyesinde 100 °C'de kaynar."
+ },
+ {
+  "id": "fn792",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı alışverişinde ısı hangi yönde akar?",
+  "options": [
+   "Akmaz",
+   "Her iki yöne eşit",
+   "Yalnızca yukarı",
+   "Sıcaktan soğuğa",
+   "Soğuktan sıcağa"
+  ],
+  "answer": 3,
+  "explanation": "Isı sıcak cisimden soğuğa geçer."
+ },
+ {
+  "id": "fn793",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Metre",
+   "Kelvin",
+   "Joule",
+   "Watt",
+   "Newton"
+  ],
+  "answer": 2,
+  "explanation": "Isı enerji türüdür, birimi jouledür."
+ },
+ {
+  "id": "fn794",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Gaz halindeki maddenin sıvı hale geçmesine ne denir?",
+  "options": [
+   "Süblimleşme",
+   "Donma",
+   "Buharlaşma",
+   "Yoğuşma",
+   "Erime"
+  ],
+  "answer": 3,
+  "explanation": "Gaz soğuyunca sıvıya dönüşür."
+ },
+ {
+  "id": "fn795",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işığın bir ortamdan diğerine geçerken yön değiştirmesine ne denir?",
+  "options": [
+   "Yansıma",
+   "Kızılötesi",
+   "Soğurulma",
+   "Kırılma",
+   "Dağılma"
+  ],
+  "answer": 3,
+  "explanation": "Ortam değişince ışık kırılır."
+ },
+ {
+  "id": "fn796",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Beyaz ışık prizmadan geçince ne olur?",
+  "options": [
+   "Renklerine ayrılır",
+   "Kaybolur",
+   "Siyaha dönüşür",
+   "Yansır",
+   "Hiçbir şey olmaz"
+  ],
+  "answer": 0,
+  "explanation": "Beyaz ışık tayfa ayrışır."
+ },
+ {
+  "id": "fn797",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütle birimi SI sisteminde nedir?",
+  "options": [
+   "Newton",
+   "Kilogram",
+   "Litre",
+   "Pascal",
+   "Gram"
+  ],
+  "answer": 1,
+  "explanation": "SI'da kütle birimi kilogramdır."
+ },
+ {
+  "id": "fn798",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Uzunluğun SI birimi nedir?",
+  "options": [
+   "Litre",
+   "Saniye",
+   "Kilogram",
+   "Santimetre",
+   "Metre"
+  ],
+  "answer": 4,
+  "explanation": "SI'da uzunluk birimi metredir."
+ },
+ {
+  "id": "fn799",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akımı birimi hangisidir?",
+  "options": [
+   "Ohm",
+   "Joule",
+   "Watt",
+   "Volt",
+   "Amper"
+  ],
+  "answer": 4,
+  "explanation": "Akım şiddeti amperle ölçülür."
+ },
+ {
+  "id": "fn800",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akımı hangi aletle ölçülür?",
+  "options": [
+   "Ampermetre",
+   "Dinamometre",
+   "Termometre",
+   "Barometre",
+   "Voltmetre"
+  ],
+  "answer": 0,
+  "explanation": "Akım ampermetreyle ölçülür."
+ },
+ {
+  "id": "fn801",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hidrojenin sembolü hangisidir?",
+  "options": [
+   "Hi",
+   "He",
+   "Ho",
+   "Hg",
+   "H"
+  ],
+  "answer": 4,
+  "explanation": "Hidrojen H sembolüyle gösterilir."
+ },
+ {
+  "id": "fn802",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oksijenin sembolü hangisidir?",
+  "options": [
+   "Os",
+   "O",
+   "Ox",
+   "Oy",
+   "Ok"
+  ],
+  "answer": 1,
+  "explanation": "Oksijen O'dur."
+ },
+ {
+  "id": "fn803",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Demirin sembolü hangisidir?",
+  "options": [
+   "Dm",
+   "F",
+   "Fr",
+   "Fe",
+   "De"
+  ],
+  "answer": 3,
+  "explanation": "Demir Fe ile gösterilir."
+ },
+ {
+  "id": "fn804",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Altının sembolü hangisidir?",
+  "options": [
+   "Al",
+   "At",
+   "Ag",
+   "Au",
+   "Ab"
+  ],
+  "answer": 3,
+  "explanation": "Altın Au'dur."
+ },
+ {
+  "id": "fn805",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Gümüşün sembolü hangisidir?",
+  "options": [
+   "Al",
+   "Gm",
+   "Si",
+   "Au",
+   "Ag"
+  ],
+  "answer": 4,
+  "explanation": "Gümüş Ag'dir."
+ },
+ {
+  "id": "fn806",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Havada en fazla bulunan gaz hangisidir?",
+  "options": [
+   "Hidrojen",
+   "Karbondioksit",
+   "Azot",
+   "Oksijen",
+   "Argon"
+  ],
+  "answer": 2,
+  "explanation": "Hava yaklaşık yüzde 78 azottur."
+ },
+ {
+  "id": "fn807",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Soy gazlar hangi gruptadır?",
+  "options": [
+   "2A grubunda",
+   "3A grubunda",
+   "8A grubunda",
+   "7A grubunda",
+   "1A grubunda"
+  ],
+  "answer": 2,
+  "explanation": "Soy gazlar periyodik tablonun 8A grubundadır."
+ },
+ {
+  "id": "fn808",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Canlıların en küçük yapı ve görev birimi nedir?",
+  "options": [
+   "Organizma",
+   "Sistem",
+   "Organ",
+   "Doku",
+   "Hücre"
+  ],
+  "answer": 4,
+  "explanation": "Hücre canlının temel birimidir."
+ },
+ {
+  "id": "fn809",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre bölünmesi sonucu kalıtsal yapısı aynı hücre oluşturan bölünme nedir?",
+  "options": [
+   "Mitoz",
+   "Rekombinasyon",
+   "Mayoz",
+   "Döllenme",
+   "Eşeyli üreme"
+  ],
+  "answer": 0,
+  "explanation": "Mitozda yavru hücreler ana hücre ile aynıdır."
+ },
+ {
+  "id": "fn810",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Üreme hücrelerinin oluştuğu bölünme hangisidir?",
+  "options": [
+   "Bölünme yok",
+   "Tomurcuklanma",
+   "Mitoz",
+   "Mayoz",
+   "Amitoz"
+  ],
+  "answer": 3,
+  "explanation": "Gametler mayozla oluşur."
+ },
+ {
+  "id": "fn811",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanda oksijen taşıyan yapı hangisidir?",
+  "options": [
+   "Kan pulcuğu",
+   "Alyuvar",
+   "Plazma",
+   "Lenf",
+   "Akyuvar"
+  ],
+  "answer": 1,
+  "explanation": "Alyuvarlardaki hemoglobin oksijen taşır."
+ },
+ {
+  "id": "fn812",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Vücudu mikroplara karşı savunan kan hücresi hangisidir?",
+  "options": [
+   "Kan pulcuğu",
+   "Plazma",
+   "Akyuvar",
+   "Hemoglobin",
+   "Alyuvar"
+  ],
+  "answer": 2,
+  "explanation": "Akyuvarlar savunma görevi yapar."
+ },
+ {
+  "id": "fn813",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanın pıhtılaşmasında görevli yapı hangisidir?",
+  "options": [
+   "Alyuvar",
+   "Akyuvar",
+   "Kan pulcukları",
+   "Plazma",
+   "Safra"
+  ],
+  "answer": 2,
+  "explanation": "Trombositler pıhtılaşmayı sağlar."
  },
  {
   "id": "fg001",
