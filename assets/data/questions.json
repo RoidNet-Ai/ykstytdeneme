@@ -12705,6 +12705,5316 @@
   "explanation": "Açığın karşıtı kapalıdır."
  },
  {
+  "id": "tr848",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ağaç\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr849",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ağaç\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr850",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ağaç\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr851",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulut\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr852",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulut\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr853",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulut\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "2",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr854",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çocuk\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "3",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr855",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çocuk\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr856",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çocuk\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr857",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dağ\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "-1",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr858",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dağ\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "-1",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr859",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dağ\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr860",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"deniz\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr861",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"deniz\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr862",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"deniz\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr863",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"elma\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "1",
+   "5",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr864",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"elma\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr865",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"elma\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr866",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"göl\" sözcüğü kaç hecelidir?",
+  "options": [
+   "-1",
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr867",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"göl\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3",
+   "-1"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr868",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"göl\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr869",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gül\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "1",
+   "-1",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr870",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gül\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2",
+   "-1"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr871",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gül\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr872",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kapı\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr873",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kapı\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "1",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr874",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kapı\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr875",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kuş\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "2",
+   "-1"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr876",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kuş\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "-1",
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr877",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kuş\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr878",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"masa\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr879",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"masa\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr880",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"masa\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr881",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"okul\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr882",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"okul\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr883",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"okul\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr884",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"orman\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr885",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"orman\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr886",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"orman\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr887",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pencere\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr888",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pencere\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr889",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pencere\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr890",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sandalye\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr891",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sandalye\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr892",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sandalye\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "8",
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr893",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"taş\" sözcüğü kaç hecelidir?",
+  "options": [
+   "-1",
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr894",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"taş\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "-1",
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr895",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"taş\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr896",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yol\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "1",
+   "-1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr897",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yol\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "-1",
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr898",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yol\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr899",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"balık\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr900",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"balık\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr901",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"balık\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr902",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çiçek\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr903",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çiçek\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr904",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çiçek\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr905",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"defter\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr906",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"defter\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr907",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"defter\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr908",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kedi\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr909",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kedi\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr910",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kedi\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr911",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köpek\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr912",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köpek\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr913",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köpek\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr914",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köy\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "1",
+   "-1",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr915",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köy\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "-1",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr916",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köy\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr917",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nehir\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr918",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nehir\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr919",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nehir\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "6",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr920",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"oda\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr921",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"oda\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr922",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"oda\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "-1",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr923",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ördek\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "5",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr924",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ördek\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr925",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ördek\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr926",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"saç\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "-1",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr927",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"saç\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "-1",
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr928",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"saç\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr929",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tarla\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr930",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tarla\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr931",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tarla\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr932",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ses\" sözcüğü kaç hecelidir?",
+  "options": [
+   "-1",
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr933",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ses\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "-1",
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr934",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ses\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "5",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr935",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şehir\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "5",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr936",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şehir\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr937",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şehir\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr938",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yıldız\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr939",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yıldız\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr940",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yıldız\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr941",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yaprak\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr942",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yaprak\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr943",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yaprak\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "6",
+   "3",
+   "7",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr944",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zil\" sözcüğü kaç hecelidir?",
+  "options": [
+   "-1",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr945",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zil\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "-1",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr946",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zil\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr947",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arı\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr948",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arı\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr949",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arı\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "-1",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr950",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kol\" sözcüğü kaç hecelidir?",
+  "options": [
+   "-1",
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr951",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kol\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "-1",
+   "3",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr952",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kol\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr953",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ot\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "-1",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr954",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ot\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1",
+   "-1"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr955",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ot\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2",
+   "-1"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr956",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kalem\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr957",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kalem\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr958",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kalem\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr959",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bilgisayar\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr960",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bilgisayar\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr961",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bilgisayar\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "5",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr962",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"öğretmen\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr963",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"öğretmen\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr964",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"öğretmen\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "7",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr965",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"televizyon\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr966",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"televizyon\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr967",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"televizyon\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "5",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr968",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kütüphane\" sözcüğü kaç hecelidir?",
+  "options": [
+   "7",
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr969",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kütüphane\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr970",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kütüphane\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "4",
+   "6",
+   "8",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr971",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bahçe\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr972",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bahçe\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr973",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bahçe\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr974",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"anne\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr975",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"anne\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "4",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr976",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"anne\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr977",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"baba\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr978",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"baba\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr979",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"baba\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr980",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kardeş\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr981",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kardeş\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr982",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kardeş\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "6",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr983",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arkadaş\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr984",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arkadaş\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr985",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arkadaş\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "7",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr986",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mektup\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr987",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mektup\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr988",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mektup\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr989",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kahvaltı\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr990",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kahvaltı\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr991",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kahvaltı\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr992",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çanta\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr993",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çanta\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr994",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çanta\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr995",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayakkabı\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "7",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr996",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayakkabı\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr997",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayakkabı\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr998",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorap\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr999",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorap\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1000",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorap\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1001",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gözlük\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1002",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gözlük\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1003",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gözlük\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "7",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1004",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ekmek\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1005",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ekmek\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1006",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ekmek\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1007",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"peynir\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1008",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"peynir\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1009",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"peynir\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1010",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zeytin\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1011",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zeytin\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1012",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zeytin\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "4",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1013",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"domates\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "2",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1014",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"domates\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1015",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"domates\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1016",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"salatalık\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "7",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1017",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"salatalık\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "7",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1018",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"salatalık\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "5",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1019",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"portakal\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1020",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"portakal\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1021",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"portakal\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "7",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1022",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mandalina\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "7",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1023",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mandalina\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1024",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mandalina\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1025",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kiraz\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1026",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kiraz\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1027",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kiraz\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1028",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"üzüm\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1029",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"üzüm\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1030",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"üzüm\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1031",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"karpuz\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1032",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"karpuz\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1033",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"karpuz\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1034",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kavun\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1035",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kavun\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1036",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kavun\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1037",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limon\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1038",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limon\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1039",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limon\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1040",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"armut\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1041",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"armut\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1042",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"armut\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1043",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şeftali\" sözcüğü kaç hecelidir?",
+  "options": [
+   "6",
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1044",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şeftali\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1045",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şeftali\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1046",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vişne\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "4",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1047",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vişne\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1048",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vişne\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1049",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"incir\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1050",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"incir\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1051",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"incir\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1052",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"badem\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "1",
+   "2",
+   "5",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1053",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"badem\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1054",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"badem\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1055",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fındık\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1056",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fındık\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1057",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fındık\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "3",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1058",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ceviz\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1059",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ceviz\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1060",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ceviz\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1061",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fasulye\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1062",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fasulye\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "6",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1063",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"fasulye\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "3",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1064",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nohut\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1065",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nohut\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1066",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nohut\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1067",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mercimek\" sözcüğü kaç hecelidir?",
+  "options": [
+   "6",
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1068",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mercimek\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1069",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"mercimek\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1070",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pirinç\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1071",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pirinç\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1072",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pirinç\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "7",
+   "5",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1073",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulgur\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1074",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulgur\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1075",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulgur\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "3",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1076",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"makarna\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1077",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"makarna\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1078",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"makarna\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "7",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1079",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorba\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1080",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorba\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1081",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çorba\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1082",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yoğurt\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1083",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yoğurt\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1084",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yoğurt\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "7",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1085",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayran\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1086",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayran\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1087",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ayran\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1088",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limonata\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1089",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limonata\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1090",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"limonata\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "7",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1091",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bisiklet\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "6",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1092",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bisiklet\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1093",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bisiklet\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1094",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"uçak\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1095",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"uçak\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1096",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"uçak\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1097",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gemi\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1098",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gemi\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1099",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gemi\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1100",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tren\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "-1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1101",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tren\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "-1",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1102",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tren\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1103",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"otobüs\" sözcüğü kaç hecelidir?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1104",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"otobüs\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1105",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"otobüs\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1106",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"araba\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1107",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"araba\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1108",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"araba\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1109",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"helikopter\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1110",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"helikopter\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1111",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"helikopter\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "9",
+   "5",
+   "8",
+   "6",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1112",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kamyon\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1113",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kamyon\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1114",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kamyon\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "7",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1115",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"motosiklet\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "7",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1116",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"motosiklet\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1117",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"motosiklet\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "7",
+   "5",
+   "9",
+   "6",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1118",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tramvay\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1119",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tramvay\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1120",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tramvay\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1121",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vapur\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1122",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vapur\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1123",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"vapur\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1124",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"müzik\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1125",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"müzik\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1126",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"müzik\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1127",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"resim\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1128",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"resim\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "5",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1129",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"resim\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1130",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tiyatro\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "5",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1131",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tiyatro\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1132",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tiyatro\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "7",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1133",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sinema\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "6",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1134",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sinema\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1135",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sinema\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "6",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1136",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"stadyum\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1137",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"stadyum\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1138",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"stadyum\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "8",
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1139",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kitaplık\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1140",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kitaplık\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "6",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1141",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kitaplık\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1142",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dolap\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1143",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dolap\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1144",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dolap\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1145",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"koltuk\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1146",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"koltuk\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1147",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"koltuk\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "5",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1148",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sehpa\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1149",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sehpa\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1150",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sehpa\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "3",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1151",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"halı\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1152",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"halı\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1153",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"halı\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1154",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"perde\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1155",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"perde\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1156",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"perde\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "6",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1157",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yastık\" sözcüğü kaç hecelidir?",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1158",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yastık\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1159",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yastık\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1160",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yorgan\" sözcüğü kaç hecelidir?",
+  "options": [
+   "2",
+   "5",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1161",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yorgan\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1162",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yorgan\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1163",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"battaniye\" sözcüğü kaç hecelidir?",
+  "options": [
+   "5",
+   "4",
+   "7",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Türkçede her ünlü bir hece oluşturur."
+ },
+ {
+  "id": "tr1164",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"battaniye\" sözcüğünde kaç ünlü harf vardır?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Ünlüler a, e, ı, i, o, ö, u, ü'dür."
+ },
+ {
+  "id": "tr1165",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"battaniye\" sözcüğünde kaç ünsüz harf vardır?",
+  "options": [
+   "4",
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Ünsüzler ünlü olmayan harflerdir."
+ },
+ {
+  "id": "tr1166",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ağaç\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "ağaçlır",
+   "ağaçlar",
+   "ağaçlik",
+   "ağaçler",
+   "ağaçlür"
+  ],
+  "answer": 1,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1167",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bulut\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "bulutlik",
+   "bulutlür",
+   "bulutler",
+   "bulutlar",
+   "bulutlır"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1168",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çocuk\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "çocuklır",
+   "çocuklür",
+   "çocuklik",
+   "çocuklar",
+   "çocukler"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1169",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"dağ\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "dağlır",
+   "dağlür",
+   "dağlik",
+   "dağler",
+   "dağlar"
+  ],
+  "answer": 4,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1170",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"deniz\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "denizlür",
+   "denizlar",
+   "denizlik",
+   "denizler",
+   "denizlır"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1171",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"elma\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "elmalür",
+   "elmalır",
+   "elmalar",
+   "elmalik",
+   "elmaler"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1172",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"göl\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "göller",
+   "göllır",
+   "göllür",
+   "göllar",
+   "göllik"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1173",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"gül\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "güllik",
+   "güller",
+   "güllır",
+   "güllar",
+   "güllür"
+  ],
+  "answer": 1,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1174",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kapı\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "kapılar",
+   "kapılik",
+   "kapıler",
+   "kapılür",
+   "kapılır"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1175",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kuş\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "kuşler",
+   "kuşlar",
+   "kuşlır",
+   "kuşlür",
+   "kuşlik"
+  ],
+  "answer": 1,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1176",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"masa\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "masaler",
+   "masalür",
+   "masalır",
+   "masalar",
+   "masalik"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1177",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"orman\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "ormanlar",
+   "ormanler",
+   "ormanlik",
+   "ormanlır",
+   "ormanlür"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1178",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"pencere\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "pencerelır",
+   "pencerelar",
+   "pencerelür",
+   "pencereler",
+   "pencerelik"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1179",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"taş\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "taşlik",
+   "taşler",
+   "taşlar",
+   "taşlır",
+   "taşlür"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1180",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yol\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "yollik",
+   "yollır",
+   "yoller",
+   "yollar",
+   "yollür"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1181",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"balık\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "balıkler",
+   "balıklik",
+   "balıklır",
+   "balıklar",
+   "balıklür"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1182",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"çiçek\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "çiçekler",
+   "çiçeklür",
+   "çiçeklik",
+   "çiçeklar",
+   "çiçeklır"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1183",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"defter\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "defterlar",
+   "defterlır",
+   "defterlür",
+   "defterler",
+   "defterlik"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1184",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kedi\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "kediler",
+   "kedilar",
+   "kedilik",
+   "kedilır",
+   "kedilür"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1185",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köpek\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "köpekler",
+   "köpeklür",
+   "köpeklar",
+   "köpeklik",
+   "köpeklır"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1186",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"köy\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "köylır",
+   "köylür",
+   "köyler",
+   "köylar",
+   "köylik"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1187",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"nehir\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "nehirlik",
+   "nehirlar",
+   "nehirler",
+   "nehirlır",
+   "nehirlür"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1188",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"oda\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "odalar",
+   "odalır",
+   "odalik",
+   "odaler",
+   "odalür"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1189",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ördek\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "ördekler",
+   "ördeklar",
+   "ördeklür",
+   "ördeklır",
+   "ördeklik"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1190",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"saç\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "saçlar",
+   "saçlür",
+   "saçlır",
+   "saçlik",
+   "saçler"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1191",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"tarla\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "tarlalar",
+   "tarlalır",
+   "tarlalür",
+   "tarlaler",
+   "tarlalik"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1192",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ses\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "seslik",
+   "seslür",
+   "seslır",
+   "sesler",
+   "seslar"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1193",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"şehir\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "şehirler",
+   "şehirlik",
+   "şehirlür",
+   "şehirlar",
+   "şehirlır"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1194",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yıldız\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "yıldızlar",
+   "yıldızlür",
+   "yıldızlır",
+   "yıldızler",
+   "yıldızlik"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1195",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"yaprak\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "yapraklar",
+   "yapraklır",
+   "yapraklik",
+   "yapraklür",
+   "yaprakler"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1196",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"zil\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "zillır",
+   "zillür",
+   "ziller",
+   "zillik",
+   "zillar"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1197",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"arı\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "arılik",
+   "arıler",
+   "arılır",
+   "arılar",
+   "arılür"
+  ],
+  "answer": 3,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1198",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"kol\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "kollar",
+   "kollür",
+   "kollik",
+   "koller",
+   "kollır"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1199",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"ot\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "otlar",
+   "otlik",
+   "otlır",
+   "otler",
+   "otlür"
+  ],
+  "answer": 0,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1200",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"sandalye\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "sandalyelür",
+   "sandalyelar",
+   "sandalyelik",
+   "sandalyelır",
+   "sandalyeler"
+  ],
+  "answer": 4,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
+  "id": "tr1201",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"bahçe\" sözcüğünün çoğul biçimi hangisidir?",
+  "options": [
+   "bahçelır",
+   "bahçeler",
+   "bahçelür",
+   "bahçelik",
+   "bahçelar"
+  ],
+  "answer": 1,
+  "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",

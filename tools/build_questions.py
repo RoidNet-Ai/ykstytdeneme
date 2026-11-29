@@ -67,6 +67,7 @@ from content_new36 import FEN_N36, SOS_N36, TR_N36, MATH_N36
 from content_new37 import FEN_N37, SOS_N37, TR_N37, MATH_N37
 from content_new38 import FEN_N38, SOS_N38, TR_N38, MATH_N38
 from content_new39 import FEN_N39, SOS_N39, TR_N39, MATH_N39
+from content_new40 import FEN_N40, SOS_N40, TR_N40, MATH_N40
 from content_gen import MATH_GEN
 from content_tr5 import TR5
 from content_tr6 import TR6
@@ -164,7 +165,7 @@ _M7D = [r for r in M7 if r[1].startswith(('Taban uzunluğu 10 cm, bu tabana','Bi
 MATH = [r for r in MATH if not any(r is x for x in _M7D)]
 MATH = _prune(_dedupe(MATH, 3))
 MATH = _dedupe(MATH + MATH_GEN, 3)
-TR = _prune(_apply_fixes(_dedupe(TR, 2)))
+TR = _prune(_apply_fixes(_dedupe(TR, 2))) + TR_N40
 L = "ABCDE"
 out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
