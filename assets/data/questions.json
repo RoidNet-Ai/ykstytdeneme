@@ -6357,7 +6357,7 @@
    "Görülen geçmiş zaman"
   ],
   "answer": 4,
-  "explanation": "-di eki."
+  "explanation": "-di eki. Doğru cevap: Görülen geçmiş zaman."
  },
  {
   "id": "tr425",
@@ -6372,7 +6372,7 @@
    "Geçmiş zaman"
   ],
   "answer": 1,
-  "explanation": "-acak eki."
+  "explanation": "-acak eki. Doğru cevap: Gelecek zaman."
  },
  {
   "id": "tr426",
@@ -6732,7 +6732,7 @@
    "Ağladı."
   ],
   "answer": 0,
-  "explanation": "Nesne alır."
+  "explanation": "Nesne alır. Doğru cevap: Kitabı okudu.."
  },
  {
   "id": "tr450",
@@ -6747,7 +6747,7 @@
    "Kapıyı açtı."
   ],
   "answer": 2,
-  "explanation": "Nesne almaz."
+  "explanation": "Nesne almaz. Doğru cevap: Çocuk uyudu.."
  },
  {
   "id": "tr451",
@@ -6942,7 +6942,7 @@
    "Gözlü"
   ],
   "answer": 0,
-  "explanation": "Kök göz."
+  "explanation": "Kök göz. Doğru cevap: Göz."
  },
  {
   "id": "tr464",
@@ -6957,7 +6957,7 @@
    "Kalemli"
   ],
   "answer": 1,
-  "explanation": "Kök kalem."
+  "explanation": "Kök kalem. Doğru cevap: Kalem."
  },
  {
   "id": "tr465",
@@ -7392,7 +7392,7 @@
    "Gezmeyi"
   ],
   "answer": 2,
-  "explanation": "Ertelememek."
+  "explanation": "Ertelememek. Doğru cevap: İşleri zamanında yapmayı."
  },
  {
   "id": "tr494",
@@ -7497,7 +7497,7 @@
    "İyelik, çoğul"
   ],
   "answer": 3,
-  "explanation": "ev-ler-imiz."
+  "explanation": "ev-ler-imiz. Doğru cevap: Çoğul, iyelik."
  },
  {
   "id": "tr501",
@@ -7527,7 +7527,7 @@
    "Yaz"
   ],
   "answer": 4,
-  "explanation": "Yaz-ar-lar."
+  "explanation": "Yaz-ar-lar. Doğru cevap: Yaz."
  },
  {
   "id": "tr503",
@@ -7602,7 +7602,7 @@
    "Yansıma"
   ],
   "answer": 4,
-  "explanation": "Ses taklidi."
+  "explanation": "Ses taklidi. Doğru cevap: Yansıma."
  },
  {
   "id": "tr508",
@@ -7632,7 +7632,7 @@
    "Çok tatlı"
   ],
   "answer": 1,
-  "explanation": "Benzetme."
+  "explanation": "Benzetme. Doğru cevap: Çok sert."
  },
  {
   "id": "tr510",
@@ -7677,7 +7677,7 @@
    "Mutsuz"
   ],
   "answer": 2,
-  "explanation": "Cesaret."
+  "explanation": "Cesaret. Doğru cevap: Korkusuz."
  },
  {
   "id": "tr513",
@@ -7887,7 +7887,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Sayı zamiri."
+  "explanation": "Sayı zamiri. Doğru cevap: Zamir."
  },
  {
   "id": "tr527",
@@ -7917,7 +7917,7 @@
    "Koşul"
   ],
   "answer": 2,
-  "explanation": "Hem...hem."
+  "explanation": "Hem...hem. Doğru cevap: Ekleme."
  },
  {
   "id": "tr529",
@@ -7932,7 +7932,7 @@
    "Koşul"
   ],
   "answer": 0,
-  "explanation": "Ne...ne de."
+  "explanation": "Ne...ne de. Doğru cevap: Olumsuzluk toplama."
  },
  {
   "id": "tr530",
@@ -7947,7 +7947,7 @@
    "Seçenek (veya)"
   ],
   "answer": 4,
-  "explanation": "Ya...ya."
+  "explanation": "Ya...ya. Doğru cevap: Seçenek (veya)."
  },
  {
   "id": "tr531",
@@ -7977,7 +7977,7 @@
    "Ekleme"
   ],
   "answer": 1,
-  "explanation": "-sa koşul."
+  "explanation": "-sa koşul. Doğru cevap: Koşul-sonuç."
  },
  {
   "id": "tr533",
@@ -8457,7 +8457,7 @@
    "Kimdi"
   ],
   "answer": 3,
-  "explanation": "-an eki."
+  "explanation": "-an eki. Doğru cevap: Çalan."
  },
  {
   "id": "tr565",
@@ -8547,7 +8547,7 @@
    "Deneme"
   ],
   "answer": 4,
-  "explanation": "Montaigne."
+  "explanation": "Montaigne. Doğru cevap: Deneme."
  },
  {
   "id": "tr571",
@@ -8697,7 +8697,7 @@
    "Fiil"
   ],
   "answer": 2,
-  "explanation": "-mak eki."
+  "explanation": "-mak eki. Doğru cevap: İsim-fiil."
  },
  {
   "id": "tr581",
@@ -8802,7 +8802,7 @@
    "Matematik"
   ],
   "answer": 3,
-  "explanation": "Öğüt vardır."
+  "explanation": "Öğüt vardır. Doğru cevap: Ders (ahlak) verme."
  },
  {
   "id": "tr588",
@@ -8907,7 +8907,7 @@
    "Birleşme"
   ],
   "answer": 1,
-  "explanation": "Gör + üş."
+  "explanation": "Gör + üş. Doğru cevap: Yapım ekiyle."
  },
  {
   "id": "tr595",
@@ -8937,7 +8937,7 @@
    "Yaz"
   ],
   "answer": 4,
-  "explanation": "Yaz-gı."
+  "explanation": "Yaz-gı. Doğru cevap: Yaz."
  },
  {
   "id": "tr597",
@@ -8952,7 +8952,7 @@
    "Ses düşmesi"
   ],
   "answer": 3,
-  "explanation": "p → b."
+  "explanation": "p → b. Doğru cevap: Ünsüz yumuşaması."
  },
  {
   "id": "tr598",
@@ -8967,7 +8967,7 @@
    "Ses düşmesi"
   ],
   "answer": 2,
-  "explanation": "e → i."
+  "explanation": "e → i. Doğru cevap: Ünlü daralması."
  },
  {
   "id": "tr599",
@@ -9147,7 +9147,7 @@
    "-um"
   ],
   "answer": 1,
-  "explanation": "Okul-a."
+  "explanation": "Okul-a. Doğru cevap: -a."
  },
  {
   "id": "tr611",
@@ -9177,7 +9177,7 @@
    "Zaman"
   ],
   "answer": 3,
-  "explanation": "Başarı yok."
+  "explanation": "Başarı yok. Doğru cevap: Yokluk."
  },
  {
   "id": "tr613",
@@ -9207,7 +9207,7 @@
    "Zaman"
   ],
   "answer": 4,
-  "explanation": "Akşam vakti."
+  "explanation": "Akşam vakti. Doğru cevap: Zaman."
  },
  {
   "id": "tr615",
@@ -9252,7 +9252,7 @@
    "Basittir"
   ],
   "answer": 2,
-  "explanation": "Odun + luk."
+  "explanation": "Odun + luk. Doğru cevap: Yapım ekiyle türemiştir."
  },
  {
   "id": "tr618",
@@ -9267,7 +9267,7 @@
    "Biri"
   ],
   "answer": 2,
-  "explanation": "Bir + lik."
+  "explanation": "Bir + lik. Doğru cevap: Bir."
  },
  {
   "id": "tr619",
@@ -9282,7 +9282,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Yaş-lı-lık."
+  "explanation": "Yaş-lı-lık. Doğru cevap: 2."
  },
  {
   "id": "tr620",
@@ -9327,7 +9327,7 @@
    "Koşul"
   ],
   "answer": 2,
-  "explanation": "Hem...hem."
+  "explanation": "Hem...hem. Doğru cevap: Ekleme."
  },
  {
   "id": "tr623",
@@ -9447,7 +9447,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Kişi zamiri."
+  "explanation": "Kişi zamiri. Doğru cevap: Zamir."
  },
  {
   "id": "tr631",
@@ -9462,7 +9462,7 @@
    "Dönüşlülük"
   ],
   "answer": 3,
-  "explanation": "2. tekil."
+  "explanation": "2. tekil. Doğru cevap: Kişi zamiri."
  },
  {
   "id": "tr632",
@@ -9507,7 +9507,7 @@
    "İşaret zamiri"
   ],
   "answer": 4,
-  "explanation": "Şu, bu, o."
+  "explanation": "Şu, bu, o. Doğru cevap: İşaret zamiri."
  },
  {
   "id": "tr635",
@@ -9537,7 +9537,7 @@
    "Yoktur"
   ],
   "answer": 0,
-  "explanation": "Fiil."
+  "explanation": "Fiil. Doğru cevap: Gelirim."
  },
  {
   "id": "tr637",
@@ -9567,7 +9567,7 @@
    "Koşul"
   ],
   "answer": 3,
-  "explanation": "Önce, sonra."
+  "explanation": "Önce, sonra. Doğru cevap: Zaman sırası."
  },
  {
   "id": "tr639",
@@ -9612,7 +9612,7 @@
    "Sürerlik/artarak"
   ],
   "answer": 4,
-  "explanation": "-dıkça."
+  "explanation": "-dıkça. Doğru cevap: Sürerlik/artarak."
  },
  {
   "id": "tr642",
@@ -9627,7 +9627,7 @@
    "Kişileştirme"
   ],
   "answer": 3,
-  "explanation": "Gece-gündüz."
+  "explanation": "Gece-gündüz. Doğru cevap: Karşıtlık."
  },
  {
   "id": "tr643",
@@ -9642,7 +9642,7 @@
    "Konuşturma"
   ],
   "answer": 2,
-  "explanation": "Gibi."
+  "explanation": "Gibi. Doğru cevap: Benzetme."
  },
  {
   "id": "tr644",
@@ -10467,7 +10467,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "El-ma."
+  "explanation": "El-ma. Doğru cevap: 2."
  },
  {
   "id": "tr699",
@@ -10482,7 +10482,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "o-kul."
+  "explanation": "o-kul. Doğru cevap: 2."
  },
  {
   "id": "tr700",
@@ -10497,7 +10497,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "ka-lem-lik."
+  "explanation": "ka-lem-lik. Doğru cevap: 3."
  },
  {
   "id": "tr701",
@@ -10932,7 +10932,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "öğ-ret-men."
+  "explanation": "öğ-ret-men. Doğru cevap: 3."
  },
  {
   "id": "tr730",
@@ -11697,7 +11697,7 @@
    "Ağaçı"
   ],
   "answer": 1,
-  "explanation": "Ağacı."
+  "explanation": "Ağacı. Doğru cevap: Ağacı."
  },
  {
   "id": "tr781",
@@ -11817,7 +11817,7 @@
    "Sadece sayı"
   ],
   "answer": 3,
-  "explanation": "Sesteştir."
+  "explanation": "Sesteştir. Doğru cevap: Renk ve yer parçası."
  },
  {
   "id": "tr789",
@@ -12492,7 +12492,7 @@
    "Fiilden fiil"
   ],
   "answer": 3,
-  "explanation": "Yürü + yüş."
+  "explanation": "Yürü + yüş. Doğru cevap: Fiilden isim."
  },
  {
   "id": "tr834",
@@ -12852,7 +12852,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "göz-lük-çü."
+  "explanation": "göz-lük-çü. Doğru cevap: 3."
  },
  {
   "id": "tr858",
@@ -12867,7 +12867,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "ki-tap-lık."
+  "explanation": "ki-tap-lık. Doğru cevap: 3."
  },
  {
   "id": "tr859",
@@ -12912,7 +12912,7 @@
    "0"
   ],
   "answer": 3,
-  "explanation": "Güzel + lik."
+  "explanation": "Güzel + lik. Doğru cevap: 1."
  },
  {
   "id": "tr862",
@@ -13062,7 +13062,7 @@
    "41"
   ],
   "answer": 2,
-  "explanation": "Kırk 40'tır."
+  "explanation": "Kırk 40'tır. Doğru cevap: 40."
  },
  {
   "id": "tr872",
@@ -13167,7 +13167,7 @@
    "Örnekleme"
   ],
   "answer": 4,
-  "explanation": "Örnek verir."
+  "explanation": "Örnek verir. Doğru cevap: Örnekleme."
  },
  {
   "id": "tr879",
@@ -13302,7 +13302,7 @@
    "Gölde"
   ],
   "answer": 2,
-  "explanation": "Göl + ün."
+  "explanation": "Göl + ün. Doğru cevap: Gölün."
  },
  {
   "id": "tr888",
@@ -13317,7 +13317,7 @@
    "Kalemam"
   ],
   "answer": 0,
-  "explanation": "Kalem + im."
+  "explanation": "Kalem + im. Doğru cevap: Kalemim."
  },
  {
   "id": "tr889",
@@ -13362,7 +13362,7 @@
    "Nesi"
   ],
   "answer": 3,
-  "explanation": "Ne + yi."
+  "explanation": "Ne + yi. Doğru cevap: Neyi."
  },
  {
   "id": "tr892",
@@ -13377,7 +13377,7 @@
    "Suyi"
   ],
   "answer": 1,
-  "explanation": "Su + yu."
+  "explanation": "Su + yu. Doğru cevap: Suyu."
  },
  {
   "id": "tr893",
@@ -13872,7 +13872,7 @@
    "Ünlem"
   ],
   "answer": 0,
-  "explanation": "Adı niteler."
+  "explanation": "Adı niteler. Doğru cevap: Sıfat."
  },
  {
   "id": "tr926",
@@ -14487,7 +14487,7 @@
    "okumak"
   ],
   "answer": 3,
-  "explanation": "Kök oku-dur."
+  "explanation": "Kök oku-dur. Doğru cevap: oku-."
  },
  {
   "id": "tr967",
@@ -14817,7 +14817,7 @@
    "Ölçü"
   ],
   "answer": 2,
-  "explanation": "Uyak/kafiye."
+  "explanation": "Uyak/kafiye. Doğru cevap: Uyak."
  },
  {
   "id": "tr989",
@@ -14892,7 +14892,7 @@
    "Kişileştirme"
   ],
   "answer": 0,
-  "explanation": "İntak denir."
+  "explanation": "İntak denir. Doğru cevap: Konuşturma."
  },
  {
   "id": "tr994",
@@ -15282,7 +15282,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "29 − 8 = 21."
+  "explanation": "29 − 8 = 21. Doğru cevap: 21."
  },
  {
   "id": "tr1020",
@@ -29907,7 +29907,7 @@
    "4320"
   ],
   "answer": 3,
-  "explanation": "6! = 720."
+  "explanation": "6! = 720. Doğru cevap: 720."
  },
  {
   "id": "mt418",
@@ -30087,7 +30087,7 @@
    "45"
   ],
   "answer": 2,
-  "explanation": "C(9,2) = 36."
+  "explanation": "C(9,2) = 36. Doğru cevap: 36."
  },
  {
   "id": "mt430",
@@ -30102,7 +30102,7 @@
    "18"
   ],
   "answer": 3,
-  "explanation": "3! = 6."
+  "explanation": "3! = 6. Doğru cevap: 6."
  },
  {
   "id": "mt431",
@@ -30447,7 +30447,7 @@
    "7"
   ],
   "answer": 4,
-  "explanation": "C(7,6) = 7."
+  "explanation": "C(7,6) = 7. Doğru cevap: 7."
  },
  {
   "id": "mt454",
@@ -30792,7 +30792,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "C(5,4) = 5."
+  "explanation": "C(5,4) = 5. Doğru cevap: 5."
  },
  {
   "id": "mt477",
@@ -30972,7 +30972,7 @@
    "28"
   ],
   "answer": 4,
-  "explanation": "C(8,2) = 28."
+  "explanation": "C(8,2) = 28. Doğru cevap: 28."
  },
  {
   "id": "mt489",
@@ -31167,7 +31167,7 @@
    "40320"
   ],
   "answer": 4,
-  "explanation": "8! = 40320."
+  "explanation": "8! = 40320. Doğru cevap: 40320."
  },
  {
   "id": "mt502",
@@ -31347,7 +31347,7 @@
    "5047"
   ],
   "answer": 2,
-  "explanation": "7! = 5040."
+  "explanation": "7! = 5040. Doğru cevap: 5040."
  },
  {
   "id": "mt514",
@@ -31812,7 +31812,7 @@
    "252"
   ],
   "answer": 2,
-  "explanation": "C(9,3) = 84."
+  "explanation": "C(9,3) = 84. Doğru cevap: 84."
  },
  {
   "id": "mt545",
@@ -31992,7 +31992,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "C(5,3) = 10."
+  "explanation": "C(5,3) = 10. Doğru cevap: 10."
  },
  {
   "id": "mt557",
@@ -32307,7 +32307,7 @@
    "24"
   ],
   "answer": 0,
-  "explanation": "C(6,4) = 15."
+  "explanation": "C(6,4) = 15. Doğru cevap: 15."
  },
  {
   "id": "mt578",
@@ -32667,7 +32667,7 @@
    "84"
   ],
   "answer": 4,
-  "explanation": "C(9,6) = 84."
+  "explanation": "C(9,6) = 84. Doğru cevap: 84."
  },
  {
   "id": "mt602",
@@ -32817,7 +32817,7 @@
    "21"
   ],
   "answer": 2,
-  "explanation": "C(6,2) = 15."
+  "explanation": "C(6,2) = 15. Doğru cevap: 15."
  },
  {
   "id": "mt612",
@@ -33147,7 +33147,7 @@
    "280"
   ],
   "answer": 3,
-  "explanation": "C(8,4) = 70."
+  "explanation": "C(8,4) = 70. Doğru cevap: 70."
  },
  {
   "id": "mt634",
@@ -33312,7 +33312,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "C(5,2) = 10."
+  "explanation": "C(5,2) = 10. Doğru cevap: 10."
  },
  {
   "id": "mt645",
@@ -33462,7 +33462,7 @@
    "18"
   ],
   "answer": 1,
-  "explanation": "C(8,7) = 8."
+  "explanation": "C(8,7) = 8. Doğru cevap: 8."
  },
  {
   "id": "mt655",
@@ -34542,7 +34542,7 @@
    "22"
   ],
   "answer": 1,
-  "explanation": "C(8,6) = 28."
+  "explanation": "C(8,6) = 28. Doğru cevap: 28."
  },
  {
   "id": "mt727",
@@ -34842,7 +34842,7 @@
    "19"
   ],
   "answer": 1,
-  "explanation": "C(9,8) = 9."
+  "explanation": "C(9,8) = 9. Doğru cevap: 9."
  },
  {
   "id": "mt747",
@@ -36567,7 +36567,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "C(6,5) = 6."
+  "explanation": "C(6,5) = 6. Doğru cevap: 6."
  },
  {
   "id": "mt862",
@@ -37122,7 +37122,7 @@
    "280"
   ],
   "answer": 3,
-  "explanation": "C(8,5) = 56."
+  "explanation": "C(8,5) = 56. Doğru cevap: 56."
  },
  {
   "id": "mt899",
@@ -37557,7 +37557,7 @@
    "28"
   ],
   "answer": 0,
-  "explanation": "C(7,5) = 21."
+  "explanation": "C(7,5) = 21. Doğru cevap: 21."
  },
  {
   "id": "mt928",
@@ -38307,7 +38307,7 @@
    "60"
   ],
   "answer": 3,
-  "explanation": "C(6,3) = 20."
+  "explanation": "C(6,3) = 20. Doğru cevap: 20."
  },
  {
   "id": "mt978",
@@ -39312,7 +39312,7 @@
    "35"
   ],
   "answer": 4,
-  "explanation": "C(7,4) = 35."
+  "explanation": "C(7,4) = 35. Doğru cevap: 35."
  },
  {
   "id": "mt1045",
@@ -40137,7 +40137,7 @@
    "42"
   ],
   "answer": 0,
-  "explanation": "C(7,2) = 21."
+  "explanation": "C(7,2) = 21. Doğru cevap: 21."
  },
  {
   "id": "mt1100",
@@ -40692,7 +40692,7 @@
    "29"
   ],
   "answer": 3,
-  "explanation": "C(9,7) = 36."
+  "explanation": "C(9,7) = 36. Doğru cevap: 36."
  },
  {
   "id": "mt1137",
@@ -41772,7 +41772,7 @@
    "64"
   ],
   "answer": 0,
-  "explanation": "C(8,3) = 56."
+  "explanation": "C(8,3) = 56. Doğru cevap: 56."
  },
  {
   "id": "mt1209",
@@ -44352,7 +44352,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "C(7,3) = 35."
+  "explanation": "C(7,3) = 35. Doğru cevap: 35."
  },
  {
   "id": "mt1381",
@@ -53847,7 +53847,7 @@
    "47"
   ],
   "answer": 4,
-  "explanation": "188/4 = 47."
+  "explanation": "188/4 = 47. Doğru cevap: 47."
  },
  {
   "id": "mt2014",
@@ -53862,7 +53862,7 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "C(5,2) = 10."
+  "explanation": "C(5,2) = 10. Doğru cevap: 10."
  },
  {
   "id": "mt2015",
@@ -53877,7 +53877,7 @@
    "5040"
   ],
   "answer": 4,
-  "explanation": "7! = 5040."
+  "explanation": "7! = 5040. Doğru cevap: 5040."
  },
  {
   "id": "mt2016",
@@ -54057,7 +54057,7 @@
    "60"
   ],
   "answer": 1,
-  "explanation": "413/7 = 59."
+  "explanation": "413/7 = 59. Doğru cevap: 59."
  },
  {
   "id": "mt2028",
@@ -54072,7 +54072,7 @@
    "30"
   ],
   "answer": 0,
-  "explanation": "C(6,2) = 15."
+  "explanation": "C(6,2) = 15. Doğru cevap: 15."
  },
  {
   "id": "mt2029",
@@ -54087,7 +54087,7 @@
    "24"
   ],
   "answer": 4,
-  "explanation": "4! = 24."
+  "explanation": "4! = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2030",
@@ -54267,7 +54267,7 @@
    "57"
   ],
   "answer": 1,
-  "explanation": "168/3 = 56."
+  "explanation": "168/3 = 56. Doğru cevap: 56."
  },
  {
   "id": "mt2042",
@@ -54462,7 +54462,7 @@
    "61"
   ],
   "answer": 2,
-  "explanation": "354/6 = 59."
+  "explanation": "354/6 = 59. Doğru cevap: 59."
  },
  {
   "id": "mt2055",
@@ -54477,7 +54477,7 @@
    "720"
   ],
   "answer": 0,
-  "explanation": "5! = 120."
+  "explanation": "5! = 120. Doğru cevap: 120."
  },
  {
   "id": "mt2056",
@@ -54657,7 +54657,7 @@
    "9"
   ],
   "answer": 3,
-  "explanation": "80/8 = 10."
+  "explanation": "80/8 = 10. Doğru cevap: 10."
  },
  {
   "id": "mt2068",
@@ -54672,7 +54672,7 @@
    "42"
   ],
   "answer": 0,
-  "explanation": "C(7,2) = 21."
+  "explanation": "C(7,2) = 21. Doğru cevap: 21."
  },
  {
   "id": "mt2069",
@@ -54852,7 +54852,7 @@
    "21"
   ],
   "answer": 3,
-  "explanation": "88/4 = 22."
+  "explanation": "88/4 = 22. Doğru cevap: 22."
  },
  {
   "id": "mt2081",
@@ -54867,7 +54867,7 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "3! = 6."
+  "explanation": "3! = 6. Doğru cevap: 6."
  },
  {
   "id": "mt2082",
@@ -55047,7 +55047,7 @@
    "43"
   ],
   "answer": 0,
-  "explanation": "294/7 = 42."
+  "explanation": "294/7 = 42. Doğru cevap: 42."
  },
  {
   "id": "mt2094",
@@ -55062,7 +55062,7 @@
    "84"
   ],
   "answer": 1,
-  "explanation": "C(9,2) = 36."
+  "explanation": "C(9,2) = 36. Doğru cevap: 36."
  },
  {
   "id": "mt2095",
@@ -55242,7 +55242,7 @@
    "21"
   ],
   "answer": 1,
-  "explanation": "95/5 = 19."
+  "explanation": "95/5 = 19. Doğru cevap: 19."
  },
  {
   "id": "mt2107",
@@ -55272,7 +55272,7 @@
    "5040"
   ],
   "answer": 3,
-  "explanation": "6! = 720."
+  "explanation": "6! = 720. Doğru cevap: 720."
  },
  {
   "id": "mt2109",
@@ -55452,7 +55452,7 @@
    "52"
   ],
   "answer": 4,
-  "explanation": "312/6 = 52."
+  "explanation": "312/6 = 52. Doğru cevap: 52."
  },
  {
   "id": "mt2121",
@@ -55617,7 +55617,7 @@
    "51"
   ],
   "answer": 0,
-  "explanation": "156/3 = 52."
+  "explanation": "156/3 = 52. Doğru cevap: 52."
  },
  {
   "id": "mt2132",
@@ -55632,7 +55632,7 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "C(8,2) = 28."
+  "explanation": "C(8,2) = 28. Doğru cevap: 28."
  },
  {
   "id": "mt2133",
@@ -55797,7 +55797,7 @@
    "9"
   ],
   "answer": 4,
-  "explanation": "81/9 = 9."
+  "explanation": "81/9 = 9. Doğru cevap: 9."
  },
  {
   "id": "mt2144",
@@ -55962,7 +55962,7 @@
    "46"
   ],
   "answer": 2,
-  "explanation": "329/7 = 47."
+  "explanation": "329/7 = 47. Doğru cevap: 47."
  },
  {
   "id": "mt2155",
@@ -56142,7 +56142,7 @@
    "62"
   ],
   "answer": 0,
-  "explanation": "124/4 = 31."
+  "explanation": "124/4 = 31. Doğru cevap: 31."
  },
  {
   "id": "mt2167",
@@ -56157,7 +56157,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "C(4,2) = 6."
+  "explanation": "C(4,2) = 6. Doğru cevap: 6."
  },
  {
   "id": "mt2168",
@@ -56322,7 +56322,7 @@
    "199"
   ],
   "answer": 2,
-  "explanation": "399/7 = 57."
+  "explanation": "399/7 = 57. Doğru cevap: 57."
  },
  {
   "id": "mt2179",
@@ -56487,7 +56487,7 @@
    "19"
   ],
   "answer": 3,
-  "explanation": "54/3 = 18."
+  "explanation": "54/3 = 18. Doğru cevap: 18."
  },
  {
   "id": "mt2190",
@@ -56667,7 +56667,7 @@
    "41"
   ],
   "answer": 4,
-  "explanation": "123/3 = 41."
+  "explanation": "123/3 = 41. Doğru cevap: 41."
  },
  {
   "id": "mt2202",
@@ -56847,7 +56847,7 @@
    "182"
   ],
   "answer": 0,
-  "explanation": "364/7 = 52."
+  "explanation": "364/7 = 52. Doğru cevap: 52."
  },
  {
   "id": "mt2214",
@@ -57012,7 +57012,7 @@
    "86"
   ],
   "answer": 0,
-  "explanation": "172/4 = 43."
+  "explanation": "172/4 = 43. Doğru cevap: 43."
  },
  {
   "id": "mt2225",
@@ -57177,7 +57177,7 @@
    "32"
   ],
   "answer": 1,
-  "explanation": "217/7 = 31."
+  "explanation": "217/7 = 31. Doğru cevap: 31."
  },
  {
   "id": "mt2236",
@@ -57342,7 +57342,7 @@
    "56"
   ],
   "answer": 1,
-  "explanation": "513/9 = 57."
+  "explanation": "513/9 = 57. Doğru cevap: 57."
  },
  {
   "id": "mt2247",
@@ -57507,7 +57507,7 @@
    "34"
   ],
   "answer": 2,
-  "explanation": "99/3 = 33."
+  "explanation": "99/3 = 33. Doğru cevap: 33."
  },
  {
   "id": "mt2258",
@@ -57672,7 +57672,7 @@
    "33"
   ],
   "answer": 3,
-  "explanation": "93/3 = 31."
+  "explanation": "93/3 = 31. Doğru cevap: 31."
  },
  {
   "id": "mt2269",
@@ -57822,7 +57822,7 @@
    "62"
   ],
   "answer": 1,
-  "explanation": "240/4 = 60."
+  "explanation": "240/4 = 60. Doğru cevap: 60."
  },
  {
   "id": "mt2279",
@@ -57987,7 +57987,7 @@
    "29"
   ],
   "answer": 1,
-  "explanation": "90/3 = 30."
+  "explanation": "90/3 = 30. Doğru cevap: 30."
  },
  {
   "id": "mt2290",
@@ -58152,7 +58152,7 @@
    "14"
   ],
   "answer": 0,
-  "explanation": "72/6 = 12."
+  "explanation": "72/6 = 12. Doğru cevap: 12."
  },
  {
   "id": "mt2301",
@@ -58302,7 +58302,7 @@
    "148"
   ],
   "answer": 1,
-  "explanation": "296/8 = 37."
+  "explanation": "296/8 = 37. Doğru cevap: 37."
  },
  {
   "id": "mt2311",
@@ -58467,7 +58467,7 @@
    "49"
   ],
   "answer": 2,
-  "explanation": "240/5 = 48."
+  "explanation": "240/5 = 48. Doğru cevap: 48."
  },
  {
   "id": "mt2322",
@@ -58647,7 +58647,7 @@
    "29"
   ],
   "answer": 3,
-  "explanation": "112/4 = 28."
+  "explanation": "112/4 = 28. Doğru cevap: 28."
  },
  {
   "id": "mt2334",
@@ -58827,7 +58827,7 @@
    "51"
   ],
   "answer": 1,
-  "explanation": "350/7 = 50."
+  "explanation": "350/7 = 50. Doğru cevap: 50."
  },
  {
   "id": "mt2346",
@@ -59007,7 +59007,7 @@
    "60"
   ],
   "answer": 3,
-  "explanation": "232/4 = 58."
+  "explanation": "232/4 = 58. Doğru cevap: 58."
  },
  {
   "id": "mt2358",
@@ -59172,7 +59172,7 @@
    "11"
   ],
   "answer": 4,
-  "explanation": "88/8 = 11."
+  "explanation": "88/8 = 11. Doğru cevap: 11."
  },
  {
   "id": "mt2369",
@@ -59457,7 +59457,7 @@
    "51"
   ],
   "answer": 4,
-  "explanation": "408/8 = 51."
+  "explanation": "408/8 = 51. Doğru cevap: 51."
  },
  {
   "id": "mt2388",
@@ -59622,7 +59622,7 @@
    "49"
   ],
   "answer": 3,
-  "explanation": "336/7 = 48."
+  "explanation": "336/7 = 48. Doğru cevap: 48."
  },
  {
   "id": "mt2399",
@@ -59787,7 +59787,7 @@
    "59"
   ],
   "answer": 1,
-  "explanation": "285/5 = 57."
+  "explanation": "285/5 = 57. Doğru cevap: 57."
  },
  {
   "id": "mt2410",
@@ -59937,7 +59937,7 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "24/3 = 8."
+  "explanation": "24/3 = 8. Doğru cevap: 8."
  },
  {
   "id": "mt2420",
@@ -60057,7 +60057,7 @@
    "11"
   ],
   "answer": 4,
-  "explanation": "11² = 121."
+  "explanation": "11² = 121. Doğru cevap: 11."
  },
  {
   "id": "mt2428",
@@ -60102,7 +60102,7 @@
    "29"
   ],
   "answer": 2,
-  "explanation": "29 − 7 = 22."
+  "explanation": "29 − 7 = 22. Doğru cevap: 22."
  },
  {
   "id": "mt2431",
@@ -60132,7 +60132,7 @@
    "67"
   ],
   "answer": 3,
-  "explanation": "64 + 4 = 68."
+  "explanation": "64 + 4 = 68. Doğru cevap: 68."
  },
  {
   "id": "mt2433",
@@ -60252,7 +60252,7 @@
    "21"
   ],
   "answer": 4,
-  "explanation": "21² = 441."
+  "explanation": "21² = 441. Doğru cevap: 21."
  },
  {
   "id": "mt2441",
@@ -60327,7 +60327,7 @@
    "25"
   ],
   "answer": 2,
-  "explanation": "4 + 20 = 24."
+  "explanation": "4 + 20 = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2446",
@@ -60447,7 +60447,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "22² = 484."
+  "explanation": "22² = 484. Doğru cevap: 22."
  },
  {
   "id": "mt2454",
@@ -60492,7 +60492,7 @@
    "22"
   ],
   "answer": 3,
-  "explanation": "17 − 5 = 12."
+  "explanation": "17 − 5 = 12. Doğru cevap: 12."
  },
  {
   "id": "mt2457",
@@ -60522,7 +60522,7 @@
    "68"
   ],
   "answer": 3,
-  "explanation": "64 + 3 = 67."
+  "explanation": "64 + 3 = 67. Doğru cevap: 67."
  },
  {
   "id": "mt2459",
@@ -60627,7 +60627,7 @@
    "54"
   ],
   "answer": 0,
-  "explanation": "27² = 729."
+  "explanation": "27² = 729. Doğru cevap: 27."
  },
  {
   "id": "mt2466",
@@ -60657,7 +60657,7 @@
    "70"
   ],
   "answer": 3,
-  "explanation": "61 − 9 = 52."
+  "explanation": "61 − 9 = 52. Doğru cevap: 52."
  },
  {
   "id": "mt2468",
@@ -60792,7 +60792,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "29² = 841."
+  "explanation": "29² = 841. Doğru cevap: 29."
  },
  {
   "id": "mt2477",
@@ -60822,7 +60822,7 @@
    "45"
   ],
   "answer": 0,
-  "explanation": "45 − 6 = 39."
+  "explanation": "45 − 6 = 39. Doğru cevap: 39."
  },
  {
   "id": "mt2479",
@@ -60852,7 +60852,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "4 + 15 = 19."
+  "explanation": "4 + 15 = 19. Doğru cevap: 19."
  },
  {
   "id": "mt2481",
@@ -60957,7 +60957,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "4² = 16."
+  "explanation": "4² = 16. Doğru cevap: 4."
  },
  {
   "id": "mt2488",
@@ -61002,7 +61002,7 @@
    "33"
   ],
   "answer": 0,
-  "explanation": "37 − 5 = 32."
+  "explanation": "37 − 5 = 32. Doğru cevap: 32."
  },
  {
   "id": "mt2491",
@@ -61137,7 +61137,7 @@
    "15"
   ],
   "answer": 0,
-  "explanation": "14² = 196."
+  "explanation": "14² = 196. Doğru cevap: 14."
  },
  {
   "id": "mt2500",
@@ -61182,7 +61182,7 @@
    "11"
   ],
   "answer": 4,
-  "explanation": "14 − 3 = 11."
+  "explanation": "14 − 3 = 11. Doğru cevap: 11."
  },
  {
   "id": "mt2503",
@@ -61497,7 +61497,7 @@
    "17"
   ],
   "answer": 4,
-  "explanation": "17² = 289."
+  "explanation": "17² = 289. Doğru cevap: 17."
  },
  {
   "id": "mt2524",
@@ -61542,7 +61542,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "28 − 8 = 20."
+  "explanation": "28 − 8 = 20. Doğru cevap: 20."
  },
  {
   "id": "mt2527",
@@ -61572,7 +61572,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "16 + 6 = 22."
+  "explanation": "16 + 6 = 22. Doğru cevap: 22."
  },
  {
   "id": "mt2529",
@@ -61677,7 +61677,7 @@
    "56"
   ],
   "answer": 0,
-  "explanation": "28² = 784."
+  "explanation": "28² = 784. Doğru cevap: 28."
  },
  {
   "id": "mt2536",
@@ -61737,7 +61737,7 @@
    "24"
   ],
   "answer": 0,
-  "explanation": "16 + 9 = 25."
+  "explanation": "16 + 9 = 25. Doğru cevap: 25."
  },
  {
   "id": "mt2540",
@@ -61887,7 +61887,7 @@
    "16"
   ],
   "answer": 4,
-  "explanation": "4 + 12 = 16."
+  "explanation": "4 + 12 = 16. Doğru cevap: 16."
  },
  {
   "id": "mt2550",
@@ -62022,7 +62022,7 @@
    "47"
   ],
   "answer": 4,
-  "explanation": "54 − 7 = 47."
+  "explanation": "54 − 7 = 47. Doğru cevap: 47."
  },
  {
   "id": "mt2559",
@@ -62052,7 +62052,7 @@
    "24"
   ],
   "answer": 4,
-  "explanation": "9 + 15 = 24."
+  "explanation": "9 + 15 = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2561",
@@ -62202,7 +62202,7 @@
    "25"
   ],
   "answer": 1,
-  "explanation": "25 − 3 = 22."
+  "explanation": "25 − 3 = 22. Doğru cevap: 22."
  },
  {
   "id": "mt2571",
@@ -62487,7 +62487,7 @@
    "13"
   ],
   "answer": 2,
-  "explanation": "12² = 144."
+  "explanation": "12² = 144. Doğru cevap: 12."
  },
  {
   "id": "mt2590",
@@ -62517,7 +62517,7 @@
    "36"
   ],
   "answer": 3,
-  "explanation": "36 − 9 = 27."
+  "explanation": "36 − 9 = 27. Doğru cevap: 27."
  },
  {
   "id": "mt2592",
@@ -62652,7 +62652,7 @@
    "5"
   ],
   "answer": 3,
-  "explanation": "6² = 36."
+  "explanation": "6² = 36. Doğru cevap: 6."
  },
  {
   "id": "mt2601",
@@ -62712,7 +62712,7 @@
    "53"
   ],
   "answer": 3,
-  "explanation": "49 + 5 = 54."
+  "explanation": "49 + 5 = 54. Doğru cevap: 54."
  },
  {
   "id": "mt2605",
@@ -62907,7 +62907,7 @@
    "25"
   ],
   "answer": 3,
-  "explanation": "4 + 20 = 24."
+  "explanation": "4 + 20 = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2618",
@@ -63072,7 +63072,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "4 + 15 = 19."
+  "explanation": "4 + 15 = 19. Doğru cevap: 19."
  },
  {
   "id": "mt2629",
@@ -63162,7 +63162,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "5² = 25."
+  "explanation": "5² = 25. Doğru cevap: 5."
  },
  {
   "id": "mt2635",
@@ -63312,7 +63312,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "10² = 100."
+  "explanation": "10² = 100. Doğru cevap: 10."
  },
  {
   "id": "mt2645",
@@ -63357,7 +63357,7 @@
    "22"
   ],
   "answer": 2,
-  "explanation": "25 − 4 = 21."
+  "explanation": "25 − 4 = 21. Doğru cevap: 21."
  },
  {
   "id": "mt2648",
@@ -63387,7 +63387,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "64 + 2 = 66."
+  "explanation": "64 + 2 = 66. Doğru cevap: 66."
  },
  {
   "id": "mt2650",
@@ -63627,7 +63627,7 @@
    "46"
   ],
   "answer": 0,
-  "explanation": "23² = 529."
+  "explanation": "23² = 529. Doğru cevap: 23."
  },
  {
   "id": "mt2666",
@@ -63702,7 +63702,7 @@
    "13"
   ],
   "answer": 0,
-  "explanation": "25 + 8 = 33."
+  "explanation": "25 + 8 = 33. Doğru cevap: 33."
  },
  {
   "id": "mt2671",
@@ -63807,7 +63807,7 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "7² = 49."
+  "explanation": "7² = 49. Doğru cevap: 7."
  },
  {
   "id": "mt2678",
@@ -63852,7 +63852,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "17 − 3 = 14."
+  "explanation": "17 − 3 = 14. Doğru cevap: 14."
  },
  {
   "id": "mt2681",
@@ -64017,7 +64017,7 @@
    "45"
   ],
   "answer": 3,
-  "explanation": "50 − 6 = 44."
+  "explanation": "50 − 6 = 44. Doğru cevap: 44."
  },
  {
   "id": "mt2692",
@@ -64032,7 +64032,7 @@
    "14"
   ],
   "answer": 3,
-  "explanation": "4 + 16 = 20."
+  "explanation": "4 + 16 = 20. Doğru cevap: 20."
  },
  {
   "id": "mt2693",
@@ -64197,7 +64197,7 @@
    "16"
   ],
   "answer": 0,
-  "explanation": "4 + 32 = 36."
+  "explanation": "4 + 32 = 36. Doğru cevap: 36."
  },
  {
   "id": "mt2704",
@@ -64332,7 +64332,7 @@
    "29"
   ],
   "answer": 3,
-  "explanation": "34 − 6 = 28."
+  "explanation": "34 − 6 = 28. Doğru cevap: 28."
  },
  {
   "id": "mt2713",
@@ -64482,7 +64482,7 @@
    "7"
   ],
   "answer": 3,
-  "explanation": "35 − 7 = 28."
+  "explanation": "35 − 7 = 28. Doğru cevap: 28."
  },
  {
   "id": "mt2723",
@@ -64512,7 +64512,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "9 + 10 = 19."
+  "explanation": "9 + 10 = 19. Doğru cevap: 19."
  },
  {
   "id": "mt2725",
@@ -64617,7 +64617,7 @@
    "16"
   ],
   "answer": 4,
-  "explanation": "16² = 256."
+  "explanation": "16² = 256. Doğru cevap: 16."
  },
  {
   "id": "mt2732",
@@ -64662,7 +64662,7 @@
    "71"
   ],
   "answer": 2,
-  "explanation": "71 − 9 = 62."
+  "explanation": "71 − 9 = 62. Doğru cevap: 62."
  },
  {
   "id": "mt2735",
@@ -64992,7 +64992,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "16 + 8 = 24."
+  "explanation": "16 + 8 = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2757",
@@ -65097,7 +65097,7 @@
    "13"
   ],
   "answer": 0,
-  "explanation": "16 − 4 = 12."
+  "explanation": "16 − 4 = 12. Doğru cevap: 12."
  },
  {
   "id": "mt2764",
@@ -65112,7 +65112,7 @@
    "13"
   ],
   "answer": 3,
-  "explanation": "4 + 8 = 12."
+  "explanation": "4 + 8 = 12. Doğru cevap: 12."
  },
  {
   "id": "mt2765",
@@ -65232,7 +65232,7 @@
    "34"
   ],
   "answer": 1,
-  "explanation": "34 − 4 = 30."
+  "explanation": "34 − 4 = 30. Doğru cevap: 30."
  },
  {
   "id": "mt2773",
@@ -65382,7 +65382,7 @@
    "55"
   ],
   "answer": 1,
-  "explanation": "62 − 8 = 54."
+  "explanation": "62 − 8 = 54. Doğru cevap: 54."
  },
  {
   "id": "mt2783",
@@ -65532,7 +65532,7 @@
    "51"
   ],
   "answer": 4,
-  "explanation": "59 − 8 = 51."
+  "explanation": "59 − 8 = 51. Doğru cevap: 51."
  },
  {
   "id": "mt2793",
@@ -65682,7 +65682,7 @@
    "48"
   ],
   "answer": 2,
-  "explanation": "56 − 9 = 47."
+  "explanation": "56 − 9 = 47. Doğru cevap: 47."
  },
  {
   "id": "mt2803",
@@ -65697,7 +65697,7 @@
    "73"
   ],
   "answer": 2,
-  "explanation": "64 + 8 = 72."
+  "explanation": "64 + 8 = 72. Doğru cevap: 72."
  },
  {
   "id": "mt2804",
@@ -65802,7 +65802,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "60 − 8 = 52."
+  "explanation": "60 − 8 = 52. Doğru cevap: 52."
  },
  {
   "id": "mt2811",
@@ -65967,7 +65967,7 @@
    "43"
   ],
   "answer": 4,
-  "explanation": "50 − 7 = 43."
+  "explanation": "50 − 7 = 43. Doğru cevap: 43."
  },
  {
   "id": "mt2822",
@@ -65982,7 +65982,7 @@
    "89"
   ],
   "answer": 4,
-  "explanation": "81 + 8 = 89."
+  "explanation": "81 + 8 = 89. Doğru cevap: 89."
  },
  {
   "id": "mt2823",
@@ -66072,7 +66072,7 @@
    "900"
   ],
   "answer": 0,
-  "explanation": "30² = 900."
+  "explanation": "30² = 900. Doğru cevap: 30."
  },
  {
   "id": "mt2829",
@@ -66117,7 +66117,7 @@
    "23"
   ],
   "answer": 4,
-  "explanation": "30 − 7 = 23."
+  "explanation": "30 − 7 = 23. Doğru cevap: 23."
  },
  {
   "id": "mt2832",
@@ -66207,7 +66207,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "3² = 9."
+  "explanation": "3² = 9. Doğru cevap: 3."
  },
  {
   "id": "mt2838",
@@ -66357,7 +66357,7 @@
    "48"
   ],
   "answer": 1,
-  "explanation": "24² = 576."
+  "explanation": "24² = 576. Doğru cevap: 24."
  },
  {
   "id": "mt2848",
@@ -66402,7 +66402,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "9 + 4 = 13."
+  "explanation": "9 + 4 = 13. Doğru cevap: 13."
  },
  {
   "id": "mt2851",
@@ -66552,7 +66552,7 @@
    "25"
   ],
   "answer": 3,
-  "explanation": "9 + 15 = 24."
+  "explanation": "9 + 15 = 24. Doğru cevap: 24."
  },
  {
   "id": "mt2861",
@@ -66642,7 +66642,7 @@
    "37"
   ],
   "answer": 3,
-  "explanation": "34 − 3 = 31."
+  "explanation": "34 − 3 = 31. Doğru cevap: 31."
  },
  {
   "id": "mt2867",
@@ -66672,7 +66672,7 @@
    "90"
   ],
   "answer": 4,
-  "explanation": "81 + 9 = 90."
+  "explanation": "81 + 9 = 90. Doğru cevap: 90."
  },
  {
   "id": "mt2869",
@@ -66807,7 +66807,7 @@
    "51"
   ],
   "answer": 2,
-  "explanation": "51 − 8 = 43."
+  "explanation": "51 − 8 = 43. Doğru cevap: 43."
  },
  {
   "id": "mt2878",
@@ -66942,7 +66942,7 @@
    "55"
   ],
   "answer": 3,
-  "explanation": "48 − 7 = 41."
+  "explanation": "48 − 7 = 41. Doğru cevap: 41."
  },
  {
   "id": "mt2887",
@@ -67077,7 +67077,7 @@
    "50"
   ],
   "answer": 2,
-  "explanation": "41 − 9 = 32."
+  "explanation": "41 − 9 = 32. Doğru cevap: 32."
  },
  {
   "id": "mt2896",
@@ -67197,7 +67197,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "8² = 64."
+  "explanation": "8² = 64. Doğru cevap: 8."
  },
  {
   "id": "mt2904",
@@ -67227,7 +67227,7 @@
    "19"
   ],
   "answer": 4,
-  "explanation": "22 − 3 = 19."
+  "explanation": "22 − 3 = 19. Doğru cevap: 19."
  },
  {
   "id": "mt2906",
@@ -67362,7 +67362,7 @@
    "34"
   ],
   "answer": 3,
-  "explanation": "40 − 7 = 33."
+  "explanation": "40 − 7 = 33. Doğru cevap: 33."
  },
  {
   "id": "mt2915",
@@ -67482,7 +67482,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "2² = 4."
+  "explanation": "2² = 4. Doğru cevap: 2."
  },
  {
   "id": "mt2923",
@@ -67527,7 +67527,7 @@
    "44"
   ],
   "answer": 0,
-  "explanation": "44 − 9 = 35."
+  "explanation": "44 − 9 = 35. Doğru cevap: 35."
  },
  {
   "id": "mt2926",
@@ -75102,7 +75102,7 @@
    "Fransa"
   ],
   "answer": 0,
-  "explanation": "1911-1912."
+  "explanation": "1911-1912. Doğru cevap: İtalya."
  },
  {
   "id": "sb494",
@@ -75462,7 +75462,7 @@
    "Habsburg"
   ],
   "answer": 2,
-  "explanation": "1516-1517."
+  "explanation": "1516-1517. Doğru cevap: Memlükler."
  },
  {
   "id": "sb518",
@@ -77202,7 +77202,7 @@
    "Preveze"
   ],
   "answer": 0,
-  "explanation": "1071."
+  "explanation": "1071. Doğru cevap: Malazgirt."
  },
  {
   "id": "sb634",
@@ -77412,7 +77412,7 @@
    "Kepler"
   ],
   "answer": 1,
-  "explanation": "Newton."
+  "explanation": "Newton. Doğru cevap: Newton."
  },
  {
   "id": "sb648",
@@ -77472,7 +77472,7 @@
    "Balkan Savaşı"
   ],
   "answer": 3,
-  "explanation": "1854."
+  "explanation": "1854. Doğru cevap: Kırım Savaşı."
  },
  {
   "id": "sb652",
@@ -77577,7 +77577,7 @@
    "Kafkas"
   ],
   "answer": 3,
-  "explanation": "1916."
+  "explanation": "1916. Doğru cevap: Irak."
  },
  {
   "id": "sb659",
@@ -77622,7 +77622,7 @@
    "Orman"
   ],
   "answer": 1,
-  "explanation": "Yağış azdır."
+  "explanation": "Yağış azdır. Doğru cevap: Bozkır (step)."
  },
  {
   "id": "sb662",
@@ -77682,7 +77682,7 @@
    "Su"
   ],
   "answer": 3,
-  "explanation": "Tükenir."
+  "explanation": "Tükenir. Doğru cevap: Petrol."
  },
  {
   "id": "sb666",
@@ -78147,7 +78147,7 @@
    "1971"
   ],
   "answer": 1,
-  "explanation": "Temmuz 1974."
+  "explanation": "Temmuz 1974. Doğru cevap: 1974."
  },
  {
   "id": "sb697",
@@ -78192,7 +78192,7 @@
    "İstanbul"
   ],
   "answer": 4,
-  "explanation": "Harbiye."
+  "explanation": "Harbiye. Doğru cevap: İstanbul."
  },
  {
   "id": "sb700",
@@ -78282,7 +78282,7 @@
    "Ege"
   ],
   "answer": 1,
-  "explanation": "Bursa'dadır."
+  "explanation": "Bursa'dadır. Doğru cevap: Marmara."
  },
  {
   "id": "sb706",
@@ -78402,7 +78402,7 @@
    "Bağdat"
   ],
   "answer": 1,
-  "explanation": "İlk kıble."
+  "explanation": "İlk kıble. Doğru cevap: Kudüs."
  },
  {
   "id": "sb714",
@@ -78447,7 +78447,7 @@
    "Sultanahmet"
   ],
   "answer": 3,
-  "explanation": "1453."
+  "explanation": "1453. Doğru cevap: Ayasofya."
  },
  {
   "id": "sb717",
@@ -78567,7 +78567,7 @@
    "Ticaret"
   ],
   "answer": 0,
-  "explanation": "Fetva verir."
+  "explanation": "Fetva verir. Doğru cevap: Dini ve hukuki konular."
  },
  {
   "id": "sb725",
@@ -78672,7 +78672,7 @@
    "Asya"
   ],
   "answer": 3,
-  "explanation": "ABD'dedir."
+  "explanation": "ABD'dedir. Doğru cevap: Kuzey Amerika."
  },
  {
   "id": "sb732",
@@ -78747,7 +78747,7 @@
    "Receb"
   ],
   "answer": 2,
-  "explanation": "Hac ayıdır."
+  "explanation": "Hac ayıdır. Doğru cevap: Zilhicce."
  },
  {
   "id": "sb737",
@@ -78777,7 +78777,7 @@
    "Sokrates"
   ],
   "answer": 2,
-  "explanation": "Stoa okulu."
+  "explanation": "Stoa okulu. Doğru cevap: Zenon."
  },
  {
   "id": "sb739",
@@ -78792,7 +78792,7 @@
    "Savaş"
   ],
   "answer": 0,
-  "explanation": "Hedonizm."
+  "explanation": "Hedonizm. Doğru cevap: Mutluluk ve haz."
  },
  {
   "id": "sb740",
@@ -78822,7 +78822,7 @@
    "Mohaç"
   ],
   "answer": 1,
-  "explanation": "1606."
+  "explanation": "1606. Doğru cevap: Zitvatorok Antlaşması."
  },
  {
   "id": "sb742",
@@ -78837,7 +78837,7 @@
    "Küçük Kaynarca"
   ],
   "answer": 1,
-  "explanation": "1699."
+  "explanation": "1699. Doğru cevap: Karlofça."
  },
  {
   "id": "sb743",
@@ -78867,7 +78867,7 @@
    "Abdülmecit"
   ],
   "answer": 2,
-  "explanation": "1808."
+  "explanation": "1808. Doğru cevap: II. Mahmut."
  },
  {
   "id": "sb745",
@@ -78897,7 +78897,7 @@
    "Fatih"
   ],
   "answer": 1,
-  "explanation": "1831."
+  "explanation": "1831. Doğru cevap: II. Mahmut."
  },
  {
   "id": "sb747",
@@ -78927,7 +78927,7 @@
    "Tıphane-i Âmire"
   ],
   "answer": 4,
-  "explanation": "1827."
+  "explanation": "1827. Doğru cevap: Tıphane-i Âmire."
  },
  {
   "id": "sb749",
@@ -78942,7 +78942,7 @@
    "Fetret"
   ],
   "answer": 0,
-  "explanation": "1840."
+  "explanation": "1840. Doğru cevap: Tanzimat."
  },
  {
   "id": "sb750",
@@ -78972,7 +78972,7 @@
    "Yüksek dağları"
   ],
   "answer": 1,
-  "explanation": "Ovalar."
+  "explanation": "Ovalar. Doğru cevap: Alçak yerleri."
  },
  {
   "id": "sb752",
@@ -79002,7 +79002,7 @@
    "Yüksek yerleri"
   ],
   "answer": 4,
-  "explanation": "Dağlar."
+  "explanation": "Dağlar. Doğru cevap: Yüksek yerleri."
  },
  {
   "id": "sb754",
@@ -80577,7 +80577,7 @@
    "Materyalizm"
   ],
   "answer": 3,
-  "explanation": "Akılcılık."
+  "explanation": "Akılcılık. Doğru cevap: Rasyonalizm."
  },
  {
   "id": "sb859",
@@ -80592,7 +80592,7 @@
    "Dogmatizm"
   ],
   "answer": 0,
-  "explanation": "Şüphecilik."
+  "explanation": "Şüphecilik. Doğru cevap: Septisizm."
  },
  {
   "id": "sb860",
@@ -83907,7 +83907,7 @@
    "1922"
   ],
   "answer": 3,
-  "explanation": "Ocak 1921."
+  "explanation": "Ocak 1921. Doğru cevap: 1921."
  },
  {
   "id": "sb1081",
@@ -92142,7 +92142,7 @@
    "Kinetik enerji"
   ],
   "answer": 3,
-  "explanation": "Ep = m·g·h."
+  "explanation": "Ep = m·g·h. Doğru cevap: Çekim potansiyel enerjisi."
  },
  {
   "id": "fn366",
@@ -92157,7 +92157,7 @@
    "Kuvvet / alan"
   ],
   "answer": 2,
-  "explanation": "d = m / V."
+  "explanation": "d = m / V. Doğru cevap: Kütle / hacim."
  },
  {
   "id": "fn367",
@@ -93657,7 +93657,7 @@
    "XY"
   ],
   "answer": 1,
-  "explanation": "Dişi XX'tir."
+  "explanation": "Dişi XX'tir. Doğru cevap: XX."
  },
  {
   "id": "fn467",
@@ -93957,7 +93957,7 @@
    "Kabın rengine"
   ],
   "answer": 0,
-  "explanation": "P = h·d·g."
+  "explanation": "P = h·d·g. Doğru cevap: Derinliğe ve sıvı yoğunluğuna."
  },
  {
   "id": "fn487",
@@ -95397,7 +95397,7 @@
    "Artar"
   ],
   "answer": 4,
-  "explanation": "P = h·d·g."
+  "explanation": "P = h·d·g. Doğru cevap: Artar."
  },
  {
   "id": "fn583",
@@ -96027,7 +96027,7 @@
    "Lavoisier"
   ],
   "answer": 4,
-  "explanation": "Lavoisier."
+  "explanation": "Lavoisier. Doğru cevap: Lavoisier."
  },
  {
   "id": "fn625",
@@ -96147,7 +96147,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "m = G / g."
+  "explanation": "m = G / g. Doğru cevap: 8."
  },
  {
   "id": "fn633",
@@ -96162,7 +96162,7 @@
    "Yoğunlukla"
   ],
   "answer": 3,
-  "explanation": "Ep = m g h."
+  "explanation": "Ep = m g h. Doğru cevap: Yükseklikle."
  },
  {
   "id": "fn634",
@@ -96402,7 +96402,7 @@
    "Sirke"
   ],
   "answer": 0,
-  "explanation": "pH 7."
+  "explanation": "pH 7. Doğru cevap: Saf su."
  },
  {
   "id": "fn650",
@@ -96642,7 +96642,7 @@
    "Osmoz"
   ],
   "answer": 3,
-  "explanation": "Hücre yutar."
+  "explanation": "Hücre yutar. Doğru cevap: Fagositoz."
  },
  {
   "id": "fn666",
@@ -96897,7 +96897,7 @@
    "Ters orantılı"
   ],
   "answer": 1,
-  "explanation": "R = ρ·L/A."
+  "explanation": "R = ρ·L/A. Doğru cevap: Uzunlukla artar."
  },
  {
   "id": "fn683",
@@ -96912,7 +96912,7 @@
    "Sıfır olur"
   ],
   "answer": 2,
-  "explanation": "R ∝ 1/A."
+  "explanation": "R ∝ 1/A. Doğru cevap: Alan arttıkça azalır."
  },
  {
   "id": "fn684",
@@ -97587,7 +97587,7 @@
    "500"
   ],
   "answer": 2,
-  "explanation": "G = m·g."
+  "explanation": "G = m·g. Doğru cevap: 50."
  },
  {
   "id": "fn729",
@@ -98247,7 +98247,7 @@
    "17"
   ],
   "answer": 1,
-  "explanation": "W = 20 · 3."
+  "explanation": "W = 20 · 3. Doğru cevap: 60."
  },
  {
   "id": "fn773",
@@ -98307,7 +98307,7 @@
    "400"
   ],
   "answer": 2,
-  "explanation": "P = 100 / 4."
+  "explanation": "P = 100 / 4. Doğru cevap: 25."
  },
  {
   "id": "fn777",
@@ -99222,7 +99222,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 24."
  },
  {
   "id": "fn838",
@@ -99237,7 +99237,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "v = 90 / 3."
+  "explanation": "v = 90 / 3. Doğru cevap: 30."
  },
  {
   "id": "fn839",
@@ -99252,7 +99252,7 @@
    "80"
   ],
   "answer": 2,
-  "explanation": "a = F / m."
+  "explanation": "a = F / m. Doğru cevap: 5."
  },
  {
   "id": "fn840",
@@ -99282,7 +99282,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 3."
  },
  {
   "id": "fn842",
@@ -99447,7 +99447,7 @@
    "Cl"
   ],
   "answer": 4,
-  "explanation": "Klor Cl'dir."
+  "explanation": "Klor Cl'dir. Doğru cevap: Cl."
  },
  {
   "id": "fn853",
@@ -99612,7 +99612,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "v = a · t."
+  "explanation": "v = a · t. Doğru cevap: 12."
  },
  {
   "id": "fn864",
@@ -99627,7 +99627,7 @@
    "800"
   ],
   "answer": 0,
-  "explanation": "m = G / g."
+  "explanation": "m = G / g. Doğru cevap: 8."
  },
  {
   "id": "fn865",
@@ -99642,7 +99642,7 @@
    "Enerjiyi"
   ],
   "answer": 1,
-  "explanation": "I = q / t."
+  "explanation": "I = q / t. Doğru cevap: Akım şiddetini."
  },
  {
   "id": "fn866",
@@ -99762,7 +99762,7 @@
    "Elektron sayısı"
   ],
   "answer": 1,
-  "explanation": "A = p + n."
+  "explanation": "A = p + n. Doğru cevap: Proton + nötron sayısı."
  },
  {
   "id": "fn874",
@@ -99957,7 +99957,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 90."
  },
  {
   "id": "fn887",
@@ -99972,7 +99972,7 @@
    "80"
   ],
   "answer": 0,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 5."
  },
  {
   "id": "fn888",
@@ -100002,7 +100002,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 60."
  },
  {
   "id": "fn890",
@@ -100062,7 +100062,7 @@
    "Kütle ve yükseklik"
   ],
   "answer": 3,
-  "explanation": "Ek = ½ m v²."
+  "explanation": "Ek = ½ m v². Doğru cevap: Kütle ve hız."
  },
  {
   "id": "fn894",
@@ -100077,7 +100077,7 @@
    "Yalnız hız"
   ],
   "answer": 2,
-  "explanation": "Ep = m g h."
+  "explanation": "Ep = m g h. Doğru cevap: Kütle ve yükseklik."
  },
  {
   "id": "fn895",
@@ -100302,7 +100302,7 @@
    "315"
   ],
   "answer": 1,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 20."
  },
  {
   "id": "fn910",
@@ -100317,7 +100317,7 @@
    "70"
   ],
   "answer": 4,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 70."
  },
  {
   "id": "fn911",
@@ -100332,7 +100332,7 @@
    "49,2"
   ],
   "answer": 0,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 40."
  },
  {
   "id": "fn912",
@@ -100677,7 +100677,7 @@
    "252"
   ],
   "answer": 3,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 20."
  },
  {
   "id": "fn935",
@@ -100692,7 +100692,7 @@
    "36"
   ],
   "answer": 1,
-  "explanation": "v = a · t."
+  "explanation": "v = a · t. Doğru cevap: 12."
  },
  {
   "id": "fn936",
@@ -100707,7 +100707,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "a = F / m."
+  "explanation": "a = F / m. Doğru cevap: 5."
  },
  {
   "id": "fn937",
@@ -100812,7 +100812,7 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 24."
  },
  {
   "id": "fn944",
@@ -100992,7 +100992,7 @@
    "0,05"
   ],
   "answer": 2,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 20."
  },
  {
   "id": "fn956",
@@ -101007,7 +101007,7 @@
    "25"
   ],
   "answer": 3,
-  "explanation": "v = a · t."
+  "explanation": "v = a · t. Doğru cevap: 20."
  },
  {
   "id": "fn957",
@@ -101157,7 +101157,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "Neon 10'dur."
+  "explanation": "Neon 10'dur. Doğru cevap: 10."
  },
  {
   "id": "fn967",
@@ -101187,7 +101187,7 @@
    "1A"
   ],
   "answer": 2,
-  "explanation": "7A grubudur."
+  "explanation": "7A grubudur. Doğru cevap: 7A."
  },
  {
   "id": "fn969",
@@ -101292,7 +101292,7 @@
    "1200"
   ],
   "answer": 1,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 120."
  },
  {
   "id": "fn976",
@@ -101442,7 +101442,7 @@
    "Hg"
   ],
   "answer": 4,
-  "explanation": "Hg cıvadır."
+  "explanation": "Hg cıvadır. Doğru cevap: Hg."
  },
  {
   "id": "fn986",
@@ -101457,7 +101457,7 @@
    "Cu"
   ],
   "answer": 4,
-  "explanation": "Cu bakırdır."
+  "explanation": "Cu bakırdır. Doğru cevap: Cu."
  },
  {
   "id": "fn987",
@@ -101472,7 +101472,7 @@
    "Sk"
   ],
   "answer": 3,
-  "explanation": "S kükürttür."
+  "explanation": "S kükürttür. Doğru cevap: S."
  },
  {
   "id": "fn988",
@@ -101487,7 +101487,7 @@
    "Ph"
   ],
   "answer": 1,
-  "explanation": "P fosfordur."
+  "explanation": "P fosfordur. Doğru cevap: P."
  },
  {
   "id": "fn989",
@@ -102357,7 +102357,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "12 + 4 = 16."
+  "explanation": "12 + 4 = 16. Doğru cevap: 16."
  },
  {
   "id": "fn1047",
@@ -102372,7 +102372,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "2·16 = 32."
+  "explanation": "2·16 = 32. Doğru cevap: 32."
  },
  {
   "id": "fn1048",
@@ -102417,7 +102417,7 @@
    "1"
   ],
   "answer": 4,
-  "explanation": "n = 44 / 44."
+  "explanation": "n = 44 / 44. Doğru cevap: 1."
  },
  {
   "id": "fn1051",
@@ -102432,7 +102432,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "n = 36 / 18."
+  "explanation": "n = 36 / 18. Doğru cevap: 2."
  },
  {
   "id": "fn1052",
@@ -102522,7 +102522,7 @@
    "Q = ΔT / m"
   ],
   "answer": 2,
-  "explanation": "Q = m c ΔT."
+  "explanation": "Q = m c ΔT. Doğru cevap: Q = m · c · ΔT."
  },
  {
   "id": "fn1058",
@@ -104202,7 +104202,7 @@
    "1,2"
   ],
   "answer": 2,
-  "explanation": "2 + 3 = 5."
+  "explanation": "2 + 3 = 5. Doğru cevap: 5."
  },
  {
   "id": "fn1170",
@@ -105672,7 +105672,7 @@
    "7"
   ],
   "answer": 2,
-  "explanation": "√(9+16) = 5."
+  "explanation": "√(9+16) = 5. Doğru cevap: 5."
  },
  {
   "id": "fn1268",
@@ -105702,7 +105702,7 @@
    "Kütle ve yükseklik"
   ],
   "answer": 4,
-  "explanation": "Ep = m·g·h."
+  "explanation": "Ep = m·g·h. Doğru cevap: Kütle ve yükseklik."
  },
  {
   "id": "fn1270",
@@ -105717,7 +105717,7 @@
    "Yalnızca sıcaklık"
   ],
   "answer": 3,
-  "explanation": "Ek = ½·m·v²."
+  "explanation": "Ek = ½·m·v². Doğru cevap: Kütle ve hızın karesi."
  },
  {
   "id": "fn1271",
@@ -105762,7 +105762,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "3·18 = 54."
+  "explanation": "3·18 = 54. Doğru cevap: 54."
  },
  {
   "id": "fn1274",
@@ -105777,7 +105777,7 @@
    "42"
   ],
   "answer": 0,
-  "explanation": "2·44 = 88."
+  "explanation": "2·44 = 88. Doğru cevap: 88."
  },
  {
   "id": "fn1275",
@@ -105792,7 +105792,7 @@
    "32"
   ],
   "answer": 1,
-  "explanation": "0,5·32 = 16."
+  "explanation": "0,5·32 = 16. Doğru cevap: 16."
  },
  {
   "id": "fn1276",
@@ -105882,7 +105882,7 @@
    "10,5"
   ],
   "answer": 3,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 21."
  },
  {
   "id": "fn1282",
@@ -105897,7 +105897,7 @@
    "46"
   ],
   "answer": 0,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 36."
  },
  {
   "id": "fn1283",
@@ -105912,7 +105912,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 30."
  },
  {
   "id": "fn1284",
@@ -105927,7 +105927,7 @@
    "46"
   ],
   "answer": 0,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 56."
  },
  {
   "id": "fn1285",
@@ -105942,7 +105942,7 @@
    "44"
   ],
   "answer": 3,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 54."
  },
  {
   "id": "fn1286",
@@ -105957,7 +105957,7 @@
    "34"
   ],
   "answer": 3,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 44."
  },
  {
   "id": "fn1287",
@@ -105972,7 +105972,7 @@
    "78"
   ],
   "answer": 1,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 39."
  },
  {
   "id": "fn1288",
@@ -105987,7 +105987,7 @@
    "130"
   ],
   "answer": 1,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 120."
  },
  {
   "id": "fn1289",
@@ -106002,7 +106002,7 @@
    "80"
   ],
   "answer": 0,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 90."
  },
  {
   "id": "fn1290",
@@ -106017,7 +106017,7 @@
    "176"
   ],
   "answer": 1,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 88."
  },
  {
   "id": "fn1291",
@@ -106032,7 +106032,7 @@
    "140"
   ],
   "answer": 3,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 150."
  },
  {
   "id": "fn1292",
@@ -106047,7 +106047,7 @@
    "140"
   ],
   "answer": 1,
-  "explanation": "x = v · t."
+  "explanation": "x = v · t. Doğru cevap: 70."
  },
  {
   "id": "fn1293",
@@ -106062,7 +106062,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 10."
  },
  {
   "id": "fn1294",
@@ -106077,7 +106077,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 30."
  },
  {
   "id": "fn1295",
@@ -106092,7 +106092,7 @@
    "17"
   ],
   "answer": 1,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 7."
  },
  {
   "id": "fn1296",
@@ -106107,7 +106107,7 @@
    "50"
   ],
   "answer": 2,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 25."
  },
  {
   "id": "fn1297",
@@ -106122,7 +106122,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 6."
  },
  {
   "id": "fn1298",
@@ -106137,7 +106137,7 @@
    "60"
   ],
   "answer": 1,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 50."
  },
  {
   "id": "fn1299",
@@ -106152,7 +106152,7 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 20."
  },
  {
   "id": "fn1300",
@@ -106167,7 +106167,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "v = x / t."
+  "explanation": "v = x / t. Doğru cevap: 30."
  },
  {
   "id": "fn1301",
@@ -106182,7 +106182,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 12."
  },
  {
   "id": "fn1302",
@@ -106197,7 +106197,7 @@
    "34"
   ],
   "answer": 0,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 24."
  },
  {
   "id": "fn1303",
@@ -106212,7 +106212,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 20."
  },
  {
   "id": "fn1304",
@@ -106227,7 +106227,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 42."
  },
  {
   "id": "fn1305",
@@ -106242,7 +106242,7 @@
    "50"
   ],
   "answer": 2,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 40."
  },
  {
   "id": "fn1306",
@@ -106257,7 +106257,7 @@
    "46"
   ],
   "answer": 3,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 36."
  },
  {
   "id": "fn1307",
@@ -106272,7 +106272,7 @@
    "60"
   ],
   "answer": 0,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 30."
  },
  {
   "id": "fn1308",
@@ -106287,7 +106287,7 @@
    "14"
   ],
   "answer": 2,
-  "explanation": "F = m · a."
+  "explanation": "F = m · a. Doğru cevap: 24."
  },
  {
   "id": "fn1309",
@@ -106542,7 +106542,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 30."
  },
  {
   "id": "fn1326",
@@ -106557,7 +106557,7 @@
    "26"
   ],
   "answer": 3,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 36."
  },
  {
   "id": "fn1327",
@@ -106572,7 +106572,7 @@
    "36"
   ],
   "answer": 3,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 72."
  },
  {
   "id": "fn1328",
@@ -106587,7 +106587,7 @@
    "22,5"
   ],
   "answer": 3,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 45."
  },
  {
   "id": "fn1329",
@@ -106602,7 +106602,7 @@
    "126"
   ],
   "answer": 4,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 126."
  },
  {
   "id": "fn1330",
@@ -106617,7 +106617,7 @@
    "96"
   ],
   "answer": 0,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 48."
  },
  {
   "id": "fn1331",
@@ -106632,7 +106632,7 @@
    "27"
   ],
   "answer": 4,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 27."
  },
  {
   "id": "fn1332",
@@ -106647,7 +106647,7 @@
    "84"
   ],
   "answer": 4,
-  "explanation": "m = d · V."
+  "explanation": "m = d · V. Doğru cevap: 84."
  },
  {
   "id": "fn1333",
@@ -106662,7 +106662,7 @@
    "13"
   ],
   "answer": 2,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 3."
  },
  {
   "id": "fn1334",
@@ -106677,7 +106677,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 4."
  },
  {
   "id": "fn1335",
@@ -106692,7 +106692,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 6."
  },
  {
   "id": "fn1336",
@@ -106707,7 +106707,7 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 6."
  },
  {
   "id": "fn1337",
@@ -106722,7 +106722,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 2."
  },
  {
   "id": "fn1338",
@@ -106737,7 +106737,7 @@
    "14"
   ],
   "answer": 0,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 4."
  },
  {
   "id": "fn1339",
@@ -106752,7 +106752,7 @@
    "2"
   ],
   "answer": 4,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 2."
  },
  {
   "id": "fn1340",
@@ -106767,7 +106767,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "I = V / R."
+  "explanation": "I = V / R. Doğru cevap: 3."
  },
  {
   "id": "fn1341",
@@ -106782,7 +106782,7 @@
    "24"
   ],
   "answer": 2,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 12."
  },
  {
   "id": "fn1342",
@@ -106797,7 +106797,7 @@
    "46"
   ],
   "answer": 0,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 36."
  },
  {
   "id": "fn1343",
@@ -106812,7 +106812,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 36."
  },
  {
   "id": "fn1344",
@@ -106827,7 +106827,7 @@
    "90"
   ],
   "answer": 3,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 100."
  },
  {
   "id": "fn1345",
@@ -106842,7 +106842,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 30."
  },
  {
   "id": "fn1346",
@@ -106857,7 +106857,7 @@
    "45"
   ],
   "answer": 0,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 90."
  },
  {
   "id": "fn1347",
@@ -106872,7 +106872,7 @@
    "130"
   ],
   "answer": 2,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 120."
  },
  {
   "id": "fn1348",
@@ -106887,7 +106887,7 @@
    "48"
   ],
   "answer": 4,
-  "explanation": "P = V · I."
+  "explanation": "P = V · I. Doğru cevap: 48."
  },
  {
   "id": "fn1349",
@@ -106902,7 +106902,7 @@
    "12,5"
   ],
   "answer": 2,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 25."
  },
  {
   "id": "fn1350",
@@ -106917,7 +106917,7 @@
    "80"
   ],
   "answer": 1,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 40."
  },
  {
   "id": "fn1351",
@@ -106932,7 +106932,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 50."
  },
  {
   "id": "fn1352",
@@ -106947,7 +106947,7 @@
    "25"
   ],
   "answer": 2,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 50."
  },
  {
   "id": "fn1353",
@@ -106962,7 +106962,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 30."
  },
  {
   "id": "fn1354",
@@ -106977,7 +106977,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 30."
  },
  {
   "id": "fn1355",
@@ -106992,7 +106992,7 @@
    "40"
   ],
   "answer": 0,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 30."
  },
  {
   "id": "fn1356",
@@ -107007,7 +107007,7 @@
    "50"
   ],
   "answer": 0,
-  "explanation": "P = F / A."
+  "explanation": "P = F / A. Doğru cevap: 40."
  },
  {
   "id": "fn1357",
@@ -107262,7 +107262,7 @@
    "100"
   ],
   "answer": 2,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1374",
@@ -107277,7 +107277,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1375",
@@ -107292,7 +107292,7 @@
    "25"
   ],
   "answer": 2,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1376",
@@ -107307,7 +107307,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1377",
@@ -107322,7 +107322,7 @@
    "60"
   ],
   "answer": 1,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1378",
@@ -107337,7 +107337,7 @@
    "40"
   ],
   "answer": 0,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1379",
@@ -107352,7 +107352,7 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 30."
  },
  {
   "id": "fn1380",
@@ -107367,7 +107367,7 @@
    "50"
   ],
   "answer": 4,
-  "explanation": "P = W / t."
+  "explanation": "P = W / t. Doğru cevap: 50."
  },
  {
   "id": "fn1381",
@@ -108597,7 +108597,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 20."
  },
  {
   "id": "fn1463",
@@ -108612,7 +108612,7 @@
    "60"
   ],
   "answer": 3,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 30."
  },
  {
   "id": "fn1464",
@@ -108627,7 +108627,7 @@
    "49"
   ],
   "answer": 1,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 50."
  },
  {
   "id": "fn1465",
@@ -108642,7 +108642,7 @@
    "71"
   ],
   "answer": 3,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 70."
  },
  {
   "id": "fn1466",
@@ -108657,7 +108657,7 @@
    "90"
   ],
   "answer": 4,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 90."
  },
  {
   "id": "fn1467",
@@ -108672,7 +108672,7 @@
    "120"
   ],
   "answer": 4,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 120."
  },
  {
   "id": "fn1468",
@@ -108687,7 +108687,7 @@
    "300"
   ],
   "answer": 1,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 150."
  },
  {
   "id": "fn1469",
@@ -108702,7 +108702,7 @@
    "200"
   ],
   "answer": 4,
-  "explanation": "G = m · g."
+  "explanation": "G = m · g. Doğru cevap: 200."
  },
  {
   "id": "fn1470",

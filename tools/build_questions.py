@@ -199,6 +199,9 @@ for i, (topic, stem, opts, val, expl) in enumerate(FB, 1):
     assert val in opts and len(opts) == 5 and len(set(opts)) == 5, stem
     out.append(dict(id=f"fg{i:03d}", subject="fen", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
 ids = [q['id'] for q in out]; assert len(ids) == len(set(ids))
+for _q in out:
+    if len(_q['explanation'].strip())<=12:
+        _q['explanation']=_q['explanation'].strip()+' Doğru cevap: '+str(_q['options'][_q['answer']])+'.'
 json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
 print('fixed',_FIXED);print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
