@@ -8865,6 +8865,276 @@
   "explanation": "Ama, fakat gibi bağlaçlardan önce virgül konur."
  },
  {
+  "id": "tr592",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelmedi” sözcüğünde olumsuzluk eki hangisidir?",
+  "options": [
+   "-edi",
+   "gel-",
+   "-di",
+   "-m",
+   "-me"
+  ],
+  "answer": 4,
+  "explanation": "-me olumsuzluk ekidir."
+ },
+ {
+  "id": "tr593",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Koşturdu” fiilinde ettirgen ek hangisidir?",
+  "options": [
+   "-du",
+   "-şt",
+   "-tur",
+   "-ş",
+   "-ko"
+  ],
+  "answer": 2,
+  "explanation": "-dır/-tır ettirgen."
+ },
+ {
+  "id": "tr594",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Görüş” sözcüğü hangi yolla türemiştir?",
+  "options": [
+   "Ses türemesi",
+   "Yapım ekiyle",
+   "Kısaltma",
+   "Yansıma",
+   "Birleşme"
+  ],
+  "answer": 1,
+  "explanation": "Gör + üş."
+ },
+ {
+  "id": "tr595",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bilgin” sözcüğünde yapım eki hangisidir?",
+  "options": [
+   "-in",
+   "bil-",
+   "-i",
+   "Bilg-",
+   "-gin"
+  ],
+  "answer": 0,
+  "explanation": "Fiilden isim yapar."
+ },
+ {
+  "id": "tr596",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yazgı” sözcüğünün kökü hangisidir?",
+  "options": [
+   "Gı",
+   "Yazg",
+   "Az",
+   "Yazgı",
+   "Yaz"
+  ],
+  "answer": 4,
+  "explanation": "Yaz-gı."
+ },
+ {
+  "id": "tr597",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kitabı” sözcüğünde hangi ses olayı vardır?",
+  "options": [
+   "Ses türemesi",
+   "Ünlü daralması",
+   "Ünsüz benzeşmesi",
+   "Ünsüz yumuşaması",
+   "Ses düşmesi"
+  ],
+  "answer": 3,
+  "explanation": "p → b."
+ },
+ {
+  "id": "tr598",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gidiyor” sözcüğünde hangi ses olayı vardır?",
+  "options": [
+   "Ünsüz türemesi",
+   "Ünsüz yumuşaması",
+   "Ünlü daralması",
+   "Kaynaşma",
+   "Ses düşmesi"
+  ],
+  "answer": 2,
+  "explanation": "e → i."
+ },
+ {
+  "id": "tr599",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kapıya” sözcüğünde kaynaştırma ünsüzü hangisidir?",
+  "options": [
+   "ı",
+   "p",
+   "a",
+   "k",
+   "y"
+  ],
+  "answer": 4,
+  "explanation": "Kapı + y + a."
+ },
+ {
+  "id": "tr600",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Odaya” sözcüğündeki “y” harfi ne işe yarar?",
+  "options": [
+   "Yapım",
+   "Fiil",
+   "Çoğul",
+   "Çekim",
+   "Kaynaştırma"
+  ],
+  "answer": 4,
+  "explanation": "İki ünlü yan yana gelmesini önler."
+ },
+ {
+  "id": "tr601",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Zeki öğrenci sınavda başarılı oldu.” cümlesinde “zeki” için hangisi doğrudur?",
+  "options": [
+   "Bağlaçtır",
+   "Zarftır",
+   "Zamirdir",
+   "Edattır",
+   "Sıfattır"
+  ],
+  "answer": 4,
+  "explanation": "Öğrenciyi niteler."
+ },
+ {
+  "id": "tr602",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Işıklar bir bir söndü.” cümlesinde “bir bir” hangi tür sözcüktür?",
+  "options": [
+   "Bağlaç",
+   "Zarf",
+   "Sıfat",
+   "Zamir",
+   "Edat"
+  ],
+  "answer": 1,
+  "explanation": "Fiili niteler."
+ },
+ {
+  "id": "tr603",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir metinde ana düşünceyi bulmak için ne yapılır?",
+  "options": [
+   "Yalnız son cümle",
+   "Başlığa bakılır",
+   "Yalnız ilk cümle",
+   "Metin bütünü okunur ve temel mesaj bulunur",
+   "Noktalamaya"
+  ],
+  "answer": 3,
+  "explanation": "Ana düşünce bütünden çıkarılır."
+ },
+ {
+  "id": "tr604",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Başlık metin için ne işe yarar?",
+  "options": [
+   "Konuyu duyurur",
+   "Cümleleri çoğaltır",
+   "Dil bilgisini sınar",
+   "Metni bitirir",
+   "Yazarı gizler"
+  ],
+  "answer": 0,
+  "explanation": "Konuyu özetler."
+ },
+ {
+  "id": "tr605",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Bu soruyu bilmeyen kalmadı.” cümlesinde anlam nedir?",
+  "options": [
+   "Bazıları biliyor",
+   "Çoğu bilmiyor",
+   "Kimse bilmiyor",
+   "Herkes biliyor",
+   "Soru yok"
+  ],
+  "answer": 3,
+  "explanation": "Olumsuz yapı olumlu anlam taşır."
+ },
+ {
+  "id": "tr606",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Az kalsın düşüyordu.” cümlesinde anlam nedir?",
+  "options": [
+   "Çok düştü",
+   "Düştü",
+   "Düşmedi",
+   "Düşmek istedi",
+   "Kimse görmedi"
+  ],
+  "answer": 2,
+  "explanation": "Az kalsın olasılık bildirir."
+ },
+ {
+  "id": "tr607",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Neredeyse bitirmişti.” cümlesinde anlam nedir?",
+  "options": [
+   "Henüz bitirmemişti",
+   "Bıraktı",
+   "Bitirmişti",
+   "Hiç başlamadı",
+   "Reddetti"
+  ],
+  "answer": 0,
+  "explanation": "Yaklaşma anlamı."
+ },
+ {
+  "id": "tr608",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Öğretmen, ‘Ödevinizi yapın.’ dedi.” cümlesinde tırnak ne işe yarar?",
+  "options": [
+   "Sıralama",
+   "Seslenme",
+   "Soru",
+   "Aktarılan sözü belirtir",
+   "Ünlem"
+  ],
+  "answer": 3,
+  "explanation": "Başkasının sözünü verir."
+ },
+ {
+  "id": "tr609",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Dikkat!” sözünün sonunda hangi işaret vardır?",
+  "options": [
+   "İki nokta",
+   "Soru işareti",
+   "Virgül",
+   "Ünlem işareti",
+   "Nokta"
+  ],
+  "answer": 3,
+  "explanation": "Uyarı bildirir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -49275,6 +49545,351 @@
   "explanation": "Varlık değişmezdir."
  },
  {
+  "id": "sb693",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstiklal Marşı kim tarafından yazılmıştır?",
+  "options": [
+   "Ziya Gökalp",
+   "Namık Kemal",
+   "Yahya Kemal",
+   "Mehmet Akif Ersoy",
+   "Tevfik Fikret"
+  ],
+  "answer": 3,
+  "explanation": "1921'de kabul edildi."
+ },
+ {
+  "id": "sb694",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstiklal Marşı hangi yıl kabul edilmiştir?",
+  "options": [
+   "1921",
+   "1928",
+   "1923",
+   "1920",
+   "1924"
+  ],
+  "answer": 0,
+  "explanation": "12 Mart 1921."
+ },
+ {
+  "id": "sb695",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet'in simgesi olan Anıtkabir hangi şehirdedir?",
+  "options": [
+   "İzmir",
+   "İstanbul",
+   "Konya",
+   "Ankara",
+   "Bursa"
+  ],
+  "answer": 3,
+  "explanation": "Atatürk'ün anıt mezarı."
+ },
+ {
+  "id": "sb696",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Silahlı Kuvvetleri'nin Kıbrıs Barış Harekatı hangi yıl yapılmıştır?",
+  "options": [
+   "1960",
+   "1974",
+   "1991",
+   "1980",
+   "1971"
+  ],
+  "answer": 1,
+  "explanation": "Temmuz 1974."
+ },
+ {
+  "id": "sb697",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Cumhuriyeti'nin ilk Meclis başkanı kimdir?",
+  "options": [
+   "Refet Bele",
+   "Kazım Özalp",
+   "İsmet İnönü",
+   "Fevzi Çakmak",
+   "Mustafa Kemal"
+  ],
+  "answer": 4,
+  "explanation": "TBMM Başkanı."
+ },
+ {
+  "id": "sb698",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün askerî okul eğitimi aldığı şehir hangisidir?",
+  "options": [
+   "Edirne",
+   "Ankara",
+   "Konya",
+   "Manastır",
+   "Sivas"
+  ],
+  "answer": 3,
+  "explanation": "Manastır Askeri İdadisi."
+ },
+ {
+  "id": "sb699",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün Harp Okulu'nu bitirdiği şehir hangisidir?",
+  "options": [
+   "Ankara",
+   "Manastır",
+   "Selanik",
+   "İzmir",
+   "İstanbul"
+  ],
+  "answer": 4,
+  "explanation": "Harbiye."
+ },
+ {
+  "id": "sb700",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Taarruz'un komuta edildiği yer neresidir?",
+  "options": [
+   "Sakarya",
+   "Çanakkale",
+   "Kocatepe",
+   "Dumlupınar",
+   "Mohaç"
+  ],
+  "answer": 2,
+  "explanation": "26 Ağustos 1922."
+ },
+ {
+  "id": "sb701",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Başkomutanlık Meydan Muharebesi hangi yıl yapıldı?",
+  "options": [
+   "1920",
+   "1922",
+   "1919",
+   "1923",
+   "1921"
+  ],
+  "answer": 1,
+  "explanation": "30 Ağustos 1922."
+ },
+ {
+  "id": "sb702",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mudanya Ateşkesi hangi yıl imzalandı?",
+  "options": [
+   "1921",
+   "1924",
+   "1922",
+   "1923",
+   "1920"
+  ],
+  "answer": 2,
+  "explanation": "11 Ekim 1922."
+ },
+ {
+  "id": "sb703",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'nin ilk Anayasası hangi yıl kabul edilmiştir?",
+  "options": [
+   "1924",
+   "1921",
+   "1961",
+   "1876",
+   "1982"
+  ],
+  "answer": 1,
+  "explanation": "Teşkilat-ı Esasiye."
+ },
+ {
+  "id": "sb704",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin İç Anadolu'daki tuz gölü hangisidir?",
+  "options": [
+   "Eğirdir",
+   "İznik",
+   "Tuz Gölü",
+   "Van Gölü",
+   "Beyşehir"
+  ],
+  "answer": 2,
+  "explanation": "Tuz üretiminde önemlidir."
+ },
+ {
+  "id": "sb705",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İznik Gölü hangi bölgemizdedir?",
+  "options": [
+   "Akdeniz",
+   "Marmara",
+   "Karadeniz",
+   "İç Anadolu",
+   "Ege"
+  ],
+  "answer": 1,
+  "explanation": "Bursa'dadır."
+ },
+ {
+  "id": "sb706",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi göl Göller Yöresi'ndedir?",
+  "options": [
+   "Tuz",
+   "Beyşehir",
+   "İznik",
+   "Sapanca",
+   "Van"
+  ],
+  "answer": 1,
+  "explanation": "Akdeniz bölgesi yöresi."
+ },
+ {
+  "id": "sb707",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Sapanca Gölü hangi ilimizdedir?",
+  "options": [
+   "Edirne",
+   "Sakarya",
+   "Konya",
+   "Ankara",
+   "Bursa"
+  ],
+  "answer": 1,
+  "explanation": "Marmara bölgesidir."
+ },
+ {
+  "id": "sb708",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ağrı Dağı hangi bölgededir?",
+  "options": [
+   "Akdeniz",
+   "Ege",
+   "Marmara",
+   "İç Anadolu",
+   "Doğu Anadolu"
+  ],
+  "answer": 4,
+  "explanation": "Ağrı ilindedir."
+ },
+ {
+  "id": "sb709",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Erciyes Dağı hangi ildedir?",
+  "options": [
+   "Niğde",
+   "Kayseri",
+   "Sivas",
+   "Konya",
+   "Ankara"
+  ],
+  "answer": 1,
+  "explanation": "İç Anadolu'dadır."
+ },
+ {
+  "id": "sb710",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Uludağ hangi ildedir?",
+  "options": [
+   "Bursa",
+   "Ankara",
+   "Konya",
+   "İzmir",
+   "Bolu"
+  ],
+  "answer": 0,
+  "explanation": "Marmara'da kış turizmi merkezi."
+ },
+ {
+  "id": "sb711",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Palandöken hangi ildedir?",
+  "options": [
+   "Erzurum",
+   "Trabzon",
+   "Van",
+   "Sivas",
+   "Kars"
+  ],
+  "answer": 0,
+  "explanation": "Kış sporları."
+ },
+ {
+  "id": "sb712",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Ali hangi halifedir?",
+  "options": [
+   "Dördüncü halife",
+   "Beşinci",
+   "Üçüncü",
+   "Birinci",
+   "İkinci"
+  ],
+  "answer": 0,
+  "explanation": "Dört halifeden sonuncusu."
+ },
+ {
+  "id": "sb713",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Mescid-i Aksa nerede bulunur?",
+  "options": [
+   "Şam",
+   "Kudüs",
+   "Medine",
+   "Mekke",
+   "Bağdat"
+  ],
+  "answer": 1,
+  "explanation": "İlk kıble."
+ },
+ {
+  "id": "sb714",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Rönesans döneminde hangi düşünce öne çıktı?",
+  "options": [
+   "İnsan merkezli düşünce (hümanizm)",
+   "Skolastik",
+   "Mutlak din",
+   "Mitoloji",
+   "Feodalite"
+  ],
+  "answer": 0,
+  "explanation": "İnsan ve akıl vurgusu."
+ },
+ {
+  "id": "sb715",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İlk çağ felsefesinin temel sorusu neydir?",
+  "options": [
+   "Güzellik nedir?",
+   "Ahlak nedir?",
+   "Evrenin ilk maddesi nedir?",
+   "Bilgi nedir?",
+   "Devlet nedir?"
+  ],
+  "answer": 2,
+  "explanation": "Arkhe sorusu."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -59383,6 +59998,381 @@
   ],
   "answer": 0,
   "explanation": "CO2 katısıdır."
+ },
+ {
+  "id": "fn675",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik akımı bir iletkende hangi yönde kabul edilir?",
+  "options": [
+   "Dairesel",
+   "Rastgele",
+   "Eksi uçtan artı uca",
+   "Akım yoktur",
+   "Artı uçtan eksi uca"
+  ],
+  "answer": 4,
+  "explanation": "Geleneksel akım yönü artıdan eksiye."
+ },
+ {
+  "id": "fn676",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektronlar iletkende hangi yönde hareket eder?",
+  "options": [
+   "Eksi uçtan artı uca",
+   "Yalnız yukarı",
+   "Rastgele",
+   "Artı uçtan eksi uca",
+   "Hareketsizdir"
+  ],
+  "answer": 0,
+  "explanation": "Elektronlar negatif kutuptan pozitife gider."
+ },
+ {
+  "id": "fn677",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde anahtar açıksa akım ne olur?",
+  "options": [
+   "Eksilir",
+   "Akmaz",
+   "Akar",
+   "Artar",
+   "Yön değiştirir"
+  ],
+  "answer": 1,
+  "explanation": "Devre tamamlanmaz."
+ },
+ {
+  "id": "fn678",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paralel bağlı lambalarda bir lamba patlarsa diğerleri ne yapar?",
+  "options": [
+   "Yanmaya devam eder",
+   "Patlar",
+   "Daha parlak yanar",
+   "Isınır",
+   "Söner"
+  ],
+  "answer": 0,
+  "explanation": "Her kol bağımsızdır."
+ },
+ {
+  "id": "fn679",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı lambalarda bir lamba patlarsa ne olur?",
+  "options": [
+   "Parlaklaşır",
+   "Hepsi söner",
+   "Devam eder",
+   "Hiç değişmez",
+   "Eşit kalır"
+  ],
+  "answer": 1,
+  "explanation": "Devre açılır."
+ },
+ {
+  "id": "fn680",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ampulün parlaklığı hangi nicelikle artar?",
+  "options": [
+   "Güçle",
+   "Şekille",
+   "Kütleyle",
+   "Hacimle",
+   "Rengiyle"
+  ],
+  "answer": 0,
+  "explanation": "Güç arttıkça daha parlak yanar."
+ },
+ {
+  "id": "fn681",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kapalı bir devrede pilin görevi nedir?",
+  "options": [
+   "Ses üretmek",
+   "Elektrik akımı için gerilim sağlamak",
+   "Işık yaymak",
+   "Direnç artırmak",
+   "Isı yutmak"
+  ],
+  "answer": 1,
+  "explanation": "Pil potansiyel fark sağlar."
+ },
+ {
+  "id": "fn682",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İletkenin direnci uzunluğuyla nasıl değişir?",
+  "options": [
+   "Değişmez",
+   "Uzunlukla artar",
+   "Azalır",
+   "Sıfır olur",
+   "Ters orantılı"
+  ],
+  "answer": 1,
+  "explanation": "R = ρ·L/A."
+ },
+ {
+  "id": "fn683",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İletkenin direnci kesit alanıyla nasıl değişir?",
+  "options": [
+   "Değişmez",
+   "Çok artar",
+   "Alan arttıkça azalır",
+   "Artar",
+   "Sıfır olur"
+  ],
+  "answer": 2,
+  "explanation": "R ∝ 1/A."
+ },
+ {
+  "id": "fn684",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangi cihaz elektrik akımını manyetik alan oluşturmak için kullanır?",
+  "options": [
+   "Elektromıknatıs",
+   "Termometre",
+   "Barometre",
+   "Dinamometre",
+   "Ampermetre"
+  ],
+  "answer": 0,
+  "explanation": "Akım manyetik alan oluşturur."
+ },
+ {
+  "id": "fn685",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi organelde hücre içi sindirim yapılır?",
+  "options": [
+   "Çekirdek",
+   "Golgi",
+   "Ribozom",
+   "Lizozom",
+   "Koful"
+  ],
+  "answer": 3,
+  "explanation": "Lizozomda sindirim enzimleri bulunur."
+ },
+ {
+  "id": "fn686",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede salgı maddelerini paketleyen organel hangisidir?",
+  "options": [
+   "Lizozom",
+   "Golgi aygıtı",
+   "Mitokondri",
+   "Çekirdekçik",
+   "Ribozom"
+  ],
+  "answer": 1,
+  "explanation": "Golgi paketler ve gönderir."
+ },
+ {
+  "id": "fn687",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Endoplazmik retikulumun görevi nedir?",
+  "options": [
+   "Sindirim",
+   "Madde taşıma ve sentez",
+   "Fotosentez",
+   "Işık algılama",
+   "Hücre bölünmesi"
+  ],
+  "answer": 1,
+  "explanation": "Hücre içi taşıma ağıdır."
+ },
+ {
+  "id": "fn688",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Prokaryot hücrede hangisi bulunmaz?",
+  "options": [
+   "DNA",
+   "Zarlı çekirdek",
+   "Ribozom",
+   "Sitoplazma",
+   "Hücre zarı"
+  ],
+  "answer": 1,
+  "explanation": "Çekirdek zarı yoktur."
+ },
+ {
+  "id": "fn689",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Ökaryot hücrelere hangisi örnektir?",
+  "options": [
+   "Bakteri",
+   "Virüs",
+   "Bitki hücresi",
+   "Arke",
+   "Mavi-yeşil alg"
+  ],
+  "answer": 2,
+  "explanation": "Zarlı çekirdek bulundurur."
+ },
+ {
+  "id": "fn690",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre kuramına göre tüm canlılar nelerden oluşur?",
+  "options": [
+   "Organlardan yalnız",
+   "Moleküllerden",
+   "Dokulardan yalnız",
+   "Hücrelerden",
+   "Atomlardan yalnız"
+  ],
+  "answer": 3,
+  "explanation": "Hücre yaşamın temel birimi."
+ },
+ {
+  "id": "fn691",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücreyi ilk gören bilim insanı kimdir?",
+  "options": [
+   "Darwin",
+   "Robert Hooke",
+   "Newton",
+   "Mendel",
+   "Pasteur"
+  ],
+  "answer": 1,
+  "explanation": "Mantar kesitinde gözlemledi."
+ },
+ {
+  "id": "fn692",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımın temel yasalarını bezelyelerle bulan bilim insanı kimdir?",
+  "options": [
+   "Lamarck",
+   "Pasteur",
+   "Darwin",
+   "Hooke",
+   "Mendel"
+  ],
+  "answer": 4,
+  "explanation": "Mendel kalıtımın babasıdır."
+ },
+ {
+  "id": "fn693",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Doğal seçilim kuramını ortaya koyan bilim insanı kimdir?",
+  "options": [
+   "Hooke",
+   "Lamarck",
+   "Darwin",
+   "Mendel",
+   "Pasteur"
+  ],
+  "answer": 2,
+  "explanation": "Türlerin kökeni."
+ },
+ {
+  "id": "fn694",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kimyasal tepkimelerde değişmeyen nedir?",
+  "options": [
+   "Hacim",
+   "Molekül türü",
+   "Atom sayısı ve türü",
+   "Madde rengi",
+   "Sıcaklık"
+  ],
+  "answer": 2,
+  "explanation": "Atomlar korunur."
+ },
+ {
+  "id": "fn695",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Denkleştirilmiş tepkimede ne eşit olur?",
+  "options": [
+   "Hacim",
+   "Sıcaklık",
+   "Her iki tarafta atom sayısı",
+   "Renk",
+   "Basınç"
+  ],
+  "answer": 2,
+  "explanation": "Kütle korunur."
+ },
+ {
+  "id": "fn696",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yanma tepkimesi için ne gerekir?",
+  "options": [
+   "Ses",
+   "Su",
+   "Toprak",
+   "Yanıcı madde, oksijen ve ısı",
+   "Rüzgar"
+  ],
+  "answer": 3,
+  "explanation": "Yangın üçgeni."
+ },
+ {
+  "id": "fn697",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yangını söndürmek için hangisini uzaklaştırmak yeterlidir?",
+  "options": [
+   "Ses",
+   "Toprak",
+   "Rüzgar",
+   "Su",
+   "Oksijen"
+  ],
+  "answer": 4,
+  "explanation": "Yangın örtüsü oksijen kesilmesini sağlar."
+ },
+ {
+  "id": "fn698",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katalizör ne yapar?",
+  "options": [
+   "Ürünü azaltır",
+   "Tepkime hızını artırır",
+   "Rengi değiştirir",
+   "Hacim artırır",
+   "Tepkimeyi durdurur"
+  ],
+  "answer": 1,
+  "explanation": "Tepkimede harcanmaz."
+ },
+ {
+  "id": "fn699",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi tepkime hızını artırır?",
+  "options": [
+   "Işıksız bırakma",
+   "Sıcaklığın artırılması",
+   "Soğutma",
+   "Seyreltme",
+   "Katı bütün tutma"
+  ],
+  "answer": 1,
+  "explanation": "Sıcaklıkla çarpışma sayısı artar."
  },
  {
   "id": "fg001",
