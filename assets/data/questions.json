@@ -8310,6 +8310,291 @@
   "explanation": "Anlatılmak istenen eksik bırakılır."
  },
  {
+  "id": "tr555",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gece uyuyamadı, çünkü çok yorgundu.” cümlesindeki bağlaç hangisidir?",
+  "options": [
+   "Uyuyamadı",
+   "Çok",
+   "Yorgundu",
+   "Gece",
+   "Çünkü"
+  ],
+  "answer": 4,
+  "explanation": "Neden bildiren bağlaç."
+ },
+ {
+  "id": "tr556",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ya sen gel ya ben gideyim.” cümlesinde bağlaç hangisidir?",
+  "options": [
+   "Ya... ya",
+   "Ben",
+   "Gideyim",
+   "Gel",
+   "Sen"
+  ],
+  "answer": 0,
+  "explanation": "Tercih bağlacı."
+ },
+ {
+  "id": "tr557",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hem okuyor hem çalışıyor.” cümlesinde bağlaç hangisidir?",
+  "options": [
+   "Hem... hem",
+   "Yok",
+   "Okuyor",
+   "Hem",
+   "Çalışıyor"
+  ],
+  "answer": 0,
+  "explanation": "Ekleme bağlacı."
+ },
+ {
+  "id": "tr558",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi ünlemdir?",
+  "options": [
+   "Hızla",
+   "Okul",
+   "Çabuk",
+   "Güzel",
+   "Eyvah"
+  ],
+  "answer": 4,
+  "explanation": "Duygu bildirir."
+ },
+ {
+  "id": "tr559",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hey! Beni duyuyor musun?” cümlesinde ünlem hangisidir?",
+  "options": [
+   "Yok",
+   "Hey",
+   "Duyuyor",
+   "Beni",
+   "Musun"
+  ],
+  "answer": 1,
+  "explanation": "Seslenme ünlemidir."
+ },
+ {
+  "id": "tr560",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuk koştu, düştü, ağladı.” cümlesi hangi türdendir?",
+  "options": [
+   "Eksiltili",
+   "Sıralı cümle",
+   "Birleşik",
+   "Basit",
+   "Devrik"
+  ],
+  "answer": 1,
+  "explanation": "Üç yargı sıralıdır."
+ },
+ {
+  "id": "tr561",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Eve gelince seni arayacağım.” cümlesi hangi türdendir?",
+  "options": [
+   "Birleşik cümle",
+   "Sıralı",
+   "Basit",
+   "Devrik",
+   "Eksiltili"
+  ],
+  "answer": 0,
+  "explanation": "-ince zarf-fiil ile yan cümle."
+ },
+ {
+  "id": "tr562",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçekleri suladı.” cümlesi kaç yargı içerir?",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Tek yüklemlidir."
+ },
+ {
+  "id": "tr563",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Koşarak geldi.” cümlesinde “koşarak” hangi görevdedir?",
+  "options": [
+   "Nesne",
+   "Zarf tümleci",
+   "Özne",
+   "Dolaylı tümleç",
+   "Yüklem"
+  ],
+  "answer": 1,
+  "explanation": "Fiilimsi zarf görevindedir."
+ },
+ {
+  "id": "tr564",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kapıyı çalan kişi kimdi?” cümlesinde sıfat-fiil hangisidir?",
+  "options": [
+   "Kapıyı",
+   "Kişi",
+   "Yok",
+   "Çalan",
+   "Kimdi"
+  ],
+  "answer": 3,
+  "explanation": "-an eki."
+ },
+ {
+  "id": "tr565",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir yazarın duygu ve düşüncelerini kendi hayatından anlattığı tür nedir?",
+  "options": [
+   "Destan",
+   "Roman",
+   "Anı",
+   "Efsane",
+   "Masal"
+  ],
+  "answer": 2,
+  "explanation": "Yaşanmış olaylar."
+ },
+ {
+  "id": "tr566",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir kişinin yaşam öyküsünü başkasının yazdığı tür nedir?",
+  "options": [
+   "Otobiyografi",
+   "Mektup",
+   "Roman",
+   "Biyografi",
+   "Anı"
+  ],
+  "answer": 3,
+  "explanation": "Başkası anlatır."
+ },
+ {
+  "id": "tr567",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Kişinin kendi yaşamını anlattığı tür nedir?",
+  "options": [
+   "Otobiyografi",
+   "Efsane",
+   "Biyografi",
+   "Roman",
+   "Masal"
+  ],
+  "answer": 0,
+  "explanation": "Kendi anlatır."
+ },
+ {
+  "id": "tr568",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Gezilen yerlerin anlatıldığı yazı türü nedir?",
+  "options": [
+   "Makale",
+   "Deneme",
+   "Gezi yazısı",
+   "Anı",
+   "Öykü"
+  ],
+  "answer": 2,
+  "explanation": "Yerleri tanıtır."
+ },
+ {
+  "id": "tr569",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir konuyu bilimsel olarak ele alan yazı türü nedir?",
+  "options": [
+   "Mektup",
+   "Roman",
+   "Anı",
+   "Makale",
+   "Masal"
+  ],
+  "answer": 3,
+  "explanation": "Düşünce yazısıdır."
+ },
+ {
+  "id": "tr570",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Kişisel görüşlerin özgürce anlatıldığı tür nedir?",
+  "options": [
+   "Öykü",
+   "Makale",
+   "Roman",
+   "Destan",
+   "Deneme"
+  ],
+  "answer": 4,
+  "explanation": "Montaigne."
+ },
+ {
+  "id": "tr571",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Halkın ortak ürünü olan, olağanüstü olaylar içeren anlatma türü nedir?",
+  "options": [
+   "Masal",
+   "Mektup",
+   "Makale",
+   "Roman",
+   "Anı"
+  ],
+  "answer": 0,
+  "explanation": "Masal halk anlatısıdır."
+ },
+ {
+  "id": "tr572",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde soru işareti yanlış kullanılmıştır?",
+  "options": [
+   "Nereye gidiyorsun?",
+   "Yarın gelecek misin?",
+   "Hangisini aldın?",
+   "Yarın gelirim?",
+   "Sen kimsin?"
+  ],
+  "answer": 3,
+  "explanation": "Haber cümlesi soru işareti almaz."
+ },
+ {
+  "id": "tr573",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde ünlem yerindedir?",
+  "options": [
+   "Dün yağmur yağdı!",
+   "Kitap masada!",
+   "Bugün çarşambadır!",
+   "Yarın gelirim!",
+   "Yaşasın, kazandık!"
+  ],
+  "answer": 4,
+  "explanation": "Sevinç bildirir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -48045,6 +48330,351 @@
   "explanation": "Newton."
  },
  {
+  "id": "sb648",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da şehzadelere yönetim görevi verilen ilk yer neresidir?",
+  "options": [
+   "Sancak",
+   "Eyalet",
+   "Köy",
+   "Kaza",
+   "Nahiye"
+  ],
+  "answer": 0,
+  "explanation": "Şehzadeler sancağa çıkardı."
+ },
+ {
+  "id": "sb649",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da vilayet sistemi hangi dönemde oluşturuldu?",
+  "options": [
+   "Yükselme",
+   "Kuruluş",
+   "Lale",
+   "Duraklama",
+   "Tanzimat"
+  ],
+  "answer": 4,
+  "explanation": "1864 Vilayet Nizamnamesi."
+ },
+ {
+  "id": "sb650",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da Düyun-ı Umumiye ne zaman kuruldu?",
+  "options": [
+   "1881",
+   "1923",
+   "1908",
+   "1839",
+   "1856"
+  ],
+  "answer": 0,
+  "explanation": "Dış borçların idaresi."
+ },
+ {
+  "id": "sb651",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın ilk dış borcu hangi savaş sırasında alındı?",
+  "options": [
+   "Çanakkale",
+   "Lale Devri",
+   "I. Dünya Savaşı",
+   "Kırım Savaşı",
+   "Balkan Savaşı"
+  ],
+  "answer": 3,
+  "explanation": "1854."
+ },
+ {
+  "id": "sb652",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kapitülasyonlar kime ayrıcalık tanır?",
+  "options": [
+   "Askerlere",
+   "Yabancılara",
+   "Çiftçilere",
+   "Esnafa",
+   "Din adamlarına"
+  ],
+  "answer": 1,
+  "explanation": "Ticari ve hukuki ayrıcalıklar."
+ },
+ {
+  "id": "sb653",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da modern bakanlıklar hangi dönemde kuruldu?",
+  "options": [
+   "Kuruluş",
+   "Lale",
+   "Fetret",
+   "Duraklama",
+   "Tanzimat"
+  ],
+  "answer": 4,
+  "explanation": "Nezaretler Tanzimat'ta kuruldu."
+ },
+ {
+  "id": "sb654",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "II. Abdülhamid hangi anayasayı askıya aldı?",
+  "options": [
+   "Kanun-i Esasi",
+   "1982",
+   "1961",
+   "1921",
+   "1924"
+  ],
+  "answer": 0,
+  "explanation": "1878'de meclisi kapattı."
+ },
+ {
+  "id": "sb655",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "31 Mart Olayı hangi yıl yaşanmıştır?",
+  "options": [
+   "1920",
+   "1909",
+   "1913",
+   "1918",
+   "1908"
+  ],
+  "answer": 1,
+  "explanation": "II. Meşrutiyet sonrası isyan."
+ },
+ {
+  "id": "sb656",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Babıali Baskını hangi yıl yapılmıştır?",
+  "options": [
+   "1908",
+   "1913",
+   "1909",
+   "1918",
+   "1914"
+  ],
+  "answer": 1,
+  "explanation": "İttihatçılar hükümete el koydu."
+ },
+ {
+  "id": "sb657",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı I. Dünya Savaşı'na hangi blokta katıldı?",
+  "options": [
+   "Balkan",
+   "Rusya yanında",
+   "İttifak devletleri",
+   "İtilaf devletleri",
+   "Tarafsız"
+  ],
+  "answer": 2,
+  "explanation": "Almanya yanındadır."
+ },
+ {
+  "id": "sb658",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kut'ül Amare zaferi hangi cephededir?",
+  "options": [
+   "Çanakkale",
+   "Galiçya",
+   "Filistin",
+   "Irak",
+   "Kafkas"
+  ],
+  "answer": 3,
+  "explanation": "1916."
+ },
+ {
+  "id": "sb659",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin doğal bitki örtüsünde maki hangi iklimde görülür?",
+  "options": [
+   "Kutup",
+   "Karasal",
+   "Karasal serin",
+   "Karadeniz",
+   "Akdeniz"
+  ],
+  "answer": 4,
+  "explanation": "Akdeniz iklimi bitkisidir."
+ },
+ {
+  "id": "sb660",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Karadeniz iklim bölgesinde hangi bitki örtüsü yaygındır?",
+  "options": [
+   "Çöl",
+   "Orman",
+   "Step",
+   "Tundra",
+   "Maki"
+  ],
+  "answer": 1,
+  "explanation": "Nemli ormanlar."
+ },
+ {
+  "id": "sb661",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İç Anadolu'nun doğal bitki örtüsü nedir?",
+  "options": [
+   "Çöl",
+   "Bozkır (step)",
+   "Tundra",
+   "Maki",
+   "Orman"
+  ],
+  "answer": 1,
+  "explanation": "Yağış azdır."
+ },
+ {
+  "id": "sb662",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi toprak tipi Çukurova'da yaygındır?",
+  "options": [
+   "Çöl toprağı",
+   "Podzol",
+   "Laterit",
+   "Tundra",
+   "Alüvyal toprak"
+  ],
+  "answer": 4,
+  "explanation": "Akarsu biriktirmesi."
+ },
+ {
+  "id": "sb663",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en fazla kar yağışı alan bölge hangisidir?",
+  "options": [
+   "Güneydoğu",
+   "Akdeniz",
+   "Ege",
+   "Doğu Anadolu",
+   "Marmara"
+  ],
+  "answer": 3,
+  "explanation": "Kışlar uzun ve karlıdır."
+ },
+ {
+  "id": "sb664",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi doğal kaynaktır?",
+  "options": [
+   "Fabrika",
+   "Araba",
+   "Orman",
+   "Bina",
+   "Köprü"
+  ],
+  "answer": 2,
+  "explanation": "Doğal kaynaklar insan yapımı değildir."
+ },
+ {
+  "id": "sb665",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi yenilenemez kaynaktır?",
+  "options": [
+   "Güneş",
+   "Orman",
+   "Rüzgar",
+   "Petrol",
+   "Su"
+  ],
+  "answer": 3,
+  "explanation": "Tükenir."
+ },
+ {
+  "id": "sb666",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de hidroelektrik santrallerin çok olması neyle ilgilidir?",
+  "options": [
+   "Petrol",
+   "Akarsu potansiyeli",
+   "Çöl",
+   "Buzul",
+   "Kömür"
+  ],
+  "answer": 1,
+  "explanation": "Akarsu enerjisi."
+ },
+ {
+  "id": "sb667",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Dinlerin ortak amacı nedir?",
+  "options": [
+   "Savaş",
+   "Zenginlik",
+   "Yalnızlık",
+   "İnsanı iyiye ve doğruya yöneltmek",
+   "Rekabet"
+  ],
+  "answer": 3,
+  "explanation": "Ahlaki yönlendirme."
+ },
+ {
+  "id": "sb668",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Yusuf hangi özelliğiyle bilinir?",
+  "options": [
+   "Savaşçılığıyla",
+   "Çobanlık yalnız",
+   "Tüccarlık yalnız",
+   "Güzel ahlakı ve sabrıyla",
+   "Gemicilik"
+  ],
+  "answer": 3,
+  "explanation": "Yusuf kıssası."
+ },
+ {
+  "id": "sb669",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefi sorunun özelliği nedir?",
+  "options": [
+   "Evrensel ve tartışmaya açıktır",
+   "Cevapsız bırakılır",
+   "Hep deneysel",
+   "Tek cevabı vardır",
+   "Kişisel zevktir"
+  ],
+  "answer": 0,
+  "explanation": "Felsefe sorgulayıcıdır."
+ },
+ {
+  "id": "sb670",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Felsefede ‘şüphe’ yöntemi kime aittir?",
+  "options": [
+   "Sokrates",
+   "Platon",
+   "Aristoteles",
+   "Descartes",
+   "Thales"
+  ],
+  "answer": 3,
+  "explanation": "Descartes şüpheyi yöntem yaptı."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -57418,6 +58048,381 @@
   ],
   "answer": 0,
   "explanation": "Dalton atom teorisi."
+ },
+ {
+  "id": "fn626",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir araç 36 km/saat hızla giderken bu hız kaç m/s'dir?",
+  "options": [
+   "36",
+   "3,6",
+   "6",
+   "10",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "36 km/h ÷ 3,6 = 10 m/s."
+ },
+ {
+  "id": "fn627",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 m/s hız kaç km/saat'e eşittir?",
+  "options": [
+   "5,5",
+   "36",
+   "72",
+   "20",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "20 · 3,6 = 72."
+ },
+ {
+  "id": "fn628",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Duran bir cisim 4 m/s² ivmeyle 3 saniye hızlanırsa hızı kaç m/s olur?",
+  "options": [
+   "7",
+   "1,3",
+   "16",
+   "12",
+   "43"
+  ],
+  "answer": 3,
+  "explanation": "v = a · t = 4 · 3 = 12."
+ },
+ {
+  "id": "fn629",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 5 m/s² ivmeyle durgun halden hızlanan cisim 4 saniyede kaç m yol alır?",
+  "options": [
+   "10",
+   "40",
+   "80",
+   "25",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "x = ½ a t² = ½ · 5 · 16 = 40."
+ },
+ {
+  "id": "fn630",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Serbest düşen cisim 3 saniyede kaç m düşer? (g = 10)",
+  "options": [
+   "45",
+   "90",
+   "15",
+   "10",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "h = ½ g t² = ½ · 10 · 9 = 45."
+ },
+ {
+  "id": "fn631",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan cismin 3 m/s² ivmelenmesi için gereken net kuvvet kaç N'dur?",
+  "options": [
+   "0,75",
+   "7",
+   "34",
+   "1,3",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "F = m a = 4 · 3 = 12 N."
+ },
+ {
+  "id": "fn632",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Cismin ağırlığı 80 N ise kütlesi kaç kg'dır? (g = 10)",
+  "options": [
+   "800",
+   "70",
+   "0,125",
+   "90",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "m = G / g."
+ },
+ {
+  "id": "fn633",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yer çekimi potansiyel enerjisi hangi nicelikle doğru orantılıdır?",
+  "options": [
+   "Hızla",
+   "Zamanla",
+   "Sıcaklıkla",
+   "Yükseklikle",
+   "Yoğunlukla"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m g h."
+ },
+ {
+  "id": "fn634",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Su ısıtıldığında hacmi ne olur?",
+  "options": [
+   "Değişmez",
+   "Donar",
+   "Sıfır olur",
+   "Genellikle artar",
+   "Azalır"
+  ],
+  "answer": 3,
+  "explanation": "4 °C üzerinde genleşir."
+ },
+ {
+  "id": "fn635",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Suyun en yoğun olduğu sıcaklık kaç °C'dir?",
+  "options": [
+   "4",
+   "100",
+   "0",
+   "10",
+   "-4"
+  ],
+  "answer": 0,
+  "explanation": "4 °C'de yoğunluk en fazladır."
+ },
+ {
+  "id": "fn636",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan embriyosunun anne karnındaki yaklaşık gebelik süresi kaç aydır?",
+  "options": [
+   "7",
+   "6",
+   "3",
+   "9",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Yaklaşık 9 ay sürer."
+ },
+ {
+  "id": "fn637",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bebeğe bağışıklık kazandıran süt hangisidir?",
+  "options": [
+   "Anne sütü",
+   "İnek sütü",
+   "Toz süt",
+   "Keçi sütü",
+   "Meyve suyu"
+  ],
+  "answer": 0,
+  "explanation": "Anne sütünde antikor bulunur."
+ },
+ {
+  "id": "fn638",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda erkek üreme hücresi hangisidir?",
+  "options": [
+   "Yumurta",
+   "Plazma",
+   "Embriyo",
+   "Sperm",
+   "Zigot"
+  ],
+  "answer": 3,
+  "explanation": "Spermler testislerde üretilir."
+ },
+ {
+  "id": "fn639",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Zigot nedir?",
+  "options": [
+   "Döllenmiş yumurta",
+   "Sperm",
+   "Embriyo yok",
+   "Plazma",
+   "Bez"
+  ],
+  "answer": 0,
+  "explanation": "Gametlerin birleşmesiyle oluşur."
+ },
+ {
+  "id": "fn640",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi canlı sınıfında kalp 3 odacıklıdır?",
+  "options": [
+   "Sürüngenler ve kurbağalar",
+   "Kuşlar",
+   "Memeliler",
+   "Balıklar",
+   "Böcekler"
+  ],
+  "answer": 0,
+  "explanation": "Kurbağa 3 odacıklıdır."
+ },
+ {
+  "id": "fn641",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Balıklar neyle solunum yapar?",
+  "options": [
+   "Solungaç",
+   "Soluk borusu",
+   "Akciğer",
+   "Gırtlak",
+   "Deri yalnız"
+  ],
+  "answer": 0,
+  "explanation": "Suda çözünmüş oksijeni alır."
+ },
+ {
+  "id": "fn642",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kuşların kalbi kaç odacıklıdır?",
+  "options": [
+   "1",
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Kuş ve memelilerde 4 odacıktır."
+ },
+ {
+  "id": "fn643",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Balıkların vücut ısısı nasıldır?",
+  "options": [
+   "Çevreye bağlı (soğukkanlı)",
+   "Çok yüksek",
+   "Sürekli artan",
+   "Memeli gibi",
+   "Sabit"
+  ],
+  "answer": 0,
+  "explanation": "Değişken sıcaklıklıdır."
+ },
+ {
+  "id": "fn644",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Çözünürlük hangi faktörle artabilir?",
+  "options": [
+   "Basıncın artmasıyla katılarda",
+   "Sıcaklığın artmasıyla (katılarda)",
+   "Kabıyla",
+   "Rengiyle",
+   "Kapak açmakla"
+  ],
+  "answer": 1,
+  "explanation": "Katılarda genelde sıcaklıkla artar."
+ },
+ {
+  "id": "fn645",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Gazların çözünürlüğü sıcaklıkla nasıl değişir?",
+  "options": [
+   "Artar",
+   "Azalır",
+   "Değişmez",
+   "Çok artar",
+   "Sıfırlanır"
+  ],
+  "answer": 1,
+  "explanation": "Isınan sodada gaz çıkar."
+ },
+ {
+  "id": "fn646",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Çözeltinin derişimi nedir?",
+  "options": [
+   "Kütlesi yalnız",
+   "Rengi",
+   "Sıcaklığı",
+   "Birim hacimdeki çözünen miktarı",
+   "Hacmi"
+  ],
+  "answer": 3,
+  "explanation": "Derişim = çözünen / çözelti."
+ },
+ {
+  "id": "fn647",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangi madde asidik özelliktedir?",
+  "options": [
+   "Kireç suyu",
+   "Çamaşır suyu",
+   "Sabun",
+   "Sirke",
+   "Karbonat"
+  ],
+  "answer": 3,
+  "explanation": "Asetik asit içerir."
+ },
+ {
+  "id": "fn648",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangi madde bazik özelliktedir?",
+  "options": [
+   "Çamaşır suyu",
+   "Sirke",
+   "Limon",
+   "Yoğurt",
+   "Gazoz"
+  ],
+  "answer": 0,
+  "explanation": "Bazik çözeltidir."
+ },
+ {
+  "id": "fn649",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi nötr maddedir?",
+  "options": [
+   "Saf su",
+   "Karbonat",
+   "Limon",
+   "Sabun",
+   "Sirke"
+  ],
+  "answer": 0,
+  "explanation": "pH 7."
+ },
+ {
+  "id": "fn650",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "İndikatör ne işe yarar?",
+  "options": [
+   "Su ısıtmak",
+   "Gaz üretmek",
+   "Metal eritmek",
+   "Asit ve bazı ayırt etmek",
+   "Işık üretmek"
+  ],
+  "answer": 3,
+  "explanation": "Renk değiştirir."
  },
  {
   "id": "fg001",
