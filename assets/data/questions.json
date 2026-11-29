@@ -11850,6 +11850,336 @@
   "explanation": "Belki olasılık bildirir."
  },
  {
+  "id": "tr791",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Dün çok yorulmuşum.\" cümlesinde hangi zaman vardır?",
+  "options": [
+   "Şimdiki zaman",
+   "Duyulan geçmiş zaman",
+   "Geniş zaman",
+   "Gelecek zaman",
+   "Görülen geçmiş zaman"
+  ],
+  "answer": 1,
+  "explanation": "-miş duyulan geçmiş zamandır."
+ },
+ {
+  "id": "tr792",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Her gün koşarım.\" cümlesinde hangi zaman vardır?",
+  "options": [
+   "Duyulan geçmiş",
+   "Geniş zaman",
+   "Gelecek zaman",
+   "Görülen geçmiş zaman",
+   "Şimdiki zaman"
+  ],
+  "answer": 1,
+  "explanation": "-r geniş zaman ekidir."
+ },
+ {
+  "id": "tr793",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelsin.\" fiili hangi kipte?",
+  "options": [
+   "Gereklilik",
+   "Emir kipi",
+   "Geniş zaman",
+   "İstek",
+   "Dilek-şart"
+  ],
+  "answer": 1,
+  "explanation": "Üçüncü kişiye emirdir."
+ },
+ {
+  "id": "tr794",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gidelim.\" fiili hangi kipte?",
+  "options": [
+   "Emir",
+   "Şart",
+   "Gereklilik",
+   "Geniş zaman",
+   "İstek kipi"
+  ],
+  "answer": 4,
+  "explanation": "-elim istek ekidir."
+ },
+ {
+  "id": "tr795",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelmeli.\" fiili hangi kipte?",
+  "options": [
+   "Gereklilik kipi",
+   "Şart",
+   "Geniş zaman",
+   "İstek",
+   "Emir"
+  ],
+  "answer": 0,
+  "explanation": "-meli gereklilik bildirir."
+ },
+ {
+  "id": "tr796",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelse.\" fiili hangi kipte?",
+  "options": [
+   "Dilek-şart kipi",
+   "Gereklilik",
+   "Geniş zaman",
+   "İstek",
+   "Emir"
+  ],
+  "answer": 0,
+  "explanation": "-se dilek-şart ekidir."
+ },
+ {
+  "id": "tr797",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Yaz-ıl-dı\" sözcüğünde -ıl eki hangi çatıyı yapar?",
+  "options": [
+   "İşteş",
+   "Dönüşlü",
+   "Ettirgen",
+   "Edilgen çatı",
+   "Etken çatı"
+  ],
+  "answer": 3,
+  "explanation": "-ıl edilgen çatı ekidir."
+ },
+ {
+  "id": "tr798",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Yaz-dır-dı\" sözcüğünde -dır eki hangi çatıyı yapar?",
+  "options": [
+   "Etken",
+   "Edilgen",
+   "Ettirgen çatı",
+   "Dönüşlü",
+   "İşteş"
+  ],
+  "answer": 2,
+  "explanation": "-dır ettirgen çatı ekidir."
+ },
+ {
+  "id": "tr799",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gül-üş-tü\" sözcüğünde -üş eki hangi çatıyı yapar?",
+  "options": [
+   "İşteş çatı",
+   "Dönüşlü",
+   "Edilgen",
+   "Etken",
+   "Ettirgen"
+  ],
+  "answer": 0,
+  "explanation": "-ış işteş çatı ekidir."
+ },
+ {
+  "id": "tr800",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Yıkandı\" fiilinde -n eki hangi çatıyı yapar?",
+  "options": [
+   "Etken",
+   "Ettirgen",
+   "İşteş",
+   "Dönüşlü çatı",
+   "Edilgen"
+  ],
+  "answer": 3,
+  "explanation": "-n dönüşlü çatı ekidir."
+ },
+ {
+  "id": "tr801",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ali kitabı okudu.\" cümlesinin çatısı nedir?",
+  "options": [
+   "Dönüşlü",
+   "İşteş",
+   "Ettirgen",
+   "Etken",
+   "Edilgen"
+  ],
+  "answer": 3,
+  "explanation": "Özne eylemi yapmıştır."
+ },
+ {
+  "id": "tr802",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kitap okundu.\" cümlesinin çatısı nedir?",
+  "options": [
+   "Ettirgen",
+   "Dönüşlü",
+   "Edilgen",
+   "İşteş",
+   "Etken"
+  ],
+  "answer": 2,
+  "explanation": "Özne belli değil."
+ },
+ {
+  "id": "tr803",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Alıntılarda ve özel anlamlı sözcüklerde hangi işaret kullanılır?",
+  "options": [
+   "Kesme",
+   "Tırnak işareti",
+   "Virgül",
+   "Ünlem",
+   "Soru işareti"
+  ],
+  "answer": 1,
+  "explanation": "Tırnak işareti kullanılır."
+ },
+ {
+  "id": "tr804",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Yarım bırakılan cümlelerde hangi işaret kullanılır?",
+  "options": [
+   "Ünlem",
+   "Üç nokta",
+   "Kesme",
+   "Nokta",
+   "Virgül"
+  ],
+  "answer": 1,
+  "explanation": "Üç nokta kullanılır."
+ },
+ {
+  "id": "tr805",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle içinde sıralı eş görevli sözcüklerden sonra hangi işaret kullanılır?",
+  "options": [
+   "Nokta",
+   "Ünlem",
+   "Virgül",
+   "İki nokta",
+   "Soru"
+  ],
+  "answer": 2,
+  "explanation": "Virgül ayırır."
+ },
+ {
+  "id": "tr806",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Taş\" sözcüğü hangi anlamda mecaz olarak kullanılmıştır?",
+  "options": [
+   "Taş duvar",
+   "Taş merdiven",
+   "Taş gibi adam",
+   "Taş ev",
+   "Taş yol"
+  ],
+  "answer": 2,
+  "explanation": "Taş gibi adam duygusuz anlamındadır."
+ },
+ {
+  "id": "tr807",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Altın\" sözcüğü hangi cümlede mecazdır?",
+  "options": [
+   "Altın bilezik taktı.",
+   "Altın yüzük aldı.",
+   "Altın gibi bir kalbi var.",
+   "Altın madeni açıldı.",
+   "Altın fiyatı arttı."
+  ],
+  "answer": 2,
+  "explanation": "Değerli anlamında mecazdır."
+ },
+ {
+  "id": "tr808",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Aslan\" sözcüğü hangi cümlede mecazdır?",
+  "options": [
+   "Aslan kükredi.",
+   "Aslan avlandı.",
+   "Maçın aslanı oydu.",
+   "Aslan kafeste.",
+   "Aslan ormanda yaşar."
+  ],
+  "answer": 2,
+  "explanation": "Cesur kişi anlamındadır."
+ },
+ {
+  "id": "tr809",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Su\" sözcüğü hangi cümlede mecazdır?",
+  "options": [
+   "Su kaynadı.",
+   "Su soğudu.",
+   "Su içtim.",
+   "Su döküldü.",
+   "İşler suya düştü."
+  ],
+  "answer": 4,
+  "explanation": "İşler bozuldu anlamındadır."
+ },
+ {
+  "id": "tr810",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Kalp\" sözcüğü hangi cümlede gerçek anlamdadır?",
+  "options": [
+   "Kalbimi çaldı.",
+   "Kalpten sevdi.",
+   "Kalbi temiz biri.",
+   "Kalp kanı pompalar.",
+   "Kalbi kırıldı."
+  ],
+  "answer": 3,
+  "explanation": "Organ anlamındadır."
+ },
+ {
+  "id": "tr811",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Yol\" sözcüğü hangi cümlede mecazdır?",
+  "options": [
+   "Asfalt yol yenilendi.",
+   "Yol uzundu.",
+   "Yolda yürüdük.",
+   "Bu iş için yol göster.",
+   "Yola çıktık."
+  ],
+  "answer": 3,
+  "explanation": "Yöntem anlamındadır."
+ },
+ {
+  "id": "tr812",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sıkıcı\" sözcüğünün eş anlamlısı hangisidir?",
+  "options": [
+   "Eğlenceli",
+   "Bunaltıcı",
+   "Hareketli",
+   "Neşeli",
+   "Coşkulu"
+  ],
+  "answer": 1,
+  "explanation": "Sıkıcı bunaltıcıdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -55590,6 +55920,246 @@
   "explanation": "Sosyoloji toplumu inceler."
  },
  {
+  "id": "sb915",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti ne zaman kurulmuştur (yaklaşık)?",
+  "options": [
+   "1453",
+   "1071",
+   "1299",
+   "1326",
+   "1517"
+  ],
+  "answer": 2,
+  "explanation": "Osmanlı 1299'da kurulmuştur."
+ },
+ {
+  "id": "sb916",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın Bursa'yı fethettiği yıl hangisidir?",
+  "options": [
+   "1299",
+   "1453",
+   "1389",
+   "1326",
+   "1361"
+  ],
+  "answer": 3,
+  "explanation": "Bursa 1326'da alındı."
+ },
+ {
+  "id": "sb917",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fatih Sultan Mehmed'in İstanbul'un fethinden sonra yaptırdığı külliye hangisidir?",
+  "options": [
+   "Fatih Külliyesi",
+   "Süleymaniye",
+   "Selimiye",
+   "Beyazıt",
+   "Sultanahmet"
+  ],
+  "answer": 0,
+  "explanation": "Fatih Külliyesi İstanbul'dadır."
+ },
+ {
+  "id": "sb918",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da kapitülasyonları ilk veren padişah kimdir (1535)?",
+  "options": [
+   "II. Selim",
+   "III. Murat",
+   "Fatih",
+   "Yavuz",
+   "Kanuni Sultan Süleyman"
+  ],
+  "answer": 4,
+  "explanation": "1535'te Fransa'ya verildi."
+ },
+ {
+  "id": "sb919",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kanuni Sultan Süleyman Avrupa'da hangi lakapla anılır?",
+  "options": [
+   "Yıldırım",
+   "Cesur",
+   "Gazi",
+   "Muhteşem",
+   "Fatih"
+  ],
+  "answer": 3,
+  "explanation": "Avrupa'da 'Muhteşem' denilir."
+ },
+ {
+  "id": "sb920",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın toprak kaybetmeye başladığı ilk antlaşma hangisidir?",
+  "options": [
+   "Küçük Kaynarca",
+   "Karlofça",
+   "Zitvatoruk",
+   "Edirne",
+   "Pasarofça"
+  ],
+  "answer": 1,
+  "explanation": "Karlofça 1699'dur."
+ },
+ {
+  "id": "sb921",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kırım Savaşı hangi yıllarda yapılmıştır?",
+  "options": [
+   "1853-1856",
+   "1914-1918",
+   "1877-1878",
+   "1789-1793",
+   "1912-1913"
+  ],
+  "answer": 0,
+  "explanation": "Kırım Savaşı 1853-1856'dır."
+ },
+ {
+  "id": "sb922",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin yüzölçümü yaklaşık kaç km²'dir?",
+  "options": [
+   "1 milyon",
+   "783 bin",
+   "300 bin",
+   "500 bin",
+   "650 bin"
+  ],
+  "answer": 1,
+  "explanation": "Yaklaşık 783.562 km²'dir."
+ },
+ {
+  "id": "sb923",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin enlem aralığı hangisidir?",
+  "options": [
+   "50° - 56° K",
+   "42° - 48° K",
+   "36° - 42° Kuzey",
+   "30° - 36° K",
+   "20° - 26° K"
+  ],
+  "answer": 2,
+  "explanation": "36° ile 42° kuzey enlemleri arasındadır."
+ },
+ {
+  "id": "sb924",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin boylam aralığı hangisidir?",
+  "options": [
+   "50° - 60° D",
+   "0° - 10° D",
+   "26° - 45° Doğu",
+   "10° - 20° D",
+   "60° - 70° D"
+  ],
+  "answer": 2,
+  "explanation": "26° ile 45° doğu boylamları arasındadır."
+ },
+ {
+  "id": "sb925",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangisi dünyadaki en uzun dağ silsilesidir?",
+  "options": [
+   "Kaçkar",
+   "Himalayalar",
+   "Alpler",
+   "Toroslar",
+   "And Dağları"
+  ],
+  "answer": 4,
+  "explanation": "And Dağları 7000 km uzunluğundadır."
+ },
+ {
+  "id": "sb926",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Sahra Çölü hangi kıtadadır?",
+  "options": [
+   "Avustralya",
+   "Afrika",
+   "Amerika",
+   "Avrupa",
+   "Asya"
+  ],
+  "answer": 1,
+  "explanation": "Sahra Afrika'dadır."
+ },
+ {
+  "id": "sb927",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. İbrahim'in oğulları kimlerdir?",
+  "options": [
+   "İsmail ve İshak",
+   "Davut ve Süleyman",
+   "Yusuf ve Yakup",
+   "Musa ve Harun",
+   "Zekeriya ve Yahya"
+  ],
+  "answer": 0,
+  "explanation": "İsmail ve İshak peygamberlerdir."
+ },
+ {
+  "id": "sb928",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Tevrat hangi peygambere indirilmiştir?",
+  "options": [
+   "Hz. İbrahim",
+   "Hz. Muhammed",
+   "Hz. Musa",
+   "Hz. İsa",
+   "Hz. Davut"
+  ],
+  "answer": 2,
+  "explanation": "Tevrat Musa'ya verildi."
+ },
+ {
+  "id": "sb929",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İncil hangi peygambere indirilmiştir?",
+  "options": [
+   "Hz. Davut",
+   "Hz. Nuh",
+   "Hz. İsa",
+   "Hz. Yusuf",
+   "Hz. Musa"
+  ],
+  "answer": 2,
+  "explanation": "İncil İsa'ya verildi."
+ },
+ {
+  "id": "sb930",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İslam felsefesinde \"Şeyhürreis\" olarak anılan kimdir?",
+  "options": [
+   "Gazali",
+   "Kindi",
+   "Farabi",
+   "İbn Rüşd",
+   "İbn Sina"
+  ],
+  "answer": 4,
+  "explanation": "İbn Sina Şeyhürreis olarak anılır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -69583,6 +70153,321 @@
   ],
   "answer": 1,
   "explanation": "Beyin sinir sisteminin merkezidir."
+ },
+ {
+  "id": "fn934",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "240 m yolu 12 saniyede alan cismin hızı kaç m/s'dir?",
+  "options": [
+   "2880",
+   "228",
+   "0,05",
+   "20",
+   "252"
+  ],
+  "answer": 3,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn935",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun halden 2 m/s² ivmeyle hızlanan cismin 6 saniye sonra hızı kaç m/s'dir?",
+  "options": [
+   "3",
+   "12",
+   "8",
+   "4",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "v = a · t."
+ },
+ {
+  "id": "fn936",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 10 kg olan cisme 50 N net kuvvet uygulanırsa ivme kaç m/s² olur?",
+  "options": [
+   "0,2",
+   "5",
+   "500",
+   "60",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "a = F / m."
+ },
+ {
+  "id": "fn937",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yatay sürtünmesiz zeminde cisme kuvvet uygulanırsa ne olur?",
+  "options": [
+   "İvmelenir",
+   "Yavaşlar",
+   "Sabit hızla gider",
+   "Durur",
+   "Etkilenmez"
+  ],
+  "answer": 0,
+  "explanation": "Net kuvvet ivme oluşturur."
+ },
+ {
+  "id": "fn938",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hareketli bir cismin kinetik enerjisi hızı iki katına çıkınca kaç katına çıkar?",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ek hızın karesiyle orantılıdır."
+ },
+ {
+  "id": "fn939",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin yüksekliği iki katına çıkarsa potansiyel enerjisi kaç katına çıkar?",
+  "options": [
+   "8",
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ep yükseklikle doğru orantılıdır."
+ },
+ {
+  "id": "fn940",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik direnci hangi birimle ölçülür?",
+  "options": [
+   "Volt",
+   "Watt",
+   "Joule",
+   "Ohm",
+   "Amper"
+  ],
+  "answer": 3,
+  "explanation": "Direnç birimi ohmdur."
+ },
+ {
+  "id": "fn941",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektriksel potansiyel farkın birimi nedir?",
+  "options": [
+   "Watt",
+   "Ohm",
+   "Newton",
+   "Amper",
+   "Volt"
+  ],
+  "answer": 4,
+  "explanation": "Gerilim voltla ölçülür."
+ },
+ {
+  "id": "fn942",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik gücü P için bağıntı hangisidir?",
+  "options": [
+   "P = V + I",
+   "P = V · I",
+   "P = V − I",
+   "P = I / V",
+   "P = V / I"
+  ],
+  "answer": 1,
+  "explanation": "Güç gerilim ile akımın çarpımıdır."
+ },
+ {
+  "id": "fn943",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 V ve 2 A için elektriksel güç kaç W'tır?",
+  "options": [
+   "10",
+   "0,17",
+   "14",
+   "24",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn944",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir elementin tek tür atomdan oluştuğunu söyleyen ifade hangisidir?",
+  "options": [
+   "Element saf maddedir",
+   "Element alaşımdır",
+   "Element çözeltidir",
+   "Element bileşiktir",
+   "Element karışımdır"
+  ],
+  "answer": 0,
+  "explanation": "Element tek tür atomdan oluşur."
+ },
+ {
+  "id": "fn945",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kimyasal tepkimede korunan nedir?",
+  "options": [
+   "Renk",
+   "Hacim",
+   "Toplam kütle",
+   "Molekül sayısı",
+   "Madde hâli"
+  ],
+  "answer": 2,
+  "explanation": "Kütlenin korunumu yasasıdır."
+ },
+ {
+  "id": "fn946",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlenin korunumu yasasını kim bulmuştur?",
+  "options": [
+   "Dalton",
+   "Lavoisier",
+   "Bohr",
+   "Mendeleyev",
+   "Rutherford"
+  ],
+  "answer": 1,
+  "explanation": "Lavoisier kütlenin korunumunu bulmuştur."
+ },
+ {
+  "id": "fn947",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik cetveli hazırlayan bilim insanı kimdir?",
+  "options": [
+   "Dalton",
+   "Curie",
+   "Bohr",
+   "Lavoisier",
+   "Mendeleyev"
+  ],
+  "answer": 4,
+  "explanation": "Mendeleyev periyodik cetveli düzenledi."
+ },
+ {
+  "id": "fn948",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom modelinde elektronların çekirdek etrafında katmanlarda döndüğünü öneren bilim insanı kimdir?",
+  "options": [
+   "Thomson",
+   "Rutherford",
+   "Dalton",
+   "Mendeleyev",
+   "Bohr"
+  ],
+  "answer": 4,
+  "explanation": "Bohr atom modelidir."
+ },
+ {
+  "id": "fn949",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Nötronu keşfeden bilim insanı kimdir?",
+  "options": [
+   "Chadwick",
+   "Rutherford",
+   "Thomson",
+   "Bohr",
+   "Dalton"
+  ],
+  "answer": 0,
+  "explanation": "Nötronu Chadwick buldu."
+ },
+ {
+  "id": "fn950",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "DNA'daki bazlardan biri hangisidir?",
+  "options": [
+   "Vitamin",
+   "Nişasta",
+   "Adenin",
+   "Selüloz",
+   "Glikoz"
+  ],
+  "answer": 2,
+  "explanation": "A, T, G, C bazları vardır."
+ },
+ {
+  "id": "fn951",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Proteinlerin yapı taşı nedir?",
+  "options": [
+   "Yağ asidi",
+   "Nişasta",
+   "Vitamin",
+   "Glikoz",
+   "Amino asit"
+  ],
+  "answer": 4,
+  "explanation": "Proteinler amino asitlerden oluşur."
+ },
+ {
+  "id": "fn952",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Enerji veren temel besin hangisidir?",
+  "options": [
+   "Mineral",
+   "Lif",
+   "Karbonhidrat",
+   "Su",
+   "Vitamin"
+  ],
+  "answer": 2,
+  "explanation": "Karbonhidratlar enerji sağlar."
+ },
+ {
+  "id": "fn953",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Vücut dokularının yapım ve onarımında görevli besin hangisidir?",
+  "options": [
+   "Vitamin",
+   "Karbonhidrat",
+   "Lif",
+   "Protein",
+   "Su"
+  ],
+  "answer": 3,
+  "explanation": "Proteinler yapıcı besindir."
+ },
+ {
+  "id": "fn954",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sera etkisini artıran gaz hangisidir?",
+  "options": [
+   "Helyum",
+   "Oksijen",
+   "Karbondioksit",
+   "Azot",
+   "Argon"
+  ],
+  "answer": 2,
+  "explanation": "CO₂ sera gazıdır."
  },
  {
   "id": "fg001",
