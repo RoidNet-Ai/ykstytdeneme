@@ -8040,6 +8040,276 @@
   "explanation": "Aktarılan söz tırnak içindedir."
  },
  {
+  "id": "tr537",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çok güzel şiirler yazıyor.” cümlesinde nesne hangisidir?",
+  "options": [
+   "Çok",
+   "Güzel",
+   "Şiirler yazıyor",
+   "Çok güzel şiirler",
+   "Yazıyor"
+  ],
+  "answer": 3,
+  "explanation": "Ne yazıyor? Şiirler."
+ },
+ {
+  "id": "tr538",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Öğretmen derse girdi.” cümlesindeki dolaylı tümleç hangisidir?",
+  "options": [
+   "Öğretmen derse",
+   "Öğretmen",
+   "Derse",
+   "Girdi",
+   "Yok"
+  ],
+  "answer": 2,
+  "explanation": "Yönelme hali alır."
+ },
+ {
+  "id": "tr539",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bahçede çiçekler açıyor.” cümlesinde yer tamlayıcısı hangisidir?",
+  "options": [
+   "Yok",
+   "Bahçede",
+   "Bahçede çiçekler",
+   "Açıyor",
+   "Çiçekler"
+  ],
+  "answer": 1,
+  "explanation": "Bulunma hali alan tümleç."
+ },
+ {
+  "id": "tr540",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gökyüzünde yıldızlar parlıyordu.” cümlesinde özne hangisidir?",
+  "options": [
+   "Yok",
+   "Gökyüzünde",
+   "Parlıyordu",
+   "Yıldızlar",
+   "Gökyüzünde yıldızlar"
+  ],
+  "answer": 3,
+  "explanation": "Eylemi yapan."
+ },
+ {
+  "id": "tr541",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi sıfat tamlamasıdır?",
+  "options": [
+   "Okul çantası",
+   "Ev kapısı",
+   "Masa ayağı",
+   "Mavi gökyüzü",
+   "Gökyüzünün rengi"
+  ],
+  "answer": 3,
+  "explanation": "Mavi niteleyen sıfattır."
+ },
+ {
+  "id": "tr542",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi isim tamlamasıdır?",
+  "options": [
+   "Mavi gök",
+   "Güzel çiçek",
+   "Okulun bahçesi",
+   "Yüksek dağ",
+   "Büyük ev"
+  ],
+  "answer": 2,
+  "explanation": "İlgi ve iyelik ekli tamlama."
+ },
+ {
+  "id": "tr543",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ağaç gövdesi” hangi tamlamadır?",
+  "options": [
+   "Takılı",
+   "Sıfat",
+   "Takısız isim tamlaması",
+   "Zarf",
+   "Bağlaç"
+  ],
+  "answer": 2,
+  "explanation": "İlgi eki yok, iyelik eki var."
+ },
+ {
+  "id": "tr544",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Zıt anlamlı sözcük çifti hangisidir?",
+  "options": [
+   "Hızlı - süratli",
+   "Uzun - kısa",
+   "Büyük - iri",
+   "Güzel - hoş",
+   "Cesur - yürekli"
+  ],
+  "answer": 1,
+  "explanation": "Karşıt anlamlıdır."
+ },
+ {
+  "id": "tr545",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Eş anlamlı sözcük çifti hangisidir?",
+  "options": [
+   "Siyah - beyaz",
+   "Sıcak - soğuk",
+   "Uzun - kısa",
+   "Gece - gündüz",
+   "Hızlı - süratli"
+  ],
+  "answer": 4,
+  "explanation": "Aynı anlamdadır."
+ },
+ {
+  "id": "tr546",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Yüzüm gül gibi açıldı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Karşıtlık",
+   "Abartma",
+   "Tekrir",
+   "Benzetme",
+   "Konuşturma"
+  ],
+  "answer": 3,
+  "explanation": "Gibi ile yapılmıştır."
+ },
+ {
+  "id": "tr547",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gökyüzü ağladı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Kişileştirme",
+   "Konuşturma",
+   "Abartma",
+   "Karşıtlık"
+  ],
+  "answer": 1,
+  "explanation": "Gökyüzüne insan davranışı verilmiştir."
+ },
+ {
+  "id": "tr548",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ağaçlar fısıldaşıyordu.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Abartma",
+   "Kişileştirme",
+   "Mübalağa",
+   "Karşıtlık",
+   "Benzetme"
+  ],
+  "answer": 1,
+  "explanation": "Fısıldaşma insana özgüdür."
+ },
+ {
+  "id": "tr549",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Bin kez söyledim.” sözünde hangi söz sanatı vardır?",
+  "options": [
+   "Kişileştirme",
+   "Karşıtlık",
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "answer": 3,
+  "explanation": "Gerçeğin aşırı büyütülmesi."
+ },
+ {
+  "id": "tr550",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Sıcak-soğuk, uzun-kısa” sözlerinde hangi söz sanatı vardır?",
+  "options": [
+   "Karşıtlık (tezat)",
+   "Abartma",
+   "Kişileştirme",
+   "Konuşturma",
+   "Benzetme"
+  ],
+  "answer": 0,
+  "explanation": "Zıt kavramlar yan yana."
+ },
+ {
+  "id": "tr551",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerden hangisi nesnel yargıdır?",
+  "options": [
+   "Bu şehir çok güzel.",
+   "Bu yemek lezzetli.",
+   "Türkiye'nin başkenti Ankara'dır.",
+   "Bu müzik harika.",
+   "Bu film sıkıcıydı."
+  ],
+  "answer": 2,
+  "explanation": "Doğrulanabilir bilgi."
+ },
+ {
+  "id": "tr552",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdaki cümlelerden hangisi öznel yargıdır?",
+  "options": [
+   "Kitap Türkçedir.",
+   "Bu kitabı çok sevdim.",
+   "Kitap 2020'de çıktı.",
+   "Kitabın yazarı Ali'dir.",
+   "Kitap 200 sayfadır."
+  ],
+  "answer": 1,
+  "explanation": "Kişisel duygudur."
+ },
+ {
+  "id": "tr553",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde tırnak işareti gereklidir?",
+  "options": [
+   "Ali “Geliyorum” dedi.",
+   "Ali sordu.",
+   "Ali okudu.",
+   "Ali geldi.",
+   "Ali eve gitti."
+  ],
+  "answer": 0,
+  "explanation": "Aktarma vardır."
+ },
+ {
+  "id": "tr554",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Eksiltili cümlelerde hangi işaret kullanılabilir?",
+  "options": [
+   "Tırnak",
+   "Soru işareti",
+   "Kesme işareti",
+   "Üç nokta",
+   "Parantez"
+  ],
+  "answer": 3,
+  "explanation": "Anlatılmak istenen eksik bırakılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -47415,6 +47685,366 @@
   "explanation": "Eleştirel felsefe."
  },
  {
+  "id": "sb624",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İlk Türk devletlerinde yönetimde danışma meclisinin adı nedir?",
+  "options": [
+   "Senato",
+   "Kabine",
+   "Meşvere yalnız",
+   "Divan",
+   "Kurultay"
+  ],
+  "answer": 4,
+  "explanation": "Hükümdar kurultayda danışırdı."
+ },
+ {
+  "id": "sb625",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerde hükümdarlığın dayandığı anlayış nedir?",
+  "options": [
+   "Kut anlayışı",
+   "Miras sistemi yok",
+   "Fetih hakkı",
+   "Seçim",
+   "Anayasa"
+  ],
+  "answer": 0,
+  "explanation": "Hükümdarlık tanrıdan gelirdi."
+ },
+ {
+  "id": "sb626",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerde töre ne demektir?",
+  "options": [
+   "Din kitabı",
+   "Ordu",
+   "Yazısız hukuk kuralları",
+   "Eğitim",
+   "Vergi"
+  ],
+  "answer": 2,
+  "explanation": "Töre devletin kanunudur."
+ },
+ {
+  "id": "sb627",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Uygurlar hangi dinleri kabul etmiştir?",
+  "options": [
+   "Hristiyanlık",
+   "Şamanizm yalnız",
+   "Maniheizm ve Budizm",
+   "Yahudilik",
+   "İslam"
+  ],
+  "answer": 2,
+  "explanation": "Uygurlar Mani ve Buda dinini benimsedi."
+ },
+ {
+  "id": "sb628",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Göktürkler ile ilgili Bilge Kağan yazıtlarını yazdıran kişi kimdir?",
+  "options": [
+   "Alparslan",
+   "Bilge Kağan",
+   "Kürşad",
+   "Tuğrul",
+   "Mete"
+  ],
+  "answer": 1,
+  "explanation": "Orhun Yazıtları."
+ },
+ {
+  "id": "sb629",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Hun Devleti'nin ilk büyük hükümdarı kimdir?",
+  "options": [
+   "Bilge",
+   "Kürşad",
+   "Mete (Mao-Tun)",
+   "Attila",
+   "Tonyukuk"
+  ],
+  "answer": 2,
+  "explanation": "Mete Han devleti güçlendirdi."
+ },
+ {
+  "id": "sb630",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Avrupa Hun Devleti'nin hükümdarı kimdir?",
+  "options": [
+   "Attila",
+   "Tonyukuk",
+   "Mete",
+   "Bilge",
+   "Kürşad"
+  ],
+  "answer": 0,
+  "explanation": "Avrupa Hunları lideri Attila'dır."
+ },
+ {
+  "id": "sb631",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin İslamiyet'i kitlesel kabulü ilk olarak hangi devlette gerçekleşmiştir?",
+  "options": [
+   "Hunlar",
+   "Karahanlılar",
+   "Avarlar",
+   "Uygurlar",
+   "Göktürkler"
+  ],
+  "answer": 1,
+  "explanation": "Satuk Buğra Han."
+ },
+ {
+  "id": "sb632",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Battal Gazi hangi dönemle ilişkilidir?",
+  "options": [
+   "Cumhuriyet",
+   "Lale Devri",
+   "Fetret",
+   "Tanzimat",
+   "Anadolu'ya erken Türk akınları"
+  ],
+  "answer": 4,
+  "explanation": "Halk kahramanı olarak anılır."
+ },
+ {
+  "id": "sb633",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu'nun Türkleşmesinde etkili olan en önemli savaş hangisidir?",
+  "options": [
+   "Malazgirt",
+   "Mohaç",
+   "Kosova",
+   "Varna",
+   "Preveze"
+  ],
+  "answer": 0,
+  "explanation": "1071."
+ },
+ {
+  "id": "sb634",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Selçuklu Devleti'nin başkenti hangi şehirdir?",
+  "options": [
+   "Konya",
+   "Ankara",
+   "Bursa",
+   "Sivas",
+   "İznik"
+  ],
+  "answer": 0,
+  "explanation": "Anadolu Selçuklu başkenti Konya."
+ },
+ {
+  "id": "sb635",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'da Türkçe konuşulan ülkelerden biri hangisidir?",
+  "options": [
+   "Ermenistan",
+   "Gürcistan",
+   "Rusya",
+   "İran",
+   "Azerbaycan"
+  ],
+  "answer": 4,
+  "explanation": "Azerbaycan Türkçesi."
+ },
+ {
+  "id": "sb636",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kafkasya'da yer alan ülke hangisidir?",
+  "options": [
+   "Mısır",
+   "Gürcistan",
+   "Kazakistan",
+   "Pakistan",
+   "Hindistan"
+  ],
+  "answer": 1,
+  "explanation": "Gürcistan Kafkasya'dadır."
+ },
+ {
+  "id": "sb637",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Orta Asya'da yer alan ülke hangisidir?",
+  "options": [
+   "Azerbaycan",
+   "Yunanistan",
+   "Mısır",
+   "Kazakistan",
+   "Gürcistan"
+  ],
+  "answer": 3,
+  "explanation": "Kazakistan Orta Asya'dadır."
+ },
+ {
+  "id": "sb638",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Avrupa'nın en kalabalık ülkesi (Rusya hariç) hangisidir?",
+  "options": [
+   "Polonya",
+   "İspanya",
+   "Almanya",
+   "Fransa",
+   "İtalya"
+  ],
+  "answer": 2,
+  "explanation": "Almanya nüfusça öndedir."
+ },
+ {
+  "id": "sb639",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Japonya hangi kıtadadır?",
+  "options": [
+   "Avrupa",
+   "Avustralya",
+   "Amerika",
+   "Afrika",
+   "Asya"
+  ],
+  "answer": 4,
+  "explanation": "Doğu Asya'da bir ada ülkesidir."
+ },
+ {
+  "id": "sb640",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Brezilya hangi kıtadadır?",
+  "options": [
+   "Güney Amerika",
+   "Avrupa",
+   "Asya",
+   "Afrika",
+   "Kuzey Amerika"
+  ],
+  "answer": 0,
+  "explanation": "Güney Amerika'nın en büyük ülkesi."
+ },
+ {
+  "id": "sb641",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünyanın en soğuk kıtası hangisidir?",
+  "options": [
+   "Antarktika",
+   "Afrika",
+   "Amerika",
+   "Avrupa",
+   "Asya"
+  ],
+  "answer": 0,
+  "explanation": "Antarktika buzullarla kaplıdır."
+ },
+ {
+  "id": "sb642",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İklim ile hava durumu arasındaki fark nedir?",
+  "options": [
+   "Hava durumu yıllık",
+   "Fark yok",
+   "Aynı şey",
+   "İklim kısa süreli",
+   "İklim uzun süreli, hava durumu kısa süreli"
+  ],
+  "answer": 4,
+  "explanation": "İklim uzun dönem ortalamasıdır."
+ },
+ {
+  "id": "sb643",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Nuh'un gemisi neyi simgeler?",
+  "options": [
+   "Savaş",
+   "Ticaret",
+   "Eğitim",
+   "Kurtuluş",
+   "Yolculuk yalnız"
+  ],
+  "answer": 3,
+  "explanation": "İnananlar kurtulur."
+ },
+ {
+  "id": "sb644",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur'an'ın indirildiği dil nedir?",
+  "options": [
+   "Farsça",
+   "Türkçe",
+   "Latince",
+   "Arapça",
+   "İbranice"
+  ],
+  "answer": 3,
+  "explanation": "Kur'an Arapça indirilmiştir."
+ },
+ {
+  "id": "sb645",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aydınlanma Çağı'nın temel vurgusu nedir?",
+  "options": [
+   "Din yalnız",
+   "Gelenek",
+   "Akıl",
+   "Mitoloji",
+   "Korku"
+  ],
+  "answer": 2,
+  "explanation": "Aklın rehberliği."
+ },
+ {
+  "id": "sb646",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilimsel devrimde güneş merkezli sistemi öneren kimdir?",
+  "options": [
+   "Kopernik",
+   "Newton",
+   "Aristoteles",
+   "Galileo",
+   "Kepler"
+  ],
+  "answer": 0,
+  "explanation": "Heliosentrik model."
+ },
+ {
+  "id": "sb647",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Yerçekimi yasasını formüle eden bilim insanı kimdir?",
+  "options": [
+   "Einstein",
+   "Newton",
+   "Kopernik",
+   "Galileo",
+   "Kepler"
+  ],
+  "answer": 1,
+  "explanation": "Newton."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -56413,6 +57043,381 @@
   ],
   "answer": 4,
   "explanation": "Avogadro sayısıdır."
+ },
+ {
+  "id": "fn601",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangi renk ışığın dalga boyu en uzundur?",
+  "options": [
+   "Yeşil",
+   "Kırmızı",
+   "Mor",
+   "Sarı",
+   "Mavi"
+  ],
+  "answer": 1,
+  "explanation": "Kırmızının dalga boyu en uzun, frekansı en küçüktür."
+ },
+ {
+  "id": "fn602",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangi renk ışığın frekansı en büyüktür?",
+  "options": [
+   "Sarı",
+   "Yeşil",
+   "Turuncu",
+   "Kırmızı",
+   "Mor"
+  ],
+  "answer": 4,
+  "explanation": "Mor ışığın frekansı en büyüktür."
+ },
+ {
+  "id": "fn603",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Cisimlerin renkli görünmesinin nedeni nedir?",
+  "options": [
+   "Hareket etmeleri",
+   "Kendi ışık yaymaları",
+   "Isınmaları",
+   "Belli renkleri yansıtmaları",
+   "Hepsini soğurmaları"
+  ],
+  "answer": 3,
+  "explanation": "Cisim yansıttığı renkte görünür."
+ },
+ {
+  "id": "fn604",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Siyah cisim ışığı nasıl etkiler?",
+  "options": [
+   "Işık üretir",
+   "Hiç etkilemez",
+   "Hepsini geçirir",
+   "Çoğunu yansıtır",
+   "Çoğunu soğurur"
+  ],
+  "answer": 4,
+  "explanation": "Siyah ışığı soğurur."
+ },
+ {
+  "id": "fn605",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Beyaz cisim ışığı nasıl etkiler?",
+  "options": [
+   "Işık üretir",
+   "Yutar",
+   "Hepsini geçirir",
+   "Çoğunu yansıtır",
+   "Çoğunu soğurur"
+  ],
+  "answer": 3,
+  "explanation": "Beyaz cisim ışığı yansıtır."
+ },
+ {
+  "id": "fn606",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Saydam madde için hangisi doğrudur?",
+  "options": [
+   "Işığı tamamen soğurur",
+   "Işığı üretir",
+   "Işığı yansıtmaz hiç",
+   "Işığı geçirir",
+   "Isıyı yok eder"
+  ],
+  "answer": 3,
+  "explanation": "Cam saydamdır."
+ },
+ {
+  "id": "fn607",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik yüklü bir cismin çevresinde ne oluşur?",
+  "options": [
+   "Işık alanı",
+   "Çekim alanı yok",
+   "Elektrik alanı",
+   "Manyetik alan yalnız",
+   "Ses alanı"
+  ],
+  "answer": 2,
+  "explanation": "Yük elektrik alanı oluşturur."
+ },
+ {
+  "id": "fn608",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hangi cihaz elektrik enerjisini ısıya çevirir?",
+  "options": [
+   "Ütü",
+   "Pil",
+   "Dinamo",
+   "Mikrofon",
+   "Hoparlör"
+  ],
+  "answer": 0,
+  "explanation": "Ütü ısıtıcı direnç kullanır."
+ },
+ {
+  "id": "fn609",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hoparlör hangi dönüşümü yapar?",
+  "options": [
+   "Hareketi ışığa",
+   "Elektrik enerjisini ses enerjisine",
+   "Isıyı sese",
+   "Işığı sese",
+   "Sesi elektriğe"
+  ],
+  "answer": 1,
+  "explanation": "Elektrik sinyali sese dönüşür."
+ },
+ {
+  "id": "fn610",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mikrofon hangi dönüşümü yapar?",
+  "options": [
+   "Elektriği sese",
+   "Isıyı sese",
+   "Elektriği ışığa",
+   "Işığı elektriğe",
+   "Ses enerjisini elektrik enerjisine"
+  ],
+  "answer": 4,
+  "explanation": "Ses elektrik sinyaline dönüşür."
+ },
+ {
+  "id": "fn611",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanın ince bağırsağında hangi enzim protein sindirir?",
+  "options": [
+   "Tripsin",
+   "Pepsin yalnız",
+   "Laktaz",
+   "Amilaz",
+   "Lipaz"
+  ],
+  "answer": 0,
+  "explanation": "Tripsin proteinleri parçalar."
+ },
+ {
+  "id": "fn612",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tükürükteki hangi enzim nişastayı sindirir?",
+  "options": [
+   "Lipaz",
+   "Amilaz",
+   "Laktaz",
+   "Pepsin",
+   "Tripsin"
+  ],
+  "answer": 1,
+  "explanation": "Amilaz karbonhidrat sindirir."
+ },
+ {
+  "id": "fn613",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Midede protein sindiren enzim hangisidir?",
+  "options": [
+   "Pepsin",
+   "Lipaz",
+   "Laktaz",
+   "Amilaz",
+   "Maltaz"
+  ],
+  "answer": 0,
+  "explanation": "Pepsin proteinleri parçalar."
+ },
+ {
+  "id": "fn614",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Yağları sindiren enzim hangisidir?",
+  "options": [
+   "Tripsin",
+   "Lipaz",
+   "Pepsin",
+   "Maltaz",
+   "Amilaz"
+  ],
+  "answer": 1,
+  "explanation": "Lipaz yağları yağ asitlerine ayırır."
+ },
+ {
+  "id": "fn615",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Karaciğerde depolanan karbonhidrat hangisidir?",
+  "options": [
+   "Kitin",
+   "Nişasta",
+   "Glikojen",
+   "Maltoz",
+   "Selüloz"
+  ],
+  "answer": 2,
+  "explanation": "Hayvanlarda depo şekeri glikojendir."
+ },
+ {
+  "id": "fn616",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde depo karbonhidratı hangisidir?",
+  "options": [
+   "Glikojen",
+   "Kitin",
+   "Maltoz",
+   "Laktoz",
+   "Nişasta"
+  ],
+  "answer": 4,
+  "explanation": "Bitkiler nişasta depolar."
+ },
+ {
+  "id": "fn617",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "D vitamini eksikliğinde hangi hastalık görülür?",
+  "options": [
+   "Körlük",
+   "Raşitizm",
+   "Skorbüt",
+   "Beriberi",
+   "Anemi"
+  ],
+  "answer": 1,
+  "explanation": "D vitamini kemik gelişimi için gereklidir."
+ },
+ {
+  "id": "fn618",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "A vitamini eksikliğinde ne görülür?",
+  "options": [
+   "Raşitizm",
+   "Anemi",
+   "Gece körlüğü",
+   "Guatr",
+   "Skorbüt"
+  ],
+  "answer": 2,
+  "explanation": "A vitamini gözle ilgilidir."
+ },
+ {
+  "id": "fn619",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Demir eksikliğinde hangi hastalık olur?",
+  "options": [
+   "Raşitizm",
+   "Kansızlık (anemi)",
+   "Diyabet",
+   "Guatr",
+   "Skorbüt"
+  ],
+  "answer": 1,
+  "explanation": "Demir hemoglobin için gerekir."
+ },
+ {
+  "id": "fn620",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloyu ilk düzenleyen bilim insanı kimdir?",
+  "options": [
+   "Rutherford",
+   "Lavoisier",
+   "Bohr",
+   "Dalton",
+   "Mendeleyev"
+  ],
+  "answer": 4,
+  "explanation": "1869'da düzenledi."
+ },
+ {
+  "id": "fn621",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom modelinde elektron katmanlarını öneren bilim insanı kimdir?",
+  "options": [
+   "Rutherford",
+   "Bohr",
+   "Dalton",
+   "Thomson",
+   "Mendeleyev"
+  ],
+  "answer": 1,
+  "explanation": "Bohr atom modeli."
+ },
+ {
+  "id": "fn622",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun çekirdeğini keşfeden bilim insanı kimdir?",
+  "options": [
+   "Bohr",
+   "Thomson",
+   "Lavoisier",
+   "Rutherford",
+   "Dalton"
+  ],
+  "answer": 3,
+  "explanation": "Altın levha deneyi."
+ },
+ {
+  "id": "fn623",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektronu keşfeden bilim insanı kimdir?",
+  "options": [
+   "Thomson",
+   "Bohr",
+   "Mendeleyev",
+   "Dalton",
+   "Rutherford"
+  ],
+  "answer": 0,
+  "explanation": "Thomson elektronu buldu."
+ },
+ {
+  "id": "fn624",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütlenin korunumu yasasını ortaya koyan bilim insanı kimdir?",
+  "options": [
+   "Proust",
+   "Dalton",
+   "Gay-Lussac",
+   "Bohr",
+   "Lavoisier"
+  ],
+  "answer": 4,
+  "explanation": "Lavoisier."
+ },
+ {
+  "id": "fn625",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom kavramını ilk bilimsel olarak ortaya koyan bilim insanı kimdir?",
+  "options": [
+   "Dalton",
+   "Lavoisier",
+   "Bohr",
+   "Thomson",
+   "Rutherford"
+  ],
+  "answer": 0,
+  "explanation": "Dalton atom teorisi."
  },
  {
   "id": "fg001",
