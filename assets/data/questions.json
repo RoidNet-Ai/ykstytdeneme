@@ -9135,6 +9135,261 @@
   "explanation": "Uyarı bildirir."
  },
  {
+  "id": "tr610",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okula gidiyorum.” cümlesinde yönelme hali eki hangisidir?",
+  "options": [
+   "-ul",
+   "-a",
+   "-yor",
+   "-di",
+   "-um"
+  ],
+  "answer": 1,
+  "explanation": "Okul-a."
+ },
+ {
+  "id": "tr611",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözleri” sözcüğündeki -i eki ne eki olabilir?",
+  "options": [
+   "İyelik veya belirtme",
+   "Çoğul",
+   "Yapım",
+   "Fiil",
+   "Edat"
+  ],
+  "answer": 0,
+  "explanation": "Bağlama göre değişir."
+ },
+ {
+  "id": "tr612",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Başarısız” sözcüğündeki -sız ekinin anlamı nedir?",
+  "options": [
+   "Çokluk",
+   "Azlık",
+   "Benzerlik",
+   "Yokluk",
+   "Zaman"
+  ],
+  "answer": 3,
+  "explanation": "Başarı yok."
+ },
+ {
+  "id": "tr613",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuksu” sözcüğündeki -su ekinin anlamı nedir?",
+  "options": [
+   "Zaman",
+   "Çokluk",
+   "Benzerlik",
+   "Hal",
+   "Yokluk"
+  ],
+  "answer": 2,
+  "explanation": "Çocuğa benzeyen."
+ },
+ {
+  "id": "tr614",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Akşamleyin” sözcüğündeki -leyin ekinin anlamı nedir?",
+  "options": [
+   "Yer",
+   "Yokluk",
+   "Hal",
+   "Çokluk",
+   "Zaman"
+  ],
+  "answer": 4,
+  "explanation": "Akşam vakti."
+ },
+ {
+  "id": "tr615",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Taşlık” sözcüğündeki -lık ekinin anlamı nedir?",
+  "options": [
+   "Yokluk",
+   "Zaman",
+   "Yer",
+   "Çokluk",
+   "Benzerlik"
+  ],
+  "answer": 2,
+  "explanation": "Taşın bulunduğu yer."
+ },
+ {
+  "id": "tr616",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gözcü” sözcüğündeki -cü ekinin anlamı nedir?",
+  "options": [
+   "Benzerlik",
+   "Zaman",
+   "Meslek",
+   "Yer",
+   "Yokluk"
+  ],
+  "answer": 2,
+  "explanation": "Göze bakan kişi."
+ },
+ {
+  "id": "tr617",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Odunluk” sözcüğü için hangisi doğrudur?",
+  "options": [
+   "Birleşiktir",
+   "Kısaltmadır",
+   "Yapım ekiyle türemiştir",
+   "Yansımadır",
+   "Basittir"
+  ],
+  "answer": 2,
+  "explanation": "Odun + luk."
+ },
+ {
+  "id": "tr618",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Birlik” sözcüğünün kökü hangisidir?",
+  "options": [
+   "Birlik",
+   "Birl",
+   "Bir",
+   "Lik",
+   "Biri"
+  ],
+  "answer": 2,
+  "explanation": "Bir + lik."
+ },
+ {
+  "id": "tr619",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yaşlılık” sözcüğünde kaç yapım eki vardır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Yaş-lı-lık."
+ },
+ {
+  "id": "tr620",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çok değil, bir yıl önce.” cümlesinde “önce” hangi görevdedir?",
+  "options": [
+   "Bağlaç",
+   "Sıfat",
+   "Zamir",
+   "İsim",
+   "Zarf"
+  ],
+  "answer": 4,
+  "explanation": "Zamanı belirtir."
+ },
+ {
+  "id": "tr621",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ders çalışmadı; dolayısıyla sınavı geçemedi.” cümlesinde ilişki nedir?",
+  "options": [
+   "Ekleme",
+   "Koşul",
+   "Karşıtlık",
+   "Amaç",
+   "Neden-sonuç"
+  ],
+  "answer": 4,
+  "explanation": "Dolayısıyla sonuç bildirir."
+ },
+ {
+  "id": "tr622",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hem sınava girdi, hem başardı.” cümlesinde ilişki nedir?",
+  "options": [
+   "Neden",
+   "Karşıtlık",
+   "Ekleme",
+   "Amaç",
+   "Koşul"
+  ],
+  "answer": 2,
+  "explanation": "Hem...hem."
+ },
+ {
+  "id": "tr623",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gitmek istedi ama gidemedi.” cümlesinde ilişki nedir?",
+  "options": [
+   "Amaç",
+   "Ekleme",
+   "Karşıtlık",
+   "Koşul",
+   "Neden"
+  ],
+  "answer": 2,
+  "explanation": "Ama karşıtlık bağlacıdır."
+ },
+ {
+  "id": "tr624",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Fazla uyuduğu için geç kaldı.” cümlesinde “için” ne bildirir?",
+  "options": [
+   "Amaç",
+   "Koşul",
+   "Zaman",
+   "Neden",
+   "Karşılaştırma"
+  ],
+  "answer": 3,
+  "explanation": "Uyumak geç kalmanın nedenidir."
+ },
+ {
+  "id": "tr625",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Sağlıklı olmak için spor yapıyor.” cümlesinde “için” ne bildirir?",
+  "options": [
+   "Neden",
+   "Zaman",
+   "Koşul",
+   "Karşılaştırma",
+   "Amaç"
+  ],
+  "answer": 4,
+  "explanation": "Sağlıklı olmak amaçtır."
+ },
+ {
+  "id": "tr626",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Bu kadar çok çalışmak! Hiç yorulmadın mı?” cümlesinde hangi işaretler kullanılmıştır?",
+  "options": [
+   "Parantez",
+   "Nokta ve virgül",
+   "Ünlem ve soru işareti",
+   "Tırnak",
+   "İki nokta"
+  ],
+  "answer": 2,
+  "explanation": "Duygu ve soru."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -49890,6 +50145,366 @@
   "explanation": "Arkhe sorusu."
  },
  {
+  "id": "sb716",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethinden sonra Fatih Sultan Mehmet hangi yapıyı camiye çevirdi?",
+  "options": [
+   "Yeşil Cami",
+   "Selimiye",
+   "Süleymaniye",
+   "Ayasofya",
+   "Sultanahmet"
+  ],
+  "answer": 3,
+  "explanation": "1453."
+ },
+ {
+  "id": "sb717",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fatih Sultan Mehmet'in çıkardığı kanunnamenin amacı nedir?",
+  "options": [
+   "Savaş açmak",
+   "Din yaymak",
+   "Devlet düzenini sağlamak",
+   "Ticareti yasaklamak",
+   "Vergiyi kaldırmak"
+  ],
+  "answer": 2,
+  "explanation": "Kanunname-i Âli Osman."
+ },
+ {
+  "id": "sb718",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk eğitim kurumu hangisidir?",
+  "options": [
+   "Medrese",
+   "Harbiye",
+   "Darülfünun",
+   "Mekteb-i Sıbyan",
+   "Enderun"
+  ],
+  "answer": 0,
+  "explanation": "Orhan Bey zamanında İznik'te."
+ },
+ {
+  "id": "sb719",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Enderun Mektebi neyi yetiştirir?",
+  "options": [
+   "Denizci",
+   "Çiftçi",
+   "Esnaf",
+   "Tüccar",
+   "Devlet yöneticilerini"
+  ],
+  "answer": 4,
+  "explanation": "Saray okuludur."
+ },
+ {
+  "id": "sb720",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da şehirlerde asayişi sağlayan kişi kimdir?",
+  "options": [
+   "Reis",
+   "Vezir",
+   "Nişancı",
+   "Defterdar",
+   "Kadı"
+  ],
+  "answer": 4,
+  "explanation": "Hem yargı hem idare."
+ },
+ {
+  "id": "sb721",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da maliyenin başındaki görevli kimdir?",
+  "options": [
+   "Kaptan-ı Derya",
+   "Nişancı",
+   "Sadrazam",
+   "Defterdar",
+   "Kazasker"
+  ],
+  "answer": 3,
+  "explanation": "Mali işlerden sorumludur."
+ },
+ {
+  "id": "sb722",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı donanmasının başındaki görevli kimdir?",
+  "options": [
+   "Nişancı",
+   "Kazasker",
+   "Kaptan-ı Derya",
+   "Sadrazam",
+   "Defterdar"
+  ],
+  "answer": 2,
+  "explanation": "Donanma komutanı."
+ },
+ {
+  "id": "sb723",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da fermanları hazırlayan kimdir?",
+  "options": [
+   "Kazasker",
+   "Defterdar",
+   "Sadrazam",
+   "Kadı",
+   "Nişancı"
+  ],
+  "answer": 4,
+  "explanation": "Tuğra çeken görevlidir."
+ },
+ {
+  "id": "sb724",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da Şeyhülislam hangi alanla ilgilidir?",
+  "options": [
+   "Dini ve hukuki konular",
+   "Donanma",
+   "Ordu",
+   "Maliye",
+   "Ticaret"
+  ],
+  "answer": 0,
+  "explanation": "Fetva verir."
+ },
+ {
+  "id": "sb725",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Rumeli beylerbeyliği ilk olarak hangi padişah döneminde kurulmuştur?",
+  "options": [
+   "Kanuni",
+   "Yavuz",
+   "I. Bayezid",
+   "Fatih",
+   "I. Murat"
+  ],
+  "answer": 4,
+  "explanation": "Rumeli'de ilk eyalet."
+ },
+ {
+  "id": "sb726",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en büyük gölü hangisidir?",
+  "options": [
+   "Baykal",
+   "Van",
+   "Victoria",
+   "Superior",
+   "Hazar Denizi"
+  ],
+  "answer": 4,
+  "explanation": "Hazar kapalı bir göldür."
+ },
+ {
+  "id": "sb727",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en derin gölü hangisidir?",
+  "options": [
+   "Van",
+   "Victoria",
+   "Baykal",
+   "Hazar",
+   "Superior"
+  ],
+  "answer": 2,
+  "explanation": "Sibirya'dadır."
+ },
+ {
+  "id": "sb728",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ölü Deniz hangi özelliğiyle bilinir?",
+  "options": [
+   "Çok büyük olmasıyla",
+   "Çok soğuk olmasıyla",
+   "Çok tuzlu olmasıyla",
+   "Çok derin olmasıyla",
+   "Çok tatlı olmasıyla"
+  ],
+  "answer": 2,
+  "explanation": "Tuzluluk çok yüksektir."
+ },
+ {
+  "id": "sb729",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Nil Nehri hangi denize dökülür?",
+  "options": [
+   "Kızıldeniz",
+   "Karadeniz",
+   "Hazar",
+   "Ege",
+   "Akdeniz"
+  ],
+  "answer": 4,
+  "explanation": "Mısır'da delta oluşturur."
+ },
+ {
+  "id": "sb730",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Tuna Nehri hangi denize dökülür?",
+  "options": [
+   "Akdeniz",
+   "Kuzey Denizi",
+   "Hazar",
+   "Baltık",
+   "Karadeniz"
+  ],
+  "answer": 4,
+  "explanation": "Romanya'da deltası vardır."
+ },
+ {
+  "id": "sb731",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Mississippi Nehri hangi kıtadadır?",
+  "options": [
+   "Avrupa",
+   "Avustralya",
+   "Afrika",
+   "Kuzey Amerika",
+   "Asya"
+  ],
+  "answer": 3,
+  "explanation": "ABD'dedir."
+ },
+ {
+  "id": "sb732",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Himalayalar hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Amerika",
+   "Avustralya",
+   "Avrupa"
+  ],
+  "answer": 1,
+  "explanation": "Dünyanın en yüksek dağları."
+ },
+ {
+  "id": "sb733",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Alpler hangi kıtadadır?",
+  "options": [
+   "Avrupa",
+   "Avustralya",
+   "Amerika",
+   "Asya",
+   "Afrika"
+  ],
+  "answer": 0,
+  "explanation": "İsviçre ve Avusturya'da."
+ },
+ {
+  "id": "sb734",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "And Dağları hangi kıtadadır?",
+  "options": [
+   "Avrupa",
+   "Asya",
+   "Afrika",
+   "Güney Amerika",
+   "Avustralya"
+  ],
+  "answer": 3,
+  "explanation": "Batı kıyısı boyunca uzanır."
+ },
+ {
+  "id": "sb735",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan Bayramı hangi ibadetten sonra gelir?",
+  "options": [
+   "Kurban",
+   "Oruç",
+   "Namaz",
+   "Zekat",
+   "Hac"
+  ],
+  "answer": 1,
+  "explanation": "Ramazan orucunun sonunda."
+ },
+ {
+  "id": "sb736",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hac hangi ayda yapılır?",
+  "options": [
+   "Ramazan",
+   "Şevval",
+   "Zilhicce",
+   "Muharrem",
+   "Receb"
+  ],
+  "answer": 2,
+  "explanation": "Hac ayıdır."
+ },
+ {
+  "id": "sb737",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles'in kurduğu okulun adı nedir?",
+  "options": [
+   "Stoa",
+   "Akademia",
+   "Bahçe",
+   "Epikür",
+   "Lykeion"
+  ],
+  "answer": 4,
+  "explanation": "Peripatetik okul."
+ },
+ {
+  "id": "sb738",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Stoacı felsefenin kurucusu kimdir?",
+  "options": [
+   "Thales",
+   "Epiküros",
+   "Zenon",
+   "Platon",
+   "Sokrates"
+  ],
+  "answer": 2,
+  "explanation": "Stoa okulu."
+ },
+ {
+  "id": "sb739",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Epiküros neyi savunur?",
+  "options": [
+   "Mutluluk ve haz",
+   "Zenginlik",
+   "İktidar",
+   "Korku",
+   "Savaş"
+  ],
+  "answer": 0,
+  "explanation": "Hedonizm."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -60373,6 +60988,396 @@
   ],
   "answer": 1,
   "explanation": "Sıcaklıkla çarpışma sayısı artar."
+ },
+ {
+  "id": "fn700",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hava direnci hangi tür kuvvettir?",
+  "options": [
+   "Elektriksel kuvvet",
+   "Manyetik kuvvet",
+   "Sürtünme kuvveti",
+   "Nükleer kuvvet",
+   "Çekim kuvveti"
+  ],
+  "answer": 2,
+  "explanation": "Hava hareketli cisme karşı direnç uygular."
+ },
+ {
+  "id": "fn701",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paraşüt hangi kuvveti artırır?",
+  "options": [
+   "Hava direncini",
+   "Yer çekimini",
+   "Işığı",
+   "Kütleyi",
+   "Manyetizmayı"
+  ],
+  "answer": 0,
+  "explanation": "Yüzeyi büyük olduğu için düşüşü yavaşlatır."
+ },
+ {
+  "id": "fn702",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yer çekimi ivmesi Ay'da yaklaşık kaç m/s²'dir?",
+  "options": [
+   "3",
+   "9,8",
+   "0",
+   "10",
+   "1,6"
+  ],
+  "answer": 4,
+  "explanation": "Ay'da çekim ivmesi yaklaşık 1,6'dır."
+ },
+ {
+  "id": "fn703",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütle Ay'da değişir mi?",
+  "options": [
+   "Artar",
+   "Azalır",
+   "Hayır, aynı kalır",
+   "Yarıya iner",
+   "Sıfır olur"
+  ],
+  "answer": 2,
+  "explanation": "Kütle yer bağımsızdır."
+ },
+ {
+  "id": "fn704",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ağırlık Ay'da nasıl değişir?",
+  "options": [
+   "Aynı kalır",
+   "Azalır",
+   "Sıfır olur",
+   "Artar",
+   "İki katına çıkar"
+  ],
+  "answer": 1,
+  "explanation": "Çekim ivmesi daha küçüktür."
+ },
+ {
+  "id": "fn705",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Termos bardağı ısı alışverişini nasıl azaltır?",
+  "options": [
+   "Boşluk ve yansıtıcı yüzey kullanarak",
+   "Suyu karıştırarak",
+   "Isıtarak",
+   "Metal kullanarak",
+   "Hava üfleyerek"
+  ],
+  "answer": 0,
+  "explanation": "Isı iletimi azalır."
+ },
+ {
+  "id": "fn706",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isının boşlukta yayılma biçimi hangisidir?",
+  "options": [
+   "İletim",
+   "Basınç",
+   "Konveksiyon",
+   "Sürtünme",
+   "Işıma"
+  ],
+  "answer": 4,
+  "explanation": "Güneş ısısı ışımayla gelir."
+ },
+ {
+  "id": "fn707",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıvı ve gazlarda ısı yayılma biçimi hangisidir?",
+  "options": [
+   "İletim",
+   "Sürtünme",
+   "Konveksiyon",
+   "Işıma",
+   "Yansıma"
+  ],
+  "answer": 2,
+  "explanation": "Akışkan hareketiyle olur."
+ },
+ {
+  "id": "fn708",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Katılarda ısı nasıl yayılır?",
+  "options": [
+   "İletimle",
+   "Sesle",
+   "Konveksiyonla",
+   "Işımayla",
+   "Basınçla"
+  ],
+  "answer": 0,
+  "explanation": "Moleküller titreşimle aktarır."
+ },
+ {
+  "id": "fn709",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Isı alış verişinde hangi birim kullanılır?",
+  "options": [
+   "Kalori",
+   "Volt",
+   "Pascal",
+   "Amper",
+   "Newton"
+  ],
+  "answer": 0,
+  "explanation": "Joule ve kalori kullanılır."
+ },
+ {
+  "id": "fn710",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrelerin organize olarak oluşturduğu yapıya ne denir?",
+  "options": [
+   "Doku",
+   "Sistem",
+   "Organizma",
+   "Molekül",
+   "Organ"
+  ],
+  "answer": 0,
+  "explanation": "Hücre → doku → organ."
+ },
+ {
+  "id": "fn711",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Organların birlikte çalıştığı yapıya ne denir?",
+  "options": [
+   "Sistem",
+   "Atom",
+   "Organel",
+   "Doku",
+   "Hücre"
+  ],
+  "answer": 0,
+  "explanation": "Doku → organ → sistem."
+ },
+ {
+  "id": "fn712",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kas dokusu çeşitlerinden biri hangisidir?",
+  "options": [
+   "Kalp kası",
+   "Sinir",
+   "Kemik",
+   "Epitel",
+   "Kıkırdak"
+  ],
+  "answer": 0,
+  "explanation": "Düz, çizgili ve kalp kası vardır."
+ },
+ {
+  "id": "fn713",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İskelet kası hangi tür kastır?",
+  "options": [
+   "Düz kas",
+   "Sinir kası",
+   "Çizgili kas",
+   "Kalp kası",
+   "Bağ kası"
+  ],
+  "answer": 2,
+  "explanation": "İstemli çalışır."
+ },
+ {
+  "id": "fn714",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Düz kaslar nerede bulunur?",
+  "options": [
+   "Omurgada",
+   "Yüzde",
+   "Kollarda",
+   "İç organların çeperinde",
+   "Bacaklarda"
+  ],
+  "answer": 3,
+  "explanation": "İstem dışı çalışır."
+ },
+ {
+  "id": "fn715",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kıkırdak doku nerede bulunur?",
+  "options": [
+   "Böbrek",
+   "Beyin",
+   "Kalp",
+   "Deri",
+   "Kulak kepçesi"
+  ],
+  "answer": 4,
+  "explanation": "Esnek destek dokudur."
+ },
+ {
+  "id": "fn716",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan hangi doku türüdür?",
+  "options": [
+   "Kemik doku",
+   "Bağ doku",
+   "Kas doku",
+   "Sinir doku",
+   "Epitel doku"
+  ],
+  "answer": 1,
+  "explanation": "Sıvı bağ dokusudur."
+ },
+ {
+  "id": "fn717",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Epitel doku nerede bulunur?",
+  "options": [
+   "Kemiklerde",
+   "Kaslarda",
+   "Sinirlerde",
+   "Derinin yüzeyinde",
+   "Kanda"
+  ],
+  "answer": 3,
+  "explanation": "Örtü dokusudur."
+ },
+ {
+  "id": "fn718",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sinir dokusunun görevi nedir?",
+  "options": [
+   "Destek olmak",
+   "Besin depolamak",
+   "Uyarı iletmek",
+   "Gaz üretmek",
+   "Kan taşımak"
+  ],
+  "answer": 2,
+  "explanation": "Nöronlar uyarı taşır."
+ },
+ {
+  "id": "fn719",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun merkezindeki yapı hangisidir?",
+  "options": [
+   "Katman",
+   "Orbital",
+   "İyon",
+   "Çekirdek",
+   "Elektron"
+  ],
+  "answer": 3,
+  "explanation": "Proton ve nötron içerir."
+ },
+ {
+  "id": "fn720",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektronların hareket ettiği bölgelere ne denir?",
+  "options": [
+   "Orbital / katman",
+   "Foton",
+   "Proton",
+   "Nötron",
+   "Çekirdek"
+  ],
+  "answer": 0,
+  "explanation": "Elektron bulutu."
+ },
+ {
+  "id": "fn721",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "İzotop atomlar neyi aynı taşır?",
+  "options": [
+   "Nötron sayısını",
+   "Proton sayısını",
+   "Elektron sayısını yalnız",
+   "Kütle numarasını",
+   "Hacmi"
+  ],
+  "answer": 1,
+  "explanation": "Proton aynı, nötron farklıdır."
+ },
+ {
+  "id": "fn722",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi izotop örneğidir?",
+  "options": [
+   "O2 ve O3",
+   "Cl ve Br",
+   "H2 ve H2O",
+   "Na ve K",
+   "Karbon-12 ve Karbon-14"
+  ],
+  "answer": 4,
+  "explanation": "Aynı elementin farklı nötronlu hali."
+ },
+ {
+  "id": "fn723",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Radyoaktif element örneği hangisidir?",
+  "options": [
+   "Demir",
+   "Çinko",
+   "Uranyum",
+   "Bakır",
+   "Altın"
+  ],
+  "answer": 2,
+  "explanation": "Uranyum radyoaktiftir."
+ },
+ {
+  "id": "fn724",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Nükleer enerji santrallerinde hangi tepkime kullanılır?",
+  "options": [
+   "Yanma",
+   "Füzyon",
+   "Nötrleşme",
+   "Süblimleşme",
+   "Fisyon"
+  ],
+  "answer": 4,
+  "explanation": "Çekirdek bölünür."
+ },
+ {
+  "id": "fn725",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Güneş'te enerji üretimi hangi tepkimeyle olur?",
+  "options": [
+   "Buharlaşma",
+   "Füzyon",
+   "Fisyon",
+   "Nötrleşme",
+   "Yanma"
+  ],
+  "answer": 1,
+  "explanation": "Hidrojen helyuma dönüşür."
  },
  {
   "id": "fg001",
