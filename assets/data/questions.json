@@ -11565,6 +11565,291 @@
   "explanation": "Doluluğun karşıtı boşluktur."
  },
  {
+  "id": "tr772",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okula gittim.\" cümlesinin yüklemi hangisidir?",
+  "options": [
+   "Okula",
+   "Okul",
+   "gittim",
+   "yoktur",
+   "cümle"
+  ],
+  "answer": 2,
+  "explanation": "Yargı bildirir."
+ },
+ {
+  "id": "tr773",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ali topu attı.\" cümlesinde nesne hangisidir?",
+  "options": [
+   "Ali",
+   "hiçbiri",
+   "attı",
+   "cümle",
+   "topu"
+  ],
+  "answer": 4,
+  "explanation": "-u belirtme hal ekidir."
+ },
+ {
+  "id": "tr774",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ben dün sinemaya gittim.\" cümlesinde zarf tümleci hangisidir?",
+  "options": [
+   "Ben",
+   "dün",
+   "gittim",
+   "yoktur",
+   "sinemaya"
+  ],
+  "answer": 1,
+  "explanation": "Zaman bildirir."
+ },
+ {
+  "id": "tr775",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ayşe'ye kitap verdim.\" cümlesinde dolaylı tümleç hangisidir?",
+  "options": [
+   "Ayşe'ye",
+   "verdim",
+   "yoktur",
+   "kitap",
+   "Ben"
+  ],
+  "answer": 0,
+  "explanation": "Yönelme haliyle yapılır."
+ },
+ {
+  "id": "tr776",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi olumsuzdur?",
+  "options": [
+   "Yarın gideceğim.",
+   "Okula gitti.",
+   "Gidelim.",
+   "Bugün okula gitmedim.",
+   "Bugün okula gittim."
+  ],
+  "answer": 3,
+  "explanation": "-me olumsuzluk ekidir."
+ },
+ {
+  "id": "tr777",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Hangisi soru cümlesidir?",
+  "options": [
+   "Hadi gidelim.",
+   "Yarın gelirim.",
+   "Nereye gidiyorsun?",
+   "Ne güzel!",
+   "Eve gidiyorum."
+  ],
+  "answer": 2,
+  "explanation": "Soru bildirir."
+ },
+ {
+  "id": "tr778",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Mi\" soru eki nasıl yazılır?",
+  "options": [
+   "Üstüne şapka ile",
+   "Tırnak içinde",
+   "Bitişik",
+   "Kendinden önceki sözcükten ayrı",
+   "Kısa çizgiyle"
+  ],
+  "answer": 3,
+  "explanation": "Soru eki ayrı yazılır."
+ },
+ {
+  "id": "tr779",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kitap\" sözcüğüne ilgi eki gelirse hangisi olur?",
+  "options": [
+   "Kitabın",
+   "Kitaba",
+   "Kitapı",
+   "Kitaptan",
+   "Kitapta"
+  ],
+  "answer": 0,
+  "explanation": "Yumuşama ile kitabın."
+ },
+ {
+  "id": "tr780",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ağaç\" sözcüğüne belirtme eki gelirse hangisi olur?",
+  "options": [
+   "Ağaça",
+   "Ağacı",
+   "Ağaçta",
+   "Ağaçla",
+   "Ağaçı"
+  ],
+  "answer": 1,
+  "explanation": "Ağacı."
+ },
+ {
+  "id": "tr781",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ata\" sözcüğüne çoğul eki gelirse hangisi olur?",
+  "options": [
+   "Ateler",
+   "Ataler",
+   "Atalarlar",
+   "Atlar",
+   "Atalar"
+  ],
+  "answer": 4,
+  "explanation": "Kalın ünlü olduğundan -lar."
+ },
+ {
+  "id": "tr782",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Göz\" sözcüğüne çoğul eki gelirse hangisi olur?",
+  "options": [
+   "Göz'ler",
+   "Gözler",
+   "Gözler'",
+   "Gözlar",
+   "Gozlar"
+  ],
+  "answer": 1,
+  "explanation": "İnce ünlü olduğundan -ler."
+ },
+ {
+  "id": "tr783",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Elma\" sözcüğündeki ünlüler hangi tür ünlülerdir?",
+  "options": [
+   "Kalın ünlüler",
+   "İnce ünlüler",
+   "Kalın-ince karışık",
+   "Hiçbiri",
+   "Yuvarlak ünlüler"
+  ],
+  "answer": 0,
+  "explanation": "e ince, a kalın; birlikte karışık."
+ },
+ {
+  "id": "tr784",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Soru cümlesinin sonunda hangi işaret kullanılır?",
+  "options": [
+   "Kesme",
+   "Ünlem",
+   "Virgül",
+   "Nokta",
+   "Soru işareti"
+  ],
+  "answer": 4,
+  "explanation": "Soru işareti konur."
+ },
+ {
+  "id": "tr785",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümlede sıralı sözcüklerin arasına hangi işaret konur?",
+  "options": [
+   "Ünlem",
+   "Virgül",
+   "Soru işareti",
+   "Nokta",
+   "Tırnak"
+  ],
+  "answer": 1,
+  "explanation": "Aynı görevde sözcükler virgülle ayrılır."
+ },
+ {
+  "id": "tr786",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dil\" sözcüğü hangi anlamlarda kullanılabilir?",
+  "options": [
+   "Yalnız hayvan",
+   "Yalnız zaman",
+   "Hem organ hem iletişim aracı",
+   "Yalnız renk",
+   "Yalnız organ"
+  ],
+  "answer": 2,
+  "explanation": "Çok anlamlı sözcüktür."
+ },
+ {
+  "id": "tr787",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Yüz\" sözcüğü hangi anlamlarda kullanılabilir?",
+  "options": [
+   "Yalnız sayı",
+   "Yalnız zaman",
+   "Hem sayı hem çehre hem yüzmek",
+   "Yalnız renk",
+   "Yalnız hayvan"
+  ],
+  "answer": 2,
+  "explanation": "Sesteş sözcüktür."
+ },
+ {
+  "id": "tr788",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Kara\" sözcüğü hangi anlamlarda kullanılabilir?",
+  "options": [
+   "Sadece zaman",
+   "Sadece renk",
+   "Sadece hayvan",
+   "Renk ve yer parçası",
+   "Sadece sayı"
+  ],
+  "answer": 3,
+  "explanation": "Sesteştir."
+ },
+ {
+  "id": "tr789",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Ben bu işi başarırım.\" cümlesinde hangi anlam vardır?",
+  "options": [
+   "Dilek",
+   "Kesinlik",
+   "Soru",
+   "Yasak",
+   "Şüphe"
+  ],
+  "answer": 1,
+  "explanation": "Kesin güven anlatır."
+ },
+ {
+  "id": "tr790",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Belki gelir.\" cümlesinde hangi anlam vardır?",
+  "options": [
+   "Dilek",
+   "Kesinlik",
+   "Emir",
+   "Yasak",
+   "Olasılık"
+  ],
+  "answer": 4,
+  "explanation": "Belki olasılık bildirir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -55050,6 +55335,261 @@
   "explanation": "Psikoloji davranış bilimidir."
  },
  {
+  "id": "sb898",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Avrupa Birliği ile ilgili Gümrük Birliği'ne hangi yıl girmiştir?",
+  "options": [
+   "1995",
+   "1980",
+   "1990",
+   "2005",
+   "2000"
+  ],
+  "answer": 0,
+  "explanation": "Gümrük Birliği 1995'te yürürlüğe girdi."
+ },
+ {
+  "id": "sb899",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk hangi yıl vefat etmiştir?",
+  "options": [
+   "1923",
+   "1950",
+   "1934",
+   "1945",
+   "1938"
+  ],
+  "answer": 4,
+  "explanation": "10 Kasım 1938'de vefat etti."
+ },
+ {
+  "id": "sb900",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün doğum yeri neresidir?",
+  "options": [
+   "Manastır",
+   "Ankara",
+   "Samsun",
+   "İstanbul",
+   "Selanik"
+  ],
+  "answer": 4,
+  "explanation": "Selanik'te doğdu."
+ },
+ {
+  "id": "sb901",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Dil Kurumu hangi yıl kurulmuştur?",
+  "options": [
+   "1940",
+   "1936",
+   "1928",
+   "1923",
+   "1932"
+  ],
+  "answer": 4,
+  "explanation": "TDK 1932'de kurulmuştur."
+ },
+ {
+  "id": "sb902",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türk Tarih Kurumu hangi yıl kurulmuştur?",
+  "options": [
+   "1928",
+   "1923",
+   "1936",
+   "1940",
+   "1931"
+  ],
+  "answer": 4,
+  "explanation": "TTK 1931'de kurulmuştur."
+ },
+ {
+  "id": "sb903",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Şapka Kanunu hangi yıl çıkarılmıştır?",
+  "options": [
+   "1928",
+   "1925",
+   "1926",
+   "1924",
+   "1923"
+  ],
+  "answer": 1,
+  "explanation": "1925'te çıkarılmıştır."
+ },
+ {
+  "id": "sb904",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ankara hangi yıl başkent ilan edilmiştir?",
+  "options": [
+   "1925",
+   "1923",
+   "1921",
+   "1924",
+   "1920"
+  ],
+  "answer": 1,
+  "explanation": "13 Ekim 1923'te başkent oldu."
+ },
+ {
+  "id": "sb905",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de hangi akarsu Akdeniz'e dökülür?",
+  "options": [
+   "Çoruh",
+   "Sakarya",
+   "Kızılırmak",
+   "Seyhan",
+   "Yeşilırmak"
+  ],
+  "answer": 3,
+  "explanation": "Seyhan Akdeniz'e dökülür."
+ },
+ {
+  "id": "sb906",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Büyük Menderes Nehri hangi denize dökülür?",
+  "options": [
+   "Ege Denizi",
+   "Marmara",
+   "Hazar",
+   "Karadeniz",
+   "Akdeniz"
+  ],
+  "answer": 0,
+  "explanation": "Ege'ye dökülür."
+ },
+ {
+  "id": "sb907",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Güneydoğu Anadolu Projesi'nin kısa adı nedir?",
+  "options": [
+   "DAP",
+   "DOKAP",
+   "KOP",
+   "TAP",
+   "GAP"
+  ],
+  "answer": 4,
+  "explanation": "GAP Güneydoğu'da kalkınma projesidir."
+ },
+ {
+  "id": "sb908",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Pamukkale hangi ilimizdedir?",
+  "options": [
+   "Denizli",
+   "Antalya",
+   "İzmir",
+   "Muğla",
+   "Aydın"
+  ],
+  "answer": 0,
+  "explanation": "Pamukkale Denizli'dedir."
+ },
+ {
+  "id": "sb909",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kapadokya hangi bölgededir?",
+  "options": [
+   "İç Anadolu",
+   "Akdeniz",
+   "Karadeniz",
+   "Marmara",
+   "Ege"
+  ],
+  "answer": 0,
+  "explanation": "Kapadokya Nevşehir çevresindedir."
+ },
+ {
+  "id": "sb910",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam'da ilk kabul edilen şart nedir?",
+  "options": [
+   "Namaz",
+   "Hac",
+   "Kelime-i şehadet",
+   "Zekât",
+   "Oruç"
+  ],
+  "answer": 2,
+  "explanation": "İslam'a giriş şehadetle olur."
+ },
+ {
+  "id": "sb911",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'in annesinin adı nedir?",
+  "options": [
+   "Âmine",
+   "Fatıma",
+   "Aişe",
+   "Halime",
+   "Hatice"
+  ],
+  "answer": 0,
+  "explanation": "Annesi Âmine'dir."
+ },
+ {
+  "id": "sb912",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Pozitivizmin kurucusu kimdir?",
+  "options": [
+   "Auguste Comte",
+   "Kant",
+   "Platon",
+   "Hegel",
+   "Locke"
+  ],
+  "answer": 0,
+  "explanation": "Comte pozitivizmin kurucusudur."
+ },
+ {
+  "id": "sb913",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Sosyoloji terimini kim kullanmıştır?",
+  "options": [
+   "Auguste Comte",
+   "Spencer",
+   "Weber",
+   "Marx",
+   "Durkheim"
+  ],
+  "answer": 0,
+  "explanation": "İlk kullanan Comte'tur."
+ },
+ {
+  "id": "sb914",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Toplum bilimi olan sosyoloji neyi inceler?",
+  "options": [
+   "Bireysel zihni",
+   "Yıldızları",
+   "Toplumsal yaşamı",
+   "Dili",
+   "Doğayı"
+  ],
+  "answer": 2,
+  "explanation": "Sosyoloji toplumu inceler."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -68653,6 +69193,396 @@
   ],
   "answer": 1,
   "explanation": "Baş, göğüs, karın."
+ },
+ {
+  "id": "fn908",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 25 m/s olan cisim 8 saniyede kaç m yol alır?",
+  "options": [
+   "3,1",
+   "200",
+   "33",
+   "17",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t = 25 · 8."
+ },
+ {
+  "id": "fn909",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 300 m yolu 15 saniyede alırsa hızı kaç m/s'dir?",
+  "options": [
+   "4500",
+   "20",
+   "285",
+   "0,05",
+   "315"
+  ],
+  "answer": 1,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn910",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "7 kg kütleli cismin ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "0,7",
+   "700",
+   "7",
+   "17",
+   "70"
+  ],
+  "answer": 4,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn911",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 0,8 g/cm³ olan 50 cm³ sıvının kütlesi kaç gramdır?",
+  "options": [
+   "40",
+   "400",
+   "0,016",
+   "62,5",
+   "49,2"
+  ],
+  "answer": 0,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn912",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin yoğunluğu suyunkinden küçükse suda ne olur?",
+  "options": [
+   "Yüzer",
+   "Dibe yapışır",
+   "Erir",
+   "Askıda kalır",
+   "Batar"
+  ],
+  "answer": 0,
+  "explanation": "d < 1 g/cm³ ise yüzer."
+ },
+ {
+  "id": "fn913",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldırma kuvveti hangi ilkeyle açıklanır?",
+  "options": [
+   "Joule yasası",
+   "Pascal ilkesi",
+   "Arşimet ilkesi",
+   "Newton yasası",
+   "Ohm yasası"
+  ],
+  "answer": 2,
+  "explanation": "Sıvıya batan cisme kaldırma kuvveti etki eder."
+ },
+ {
+  "id": "fn914",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kapalı kaptaki sıvıya uygulanan basıncın her yöne iletilmesi hangi ilkedir?",
+  "options": [
+   "Torricelli",
+   "Newton",
+   "Bernoulli",
+   "Arşimet ilkesi",
+   "Pascal ilkesi"
+  ],
+  "answer": 4,
+  "explanation": "Pascal ilkesi sıvı basıncını iletir."
+ },
+ {
+  "id": "fn915",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hidrolik fren hangi ilkeye dayanır?",
+  "options": [
+   "Ohm yasası",
+   "Arşimet ilkesi",
+   "Eylemsizlik",
+   "Pascal ilkesi",
+   "Enerji korunumu"
+  ],
+  "answer": 3,
+  "explanation": "Basınç sıvı yoluyla iletilir."
+ },
+ {
+  "id": "fn916",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Atmosfer basıncı yükseklik arttıkça nasıl değişir?",
+  "options": [
+   "Sabit kalır",
+   "Sıfır olur",
+   "Artar",
+   "Önce artar sonra azalır",
+   "Azalır"
+  ],
+  "answer": 4,
+  "explanation": "Yükseldikçe hava seyrekleşir."
+ },
+ {
+  "id": "fn917",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıcaklık artınca gazların hacmi (sabit basınçta) nasıl değişir?",
+  "options": [
+   "Sabit kalır",
+   "Artar",
+   "Önce azalır",
+   "Sıfır olur",
+   "Azalır"
+  ],
+  "answer": 1,
+  "explanation": "Gazlar ısınınca genişler."
+ },
+ {
+  "id": "fn918",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Termometre neyi ölçer?",
+  "options": [
+   "Basıncı",
+   "Hızı",
+   "Isıyı",
+   "Nemi",
+   "Sıcaklığı"
+  ],
+  "answer": 4,
+  "explanation": "Termometre sıcaklık ölçer."
+ },
+ {
+  "id": "fn919",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Suyun kaynama sırasında sıcaklığı için ne söylenir?",
+  "options": [
+   "Azalır",
+   "Sabit kalır",
+   "Artar",
+   "Sürekli değişir",
+   "Sıfırlanır"
+  ],
+  "answer": 1,
+  "explanation": "Saf maddelerde hâl değişimi sırasında sıcaklık sabittir."
+ },
+ {
+  "id": "fn920",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Erime ve donma noktası aynı mıdır (saf madde)?",
+  "options": [
+   "Hiçbir zaman",
+   "Evet",
+   "Bazen",
+   "Yalnız suda",
+   "Hayır"
+  ],
+  "answer": 1,
+  "explanation": "Saf maddede aynıdır."
+ },
+ {
+  "id": "fn921",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sofra tuzu hangi tür bileşiktir?",
+  "options": [
+   "Element",
+   "İyonik bileşik",
+   "Kovalent bileşik",
+   "Karışım",
+   "Alaşım"
+  ],
+  "answer": 1,
+  "explanation": "Metal ve ametalden oluşur."
+ },
+ {
+  "id": "fn922",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Su hangi tür bağla oluşur?",
+  "options": [
+   "Metalik bağ",
+   "Kovalent bağ",
+   "Hidrojen bağı yok",
+   "İyonik bağ",
+   "Bağ yok"
+  ],
+  "answer": 1,
+  "explanation": "Ametaller elektron paylaşır."
+ },
+ {
+  "id": "fn923",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elementlerin kimyasal özelliklerini belirleyen nedir?",
+  "options": [
+   "Hacim",
+   "Renk",
+   "Nötron sayısı",
+   "Değerlik elektron sayısı",
+   "Kütle"
+  ],
+  "answer": 3,
+  "explanation": "Son katmandaki elektronlar."
+ },
+ {
+  "id": "fn924",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda soldan sağa gidildikçe atom numarası nasıl değişir?",
+  "options": [
+   "Azalır",
+   "Sabit",
+   "Rastgele",
+   "Artar",
+   "Önce artar sonra azalır"
+  ],
+  "answer": 3,
+  "explanation": "Dizilim atom numarasına göredir."
+ },
+ {
+  "id": "fn925",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yatay satırlara ne ad verilir?",
+  "options": [
+   "Sütun",
+   "Blok",
+   "Grup",
+   "Periyot",
+   "Küme"
+  ],
+  "answer": 3,
+  "explanation": "Satırlar periyottur."
+ },
+ {
+  "id": "fn926",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Düşey sütunlara ne ad verilir?",
+  "options": [
+   "Satır",
+   "Grup",
+   "Blok",
+   "Küme",
+   "Periyot"
+  ],
+  "answer": 1,
+  "explanation": "Sütunlar gruptur."
+ },
+ {
+  "id": "fn927",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Dünya üzerindeki canlıların sınıflandırılmasında en büyük birim hangisidir?",
+  "options": [
+   "Takım",
+   "Sınıf",
+   "Cins",
+   "Tür",
+   "Âlem"
+  ],
+  "answer": 4,
+  "explanation": "Âlem en geniş kategoridir."
+ },
+ {
+  "id": "fn928",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Sınıflandırmada en küçük birim hangisidir?",
+  "options": [
+   "Takım",
+   "Cins",
+   "Şube",
+   "Tür",
+   "Âlem"
+  ],
+  "answer": 3,
+  "explanation": "Tür en küçük birimdir."
+ },
+ {
+  "id": "fn929",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mantarlar beslenme biçimi bakımından nasıldır?",
+  "options": [
+   "Kemosentetik",
+   "Fotosentetik",
+   "Ototrof",
+   "Sadece bitki",
+   "Heterotrof"
+  ],
+  "answer": 4,
+  "explanation": "Mantarlar hazır besin alır."
+ },
+ {
+  "id": "fn930",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Virüsler hakkında hangisi doğrudur?",
+  "options": [
+   "Fotosentez yapar",
+   "Hücresel yapı göstermez",
+   "Mitokondri taşır",
+   "Çekirdekleri vardır",
+   "Ribozom taşır"
+  ],
+  "answer": 1,
+  "explanation": "Virüsler hücre dışı yapıdadır."
+ },
+ {
+  "id": "fn931",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Antibiyotikler hangi canlılara karşı etkilidir?",
+  "options": [
+   "Bakterilere",
+   "Virüslere",
+   "Bitkilere",
+   "Tüm canlılara",
+   "Mantarlara"
+  ],
+  "answer": 0,
+  "explanation": "Antibiyotikler bakteriyel enfeksiyonlarda kullanılır."
+ },
+ {
+  "id": "fn932",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Aşı ne sağlar?",
+  "options": [
+   "Ateş",
+   "Hastalık",
+   "Ağrı",
+   "Bağışıklık",
+   "Kilo"
+  ],
+  "answer": 3,
+  "explanation": "Aşı bağışıklığı geliştirir."
+ },
+ {
+  "id": "fn933",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan beyninin görevi nedir?",
+  "options": [
+   "Kan pompalamak",
+   "Vücut faaliyetlerini kontrol etmek",
+   "Safra üretmek",
+   "Besin sindirmek",
+   "Oksijen taşımak"
+  ],
+  "answer": 1,
+  "explanation": "Beyin sinir sisteminin merkezidir."
  },
  {
   "id": "fg001",
