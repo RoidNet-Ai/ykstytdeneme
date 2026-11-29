@@ -10530,6 +10530,291 @@
   "explanation": "Dr. gibi kısaltmalar noktayla biter."
  },
  {
+  "id": "tr703",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çiçek\" sözcüğü hangi tür isimdir?",
+  "options": [
+   "Zamir",
+   "Topluluk ismi",
+   "Özel isim",
+   "Cins ismi",
+   "Sıfat"
+  ],
+  "answer": 3,
+  "explanation": "Aynı türden varlıkların ortak adıdır."
+ },
+ {
+  "id": "tr704",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ankara\" sözcüğü hangi tür isimdir?",
+  "options": [
+   "Özel isim",
+   "Topluluk ismi",
+   "Cins ismi",
+   "Zarf",
+   "Sıfat"
+  ],
+  "answer": 0,
+  "explanation": "Tek varlığa verilen addır."
+ },
+ {
+  "id": "tr705",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Sürü\" sözcüğü hangi tür isimdir?",
+  "options": [
+   "Zamir",
+   "Çoğul isim",
+   "Cins ismi",
+   "Topluluk ismi",
+   "Özel isim"
+  ],
+  "answer": 3,
+  "explanation": "Biçimce tekil, anlamca çoğul."
+ },
+ {
+  "id": "tr706",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Onlar geldi.\" cümlesinde \"onlar\" nedir?",
+  "options": [
+   "Edat",
+   "Sıfat",
+   "Zamir",
+   "Zarf",
+   "Bağlaç"
+  ],
+  "answer": 2,
+  "explanation": "Ad yerine kullanılır."
+ },
+ {
+  "id": "tr707",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Bu kitap güzel.\" cümlesinde \"bu\" sözcüğü nedir?",
+  "options": [
+   "Kişi zamiri",
+   "Zarf",
+   "İşaret sıfatı",
+   "Bağlaç",
+   "Edat"
+  ],
+  "answer": 2,
+  "explanation": "Adın önünde bulunup işaret eder."
+ },
+ {
+  "id": "tr708",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çok güzel\" söz öbeğinde \"çok\" nedir?",
+  "options": [
+   "Bağlaç",
+   "Zamir",
+   "Zarf",
+   "Sıfat",
+   "Edat"
+  ],
+  "answer": 2,
+  "explanation": "Sıfatı pekiştirir."
+ },
+ {
+  "id": "tr709",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"İçin\" sözcüğü hangi türdendir?",
+  "options": [
+   "Bağlaç",
+   "Edat",
+   "Zarf",
+   "Sıfat",
+   "Zamir"
+  ],
+  "answer": 1,
+  "explanation": "Edat başka sözcüklerle ilişki kurar."
+ },
+ {
+  "id": "tr710",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Yürümek\" sözcüğü hangi çeşit fiildir?",
+  "options": [
+   "Ek fiil",
+   "Yardımcı fiil",
+   "Edat",
+   "Yer değiştirme (geçişsiz) fiili",
+   "Geçişli fiil"
+  ],
+  "answer": 3,
+  "explanation": "Nesne almadığı için geçişsizdir."
+ },
+ {
+  "id": "tr711",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kitabı okudu.\" cümlesinde fiil geçişli midir?",
+  "options": [
+   "Zamirdir",
+   "Hayır",
+   "Çatı yoktur",
+   "Evet, nesne alır",
+   "Edattır"
+  ],
+  "answer": 3,
+  "explanation": "Kitabı nesnedir."
+ },
+ {
+  "id": "tr712",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okula\" sözcüğündeki -a eki nedir?",
+  "options": [
+   "Tamlama eki",
+   "Ayrılma hali",
+   "Belirtme hali",
+   "Yönelme hal eki",
+   "Bulunma hali"
+  ],
+  "answer": 3,
+  "explanation": "-e/-a yönelme halidir."
+ },
+ {
+  "id": "tr713",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okuldan\" sözcüğündeki -dan eki nedir?",
+  "options": [
+   "Yönelme hali",
+   "Çoğul eki",
+   "Bulunma hali",
+   "Ayrılma hal eki",
+   "Belirtme hali"
+  ],
+  "answer": 3,
+  "explanation": "-den/-dan ayrılma halidir."
+ },
+ {
+  "id": "tr714",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Tırnak içindeki bir alıntıdan önce genellikle hangi işaret gelir?",
+  "options": [
+   "Ünlem",
+   "Nokta",
+   "Kesme",
+   "İki nokta",
+   "Üç nokta"
+  ],
+  "answer": 3,
+  "explanation": "Doğrudan alıntıdan önce iki nokta konur."
+ },
+ {
+  "id": "tr715",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Açıklama yapmak için ögelerin arasında hangi işaret kullanılır?",
+  "options": [
+   "Soru işareti",
+   "Kesme",
+   "Ünlem",
+   "Parantez",
+   "Eğik çizgi"
+  ],
+  "answer": 3,
+  "explanation": "Ek açıklamalar parantez içinde verilir."
+ },
+ {
+  "id": "tr716",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dil, düşüncenin aynasıdır.\" cümlesi hangi anlama gelir?",
+  "options": [
+   "Düşünce dilde yansır",
+   "Ayna kıymetlidir",
+   "Konuşmak yasaktır",
+   "Dil önemsizdir",
+   "Düşünce yoktur"
+  ],
+  "answer": 0,
+  "explanation": "Dil düşünceyi yansıtır."
+ },
+ {
+  "id": "tr717",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sabır acıdır, meyvesi tatlıdır.\" sözü ne öğütler?",
+  "options": [
+   "Acı yemeyi",
+   "Sabrın iyi sonuç verdiğini",
+   "Hızlı olmayı",
+   "Meyve yemeyi",
+   "Tatlıyı"
+  ],
+  "answer": 1,
+  "explanation": "Sabır sonunda güzel sonuç getirir."
+ },
+ {
+  "id": "tr718",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Etekleri zil çalmak\" deyimi ne anlama gelir?",
+  "options": [
+   "Yorulmak",
+   "Korkmak",
+   "Çok sevinmek",
+   "Üzülmek",
+   "Kızmak"
+  ],
+  "answer": 2,
+  "explanation": "Aşırı sevinç anlamındadır."
+ },
+ {
+  "id": "tr719",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Parlak\" sözcüğünün eş anlamlısı hangisidir?",
+  "options": [
+   "Pürüzlü",
+   "Karanlık",
+   "Mat",
+   "Işıltılı",
+   "Soluk"
+  ],
+  "answer": 3,
+  "explanation": "Işıltılı parlak demektir."
+ },
+ {
+  "id": "tr720",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Geniş\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Uzun",
+   "Dar",
+   "Yaygın",
+   "Büyük",
+   "Bol"
+  ],
+  "answer": 1,
+  "explanation": "Geniş olmayan dardır."
+ },
+ {
+  "id": "tr721",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Zengin\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Cömert",
+   "Yoksul",
+   "Hırslı",
+   "Varlıklı",
+   "Mutlu"
+  ],
+  "answer": 1,
+  "explanation": "Zengin karşıtı yoksuldur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -52770,6 +53055,351 @@
   "explanation": "Thales ilk filozof kabul edilir."
  },
  {
+  "id": "sb815",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orhun Yazıtları'nı diktiren Göktürk hükümdarı kimdir?",
+  "options": [
+   "Alp Er Tunga",
+   "Bilge Kağan",
+   "Mete Han",
+   "Attila",
+   "Bumin"
+  ],
+  "answer": 1,
+  "explanation": "Kül Tigin ve Bilge Kağan yazıtları vardır."
+ },
+ {
+  "id": "sb816",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Hun İmparatorluğu'nu kuran hükümdar kimdir?",
+  "options": [
+   "Kürşat",
+   "Mete Han",
+   "Bumin",
+   "Attila",
+   "Teoman"
+  ],
+  "answer": 4,
+  "explanation": "Büyük Hun Devleti'nin kurucusu Teoman kabul edilir."
+ },
+ {
+  "id": "sb817",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hunların Avrupa'da en bilinen hükümdarı kimdir?",
+  "options": [
+   "Tonyukuk",
+   "Bilge",
+   "Teoman",
+   "Mete",
+   "Attila"
+  ],
+  "answer": 4,
+  "explanation": "Attila Avrupa Hun Devleti'nin başındaydı."
+ },
+ {
+  "id": "sb818",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Selçuklu Devleti'nin Anadolu'daki kolu hangisidir?",
+  "options": [
+   "Anadolu Selçuklu Devleti",
+   "Karahanlılar",
+   "Gazneliler",
+   "Harezmşahlar",
+   "Memlükler"
+  ],
+  "answer": 0,
+  "explanation": "Kurucusu Kutalmışoğlu Süleymanşah'tır."
+ },
+ {
+  "id": "sb819",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Miryokefalon Savaşı'nı kazanan taraf hangisidir?",
+  "options": [
+   "Moğollar",
+   "Bizans",
+   "Memlükler",
+   "Haçlılar",
+   "Anadolu Selçukluları"
+  ],
+  "answer": 4,
+  "explanation": "1176'da II. Kılıç Arslan Bizans'ı yendi."
+ },
+ {
+  "id": "sb820",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kösedağ Savaşı hangi yıl yapılmıştır?",
+  "options": [
+   "1243",
+   "1402",
+   "1299",
+   "1071",
+   "1176"
+  ],
+  "answer": 0,
+  "explanation": "Moğollar Anadolu Selçuklularını 1243'te yendi."
+ },
+ {
+  "id": "sb821",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Ankara Savaşı'nda Yıldırım Bayezid kim tarafından yenilmiştir?",
+  "options": [
+   "Timur",
+   "Cengiz Han",
+   "Alparslan",
+   "Selim",
+   "Çaka Bey"
+  ],
+  "answer": 0,
+  "explanation": "Ankara Savaşı 1402'de yapıldı."
+ },
+ {
+  "id": "sb822",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kosova Meydan Muharebesi hangi yıl yapılmıştır?",
+  "options": [
+   "1389",
+   "1517",
+   "1453",
+   "1299",
+   "1071"
+  ],
+  "answer": 0,
+  "explanation": "Osmanlılar Balkanlarda ilerledi."
+ },
+ {
+  "id": "sb823",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın başkentini Edirne'ye taşıyan padişah kimdir?",
+  "options": [
+   "I. Murat",
+   "Orhan",
+   "Osman",
+   "II. Mehmet",
+   "Yıldırım"
+  ],
+  "answer": 0,
+  "explanation": "Edirne'nin fethi sonrası başkent yapıldı."
+ },
+ {
+  "id": "sb824",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Yeniçeri Ocağı hangi padişah döneminde kurulmuştur?",
+  "options": [
+   "Yavuz",
+   "I. Murat",
+   "Kanuni",
+   "Fatih",
+   "Orhan Bey"
+  ],
+  "answer": 4,
+  "explanation": "Yeniçeri Ocağı Orhan Bey dönemine dayanır."
+ },
+ {
+  "id": "sb825",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da devşirme sistemi hangi amaçla uygulanmıştır?",
+  "options": [
+   "Devlet görevlilerini yetiştirmek",
+   "Savaş kazanmak",
+   "Tarım yapmak",
+   "Vergi toplamak",
+   "Gemi yapmak"
+  ],
+  "answer": 0,
+  "explanation": "Devşirme sistemi yeniçeri ve devlet adamı yetiştirdi."
+ },
+ {
+  "id": "sb826",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin komşusu olmayan ülke hangisidir?",
+  "options": [
+   "Mısır",
+   "Bulgaristan",
+   "Irak",
+   "Suriye",
+   "Gürcistan"
+  ],
+  "answer": 0,
+  "explanation": "Mısır Türkiye'ye sınırı yoktur."
+ },
+ {
+  "id": "sb827",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin kuzeyinde yer alan deniz hangisidir?",
+  "options": [
+   "Kızıldeniz",
+   "Ege Denizi",
+   "Hazar Denizi",
+   "Akdeniz",
+   "Karadeniz"
+  ],
+  "answer": 4,
+  "explanation": "Kuzeyde Karadeniz vardır."
+ },
+ {
+  "id": "sb828",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın şekline ne ad verilir?",
+  "options": [
+   "Elips",
+   "Daire",
+   "Küre",
+   "Silindir",
+   "Geoit"
+  ],
+  "answer": 4,
+  "explanation": "Dünya kutuplardan basık geoit biçimindedir."
+ },
+ {
+  "id": "sb829",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi iç kuvvetlerle oluşan yer şeklidir?",
+  "options": [
+   "Delta",
+   "Kum tepesi",
+   "Birikinti konisi",
+   "Falez",
+   "Dağ"
+  ],
+  "answer": 4,
+  "explanation": "Dağlar kıvrılma ve kırılmayla oluşur."
+ },
+ {
+  "id": "sb830",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'da kıtalar kaç tanedir?",
+  "options": [
+   "8",
+   "6",
+   "9",
+   "5",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "Asya, Afrika, K. Amerika, G. Amerika, Antarktika, Avrupa, Okyanusya."
+ },
+ {
+  "id": "sb831",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en kalabalık kıtası hangisidir?",
+  "options": [
+   "Avrupa",
+   "Afrika",
+   "Amerika",
+   "Antarktika",
+   "Asya"
+  ],
+  "answer": 4,
+  "explanation": "Asya nüfus bakımından en büyüktür."
+ },
+ {
+  "id": "sb832",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Mescid-i Haram hangi şehirdedir?",
+  "options": [
+   "Kudüs",
+   "Medine",
+   "Bağdat",
+   "Mekke",
+   "Şam"
+  ],
+  "answer": 3,
+  "explanation": "Kâbe Mescid-i Haram içindedir."
+ },
+ {
+  "id": "sb833",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Peygamber Efendimiz'in vefat ettiği şehir hangisidir?",
+  "options": [
+   "Şam",
+   "Mekke",
+   "Kudüs",
+   "Taif",
+   "Medine"
+  ],
+  "answer": 4,
+  "explanation": "Hz. Muhammed Medine'de vefat etti."
+ },
+ {
+  "id": "sb834",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur'an'ı Kerim kaç sûreden oluşur?",
+  "options": [
+   "120",
+   "100",
+   "86",
+   "114",
+   "99"
+  ],
+  "answer": 3,
+  "explanation": "Kur'an 114 sûredir."
+ },
+ {
+  "id": "sb835",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Sokrates'in yöntemi nedir?",
+  "options": [
+   "Deney",
+   "Ezber",
+   "Hesaplama",
+   "Gözlem",
+   "Diyalog (soru-cevap)"
+  ],
+  "answer": 4,
+  "explanation": "Sokrates sorularla doğruyu arardı."
+ },
+ {
+  "id": "sb836",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon'un öğrencisi olan filozof kimdir?",
+  "options": [
+   "Sokrates",
+   "Aristoteles",
+   "Thales",
+   "Kant",
+   "Descartes"
+  ],
+  "answer": 1,
+  "explanation": "Aristoteles Platon'un öğrencisidir."
+ },
+ {
+  "id": "sb837",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "İslam felsefesinde \"İkinci Öğretmen\" olarak anılan filozof kimdir?",
+  "options": [
+   "İbn Sina",
+   "Gazali",
+   "İbn Rüşd",
+   "Farabi",
+   "Kindi"
+  ],
+  "answer": 3,
+  "explanation": "Aristoteles'ten sonra ikinci öğretmen sayılır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -64963,6 +65593,336 @@
   ],
   "answer": 2,
   "explanation": "Trombositler pıhtılaşmayı sağlar."
+ },
+ {
+  "id": "fn814",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hız-zaman grafiğinde eğimin fiziksel anlamı nedir?",
+  "options": [
+   "Kuvvet",
+   "Yol",
+   "Kütle",
+   "İvme",
+   "Enerji"
+  ],
+  "answer": 3,
+  "explanation": "Hız-zaman grafiğinin eğimi ivmeyi verir."
+ },
+ {
+  "id": "fn815",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Serbest düşen cisim için hava direnci ihmal edilirse hangisi doğrudur?",
+  "options": [
+   "Hızı her saniye yaklaşık 10 m/s artar",
+   "İvmesi sıfırdır",
+   "Hızı sabit kalır",
+   "Hızı azalır",
+   "Kütlesine göre yavaş düşer"
+  ],
+  "answer": 0,
+  "explanation": "g yaklaşık 10 m/s²'dir."
+ },
+ {
+  "id": "fn816",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ay'da ağırlık Dünya'dakinden neden azdır?",
+  "options": [
+   "Sıcaklık düşüktür",
+   "Hava yoktur",
+   "Işık azdır",
+   "Kütle azalır",
+   "Çekim ivmesi daha küçüktür"
+  ],
+  "answer": 4,
+  "explanation": "Ay'ın çekim ivmesi Dünya'nınkinden küçüktür."
+ },
+ {
+  "id": "fn817",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Ağırlığı ölçen alet hangisidir?",
+  "options": [
+   "Dinamometre",
+   "Ampermetre",
+   "Termometre",
+   "Barometre",
+   "Voltmetre"
+  ],
+  "answer": 0,
+  "explanation": "Dinamometre kuvvet ölçer."
+ },
+ {
+  "id": "fn818",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Açık hava basıncını ölçen alet hangisidir?",
+  "options": [
+   "Dinamometre",
+   "Manometre",
+   "Barometre",
+   "Termometre",
+   "Higrometre"
+  ],
+  "answer": 2,
+  "explanation": "Barometre atmosfer basıncını ölçer."
+ },
+ {
+  "id": "fn819",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sürtünme kuvveti hareketin yönüne göre nasıl etki eder?",
+  "options": [
+   "Harekete zıt yönde",
+   "Dik yönde",
+   "Harekete aynı yönde",
+   "Etki etmez",
+   "Yukarı doğru"
+  ],
+  "answer": 0,
+  "explanation": "Sürtünme harekete karşı koyar."
+ },
+ {
+  "id": "fn820",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kaldıraçta denge için hangisi geçerlidir?",
+  "options": [
+   "Kuvvet · kuvvet kolu = yük · yük kolu",
+   "Kol uzunlukları eşit olmalı",
+   "Kuvvet kolu = 0",
+   "Kuvvet = yük",
+   "Yük = 0"
+  ],
+  "answer": 0,
+  "explanation": "Moment dengesi sağlanmalıdır."
+ },
+ {
+  "id": "fn821",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Eğik düzlem hangisini sağlar?",
+  "options": [
+   "Kuvvetten kazanç",
+   "Kütle kaybı",
+   "Enerji üretimi",
+   "Hızdan kazanç",
+   "İşten kazanç"
+  ],
+  "answer": 0,
+  "explanation": "Yol artar, kuvvet azalır, iş aynıdır."
+ },
+ {
+  "id": "fn822",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Deprem dalgalarının merkezine ne ad verilir?",
+  "options": [
+   "Kabuk",
+   "Fay",
+   "Dış merkez",
+   "Odak (iç merkez)",
+   "Kıyı"
+  ],
+  "answer": 3,
+  "explanation": "Depremin kırıldığı yer odaktır."
+ },
+ {
+  "id": "fn823",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mercekler hangi olayı kullanır?",
+  "options": [
+   "Işığın kırılması",
+   "Işığın yansıması",
+   "Elektriklenme",
+   "Işığın soğrulması",
+   "Manyetizma"
+  ],
+  "answer": 0,
+  "explanation": "Mercekler ışığı kırar."
+ },
+ {
+  "id": "fn824",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Asit ve baz tepkimesine ne denir?",
+  "options": [
+   "Yanma",
+   "Süblimleşme",
+   "Nötrleşme",
+   "Çözünme",
+   "Erime"
+  ],
+  "answer": 2,
+  "explanation": "Asit ve baz tuz ve su oluşturur."
+ },
+ {
+  "id": "fn825",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Limon suyunun pH değeri için hangisi doğrudur?",
+  "options": [
+   "7'den küçüktür",
+   "7'ye eşittir",
+   "7'den büyüktür",
+   "14'tür",
+   "Bilinmez"
+  ],
+  "answer": 0,
+  "explanation": "Limon asidiktir."
+ },
+ {
+  "id": "fn826",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sabun çözeltisinin pH değeri için hangisi doğrudur?",
+  "options": [
+   "7'den küçüktür",
+   "0'dır",
+   "7'den büyüktür",
+   "7'ye eşittir",
+   "Negatiftir"
+  ],
+  "answer": 2,
+  "explanation": "Sabun bazik özelliktedir."
+ },
+ {
+  "id": "fn827",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elementler hangi sınıflara ayrılır?",
+  "options": [
+   "Sıvı ve katı",
+   "Metal, ametal, yarı metal",
+   "Yalnızca gaz",
+   "Asit ve baz",
+   "Yalnızca metal"
+  ],
+  "answer": 1,
+  "explanation": "Periyodik tablodaki temel sınıflar bunlardır."
+ },
+ {
+  "id": "fn828",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektriği ve ısıyı iyi ileten element türü hangisidir?",
+  "options": [
+   "Metaller",
+   "Ametaller",
+   "Halojenler",
+   "Soy gazlar",
+   "Yarı iletkenler"
+  ],
+  "answer": 0,
+  "explanation": "Metaller iyi iletkendir."
+ },
+ {
+  "id": "fn829",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oda koşullarında sıvı olan metal hangisidir?",
+  "options": [
+   "Cıva",
+   "Alüminyum",
+   "Bakır",
+   "Altın",
+   "Demir"
+  ],
+  "answer": 0,
+  "explanation": "Cıva sıvı metaldir."
+ },
+ {
+  "id": "fn830",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre duvarı hangi canlıda bulunur?",
+  "options": [
+   "Kuş",
+   "Balık",
+   "Hayvanlar",
+   "İnsan",
+   "Bitkiler"
+  ],
+  "answer": 4,
+  "explanation": "Bitki hücresinde hücre duvarı vardır."
+ },
+ {
+  "id": "fn831",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Dünyada oksijen üreten en önemli canlı grubu hangisidir?",
+  "options": [
+   "Virüsler",
+   "Hayvanlar",
+   "Bakteriler",
+   "Yeşil bitkiler ve algler",
+   "Mantarlar"
+  ],
+  "answer": 3,
+  "explanation": "Fotosentez oksijen çıkarır."
+ },
+ {
+  "id": "fn832",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Ekosistemde ayrıştırıcıların görevi nedir?",
+  "options": [
+   "Su üretmek",
+   "Fotosentez",
+   "Oksijen taşımak",
+   "Ölü canlıları parçalamak",
+   "Avlanmak"
+  ],
+  "answer": 3,
+  "explanation": "Mantar ve bakteriler ayrıştırıcıdır."
+ },
+ {
+  "id": "fn833",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Besin zincirinin başındaki canlı grubu hangisidir?",
+  "options": [
+   "Ayrıştırıcılar",
+   "Tüketiciler",
+   "Etçiller",
+   "Üreticiler",
+   "Parazitler"
+  ],
+  "answer": 3,
+  "explanation": "Zincir üreticiyle başlar."
+ },
+ {
+  "id": "fn834",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtımın temel birimi nedir?",
+  "options": [
+   "Doku",
+   "Protein",
+   "Gen",
+   "Hücre",
+   "Organ"
+  ],
+  "answer": 2,
+  "explanation": "Gen kalıtsal bilgiyi taşır."
+ },
+ {
+  "id": "fn835",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan grupları sistemi hangisidir?",
+  "options": [
+   "XYZ",
+   "MNP",
+   "ABC",
+   "ABO",
+   "OPQ"
+  ],
+  "answer": 3,
+  "explanation": "Kan grupları A, B, AB ve O'dur."
  },
  {
   "id": "fg001",
