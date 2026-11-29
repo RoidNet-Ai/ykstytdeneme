@@ -51840,6 +51840,6291 @@
   "explanation": "EKOK = (35 · 8) / EBOB = 280/1 = 280."
  },
  {
+  "id": "mt2003",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "8 ve 10 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "41",
+   "40",
+   "2",
+   "80",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 8·10 / EBOB = 40."
+ },
+ {
+  "id": "mt2004",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 18, ortak farkı 3 olan aritmetik dizinin 13. terimi kaçtır?",
+  "options": [
+   "51",
+   "55",
+   "54",
+   "57",
+   "234"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 18 + 12·3 = 54."
+ },
+ {
+  "id": "mt2005",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "27, 17, 21 ve 7 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "17",
+   "27",
+   "19",
+   "18",
+   "72"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 72; 4'e bölününce 18."
+ },
+ {
+  "id": "mt2006",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 10 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "120",
+   "32",
+   "60",
+   "33",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2·(10+6) = 32."
+ },
+ {
+  "id": "mt2007",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 21 cm ve 3 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "24",
+   "84",
+   "48",
+   "63",
+   "64"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 21·3 = 63."
+ },
+ {
+  "id": "mt2008",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 10 cm, yüksekliği 8 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "18",
+   "20",
+   "40",
+   "41",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 40."
+ },
+ {
+  "id": "mt2009",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "6x + 19 = 103 denkleminde x kaçtır?",
+  "options": [
+   "14",
+   "20",
+   "84",
+   "13",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "6x = 84, x = 14."
+ },
+ {
+  "id": "mt2010",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "140 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "105",
+   "189",
+   "176",
+   "35",
+   "175"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 35; yeni fiyat 175."
+ },
+ {
+  "id": "mt2011",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "233 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "58",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "233 = 4·58 + 1."
+ },
+ {
+  "id": "mt2012",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^3 değeri kaçtır?",
+  "options": [
+   "10",
+   "2401",
+   "343",
+   "21",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "7 sayısı 3 kez çarpılır: 343."
+ },
+ {
+  "id": "mt2013",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 188'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "94",
+   "48",
+   "49",
+   "46",
+   "47"
+  ],
+  "answer": 4,
+  "explanation": "188/4 = 47."
+ },
+ {
+  "id": "mt2014",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "5 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "12",
+   "11",
+   "10",
+   "9",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "C(5,2) = 10."
+ },
+ {
+  "id": "mt2015",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "7 kişi bir sırada kaç farklı şekilde sıralanır?",
+  "options": [
+   "40320",
+   "5041",
+   "49",
+   "720",
+   "5040"
+  ],
+  "answer": 4,
+  "explanation": "7! = 5040."
+ },
+ {
+  "id": "mt2016",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "8 ve 30 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "3",
+   "4",
+   "38",
+   "2",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "8 ve 30 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2017",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "3 ve 12 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "24",
+   "12",
+   "36",
+   "15",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 3·12 / EBOB = 12."
+ },
+ {
+  "id": "mt2018",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 10, ortak farkı 2 olan aritmetik dizinin 19. terimi kaçtır?",
+  "options": [
+   "190",
+   "46",
+   "44",
+   "47",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 10 + 18·2 = 46."
+ },
+ {
+  "id": "mt2019",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "27, 9, 33 ve 35 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "35",
+   "27",
+   "25",
+   "104",
+   "26"
+  ],
+  "answer": 4,
+  "explanation": "Toplam 104; 4'e bölününce 26."
+ },
+ {
+  "id": "mt2020",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 9 cm ve 9 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "37",
+   "162",
+   "18",
+   "81",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(9+9) = 36."
+ },
+ {
+  "id": "mt2021",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 7 cm ve 11 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "77",
+   "84",
+   "78",
+   "18",
+   "36"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 7·11 = 77."
+ },
+ {
+  "id": "mt2022",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 18 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "37",
+   "22",
+   "18",
+   "72",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 36."
+ },
+ {
+  "id": "mt2023",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 23 = 53 denkleminde x kaçtır?",
+  "options": [
+   "38",
+   "16",
+   "15",
+   "14",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "2x = 30, x = 15."
+ },
+ {
+  "id": "mt2024",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "30 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "38",
+   "7",
+   "40",
+   "23",
+   "37"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 7; yeni fiyat 37."
+ },
+ {
+  "id": "mt2025",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "239 sayısının 10 ile bölümünden kalan kaçtır?",
+  "options": [
+   "23",
+   "8",
+   "1",
+   "10",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "239 = 10·23 + 9."
+ },
+ {
+  "id": "mt2026",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "9^4 değeri kaçtır?",
+  "options": [
+   "59049",
+   "6561",
+   "36",
+   "13",
+   "729"
+  ],
+  "answer": 1,
+  "explanation": "9 sayısı 4 kez çarpılır: 6561."
+ },
+ {
+  "id": "mt2027",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 413'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "61",
+   "59",
+   "58",
+   "206",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "413/7 = 59."
+ },
+ {
+  "id": "mt2028",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "6 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "15",
+   "16",
+   "12",
+   "20",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "C(6,2) = 15."
+ },
+ {
+  "id": "mt2029",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "4 kişi bir sırada kaç farklı şekilde sıralanır?",
+  "options": [
+   "16",
+   "6",
+   "25",
+   "120",
+   "24"
+  ],
+  "answer": 4,
+  "explanation": "4! = 24."
+ },
+ {
+  "id": "mt2030",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "102 ve 65 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "65",
+   "1",
+   "167",
+   "102",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "102 ve 65 sayılarının en büyük ortak böleni 1'dir."
+ },
+ {
+  "id": "mt2031",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "15 ve 15 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "16",
+   "225",
+   "14",
+   "15",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 15·15 / EBOB = 15."
+ },
+ {
+  "id": "mt2032",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 2, ortak farkı 6 olan aritmetik dizinin 13. terimi kaçtır?",
+  "options": [
+   "80",
+   "75",
+   "26",
+   "68",
+   "74"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 2 + 12·6 = 74."
+ },
+ {
+  "id": "mt2033",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "3, 17, 3 ve 41 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "64",
+   "17",
+   "15",
+   "16",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 64; 4'e bölününce 16."
+ },
+ {
+  "id": "mt2034",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 22 cm ve 23 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "1012",
+   "91",
+   "45",
+   "90",
+   "506"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(22+23) = 90."
+ },
+ {
+  "id": "mt2035",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 20 cm ve 20 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "420",
+   "400",
+   "40",
+   "80",
+   "401"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 20·20 = 400."
+ },
+ {
+  "id": "mt2036",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 22 cm, yüksekliği 14 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "155",
+   "77",
+   "308",
+   "36",
+   "154"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 154."
+ },
+ {
+  "id": "mt2037",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 4 = 74 denkleminde x kaçtır?",
+  "options": [
+   "13",
+   "16",
+   "15",
+   "14",
+   "70"
+  ],
+  "answer": 3,
+  "explanation": "5x = 70, x = 14."
+ },
+ {
+  "id": "mt2038",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "130 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "32",
+   "163",
+   "98",
+   "175",
+   "162"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 32; yeni fiyat 162."
+ },
+ {
+  "id": "mt2039",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "107 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "5",
+   "17",
+   "1",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "107 = 6·17 + 5."
+ },
+ {
+  "id": "mt2040",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^3 değeri kaçtır?",
+  "options": [
+   "6",
+   "16",
+   "8",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "2 sayısı 3 kez çarpılır: 8."
+ },
+ {
+  "id": "mt2041",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 168'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "84",
+   "56",
+   "58",
+   "55",
+   "57"
+  ],
+  "answer": 1,
+  "explanation": "168/3 = 56."
+ },
+ {
+  "id": "mt2042",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "14 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "92",
+   "28",
+   "364",
+   "182",
+   "91"
+  ],
+  "answer": 4,
+  "explanation": "C(14,2) = 91."
+ },
+ {
+  "id": "mt2043",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "34 ve 12 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "4",
+   "17",
+   "46",
+   "2",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "34 ve 12 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2044",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "12 ve 13 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "156",
+   "157",
+   "1",
+   "312",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 12·13 / EBOB = 156."
+ },
+ {
+  "id": "mt2045",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 1, ortak farkı 6 olan aritmetik dizinin 28. terimi kaçtır?",
+  "options": [
+   "157",
+   "163",
+   "169",
+   "28",
+   "164"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 1 + 27·6 = 163."
+ },
+ {
+  "id": "mt2046",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "7, 20, 7 ve 6 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "20",
+   "10",
+   "11",
+   "9",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 40; 4'e bölününce 10."
+ },
+ {
+  "id": "mt2047",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 11 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "176",
+   "55",
+   "54",
+   "352",
+   "27"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(16+11) = 54."
+ },
+ {
+  "id": "mt2048",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 8 cm ve 25 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "208",
+   "200",
+   "33",
+   "201",
+   "66"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 8·25 = 200."
+ },
+ {
+  "id": "mt2049",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 36 cm, yüksekliği 23 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "59",
+   "207",
+   "414",
+   "415",
+   "828"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 414."
+ },
+ {
+  "id": "mt2050",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 9 = 24 denkleminde x kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "15",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "5x = 15, x = 3."
+ },
+ {
+  "id": "mt2051",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "170 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "213",
+   "229",
+   "42",
+   "128",
+   "212"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 42; yeni fiyat 212."
+ },
+ {
+  "id": "mt2052",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "83 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "83 = 11·7 + 6."
+ },
+ {
+  "id": "mt2053",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^4 değeri kaçtır?",
+  "options": [
+   "16807",
+   "11",
+   "28",
+   "343",
+   "2401"
+  ],
+  "answer": 4,
+  "explanation": "7 sayısı 4 kez çarpılır: 2401."
+ },
+ {
+  "id": "mt2054",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 354'e kadar kaç tane 6'nin katı vardır?",
+  "options": [
+   "177",
+   "60",
+   "59",
+   "58",
+   "61"
+  ],
+  "answer": 2,
+  "explanation": "354/6 = 59."
+ },
+ {
+  "id": "mt2055",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "5 kişi bir sırada kaç farklı şekilde sıralanır?",
+  "options": [
+   "120",
+   "24",
+   "121",
+   "25",
+   "720"
+  ],
+  "answer": 0,
+  "explanation": "5! = 120."
+ },
+ {
+  "id": "mt2056",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "68 ve 42 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "34",
+   "21",
+   "110",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "68 ve 42 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2057",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "6 ve 10 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "2",
+   "60",
+   "31",
+   "30",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 6·10 / EBOB = 30."
+ },
+ {
+  "id": "mt2058",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 15, ortak farkı 3 olan aritmetik dizinin 18. terimi kaçtır?",
+  "options": [
+   "270",
+   "66",
+   "69",
+   "67",
+   "63"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 15 + 17·3 = 66."
+ },
+ {
+  "id": "mt2059",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "19, 11, 11 ve 11 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "19",
+   "52",
+   "14",
+   "13",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 52; 4'e bölününce 13."
+ },
+ {
+  "id": "mt2060",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 5 cm ve 17 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "85",
+   "170",
+   "22",
+   "44",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(5+17) = 44."
+ },
+ {
+  "id": "mt2061",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 23 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "38",
+   "346",
+   "76",
+   "360",
+   "345"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 15·23 = 345."
+ },
+ {
+  "id": "mt2062",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 26 cm, yüksekliği 17 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "110",
+   "43",
+   "222",
+   "221",
+   "442"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban·yükseklik/2 = 221."
+ },
+ {
+  "id": "mt2063",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 29 = 59 denkleminde x kaçtır?",
+  "options": [
+   "9",
+   "11",
+   "29",
+   "30",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "3x = 30, x = 10."
+ },
+ {
+  "id": "mt2064",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "200 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "240",
+   "241",
+   "40",
+   "160",
+   "260"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 40; yeni fiyat 240."
+ },
+ {
+  "id": "mt2065",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "192 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "17",
+   "7",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "192 = 11·17 + 5."
+ },
+ {
+  "id": "mt2066",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "7^2 değeri kaçtır?",
+  "options": [
+   "49",
+   "14",
+   "7",
+   "343",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "7 sayısı 2 kez çarpılır: 49."
+ },
+ {
+  "id": "mt2067",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 80'e kadar kaç tane 8'nin katı vardır?",
+  "options": [
+   "11",
+   "40",
+   "12",
+   "10",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "80/8 = 10."
+ },
+ {
+  "id": "mt2068",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "7 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "21",
+   "22",
+   "14",
+   "35",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "C(7,2) = 21."
+ },
+ {
+  "id": "mt2069",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "34 ve 54 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "2",
+   "88",
+   "17",
+   "27",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "34 ve 54 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2070",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "15 ve 8 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "120",
+   "1",
+   "240",
+   "23",
+   "121"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 15·8 / EBOB = 120."
+ },
+ {
+  "id": "mt2071",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 5, ortak farkı 9 olan aritmetik dizinin 16. terimi kaçtır?",
+  "options": [
+   "80",
+   "131",
+   "141",
+   "149",
+   "140"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 5 + 15·9 = 140."
+ },
+ {
+  "id": "mt2072",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "11, 17, 26 ve 38 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "92",
+   "23",
+   "22",
+   "38",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 92; 4'e bölününce 23."
+ },
+ {
+  "id": "mt2073",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 13 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "156",
+   "78",
+   "39",
+   "38",
+   "19"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(6+13) = 38."
+ },
+ {
+  "id": "mt2074",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 13 cm ve 18 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "62",
+   "235",
+   "31",
+   "234",
+   "247"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 13·18 = 234."
+ },
+ {
+  "id": "mt2075",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 12 cm, yüksekliği 3 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "19",
+   "18",
+   "9",
+   "15",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 18."
+ },
+ {
+  "id": "mt2076",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 21 = 63 denkleminde x kaçtır?",
+  "options": [
+   "28",
+   "14",
+   "42",
+   "13",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "3x = 42, x = 14."
+ },
+ {
+  "id": "mt2077",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "140 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "197",
+   "84",
+   "56",
+   "210",
+   "196"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 56; yeni fiyat 196."
+ },
+ {
+  "id": "mt2078",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "344 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "2",
+   "31",
+   "4",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "344 = 11·31 + 3."
+ },
+ {
+  "id": "mt2079",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "9^2 değeri kaçtır?",
+  "options": [
+   "729",
+   "18",
+   "11",
+   "81",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "9 sayısı 2 kez çarpılır: 81."
+ },
+ {
+  "id": "mt2080",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 88'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "44",
+   "24",
+   "23",
+   "22",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "88/4 = 22."
+ },
+ {
+  "id": "mt2081",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "3 kişi bir sırada kaç farklı şekilde sıralanır?",
+  "options": [
+   "2",
+   "6",
+   "24",
+   "9",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "3! = 6."
+ },
+ {
+  "id": "mt2082",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "48 ve 10 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "2",
+   "24",
+   "58",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "48 ve 10 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2083",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "13 ve 5 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "66",
+   "18",
+   "1",
+   "65",
+   "130"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 13·5 / EBOB = 65."
+ },
+ {
+  "id": "mt2084",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 20, ortak farkı 4 olan aritmetik dizinin 13. terimi kaçtır?",
+  "options": [
+   "64",
+   "72",
+   "68",
+   "260",
+   "69"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 20 + 12·4 = 68."
+ },
+ {
+  "id": "mt2085",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "15, 37, 4 ve 8 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "64",
+   "16",
+   "17",
+   "37",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 64; 4'e bölününce 16."
+ },
+ {
+  "id": "mt2086",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 6 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "25",
+   "24",
+   "12",
+   "72",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2·(6+6) = 24."
+ },
+ {
+  "id": "mt2087",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 20 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "315",
+   "301",
+   "35",
+   "70",
+   "300"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 15·20 = 300."
+ },
+ {
+  "id": "mt2088",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 36 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "36",
+   "144",
+   "72",
+   "40",
+   "73"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 72."
+ },
+ {
+  "id": "mt2089",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "6x + 5 = 89 denkleminde x kaçtır?",
+  "options": [
+   "84",
+   "16",
+   "14",
+   "13",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "6x = 84, x = 14."
+ },
+ {
+  "id": "mt2090",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "100 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "80",
+   "121",
+   "20",
+   "130",
+   "120"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 20; yeni fiyat 120."
+ },
+ {
+  "id": "mt2091",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "397 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "11",
+   "33",
+   "2",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "397 = 12·33 + 1."
+ },
+ {
+  "id": "mt2092",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^3 değeri kaçtır?",
+  "options": [
+   "9",
+   "28",
+   "27",
+   "81",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "3 sayısı 3 kez çarpılır: 27."
+ },
+ {
+  "id": "mt2093",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 294'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "42",
+   "41",
+   "147",
+   "44",
+   "43"
+  ],
+  "answer": 0,
+  "explanation": "294/7 = 42."
+ },
+ {
+  "id": "mt2094",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "9 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "72",
+   "36",
+   "37",
+   "18",
+   "84"
+  ],
+  "answer": 1,
+  "explanation": "C(9,2) = 36."
+ },
+ {
+  "id": "mt2095",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "22 ve 6 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "28",
+   "3",
+   "2",
+   "11",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "22 ve 6 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2096",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "3 ve 5 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "30",
+   "8",
+   "1",
+   "15",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 3·5 / EBOB = 15."
+ },
+ {
+  "id": "mt2097",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 1, ortak farkı 4 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "38",
+   "33",
+   "41",
+   "10",
+   "37"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 1 + 9·4 = 37."
+ },
+ {
+  "id": "mt2098",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "14, 38, 10 ve 14 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "19",
+   "20",
+   "76",
+   "18",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 76; 4'e bölününce 19."
+ },
+ {
+  "id": "mt2099",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 25 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "400",
+   "83",
+   "82",
+   "41",
+   "800"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(16+25) = 82."
+ },
+ {
+  "id": "mt2100",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 11 cm ve 15 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "165",
+   "166",
+   "52",
+   "26",
+   "176"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 11·15 = 165."
+ },
+ {
+  "id": "mt2101",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 26 cm, yüksekliği 10 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "260",
+   "36",
+   "130",
+   "131",
+   "65"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 130."
+ },
+ {
+  "id": "mt2102",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "6x + 10 = 46 denkleminde x kaçtır?",
+  "options": [
+   "7",
+   "6",
+   "36",
+   "9",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "6x = 36, x = 6."
+ },
+ {
+  "id": "mt2103",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "100 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "140",
+   "40",
+   "60",
+   "150",
+   "141"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 40; yeni fiyat 140."
+ },
+ {
+  "id": "mt2104",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "443 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "88",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "443 = 5·88 + 3."
+ },
+ {
+  "id": "mt2105",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "4^3 değeri kaçtır?",
+  "options": [
+   "64",
+   "256",
+   "16",
+   "12",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "4 sayısı 3 kez çarpılır: 64."
+ },
+ {
+  "id": "mt2106",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 95'e kadar kaç tane 5'nin katı vardır?",
+  "options": [
+   "47",
+   "19",
+   "18",
+   "20",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "95/5 = 19."
+ },
+ {
+  "id": "mt2107",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "11 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "110",
+   "56",
+   "22",
+   "55",
+   "165"
+  ],
+  "answer": 3,
+  "explanation": "C(11,2) = 55."
+ },
+ {
+  "id": "mt2108",
+  "subject": "matematik",
+  "topic": "Permütasyon",
+  "q": "6 kişi bir sırada kaç farklı şekilde sıralanır?",
+  "options": [
+   "36",
+   "120",
+   "721",
+   "720",
+   "5040"
+  ],
+  "answer": 3,
+  "explanation": "6! = 720."
+ },
+ {
+  "id": "mt2109",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "68 ve 55 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "2",
+   "68",
+   "55",
+   "1",
+   "123"
+  ],
+  "answer": 3,
+  "explanation": "68 ve 55 sayılarının en büyük ortak böleni 1'dir."
+ },
+ {
+  "id": "mt2110",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "11 ve 9 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "198",
+   "99",
+   "20",
+   "1",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 11·9 / EBOB = 99."
+ },
+ {
+  "id": "mt2111",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 16, ortak farkı 8 olan aritmetik dizinin 23. terimi kaçtır?",
+  "options": [
+   "184",
+   "368",
+   "192",
+   "193",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 16 + 22·8 = 192."
+ },
+ {
+  "id": "mt2112",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "32, 10, 20 ve 42 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "104",
+   "42",
+   "26",
+   "25",
+   "27"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 104; 4'e bölününce 26."
+ },
+ {
+  "id": "mt2113",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 9 cm ve 11 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "99",
+   "198",
+   "41",
+   "20",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(9+11) = 40."
+ },
+ {
+  "id": "mt2114",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 10 cm ve 18 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "56",
+   "28",
+   "180",
+   "181",
+   "190"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 10·18 = 180."
+ },
+ {
+  "id": "mt2115",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 14 cm, yüksekliği 14 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "196",
+   "99",
+   "98",
+   "49",
+   "28"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 98."
+ },
+ {
+  "id": "mt2116",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 8 = 34 denkleminde x kaçtır?",
+  "options": [
+   "13",
+   "12",
+   "26",
+   "14",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "2x = 26, x = 13."
+ },
+ {
+  "id": "mt2117",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "150 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "210",
+   "211",
+   "225",
+   "90",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 60; yeni fiyat 210."
+ },
+ {
+  "id": "mt2118",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "206 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "68",
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "206 = 3·68 + 2."
+ },
+ {
+  "id": "mt2119",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^4 değeri kaçtır?",
+  "options": [
+   "10",
+   "1296",
+   "24",
+   "216",
+   "7776"
+  ],
+  "answer": 1,
+  "explanation": "6 sayısı 4 kez çarpılır: 1296."
+ },
+ {
+  "id": "mt2120",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 312'e kadar kaç tane 6'nin katı vardır?",
+  "options": [
+   "53",
+   "54",
+   "156",
+   "51",
+   "52"
+  ],
+  "answer": 4,
+  "explanation": "312/6 = 52."
+ },
+ {
+  "id": "mt2121",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "36 ve 4 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "4",
+   "40",
+   "1",
+   "8",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "36 ve 4 sayılarının en büyük ortak böleni 4'dir."
+ },
+ {
+  "id": "mt2122",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "14 ve 12 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "2",
+   "26",
+   "168",
+   "84",
+   "85"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 14·12 / EBOB = 84."
+ },
+ {
+  "id": "mt2123",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 7, ortak farkı 7 olan aritmetik dizinin 29. terimi kaçtır?",
+  "options": [
+   "203",
+   "196",
+   "202",
+   "204",
+   "210"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 7 + 28·7 = 203."
+ },
+ {
+  "id": "mt2124",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "24, 31, 34 ve 3 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "24",
+   "34",
+   "92",
+   "22",
+   "23"
+  ],
+  "answer": 4,
+  "explanation": "Toplam 92; 4'e bölününce 23."
+ },
+ {
+  "id": "mt2125",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 21 cm ve 21 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "84",
+   "85",
+   "882",
+   "42",
+   "441"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(21+21) = 84."
+ },
+ {
+  "id": "mt2126",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 4 cm ve 12 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "49",
+   "48",
+   "16",
+   "52",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 4·12 = 48."
+ },
+ {
+  "id": "mt2127",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 14 cm, yüksekliği 23 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "162",
+   "80",
+   "322",
+   "37",
+   "161"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 161."
+ },
+ {
+  "id": "mt2128",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 11 = 111 denkleminde x kaçtır?",
+  "options": [
+   "100",
+   "20",
+   "19",
+   "24",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "5x = 100, x = 20."
+ },
+ {
+  "id": "mt2129",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "20 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "5",
+   "27",
+   "25",
+   "15",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 5; yeni fiyat 25."
+ },
+ {
+  "id": "mt2130",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "136 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "45",
+   "3",
+   "0",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "136 = 3·45 + 1."
+ },
+ {
+  "id": "mt2131",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 156'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "52",
+   "54",
+   "53",
+   "78",
+   "51"
+  ],
+  "answer": 0,
+  "explanation": "156/3 = 52."
+ },
+ {
+  "id": "mt2132",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "8 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "29",
+   "27",
+   "28",
+   "56",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "C(8,2) = 28."
+ },
+ {
+  "id": "mt2133",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "15 ve 48 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "5",
+   "3",
+   "16",
+   "63",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "15 ve 48 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2134",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "2 ve 5 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "10",
+   "11",
+   "20",
+   "1",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 2·5 / EBOB = 10."
+ },
+ {
+  "id": "mt2135",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 17, ortak farkı 2 olan aritmetik dizinin 19. terimi kaçtır?",
+  "options": [
+   "323",
+   "51",
+   "53",
+   "55",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 17 + 18·2 = 53."
+ },
+ {
+  "id": "mt2136",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "7, 6, 6 ve 5 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "24",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 24; 4'e bölününce 6."
+ },
+ {
+  "id": "mt2137",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 20 cm ve 25 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "91",
+   "1000",
+   "45",
+   "90",
+   "500"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(20+25) = 90."
+ },
+ {
+  "id": "mt2138",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 20 cm ve 13 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "33",
+   "261",
+   "260",
+   "66",
+   "280"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 20·13 = 260."
+ },
+ {
+  "id": "mt2139",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 34 cm, yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "102",
+   "103",
+   "204",
+   "40",
+   "51"
+  ],
+  "answer": 0,
+  "explanation": "Alan = taban·yükseklik/2 = 102."
+ },
+ {
+  "id": "mt2140",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "7x + 8 = 120 denkleminde x kaçtır?",
+  "options": [
+   "18",
+   "112",
+   "15",
+   "17",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "7x = 112, x = 16."
+ },
+ {
+  "id": "mt2141",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "190 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "266",
+   "267",
+   "285",
+   "76",
+   "114"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 76; yeni fiyat 266."
+ },
+ {
+  "id": "mt2142",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "65 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "21",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "65 = 3·21 + 2."
+ },
+ {
+  "id": "mt2143",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 81'e kadar kaç tane 9'nin katı vardır?",
+  "options": [
+   "10",
+   "11",
+   "8",
+   "40",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "81/9 = 9."
+ },
+ {
+  "id": "mt2144",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "12 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "67",
+   "66",
+   "220",
+   "132",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "C(12,2) = 66."
+ },
+ {
+  "id": "mt2145",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "15 ve 100 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "20",
+   "115",
+   "5",
+   "10",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "15 ve 100 sayılarının en büyük ortak böleni 5'dir."
+ },
+ {
+  "id": "mt2146",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 2, ortak farkı 8 olan aritmetik dizinin 23. terimi kaçtır?",
+  "options": [
+   "46",
+   "186",
+   "179",
+   "170",
+   "178"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 2 + 22·8 = 178."
+ },
+ {
+  "id": "mt2147",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "40, 36, 16 ve 8 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "25",
+   "26",
+   "100",
+   "40",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 100; 4'e bölününce 25."
+ },
+ {
+  "id": "mt2148",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 20 cm ve 15 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "71",
+   "300",
+   "600",
+   "35",
+   "70"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(20+15) = 70."
+ },
+ {
+  "id": "mt2149",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 23 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "58",
+   "138",
+   "144",
+   "139",
+   "29"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 6·23 = 138."
+ },
+ {
+  "id": "mt2150",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 36 cm, yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "126",
+   "252",
+   "43",
+   "127",
+   "63"
+  ],
+  "answer": 0,
+  "explanation": "Alan = taban·yükseklik/2 = 126."
+ },
+ {
+  "id": "mt2151",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 9 = 34 denkleminde x kaçtır?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "6",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "5x = 25, x = 5."
+ },
+ {
+  "id": "mt2152",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "100 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "135",
+   "25",
+   "125",
+   "126",
+   "75"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 25; yeni fiyat 125."
+ },
+ {
+  "id": "mt2153",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "168 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "15",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "168 = 11·15 + 3."
+ },
+ {
+  "id": "mt2154",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 329'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "48",
+   "164",
+   "47",
+   "49",
+   "46"
+  ],
+  "answer": 2,
+  "explanation": "329/7 = 47."
+ },
+ {
+  "id": "mt2155",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "10 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "45",
+   "20",
+   "90",
+   "46",
+   "120"
+  ],
+  "answer": 0,
+  "explanation": "C(10,2) = 45."
+ },
+ {
+  "id": "mt2156",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "8 ve 24 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "16",
+   "32",
+   "8",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "8 ve 24 sayılarının en büyük ortak böleni 8'dir."
+ },
+ {
+  "id": "mt2157",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "2 ve 13 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "1",
+   "27",
+   "52",
+   "26",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 2·13 / EBOB = 26."
+ },
+ {
+  "id": "mt2158",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 15, ortak farkı 8 olan aritmetik dizinin 12. terimi kaçtır?",
+  "options": [
+   "95",
+   "104",
+   "180",
+   "111",
+   "103"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 15 + 11·8 = 103."
+ },
+ {
+  "id": "mt2159",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "3, 28, 18 ve 15 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "17",
+   "15",
+   "28",
+   "64",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Toplam 64; 4'e bölününce 16."
+ },
+ {
+  "id": "mt2160",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 9 cm ve 21 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "60",
+   "61",
+   "378",
+   "189",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(9+21) = 60."
+ },
+ {
+  "id": "mt2161",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 13 cm ve 16 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "221",
+   "58",
+   "29",
+   "209",
+   "208"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 13·16 = 208."
+ },
+ {
+  "id": "mt2162",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 24 cm, yüksekliği 16 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "193",
+   "96",
+   "384",
+   "40",
+   "192"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 192."
+ },
+ {
+  "id": "mt2163",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "7x + 13 = 34 denkleminde x kaçtır?",
+  "options": [
+   "21",
+   "4",
+   "3",
+   "2",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "7x = 21, x = 3."
+ },
+ {
+  "id": "mt2164",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "120 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "169",
+   "180",
+   "168",
+   "72",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 48; yeni fiyat 168."
+ },
+ {
+  "id": "mt2165",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "374 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "11",
+   "0",
+   "34",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "374 = 11·34 + 0."
+ },
+ {
+  "id": "mt2166",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 124'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "31",
+   "32",
+   "33",
+   "30",
+   "62"
+  ],
+  "answer": 0,
+  "explanation": "124/4 = 31."
+ },
+ {
+  "id": "mt2167",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "4 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "6",
+   "8",
+   "4",
+   "7",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "C(4,2) = 6."
+ },
+ {
+  "id": "mt2168",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "34 ve 30 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "4",
+   "2",
+   "64",
+   "17",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "34 ve 30 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2169",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "5 ve 13 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "65",
+   "66",
+   "1",
+   "18",
+   "130"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 5·13 / EBOB = 65."
+ },
+ {
+  "id": "mt2170",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 10, ortak farkı 5 olan aritmetik dizinin 22. terimi kaçtır?",
+  "options": [
+   "115",
+   "120",
+   "110",
+   "220",
+   "116"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 10 + 21·5 = 115."
+ },
+ {
+  "id": "mt2171",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "3, 8, 15 ve 34 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "14",
+   "34",
+   "15",
+   "60",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 60; 4'e bölününce 15."
+ },
+ {
+  "id": "mt2172",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 12 cm ve 10 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "120",
+   "240",
+   "44",
+   "22",
+   "45"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(12+10) = 44."
+ },
+ {
+  "id": "mt2173",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 19 cm ve 24 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "456",
+   "475",
+   "43",
+   "457",
+   "86"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 19·24 = 456."
+ },
+ {
+  "id": "mt2174",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 18 cm, yüksekliği 13 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "31",
+   "58",
+   "234",
+   "118",
+   "117"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 117."
+ },
+ {
+  "id": "mt2175",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 1 = 41 denkleminde x kaçtır?",
+  "options": [
+   "9",
+   "40",
+   "12",
+   "10",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "4x = 40, x = 10."
+ },
+ {
+  "id": "mt2176",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "20 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "10",
+   "31",
+   "30",
+   "32",
+   "29"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 10; yeni fiyat 30."
+ },
+ {
+  "id": "mt2177",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "94 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "10",
+   "5",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "94 = 9·10 + 4."
+ },
+ {
+  "id": "mt2178",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 399'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "59",
+   "56",
+   "57",
+   "58",
+   "199"
+  ],
+  "answer": 2,
+  "explanation": "399/7 = 57."
+ },
+ {
+  "id": "mt2179",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "27 ve 51 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "78",
+   "9",
+   "3",
+   "17",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "27 ve 51 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2180",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "11 ve 7 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "154",
+   "78",
+   "77",
+   "18",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = 11·7 / EBOB = 77."
+ },
+ {
+  "id": "mt2181",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 5, ortak farkı 8 olan aritmetik dizinin 17. terimi kaçtır?",
+  "options": [
+   "134",
+   "85",
+   "141",
+   "125",
+   "133"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 5 + 16·8 = 133."
+ },
+ {
+  "id": "mt2182",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "38, 28, 26 ve 36 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "33",
+   "31",
+   "32",
+   "128",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 128; 4'e bölününce 32."
+ },
+ {
+  "id": "mt2183",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 4 cm ve 14 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "18",
+   "37",
+   "36",
+   "112",
+   "56"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(4+14) = 36."
+ },
+ {
+  "id": "mt2184",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 11 cm ve 5 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "16",
+   "56",
+   "55",
+   "32",
+   "66"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 11·5 = 55."
+ },
+ {
+  "id": "mt2185",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 6 cm, yüksekliği 5 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "16",
+   "7",
+   "11",
+   "30",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 15."
+ },
+ {
+  "id": "mt2186",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "7x + 1 = 127 denkleminde x kaçtır?",
+  "options": [
+   "18",
+   "20",
+   "126",
+   "17",
+   "19"
+  ],
+  "answer": 0,
+  "explanation": "7x = 126, x = 18."
+ },
+ {
+  "id": "mt2187",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "140 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "210",
+   "209",
+   "70",
+   "211",
+   "224"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 70; yeni fiyat 210."
+ },
+ {
+  "id": "mt2188",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "375 sayısının 10 ile bölümünden kalan kaçtır?",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "5",
+   "37"
+  ],
+  "answer": 3,
+  "explanation": "375 = 10·37 + 5."
+ },
+ {
+  "id": "mt2189",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 54'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "17",
+   "20",
+   "27",
+   "18",
+   "19"
+  ],
+  "answer": 3,
+  "explanation": "54/3 = 18."
+ },
+ {
+  "id": "mt2190",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "102 ve 9 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "3",
+   "111",
+   "34",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "102 ve 9 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2191",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "10 ve 3 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "31",
+   "13",
+   "1",
+   "30",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 10·3 / EBOB = 30."
+ },
+ {
+  "id": "mt2192",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 1, ortak farkı 7 olan aritmetik dizinin 20. terimi kaçtır?",
+  "options": [
+   "141",
+   "127",
+   "20",
+   "134",
+   "135"
+  ],
+  "answer": 3,
+  "explanation": "a_n = a₁ + (n−1)·d = 1 + 19·7 = 134."
+ },
+ {
+  "id": "mt2193",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "19, 3, 14 ve 12 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "48",
+   "11",
+   "12",
+   "19",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 48; 4'e bölününce 12."
+ },
+ {
+  "id": "mt2194",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 23 cm ve 17 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "40",
+   "81",
+   "782",
+   "391",
+   "80"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(23+17) = 80."
+ },
+ {
+  "id": "mt2195",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 23 cm ve 11 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "68",
+   "276",
+   "253",
+   "34",
+   "254"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 23·11 = 253."
+ },
+ {
+  "id": "mt2196",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 16 cm, yüksekliği 12 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "28",
+   "48",
+   "96",
+   "97",
+   "192"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 96."
+ },
+ {
+  "id": "mt2197",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 27 = 33 denkleminde x kaçtır?",
+  "options": [
+   "6",
+   "2",
+   "3",
+   "4",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "2x = 6, x = 3."
+ },
+ {
+  "id": "mt2198",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "70 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "88",
+   "87",
+   "53",
+   "94",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "Zam = 17; yeni fiyat 87."
+ },
+ {
+  "id": "mt2199",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "271 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "30",
+   "1",
+   "8",
+   "2",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "271 = 9·30 + 1."
+ },
+ {
+  "id": "mt2200",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^3 değeri kaçtır?",
+  "options": [
+   "36",
+   "18",
+   "9",
+   "1296",
+   "216"
+  ],
+  "answer": 4,
+  "explanation": "6 sayısı 3 kez çarpılır: 216."
+ },
+ {
+  "id": "mt2201",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 123'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "40",
+   "43",
+   "42",
+   "61",
+   "41"
+  ],
+  "answer": 4,
+  "explanation": "123/3 = 41."
+ },
+ {
+  "id": "mt2202",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "45 ve 25 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "6",
+   "9",
+   "5",
+   "10",
+   "70"
+  ],
+  "answer": 2,
+  "explanation": "45 ve 25 sayılarının en büyük ortak böleni 5'dir."
+ },
+ {
+  "id": "mt2203",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "9 ve 8 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "73",
+   "1",
+   "72",
+   "144",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = 9·8 / EBOB = 72."
+ },
+ {
+  "id": "mt2204",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 15, ortak farkı 5 olan aritmetik dizinin 14. terimi kaçtır?",
+  "options": [
+   "85",
+   "75",
+   "81",
+   "80",
+   "210"
+  ],
+  "answer": 3,
+  "explanation": "a_n = a₁ + (n−1)·d = 15 + 13·5 = 80."
+ },
+ {
+  "id": "mt2205",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "23, 26, 27 ve 4 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "21",
+   "19",
+   "80",
+   "20",
+   "27"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 80; 4'e bölününce 20."
+ },
+ {
+  "id": "mt2206",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 7 cm ve 13 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "20",
+   "41",
+   "182",
+   "40",
+   "91"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(7+13) = 40."
+ },
+ {
+  "id": "mt2207",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 19 cm ve 18 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "74",
+   "361",
+   "37",
+   "342",
+   "343"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 19·18 = 342."
+ },
+ {
+  "id": "mt2208",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 22 cm, yüksekliği 19 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "210",
+   "41",
+   "418",
+   "209",
+   "104"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban·yükseklik/2 = 209."
+ },
+ {
+  "id": "mt2209",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "8x + 19 = 43 denkleminde x kaçtır?",
+  "options": [
+   "7",
+   "3",
+   "2",
+   "4",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "8x = 24, x = 3."
+ },
+ {
+  "id": "mt2210",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "90 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "144",
+   "136",
+   "134",
+   "45",
+   "135"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 45; yeni fiyat 135."
+ },
+ {
+  "id": "mt2211",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "489 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "54",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "489 = 9·54 + 3."
+ },
+ {
+  "id": "mt2212",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "6^2 değeri kaçtır?",
+  "options": [
+   "6",
+   "216",
+   "12",
+   "36",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "6 sayısı 2 kez çarpılır: 36."
+ },
+ {
+  "id": "mt2213",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 364'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "52",
+   "53",
+   "51",
+   "54",
+   "182"
+  ],
+  "answer": 0,
+  "explanation": "364/7 = 52."
+ },
+ {
+  "id": "mt2214",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "36 ve 80 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "116",
+   "20",
+   "8",
+   "9",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "36 ve 80 sayılarının en büyük ortak böleni 4'dir."
+ },
+ {
+  "id": "mt2215",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 10, ortak farkı 3 olan aritmetik dizinin 24. terimi kaçtır?",
+  "options": [
+   "80",
+   "240",
+   "82",
+   "79",
+   "76"
+  ],
+  "answer": 3,
+  "explanation": "a_n = a₁ + (n−1)·d = 10 + 23·3 = 79."
+ },
+ {
+  "id": "mt2216",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "6, 12, 8 ve 6 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "12",
+   "9",
+   "32",
+   "8",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 32; 4'e bölününce 8."
+ },
+ {
+  "id": "mt2217",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 25 cm ve 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "60",
+   "250",
+   "30",
+   "61",
+   "125"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(25+5) = 60."
+ },
+ {
+  "id": "mt2218",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 4 cm ve 8 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "32",
+   "36",
+   "33",
+   "12",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 4·8 = 32."
+ },
+ {
+  "id": "mt2219",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 12 cm, yüksekliği 7 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "19",
+   "43",
+   "21",
+   "84",
+   "42"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 42."
+ },
+ {
+  "id": "mt2220",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "6x + 13 = 25 denkleminde x kaçtır?",
+  "options": [
+   "12",
+   "1",
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "6x = 12, x = 2."
+ },
+ {
+  "id": "mt2221",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "120 TL'lik bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "12",
+   "108",
+   "132",
+   "144",
+   "133"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 12; yeni fiyat 132."
+ },
+ {
+  "id": "mt2222",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "415 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "5",
+   "69",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "415 = 6·69 + 1."
+ },
+ {
+  "id": "mt2223",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "2^4 değeri kaçtır?",
+  "options": [
+   "32",
+   "16",
+   "17",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "2 sayısı 4 kez çarpılır: 16."
+ },
+ {
+  "id": "mt2224",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 172'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "43",
+   "42",
+   "44",
+   "45",
+   "86"
+  ],
+  "answer": 0,
+  "explanation": "172/4 = 43."
+ },
+ {
+  "id": "mt2225",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "9 ve 15 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "6",
+   "5",
+   "24",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "9 ve 15 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2226",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "7 ve 9 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "1",
+   "126",
+   "63",
+   "16",
+   "64"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = 7·9 / EBOB = 63."
+ },
+ {
+  "id": "mt2227",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 18, ortak farkı 5 olan aritmetik dizinin 19. terimi kaçtır?",
+  "options": [
+   "108",
+   "113",
+   "103",
+   "109",
+   "342"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 18 + 18·5 = 108."
+ },
+ {
+  "id": "mt2228",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "26, 11, 8 ve 35 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "19",
+   "21",
+   "20",
+   "80",
+   "35"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 80; 4'e bölününce 20."
+ },
+ {
+  "id": "mt2229",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 4 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "15",
+   "16",
+   "32",
+   "17",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2·(4+4) = 16."
+ },
+ {
+  "id": "mt2230",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 10 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "165",
+   "25",
+   "151",
+   "50",
+   "150"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 15·10 = 150."
+ },
+ {
+  "id": "mt2231",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 20 cm, yüksekliği 25 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "125",
+   "45",
+   "500",
+   "250",
+   "251"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban·yükseklik/2 = 250."
+ },
+ {
+  "id": "mt2232",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "7x + 12 = 117 denkleminde x kaçtır?",
+  "options": [
+   "16",
+   "18",
+   "14",
+   "105",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "7x = 105, x = 15."
+ },
+ {
+  "id": "mt2233",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "160 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "80",
+   "241",
+   "239",
+   "240",
+   "256"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 80; yeni fiyat 240."
+ },
+ {
+  "id": "mt2234",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "197 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "65",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "197 = 3·65 + 2."
+ },
+ {
+  "id": "mt2235",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 217'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "30",
+   "31",
+   "33",
+   "108",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "217/7 = 31."
+ },
+ {
+  "id": "mt2236",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "24 ve 50 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "4",
+   "12",
+   "2",
+   "74",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "24 ve 50 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2237",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 4, ortak farkı 2 olan aritmetik dizinin 29. terimi kaçtır?",
+  "options": [
+   "116",
+   "61",
+   "58",
+   "60",
+   "62"
+  ],
+  "answer": 3,
+  "explanation": "a_n = a₁ + (n−1)·d = 4 + 28·2 = 60."
+ },
+ {
+  "id": "mt2238",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "30, 21, 40 ve 29 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "29",
+   "40",
+   "120",
+   "30",
+   "31"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 120; 4'e bölününce 30."
+ },
+ {
+  "id": "mt2239",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "128",
+   "41",
+   "20",
+   "64",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(16+4) = 40."
+ },
+ {
+  "id": "mt2240",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 7 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "44",
+   "106",
+   "105",
+   "120",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 15·7 = 105."
+ },
+ {
+  "id": "mt2241",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 8 cm, yüksekliği 17 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "69",
+   "25",
+   "136",
+   "68",
+   "34"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban·yükseklik/2 = 68."
+ },
+ {
+  "id": "mt2242",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 18 = 33 denkleminde x kaçtır?",
+  "options": [
+   "4",
+   "10",
+   "3",
+   "2",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "5x = 15, x = 3."
+ },
+ {
+  "id": "mt2243",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "40 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "52",
+   "8",
+   "49",
+   "48",
+   "32"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 8; yeni fiyat 48."
+ },
+ {
+  "id": "mt2244",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "156 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "5",
+   "3",
+   "19",
+   "6",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "156 = 8·19 + 4."
+ },
+ {
+  "id": "mt2245",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^4 değeri kaçtır?",
+  "options": [
+   "81",
+   "243",
+   "27",
+   "12",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "3 sayısı 4 kez çarpılır: 81."
+ },
+ {
+  "id": "mt2246",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 513'e kadar kaç tane 9'nin katı vardır?",
+  "options": [
+   "58",
+   "57",
+   "59",
+   "256",
+   "56"
+  ],
+  "answer": 1,
+  "explanation": "513/9 = 57."
+ },
+ {
+  "id": "mt2247",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "20 ve 75 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "15",
+   "10",
+   "4",
+   "5",
+   "95"
+  ],
+  "answer": 3,
+  "explanation": "20 ve 75 sayılarının en büyük ortak böleni 5'dir."
+ },
+ {
+  "id": "mt2248",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "15 ve 3 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "3",
+   "45",
+   "15",
+   "18",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = 15·3 / EBOB = 15."
+ },
+ {
+  "id": "mt2249",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 20, ortak farkı 7 olan aritmetik dizinin 28. terimi kaçtır?",
+  "options": [
+   "202",
+   "209",
+   "216",
+   "560",
+   "210"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 20 + 27·7 = 209."
+ },
+ {
+  "id": "mt2250",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "20, 17, 12 ve 15 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "16",
+   "17",
+   "15",
+   "20",
+   "64"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 64; 4'e bölününce 16."
+ },
+ {
+  "id": "mt2251",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 12 cm ve 24 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "72",
+   "36",
+   "576",
+   "288",
+   "73"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(12+24) = 72."
+ },
+ {
+  "id": "mt2252",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 22 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "38",
+   "352",
+   "368",
+   "353",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 16·22 = 352."
+ },
+ {
+  "id": "mt2253",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 8 cm, yüksekliği 8 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "64",
+   "16",
+   "31",
+   "33",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 32."
+ },
+ {
+  "id": "mt2254",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 10 = 40 denkleminde x kaçtır?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "16",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "3x = 30, x = 10."
+ },
+ {
+  "id": "mt2255",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "120 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "4",
+   "2",
+   "0",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "120 = 4·30 + 0."
+ },
+ {
+  "id": "mt2256",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "8^2 değeri kaçtır?",
+  "options": [
+   "64",
+   "10",
+   "16",
+   "512",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "8 sayısı 2 kez çarpılır: 64."
+ },
+ {
+  "id": "mt2257",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 99'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "49",
+   "35",
+   "33",
+   "32",
+   "34"
+  ],
+  "answer": 2,
+  "explanation": "99/3 = 33."
+ },
+ {
+  "id": "mt2258",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "9 ve 9 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "1",
+   "18",
+   "9",
+   "10",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "9 ve 9 sayılarının en büyük ortak böleni 9'dir."
+ },
+ {
+  "id": "mt2259",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "8 ve 13 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "104",
+   "208",
+   "1",
+   "21",
+   "105"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 8·13 / EBOB = 104."
+ },
+ {
+  "id": "mt2260",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 19, ortak farkı 7 olan aritmetik dizinin 14. terimi kaçtır?",
+  "options": [
+   "110",
+   "111",
+   "117",
+   "103",
+   "266"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 19 + 13·7 = 110."
+ },
+ {
+  "id": "mt2261",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "18, 13, 23 ve 6 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "16",
+   "15",
+   "23",
+   "14",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 60; 4'e bölününce 15."
+ },
+ {
+  "id": "mt2262",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 11 cm ve 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "88",
+   "176",
+   "38",
+   "19",
+   "39"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(11+8) = 38."
+ },
+ {
+  "id": "mt2263",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 10 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "52",
+   "26",
+   "161",
+   "160",
+   "176"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 16·10 = 160."
+ },
+ {
+  "id": "mt2264",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 34 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "69",
+   "38",
+   "34",
+   "68",
+   "136"
+  ],
+  "answer": 3,
+  "explanation": "Alan = taban·yükseklik/2 = 68."
+ },
+ {
+  "id": "mt2265",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "7x + 3 = 45 denkleminde x kaçtır?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "42",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "7x = 42, x = 6."
+ },
+ {
+  "id": "mt2266",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "90 TL'lik bir ürüne %10 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "81",
+   "108",
+   "9",
+   "99",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 9; yeni fiyat 99."
+ },
+ {
+  "id": "mt2267",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "308 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3",
+   "102"
+  ],
+  "answer": 1,
+  "explanation": "308 = 3·102 + 2."
+ },
+ {
+  "id": "mt2268",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 93'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "30",
+   "32",
+   "46",
+   "31",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "93/3 = 31."
+ },
+ {
+  "id": "mt2269",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "90 ve 75 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "30",
+   "6",
+   "165",
+   "15",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "90 ve 75 sayılarının en büyük ortak böleni 15'dir."
+ },
+ {
+  "id": "mt2270",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "11 ve 11 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "11",
+   "22",
+   "10",
+   "121",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 11·11 / EBOB = 11."
+ },
+ {
+  "id": "mt2271",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 13, ortak farkı 7 olan aritmetik dizinin 28. terimi kaçtır?",
+  "options": [
+   "203",
+   "195",
+   "202",
+   "364",
+   "209"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 13 + 27·7 = 202."
+ },
+ {
+  "id": "mt2272",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "39, 36, 29 ve 8 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "39",
+   "112",
+   "27",
+   "28",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 112; 4'e bölününce 28."
+ },
+ {
+  "id": "mt2273",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 15 cm ve 17 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "64",
+   "256",
+   "32",
+   "270",
+   "255"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 15·17 = 255."
+ },
+ {
+  "id": "mt2274",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 34 cm, yüksekliği 16 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "136",
+   "272",
+   "50",
+   "544",
+   "273"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 272."
+ },
+ {
+  "id": "mt2275",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "8x + 14 = 134 denkleminde x kaçtır?",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "18",
+   "120"
+  ],
+  "answer": 2,
+  "explanation": "8x = 120, x = 15."
+ },
+ {
+  "id": "mt2276",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "90 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "126",
+   "36",
+   "135",
+   "127",
+   "54"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 36; yeni fiyat 126."
+ },
+ {
+  "id": "mt2277",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "417 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "2",
+   "83",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "417 = 5·83 + 2."
+ },
+ {
+  "id": "mt2278",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 240'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "61",
+   "60",
+   "59",
+   "120",
+   "62"
+  ],
+  "answer": 1,
+  "explanation": "240/4 = 60."
+ },
+ {
+  "id": "mt2279",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "36 ve 12 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "48",
+   "3",
+   "1",
+   "24",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "36 ve 12 sayılarının en büyük ortak böleni 12'dir."
+ },
+ {
+  "id": "mt2280",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "2 ve 11 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "13",
+   "44",
+   "23",
+   "22",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 2·11 / EBOB = 22."
+ },
+ {
+  "id": "mt2281",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 17, ortak farkı 6 olan aritmetik dizinin 26. terimi kaçtır?",
+  "options": [
+   "167",
+   "161",
+   "442",
+   "173",
+   "168"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 17 + 25·6 = 167."
+ },
+ {
+  "id": "mt2282",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "33, 27, 3 ve 29 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "33",
+   "92",
+   "22",
+   "23",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 92; 4'e bölününce 23."
+ },
+ {
+  "id": "mt2283",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 19 cm ve 9 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "28",
+   "57",
+   "56",
+   "342",
+   "171"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(19+9) = 56."
+ },
+ {
+  "id": "mt2284",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 5 cm ve 23 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "116",
+   "28",
+   "56",
+   "115",
+   "120"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 5·23 = 115."
+ },
+ {
+  "id": "mt2285",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 6 cm, yüksekliği 25 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "76",
+   "37",
+   "31",
+   "150",
+   "75"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 75."
+ },
+ {
+  "id": "mt2286",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 28 = 80 denkleminde x kaçtır?",
+  "options": [
+   "12",
+   "52",
+   "14",
+   "13",
+   "27"
+  ],
+  "answer": 3,
+  "explanation": "4x = 52, x = 13."
+ },
+ {
+  "id": "mt2287",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "140 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "182",
+   "169",
+   "168",
+   "28",
+   "112"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 28; yeni fiyat 168."
+ },
+ {
+  "id": "mt2288",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "479 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "6",
+   "1",
+   "8",
+   "59",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "479 = 8·59 + 7."
+ },
+ {
+  "id": "mt2289",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 90'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "31",
+   "30",
+   "45",
+   "32",
+   "29"
+  ],
+  "answer": 1,
+  "explanation": "90/3 = 30."
+ },
+ {
+  "id": "mt2290",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "28 ve 70 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "98",
+   "14",
+   "28",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "28 ve 70 sayılarının en büyük ortak böleni 14'dir."
+ },
+ {
+  "id": "mt2291",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "10 ve 8 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "2",
+   "18",
+   "41",
+   "80",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "EKOK = 10·8 / EBOB = 40."
+ },
+ {
+  "id": "mt2292",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 10, ortak farkı 5 olan aritmetik dizinin 15. terimi kaçtır?",
+  "options": [
+   "80",
+   "85",
+   "75",
+   "150",
+   "81"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 10 + 14·5 = 80."
+ },
+ {
+  "id": "mt2293",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "10, 26, 24 ve 28 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "22",
+   "23",
+   "21",
+   "28",
+   "88"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 88; 4'e bölününce 22."
+ },
+ {
+  "id": "mt2294",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 14 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "30",
+   "61",
+   "224",
+   "448",
+   "60"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(16+14) = 60."
+ },
+ {
+  "id": "mt2295",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 17 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "46",
+   "23",
+   "102",
+   "108",
+   "103"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 6·17 = 102."
+ },
+ {
+  "id": "mt2296",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 34 cm, yüksekliği 22 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "748",
+   "374",
+   "375",
+   "56",
+   "187"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 374."
+ },
+ {
+  "id": "mt2297",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 17 = 81 denkleminde x kaçtır?",
+  "options": [
+   "24",
+   "16",
+   "64",
+   "15",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "4x = 64, x = 16."
+ },
+ {
+  "id": "mt2298",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "70 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "84",
+   "56",
+   "14",
+   "91",
+   "85"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 14; yeni fiyat 84."
+ },
+ {
+  "id": "mt2299",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "333 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "8",
+   "27",
+   "10",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "333 = 12·27 + 9."
+ },
+ {
+  "id": "mt2300",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 72'e kadar kaç tane 6'nin katı vardır?",
+  "options": [
+   "12",
+   "11",
+   "36",
+   "13",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "72/6 = 12."
+ },
+ {
+  "id": "mt2301",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "60 ve 9 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "69",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "60 ve 9 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2302",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "12 ve 11 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "133",
+   "132",
+   "264",
+   "23",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 12·11 / EBOB = 132."
+ },
+ {
+  "id": "mt2303",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 17, ortak farkı 5 olan aritmetik dizinin 18. terimi kaçtır?",
+  "options": [
+   "306",
+   "102",
+   "107",
+   "103",
+   "97"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 17 + 17·5 = 102."
+ },
+ {
+  "id": "mt2304",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "32, 23, 13 ve 16 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "22",
+   "20",
+   "84",
+   "32",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "Toplam 84; 4'e bölününce 21."
+ },
+ {
+  "id": "mt2305",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 16 cm ve 13 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "29",
+   "416",
+   "59",
+   "208",
+   "58"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(16+13) = 58."
+ },
+ {
+  "id": "mt2306",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 9 cm ve 24 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "225",
+   "217",
+   "33",
+   "216",
+   "66"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 9·24 = 216."
+ },
+ {
+  "id": "mt2307",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 12 cm, yüksekliği 17 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "204",
+   "51",
+   "102",
+   "29",
+   "103"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 102."
+ },
+ {
+  "id": "mt2308",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "8x + 10 = 34 denkleminde x kaçtır?",
+  "options": [
+   "3",
+   "24",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "8x = 24, x = 3."
+ },
+ {
+  "id": "mt2309",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "261 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "29",
+   "9",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "261 = 9·29 + 0."
+ },
+ {
+  "id": "mt2310",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 296'e kadar kaç tane 8'nin katı vardır?",
+  "options": [
+   "38",
+   "37",
+   "36",
+   "39",
+   "148"
+  ],
+  "answer": 1,
+  "explanation": "296/8 = 37."
+ },
+ {
+  "id": "mt2311",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "24 ve 14 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "4",
+   "12",
+   "7",
+   "38",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "24 ve 14 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2312",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "6 ve 5 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "30",
+   "11",
+   "1",
+   "31",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 6·5 / EBOB = 30."
+ },
+ {
+  "id": "mt2313",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 6, ortak farkı 3 olan aritmetik dizinin 27. terimi kaçtır?",
+  "options": [
+   "81",
+   "84",
+   "87",
+   "85",
+   "162"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 6 + 26·3 = 84."
+ },
+ {
+  "id": "mt2314",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "20, 17, 38 ve 33 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "26",
+   "27",
+   "28",
+   "38",
+   "108"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 108; 4'e bölününce 27."
+ },
+ {
+  "id": "mt2315",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 8 cm ve 13 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "104",
+   "21",
+   "42",
+   "208",
+   "43"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(8+13) = 42."
+ },
+ {
+  "id": "mt2316",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 3 cm ve 25 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "76",
+   "28",
+   "75",
+   "56",
+   "78"
+  ],
+  "answer": 2,
+  "explanation": "Alan = 3·25 = 75."
+ },
+ {
+  "id": "mt2317",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 40 cm, yüksekliği 4 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "80",
+   "81",
+   "40",
+   "160",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "Alan = taban·yükseklik/2 = 80."
+ },
+ {
+  "id": "mt2318",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 16 = 32 denkleminde x kaçtır?",
+  "options": [
+   "16",
+   "8",
+   "24",
+   "7",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "2x = 16, x = 8."
+ },
+ {
+  "id": "mt2319",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "190 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "152",
+   "247",
+   "228",
+   "38",
+   "229"
+  ],
+  "answer": 2,
+  "explanation": "Zam = 38; yeni fiyat 228."
+ },
+ {
+  "id": "mt2320",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "361 sayısının 10 ile bölümünden kalan kaçtır?",
+  "options": [
+   "9",
+   "0",
+   "2",
+   "1",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "361 = 10·36 + 1."
+ },
+ {
+  "id": "mt2321",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 240'e kadar kaç tane 5'nin katı vardır?",
+  "options": [
+   "120",
+   "50",
+   "48",
+   "47",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "240/5 = 48."
+ },
+ {
+  "id": "mt2322",
+  "subject": "matematik",
+  "topic": "Kombinasyon",
+  "q": "13 kişilik bir gruptan 2 kişilik ekip kaç farklı şekilde seçilir?",
+  "options": [
+   "286",
+   "156",
+   "79",
+   "26",
+   "78"
+  ],
+  "answer": 4,
+  "explanation": "C(13,2) = 78."
+ },
+ {
+  "id": "mt2323",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "16 ve 26 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "8",
+   "42",
+   "13",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "16 ve 26 sayılarının en büyük ortak böleni 2'dir."
+ },
+ {
+  "id": "mt2324",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "12 ve 7 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "85",
+   "168",
+   "19",
+   "84",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 12·7 / EBOB = 84."
+ },
+ {
+  "id": "mt2325",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 5, ortak farkı 6 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "59",
+   "60",
+   "65",
+   "50",
+   "53"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 5 + 9·6 = 59."
+ },
+ {
+  "id": "mt2326",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "37, 36, 19 ve 4 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "24",
+   "96",
+   "37",
+   "23",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "Toplam 96; 4'e bölününce 24."
+ },
+ {
+  "id": "mt2327",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 16 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "96",
+   "45",
+   "22",
+   "44",
+   "192"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(6+16) = 44."
+ },
+ {
+  "id": "mt2328",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 13 cm ve 3 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "39",
+   "52",
+   "40",
+   "32",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 13·3 = 39."
+ },
+ {
+  "id": "mt2329",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 38 cm, yüksekliği 11 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "210",
+   "209",
+   "104",
+   "418",
+   "49"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 209."
+ },
+ {
+  "id": "mt2330",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "4x + 20 = 80 denkleminde x kaçtır?",
+  "options": [
+   "14",
+   "60",
+   "15",
+   "25",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "4x = 60, x = 15."
+ },
+ {
+  "id": "mt2331",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "20 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "12",
+   "8",
+   "29",
+   "30",
+   "28"
+  ],
+  "answer": 4,
+  "explanation": "Zam = 8; yeni fiyat 28."
+ },
+ {
+  "id": "mt2332",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "297 sayısının 11 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "2",
+   "11",
+   "27",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "297 = 11·27 + 0."
+ },
+ {
+  "id": "mt2333",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 112'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "27",
+   "56",
+   "30",
+   "28",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "112/4 = 28."
+ },
+ {
+  "id": "mt2334",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "12 ve 33 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "6",
+   "45",
+   "11",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "12 ve 33 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2335",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "9 ve 4 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "37",
+   "36",
+   "1",
+   "13",
+   "72"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 9·4 / EBOB = 36."
+ },
+ {
+  "id": "mt2336",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 13, ortak farkı 8 olan aritmetik dizinin 16. terimi kaçtır?",
+  "options": [
+   "208",
+   "134",
+   "125",
+   "141",
+   "133"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 13 + 15·8 = 133."
+ },
+ {
+  "id": "mt2337",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "14, 17, 20 ve 5 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "15",
+   "14",
+   "56",
+   "13",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 56; 4'e bölününce 14."
+ },
+ {
+  "id": "mt2338",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 18 cm ve 3 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "43",
+   "21",
+   "54",
+   "108",
+   "42"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(18+3) = 42."
+ },
+ {
+  "id": "mt2339",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 17 cm ve 21 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "357",
+   "358",
+   "374",
+   "38",
+   "76"
+  ],
+  "answer": 0,
+  "explanation": "Alan = 17·21 = 357."
+ },
+ {
+  "id": "mt2340",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 28 cm, yüksekliği 23 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "323",
+   "644",
+   "322",
+   "51",
+   "161"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 322."
+ },
+ {
+  "id": "mt2341",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 29 = 89 denkleminde x kaçtır?",
+  "options": [
+   "39",
+   "19",
+   "60",
+   "21",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "3x = 60, x = 20."
+ },
+ {
+  "id": "mt2342",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "120 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "30",
+   "162",
+   "151",
+   "150",
+   "90"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 30; yeni fiyat 150."
+ },
+ {
+  "id": "mt2343",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "403 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "33",
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "403 = 12·33 + 7."
+ },
+ {
+  "id": "mt2344",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "4^4 değeri kaçtır?",
+  "options": [
+   "1024",
+   "64",
+   "8",
+   "256",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "4 sayısı 4 kez çarpılır: 256."
+ },
+ {
+  "id": "mt2345",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 350'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "52",
+   "50",
+   "49",
+   "175",
+   "51"
+  ],
+  "answer": 1,
+  "explanation": "350/7 = 50."
+ },
+ {
+  "id": "mt2346",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "28 ve 85 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "85",
+   "28",
+   "113",
+   "2",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "28 ve 85 sayılarının en büyük ortak böleni 1'dir."
+ },
+ {
+  "id": "mt2347",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "3 ve 7 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "22",
+   "42",
+   "10",
+   "1",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "EKOK = 3·7 / EBOB = 21."
+ },
+ {
+  "id": "mt2348",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 1, ortak farkı 3 olan aritmetik dizinin 14. terimi kaçtır?",
+  "options": [
+   "40",
+   "37",
+   "43",
+   "14",
+   "41"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 1 + 13·3 = 40."
+ },
+ {
+  "id": "mt2349",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "14, 26, 3 ve 41 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "22",
+   "84",
+   "20",
+   "21",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 84; 4'e bölününce 21."
+ },
+ {
+  "id": "mt2350",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 19 cm ve 16 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "70",
+   "71",
+   "304",
+   "608",
+   "35"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(19+16) = 70."
+ },
+ {
+  "id": "mt2351",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 22 cm ve 7 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "58",
+   "29",
+   "176",
+   "155",
+   "154"
+  ],
+  "answer": 4,
+  "explanation": "Alan = 22·7 = 154."
+ },
+ {
+  "id": "mt2352",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 4 cm, yüksekliği 9 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "19",
+   "18",
+   "9",
+   "13",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 18."
+ },
+ {
+  "id": "mt2353",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "9x + 3 = 48 denkleminde x kaçtır?",
+  "options": [
+   "45",
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "9x = 45, x = 5."
+ },
+ {
+  "id": "mt2354",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "190 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "286",
+   "95",
+   "304",
+   "285",
+   "284"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 95; yeni fiyat 285."
+ },
+ {
+  "id": "mt2355",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "290 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "2",
+   "41",
+   "3",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "290 = 7·41 + 3."
+ },
+ {
+  "id": "mt2356",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "3^2 değeri kaçtır?",
+  "options": [
+   "27",
+   "5",
+   "9",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "3 sayısı 2 kez çarpılır: 9."
+ },
+ {
+  "id": "mt2357",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 232'e kadar kaç tane 4'nin katı vardır?",
+  "options": [
+   "116",
+   "59",
+   "57",
+   "58",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "232/4 = 58."
+ },
+ {
+  "id": "mt2358",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "40 ve 95 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "19",
+   "10",
+   "5",
+   "135",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "40 ve 95 sayılarının en büyük ortak böleni 5'dir."
+ },
+ {
+  "id": "mt2359",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "14 ve 2 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "2",
+   "14",
+   "15",
+   "28",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 14·2 / EBOB = 14."
+ },
+ {
+  "id": "mt2360",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 8, ortak farkı 9 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "98",
+   "80",
+   "90",
+   "88",
+   "89"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 8 + 9·9 = 89."
+ },
+ {
+  "id": "mt2361",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "11, 12, 18 ve 15 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "18",
+   "15",
+   "56",
+   "14",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "Toplam 56; 4'e bölününce 14."
+ },
+ {
+  "id": "mt2362",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 21 cm ve 11 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "65",
+   "64",
+   "32",
+   "462",
+   "231"
+  ],
+  "answer": 1,
+  "explanation": "Çevre = 2·(21+11) = 64."
+ },
+ {
+  "id": "mt2363",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 18 cm ve 7 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "50",
+   "126",
+   "127",
+   "144",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 18·7 = 126."
+ },
+ {
+  "id": "mt2364",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 40 cm, yüksekliği 14 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "281",
+   "280",
+   "560",
+   "140",
+   "54"
+  ],
+  "answer": 1,
+  "explanation": "Alan = taban·yükseklik/2 = 280."
+ },
+ {
+  "id": "mt2365",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "8x + 1 = 105 denkleminde x kaçtır?",
+  "options": [
+   "12",
+   "15",
+   "13",
+   "104",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "8x = 104, x = 13."
+ },
+ {
+  "id": "mt2366",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "50 TL'lik bir ürüne %50 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "75",
+   "25",
+   "76",
+   "74",
+   "80"
+  ],
+  "answer": 0,
+  "explanation": "Zam = 25; yeni fiyat 75."
+ },
+ {
+  "id": "mt2367",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "190 sayısının 10 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "10",
+   "19",
+   "1",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "190 = 10·19 + 0."
+ },
+ {
+  "id": "mt2368",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 88'e kadar kaç tane 8'nin katı vardır?",
+  "options": [
+   "44",
+   "12",
+   "10",
+   "13",
+   "11"
+  ],
+  "answer": 4,
+  "explanation": "88/8 = 11."
+ },
+ {
+  "id": "mt2369",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "28 ve 25 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "25",
+   "2",
+   "1",
+   "28",
+   "53"
+  ],
+  "answer": 2,
+  "explanation": "28 ve 25 sayılarının en büyük ortak böleni 1'dir."
+ },
+ {
+  "id": "mt2370",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 19, ortak farkı 9 olan aritmetik dizinin 24. terimi kaçtır?",
+  "options": [
+   "235",
+   "456",
+   "226",
+   "217",
+   "227"
+  ],
+  "answer": 2,
+  "explanation": "a_n = a₁ + (n−1)·d = 19 + 23·9 = 226."
+ },
+ {
+  "id": "mt2371",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "32, 29, 21 ve 10 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "22",
+   "23",
+   "32",
+   "24",
+   "92"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 92; 4'e bölününce 23."
+ },
+ {
+  "id": "mt2372",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 11 cm ve 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "110",
+   "33",
+   "32",
+   "16",
+   "55"
+  ],
+  "answer": 2,
+  "explanation": "Çevre = 2·(11+5) = 32."
+ },
+ {
+  "id": "mt2373",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 4 cm ve 15 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "64",
+   "60",
+   "19",
+   "61",
+   "38"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 4·15 = 60."
+ },
+ {
+  "id": "mt2374",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 16 cm, yüksekliği 16 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "64",
+   "256",
+   "128",
+   "129",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 128."
+ },
+ {
+  "id": "mt2375",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 12 = 20 denkleminde x kaçtır?",
+  "options": [
+   "8",
+   "5",
+   "4",
+   "16",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "2x = 8, x = 4."
+ },
+ {
+  "id": "mt2376",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "80 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "108",
+   "60",
+   "20",
+   "100",
+   "101"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 20; yeni fiyat 100."
+ },
+ {
+  "id": "mt2377",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "429 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "3",
+   "2",
+   "1",
+   "143"
+  ],
+  "answer": 0,
+  "explanation": "429 = 3·143 + 0."
+ },
+ {
+  "id": "mt2378",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "8 ve 35 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "43",
+   "2",
+   "35",
+   "1",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "8 ve 35 sayılarının en büyük ortak böleni 1'dir."
+ },
+ {
+  "id": "mt2379",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "2 ve 7 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "14",
+   "28",
+   "1",
+   "15",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "EKOK = 2·7 / EBOB = 14."
+ },
+ {
+  "id": "mt2380",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 2, ortak farkı 6 olan aritmetik dizinin 9. terimi kaçtır?",
+  "options": [
+   "50",
+   "44",
+   "51",
+   "18",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 2 + 8·6 = 50."
+ },
+ {
+  "id": "mt2381",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "35, 19, 21 ve 25 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "26",
+   "25",
+   "24",
+   "35",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 100; 4'e bölününce 25."
+ },
+ {
+  "id": "mt2382",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 8 cm ve 16 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "128",
+   "49",
+   "256",
+   "24",
+   "48"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(8+16) = 48."
+ },
+ {
+  "id": "mt2383",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 10 cm, yüksekliği 6 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "15",
+   "31",
+   "30",
+   "16",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "Alan = taban·yükseklik/2 = 30."
+ },
+ {
+  "id": "mt2384",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 16 = 42 denkleminde x kaçtır?",
+  "options": [
+   "13",
+   "29",
+   "14",
+   "26",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "2x = 26, x = 13."
+ },
+ {
+  "id": "mt2385",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "40 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "30",
+   "54",
+   "51",
+   "50",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 10; yeni fiyat 50."
+ },
+ {
+  "id": "mt2386",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "490 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "11",
+   "9",
+   "10",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "490 = 12·40 + 10."
+ },
+ {
+  "id": "mt2387",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 408'e kadar kaç tane 8'nin katı vardır?",
+  "options": [
+   "53",
+   "204",
+   "50",
+   "52",
+   "51"
+  ],
+  "answer": 4,
+  "explanation": "408/8 = 51."
+ },
+ {
+  "id": "mt2388",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "45 ve 12 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "6",
+   "15",
+   "4",
+   "57",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "45 ve 12 sayılarının en büyük ortak böleni 3'dir."
+ },
+ {
+  "id": "mt2389",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "4 ve 2 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "5",
+   "4",
+   "2",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 4·2 / EBOB = 4."
+ },
+ {
+  "id": "mt2390",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 11, ortak farkı 9 olan aritmetik dizinin 17. terimi kaçtır?",
+  "options": [
+   "164",
+   "155",
+   "187",
+   "146",
+   "156"
+  ],
+  "answer": 1,
+  "explanation": "a_n = a₁ + (n−1)·d = 11 + 16·9 = 155."
+ },
+ {
+  "id": "mt2391",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "32, 5, 38 ve 29 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "104",
+   "25",
+   "27",
+   "38",
+   "26"
+  ],
+  "answer": 4,
+  "explanation": "Toplam 104; 4'e bölününce 26."
+ },
+ {
+  "id": "mt2392",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 5 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "60",
+   "30",
+   "23",
+   "22",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "Çevre = 2·(6+5) = 22."
+ },
+ {
+  "id": "mt2393",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 6 cm ve 16 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "44",
+   "22",
+   "97",
+   "96",
+   "102"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 6·16 = 96."
+ },
+ {
+  "id": "mt2394",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 28 cm, yüksekliği 20 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "140",
+   "48",
+   "560",
+   "281",
+   "280"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 280."
+ },
+ {
+  "id": "mt2395",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "5x + 7 = 72 denkleminde x kaçtır?",
+  "options": [
+   "15",
+   "65",
+   "13",
+   "14",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "5x = 65, x = 13."
+ },
+ {
+  "id": "mt2396",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "308 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "8",
+   "25",
+   "9",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "308 = 12·25 + 8."
+ },
+ {
+  "id": "mt2397",
+  "subject": "matematik",
+  "topic": "Üslü Sayılar",
+  "q": "5^3 değeri kaçtır?",
+  "options": [
+   "625",
+   "8",
+   "25",
+   "15",
+   "125"
+  ],
+  "answer": 4,
+  "explanation": "5 sayısı 3 kez çarpılır: 125."
+ },
+ {
+  "id": "mt2398",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 336'e kadar kaç tane 7'nin katı vardır?",
+  "options": [
+   "168",
+   "50",
+   "47",
+   "48",
+   "49"
+  ],
+  "answer": 3,
+  "explanation": "336/7 = 48."
+ },
+ {
+  "id": "mt2399",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "96 ve 40 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "5",
+   "16",
+   "136",
+   "12",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "96 ve 40 sayılarının en büyük ortak böleni 8'dir."
+ },
+ {
+  "id": "mt2400",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "12 ve 5 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "17",
+   "60",
+   "61",
+   "120",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "EKOK = 12·5 / EBOB = 60."
+ },
+ {
+  "id": "mt2401",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 19, ortak farkı 9 olan aritmetik dizinin 10. terimi kaçtır?",
+  "options": [
+   "190",
+   "101",
+   "91",
+   "109",
+   "100"
+  ],
+  "answer": 4,
+  "explanation": "a_n = a₁ + (n−1)·d = 19 + 9·9 = 100."
+ },
+ {
+  "id": "mt2402",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "21, 37, 23 ve 7 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "23",
+   "37",
+   "22",
+   "88",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "Toplam 88; 4'e bölününce 22."
+ },
+ {
+  "id": "mt2403",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 3 cm ve 11 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "28",
+   "29",
+   "33",
+   "14",
+   "66"
+  ],
+  "answer": 0,
+  "explanation": "Çevre = 2·(3+11) = 28."
+ },
+ {
+  "id": "mt2404",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 13 cm ve 21 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "274",
+   "273",
+   "286",
+   "34",
+   "68"
+  ],
+  "answer": 1,
+  "explanation": "Alan = 13·21 = 273."
+ },
+ {
+  "id": "mt2405",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 36 cm, yüksekliği 9 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "324",
+   "81",
+   "163",
+   "45",
+   "162"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 162."
+ },
+ {
+  "id": "mt2406",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "2x + 21 = 25 denkleminde x kaçtır?",
+  "options": [
+   "23",
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "2x = 4, x = 2."
+ },
+ {
+  "id": "mt2407",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "170 TL'lik bir ürüne %40 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "68",
+   "102",
+   "255",
+   "238",
+   "239"
+  ],
+  "answer": 3,
+  "explanation": "Zam = 68; yeni fiyat 238."
+ },
+ {
+  "id": "mt2408",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "206 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "7",
+   "5",
+   "25",
+   "6",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "206 = 8·25 + 6."
+ },
+ {
+  "id": "mt2409",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 285'e kadar kaç tane 5'nin katı vardır?",
+  "options": [
+   "142",
+   "57",
+   "56",
+   "58",
+   "59"
+  ],
+  "answer": 1,
+  "explanation": "285/5 = 57."
+ },
+ {
+  "id": "mt2410",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "3 ve 15 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "3",
+   "45",
+   "15",
+   "30",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "EKOK = 3·15 / EBOB = 15."
+ },
+ {
+  "id": "mt2411",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "İlk terimi 7, ortak farkı 8 olan aritmetik dizinin 12. terimi kaçtır?",
+  "options": [
+   "95",
+   "84",
+   "96",
+   "87",
+   "103"
+  ],
+  "answer": 0,
+  "explanation": "a_n = a₁ + (n−1)·d = 7 + 11·8 = 95."
+ },
+ {
+  "id": "mt2412",
+  "subject": "matematik",
+  "topic": "Ortalama",
+  "q": "36, 14, 5 ve 17 sayılarının aritmetik ortalaması kaçtır?",
+  "options": [
+   "72",
+   "18",
+   "36",
+   "19",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "Toplam 72; 4'e bölününce 18."
+ },
+ {
+  "id": "mt2413",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 18 cm ve 19 cm olan dikdörtgenin çevresi kaç cm'dir?",
+  "options": [
+   "75",
+   "684",
+   "342",
+   "37",
+   "74"
+  ],
+  "answer": 4,
+  "explanation": "Çevre = 2·(18+19) = 74."
+ },
+ {
+  "id": "mt2414",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Kenar uzunlukları 22 cm ve 24 cm olan dikdörtgenin alanı kaç cm²'dir?",
+  "options": [
+   "46",
+   "529",
+   "92",
+   "528",
+   "550"
+  ],
+  "answer": 3,
+  "explanation": "Alan = 22·24 = 528."
+ },
+ {
+  "id": "mt2415",
+  "subject": "matematik",
+  "topic": "Geometri",
+  "q": "Taban uzunluğu 26 cm, yüksekliği 13 cm olan üçgenin alanı kaç cm²'dir?",
+  "options": [
+   "84",
+   "39",
+   "338",
+   "170",
+   "169"
+  ],
+  "answer": 4,
+  "explanation": "Alan = taban·yükseklik/2 = 169."
+ },
+ {
+  "id": "mt2416",
+  "subject": "matematik",
+  "topic": "Denklemler",
+  "q": "3x + 10 = 43 denkleminde x kaçtır?",
+  "options": [
+   "10",
+   "17",
+   "33",
+   "11",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "3x = 33, x = 11."
+ },
+ {
+  "id": "mt2417",
+  "subject": "matematik",
+  "topic": "Yüzde Problemleri",
+  "q": "120 TL'lik bir ürüne %20 zam yapılırsa yeni fiyat kaç TL olur?",
+  "options": [
+   "156",
+   "144",
+   "24",
+   "145",
+   "96"
+  ],
+  "answer": 1,
+  "explanation": "Zam = 24; yeni fiyat 144."
+ },
+ {
+  "id": "mt2418",
+  "subject": "matematik",
+  "topic": "Bölme-Kalan",
+  "q": "78 sayısının 12 ile bölümünden kalan kaçtır?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "78 = 12·6 + 6."
+ },
+ {
+  "id": "mt2419",
+  "subject": "matematik",
+  "topic": "Sayılar",
+  "q": "1'den 24'e kadar kaç tane 3'nin katı vardır?",
+  "options": [
+   "12",
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "24/3 = 8."
+ },
+ {
+  "id": "mt2420",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "60 ve 16 sayılarının EBOB'u kaçtır?",
+  "options": [
+   "5",
+   "4",
+   "15",
+   "8",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "60 ve 16 sayılarının en büyük ortak böleni 4'dir."
+ },
+ {
+  "id": "mt2421",
+  "subject": "matematik",
+  "topic": "EBOB-EKOK",
+  "q": "5 ve 4 sayılarının EKOK'u kaçtır?",
+  "options": [
+   "1",
+   "40",
+   "9",
+   "20",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "EKOK = 5·4 / EBOB = 20."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
