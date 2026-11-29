@@ -10815,6 +10815,216 @@
   "explanation": "Zengin karşıtı yoksuldur."
  },
  {
+  "id": "tr722",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Güneş doğdu.\" cümlesinde özne hangisidir?",
+  "options": [
+   "doğdu",
+   "yok",
+   "cümle",
+   "Güneş doğdu",
+   "Güneş"
+  ],
+  "answer": 4,
+  "explanation": "Eylemi yapan özne."
+ },
+ {
+  "id": "tr723",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ayşe kitabı aldı.\" cümlesinde nesne hangisidir?",
+  "options": [
+   "kitabı",
+   "Ayşe",
+   "hiçbiri",
+   "aldı",
+   "cümle"
+  ],
+  "answer": 0,
+  "explanation": "Eylemden etkilenen nesnedir."
+ },
+ {
+  "id": "tr724",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çocuklar bahçede oynuyor.\" cümlesinde yüklem hangisidir?",
+  "options": [
+   "bahçe",
+   "Çocuklar",
+   "yoktur",
+   "bahçede",
+   "oynuyor"
+  ],
+  "answer": 4,
+  "explanation": "Cümlenin yargısı yüklemdir."
+ },
+ {
+  "id": "tr725",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Yüklemin cümlede ilk sırada olduğu cümleye ne denir?",
+  "options": [
+   "Eksiltili cümle",
+   "Kurallı cümle",
+   "Devrik cümle",
+   "Birleşik cümle",
+   "Sıralı cümle"
+  ],
+  "answer": 2,
+  "explanation": "Yüklem sonda değilse devriktir."
+ },
+ {
+  "id": "tr726",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çalışkan öğrenci başarılı olur.\" cümlesinde \"çalışkan\" nedir?",
+  "options": [
+   "Edat",
+   "Bağlaç",
+   "Zarf",
+   "Sıfat",
+   "Zamir"
+  ],
+  "answer": 3,
+  "explanation": "Öğrenciyi niteler."
+ },
+ {
+  "id": "tr727",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Hızlı koştu.\" cümlesinde \"hızlı\" nedir?",
+  "options": [
+   "Edat",
+   "İsim",
+   "Zamir",
+   "Sıfat",
+   "Zarf"
+  ],
+  "answer": 4,
+  "explanation": "Fiili niteler."
+ },
+ {
+  "id": "tr728",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gül\" sözcüğü kaç hecelidir?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Tek hecelidir."
+ },
+ {
+  "id": "tr729",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Öğretmen\" sözcüğü kaç hecelidir?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "öğ-ret-men."
+ },
+ {
+  "id": "tr730",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi türemiş sözcüktür?",
+  "options": [
+   "Okuyucu",
+   "Defter",
+   "Masa",
+   "Okul",
+   "Kalem"
+  ],
+  "answer": 0,
+  "explanation": "Okuyucu yapım eki almıştır."
+ },
+ {
+  "id": "tr731",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aynı türdeki sözcükleri ayırmak için hangi işaret kullanılır?",
+  "options": [
+   "Parantez",
+   "Nokta",
+   "İki nokta",
+   "Virgül",
+   "Ünlem"
+  ],
+  "answer": 3,
+  "explanation": "Sıralı sözcükler virgülle ayrılır."
+ },
+ {
+  "id": "tr732",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Sayıların yanında sıra bildirmek için hangi işaret kullanılır?",
+  "options": [
+   "Tırnak",
+   "Virgül",
+   "Ünlem",
+   "Nokta",
+   "Soru işareti"
+  ],
+  "answer": 3,
+  "explanation": "Örneğin 1. sınıf."
+ },
+ {
+  "id": "tr733",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dost acı söyler.\" atasözü ne anlatır?",
+  "options": [
+   "Dost azdır",
+   "Gerçek dost doğruyu söyler",
+   "Dost kızar",
+   "Dostlar konuşmaz",
+   "Acı yenmez"
+  ],
+  "answer": 1,
+  "explanation": "Samimi dost gerçeği söyler."
+ },
+ {
+  "id": "tr734",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Göz atmak\" deyimi ne anlama gelir?",
+  "options": [
+   "Dikkatle incelemek",
+   "Gözünü kapatmak",
+   "Ağlamak",
+   "Kısaca bakmak",
+   "Uyumak"
+  ],
+  "answer": 3,
+  "explanation": "Gözden geçirmek demektir."
+ },
+ {
+  "id": "tr735",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Işık hızıyla\" ifadesi hangi anlamda kullanılır?",
+  "options": [
+   "Çok parlak",
+   "Çok sıcak",
+   "Çok uzak",
+   "Çok hızlı",
+   "Çok yavaş"
+  ],
+  "answer": 3,
+  "explanation": "Aşırı hızlı anlamında mecazdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -53400,6 +53610,336 @@
   "explanation": "Aristoteles'ten sonra ikinci öğretmen sayılır."
  },
  {
+  "id": "sb838",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Trablusgarp Savaşı hangi devlete karşı yapılmıştır?",
+  "options": [
+   "İtalya",
+   "Rusya",
+   "Yunanistan",
+   "Fransa",
+   "İngiltere"
+  ],
+  "answer": 0,
+  "explanation": "1911'de İtalya Trablusgarp'a saldırdı."
+ },
+ {
+  "id": "sb839",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi hangi yıl kazanılmıştır?",
+  "options": [
+   "1915",
+   "1920",
+   "1914",
+   "1918",
+   "1916"
+  ],
+  "answer": 0,
+  "explanation": "18 Mart 1915'te kazanıldı."
+ },
+ {
+  "id": "sb840",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birinci Dünya Savaşı hangi yıllar arasında yaşanmıştır?",
+  "options": [
+   "1919-1923",
+   "1916-1920",
+   "1939-1945",
+   "1914-1918",
+   "1912-1916"
+  ],
+  "answer": 3,
+  "explanation": "I. Dünya Savaşı 1914-1918 arasındadır."
+ },
+ {
+  "id": "sb841",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mondros Ateşkes Antlaşması hangi yıl imzalanmıştır?",
+  "options": [
+   "1919",
+   "1920",
+   "1923",
+   "1914",
+   "1918"
+  ],
+  "answer": 4,
+  "explanation": "Osmanlı 30 Ekim 1918'de Mondros'u imzaladı."
+ },
+ {
+  "id": "sb842",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sevr Antlaşması hangi yıl imzalanmıştır?",
+  "options": [
+   "1921",
+   "1918",
+   "1919",
+   "1923",
+   "1920"
+  ],
+  "answer": 4,
+  "explanation": "Sevr 1920'de imzalandı fakat uygulanmadı."
+ },
+ {
+  "id": "sb843",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Erzurum Kongresi hangi yıl toplanmıştır?",
+  "options": [
+   "1918",
+   "1920",
+   "1922",
+   "1921",
+   "1919"
+  ],
+  "answer": 4,
+  "explanation": "Erzurum Kongresi 1919'da toplandı."
+ },
+ {
+  "id": "sb844",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Amasya Genelgesi'nde hangi ifade yer alır?",
+  "options": [
+   "Yurtta sulh",
+   "Egemenlik kayıtsız şartsız",
+   "Hakimiyet milletindir",
+   "Milletin istiklalini yine milletin azim ve kararı kurtaracaktır",
+   "Ordular ilk hedefiniz"
+  ],
+  "answer": 3,
+  "explanation": "Amasya Genelgesi 1919'da yayımlandı."
+ },
+ {
+  "id": "sb845",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Misak-ı Millî hangi yıl kabul edilmiştir?",
+  "options": [
+   "1918",
+   "1921",
+   "1923",
+   "1919",
+   "1920"
+  ],
+  "answer": 4,
+  "explanation": "Son Osmanlı Mebusan Meclisi'nde 1920'de kabul edildi."
+ },
+ {
+  "id": "sb846",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Saltanat hangi yıl kaldırılmıştır?",
+  "options": [
+   "1924",
+   "1921",
+   "1922",
+   "1920",
+   "1923"
+  ],
+  "answer": 2,
+  "explanation": "Saltanat 1 Kasım 1922'de kaldırıldı."
+ },
+ {
+  "id": "sb847",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tevhid-i Tedrisat Kanunu hangi yıl çıkmıştır?",
+  "options": [
+   "1924",
+   "1926",
+   "1920",
+   "1922",
+   "1928"
+  ],
+  "answer": 0,
+  "explanation": "Eğitim birliği 1924'te sağlandı."
+ },
+ {
+  "id": "sb848",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en batı ucu hangi ildedir?",
+  "options": [
+   "Çanakkale",
+   "Edirne",
+   "Muğla",
+   "İzmir",
+   "Kırklareli"
+  ],
+  "answer": 0,
+  "explanation": "Gökçeada Çanakkale'ye bağlıdır."
+ },
+ {
+  "id": "sb849",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en doğu ucu hangi ildedir?",
+  "options": [
+   "Hakkari",
+   "Ağrı",
+   "Van",
+   "Iğdır",
+   "Kars"
+  ],
+  "answer": 3,
+  "explanation": "Doğu ucu Iğdır'dadır."
+ },
+ {
+  "id": "sb850",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en güney ucu hangi ildedir?",
+  "options": [
+   "Hatay",
+   "Mersin",
+   "Adana",
+   "Antalya",
+   "Muğla"
+  ],
+  "answer": 0,
+  "explanation": "Güney ucu Hatay'dadır."
+ },
+ {
+  "id": "sb851",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Eş yükselti eğrileri neyi gösterir?",
+  "options": [
+   "Sıcaklığı",
+   "Yağışı",
+   "Rüzgarı",
+   "Yüksekliği",
+   "Nüfusu"
+  ],
+  "answer": 3,
+  "explanation": "Aynı yükseklikteki yerleri birleştirir."
+ },
+ {
+  "id": "sb852",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı sıcaklıktaki yerleri birleştiren çizgilere ne denir?",
+  "options": [
+   "İzobat",
+   "İzohiyet",
+   "İzohips",
+   "İzoterm",
+   "İzobar"
+  ],
+  "answer": 3,
+  "explanation": "İzoterm sıcaklık eğrisidir."
+ },
+ {
+  "id": "sb853",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aynı basınçtaki yerleri birleştiren çizgilere ne denir?",
+  "options": [
+   "İzoterm",
+   "İzobar",
+   "İzohiyet",
+   "İzohips",
+   "İzobat"
+  ],
+  "answer": 1,
+  "explanation": "İzobar basınç eğrisidir."
+ },
+ {
+  "id": "sb854",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın atmosferinde hava olaylarının yaşandığı katman hangisidir?",
+  "options": [
+   "Termosfer",
+   "Mezosfer",
+   "Ekzosfer",
+   "Stratosfer",
+   "Troposfer"
+  ],
+  "answer": 4,
+  "explanation": "Hava olayları troposferde olur."
+ },
+ {
+  "id": "sb855",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'e ilk vahiy hangi mağarada gelmiştir?",
+  "options": [
+   "Arafat",
+   "Sevr",
+   "Safa",
+   "Uhud",
+   "Hira"
+  ],
+  "answer": 4,
+  "explanation": "İlk vahiy Hira Mağarası'nda geldi."
+ },
+ {
+  "id": "sb856",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Müslümanların kutsal kitabı hangisidir?",
+  "options": [
+   "Zebur",
+   "Kur'an-ı Kerim",
+   "Veda",
+   "İncil",
+   "Tevrat"
+  ],
+  "answer": 1,
+  "explanation": "Müslümanların kitabı Kur'an'dır."
+ },
+ {
+  "id": "sb857",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Günde kaç vakit namaz farzdır?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "7",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Sabah, öğle, ikindi, akşam, yatsı."
+ },
+ {
+  "id": "sb858",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilginin akıldan geldiğini savunan görüş nedir?",
+  "options": [
+   "Empirizm",
+   "Septisizm",
+   "Pozitivizm",
+   "Rasyonalizm",
+   "Materyalizm"
+  ],
+  "answer": 3,
+  "explanation": "Akılcılık."
+ },
+ {
+  "id": "sb859",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Her şeyden şüphe eden görüş nedir?",
+  "options": [
+   "Septisizm",
+   "Rasyonalizm",
+   "Realizm",
+   "Empirizm",
+   "Dogmatizm"
+  ],
+  "answer": 0,
+  "explanation": "Şüphecilik."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -65923,6 +66463,381 @@
   ],
   "answer": 3,
   "explanation": "Kan grupları A, B, AB ve O'dur."
+ },
+ {
+  "id": "fn836",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir arabanın hızı 72 km/saat ise kaç m/s'dir?",
+  "options": [
+   "259",
+   "20",
+   "7,2",
+   "72",
+   "200"
+  ],
+  "answer": 1,
+  "explanation": "72 / 3,6 = 20."
+ },
+ {
+  "id": "fn837",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 6 m/s hızla 4 saniye giderse kaç m yol alır?",
+  "options": [
+   "1,5",
+   "24",
+   "64",
+   "10",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn838",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yol 90 km, süre 3 saat ise hız kaç km/saat'tir?",
+  "options": [
+   "93",
+   "270",
+   "30",
+   "87",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "v = 90 / 3."
+ },
+ {
+  "id": "fn839",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan cisme 20 N net kuvvet uygulanırsa ivme kaç m/s² olur?",
+  "options": [
+   "0,2",
+   "24",
+   "5",
+   "16",
+   "80"
+  ],
+  "answer": 2,
+  "explanation": "a = F / m."
+ },
+ {
+  "id": "fn840",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 kg kütleli cismin 5 m yükseklikteki potansiyel enerjisi kaç J'dür? (g=10)",
+  "options": [
+   "1500",
+   "150",
+   "8",
+   "15",
+   "35"
+  ],
+  "answer": 1,
+  "explanation": "Ep = m g h = 3 · 10 · 5."
+ },
+ {
+  "id": "fn841",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Üreteç gerilimi 9 V, direnç 3 Ω ise akım kaç A'dır?",
+  "options": [
+   "27",
+   "6",
+   "0,33",
+   "3",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn842",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paralel bağlı iki özdeş 6 Ω'luk direncin eşdeğeri kaç Ω'dur?",
+  "options": [
+   "12",
+   "1",
+   "6",
+   "3",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "Özdeş dirençlerde eşdeğer R / 2'dir."
+ },
+ {
+  "id": "fn843",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı 2 Ω, 3 Ω ve 4 Ω'luk dirençlerin eşdeğeri kaç Ω'dur?",
+  "options": [
+   "24",
+   "2",
+   "6",
+   "1",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada toplanır."
+ },
+ {
+  "id": "fn844",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik enerjisi birimi olarak evlerde ne kullanılır?",
+  "options": [
+   "kWh",
+   "kPa",
+   "kN",
+   "kg",
+   "km"
+  ],
+  "answer": 0,
+  "explanation": "Faturalarda kilowatt saat kullanılır."
+ },
+ {
+  "id": "fn845",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Titreşim sayısı arttıkça sesin hangi özelliği değişir?",
+  "options": [
+   "Renk",
+   "İncelik (tizlik)",
+   "Hız",
+   "Yoğunluk",
+   "Şiddet"
+  ],
+  "answer": 1,
+  "explanation": "Frekans arttıkça ses incelir."
+ },
+ {
+  "id": "fn846",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yankı olayı hangi olaya örnektir?",
+  "options": [
+   "Sesin soğrulması",
+   "Sesin yansıması",
+   "Sesin kırılması",
+   "Elektriklenme",
+   "Işığın kırılması"
+  ],
+  "answer": 1,
+  "explanation": "Ses engelden yansıyıp geri döner."
+ },
+ {
+  "id": "fn847",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbon atomunun atom numarası kaçtır?",
+  "options": [
+   "6",
+   "12",
+   "14",
+   "8",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "Karbonun atom numarası 6'dır."
+ },
+ {
+  "id": "fn848",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Azotun sembolü hangisidir?",
+  "options": [
+   "Ne",
+   "N",
+   "Na",
+   "A",
+   "Ni"
+  ],
+  "answer": 1,
+  "explanation": "Azot N ile gösterilir."
+ },
+ {
+  "id": "fn849",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyumun sembolü hangisidir?",
+  "options": [
+   "Sd",
+   "N",
+   "Na",
+   "S",
+   "So"
+  ],
+  "answer": 2,
+  "explanation": "Sodyum Na'dır."
+ },
+ {
+  "id": "fn850",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Potasyumun sembolü hangisidir?",
+  "options": [
+   "P",
+   "Ka",
+   "Po",
+   "K",
+   "Pt"
+  ],
+  "answer": 3,
+  "explanation": "Potasyum K'dir."
+ },
+ {
+  "id": "fn851",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kalsiyumun sembolü hangisidir?",
+  "options": [
+   "Cs",
+   "Cl",
+   "Ca",
+   "C",
+   "K"
+  ],
+  "answer": 2,
+  "explanation": "Kalsiyum Ca'dır."
+ },
+ {
+  "id": "fn852",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Klorun sembolü hangisidir?",
+  "options": [
+   "Cr",
+   "Ca",
+   "C",
+   "K",
+   "Cl"
+  ],
+  "answer": 4,
+  "explanation": "Klor Cl'dir."
+ },
+ {
+  "id": "fn853",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbondioksitin formülü hangisidir?",
+  "options": [
+   "C₂O",
+   "H₂O",
+   "CO₂",
+   "O₂",
+   "CO"
+  ],
+  "answer": 2,
+  "explanation": "Bir karbon ve iki oksijenden oluşur."
+ },
+ {
+  "id": "fn854",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi bileşiktir?",
+  "options": [
+   "Oksijen",
+   "Su",
+   "Azot",
+   "Demir",
+   "Hidrojen"
+  ],
+  "answer": 1,
+  "explanation": "Su H ve O elementlerinden oluşur."
+ },
+ {
+  "id": "fn855",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde fotosentezin ürünü hangisidir?",
+  "options": [
+   "Glikoz ve oksijen",
+   "Protein",
+   "Su ve CO₂",
+   "Tuz",
+   "Yağ"
+  ],
+  "answer": 0,
+  "explanation": "Fotosentezde glikoz ve oksijen oluşur."
+ },
+ {
+  "id": "fn856",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Fotosentez için gerekli gaz hangisidir?",
+  "options": [
+   "Helyum",
+   "Oksijen",
+   "Hidrojen",
+   "Karbondioksit",
+   "Azot"
+  ],
+  "answer": 3,
+  "explanation": "Bitki CO₂ alır."
+ },
+ {
+  "id": "fn857",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan kalbinin kaç odacığı vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "2 kulakçık ve 2 karıncık vardır."
+ },
+ {
+  "id": "fn858",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kanı kalpten vücuda taşıyan damar hangisidir?",
+  "options": [
+   "Atardamar",
+   "Safra yolu",
+   "Toplardamar",
+   "Lenf damarı",
+   "Kılcal damar"
+  ],
+  "answer": 0,
+  "explanation": "Atardamar kalpten uzaklaştırır."
+ },
+ {
+  "id": "fn859",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda vücut ısısını düzenleyen organ hangisidir?",
+  "options": [
+   "Dalak",
+   "Deri",
+   "Pankreas",
+   "Karaciğer",
+   "Kalp"
+  ],
+  "answer": 1,
+  "explanation": "Deri terleme ile ısıyı düzenler."
+ },
+ {
+  "id": "fn860",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsulini salgılayan organ hangisidir?",
+  "options": [
+   "Böbrek",
+   "Pankreas",
+   "Karaciğer",
+   "Tiroit",
+   "Mide"
+  ],
+  "answer": 1,
+  "explanation": "İnsülin kan şekerini düzenler."
  },
  {
   "id": "fg001",
