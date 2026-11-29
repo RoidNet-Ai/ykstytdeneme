@@ -30,11 +30,18 @@ void main() {
     }
   });
 
-  test('answer positions are spread (no letter dominates)', () {
-    final counts = List<int>.filled(5, 0);
-    for (final q in qs.where((q) => q.subject == Subject.turkce)) {
-      counts[q.answer]++;
+  test('answer positions are spread evenly in every subject', () {
+    for (final subj in Subject.values) {
+      final list = qs.where((q) => q.subject == subj).toList();
+      if (list.length < 50) continue;
+      final counts = List<int>.filled(5, 0);
+      for (final q in list) {
+        counts[q.answer]++;
+      }
+      for (var k = 0; k < 5; k++) {
+        final share = counts[k] / list.length;
+        expect(share, inInclusiveRange(0.14, 0.26), reason: '$subj slot $k');
+      }
     }
-    expect(counts.reduce((a, b) => a > b ? a : b), lessThan(qs.length ~/ 2 * 0.6));
   });
 }
