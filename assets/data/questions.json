@@ -18435,6 +18435,3006 @@
   "explanation": "Çoğul eki ünlü uyumuna göre -lar veya -ler olur."
  },
  {
+  "id": "tr1230",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kalem, fare, balık, rüzgar)",
+  "options": [
+   "balık",
+   "hiçbiri",
+   "fare",
+   "kalem",
+   "rüzgar"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1231",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kalem, fare, balık, rüzgar)",
+  "options": [
+   "balık",
+   "fare",
+   "hiçbiri",
+   "rüzgar",
+   "kalem"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1232",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (okul, masa, lamba, gül)",
+  "options": [
+   "masa",
+   "gül",
+   "hiçbiri",
+   "lamba",
+   "okul"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1233",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (okul, masa, lamba, gül)",
+  "options": [
+   "okul",
+   "lamba",
+   "hiçbiri",
+   "masa",
+   "gül"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1234",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, halı, yaz, cam)",
+  "options": [
+   "hiçbiri",
+   "yaz",
+   "deniz",
+   "cam",
+   "halı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1235",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, halı, yaz, cam)",
+  "options": [
+   "halı",
+   "hiçbiri",
+   "cam",
+   "deniz",
+   "yaz"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1236",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (balık, deniz, kapı, lamba)",
+  "options": [
+   "hiçbiri",
+   "lamba",
+   "kapı",
+   "balık",
+   "deniz"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1237",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (balık, deniz, kapı, lamba)",
+  "options": [
+   "hiçbiri",
+   "lamba",
+   "kapı",
+   "balık",
+   "deniz"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1238",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (çay, ışık, balık, fındık)",
+  "options": [
+   "ışık",
+   "balık",
+   "hiçbiri",
+   "çay",
+   "fındık"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1239",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (çay, ışık, balık, fındık)",
+  "options": [
+   "fındık",
+   "hiçbiri",
+   "balık",
+   "ışık",
+   "çay"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1240",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (jüri, öğle, limon, oda)",
+  "options": [
+   "jüri",
+   "oda",
+   "öğle",
+   "hiçbiri",
+   "limon"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1241",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (jüri, öğle, limon, oda)",
+  "options": [
+   "hiçbiri",
+   "oda",
+   "jüri",
+   "limon",
+   "öğle"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1242",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (eşek, vapur, lamba, zeytin)",
+  "options": [
+   "vapur",
+   "eşek",
+   "zeytin",
+   "lamba",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1243",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (eşek, vapur, lamba, zeytin)",
+  "options": [
+   "zeytin",
+   "lamba",
+   "hiçbiri",
+   "vapur",
+   "eşek"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1244",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (halı, okul, umut, zil)",
+  "options": [
+   "halı",
+   "umut",
+   "hiçbiri",
+   "okul",
+   "zil"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1245",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (halı, okul, umut, zil)",
+  "options": [
+   "okul",
+   "hiçbiri",
+   "umut",
+   "zil",
+   "halı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1246",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ağaç, sepet, umut, ılık)",
+  "options": [
+   "sepet",
+   "hiçbiri",
+   "umut",
+   "ılık",
+   "ağaç"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1247",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ağaç, sepet, umut, ılık)",
+  "options": [
+   "hiçbiri",
+   "ılık",
+   "sepet",
+   "ağaç",
+   "umut"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1248",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (elma, deniz, uçak, şeker)",
+  "options": [
+   "deniz",
+   "elma",
+   "uçak",
+   "hiçbiri",
+   "şeker"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1249",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (elma, deniz, uçak, şeker)",
+  "options": [
+   "elma",
+   "uçak",
+   "deniz",
+   "hiçbiri",
+   "şeker"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1250",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (yol, şeker, ışık, nehir)",
+  "options": [
+   "nehir",
+   "ışık",
+   "yol",
+   "şeker",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1251",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (yol, şeker, ışık, nehir)",
+  "options": [
+   "hiçbiri",
+   "şeker",
+   "nehir",
+   "ışık",
+   "yol"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1252",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (umut, cam, pamuk, arı)",
+  "options": [
+   "hiçbiri",
+   "cam",
+   "pamuk",
+   "umut",
+   "arı"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1253",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (umut, cam, pamuk, arı)",
+  "options": [
+   "umut",
+   "hiçbiri",
+   "pamuk",
+   "cam",
+   "arı"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1254",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (eşek, fare, uçak, deniz)",
+  "options": [
+   "uçak",
+   "fare",
+   "deniz",
+   "hiçbiri",
+   "eşek"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1255",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (eşek, fare, uçak, deniz)",
+  "options": [
+   "uçak",
+   "hiçbiri",
+   "fare",
+   "eşek",
+   "deniz"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1256",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (fındık, ördek, vazo, kalem)",
+  "options": [
+   "kalem",
+   "ördek",
+   "fındık",
+   "hiçbiri",
+   "vazo"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1257",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (fındık, ördek, vazo, kalem)",
+  "options": [
+   "vazo",
+   "ördek",
+   "kalem",
+   "fındık",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1258",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (irmak, zil, taş, göz)",
+  "options": [
+   "taş",
+   "irmak",
+   "hiçbiri",
+   "göz",
+   "zil"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1259",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (irmak, zil, taş, göz)",
+  "options": [
+   "göz",
+   "irmak",
+   "zil",
+   "taş",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1260",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (jüri, öğle, dağ, cam)",
+  "options": [
+   "dağ",
+   "cam",
+   "hiçbiri",
+   "öğle",
+   "jüri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1261",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (jüri, öğle, dağ, cam)",
+  "options": [
+   "öğle",
+   "hiçbiri",
+   "jüri",
+   "cam",
+   "dağ"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1262",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (mavi, lamba, şiir, ördek)",
+  "options": [
+   "şiir",
+   "mavi",
+   "hiçbiri",
+   "lamba",
+   "ördek"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1263",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (mavi, lamba, şiir, ördek)",
+  "options": [
+   "hiçbiri",
+   "ördek",
+   "şiir",
+   "lamba",
+   "mavi"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1264",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, yol, lamba, zil)",
+  "options": [
+   "yol",
+   "deniz",
+   "zil",
+   "lamba",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1265",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, yol, lamba, zil)",
+  "options": [
+   "yol",
+   "zil",
+   "lamba",
+   "hiçbiri",
+   "deniz"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1266",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (elma, uçak, okul, arı)",
+  "options": [
+   "hiçbiri",
+   "arı",
+   "uçak",
+   "okul",
+   "elma"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1267",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (elma, uçak, okul, arı)",
+  "options": [
+   "arı",
+   "hiçbiri",
+   "elma",
+   "okul",
+   "uçak"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1268",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kalem, vazo, taş, ılık)",
+  "options": [
+   "taş",
+   "vazo",
+   "kalem",
+   "ılık",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1269",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kalem, vazo, taş, ılık)",
+  "options": [
+   "taş",
+   "vazo",
+   "hiçbiri",
+   "ılık",
+   "kalem"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1270",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (taş, şeker, kapı, mavi)",
+  "options": [
+   "taş",
+   "mavi",
+   "şeker",
+   "hiçbiri",
+   "kapı"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1271",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (taş, şeker, kapı, mavi)",
+  "options": [
+   "hiçbiri",
+   "mavi",
+   "şeker",
+   "kapı",
+   "taş"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1272",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (eşek, pamuk, masa, ılık)",
+  "options": [
+   "hiçbiri",
+   "eşek",
+   "masa",
+   "ılık",
+   "pamuk"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1273",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (eşek, pamuk, masa, ılık)",
+  "options": [
+   "hiçbiri",
+   "eşek",
+   "pamuk",
+   "ılık",
+   "masa"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1274",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (arı, uçak, okul, kalem)",
+  "options": [
+   "hiçbiri",
+   "kalem",
+   "uçak",
+   "arı",
+   "okul"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1275",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (arı, uçak, okul, kalem)",
+  "options": [
+   "arı",
+   "okul",
+   "hiçbiri",
+   "uçak",
+   "kalem"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1276",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (oda, fındık, lamba, narin)",
+  "options": [
+   "hiçbiri",
+   "oda",
+   "lamba",
+   "fındık",
+   "narin"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1277",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (oda, fındık, lamba, narin)",
+  "options": [
+   "hiçbiri",
+   "fındık",
+   "lamba",
+   "narin",
+   "oda"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1278",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (reçel, vazo, şiir, çiçek)",
+  "options": [
+   "reçel",
+   "şiir",
+   "vazo",
+   "hiçbiri",
+   "çiçek"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1279",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (reçel, vazo, şiir, çiçek)",
+  "options": [
+   "şiir",
+   "hiçbiri",
+   "vazo",
+   "reçel",
+   "çiçek"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1280",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (lamba, ütü, cam, umut)",
+  "options": [
+   "hiçbiri",
+   "lamba",
+   "umut",
+   "cam",
+   "ütü"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1281",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (lamba, ütü, cam, umut)",
+  "options": [
+   "lamba",
+   "hiçbiri",
+   "ütü",
+   "umut",
+   "cam"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1282",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (reçel, ülke, okul, dağ)",
+  "options": [
+   "ülke",
+   "okul",
+   "reçel",
+   "hiçbiri",
+   "dağ"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1283",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (reçel, ülke, okul, dağ)",
+  "options": [
+   "hiçbiri",
+   "dağ",
+   "okul",
+   "reçel",
+   "ülke"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1284",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kapı, göz, öğle, reçel)",
+  "options": [
+   "reçel",
+   "göz",
+   "hiçbiri",
+   "kapı",
+   "öğle"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1285",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kapı, göz, öğle, reçel)",
+  "options": [
+   "göz",
+   "öğle",
+   "reçel",
+   "hiçbiri",
+   "kapı"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1286",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kapı, limon, ceviz, ülke)",
+  "options": [
+   "hiçbiri",
+   "ceviz",
+   "limon",
+   "ülke",
+   "kapı"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1287",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kapı, limon, ceviz, ülke)",
+  "options": [
+   "ülke",
+   "ceviz",
+   "limon",
+   "hiçbiri",
+   "kapı"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1288",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (limon, arı, hava, nehir)",
+  "options": [
+   "hiçbiri",
+   "limon",
+   "arı",
+   "nehir",
+   "hava"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1289",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (limon, arı, hava, nehir)",
+  "options": [
+   "arı",
+   "limon",
+   "hava",
+   "nehir",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1290",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (gül, masa, rüzgar, fındık)",
+  "options": [
+   "masa",
+   "fındık",
+   "gül",
+   "hiçbiri",
+   "rüzgar"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1291",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (gül, masa, rüzgar, fındık)",
+  "options": [
+   "rüzgar",
+   "fındık",
+   "gül",
+   "hiçbiri",
+   "masa"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1292",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (eşek, nehir, rüzgar, halı)",
+  "options": [
+   "eşek",
+   "hiçbiri",
+   "rüzgar",
+   "halı",
+   "nehir"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1293",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (eşek, nehir, rüzgar, halı)",
+  "options": [
+   "halı",
+   "eşek",
+   "nehir",
+   "hiçbiri",
+   "rüzgar"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1294",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (yaz, halı, ülke, taş)",
+  "options": [
+   "hiçbiri",
+   "halı",
+   "taş",
+   "ülke",
+   "yaz"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1295",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (yaz, halı, ülke, taş)",
+  "options": [
+   "taş",
+   "yaz",
+   "halı",
+   "ülke",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1296",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (lamba, gül, çay, ceviz)",
+  "options": [
+   "ceviz",
+   "çay",
+   "lamba",
+   "hiçbiri",
+   "gül"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1297",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (lamba, gül, çay, ceviz)",
+  "options": [
+   "hiçbiri",
+   "gül",
+   "ceviz",
+   "lamba",
+   "çay"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1298",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, sepet, çiçek, zil)",
+  "options": [
+   "hiçbiri",
+   "çiçek",
+   "sepet",
+   "deniz",
+   "zil"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1299",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, sepet, çiçek, zil)",
+  "options": [
+   "çiçek",
+   "hiçbiri",
+   "sepet",
+   "zil",
+   "deniz"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1300",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (fare, hava, kalem, ılık)",
+  "options": [
+   "hiçbiri",
+   "fare",
+   "kalem",
+   "ılık",
+   "hava"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1301",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (fare, hava, kalem, ılık)",
+  "options": [
+   "hava",
+   "ılık",
+   "kalem",
+   "hiçbiri",
+   "fare"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1302",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (tarla, narin, yaz, ışık)",
+  "options": [
+   "ışık",
+   "hiçbiri",
+   "tarla",
+   "yaz",
+   "narin"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1303",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (tarla, narin, yaz, ışık)",
+  "options": [
+   "hiçbiri",
+   "yaz",
+   "narin",
+   "tarla",
+   "ışık"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1304",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, uçak, ışık, arı)",
+  "options": [
+   "ışık",
+   "arı",
+   "uçak",
+   "dağ",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1305",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, uçak, ışık, arı)",
+  "options": [
+   "ışık",
+   "hiçbiri",
+   "arı",
+   "dağ",
+   "uçak"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1306",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (defter, nehir, fındık, zil)",
+  "options": [
+   "hiçbiri",
+   "defter",
+   "fındık",
+   "zil",
+   "nehir"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1307",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (defter, nehir, fındık, zil)",
+  "options": [
+   "hiçbiri",
+   "defter",
+   "nehir",
+   "fındık",
+   "zil"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1308",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ağaç, narin, pamuk, fare)",
+  "options": [
+   "fare",
+   "hiçbiri",
+   "ağaç",
+   "pamuk",
+   "narin"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1309",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ağaç, narin, pamuk, fare)",
+  "options": [
+   "ağaç",
+   "pamuk",
+   "narin",
+   "fare",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1310",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (narin, eşek, sepet, okul)",
+  "options": [
+   "sepet",
+   "eşek",
+   "okul",
+   "hiçbiri",
+   "narin"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1311",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (narin, eşek, sepet, okul)",
+  "options": [
+   "sepet",
+   "eşek",
+   "hiçbiri",
+   "okul",
+   "narin"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1312",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (şiir, limon, sabah, fare)",
+  "options": [
+   "hiçbiri",
+   "fare",
+   "sabah",
+   "limon",
+   "şiir"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1313",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (şiir, limon, sabah, fare)",
+  "options": [
+   "hiçbiri",
+   "limon",
+   "şiir",
+   "fare",
+   "sabah"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1314",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ördek, yaz, ılık, arı)",
+  "options": [
+   "ördek",
+   "ılık",
+   "hiçbiri",
+   "yaz",
+   "arı"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1315",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ördek, yaz, ılık, arı)",
+  "options": [
+   "ılık",
+   "hiçbiri",
+   "ördek",
+   "yaz",
+   "arı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1316",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ağaç, pamuk, nehir, çay)",
+  "options": [
+   "hiçbiri",
+   "pamuk",
+   "çay",
+   "ağaç",
+   "nehir"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1317",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ağaç, pamuk, nehir, çay)",
+  "options": [
+   "nehir",
+   "çay",
+   "hiçbiri",
+   "pamuk",
+   "ağaç"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1318",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (sepet, iğne, çay, elma)",
+  "options": [
+   "çay",
+   "elma",
+   "sepet",
+   "iğne",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1319",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (sepet, iğne, çay, elma)",
+  "options": [
+   "elma",
+   "iğne",
+   "çay",
+   "sepet",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1320",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (zil, kalem, para, vazo)",
+  "options": [
+   "hiçbiri",
+   "para",
+   "vazo",
+   "kalem",
+   "zil"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1321",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (zil, kalem, para, vazo)",
+  "options": [
+   "zil",
+   "hiçbiri",
+   "vazo",
+   "kalem",
+   "para"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1322",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kalem, çay, ışık, jüri)",
+  "options": [
+   "jüri",
+   "çay",
+   "ışık",
+   "kalem",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1323",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kalem, çay, ışık, jüri)",
+  "options": [
+   "jüri",
+   "kalem",
+   "çay",
+   "hiçbiri",
+   "ışık"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1324",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (hava, taş, sepet, ılık)",
+  "options": [
+   "sepet",
+   "hava",
+   "ılık",
+   "taş",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1325",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (hava, taş, sepet, ılık)",
+  "options": [
+   "sepet",
+   "hava",
+   "ılık",
+   "taş",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1326",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (eşek, şiir, defter, ağaç)",
+  "options": [
+   "eşek",
+   "şiir",
+   "defter",
+   "hiçbiri",
+   "ağaç"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1327",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (eşek, şiir, defter, ağaç)",
+  "options": [
+   "ağaç",
+   "hiçbiri",
+   "eşek",
+   "defter",
+   "şiir"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1328",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ışık, reçel, ceviz, balık)",
+  "options": [
+   "balık",
+   "hiçbiri",
+   "ışık",
+   "ceviz",
+   "reçel"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1329",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ışık, reçel, ceviz, balık)",
+  "options": [
+   "hiçbiri",
+   "ışık",
+   "reçel",
+   "ceviz",
+   "balık"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1330",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (fare, taş, vazo, umut)",
+  "options": [
+   "umut",
+   "vazo",
+   "fare",
+   "hiçbiri",
+   "taş"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1331",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (fare, taş, vazo, umut)",
+  "options": [
+   "taş",
+   "hiçbiri",
+   "vazo",
+   "umut",
+   "fare"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1332",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (para, masa, çiçek, göz)",
+  "options": [
+   "göz",
+   "masa",
+   "hiçbiri",
+   "çiçek",
+   "para"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1333",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (para, masa, çiçek, göz)",
+  "options": [
+   "çiçek",
+   "hiçbiri",
+   "para",
+   "göz",
+   "masa"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1334",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, pamuk, ceviz, ütü)",
+  "options": [
+   "ceviz",
+   "hiçbiri",
+   "ütü",
+   "deniz",
+   "pamuk"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1335",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, pamuk, ceviz, ütü)",
+  "options": [
+   "pamuk",
+   "ceviz",
+   "deniz",
+   "hiçbiri",
+   "ütü"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1336",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, sepet, eşek, şiir)",
+  "options": [
+   "sepet",
+   "eşek",
+   "şiir",
+   "dağ",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1337",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, sepet, eşek, şiir)",
+  "options": [
+   "sepet",
+   "dağ",
+   "eşek",
+   "hiçbiri",
+   "şiir"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1338",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (gül, mavi, bulut, fındık)",
+  "options": [
+   "fındık",
+   "gül",
+   "bulut",
+   "hiçbiri",
+   "mavi"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1339",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (gül, mavi, bulut, fındık)",
+  "options": [
+   "bulut",
+   "gül",
+   "mavi",
+   "fındık",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1340",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ılık, nehir, defter, zil)",
+  "options": [
+   "zil",
+   "nehir",
+   "ılık",
+   "defter",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1341",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ılık, nehir, defter, zil)",
+  "options": [
+   "ılık",
+   "defter",
+   "nehir",
+   "hiçbiri",
+   "zil"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1342",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ışık, yaz, kapı, eşek)",
+  "options": [
+   "yaz",
+   "hiçbiri",
+   "ışık",
+   "eşek",
+   "kapı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1343",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ışık, yaz, kapı, eşek)",
+  "options": [
+   "hiçbiri",
+   "eşek",
+   "ışık",
+   "yaz",
+   "kapı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1344",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (sepet, pamuk, oda, jüri)",
+  "options": [
+   "jüri",
+   "hiçbiri",
+   "sepet",
+   "oda",
+   "pamuk"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1345",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (sepet, pamuk, oda, jüri)",
+  "options": [
+   "oda",
+   "hiçbiri",
+   "jüri",
+   "pamuk",
+   "sepet"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1346",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (öğle, para, ülke, mavi)",
+  "options": [
+   "ülke",
+   "öğle",
+   "hiçbiri",
+   "para",
+   "mavi"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1347",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (öğle, para, ülke, mavi)",
+  "options": [
+   "hiçbiri",
+   "öğle",
+   "ülke",
+   "para",
+   "mavi"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1348",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (limon, taş, zeytin, defter)",
+  "options": [
+   "defter",
+   "taş",
+   "zeytin",
+   "limon",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1349",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (limon, taş, zeytin, defter)",
+  "options": [
+   "hiçbiri",
+   "zeytin",
+   "taş",
+   "defter",
+   "limon"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1350",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (zeytin, fare, masa, lamba)",
+  "options": [
+   "hiçbiri",
+   "lamba",
+   "masa",
+   "fare",
+   "zeytin"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1351",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (zeytin, fare, masa, lamba)",
+  "options": [
+   "zeytin",
+   "masa",
+   "lamba",
+   "fare",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1352",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, sabah, balık, halı)",
+  "options": [
+   "halı",
+   "dağ",
+   "balık",
+   "hiçbiri",
+   "sabah"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1353",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, sabah, balık, halı)",
+  "options": [
+   "sabah",
+   "dağ",
+   "halı",
+   "hiçbiri",
+   "balık"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1354",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (fındık, lamba, halı, ağaç)",
+  "options": [
+   "lamba",
+   "halı",
+   "ağaç",
+   "fındık",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1355",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (fındık, lamba, halı, ağaç)",
+  "options": [
+   "fındık",
+   "ağaç",
+   "halı",
+   "lamba",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1356",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, öğle, kalem, çiçek)",
+  "options": [
+   "öğle",
+   "hiçbiri",
+   "kalem",
+   "dağ",
+   "çiçek"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1357",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, öğle, kalem, çiçek)",
+  "options": [
+   "kalem",
+   "dağ",
+   "çiçek",
+   "hiçbiri",
+   "öğle"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1358",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (lamba, dağ, cam, zil)",
+  "options": [
+   "zil",
+   "lamba",
+   "dağ",
+   "cam",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1359",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (lamba, dağ, cam, zil)",
+  "options": [
+   "cam",
+   "zil",
+   "dağ",
+   "lamba",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1360",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (sabah, dağ, çay, masa)",
+  "options": [
+   "hiçbiri",
+   "çay",
+   "sabah",
+   "dağ",
+   "masa"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1361",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (sabah, dağ, çay, masa)",
+  "options": [
+   "sabah",
+   "dağ",
+   "masa",
+   "çay",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1362",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (okul, mavi, ceviz, kapı)",
+  "options": [
+   "ceviz",
+   "mavi",
+   "kapı",
+   "okul",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1363",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (okul, mavi, ceviz, kapı)",
+  "options": [
+   "okul",
+   "ceviz",
+   "kapı",
+   "hiçbiri",
+   "mavi"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1364",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (göz, bulut, masa, tarla)",
+  "options": [
+   "göz",
+   "hiçbiri",
+   "masa",
+   "bulut",
+   "tarla"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1365",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (göz, bulut, masa, tarla)",
+  "options": [
+   "göz",
+   "masa",
+   "hiçbiri",
+   "bulut",
+   "tarla"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1366",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (bulut, umut, vapur, jüri)",
+  "options": [
+   "hiçbiri",
+   "jüri",
+   "vapur",
+   "bulut",
+   "umut"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1367",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (bulut, umut, vapur, jüri)",
+  "options": [
+   "bulut",
+   "jüri",
+   "hiçbiri",
+   "vapur",
+   "umut"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1368",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (elma, mavi, yaz, şeker)",
+  "options": [
+   "hiçbiri",
+   "mavi",
+   "yaz",
+   "şeker",
+   "elma"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1369",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (elma, mavi, yaz, şeker)",
+  "options": [
+   "hiçbiri",
+   "yaz",
+   "elma",
+   "şeker",
+   "mavi"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1370",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (yaz, vapur, arı, zil)",
+  "options": [
+   "hiçbiri",
+   "yaz",
+   "vapur",
+   "zil",
+   "arı"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1371",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (yaz, vapur, arı, zil)",
+  "options": [
+   "hiçbiri",
+   "vapur",
+   "yaz",
+   "zil",
+   "arı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1372",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (pamuk, çiçek, narin, limon)",
+  "options": [
+   "çiçek",
+   "limon",
+   "pamuk",
+   "hiçbiri",
+   "narin"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1373",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (pamuk, çiçek, narin, limon)",
+  "options": [
+   "limon",
+   "pamuk",
+   "hiçbiri",
+   "narin",
+   "çiçek"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1374",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (limon, elma, çiçek, ülke)",
+  "options": [
+   "limon",
+   "hiçbiri",
+   "ülke",
+   "elma",
+   "çiçek"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1375",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (limon, elma, çiçek, ülke)",
+  "options": [
+   "hiçbiri",
+   "ülke",
+   "elma",
+   "limon",
+   "çiçek"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1376",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (pamuk, sabah, umut, zil)",
+  "options": [
+   "umut",
+   "pamuk",
+   "hiçbiri",
+   "zil",
+   "sabah"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1377",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (pamuk, sabah, umut, zil)",
+  "options": [
+   "sabah",
+   "umut",
+   "pamuk",
+   "hiçbiri",
+   "zil"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1378",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (zeytin, gül, yaz, iğne)",
+  "options": [
+   "hiçbiri",
+   "iğne",
+   "gül",
+   "zeytin",
+   "yaz"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1379",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (zeytin, gül, yaz, iğne)",
+  "options": [
+   "gül",
+   "zeytin",
+   "iğne",
+   "hiçbiri",
+   "yaz"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1380",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (okul, arı, masa, zil)",
+  "options": [
+   "zil",
+   "arı",
+   "masa",
+   "okul",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1381",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (okul, arı, masa, zil)",
+  "options": [
+   "masa",
+   "okul",
+   "hiçbiri",
+   "arı",
+   "zil"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1382",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (yol, fındık, elma, çiçek)",
+  "options": [
+   "hiçbiri",
+   "yol",
+   "fındık",
+   "çiçek",
+   "elma"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1383",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (yol, fındık, elma, çiçek)",
+  "options": [
+   "elma",
+   "yol",
+   "hiçbiri",
+   "fındık",
+   "çiçek"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1384",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (limon, eşek, vazo, ağaç)",
+  "options": [
+   "limon",
+   "vazo",
+   "hiçbiri",
+   "eşek",
+   "ağaç"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1385",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (limon, eşek, vazo, ağaç)",
+  "options": [
+   "ağaç",
+   "hiçbiri",
+   "limon",
+   "eşek",
+   "vazo"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1386",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, sepet, yol, masa)",
+  "options": [
+   "sepet",
+   "yol",
+   "masa",
+   "hiçbiri",
+   "deniz"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1387",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, sepet, yol, masa)",
+  "options": [
+   "deniz",
+   "hiçbiri",
+   "sepet",
+   "masa",
+   "yol"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1388",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ılık, vapur, ceviz, bulut)",
+  "options": [
+   "hiçbiri",
+   "bulut",
+   "ılık",
+   "vapur",
+   "ceviz"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1389",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ılık, vapur, ceviz, bulut)",
+  "options": [
+   "bulut",
+   "ceviz",
+   "hiçbiri",
+   "vapur",
+   "ılık"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1390",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kapı, zil, ülke, çiçek)",
+  "options": [
+   "zil",
+   "hiçbiri",
+   "kapı",
+   "çiçek",
+   "ülke"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1391",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kapı, zil, ülke, çiçek)",
+  "options": [
+   "zil",
+   "çiçek",
+   "kapı",
+   "ülke",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1392",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ılık, uçak, ağaç, nehir)",
+  "options": [
+   "ağaç",
+   "uçak",
+   "nehir",
+   "hiçbiri",
+   "ılık"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1393",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ılık, uçak, ağaç, nehir)",
+  "options": [
+   "uçak",
+   "ağaç",
+   "ılık",
+   "nehir",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1394",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (tarla, arı, ördek, yaz)",
+  "options": [
+   "arı",
+   "hiçbiri",
+   "tarla",
+   "yaz",
+   "ördek"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1395",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (tarla, arı, ördek, yaz)",
+  "options": [
+   "arı",
+   "yaz",
+   "hiçbiri",
+   "ördek",
+   "tarla"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1396",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (oda, pamuk, tarla, fındık)",
+  "options": [
+   "pamuk",
+   "tarla",
+   "hiçbiri",
+   "oda",
+   "fındık"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1397",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (oda, pamuk, tarla, fındık)",
+  "options": [
+   "pamuk",
+   "tarla",
+   "oda",
+   "fındık",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1398",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (mavi, öğle, ceviz, hava)",
+  "options": [
+   "mavi",
+   "öğle",
+   "hiçbiri",
+   "ceviz",
+   "hava"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1399",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (mavi, öğle, ceviz, hava)",
+  "options": [
+   "hiçbiri",
+   "öğle",
+   "mavi",
+   "ceviz",
+   "hava"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1400",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (jüri, ördek, kapı, çiçek)",
+  "options": [
+   "kapı",
+   "ördek",
+   "jüri",
+   "çiçek",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1401",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (jüri, ördek, kapı, çiçek)",
+  "options": [
+   "kapı",
+   "jüri",
+   "çiçek",
+   "hiçbiri",
+   "ördek"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1402",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (halı, rüzgar, eşek, çiçek)",
+  "options": [
+   "eşek",
+   "rüzgar",
+   "hiçbiri",
+   "çiçek",
+   "halı"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1403",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (halı, rüzgar, eşek, çiçek)",
+  "options": [
+   "halı",
+   "eşek",
+   "hiçbiri",
+   "çiçek",
+   "rüzgar"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1404",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (bulut, çay, yol, defter)",
+  "options": [
+   "çay",
+   "yol",
+   "bulut",
+   "hiçbiri",
+   "defter"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1405",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (bulut, çay, yol, defter)",
+  "options": [
+   "yol",
+   "defter",
+   "çay",
+   "hiçbiri",
+   "bulut"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1406",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (yol, iğne, dağ, ışık)",
+  "options": [
+   "ışık",
+   "yol",
+   "dağ",
+   "iğne",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1407",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (yol, iğne, dağ, ışık)",
+  "options": [
+   "iğne",
+   "yol",
+   "hiçbiri",
+   "dağ",
+   "ışık"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1408",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, narin, zil, masa)",
+  "options": [
+   "hiçbiri",
+   "narin",
+   "masa",
+   "zil",
+   "dağ"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1409",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, narin, zil, masa)",
+  "options": [
+   "zil",
+   "narin",
+   "dağ",
+   "masa",
+   "hiçbiri"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1410",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (ülke, fare, göz, masa)",
+  "options": [
+   "masa",
+   "fare",
+   "ülke",
+   "göz",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1411",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (ülke, fare, göz, masa)",
+  "options": [
+   "göz",
+   "hiçbiri",
+   "masa",
+   "fare",
+   "ülke"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1412",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (halı, ışık, cam, irmak)",
+  "options": [
+   "cam",
+   "hiçbiri",
+   "ışık",
+   "irmak",
+   "halı"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1413",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (halı, ışık, cam, irmak)",
+  "options": [
+   "ışık",
+   "halı",
+   "irmak",
+   "cam",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1414",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (deniz, vapur, mavi, halı)",
+  "options": [
+   "mavi",
+   "hiçbiri",
+   "deniz",
+   "vapur",
+   "halı"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1415",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (deniz, vapur, mavi, halı)",
+  "options": [
+   "hiçbiri",
+   "mavi",
+   "halı",
+   "deniz",
+   "vapur"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1416",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (göz, defter, reçel, nehir)",
+  "options": [
+   "reçel",
+   "defter",
+   "göz",
+   "hiçbiri",
+   "nehir"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1417",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (göz, defter, reçel, nehir)",
+  "options": [
+   "reçel",
+   "göz",
+   "hiçbiri",
+   "defter",
+   "nehir"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1418",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (kapı, mavi, öğle, reçel)",
+  "options": [
+   "hiçbiri",
+   "kapı",
+   "mavi",
+   "reçel",
+   "öğle"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1419",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (kapı, mavi, öğle, reçel)",
+  "options": [
+   "hiçbiri",
+   "kapı",
+   "reçel",
+   "mavi",
+   "öğle"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1420",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (masa, nehir, ülke, gül)",
+  "options": [
+   "masa",
+   "ülke",
+   "gül",
+   "nehir",
+   "hiçbiri"
+  ],
+  "answer": 2,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1421",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (masa, nehir, ülke, gül)",
+  "options": [
+   "nehir",
+   "masa",
+   "gül",
+   "ülke",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1422",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (mavi, limon, para, arı)",
+  "options": [
+   "arı",
+   "hiçbiri",
+   "para",
+   "limon",
+   "mavi"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1423",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (mavi, limon, para, arı)",
+  "options": [
+   "para",
+   "mavi",
+   "hiçbiri",
+   "limon",
+   "arı"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1424",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (reçel, sepet, dağ, ağaç)",
+  "options": [
+   "ağaç",
+   "hiçbiri",
+   "dağ",
+   "sepet",
+   "reçel"
+  ],
+  "answer": 0,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1425",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (reçel, sepet, dağ, ağaç)",
+  "options": [
+   "hiçbiri",
+   "sepet",
+   "reçel",
+   "dağ",
+   "ağaç"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1426",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (arı, irmak, göz, elma)",
+  "options": [
+   "göz",
+   "arı",
+   "elma",
+   "hiçbiri",
+   "irmak"
+  ],
+  "answer": 1,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1427",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (arı, irmak, göz, elma)",
+  "options": [
+   "arı",
+   "göz",
+   "elma",
+   "irmak",
+   "hiçbiri"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1428",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en önce gelir? (dağ, eşek, kapı, çay)",
+  "options": [
+   "eşek",
+   "hiçbiri",
+   "kapı",
+   "çay",
+   "dağ"
+  ],
+  "answer": 3,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
+  "id": "tr1429",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi Türk alfabesindeki sıraya göre en son gelir? (dağ, eşek, kapı, çay)",
+  "options": [
+   "çay",
+   "dağ",
+   "eşek",
+   "hiçbiri",
+   "kapı"
+  ],
+  "answer": 4,
+  "explanation": "İlk harfin alfabedeki sırasına bakılır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -64110,6 +67110,591 @@
   "explanation": "1938 − 1934 = 4."
  },
  {
+  "id": "sb1044",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 15° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "14.00",
+   "13.00",
+   "11.00",
+   "15.00",
+   "12.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1045",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 15° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "05.00",
+   "07.00",
+   "06.00",
+   "09.00",
+   "08.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1046",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 15° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "11.00",
+   "10.00",
+   "08.00",
+   "09.00",
+   "12.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1047",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 30° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "13.00",
+   "12.00",
+   "15.00",
+   "16.00",
+   "14.00"
+  ],
+  "answer": 4,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1048",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 30° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "06.00",
+   "08.00",
+   "07.00",
+   "10.00",
+   "09.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1049",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 30° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "11.00",
+   "13.00",
+   "09.00",
+   "12.00",
+   "10.00"
+  ],
+  "answer": 0,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1050",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 30° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "09.00",
+   "14.00",
+   "11.00",
+   "12.00",
+   "10.00"
+  ],
+  "answer": 4,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1051",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 45° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "15.00",
+   "16.00",
+   "14.00",
+   "13.00",
+   "17.00"
+  ],
+  "answer": 0,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1052",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 45° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "10.00",
+   "11.00",
+   "09.00",
+   "08.00",
+   "07.00"
+  ],
+  "answer": 2,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1053",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 45° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "14.00",
+   "11.00",
+   "10.00",
+   "13.00",
+   "12.00"
+  ],
+  "answer": 4,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1054",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 45° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "10.00",
+   "11.00",
+   "15.00",
+   "09.00",
+   "08.00"
+  ],
+  "answer": 3,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1055",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 60° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "17.00",
+   "15.00",
+   "18.00",
+   "16.00",
+   "14.00"
+  ],
+  "answer": 3,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1056",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 60° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "12.00",
+   "08.00",
+   "10.00",
+   "09.00",
+   "11.00"
+  ],
+  "answer": 2,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1057",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 60° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "13.00",
+   "12.00",
+   "15.00",
+   "14.00",
+   "11.00"
+  ],
+  "answer": 0,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1058",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 60° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "16.00",
+   "09.00",
+   "10.00",
+   "07.00",
+   "08.00"
+  ],
+  "answer": 4,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1059",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 75° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "19.00",
+   "15.00",
+   "16.00",
+   "18.00",
+   "17.00"
+  ],
+  "answer": 4,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1060",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 75° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "09.00",
+   "12.00",
+   "11.00",
+   "13.00",
+   "10.00"
+  ],
+  "answer": 2,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1061",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 75° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "16.00",
+   "12.00",
+   "15.00",
+   "13.00",
+   "14.00"
+  ],
+  "answer": 4,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1062",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 75° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "08.00",
+   "17.00",
+   "09.00",
+   "07.00",
+   "06.00"
+  ],
+  "answer": 3,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1063",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 90° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "16.00",
+   "18.00",
+   "17.00",
+   "19.00",
+   "20.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1064",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 90° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "13.00",
+   "11.00",
+   "14.00",
+   "10.00",
+   "12.00"
+  ],
+  "answer": 4,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1065",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 90° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "16.00",
+   "15.00",
+   "17.00",
+   "13.00",
+   "14.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1066",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 90° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "06.00",
+   "08.00",
+   "07.00",
+   "18.00",
+   "05.00"
+  ],
+  "answer": 0,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1067",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 105° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "18.00",
+   "21.00",
+   "20.00",
+   "19.00",
+   "17.00"
+  ],
+  "answer": 3,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1068",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 105° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "15.00",
+   "12.00",
+   "13.00",
+   "11.00",
+   "14.00"
+  ],
+  "answer": 2,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1069",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 105° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "18.00",
+   "16.00",
+   "14.00",
+   "15.00",
+   "17.00"
+  ],
+  "answer": 1,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1070",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 105° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "06.00",
+   "19.00",
+   "04.00",
+   "07.00",
+   "05.00"
+  ],
+  "answer": 4,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1071",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 120° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "20.00",
+   "22.00",
+   "19.00",
+   "21.00",
+   "18.00"
+  ],
+  "answer": 0,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1072",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 06.00 iken 120° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "14.00",
+   "15.00",
+   "16.00",
+   "13.00",
+   "12.00"
+  ],
+  "answer": 0,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1073",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 09.00 iken 120° Doğu boylamında yerel saat kaçtır?",
+  "options": [
+   "16.00",
+   "15.00",
+   "17.00",
+   "19.00",
+   "18.00"
+  ],
+  "answer": 2,
+  "explanation": "Her 15° boylam 1 saat fark yaratır; doğuda saat ileridir."
+ },
+ {
+  "id": "sb1074",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Başlangıç meridyeninde yerel saat 12.00 iken 120° Batı boylamında yerel saat kaçtır?",
+  "options": [
+   "06.00",
+   "03.00",
+   "04.00",
+   "20.00",
+   "05.00"
+  ],
+  "answer": 2,
+  "explanation": "Batıda saat geridedir; her 15° için 1 saat."
+ },
+ {
+  "id": "sb1075",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "15° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "30",
+   "15",
+   "60",
+   "45",
+   "75"
+  ],
+  "answer": 2,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1076",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "30° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "60",
+   "150",
+   "90",
+   "120",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1077",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "45° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "90",
+   "45",
+   "135",
+   "180",
+   "225"
+  ],
+  "answer": 3,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1078",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "60° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "120",
+   "60",
+   "240",
+   "300",
+   "180"
+  ],
+  "answer": 2,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1079",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "90° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "270",
+   "450",
+   "90",
+   "180",
+   "360"
+  ],
+  "answer": 4,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1080",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "120° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "120",
+   "600",
+   "240",
+   "480",
+   "360"
+  ],
+  "answer": 3,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1081",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "150° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "750",
+   "300",
+   "600",
+   "150",
+   "450"
+  ],
+  "answer": 2,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
+  "id": "sb1082",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "180° boylam farkı kaç dakikalık yerel saat farkı yaratır?",
+  "options": [
+   "540",
+   "180",
+   "900",
+   "360",
+   "720"
+  ],
+  "answer": 4,
+  "explanation": "Her derece boylam 4 dakikadır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -82273,6 +85858,1191 @@
   ],
   "answer": 0,
   "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1212",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 km kaç metredir?",
+  "options": [
+   "2",
+   "200",
+   "20",
+   "2000",
+   "20000"
+  ],
+  "answer": 3,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1213",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 km kaç metredir?",
+  "options": [
+   "3",
+   "30",
+   "3000",
+   "300",
+   "30000"
+  ],
+  "answer": 2,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1214",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 km kaç metredir?",
+  "options": [
+   "50000",
+   "500",
+   "5000",
+   "50",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1215",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "7 km kaç metredir?",
+  "options": [
+   "70000",
+   "700",
+   "7",
+   "7000",
+   "70"
+  ],
+  "answer": 3,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1216",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 km kaç metredir?",
+  "options": [
+   "12000",
+   "12",
+   "1200",
+   "120",
+   "120000"
+  ],
+  "answer": 0,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1217",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 km kaç metredir?",
+  "options": [
+   "150000",
+   "15000",
+   "150",
+   "1500",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1218",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "25 km kaç metredir?",
+  "options": [
+   "2500",
+   "250000",
+   "25000",
+   "250",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1219",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "40 km kaç metredir?",
+  "options": [
+   "40",
+   "4000",
+   "40000",
+   "400000",
+   "400"
+  ],
+  "answer": 2,
+  "explanation": "1 km = 1000 m."
+ },
+ {
+  "id": "fn1220",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 m kaç santimetredir?",
+  "options": [
+   "0,3",
+   "3000",
+   "300",
+   "30",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1221",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 m kaç santimetredir?",
+  "options": [
+   "80",
+   "8",
+   "800",
+   "8000",
+   "0,8"
+  ],
+  "answer": 2,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1222",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 m kaç santimetredir?",
+  "options": [
+   "150",
+   "15000",
+   "15",
+   "1500",
+   "1,5"
+  ],
+  "answer": 3,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1223",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "24 m kaç santimetredir?",
+  "options": [
+   "2400",
+   "24",
+   "2,4",
+   "24000",
+   "240"
+  ],
+  "answer": 0,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1224",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "50 m kaç santimetredir?",
+  "options": [
+   "50",
+   "5000",
+   "50000",
+   "500",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1225",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "120 m kaç santimetredir?",
+  "options": [
+   "120000",
+   "12000",
+   "12",
+   "120",
+   "1200"
+  ],
+  "answer": 1,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1226",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "250 m kaç santimetredir?",
+  "options": [
+   "250",
+   "250000",
+   "25",
+   "25000",
+   "2500"
+  ],
+  "answer": 3,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1227",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "600 m kaç santimetredir?",
+  "options": [
+   "60000",
+   "6000",
+   "600",
+   "60",
+   "600000"
+  ],
+  "answer": 0,
+  "explanation": "1 m = 100 cm."
+ },
+ {
+  "id": "fn1228",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 kg kaç gramdır?",
+  "options": [
+   "20",
+   "200",
+   "2000",
+   "2",
+   "20000"
+  ],
+  "answer": 2,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1229",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 kg kaç gramdır?",
+  "options": [
+   "4000",
+   "400",
+   "40",
+   "40000",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1230",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 kg kaç gramdır?",
+  "options": [
+   "600",
+   "6",
+   "60000",
+   "6000",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1231",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "9 kg kaç gramdır?",
+  "options": [
+   "90000",
+   "900",
+   "9000",
+   "90",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1232",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 kg kaç gramdır?",
+  "options": [
+   "150",
+   "15",
+   "1500",
+   "150000",
+   "15000"
+  ],
+  "answer": 4,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1233",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 kg kaç gramdır?",
+  "options": [
+   "30000",
+   "30",
+   "300",
+   "300000",
+   "3000"
+  ],
+  "answer": 0,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1234",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "45 kg kaç gramdır?",
+  "options": [
+   "450000",
+   "4500",
+   "450",
+   "45",
+   "45000"
+  ],
+  "answer": 4,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1235",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "80 kg kaç gramdır?",
+  "options": [
+   "80000",
+   "8000",
+   "800000",
+   "80",
+   "800"
+  ],
+  "answer": 0,
+  "explanation": "1 kg = 1000 g."
+ },
+ {
+  "id": "fn1236",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 litre kaç mililitredir?",
+  "options": [
+   "2",
+   "20000",
+   "2000",
+   "20",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1237",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 litre kaç mililitredir?",
+  "options": [
+   "300",
+   "30",
+   "3000",
+   "30000",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1238",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 litre kaç mililitredir?",
+  "options": [
+   "5000",
+   "50000",
+   "50",
+   "500",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1239",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 litre kaç mililitredir?",
+  "options": [
+   "800",
+   "80000",
+   "80",
+   "8000",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1240",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 litre kaç mililitredir?",
+  "options": [
+   "120",
+   "120000",
+   "12000",
+   "12",
+   "1200"
+  ],
+  "answer": 2,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1241",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 litre kaç mililitredir?",
+  "options": [
+   "2000",
+   "20",
+   "200",
+   "20000",
+   "200000"
+  ],
+  "answer": 3,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1242",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "35 litre kaç mililitredir?",
+  "options": [
+   "3500",
+   "35000",
+   "350000",
+   "35",
+   "350"
+  ],
+  "answer": 1,
+  "explanation": "1 L = 1000 mL."
+ },
+ {
+  "id": "fn1243",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 saat kaç dakikadır?",
+  "options": [
+   "60",
+   "120",
+   "7200",
+   "200",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1244",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 saat kaç dakikadır?",
+  "options": [
+   "90",
+   "180",
+   "72",
+   "300",
+   "10800"
+  ],
+  "answer": 1,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1245",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 saat kaç dakikadır?",
+  "options": [
+   "400",
+   "120",
+   "96",
+   "14400",
+   "240"
+  ],
+  "answer": 4,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1246",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 saat kaç dakikadır?",
+  "options": [
+   "120",
+   "150",
+   "300",
+   "18000",
+   "500"
+  ],
+  "answer": 2,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1247",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 saat kaç dakikadır?",
+  "options": [
+   "144",
+   "180",
+   "360",
+   "600",
+   "21600"
+  ],
+  "answer": 2,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1248",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 saat kaç dakikadır?",
+  "options": [
+   "192",
+   "480",
+   "28800",
+   "800",
+   "240"
+  ],
+  "answer": 1,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1249",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 saat kaç dakikadır?",
+  "options": [
+   "36000",
+   "300",
+   "1000",
+   "600",
+   "240"
+  ],
+  "answer": 3,
+  "explanation": "1 saat = 60 dakika."
+ },
+ {
+  "id": "fn1250",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 dakika kaç saniyedir?",
+  "options": [
+   "120",
+   "60",
+   "7200",
+   "200",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1251",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 dakika kaç saniyedir?",
+  "options": [
+   "300",
+   "72",
+   "180",
+   "10800",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1252",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 dakika kaç saniyedir?",
+  "options": [
+   "120",
+   "300",
+   "500",
+   "150",
+   "18000"
+  ],
+  "answer": 1,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1253",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 dakika kaç saniyedir?",
+  "options": [
+   "300",
+   "36000",
+   "240",
+   "1000",
+   "600"
+  ],
+  "answer": 4,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1254",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 dakika kaç saniyedir?",
+  "options": [
+   "900",
+   "450",
+   "360",
+   "1500",
+   "54000"
+  ],
+  "answer": 0,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1255",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 dakika kaç saniyedir?",
+  "options": [
+   "480",
+   "600",
+   "1200",
+   "72000",
+   "2000"
+  ],
+  "answer": 2,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1256",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 dakika kaç saniyedir?",
+  "options": [
+   "720",
+   "108000",
+   "1800",
+   "900",
+   "3000"
+  ],
+  "answer": 2,
+  "explanation": "1 dakika = 60 saniye."
+ },
+ {
+  "id": "fn1257",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "0 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "263",
+   "273",
+   "283",
+   "546",
+   "373"
+  ],
+  "answer": 1,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1258",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "293",
+   "383",
+   "273",
+   "566",
+   "283"
+  ],
+  "answer": 4,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1259",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "283",
+   "586",
+   "293",
+   "393",
+   "303"
+  ],
+  "answer": 2,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1260",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "25 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "288",
+   "596",
+   "398",
+   "298",
+   "308"
+  ],
+  "answer": 3,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1261",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "303",
+   "313",
+   "293",
+   "606",
+   "403"
+  ],
+  "answer": 0,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1262",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "37 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "410",
+   "300",
+   "320",
+   "310",
+   "620"
+  ],
+  "answer": 3,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1263",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "50 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "333",
+   "323",
+   "313",
+   "423",
+   "646"
+  ],
+  "answer": 1,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1264",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "383",
+   "746",
+   "373",
+   "363",
+   "473"
+  ],
+  "answer": 2,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1265",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "-10 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "273",
+   "263",
+   "363",
+   "253",
+   "526"
+  ],
+  "answer": 1,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1266",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "-20 °C kaç Kelvin'dir? (K = °C + 273)",
+  "options": [
+   "353",
+   "243",
+   "506",
+   "263",
+   "253"
+  ],
+  "answer": 4,
+  "explanation": "K = °C + 273."
+ },
+ {
+  "id": "fn1267",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "273 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "27",
+   "-10",
+   "0",
+   "100",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1268",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "283 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "0",
+   "10",
+   "110",
+   "37",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1269",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "293 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "120",
+   "10",
+   "47",
+   "30",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1270",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "300 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "17",
+   "37",
+   "127",
+   "27",
+   "54"
+  ],
+  "answer": 3,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1271",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "310 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "64",
+   "27",
+   "37",
+   "137",
+   "47"
+  ],
+  "answer": 2,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1272",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "323 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "60",
+   "77",
+   "40",
+   "150",
+   "50"
+  ],
+  "answer": 4,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1273",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "373 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "100",
+   "110",
+   "127",
+   "90",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1274",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "250 Kelvin kaç °C'dir? (K = °C + 273)",
+  "options": [
+   "-23",
+   "4",
+   "-33",
+   "-13",
+   "77"
+  ],
+  "answer": 0,
+  "explanation": "°C = K − 273."
+ },
+ {
+  "id": "fn1275",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 10 m/s hızla 2 saniye, sonra 20 m/s hızla 3 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "30",
+   "80",
+   "160",
+   "70",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1276",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 10 m/s hızla 2 saniye, sonra 20 m/s hızla 3 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "18",
+   "15",
+   "17",
+   "32",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1277",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 15 m/s hızla 4 saniye, sonra 5 m/s hızla 4 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "70",
+   "90",
+   "20",
+   "160",
+   "80"
+  ],
+  "answer": 4,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1278",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 15 m/s hızla 4 saniye, sonra 5 m/s hızla 4 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "10",
+   "11",
+   "9",
+   "13",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1279",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 12 m/s hızla 5 saniye, sonra 8 m/s hızla 5 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "100",
+   "20",
+   "200",
+   "90",
+   "110"
+  ],
+  "answer": 0,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1280",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 12 m/s hızla 5 saniye, sonra 8 m/s hızla 5 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1281",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 30 m/s hızla 2 saniye, sonra 10 m/s hızla 2 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "70",
+   "160",
+   "40",
+   "80",
+   "90"
+  ],
+  "answer": 3,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1282",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 30 m/s hızla 2 saniye, sonra 10 m/s hızla 2 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "20",
+   "21",
+   "23",
+   "19",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1283",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 6 m/s hızla 10 saniye, sonra 4 m/s hızla 10 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "110",
+   "10",
+   "200",
+   "90",
+   "100"
+  ],
+  "answer": 4,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1284",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 6 m/s hızla 10 saniye, sonra 4 m/s hızla 10 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "5",
+   "8",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1285",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 20 m/s hızla 3 saniye, sonra 10 m/s hızla 6 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "30",
+   "110",
+   "130",
+   "120",
+   "240"
+  ],
+  "answer": 3,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1286",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 20 m/s hızla 3 saniye, sonra 10 m/s hızla 6 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "14,33",
+   "15,33",
+   "18",
+   "13,33",
+   "12,33"
+  ],
+  "answer": 3,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1287",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 8 m/s hızla 5 saniye, sonra 12 m/s hızla 5 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "200",
+   "100",
+   "110",
+   "90",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1288",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 8 m/s hızla 5 saniye, sonra 12 m/s hızla 5 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "13",
+   "10",
+   "12",
+   "11",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
+ },
+ {
+  "id": "fn1289",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 5 m/s hızla 6 saniye, sonra 15 m/s hızla 2 saniye gidiyor. Toplam yol kaç m'dir?",
+  "options": [
+   "60",
+   "70",
+   "50",
+   "120",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Toplam yol, hız çarpı süre toplamıdır."
+ },
+ {
+  "id": "fn1290",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 5 m/s hızla 6 saniye, sonra 15 m/s hızla 2 saniye gidiyor. Ortalama hızı kaç m/s'dir?",
+  "options": [
+   "9,5",
+   "7,5",
+   "13",
+   "6,5",
+   "8,5"
+  ],
+  "answer": 1,
+  "explanation": "Ortalama hız = toplam yol / toplam süre."
  },
  {
   "id": "fg001",
