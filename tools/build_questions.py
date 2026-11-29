@@ -66,6 +66,7 @@ from content_new35 import FEN_N35, SOS_N35, TR_N35, MATH_N35
 from content_new36 import FEN_N36, SOS_N36, TR_N36, MATH_N36
 from content_new37 import FEN_N37, SOS_N37, TR_N37, MATH_N37
 from content_new38 import FEN_N38, SOS_N38, TR_N38, MATH_N38
+from content_new39 import FEN_N39, SOS_N39, TR_N39, MATH_N39
 from content_gen import MATH_GEN
 from content_tr5 import TR5
 from content_tr6 import TR6
@@ -175,7 +176,7 @@ for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
     assert len(opts) == 5 and len(set(opts)) == 5
     out.append(dict(id=f"mt{i:03d}", subject="matematik", topic=topic, q=stem, options=opts, answer=opts.index(val), explanation=expl))
-for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8 + SOS9 + SOS_N1 + SOS_N2 + SOS_N3 + SOS_N4 + SOS_N5 + SOS_N6 + SOS_N7 + SOS_N8 + SOS_N9 + SOS_N10 + SOS_N11 + SOS_N12 + SOS_N13 + SOS_N14 + SOS_N15 + SOS_N16 + SOS_N17 + SOS_N18 + SOS_N19 + SOS_N20 + SOS_N21 + SOS_N22 + SOS_N23 + SOS_N24 + SOS_N25 + SOS_N26 + SOS_N27 + SOS_N28 + SOS_N29 + SOS_N30 + SOS_N31 + SOS_N32 + SOS_N33 + SOS_N34 + SOS_N35 + SOS_N36 + SOS_N37 + SOS_N38, 2)))),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6 + FEN7 + FEN_N1 + FEN_N2 + FEN_N3 + FEN_N4 + FEN_N5 + FEN_N6 + FEN_N7 + FEN_N8 + FEN_N9 + FEN_N10 + FEN_N11 + FEN_N12 + FEN_N13 + FEN_N14 + FEN_N15 + FEN_N16 + FEN_N17 + FEN_N18 + FEN_N19 + FEN_N20 + FEN_N21 + FEN_N22 + FEN_N23 + FEN_N24 + FEN_N25 + FEN_N26 + FEN_N27 + FEN_N28 + FEN_N29 + FEN_N30 + FEN_N31 + FEN_N32 + FEN_N33 + FEN_N34 + FEN_N35 + FEN_N36 + FEN_N37, 2)) + FEN_N38)):
+for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + SOS3 + SOS4 + SOS5 + SOS6 + SOS7 + SOS8 + SOS9 + SOS_N1 + SOS_N2 + SOS_N3 + SOS_N4 + SOS_N5 + SOS_N6 + SOS_N7 + SOS_N8 + SOS_N9 + SOS_N10 + SOS_N11 + SOS_N12 + SOS_N13 + SOS_N14 + SOS_N15 + SOS_N16 + SOS_N17 + SOS_N18 + SOS_N19 + SOS_N20 + SOS_N21 + SOS_N22 + SOS_N23 + SOS_N24 + SOS_N25 + SOS_N26 + SOS_N27 + SOS_N28 + SOS_N29 + SOS_N30 + SOS_N31 + SOS_N32 + SOS_N33 + SOS_N34 + SOS_N35 + SOS_N36 + SOS_N37 + SOS_N38, 2))) + SOS_N39),("fen","fn",_prune(_dedupe(FEN + FEN2 + FEN3 + FEN4 + FEN5 + FEN6 + FEN7 + FEN_N1 + FEN_N2 + FEN_N3 + FEN_N4 + FEN_N5 + FEN_N6 + FEN_N7 + FEN_N8 + FEN_N9 + FEN_N10 + FEN_N11 + FEN_N12 + FEN_N13 + FEN_N14 + FEN_N15 + FEN_N16 + FEN_N17 + FEN_N18 + FEN_N19 + FEN_N20 + FEN_N21 + FEN_N22 + FEN_N23 + FEN_N24 + FEN_N25 + FEN_N26 + FEN_N27 + FEN_N28 + FEN_N29 + FEN_N30 + FEN_N31 + FEN_N32 + FEN_N33 + FEN_N34 + FEN_N35 + FEN_N36 + FEN_N37, 2)) + FEN_N38 + FEN_N39)):
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong

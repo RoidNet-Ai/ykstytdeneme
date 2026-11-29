@@ -57225,6 +57225,876 @@
   "explanation": "Locke empiristtir."
  },
  {
+  "id": "sb967",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı (1071) ile Osmanlı Devleti'nin kuruluşu (1299) arasında kaç yıl vardır?",
+  "options": [
+   "228",
+   "238",
+   "328",
+   "229",
+   "218"
+  ],
+  "answer": 0,
+  "explanation": "1299 − 1071 = 228."
+ },
+ {
+  "id": "sb968",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı (1071) ile İstanbul'un fethi (1453) arasında kaç yıl vardır?",
+  "options": [
+   "392",
+   "383",
+   "482",
+   "372",
+   "382"
+  ],
+  "answer": 4,
+  "explanation": "1453 − 1071 = 382."
+ },
+ {
+  "id": "sb969",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı (1071) ile Mısır'ın fethi (Ridaniye) (1517) arasında kaç yıl vardır?",
+  "options": [
+   "546",
+   "447",
+   "446",
+   "436",
+   "456"
+  ],
+  "answer": 2,
+  "explanation": "1517 − 1071 = 446."
+ },
+ {
+  "id": "sb970",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile İstanbul'un fethi (1453) arasında kaç yıl vardır?",
+  "options": [
+   "154",
+   "254",
+   "155",
+   "164",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "1453 − 1299 = 154."
+ },
+ {
+  "id": "sb971",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Mısır'ın fethi (Ridaniye) (1517) arasında kaç yıl vardır?",
+  "options": [
+   "228",
+   "218",
+   "219",
+   "318",
+   "208"
+  ],
+  "answer": 1,
+  "explanation": "1517 − 1299 = 218."
+ },
+ {
+  "id": "sb972",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Tanzimat Fermanı (1839) arasında kaç yıl vardır?",
+  "options": [
+   "640",
+   "541",
+   "530",
+   "540",
+   "550"
+  ],
+  "answer": 3,
+  "explanation": "1839 − 1299 = 540."
+ },
+ {
+  "id": "sb973",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile I. Meşrutiyet (1876) arasında kaç yıl vardır?",
+  "options": [
+   "587",
+   "577",
+   "677",
+   "578",
+   "567"
+  ],
+  "answer": 1,
+  "explanation": "1876 − 1299 = 577."
+ },
+ {
+  "id": "sb974",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Çanakkale Deniz Zaferi (1915) arasında kaç yıl vardır?",
+  "options": [
+   "626",
+   "606",
+   "616",
+   "617",
+   "716"
+  ],
+  "answer": 2,
+  "explanation": "1915 − 1299 = 616."
+ },
+ {
+  "id": "sb975",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "611",
+   "721",
+   "631",
+   "622",
+   "621"
+  ],
+  "answer": 4,
+  "explanation": "1920 − 1299 = 621."
+ },
+ {
+  "id": "sb976",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "624",
+   "625",
+   "634",
+   "614",
+   "724"
+  ],
+  "answer": 0,
+  "explanation": "1923 − 1299 = 624."
+ },
+ {
+  "id": "sb977",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "629",
+   "619",
+   "630",
+   "729",
+   "639"
+  ],
+  "answer": 0,
+  "explanation": "1928 − 1299 = 629."
+ },
+ {
+  "id": "sb978",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "635",
+   "735",
+   "625",
+   "645",
+   "636"
+  ],
+  "answer": 0,
+  "explanation": "1934 − 1299 = 635."
+ },
+ {
+  "id": "sb979",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin kuruluşu (1299) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "639",
+   "739",
+   "629",
+   "649",
+   "640"
+  ],
+  "answer": 0,
+  "explanation": "1938 − 1299 = 639."
+ },
+ {
+  "id": "sb980",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Mısır'ın fethi (Ridaniye) (1517) arasında kaç yıl vardır?",
+  "options": [
+   "74",
+   "65",
+   "64",
+   "54",
+   "164"
+  ],
+  "answer": 2,
+  "explanation": "1517 − 1453 = 64."
+ },
+ {
+  "id": "sb981",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Tanzimat Fermanı (1839) arasında kaç yıl vardır?",
+  "options": [
+   "386",
+   "376",
+   "486",
+   "396",
+   "387"
+  ],
+  "answer": 0,
+  "explanation": "1839 − 1453 = 386."
+ },
+ {
+  "id": "sb982",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile I. Meşrutiyet (1876) arasında kaç yıl vardır?",
+  "options": [
+   "424",
+   "523",
+   "433",
+   "413",
+   "423"
+  ],
+  "answer": 4,
+  "explanation": "1876 − 1453 = 423."
+ },
+ {
+  "id": "sb983",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Çanakkale Deniz Zaferi (1915) arasında kaç yıl vardır?",
+  "options": [
+   "463",
+   "472",
+   "562",
+   "462",
+   "452"
+  ],
+  "answer": 3,
+  "explanation": "1915 − 1453 = 462."
+ },
+ {
+  "id": "sb984",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "567",
+   "457",
+   "467",
+   "477",
+   "468"
+  ],
+  "answer": 2,
+  "explanation": "1920 − 1453 = 467."
+ },
+ {
+  "id": "sb985",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "470",
+   "460",
+   "480",
+   "570",
+   "471"
+  ],
+  "answer": 0,
+  "explanation": "1923 − 1453 = 470."
+ },
+ {
+  "id": "sb986",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "465",
+   "476",
+   "575",
+   "485",
+   "475"
+  ],
+  "answer": 4,
+  "explanation": "1928 − 1453 = 475."
+ },
+ {
+  "id": "sb987",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "491",
+   "482",
+   "581",
+   "481",
+   "471"
+  ],
+  "answer": 3,
+  "explanation": "1934 − 1453 = 481."
+ },
+ {
+  "id": "sb988",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İstanbul'un fethi (1453) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "585",
+   "495",
+   "475",
+   "485",
+   "486"
+  ],
+  "answer": 3,
+  "explanation": "1938 − 1453 = 485."
+ },
+ {
+  "id": "sb989",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Tanzimat Fermanı (1839) arasında kaç yıl vardır?",
+  "options": [
+   "332",
+   "323",
+   "422",
+   "322",
+   "312"
+  ],
+  "answer": 3,
+  "explanation": "1839 − 1517 = 322."
+ },
+ {
+  "id": "sb990",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile I. Meşrutiyet (1876) arasında kaç yıl vardır?",
+  "options": [
+   "349",
+   "359",
+   "459",
+   "369",
+   "360"
+  ],
+  "answer": 1,
+  "explanation": "1876 − 1517 = 359."
+ },
+ {
+  "id": "sb991",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Çanakkale Deniz Zaferi (1915) arasında kaç yıl vardır?",
+  "options": [
+   "388",
+   "398",
+   "399",
+   "408",
+   "498"
+  ],
+  "answer": 1,
+  "explanation": "1915 − 1517 = 398."
+ },
+ {
+  "id": "sb992",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "404",
+   "403",
+   "413",
+   "393",
+   "503"
+  ],
+  "answer": 1,
+  "explanation": "1920 − 1517 = 403."
+ },
+ {
+  "id": "sb993",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "506",
+   "407",
+   "396",
+   "416",
+   "406"
+  ],
+  "answer": 4,
+  "explanation": "1923 − 1517 = 406."
+ },
+ {
+  "id": "sb994",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "421",
+   "411",
+   "401",
+   "412",
+   "511"
+  ],
+  "answer": 1,
+  "explanation": "1928 − 1517 = 411."
+ },
+ {
+  "id": "sb995",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "417",
+   "517",
+   "418",
+   "407",
+   "427"
+  ],
+  "answer": 0,
+  "explanation": "1934 − 1517 = 417."
+ },
+ {
+  "id": "sb996",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mısır'ın fethi (Ridaniye) (1517) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "411",
+   "521",
+   "431",
+   "422",
+   "421"
+  ],
+  "answer": 4,
+  "explanation": "1938 − 1517 = 421."
+ },
+ {
+  "id": "sb997",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile I. Meşrutiyet (1876) arasında kaç yıl vardır?",
+  "options": [
+   "38",
+   "137",
+   "27",
+   "47",
+   "37"
+  ],
+  "answer": 4,
+  "explanation": "1876 − 1839 = 37."
+ },
+ {
+  "id": "sb998",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile Çanakkale Deniz Zaferi (1915) arasında kaç yıl vardır?",
+  "options": [
+   "76",
+   "77",
+   "66",
+   "176",
+   "86"
+  ],
+  "answer": 0,
+  "explanation": "1915 − 1839 = 76."
+ },
+ {
+  "id": "sb999",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "81",
+   "181",
+   "91",
+   "71",
+   "82"
+  ],
+  "answer": 0,
+  "explanation": "1920 − 1839 = 81."
+ },
+ {
+  "id": "sb1000",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "84",
+   "184",
+   "85",
+   "94",
+   "74"
+  ],
+  "answer": 0,
+  "explanation": "1923 − 1839 = 84."
+ },
+ {
+  "id": "sb1001",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "189",
+   "89",
+   "99",
+   "90",
+   "79"
+  ],
+  "answer": 1,
+  "explanation": "1928 − 1839 = 89."
+ },
+ {
+  "id": "sb1002",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "105",
+   "95",
+   "96",
+   "195",
+   "85"
+  ],
+  "answer": 1,
+  "explanation": "1934 − 1839 = 95."
+ },
+ {
+  "id": "sb1003",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tanzimat Fermanı (1839) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "199",
+   "109",
+   "89",
+   "99",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "1938 − 1839 = 99."
+ },
+ {
+  "id": "sb1004",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile Çanakkale Deniz Zaferi (1915) arasında kaç yıl vardır?",
+  "options": [
+   "49",
+   "40",
+   "139",
+   "39",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "1915 − 1876 = 39."
+ },
+ {
+  "id": "sb1005",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "54",
+   "34",
+   "44",
+   "45",
+   "144"
+  ],
+  "answer": 2,
+  "explanation": "1920 − 1876 = 44."
+ },
+ {
+  "id": "sb1006",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "57",
+   "37",
+   "48",
+   "147",
+   "47"
+  ],
+  "answer": 4,
+  "explanation": "1923 − 1876 = 47."
+ },
+ {
+  "id": "sb1007",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "42",
+   "52",
+   "152",
+   "62",
+   "53"
+  ],
+  "answer": 1,
+  "explanation": "1928 − 1876 = 52."
+ },
+ {
+  "id": "sb1008",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "48",
+   "58",
+   "68",
+   "158",
+   "59"
+  ],
+  "answer": 1,
+  "explanation": "1934 − 1876 = 58."
+ },
+ {
+  "id": "sb1009",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "I. Meşrutiyet (1876) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "162",
+   "52",
+   "72",
+   "62",
+   "63"
+  ],
+  "answer": 3,
+  "explanation": "1938 − 1876 = 62."
+ },
+ {
+  "id": "sb1010",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi (1915) ile TBMM'nin açılışı (1920) arasında kaç yıl vardır?",
+  "options": [
+   "105",
+   "6",
+   "-5",
+   "5",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "1920 − 1915 = 5."
+ },
+ {
+  "id": "sb1011",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi (1915) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "-2",
+   "108",
+   "9",
+   "18",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "1923 − 1915 = 8."
+ },
+ {
+  "id": "sb1012",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi (1915) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "13",
+   "23",
+   "113",
+   "14",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "1928 − 1915 = 13."
+ },
+ {
+  "id": "sb1013",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi (1915) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "20",
+   "119",
+   "9",
+   "29",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "1934 − 1915 = 19."
+ },
+ {
+  "id": "sb1014",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çanakkale Deniz Zaferi (1915) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "23",
+   "33",
+   "123",
+   "13",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "1938 − 1915 = 23."
+ },
+ {
+  "id": "sb1015",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "TBMM'nin açılışı (1920) ile Cumhuriyet'in ilanı (1923) arasında kaç yıl vardır?",
+  "options": [
+   "103",
+   "4",
+   "3",
+   "13",
+   "-7"
+  ],
+  "answer": 2,
+  "explanation": "1923 − 1920 = 3."
+ },
+ {
+  "id": "sb1016",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "TBMM'nin açılışı (1920) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "108",
+   "-2",
+   "18",
+   "8",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "1928 − 1920 = 8."
+ },
+ {
+  "id": "sb1017",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "TBMM'nin açılışı (1920) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "114",
+   "4",
+   "14",
+   "15",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "1934 − 1920 = 14."
+ },
+ {
+  "id": "sb1018",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "TBMM'nin açılışı (1920) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "118",
+   "18",
+   "19",
+   "8",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "1938 − 1920 = 18."
+ },
+ {
+  "id": "sb1019",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet'in ilanı (1923) ile Harf Devrimi (1928) arasında kaç yıl vardır?",
+  "options": [
+   "15",
+   "5",
+   "6",
+   "-5",
+   "105"
+  ],
+  "answer": 1,
+  "explanation": "1928 − 1923 = 5."
+ },
+ {
+  "id": "sb1020",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet'in ilanı (1923) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "11",
+   "12",
+   "111",
+   "21",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "1934 − 1923 = 11."
+ },
+ {
+  "id": "sb1021",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cumhuriyet'in ilanı (1923) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "25",
+   "5",
+   "115",
+   "16",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "1938 − 1923 = 15."
+ },
+ {
+  "id": "sb1022",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf Devrimi (1928) ile Soyadı Kanunu (1934) arasında kaç yıl vardır?",
+  "options": [
+   "6",
+   "16",
+   "-4",
+   "106",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "1934 − 1928 = 6."
+ },
+ {
+  "id": "sb1023",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Harf Devrimi (1928) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "110",
+   "11",
+   "10",
+   "0",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "1938 − 1928 = 10."
+ },
+ {
+  "id": "sb1024",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu (1934) ile Atatürk'ün vefatı (1938) arasında kaç yıl vardır?",
+  "options": [
+   "-6",
+   "5",
+   "104",
+   "14",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "1938 − 1934 = 4."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -73678,6 +74548,1341 @@
   ],
   "answer": 1,
   "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1098",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbon atomunun atom numarası 6, kütle numarası 12 ise nötron sayısı kaçtır?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1099",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 6 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "6",
+   "12",
+   "8",
+   "7",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1100",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Azot atomunun atom numarası 7, kütle numarası 14 ise nötron sayısı kaçtır?",
+  "options": [
+   "6",
+   "8",
+   "9",
+   "14",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1101",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 7 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "8",
+   "6",
+   "9",
+   "7",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1102",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oksijen atomunun atom numarası 8, kütle numarası 16 ise nötron sayısı kaçtır?",
+  "options": [
+   "16",
+   "7",
+   "8",
+   "10",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1103",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 8 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "8",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1104",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Flor atomunun atom numarası 9, kütle numarası 19 ise nötron sayısı kaçtır?",
+  "options": [
+   "10",
+   "9",
+   "11",
+   "12",
+   "19"
+  ],
+  "answer": 0,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1105",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 9 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "19",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1106",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Neon atomunun atom numarası 10, kütle numarası 20 ise nötron sayısı kaçtır?",
+  "options": [
+   "11",
+   "9",
+   "12",
+   "10",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1107",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 10 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "20",
+   "10",
+   "11",
+   "9",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1108",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sodyum atomunun atom numarası 11, kütle numarası 23 ise nötron sayısı kaçtır?",
+  "options": [
+   "14",
+   "23",
+   "13",
+   "11",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1109",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "13",
+   "11",
+   "12",
+   "23",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1110",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Magnezyum atomunun atom numarası 12, kütle numarası 24 ise nötron sayısı kaçtır?",
+  "options": [
+   "13",
+   "14",
+   "12",
+   "24",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1111",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 12 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "11",
+   "24",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1112",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Alüminyum atomunun atom numarası 13, kütle numarası 27 ise nötron sayısı kaçtır?",
+  "options": [
+   "15",
+   "16",
+   "13",
+   "27",
+   "14"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1113",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 13 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "12",
+   "14",
+   "15",
+   "13",
+   "27"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1114",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Silisyum atomunun atom numarası 14, kütle numarası 28 ise nötron sayısı kaçtır?",
+  "options": [
+   "16",
+   "28",
+   "15",
+   "13",
+   "14"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1115",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 14 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "13",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1116",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Fosfor atomunun atom numarası 15, kütle numarası 31 ise nötron sayısı kaçtır?",
+  "options": [
+   "17",
+   "18",
+   "31",
+   "16",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1117",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 15 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "17",
+   "15",
+   "14",
+   "31",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1118",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kükürt atomunun atom numarası 16, kütle numarası 32 ise nötron sayısı kaçtır?",
+  "options": [
+   "15",
+   "18",
+   "32",
+   "16",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1119",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 16 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "17",
+   "32",
+   "18",
+   "16",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1120",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Klor atomunun atom numarası 17, kütle numarası 35 ise nötron sayısı kaçtır?",
+  "options": [
+   "19",
+   "17",
+   "35",
+   "20",
+   "18"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1121",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "16",
+   "19",
+   "18",
+   "35",
+   "17"
+  ],
+  "answer": 4,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1122",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Potasyum atomunun atom numarası 19, kütle numarası 39 ise nötron sayısı kaçtır?",
+  "options": [
+   "22",
+   "20",
+   "39",
+   "21",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1123",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 19 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "39",
+   "19",
+   "20",
+   "18",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1124",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kalsiyum atomunun atom numarası 20, kütle numarası 40 ise nötron sayısı kaçtır?",
+  "options": [
+   "40",
+   "21",
+   "19",
+   "20",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1125",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 20 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "40",
+   "19",
+   "22",
+   "21",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1126",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Lityum atomunun atom numarası 3, kütle numarası 7 ise nötron sayısı kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1127",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 3 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "7",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1128",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Berilyum atomunun atom numarası 4, kütle numarası 9 ise nötron sayısı kaçtır?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "9",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1129",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 4 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "9",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1130",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bor atomunun atom numarası 5, kütle numarası 11 ise nötron sayısı kaçtır?",
+  "options": [
+   "8",
+   "5",
+   "11",
+   "7",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası."
+ },
+ {
+  "id": "fn1131",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 5 olan nötr bir atomda kaç elektron bulunur?",
+  "options": [
+   "11",
+   "6",
+   "7",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı proton sayısına eşittir."
+ },
+ {
+  "id": "fn1132",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 8 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "14",
+   "6",
+   "8",
+   "9",
+   "7"
+  ],
+  "answer": 4,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1133",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 8 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "11",
+   "20",
+   "12",
+   "10",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1134",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "12",
+   "10",
+   "11",
+   "9",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1135",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "26",
+   "13",
+   "15",
+   "14",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1136",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 12 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "11",
+   "12",
+   "22",
+   "10",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1137",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 12 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "13",
+   "16",
+   "15",
+   "14",
+   "28"
+  ],
+  "answer": 3,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1138",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 13 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "13",
+   "12",
+   "11",
+   "14",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1139",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 13 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "16",
+   "17",
+   "15",
+   "14",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1140",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 16 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "16",
+   "15",
+   "17",
+   "14",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1141",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 16 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "20",
+   "17",
+   "36",
+   "18",
+   "19"
+  ],
+  "answer": 3,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1142",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "18",
+   "32",
+   "17",
+   "15",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1143",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 17 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "19",
+   "20",
+   "18",
+   "21",
+   "38"
+  ],
+  "answer": 0,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1144",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 19 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "18",
+   "17",
+   "19",
+   "36",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1145",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 19 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "21",
+   "23",
+   "22",
+   "20",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1146",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 20 olan atom 1 elektron kaybederek +1 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "18",
+   "19",
+   "21",
+   "38",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "Elektron sayısı 1 azalır."
+ },
+ {
+  "id": "fn1147",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 20 olan atom 2 elektron alarak −2 yüklü iyon olursa elektron sayısı kaç olur?",
+  "options": [
+   "24",
+   "23",
+   "21",
+   "44",
+   "22"
+  ],
+  "answer": 4,
+  "explanation": "Elektron sayısı 2 artar."
+ },
+ {
+  "id": "fn1148",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 Ω ve 3 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "6",
+   "10",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1149",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 Ω ve 6 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "11",
+   "8",
+   "10",
+   "18",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1150",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 Ω ve 12 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "17",
+   "15",
+   "18",
+   "32",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1151",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 Ω ve 20 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "27",
+   "50",
+   "24",
+   "25",
+   "26"
+  ],
+  "answer": 3,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1152",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 Ω ve 3 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "11",
+   "9",
+   "18",
+   "8",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1153",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 Ω ve 8 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "18",
+   "32",
+   "17",
+   "16",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1154",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 Ω ve 15 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "24",
+   "25",
+   "50",
+   "26",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1155",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 Ω ve 4 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "32",
+   "18",
+   "15",
+   "16",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1156",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "9 Ω ve 18 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "27",
+   "28",
+   "54",
+   "29",
+   "26"
+  ],
+  "answer": 0,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1157",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "7 Ω ve 21 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "27",
+   "29",
+   "56",
+   "30",
+   "28"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn1158",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 Ω ve 2 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "2",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1159",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 Ω ve 6 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "2",
+   "3",
+   "9",
+   "1",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1160",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 Ω ve 12 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "16",
+   "12",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1161",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "2",
+   "6",
+   "1",
+   "3",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1162",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 Ω ve 10 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "6",
+   "10",
+   "4",
+   "5",
+   "20"
+  ],
+  "answer": 3,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1163",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 Ω ve 4 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "3",
+   "4",
+   "16",
+   "2",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1164",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 Ω ve 6 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "12",
+   "4",
+   "2",
+   "6",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1165",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 Ω ve 5 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "5",
+   "3",
+   "20",
+   "4",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1166",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 Ω ve 10 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "7",
+   "10",
+   "6",
+   "25",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1167",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 Ω ve 30 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "60",
+   "30",
+   "16",
+   "14",
+   "15"
+  ],
+  "answer": 4,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1168",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 Ω ve 8 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "3",
+   "16",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 4,
+  "explanation": "Eşdeğer direnç çarpım bölü toplamdır."
+ },
+ {
+  "id": "fn1169",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 0 m/s olan cisim 2 m/s² ivmeyle 5 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "20",
+   "12",
+   "10",
+   "9",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1170",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 0 m/s olan cisim 3 m/s² ivmeyle 4 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "11",
+   "13",
+   "24",
+   "12",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1171",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 5 m/s olan cisim 2 m/s² ivmeyle 3 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "10",
+   "22",
+   "11",
+   "13",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1172",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 10 m/s olan cisim 4 m/s² ivmeyle 2 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "20",
+   "36",
+   "19",
+   "17",
+   "18"
+  ],
+  "answer": 4,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1173",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 0 m/s olan cisim 6 m/s² ivmeyle 3 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "19",
+   "18",
+   "17",
+   "36",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1174",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 2 m/s olan cisim 3 m/s² ivmeyle 4 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "16",
+   "14",
+   "15",
+   "28",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1175",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 8 m/s olan cisim 2 m/s² ivmeyle 5 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "36",
+   "18",
+   "19",
+   "20",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1176",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 0 m/s olan cisim 5 m/s² ivmeyle 6 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "60",
+   "31",
+   "29",
+   "32",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1177",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 4 m/s olan cisim 4 m/s² ivmeyle 4 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "21",
+   "40",
+   "22",
+   "20",
+   "19"
+  ],
+  "answer": 3,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1178",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İlk hızı 0 m/s olan cisim 10 m/s² ivmeyle 2 saniye hızlanırsa son hızı kaç m/s olur?",
+  "options": [
+   "19",
+   "20",
+   "22",
+   "40",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "v = v₀ + a · t."
+ },
+ {
+  "id": "fn1179",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "20",
+   "22",
+   "19",
+   "21",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1180",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "32",
+   "29",
+   "31",
+   "30",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1181",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "100",
+   "49",
+   "52",
+   "50",
+   "51"
+  ],
+  "answer": 3,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1182",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 7 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "72",
+   "70",
+   "140",
+   "69",
+   "71"
+  ],
+  "answer": 1,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1183",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 9 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "180",
+   "91",
+   "90",
+   "89",
+   "92"
+  ],
+  "answer": 2,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1184",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 12 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "240",
+   "122",
+   "120",
+   "121",
+   "119"
+  ],
+  "answer": 2,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1185",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 15 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "300",
+   "149",
+   "150",
+   "151",
+   "152"
+  ],
+  "answer": 2,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn1186",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 20 kg olan cismin Dünya'daki ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "199",
+   "202",
+   "200",
+   "400",
+   "201"
+  ],
+  "answer": 2,
+  "explanation": "G = m · g."
  },
  {
   "id": "fg001",
