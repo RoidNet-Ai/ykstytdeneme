@@ -7755,6 +7755,291 @@
   "explanation": "Elma, armut, muz."
  },
  {
+  "id": "tr518",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuk, evde ders çalışıyor.” cümlesinin yüklemi nedir?",
+  "options": [
+   "Çalışıyor",
+   "Ders",
+   "Çocuk",
+   "Evde",
+   "Çocuk ders"
+  ],
+  "answer": 0,
+  "explanation": "Fiil yüklemdir."
+ },
+ {
+  "id": "tr519",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okumak istiyorum.” cümlesinde nesne hangisidir?",
+  "options": [
+   "Yoktur",
+   "Okumak",
+   "Okumak istiyorum",
+   "İstiyorum",
+   "Ben"
+  ],
+  "answer": 1,
+  "explanation": "Ne istiyorum? Okumak."
+ },
+ {
+  "id": "tr520",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçek gibi kokuyor.” cümlesindeki edat hangisidir?",
+  "options": [
+   "Çiçek gibi",
+   "Yok",
+   "Gibi",
+   "Çiçek",
+   "Kokuyor"
+  ],
+  "answer": 2,
+  "explanation": "Gibi edattır."
+ },
+ {
+  "id": "tr521",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Sen de gel.” cümlesinde “de” hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Sıfat",
+   "Edat",
+   "Bağlaç",
+   "Ek"
+  ],
+  "answer": 3,
+  "explanation": "Ayrı yazılan de bağlaçtır."
+ },
+ {
+  "id": "tr522",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ona baktım.” cümlesinde “ona” hangi türdedir?",
+  "options": [
+   "Zamir",
+   "İsim",
+   "Zarf",
+   "Sıfat",
+   "Edat"
+  ],
+  "answer": 0,
+  "explanation": "Kişi zamiri o'nun yönelme hali."
+ },
+ {
+  "id": "tr523",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hangi kitap?” sözünde “hangi” hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Bağlaç",
+   "Soru sıfatı",
+   "Edat",
+   "Zamir"
+  ],
+  "answer": 2,
+  "explanation": "İsmi niteler."
+ },
+ {
+  "id": "tr524",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bütün çocuklar geldi.” cümlesinde “bütün” hangi türdedir?",
+  "options": [
+   "Zarf",
+   "Zamir",
+   "Edat",
+   "Belgisiz sıfat",
+   "İsim"
+  ],
+  "answer": 3,
+  "explanation": "Çocukları niteler."
+ },
+ {
+  "id": "tr525",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Üç kitap aldı.” cümlesinde “üç” hangi türdedir?",
+  "options": [
+   "İsim",
+   "Zamir",
+   "Edat",
+   "Sayı sıfatı",
+   "Zarf"
+  ],
+  "answer": 3,
+  "explanation": "Kitabın sayısını belirtir."
+ },
+ {
+  "id": "tr526",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çocuklardan biri gülüyordu.” cümlesinde “biri” hangi türdedir?",
+  "options": [
+   "Bağlaç",
+   "Edat",
+   "Sıfat",
+   "Zarf",
+   "Zamir"
+  ],
+  "answer": 4,
+  "explanation": "Sayı zamiri."
+ },
+ {
+  "id": "tr527",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hızla koştu.” cümlesinde “hızla” hangi görevdedir?",
+  "options": [
+   "Zarf",
+   "Sıfat",
+   "Zamir",
+   "İsim",
+   "Edat"
+  ],
+  "answer": 0,
+  "explanation": "Fiili niteler."
+ },
+ {
+  "id": "tr528",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hem güzel hem akıllı biri.” cümlesinde ilişki nedir?",
+  "options": [
+   "Neden",
+   "Amaç",
+   "Ekleme",
+   "Karşıtlık",
+   "Koşul"
+  ],
+  "answer": 2,
+  "explanation": "Hem...hem."
+ },
+ {
+  "id": "tr529",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ne okudu ne de yazdı.” cümlesinde ilişki nedir?",
+  "options": [
+   "Olumsuzluk toplama",
+   "Karşıtlık",
+   "Neden",
+   "Amaç",
+   "Koşul"
+  ],
+  "answer": 0,
+  "explanation": "Ne...ne de."
+ },
+ {
+  "id": "tr530",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Ya gel ya git.” cümlesinde ilişki nedir?",
+  "options": [
+   "Ekleme",
+   "Neden",
+   "Amaç",
+   "Koşul",
+   "Seçenek (veya)"
+  ],
+  "answer": 4,
+  "explanation": "Ya...ya."
+ },
+ {
+  "id": "tr531",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hava soğuk, fakat hava güzel.” cümlesinde ilişki nedir?",
+  "options": [
+   "Karşıtlık",
+   "Koşul",
+   "Ekleme",
+   "Amaç",
+   "Neden"
+  ],
+  "answer": 0,
+  "explanation": "Fakat karşıt anlam kurar."
+ },
+ {
+  "id": "tr532",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Çok çalışırsan başarırsın.” cümlesinde ilişki nedir?",
+  "options": [
+   "Neden-sonuç",
+   "Koşul-sonuç",
+   "Karşıtlık",
+   "Amaç-sonuç",
+   "Ekleme"
+  ],
+  "answer": 1,
+  "explanation": "-sa koşul."
+ },
+ {
+  "id": "tr533",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kitap okumak için kütüphaneye gitti.” cümlesinde ilişki nedir?",
+  "options": [
+   "Karşıtlık",
+   "Ekleme",
+   "Neden-sonuç",
+   "Koşul",
+   "Amaç-sonuç"
+  ],
+  "answer": 4,
+  "explanation": "İçin amaç bildirir."
+ },
+ {
+  "id": "tr534",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hastalandığı için okula gidemedi.” cümlesinde ilişki nedir?",
+  "options": [
+   "Koşul",
+   "Neden-sonuç",
+   "Ekleme",
+   "Amaç-sonuç",
+   "Karşıtlık"
+  ],
+  "answer": 1,
+  "explanation": "Hastalanmak nedendir."
+ },
+ {
+  "id": "tr535",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "“Dedi ki: Yarın gelirim.” cümlesinde iki noktanın görevi nedir?",
+  "options": [
+   "Açıklama ve aktarma",
+   "Ünlem",
+   "Sıralama",
+   "Seslenme",
+   "Soru"
+  ],
+  "answer": 0,
+  "explanation": "Söz aktarımı öncesinde kullanılır."
+ },
+ {
+  "id": "tr536",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde tırnak işareti doğru kullanılmıştır?",
+  "options": [
+   "“Yarın gelirim,” dedi.",
+   "“Yarın gelirim dedi.",
+   "Yarın “gelirim” dedi.",
+   "“Yarın gelirim.” dedi",
+   "Yarın gelirim,” dedi"
+  ],
+  "answer": 0,
+  "explanation": "Aktarılan söz tırnak içindedir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -46785,6 +47070,351 @@
   "explanation": "Sokrates'in bilgelik anlayışı."
  },
  {
+  "id": "sb601",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hititler hangi yazıyı kullanmıştır?",
+  "options": [
+   "Hiyeroglif yalnız",
+   "Runik",
+   "Çivi yazısı",
+   "Uygur",
+   "Alfabe"
+  ],
+  "answer": 2,
+  "explanation": "Çivi yazısı ve hiyeroglif kullanmışlardır."
+ },
+ {
+  "id": "sb602",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mezopotamya'da yaşayan ve çivi yazısını bulan uygarlık hangisidir?",
+  "options": [
+   "Lidyalılar",
+   "Sümerler",
+   "Hititler",
+   "İyonlar",
+   "Frigler"
+  ],
+  "answer": 1,
+  "explanation": "Sümerler yazının mucididir."
+ },
+ {
+  "id": "sb603",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Parayı ilk kullanan uygarlık hangisidir?",
+  "options": [
+   "Urartular",
+   "Lidyalılar",
+   "Frigler",
+   "Hititler",
+   "Mısırlılar"
+  ],
+  "answer": 1,
+  "explanation": "Lidya parayı bulmuştur."
+ },
+ {
+  "id": "sb604",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kral Yolu'nu yaptıran uygarlık hangisidir?",
+  "options": [
+   "Lidyalılar",
+   "Sümerler",
+   "Akadlar",
+   "Persler",
+   "Hititler"
+  ],
+  "answer": 3,
+  "explanation": "Sardes'ten Susa'ya uzanır."
+ },
+ {
+  "id": "sb605",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hammurabi Kanunları hangi uygarlığa aittir?",
+  "options": [
+   "Asur",
+   "Hitit",
+   "Mısır",
+   "Sümer",
+   "Babil"
+  ],
+  "answer": 4,
+  "explanation": "Babil kralı Hammurabi."
+ },
+ {
+  "id": "sb606",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Piramitleri yapan uygarlık hangisidir?",
+  "options": [
+   "Mısırlılar",
+   "Persler",
+   "Sümerler",
+   "Hititler",
+   "Babilliler"
+  ],
+  "answer": 0,
+  "explanation": "Mısır firavunlarının mezarlarıdır."
+ },
+ {
+  "id": "sb607",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Antik Yunan'da şehir devletine ne denir?",
+  "options": [
+   "İmparatorluk",
+   "Satraplık",
+   "Krallık",
+   "Divan",
+   "Polis"
+  ],
+  "answer": 4,
+  "explanation": "Atina ve Sparta polislerdir."
+ },
+ {
+  "id": "sb608",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Demokrasi ilk olarak hangi şehir devletinde uygulanmıştır?",
+  "options": [
+   "Sparta",
+   "Atina",
+   "Roma",
+   "Mısır",
+   "Babil"
+  ],
+  "answer": 1,
+  "explanation": "Atina demokrasisi."
+ },
+ {
+  "id": "sb609",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Roma İmparatorluğu hangi yılda ikiye bölünmüştür?",
+  "options": [
+   "1071",
+   "476",
+   "1453",
+   "330",
+   "395"
+  ],
+  "answer": 4,
+  "explanation": "Doğu ve Batı Roma."
+ },
+ {
+  "id": "sb610",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Batı Roma hangi yılda yıkılmıştır?",
+  "options": [
+   "1453",
+   "395",
+   "1071",
+   "476",
+   "330"
+  ],
+  "answer": 3,
+  "explanation": "476'da yıkıldı."
+ },
+ {
+  "id": "sb611",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Bizans'ın başkenti neresidir?",
+  "options": [
+   "Atina",
+   "İznik",
+   "Ankara",
+   "Roma",
+   "İstanbul (Konstantinopolis)"
+  ],
+  "answer": 4,
+  "explanation": "Konstantinopolis."
+ },
+ {
+  "id": "sb612",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de Kuzey Anadolu Dağları hangi bölgeyi İç Anadolu'dan ayırır?",
+  "options": [
+   "Doğu Anadolu",
+   "Karadeniz",
+   "Akdeniz",
+   "Marmara",
+   "Ege"
+  ],
+  "answer": 1,
+  "explanation": "Dağlar kıyıya paraleldir."
+ },
+ {
+  "id": "sb613",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Toros Dağları hangi kıyıya paraleldir?",
+  "options": [
+   "Hazar",
+   "Akdeniz",
+   "Ege",
+   "Karadeniz",
+   "Marmara"
+  ],
+  "answer": 1,
+  "explanation": "Güneyde uzanır."
+ },
+ {
+  "id": "sb614",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en büyük ovası hangisidir?",
+  "options": [
+   "Çarşamba",
+   "Konya Ovası",
+   "Bafra",
+   "Erzurum Ovası",
+   "Çukurova"
+  ],
+  "answer": 1,
+  "explanation": "Konya Ovası yüzölçümü bakımından en büyüktür."
+ },
+ {
+  "id": "sb615",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Çukurova hangi bölgemizdedir?",
+  "options": [
+   "Ege",
+   "Marmara",
+   "Karadeniz",
+   "Akdeniz",
+   "İç Anadolu"
+  ],
+  "answer": 3,
+  "explanation": "Adana-Mersin çevresi."
+ },
+ {
+  "id": "sb616",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin akarsu rejimi çoğunlukla nasıldır?",
+  "options": [
+   "Düzensizdir",
+   "Donar",
+   "Yoktur",
+   "Çok düzenli",
+   "Hep aynı"
+  ],
+  "answer": 0,
+  "explanation": "Yağış rejimine bağlı değişir."
+ },
+ {
+  "id": "sb617",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de nüfusun en az olduğu bölge hangisidir?",
+  "options": [
+   "Doğu Anadolu",
+   "İç Anadolu",
+   "Marmara",
+   "Akdeniz",
+   "Ege"
+  ],
+  "answer": 0,
+  "explanation": "Yoğunluk düşük."
+ },
+ {
+  "id": "sb618",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de kentleşme hızı hangi döneme hızlanmıştır?",
+  "options": [
+   "1500",
+   "1923 öncesi",
+   "1950 sonrası",
+   "1900",
+   "1800"
+  ],
+  "answer": 2,
+  "explanation": "Göç ve sanayi."
+ },
+ {
+  "id": "sb619",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Göç nedir?",
+  "options": [
+   "Doğum",
+   "Ölüm",
+   "Eğitim",
+   "Nüfusun yer değiştirmesi",
+   "Evlilik"
+  ],
+  "answer": 3,
+  "explanation": "Yer değiştirme hareketidir."
+ },
+ {
+  "id": "sb620",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Peygamberlerin ortak özelliği hangisidir?",
+  "options": [
+   "Korku",
+   "Doğruluk",
+   "Gizlilik",
+   "Yalan",
+   "Bencillik"
+  ],
+  "answer": 1,
+  "explanation": "Sıdk, emanet, fetanet, tebliğ."
+ },
+ {
+  "id": "sb621",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam'da komşu hakkı için ne denir?",
+  "options": [
+   "Kavga",
+   "Dışlanmalı",
+   "Rekabet",
+   "Önemsiz",
+   "Komşuya iyi davranılmalıdır"
+  ],
+  "answer": 4,
+  "explanation": "Komşuluk hakkı vardır."
+ },
+ {
+  "id": "sb622",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Aristoteles'in etiğinde erdem nedir?",
+  "options": [
+   "Öfke",
+   "Aşırılık",
+   "Tembellik",
+   "Orta yol",
+   "Korku"
+  ],
+  "answer": 3,
+  "explanation": "Fazilet iki ucun ortasıdır."
+ },
+ {
+  "id": "sb623",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Kant'ın felsefesinde bilgi kaynakları nelerdir?",
+  "options": [
+   "Yalnız akıl",
+   "Yalnız duyu",
+   "Efsane",
+   "Yalnız vahiy",
+   "Akıl ve deney"
+  ],
+  "answer": 4,
+  "explanation": "Eleştirel felsefe."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -55408,6 +56038,381 @@
   ],
   "answer": 4,
   "explanation": "Cl'nin atom numarası 17'dir."
+ },
+ {
+  "id": "fn576",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hareketli bir cismin aldığı yolun zamana oranına ne denir?",
+  "options": [
+   "Sürat",
+   "Kuvvet",
+   "Enerji",
+   "İvme",
+   "Güç"
+  ],
+  "answer": 0,
+  "explanation": "Sürat = yol / zaman."
+ },
+ {
+  "id": "fn577",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit hızlı harekette hız-zaman grafiği nasıl görünür?",
+  "options": [
+   "Daire",
+   "Dik doğru",
+   "Parabol",
+   "Eğik doğru",
+   "Zaman eksenine paralel doğru"
+  ],
+  "answer": 4,
+  "explanation": "Hız değişmez."
+ },
+ {
+  "id": "fn578",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit hızlı harekette yol-zaman grafiği nasıl görünür?",
+  "options": [
+   "Başlangıçtan geçen eğik doğru",
+   "Parabol",
+   "Daire",
+   "Zaman eksenine paralel",
+   "Düşey doğru"
+  ],
+  "answer": 0,
+  "explanation": "Yol zamanla doğru orantılıdır."
+ },
+ {
+  "id": "fn579",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Birbirine dik iki kuvvet 3 N ve 4 N ise bileşke kuvvet kaç N'dur?",
+  "options": [
+   "5",
+   "12",
+   "25",
+   "1",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "√(3²+4²) = 5."
+ },
+ {
+  "id": "fn580",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aynı yönlü 6 N ve 4 N kuvvetin bileşkesi kaç N'dur?",
+  "options": [
+   "24",
+   "10",
+   "5",
+   "2",
+   "1,5"
+  ],
+  "answer": 1,
+  "explanation": "Aynı yönlerde toplanır."
+ },
+ {
+  "id": "fn581",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Zıt yönlü 8 N ve 3 N kuvvetin bileşkesi kaç N'dur?",
+  "options": [
+   "24",
+   "11",
+   "2,7",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Zıt yönlerde fark alınır."
+ },
+ {
+  "id": "fn582",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Su basıncı derinlikle nasıl değişir?",
+  "options": [
+   "Sıfır olur",
+   "Azalır",
+   "Değişmez",
+   "Önce artar sonra azalır",
+   "Artar"
+  ],
+  "answer": 4,
+  "explanation": "P = h·d·g."
+ },
+ {
+  "id": "fn583",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Arşimet ilkesi neyle ilgilidir?",
+  "options": [
+   "Ses hızı",
+   "Elektrik akımı",
+   "Kaldırma kuvveti",
+   "Işığın kırılması",
+   "Manyetizma"
+  ],
+  "answer": 2,
+  "explanation": "Sıvıya batan cisim yer değiştiren sıvı ağırlığı kadar kuvvet görür."
+ },
+ {
+  "id": "fn584",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mıknatısın çekim kuvveti en çok nerede etkilidir?",
+  "options": [
+   "Kenarında yok",
+   "Kutuplarında",
+   "Her yerde eşit",
+   "Ortasında",
+   "Yan yüzeyde"
+  ],
+  "answer": 1,
+  "explanation": "Kutuplarda en fazla."
+ },
+ {
+  "id": "fn585",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektromıknatısın gücü neye bağlıdır?",
+  "options": [
+   "Boyuna yalnız",
+   "Sarım sayısına ve akıma",
+   "Yüzey alanına",
+   "Rengine",
+   "Sıcaklığa"
+  ],
+  "answer": 1,
+  "explanation": "Sarım ve akım arttıkça artar."
+ },
+ {
+  "id": "fn586",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde besin taşıyan doku hangisidir?",
+  "options": [
+   "Odun borusu",
+   "Epidermis",
+   "Kambiyum",
+   "Parankima",
+   "Soymuk borusu"
+  ],
+  "answer": 4,
+  "explanation": "Floem besin taşır."
+ },
+ {
+  "id": "fn587",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Stoma ne işe yarar?",
+  "options": [
+   "Gaz alışverişi ve terleme",
+   "Tohum yapımı",
+   "Kök gelişimi",
+   "Çiçeklenme",
+   "Besin taşıma"
+  ],
+  "answer": 0,
+  "explanation": "Yaprağın gözenekleridir."
+ },
+ {
+  "id": "fn588",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Yaprakta fotosentez en çok hangi dokuda olur?",
+  "options": [
+   "Soymuk",
+   "Odun borusu",
+   "Epidermis",
+   "Stoma",
+   "Palizat parankiması"
+  ],
+  "answer": 4,
+  "explanation": "Kloroplastça zengindir."
+ },
+ {
+  "id": "fn589",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Köklerin görevi nedir?",
+  "options": [
+   "Gaz üretmek",
+   "Su ve mineral almak",
+   "Fotosentez",
+   "Tohum yapmak",
+   "Çiçek açmak"
+  ],
+  "answer": 1,
+  "explanation": "Bitkiyi toprağa bağlar."
+ },
+ {
+  "id": "fn590",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi bitki çiçeksizdir?",
+  "options": [
+   "Papatya",
+   "Buğday",
+   "Eğrelti otu",
+   "Gül",
+   "Elma"
+  ],
+  "answer": 2,
+  "explanation": "Spor ile çoğalır."
+ },
+ {
+  "id": "fn591",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tohumlu bitkilerde tohumu koruyan yapı nedir?",
+  "options": [
+   "Yaprak",
+   "Stoma",
+   "Gövde",
+   "Kök",
+   "Meyve"
+  ],
+  "answer": 4,
+  "explanation": "Meyve tohumu korur."
+ },
+ {
+  "id": "fn592",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Mantarlar hangi şekilde beslenir?",
+  "options": [
+   "Hava solur yalnız",
+   "Ayrıştırıcı (heterotrof)",
+   "Yalnız avlanarak",
+   "Kemosentez",
+   "Fotosentez yapar"
+  ],
+  "answer": 1,
+  "explanation": "Hazır besin alır."
+ },
+ {
+  "id": "fn593",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Virüsler için hangisi doğrudur?",
+  "options": [
+   "Solunum yapar",
+   "Bağımsız çoğalır",
+   "Fotosentez yapar",
+   "Hücre zarı vardır",
+   "Canlı hücre içinde çoğalır"
+  ],
+  "answer": 4,
+  "explanation": "Virüsler hücre dışında çoğalamaz."
+ },
+ {
+  "id": "fn594",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Basit kimyasal tepkime örneği hangisidir?",
+  "options": [
+   "Su kaynaması",
+   "Kağıt yırtmak",
+   "Hidrojen + oksijen → su",
+   "Buz erimesi",
+   "Şeker çözünmesi"
+  ],
+  "answer": 2,
+  "explanation": "Yeni madde oluşur."
+ },
+ {
+  "id": "fn595",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Katı-sıvı karışımı ayırmak için hangi yöntem uygundur?",
+  "options": [
+   "Mıknatıs",
+   "Ayıklama",
+   "Süzme",
+   "Damıtma",
+   "Eleme"
+  ],
+  "answer": 2,
+  "explanation": "Kum-su karışımı süzülür."
+ },
+ {
+  "id": "fn596",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sıvı-sıvı homojen karışımı ayırmak için hangi yöntem kullanılır?",
+  "options": [
+   "Ayrımsal damıtma",
+   "Yüzdürme",
+   "Eleme",
+   "Süzme",
+   "Mıknatıs"
+  ],
+  "answer": 0,
+  "explanation": "Kaynama noktası farkı."
+ },
+ {
+  "id": "fn597",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yağ-su karışımı hangi yöntemle ayrılır?",
+  "options": [
+   "Damıtma yalnız",
+   "Süzme",
+   "Ayırma hunisi",
+   "Mıknatıs",
+   "Eleme"
+  ],
+  "answer": 2,
+  "explanation": "Yoğunluk farkı."
+ },
+ {
+  "id": "fn598",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tuzlu sudan tuz elde etmek için hangisi kullanılır?",
+  "options": [
+   "Buharlaştırma",
+   "Süzme",
+   "Eleme",
+   "Mıknatıs",
+   "Ayırma hunisi"
+  ],
+  "answer": 0,
+  "explanation": "Su buharlaşır, tuz kalır."
+ },
+ {
+  "id": "fn599",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi saf madde değildir?",
+  "options": [
+   "Altın",
+   "Demir",
+   "Oksijen",
+   "Su",
+   "Çelik"
+  ],
+  "answer": 4,
+  "explanation": "Çelik alaşımdır."
+ },
+ {
+  "id": "fn600",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bir elementin 1 molü kaç tanecik içerir?",
+  "options": [
+   "10²³ değil",
+   "1",
+   "100",
+   "6,02 x 10¹⁰",
+   "6,02 x 10²³"
+  ],
+  "answer": 4,
+  "explanation": "Avogadro sayısıdır."
  },
  {
   "id": "fg001",
