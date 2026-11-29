@@ -72180,6 +72180,1506 @@
   "explanation": "Koku burunda alınır."
  },
  {
+  "id": "fn998",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 3 m/s hızla giden cisim 7 saniyede kaç m yol alır?",
+  "options": [
+   "31",
+   "11",
+   "42",
+   "10,5",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn999",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 4 m/s hızla giden cisim 9 saniyede kaç m yol alır?",
+  "options": [
+   "72",
+   "36",
+   "18",
+   "26",
+   "46"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1000",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 6 m/s hızla giden cisim 5 saniyede kaç m yol alır?",
+  "options": [
+   "60",
+   "30",
+   "20",
+   "40",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1001",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 7 m/s hızla giden cisim 8 saniyede kaç m yol alır?",
+  "options": [
+   "28",
+   "56",
+   "66",
+   "112",
+   "46"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1002",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 9 m/s hızla giden cisim 6 saniyede kaç m yol alır?",
+  "options": [
+   "108",
+   "64",
+   "54",
+   "27",
+   "44"
+  ],
+  "answer": 2,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1003",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 11 m/s hızla giden cisim 4 saniyede kaç m yol alır?",
+  "options": [
+   "54",
+   "88",
+   "34",
+   "22",
+   "44"
+  ],
+  "answer": 4,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1004",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 13 m/s hızla giden cisim 3 saniyede kaç m yol alır?",
+  "options": [
+   "29",
+   "19,5",
+   "39",
+   "78",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1005",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 15 m/s hızla giden cisim 8 saniyede kaç m yol alır?",
+  "options": [
+   "110",
+   "60",
+   "240",
+   "130",
+   "120"
+  ],
+  "answer": 4,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1006",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 18 m/s hızla giden cisim 5 saniyede kaç m yol alır?",
+  "options": [
+   "180",
+   "80",
+   "100",
+   "90",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1007",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 22 m/s hızla giden cisim 4 saniyede kaç m yol alır?",
+  "options": [
+   "44",
+   "88",
+   "176",
+   "98",
+   "78"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1008",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 25 m/s hızla giden cisim 6 saniyede kaç m yol alır?",
+  "options": [
+   "140",
+   "150",
+   "160",
+   "75",
+   "300"
+  ],
+  "answer": 1,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1009",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit 35 m/s hızla giden cisim 2 saniyede kaç m yol alır?",
+  "options": [
+   "70",
+   "35",
+   "80",
+   "140",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn1010",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "60 m yolu 6 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "100",
+   "1",
+   "10",
+   "5",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1011",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "150 m yolu 5 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "60",
+   "40",
+   "30",
+   "15",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1012",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "84 m yolu 12 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "1",
+   "7",
+   "17",
+   "14",
+   "3,5"
+  ],
+  "answer": 1,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1013",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "200 m yolu 8 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "12,5",
+   "25",
+   "35",
+   "15",
+   "50"
+  ],
+  "answer": 1,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1014",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "96 m yolu 16 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "3",
+   "16",
+   "12",
+   "1",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1015",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "450 m yolu 9 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "50",
+   "100",
+   "60",
+   "40",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1016",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "280 m yolu 14 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "40",
+   "10",
+   "20",
+   "30",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1017",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "360 m yolu 12 saniyede alan cismin ortalama hızı kaç m/s'dir?",
+  "options": [
+   "15",
+   "20",
+   "60",
+   "30",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn1018",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cisme 6 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "22",
+   "24",
+   "12",
+   "2",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1019",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 3 kg olan cisme 8 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "34",
+   "48",
+   "12",
+   "24",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1020",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan cisme 4 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "30",
+   "40",
+   "20",
+   "10",
+   "200"
+  ],
+  "answer": 2,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1021",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 6 kg olan cisme 7 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "42",
+   "32",
+   "84",
+   "52",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1022",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 8 kg olan cisme 5 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "20",
+   "30",
+   "80",
+   "50",
+   "40"
+  ],
+  "answer": 4,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1023",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 4 kg olan cisme 9 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "18",
+   "36",
+   "46",
+   "72",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1024",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 10 kg olan cisme 3 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "20",
+   "40",
+   "15",
+   "30",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1025",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 12 kg olan cisme 2 m/s² ivme kazandıran net kuvvet kaç N'dur?",
+  "options": [
+   "12",
+   "14",
+   "24",
+   "34",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "F = m · a."
+ },
+ {
+  "id": "fn1026",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 kg kütleli cisim 5 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "110",
+   "90",
+   "50",
+   "100",
+   "200"
+  ],
+  "answer": 3,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1027",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 kg kütleli cisim 3 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "110",
+   "120",
+   "240",
+   "130",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1028",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 kg kütleli cisim 6 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "150",
+   "290",
+   "600",
+   "310",
+   "300"
+  ],
+  "answer": 4,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1029",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 kg kütleli cisim 8 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "120",
+   "230",
+   "240",
+   "250",
+   "480"
+  ],
+  "answer": 2,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1030",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 kg kütleli cisim 4 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "240",
+   "480",
+   "230",
+   "120",
+   "250"
+  ],
+  "answer": 0,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1031",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 kg kütleli cisim 2 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "80",
+   "320",
+   "170",
+   "150",
+   "160"
+  ],
+  "answer": 4,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1032",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 kg kütleli cisim 7 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "700",
+   "350",
+   "710",
+   "690",
+   "1400"
+  ],
+  "answer": 0,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1033",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "7 kg kütleli cisim 5 m yüksekliğe çıkarılırsa potansiyel enerjisi kaç J olur? (g=10)",
+  "options": [
+   "350",
+   "340",
+   "700",
+   "360",
+   "175"
+  ],
+  "answer": 0,
+  "explanation": "Ep = m · g · h."
+ },
+ {
+  "id": "fn1034",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 kg kütleli cisim 4 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "6",
+   "16",
+   "8",
+   "26",
+   "32"
+  ],
+  "answer": 1,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1035",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "4 kg kütleli cisim 3 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "36",
+   "8",
+   "18",
+   "9",
+   "28"
+  ],
+  "answer": 2,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1036",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 kg kütleli cisim 5 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "150",
+   "37,5",
+   "65",
+   "75",
+   "85"
+  ],
+  "answer": 3,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1037",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 kg kütleli cisim 2 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "32",
+   "6",
+   "8",
+   "16",
+   "26"
+  ],
+  "answer": 3,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1038",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 kg kütleli cisim 3 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "90",
+   "55",
+   "45",
+   "22,5",
+   "35"
+  ],
+  "answer": 2,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1039",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 kg kütleli cisim 6 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "64",
+   "44",
+   "27",
+   "108",
+   "54"
+  ],
+  "answer": 4,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1040",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "5 kg kütleli cisim 4 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "40",
+   "20",
+   "50",
+   "80",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1041",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 kg kütleli cisim 1 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "1",
+   "6",
+   "3",
+   "16",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Ek = ½ · m · v²."
+ },
+ {
+  "id": "fn1042",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 2 g/cm³ olan cismin 15 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "15",
+   "40",
+   "30",
+   "60",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1043",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 3 g/cm³ olan cismin 12 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "18",
+   "72",
+   "36",
+   "46",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1044",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 4 g/cm³ olan cismin 18 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "62",
+   "82",
+   "144",
+   "72",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1045",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 5 g/cm³ olan cismin 9 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "35",
+   "22,5",
+   "90",
+   "55",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1046",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 6 g/cm³ olan cismin 21 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "116",
+   "126",
+   "136",
+   "63",
+   "252"
+  ],
+  "answer": 1,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1047",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 8 g/cm³ olan cismin 6 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "96",
+   "38",
+   "58",
+   "48",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1048",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 1 g/cm³ olan cismin 27 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "27",
+   "17",
+   "37",
+   "13,5",
+   "54"
+  ],
+  "answer": 0,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1049",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 7 g/cm³ olan cismin 12 cm³ hacmindeki kütlesi kaç gramdır?",
+  "options": [
+   "168",
+   "42",
+   "74",
+   "84",
+   "94"
+  ],
+  "answer": 3,
+  "explanation": "m = d · V."
+ },
+ {
+  "id": "fn1050",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 V gerilimli üretece 4 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "1,5",
+   "6",
+   "1",
+   "13",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1051",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "24 V gerilimli üretece 6 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "14",
+   "2",
+   "4",
+   "8",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1052",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 V gerilimli üretece 5 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "16",
+   "3",
+   "1",
+   "6",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1053",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "18 V gerilimli üretece 3 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "12",
+   "3",
+   "1",
+   "16",
+   "6"
+  ],
+  "answer": 4,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1054",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 V gerilimli üretece 10 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "1",
+   "20",
+   "2",
+   "4",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1055",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "36 V gerilimli üretece 9 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "14",
+   "2",
+   "4",
+   "1",
+   "8"
+  ],
+  "answer": 2,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1056",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "16 V gerilimli üretece 8 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "4",
+   "1",
+   "12",
+   "20",
+   "2"
+  ],
+  "answer": 4,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1057",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "45 V gerilimli üretece 15 Ω'luk direnç bağlanırsa devreden geçen akım kaç A'dır?",
+  "options": [
+   "13",
+   "1,5",
+   "3",
+   "1",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "I = V / R."
+ },
+ {
+  "id": "fn1058",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 V gerilimde 2 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "12",
+   "2",
+   "6",
+   "24",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1059",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 V gerilimde 3 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "46",
+   "72",
+   "26",
+   "36",
+   "18"
+  ],
+  "answer": 3,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1060",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "9 V gerilimde 4 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "36",
+   "26",
+   "18",
+   "46",
+   "72"
+  ],
+  "answer": 0,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1061",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 V gerilimde 5 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "50",
+   "100",
+   "90",
+   "110",
+   "200"
+  ],
+  "answer": 1,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1062",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "15 V gerilimde 2 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "30",
+   "60",
+   "20",
+   "40",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1063",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "30 V gerilimde 3 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "180",
+   "45",
+   "100",
+   "80",
+   "90"
+  ],
+  "answer": 4,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1064",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "24 V gerilimde 5 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "60",
+   "110",
+   "240",
+   "130",
+   "120"
+  ],
+  "answer": 4,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1065",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "8 V gerilimde 6 A akım çeken cihazın gücü kaç W'tır?",
+  "options": [
+   "38",
+   "96",
+   "58",
+   "48",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "P = V · I."
+ },
+ {
+  "id": "fn1066",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 N'luk kuvvet 4 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "15",
+   "35",
+   "25",
+   "50",
+   "12,5"
+  ],
+  "answer": 2,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1067",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "200 N'luk kuvvet 5 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "20",
+   "30",
+   "80",
+   "40",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1068",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "300 N'luk kuvvet 6 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "25",
+   "50",
+   "40",
+   "100",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1069",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "500 N'luk kuvvet 10 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "50",
+   "40",
+   "60",
+   "100",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1070",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "240 N'luk kuvvet 8 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "40",
+   "15",
+   "20",
+   "30",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1071",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "90 N'luk kuvvet 3 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "40",
+   "30",
+   "15",
+   "60",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1072",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "150 N'luk kuvvet 5 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "20",
+   "15",
+   "30",
+   "40",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1073",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "360 N'luk kuvvet 9 m²'lik yüzeye dik etki ederse basınç kaç Pa'dır?",
+  "options": [
+   "40",
+   "50",
+   "30",
+   "20",
+   "80"
+  ],
+  "answer": 0,
+  "explanation": "P = F / A."
+ },
+ {
+  "id": "fn1074",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 2 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "40000",
+   "10000",
+   "20000",
+   "19990",
+   "20010"
+  ],
+  "answer": 2,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1075",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 3 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "29990",
+   "30000",
+   "30010",
+   "60000",
+   "15000"
+  ],
+  "answer": 1,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1076",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 5 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "100000",
+   "50000",
+   "25000",
+   "50010",
+   "49990"
+  ],
+  "answer": 1,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1077",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 800 kg/m³ olan sıvıda 4 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "32000",
+   "31990",
+   "32010",
+   "16000",
+   "64000"
+  ],
+  "answer": 0,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1078",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 10 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "100010",
+   "100000",
+   "200000",
+   "50000",
+   "99990"
+  ],
+  "answer": 1,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1079",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 6 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "30000",
+   "60010",
+   "59990",
+   "60000",
+   "120000"
+  ],
+  "answer": 3,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1080",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1200 kg/m³ olan sıvıda 2 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "12000",
+   "24000",
+   "48000",
+   "24010",
+   "23990"
+  ],
+  "answer": 1,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1081",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Özkütlesi 1000 kg/m³ olan sıvıda 8 m derinlikteki sıvı basıncı kaç Pa'dır? (g=10)",
+  "options": [
+   "79990",
+   "40000",
+   "80010",
+   "160000",
+   "80000"
+  ],
+  "answer": 4,
+  "explanation": "P = h · d · g."
+ },
+ {
+  "id": "fn1082",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "36 km/saat hız kaç m/s'dir?",
+  "options": [
+   "5",
+   "10",
+   "20",
+   "100",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1083",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "72 km/saat hız kaç m/s'dir?",
+  "options": [
+   "10",
+   "40",
+   "200",
+   "30",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1084",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "108 km/saat hız kaç m/s'dir?",
+  "options": [
+   "40",
+   "15",
+   "30",
+   "60",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1085",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "54 km/saat hız kaç m/s'dir?",
+  "options": [
+   "15",
+   "30",
+   "5",
+   "25",
+   "7,5"
+  ],
+  "answer": 0,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1086",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "90 km/saat hız kaç m/s'dir?",
+  "options": [
+   "25",
+   "50",
+   "15",
+   "35",
+   "12,5"
+  ],
+  "answer": 0,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1087",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "144 km/saat hız kaç m/s'dir?",
+  "options": [
+   "20",
+   "50",
+   "40",
+   "80",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1088",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "180 km/saat hız kaç m/s'dir?",
+  "options": [
+   "25",
+   "40",
+   "50",
+   "100",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1089",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "126 km/saat hız kaç m/s'dir?",
+  "options": [
+   "35",
+   "25",
+   "70",
+   "45",
+   "17,5"
+  ],
+  "answer": 0,
+  "explanation": "km/saat değeri 3,6'ya bölünür."
+ },
+ {
+  "id": "fn1090",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "200 J iş 4 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "40",
+   "100",
+   "25",
+   "60",
+   "50"
+  ],
+  "answer": 4,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1091",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "450 J iş 9 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "50",
+   "40",
+   "60",
+   "25",
+   "100"
+  ],
+  "answer": 0,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1092",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "600 J iş 12 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "50",
+   "25",
+   "100",
+   "60",
+   "40"
+  ],
+  "answer": 0,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1093",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "300 J iş 6 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "100",
+   "50",
+   "60",
+   "40",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1094",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "800 J iş 16 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "40",
+   "100",
+   "50",
+   "25",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1095",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "1000 J iş 20 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "50",
+   "100",
+   "60",
+   "40",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1096",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "360 J iş 12 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "30",
+   "40",
+   "60",
+   "20",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "P = W / t."
+ },
+ {
+  "id": "fn1097",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "150 J iş 3 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "25",
+   "50",
+   "40",
+   "60",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "P = W / t."
+ },
+ {
   "id": "fg001",
   "subject": "fen",
   "topic": "Fizik",
