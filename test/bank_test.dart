@@ -44,4 +44,19 @@ void main() {
       }
     }
   });
+
+  test('correct answer is not the longest option too often', () {
+    for (final subj in Subject.values) {
+      final list = qs.where((q) => q.subject == subj).toList();
+      if (list.isEmpty) continue;
+      var longest = 0;
+      for (final q in list) {
+        final lens = q.options.map((o) => o.length).toList();
+        final a = lens[q.answer];
+        final mx = lens.reduce((x, y) => x > y ? x : y);
+        if (a == mx && lens.where((l) => l == mx).length == 1) longest++;
+      }
+      expect(longest / list.length, lessThan(0.45), reason: '$subj longest-answer bias');
+    }
+  });
 }
