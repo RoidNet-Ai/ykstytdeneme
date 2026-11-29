@@ -9675,6 +9675,321 @@
   "explanation": "İki işaret üst üste konmaz."
  },
  {
+  "id": "tr646",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Güzel\" sözcüğü aşağıdakilerden hangisinde sıfat olarak kullanılmıştır?",
+  "options": [
+   "Güzelin yanına gitti.",
+   "Güzeller geldi.",
+   "Güzeli seçtim.",
+   "Güzel çok sevindi.",
+   "Güzel bir gün geçirdik."
+  ],
+  "answer": 4,
+  "explanation": "İsmi niteleyen sözcük sıfattır."
+ },
+ {
+  "id": "tr647",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kitabı masaya koydu.\" cümlesinde yüklem hangisidir?",
+  "options": [
+   "masaya",
+   "cümle",
+   "Kitabı",
+   "koydu",
+   "yoktur"
+  ],
+  "answer": 3,
+  "explanation": "Cümlenin yargı bildiren öğesi yüklemdir."
+ },
+ {
+  "id": "tr648",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ali dün okula gitti.\" cümlesinin öznesi hangisidir?",
+  "options": [
+   "dün",
+   "Ali",
+   "okula",
+   "hiçbiri",
+   "gitti"
+  ],
+  "answer": 1,
+  "explanation": "Eylemi yapan öğe öznedir."
+ },
+ {
+  "id": "tr649",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi çoğul addır?",
+  "options": [
+   "Ordu",
+   "Çocuk",
+   "Çocuklar",
+   "Sürü",
+   "Orman"
+  ],
+  "answer": 2,
+  "explanation": "Çoğul eki -lar içerir."
+ },
+ {
+  "id": "tr650",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gözlük\" sözcüğündeki -lük eki türüdür?",
+  "options": [
+   "Çekim eki",
+   "İyelik eki",
+   "Çoğul eki",
+   "Yapım eki",
+   "Hâl eki"
+  ],
+  "answer": 3,
+  "explanation": "Yeni sözcük türettiği için yapım ekidir."
+ },
+ {
+  "id": "tr651",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Koşarak geldi.\" cümlesinde \"koşarak\" ne tür sözcüktür?",
+  "options": [
+   "Edat",
+   "İsim-fiil",
+   "Ad",
+   "Sıfat-fiil",
+   "Zarf-fiil"
+  ],
+  "answer": 4,
+  "explanation": "-arak eki zarf-fiil yapar."
+ },
+ {
+  "id": "tr652",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi bağlaçtır?",
+  "options": [
+   "ile",
+   "kadar",
+   "için",
+   "ve",
+   "gibi"
+  ],
+  "answer": 3,
+  "explanation": "\"ve\" cümle ögelerini bağlar."
+ },
+ {
+  "id": "tr653",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ben\" sözcüğü hangi tür zamirdir?",
+  "options": [
+   "Soru zamiri",
+   "Belgisiz zamir",
+   "İşaret zamiri",
+   "İlgi zamiri",
+   "Kişi zamiri"
+  ],
+  "answer": 4,
+  "explanation": "Kişi adlarının yerini tutar."
+ },
+ {
+  "id": "tr654",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "Aşağıdakilerin hangisinde yazım yanlışı vardır?",
+  "options": [
+   "Herkes geldi.",
+   "Her şey güzel.",
+   "Yalnız gelmiş.",
+   "Herkez geldi.",
+   "Hiçbir şey yok."
+  ],
+  "answer": 3,
+  "explanation": "Doğrusu \"herkes\"."
+ },
+ {
+  "id": "tr655",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "Hangisi doğru yazılmıştır?",
+  "options": [
+   "yalnış",
+   "yanliş",
+   "yanlş",
+   "yanlıs",
+   "yanlış"
+  ],
+  "answer": 4,
+  "explanation": "Doğru yazım \"yanlış\"."
+ },
+ {
+  "id": "tr656",
+  "subject": "turkce",
+  "topic": "Yazım",
+  "q": "\"de\" bağlacı hangisinde doğru yazılmıştır?",
+  "options": [
+   "Ben da geleceğim.",
+   "Bende de geleceğim.",
+   "Bende, geleceğim de.",
+   "Ben de geleceğim.",
+   "Bende geleceğim."
+  ],
+  "answer": 3,
+  "explanation": "Bağlaç olan de ayrı yazılır."
+ },
+ {
+  "id": "tr657",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle sonuna hangi işaret konur? \"Bugün hava çok güzel\"",
+  "options": [
+   "Nokta",
+   "İki nokta",
+   "Kesme işareti",
+   "Virgül",
+   "Noktalı virgül"
+  ],
+  "answer": 0,
+  "explanation": "Düz cümle noktayla biter."
+ },
+ {
+  "id": "tr658",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdakilerden hangisinde soru işareti doğru kullanılmıştır?",
+  "options": [
+   "Yarın gelecek misin!",
+   "Yarın gelecek misin.",
+   "Yarın gelecek misin;",
+   "Yarın gelecek misin?",
+   "Yarın, gelecek misin"
+  ],
+  "answer": 3,
+  "explanation": "Soru ifade eden cümle soru işaretiyle biter."
+ },
+ {
+  "id": "tr659",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Özel adlara gelen ekleri ayırmak için hangi işaret kullanılır?",
+  "options": [
+   "Parantez",
+   "Tırnak",
+   "Üç nokta",
+   "Kesme işareti",
+   "Virgül"
+  ],
+  "answer": 3,
+  "explanation": "Örneğin Ankara'ya."
+ },
+ {
+  "id": "tr660",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bu kitap çok sürükleyiciydi.\" cümlesi neyi anlatır?",
+  "options": [
+   "Kitabın ilgi çekici olduğunu",
+   "Kitabın pahalı olduğunu",
+   "Kitabın ince olduğunu",
+   "Kitabın eski olduğunu",
+   "Kitabın kayıp olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Sürükleyici, okuyanı çeken demektir."
+ },
+ {
+  "id": "tr661",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Göz yummak\" deyimi ne anlama gelir?",
+  "options": [
+   "Gülmek",
+   "Üzülmek",
+   "Görmezden gelmek",
+   "Korkmak",
+   "Uyumak"
+  ],
+  "answer": 2,
+  "explanation": "Bilerek fark etmemiş gibi davranmaktır."
+ },
+ {
+  "id": "tr662",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Ağzı kulaklarına varmak\" deyimi ne anlama gelir?",
+  "options": [
+   "Kızmak",
+   "Çok konuşmak",
+   "Korkmak",
+   "Üzülmek",
+   "Çok sevinmek"
+  ],
+  "answer": 4,
+  "explanation": "Sevinçten yüzü gülmesi anlamındadır."
+ },
+ {
+  "id": "tr663",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Damlaya damlaya göl olur.\" atasözü neyi anlatır?",
+  "options": [
+   "Yağmurun faydasını",
+   "Küçük birikimlerin büyüdüğünü",
+   "Acele etmeyi",
+   "Gölün büyüklüğünü",
+   "Suyun değerini"
+  ],
+  "answer": 1,
+  "explanation": "Az az biriken şey çoğalır."
+ },
+ {
+  "id": "tr664",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sakin\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Durgun",
+   "Rahat",
+   "Huzurlu",
+   "Dingin",
+   "Telaşlı"
+  ],
+  "answer": 4,
+  "explanation": "Sakin olmayan telaşlıdır."
+ },
+ {
+  "id": "tr665",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Cesur\" sözcüğünün eş anlamlısı hangisidir?",
+  "options": [
+   "Çekingen",
+   "Yürekli",
+   "Hasta",
+   "Tembel",
+   "Korkak"
+  ],
+  "answer": 1,
+  "explanation": "Cesur ile yürekli aynı anlamdadır."
+ },
+ {
+  "id": "tr666",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Aşağıdakilerden hangisi gerçek anlamlı cümledir?",
+  "options": [
+   "Gözü doymaz biri.",
+   "Çay çok sıcaktı.",
+   "Dünyalar onun oldu.",
+   "Kalbi taş gibiydi.",
+   "Yüreği ağzına geldi."
+  ],
+  "answer": 1,
+  "explanation": "Diğerleri mecaz veya deyim içerir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -51150,6 +51465,201 @@
   "explanation": "Yanlışlanabilirlik."
  },
  {
+  "id": "sb764",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+  "options": [
+   "24 Temmuz 1923",
+   "29 Ekim 1923",
+   "23 Nisan 1920",
+   "19 Mayıs 1919",
+   "30 Ağustos 1922"
+  ],
+  "answer": 2,
+  "explanation": "TBMM 23 Nisan 1920'de Ankara'da açıldı."
+ },
+ {
+  "id": "sb765",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı hangi yıl yapılmıştır?",
+  "options": [
+   "1299",
+   "1040",
+   "1176",
+   "1071",
+   "1243"
+  ],
+  "answer": 3,
+  "explanation": "Büyük Selçuklu ordusu 1071'de Bizans'ı yendi."
+ },
+ {
+  "id": "sb766",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Malazgirt Savaşı'nda Bizans ordusunu yenen Selçuklu hükümdarı kimdir?",
+  "options": [
+   "Nizamülmülk",
+   "Melikşah",
+   "Alparslan",
+   "Çağrı Bey",
+   "Tuğrul Bey"
+  ],
+  "answer": 2,
+  "explanation": "Komutan Sultan Alparslan'dır."
+ },
+ {
+  "id": "sb767",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sakarya Meydan Muharebesi hangi yıl yapılmıştır?",
+  "options": [
+   "1923",
+   "1920",
+   "1921",
+   "1919",
+   "1922"
+  ],
+  "answer": 2,
+  "explanation": "Sakarya Savaşı 1921'de kazanıldı."
+ },
+ {
+  "id": "sb768",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Büyük Taarruz hangi yıl başlamıştır?",
+  "options": [
+   "1920",
+   "1923",
+   "1919",
+   "1921",
+   "1922"
+  ],
+  "answer": 4,
+  "explanation": "Büyük Taarruz 26 Ağustos 1922'de başladı."
+ },
+ {
+  "id": "sb769",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kurtuluş Savaşı'nın fiilen başladığı kabul edilen olay hangisidir?",
+  "options": [
+   "Lozan",
+   "Mustafa Kemal'in Samsun'a çıkışı",
+   "Saltanatın kaldırılması",
+   "Cumhuriyet'in ilanı",
+   "Sevr Antlaşması"
+  ],
+  "answer": 1,
+  "explanation": "19 Mayıs 1919 başlangıç sayılır."
+ },
+ {
+  "id": "sb770",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+  "options": [
+   "Kızılırmak",
+   "Fırat",
+   "Meriç",
+   "Dicle",
+   "Sakarya"
+  ],
+  "answer": 0,
+  "explanation": "Tamamı Türkiye sınırları içinde en uzun akarsu Kızılırmak'tır."
+ },
+ {
+  "id": "sb771",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye hangi yarım kürelerde yer alır?",
+  "options": [
+   "Güney ve Doğu",
+   "Kuzey ve Doğu",
+   "Güney ve Batı",
+   "Kuzey ve Batı",
+   "Yalnızca Güney"
+  ],
+  "answer": 1,
+  "explanation": "Türkiye Kuzey Yarım Küre'de ve Doğu yarım kürededir."
+ },
+ {
+  "id": "sb772",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Karadeniz iklimi için hangisi doğrudur?",
+  "options": [
+   "Kışlar çok soğuktur ve kar yoktur",
+   "Yazlar kurak geçer",
+   "Her mevsim yağışlıdır",
+   "Yağış çok azdır",
+   "Yalnızca kışın yağış alır"
+  ],
+  "answer": 2,
+  "explanation": "Karadeniz'de yağış mevsimlere yayılır."
+ },
+ {
+  "id": "sb773",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın Güneş çevresindeki dolanımı sonucu ne oluşur?",
+  "options": [
+   "Gel-git",
+   "Mevsimler",
+   "Gece ve gündüz",
+   "Rüzgar",
+   "Deprem"
+  ],
+  "answer": 1,
+  "explanation": "Eksen eğikliği ve dolanım mevsimleri oluşturur."
+ },
+ {
+  "id": "sb774",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın kendi ekseni etrafında dönmesinin sonucu hangisidir?",
+  "options": [
+   "Dolunay",
+   "Mevsimler",
+   "Meteor yağmuru",
+   "Yılın uzunluğu",
+   "Gece ve gündüz"
+  ],
+  "answer": 4,
+  "explanation": "Günlük hareket gece-gündüzü oluşturur."
+ },
+ {
+  "id": "sb775",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kur'an-ı Kerim'in ilk inen ayetleri hangi sûrededir?",
+  "options": [
+   "İhlas",
+   "Nas",
+   "Bakara",
+   "Fatiha",
+   "Alak"
+  ],
+  "answer": 4,
+  "explanation": "İlk ayetler Alak sûresinin başındadır."
+ },
+ {
+  "id": "sb776",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Ahlak felsefesine ne ad verilir?",
+  "options": [
+   "Metafizik",
+   "Mantık",
+   "Ontoloji",
+   "Etik",
+   "Estetik"
+  ],
+  "answer": 3,
+  "explanation": "Etik iyi ve kötüyü inceler."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -62398,6 +62908,261 @@
   ],
   "answer": 2,
   "explanation": "pH > 7 baziktir."
+ },
+ {
+  "id": "fn751",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 4 m/s² ivmeyle durgun halden 5 saniye hızlanırsa hızı kaç m/s olur?",
+  "options": [
+   "1",
+   "20",
+   "9",
+   "25",
+   "0,8"
+  ],
+  "answer": 1,
+  "explanation": "v = a · t = 4 · 5."
+ },
+ {
+  "id": "fn752",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 2 kg olan cisme 10 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+  "options": [
+   "20",
+   "12",
+   "0,2",
+   "8",
+   "5"
+  ],
+  "answer": 4,
+  "explanation": "a = F / m = 10 / 2."
+ },
+ {
+  "id": "fn753",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 kg kütleli cisim 3 m yükseğe çıkarılırsa kazandığı çekim potansiyel enerjisi kaç J'dür? (g=10)",
+  "options": [
+   "300",
+   "30",
+   "13",
+   "100",
+   "3000"
+  ],
+  "answer": 0,
+  "explanation": "Ep = m g h = 10 · 10 · 3."
+ },
+ {
+  "id": "fn754",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 kg kütleli cisim 3 m/s hızla giderken kinetik enerjisi kaç J'dür?",
+  "options": [
+   "6",
+   "9",
+   "12",
+   "18",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Ek = ½ m v² = ½ · 2 · 9."
+ },
+ {
+  "id": "fn755",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "12 V'luk üretece 4 Ω'luk direnç bağlanırsa devreden kaç A akım geçer?",
+  "options": [
+   "0,33",
+   "3",
+   "16",
+   "8",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "I = V / R = 12 / 4."
+ },
+ {
+  "id": "fn756",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı 3 Ω ve 5 Ω'luk dirençlerin eşdeğeri kaç Ω'dur?",
+  "options": [
+   "15",
+   "4",
+   "2",
+   "1,9",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "Seri bağlamada dirençler toplanır."
+ },
+ {
+  "id": "fn757",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık hangi ortamda yayılırken doğrusal yol izler?",
+  "options": [
+   "Yalnızca suda",
+   "Tek düzeyli (homojen) ortamda",
+   "Her zaman eğri",
+   "Yalnızca camda",
+   "Yalnızca boşlukta durur"
+  ],
+  "answer": 1,
+  "explanation": "Işık homojen ortamda doğrusal yayılır."
+ },
+ {
+  "id": "fn758",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Düz aynada oluşan görüntü için hangisi doğrudur?",
+  "options": [
+   "Gerçektir ve büyüktür",
+   "Ters ve gerçektir",
+   "Sanaldır ve cisim boyuna eşittir",
+   "Gerçektir ve küçüktür",
+   "Sanaldır ve büyüktür"
+  ],
+  "answer": 2,
+  "explanation": "Düz ayna sanal, düz ve eşit boyda görüntü verir."
+ },
+ {
+  "id": "fn759",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Frekansı 50 Hz olan dalganın periyodu kaç saniyedir?",
+  "options": [
+   "2",
+   "0,02",
+   "50",
+   "0,5",
+   "0,2"
+  ],
+  "answer": 1,
+  "explanation": "T = 1 / f = 1 / 50."
+ },
+ {
+  "id": "fn760",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 6 olan elementin nötr atomunda kaç proton vardır?",
+  "options": [
+   "6",
+   "0",
+   "8",
+   "12",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Atom numarası proton sayısına eşittir."
+ },
+ {
+  "id": "fn761",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Suyun kimyasal formülü hangisidir?",
+  "options": [
+   "H₂O",
+   "O₂",
+   "NaCl",
+   "CO₂",
+   "H₂O₂"
+  ],
+  "answer": 0,
+  "explanation": "Su iki hidrojen ve bir oksijenden oluşur."
+ },
+ {
+  "id": "fn762",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH değeri 3 olan çözelti nasıldır?",
+  "options": [
+   "Hiçbiri",
+   "Tuzludur",
+   "Bazdır",
+   "Asidiktir",
+   "Nötrdür"
+  ],
+  "answer": 3,
+  "explanation": "pH 7'den küçükse çözelti asidiktir."
+ },
+ {
+  "id": "fn763",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Periyodik tabloda aynı grupta bulunan elementlerin ortak özelliği nedir?",
+  "options": [
+   "Değerlik elektron sayısı eşittir",
+   "Nötron sayısı eşittir",
+   "Kütle numarası eşittir",
+   "Hepsi gazdır",
+   "Proton sayısı eşittir"
+  ],
+  "answer": 0,
+  "explanation": "Aynı grup elementlerinin değerlik elektron sayıları aynıdır."
+ },
+ {
+  "id": "fn764",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede enerji üretiminin gerçekleştiği organel hangisidir?",
+  "options": [
+   "Lizozom",
+   "Golgi",
+   "Koful",
+   "Mitokondri",
+   "Ribozom"
+  ],
+  "answer": 3,
+  "explanation": "Hücre solunumu mitokondride yapılır."
+ },
+ {
+  "id": "fn765",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Protein sentezi hangi organelde yapılır?",
+  "options": [
+   "Ribozom",
+   "Kloroplast",
+   "Koful",
+   "Sentrozom",
+   "Golgi"
+  ],
+  "answer": 0,
+  "explanation": "Ribozomlar protein sentezler."
+ },
+ {
+  "id": "fn766",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kanın akciğerlerde temizlendiği dolaşıma ne ad verilir?",
+  "options": [
+   "Büyük kan dolaşımı",
+   "Hücre dolaşımı",
+   "Lenf dolaşımı",
+   "Portal dolaşım",
+   "Küçük kan dolaşımı"
+  ],
+  "answer": 4,
+  "explanation": "Kalpten akciğere ve geri dönen yol küçük dolaşımdır."
+ },
+ {
+  "id": "fn767",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan hücrelerinde (eşey olmayan) kaç kromozom bulunur?",
+  "options": [
+   "44",
+   "92",
+   "46",
+   "48",
+   "23"
+  ],
+  "answer": 2,
+  "explanation": "Vücut hücreleri 2n = 46 kromozomludur."
  },
  {
   "id": "fg001",
