@@ -11280,6 +11280,291 @@
   "explanation": "Çoğul ekidir."
  },
  {
+  "id": "tr753",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gündüz\" sözcüğü hangi türdendir?",
+  "options": [
+   "Ünlem",
+   "Edat",
+   "Fiil",
+   "Bağlaç",
+   "Zarf veya isim"
+  ],
+  "answer": 4,
+  "explanation": "Gündüz hem isim hem zarf olabilir."
+ },
+ {
+  "id": "tr754",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi sıfat-fiildir?",
+  "options": [
+   "Okuyalım",
+   "Okudum",
+   "Okuyan öğrenci",
+   "Okuyacağım",
+   "Okumak"
+  ],
+  "answer": 2,
+  "explanation": "-an ekiyle sıfat-fiil yapılır."
+ },
+ {
+  "id": "tr755",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelen misafir\" söz öbeğinde \"gelen\" nedir?",
+  "options": [
+   "Edat",
+   "Sıfat-fiil",
+   "Zarf-fiil",
+   "İsim-fiil",
+   "Zamir"
+  ],
+  "answer": 1,
+  "explanation": "-en sıfat-fiil ekidir."
+ },
+ {
+  "id": "tr756",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okumak güzeldir.\" cümlesinde \"okumak\" nedir?",
+  "options": [
+   "Sıfat-fiil",
+   "Zamir",
+   "Edat",
+   "Zarf-fiil",
+   "İsim-fiil"
+  ],
+  "answer": 4,
+  "explanation": "-mek isim-fiil ekidir."
+ },
+ {
+  "id": "tr757",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gülerek konuştu.\" cümlesinde \"gülerek\" nedir?",
+  "options": [
+   "Sıfat-fiil",
+   "Zarf-fiil",
+   "İsim-fiil",
+   "Ünlem",
+   "Zamir"
+  ],
+  "answer": 1,
+  "explanation": "-erek zarf-fiildir."
+ },
+ {
+  "id": "tr758",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ve\" sözcüğü hangi türdendir?",
+  "options": [
+   "Sıfat",
+   "Zamir",
+   "Zarf",
+   "Edat",
+   "Bağlaç"
+  ],
+  "answer": 4,
+  "explanation": "Eş görevli sözcükleri bağlar."
+ },
+ {
+  "id": "tr759",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Ama\" sözcüğü hangi türdendir?",
+  "options": [
+   "Edat",
+   "Ünlem",
+   "Bağlaç",
+   "Zarf",
+   "Sıfat"
+  ],
+  "answer": 2,
+  "explanation": "Karşıtlık bildiren bağlaçtır."
+ },
+ {
+  "id": "tr760",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kadar\" sözcüğü hangi türdendir?",
+  "options": [
+   "Bağlaç",
+   "Edat",
+   "Zamir",
+   "Sıfat",
+   "Fiil"
+  ],
+  "answer": 1,
+  "explanation": "Edat olarak eşitlik bildirir."
+ },
+ {
+  "id": "tr761",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Bravo\" sözcüğü hangi türdendir?",
+  "options": [
+   "Zarf",
+   "Sıfat",
+   "Edat",
+   "Bağlaç",
+   "Ünlem"
+  ],
+  "answer": 4,
+  "explanation": "Duygu bildirir."
+ },
+ {
+  "id": "tr762",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Biri\" sözcüğü hangi türdendir?",
+  "options": [
+   "Belgisiz zamir",
+   "Sıfat",
+   "İşaret zamiri",
+   "Soru zamiri",
+   "Kişi zamiri"
+  ],
+  "answer": 0,
+  "explanation": "Belirsiz kişiyi anlatır."
+ },
+ {
+  "id": "tr763",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kim geldi?\" cümlesinde \"kim\" nedir?",
+  "options": [
+   "Sıfat",
+   "Belgisiz zamir",
+   "Soru zamiri",
+   "Kişi zamiri",
+   "İşaret zamiri"
+  ],
+  "answer": 2,
+  "explanation": "Soru için kullanılır."
+ },
+ {
+  "id": "tr764",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Şu\" sözcüğü hangi zamir türündedir?",
+  "options": [
+   "Dönüşlülük zamiri",
+   "Kişi zamiri",
+   "İşaret zamiri",
+   "Belgisiz zamir",
+   "Soru zamiri"
+  ],
+  "answer": 2,
+  "explanation": "Yakın-uzak bir şeyi gösterir."
+ },
+ {
+  "id": "tr765",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Kendi\" sözcüğü hangi zamir türündedir?",
+  "options": [
+   "Soru zamiri",
+   "Dönüşlülük zamiri",
+   "Kişi zamiri",
+   "İşaret zamiri",
+   "Belgisiz zamir"
+  ],
+  "answer": 1,
+  "explanation": "Eylemin kişiye döndüğünü gösterir."
+ },
+ {
+  "id": "tr766",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Bitmiş cümlelerden sonra genellikle hangi işaret gelir?",
+  "options": [
+   "Kısa çizgi",
+   "Nokta",
+   "Kesme",
+   "Parantez",
+   "Virgül"
+  ],
+  "answer": 1,
+  "explanation": "Cümle noktayla biter."
+ },
+ {
+  "id": "tr767",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Ağaç yaşken eğilir.\" atasözü ne anlatır?",
+  "options": [
+   "Ağaç eğilir",
+   "Orman bakımlıdır",
+   "Çiftçilik zordur",
+   "Bahçe güzeldir",
+   "Eğitime küçük yaşta başlanmalı"
+  ],
+  "answer": 4,
+  "explanation": "Çocuk yaşta eğitilmelidir."
+ },
+ {
+  "id": "tr768",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Damlaya damlaya göl olur.\" atasözü ne öğütler?",
+  "options": [
+   "Su içmeyi",
+   "Yüzmeyi",
+   "Tasarruf yapmayı",
+   "Göl gezmeyi",
+   "Yağmur beklemeyi"
+  ],
+  "answer": 2,
+  "explanation": "Biriktirmeyi öğütler."
+ },
+ {
+  "id": "tr769",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Uzak\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Derin",
+   "Irak",
+   "Mesafeli",
+   "Yüksek",
+   "Yakın"
+  ],
+  "answer": 4,
+  "explanation": "Uzağın karşıtı yakındır."
+ },
+ {
+  "id": "tr770",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sıcak\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Kaynar",
+   "Soğuk",
+   "Ilık",
+   "Yanık",
+   "Güneşli"
+  ],
+  "answer": 1,
+  "explanation": "Sıcağın karşıtı soğuktur."
+ },
+ {
+  "id": "tr771",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dolu\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Büyük",
+   "Tam",
+   "Doygun",
+   "Yoğun",
+   "Boş"
+  ],
+  "answer": 4,
+  "explanation": "Doluluğun karşıtı boşluktur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -54465,6 +54750,306 @@
   "explanation": "Önce gözlem yapılır."
  },
  {
+  "id": "sb878",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da Lale Devri hangi padişah döneminde yaşanmıştır?",
+  "options": [
+   "IV. Murat",
+   "Kanuni",
+   "III. Ahmed",
+   "II. Abdülhamid",
+   "II. Mehmet"
+  ],
+  "answer": 2,
+  "explanation": "Lale Devri III. Ahmed dönemindedir."
+ },
+ {
+  "id": "sb879",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mimar Sinan hangi padişah döneminde baş mimarlık yapmıştır?",
+  "options": [
+   "Yavuz",
+   "II. Abdülhamid",
+   "Fatih",
+   "IV. Murat",
+   "Kanuni Sultan Süleyman"
+  ],
+  "answer": 4,
+  "explanation": "Sinan 16. yüzyılda çalıştı."
+ },
+ {
+  "id": "sb880",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Süleymaniye Camii'nin mimarı kimdir?",
+  "options": [
+   "Davut Ağa",
+   "Kemaleddin",
+   "Vedat Tek",
+   "Sedefkâr Mehmed Ağa",
+   "Mimar Sinan"
+  ],
+  "answer": 4,
+  "explanation": "Süleymaniye Mimar Sinan eseridir."
+ },
+ {
+  "id": "sb881",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Piri Reis hangi alanda ünlüdür?",
+  "options": [
+   "Edebiyat",
+   "Tıp",
+   "Haritacılık",
+   "Mimarlık",
+   "Müzik"
+  ],
+  "answer": 2,
+  "explanation": "Dünya haritasını çizdi."
+ },
+ {
+  "id": "sb882",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Evliya Çelebi hangi eseriyle bilinir?",
+  "options": [
+   "Seyahatname",
+   "Siyasetname",
+   "Kutadgu Bilig",
+   "Divan",
+   "Mesnevi"
+  ],
+  "answer": 0,
+  "explanation": "Seyahatname gezi yazısıdır."
+ },
+ {
+  "id": "sb883",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Divan edebiyatının en ünlü şairlerinden biri kimdir?",
+  "options": [
+   "Fuzuli",
+   "Yunus Emre",
+   "Dede Korkut",
+   "Karacaoğlan",
+   "Aşık Veysel"
+  ],
+  "answer": 0,
+  "explanation": "Fuzuli divan şairidir."
+ },
+ {
+  "id": "sb884",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kutadgu Bilig kime aittir?",
+  "options": [
+   "Kaşgarlı Mahmud",
+   "Mevlana",
+   "Yunus Emre",
+   "Yusuf Has Hacip",
+   "Ahmet Yesevi"
+  ],
+  "answer": 3,
+  "explanation": "Karahanlı dönemi eseridir."
+ },
+ {
+  "id": "sb885",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Divanü Lügati't-Türk kime aittir?",
+  "options": [
+   "Yusuf Has Hacip",
+   "Kaşgarlı Mahmud",
+   "Ahmet Yesevi",
+   "Fuzuli",
+   "Nevai"
+  ],
+  "answer": 1,
+  "explanation": "İlk Türkçe sözlüktür."
+ },
+ {
+  "id": "sb886",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mevlana hangi şehirle özdeşleşmiştir?",
+  "options": [
+   "Kayseri",
+   "Sivas",
+   "Bursa",
+   "Konya",
+   "Ankara"
+  ],
+  "answer": 3,
+  "explanation": "Mevlana Konya'dadır."
+ },
+ {
+  "id": "sb887",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Hacı Bektaş Veli hangi ilimizle anılır?",
+  "options": [
+   "Erzurum",
+   "Sivas",
+   "Bursa",
+   "Konya",
+   "Nevşehir"
+  ],
+  "answer": 4,
+  "explanation": "Hacıbektaş ilçesi Nevşehir'dedir."
+ },
+ {
+  "id": "sb888",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de nüfusun en yoğun olduğu bölge hangisidir?",
+  "options": [
+   "Güneydoğu",
+   "Doğu Anadolu",
+   "Marmara",
+   "İç Anadolu",
+   "Karadeniz"
+  ],
+  "answer": 2,
+  "explanation": "Marmara en kalabalık bölgedir."
+ },
+ {
+  "id": "sb889",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en kurak bölgesi hangisidir?",
+  "options": [
+   "Akdeniz",
+   "İç Anadolu",
+   "Ege",
+   "Karadeniz",
+   "Marmara"
+  ],
+  "answer": 1,
+  "explanation": "Yağış en azdır."
+ },
+ {
+  "id": "sb890",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en çok yağış alan bölge hangisidir?",
+  "options": [
+   "İç Anadolu",
+   "Ege",
+   "Marmara",
+   "Güneydoğu",
+   "Karadeniz"
+  ],
+  "answer": 4,
+  "explanation": "Doğu Karadeniz yağışlıdır."
+ },
+ {
+  "id": "sb891",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Tuz Gölü hangi bölgededir?",
+  "options": [
+   "Karadeniz",
+   "Marmara",
+   "Ege",
+   "İç Anadolu",
+   "Akdeniz"
+  ],
+  "answer": 3,
+  "explanation": "Tuz Gölü İç Anadolu'dadır."
+ },
+ {
+  "id": "sb892",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ege Bölgesi'nin en büyük kenti hangisidir?",
+  "options": [
+   "Aydın",
+   "İzmir",
+   "Muğla",
+   "Denizli",
+   "Manisa"
+  ],
+  "answer": 1,
+  "explanation": "İzmir Ege'nin en büyük kentidir."
+ },
+ {
+  "id": "sb893",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Cuma namazı kaç rekâttır (farz)?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Cuma namazının farzı iki rekâttır."
+ },
+ {
+  "id": "sb894",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Ramazan Bayramı kaç gündür?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Ramazan Bayramı üç gündür."
+ },
+ {
+  "id": "sb895",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Platon'un ünlü eseri hangisidir?",
+  "options": [
+   "Nikomakhos'a Etik",
+   "Leviathan",
+   "Yöntem Üzerine",
+   "Saf Aklın Eleştirisi",
+   "Devlet"
+  ],
+  "answer": 4,
+  "explanation": "Devlet Platon'un eseridir."
+ },
+ {
+  "id": "sb896",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "\"Saf Aklın Eleştirisi\" kimin eseridir?",
+  "options": [
+   "Platon",
+   "Hegel",
+   "Locke",
+   "Kant",
+   "Descartes"
+  ],
+  "answer": 3,
+  "explanation": "Kant'ın eseridir."
+ },
+ {
+  "id": "sb897",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Psikoloji neyi inceler?",
+  "options": [
+   "İnsan davranışını ve zihinsel süreçleri",
+   "Yıldızları",
+   "Doğayı",
+   "Toplumu",
+   "Dilleri"
+  ],
+  "answer": 0,
+  "explanation": "Psikoloji davranış bilimidir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -67738,6 +68323,336 @@
   ],
   "answer": 1,
   "explanation": "D vitamini kalsiyum emilimini sağlar."
+ },
+ {
+  "id": "fn886",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 15 m/s olan cisim 6 saniyede kaç m yol alır?",
+  "options": [
+   "90",
+   "900",
+   "2,5",
+   "21",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "x = v · t."
+ },
+ {
+  "id": "fn887",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 100 m yolu 20 saniyede alıyorsa hızı kaç m/s'dir?",
+  "options": [
+   "5",
+   "120",
+   "2000",
+   "0,2",
+   "80"
+  ],
+  "answer": 0,
+  "explanation": "v = x / t."
+ },
+ {
+  "id": "fn888",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "54 km/saat hız kaç m/s'dir?",
+  "options": [
+   "54",
+   "150",
+   "5,4",
+   "15",
+   "194"
+  ],
+  "answer": 3,
+  "explanation": "54 / 3,6 = 15."
+ },
+ {
+  "id": "fn889",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "6 kg kütleli cismin ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "0,6",
+   "60",
+   "6",
+   "600",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn890",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İki kuvvet aynı yönde 8 N ve 6 N ise bileşke kaç N'dur?",
+  "options": [
+   "14",
+   "2",
+   "1,3",
+   "48",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Aynı yönde kuvvetler toplanır."
+ },
+ {
+  "id": "fn891",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İki kuvvet zıt yönde 8 N ve 6 N ise bileşke kaç N'dur?",
+  "options": [
+   "2",
+   "14",
+   "1,3",
+   "48",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "Zıt yönde kuvvetler çıkarılır."
+ },
+ {
+  "id": "fn892",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İş-enerji teoremine göre cisme yapılan iş neye eşittir?",
+  "options": [
+   "Sıcaklığa",
+   "Kütleye",
+   "Enerji değişimine",
+   "Yoğunluğa",
+   "Hıza"
+  ],
+  "answer": 2,
+  "explanation": "İş enerjideki değişimdir."
+ },
+ {
+  "id": "fn893",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kinetik enerji hangi büyüklüklere bağlıdır?",
+  "options": [
+   "Yalnız yükseklik",
+   "Hız ve yükseklik",
+   "Yalnız sıcaklık",
+   "Kütle ve hız",
+   "Kütle ve yükseklik"
+  ],
+  "answer": 3,
+  "explanation": "Ek = ½ m v²."
+ },
+ {
+  "id": "fn894",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Potansiyel enerji hangi büyüklüklere bağlıdır?",
+  "options": [
+   "Kütle ve hız",
+   "Hız ve ivme",
+   "Kütle ve yükseklik",
+   "Yalnız zaman",
+   "Yalnız hız"
+  ],
+  "answer": 2,
+  "explanation": "Ep = m g h."
+ },
+ {
+  "id": "fn895",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Enerji dönüşümünde toplam enerji için ne söylenir?",
+  "options": [
+   "Artar",
+   "Korunur",
+   "Sıfırlanır",
+   "Yok olur",
+   "Azalır"
+  ],
+  "answer": 1,
+  "explanation": "Enerji korunumu yasası."
+ },
+ {
+  "id": "fn896",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş enerjisini elektriğe çeviren sistem hangisidir?",
+  "options": [
+   "Hidroelektrik",
+   "Nükleer reaktör",
+   "Güneş paneli",
+   "Termik santral",
+   "Rüzgar türbini"
+  ],
+  "answer": 2,
+  "explanation": "Fotovoltaik paneller güneşten elektrik üretir."
+ },
+ {
+  "id": "fn897",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Baraj gölündeki suyun enerjisi hangi enerji türüdür?",
+  "options": [
+   "Nükleer",
+   "Ses",
+   "Kimyasal",
+   "Işık",
+   "Potansiyel enerji"
+  ],
+  "answer": 4,
+  "explanation": "Yükseklikteki su potansiyel enerjiye sahiptir."
+ },
+ {
+  "id": "fn898",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Balonları uçuran hafif soy gaz hangisidir?",
+  "options": [
+   "Helyum",
+   "Neon",
+   "Radon",
+   "Argon",
+   "Kripton"
+  ],
+  "answer": 0,
+  "explanation": "Helyum havadan hafiftir."
+ },
+ {
+  "id": "fn899",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yemek tuzunun suda çözünmesi nasıl bir olaydır?",
+  "options": [
+   "Paslanma",
+   "Yanma",
+   "Kimyasal değişim",
+   "Çürüme",
+   "Fiziksel değişim"
+  ],
+  "answer": 4,
+  "explanation": "Yeni madde oluşmaz."
+ },
+ {
+  "id": "fn900",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sütün ekşimesi nasıl bir olaydır?",
+  "options": [
+   "Donma",
+   "Çözünme",
+   "Kimyasal değişim",
+   "Erime",
+   "Fiziksel değişim"
+  ],
+  "answer": 2,
+  "explanation": "Yeni madde oluşur."
+ },
+ {
+  "id": "fn901",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kaynama olayı hangi değişim türüdür?",
+  "options": [
+   "Kimyasal değişim",
+   "Çürüme",
+   "Fiziksel değişim",
+   "Yanma",
+   "Paslanma"
+  ],
+  "answer": 2,
+  "explanation": "Hâl değişimidir."
+ },
+ {
+  "id": "fn902",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücre zarında bulunan temel madde hangisidir?",
+  "options": [
+   "Tuz",
+   "Vitamin",
+   "Nişasta",
+   "Lipit ve protein",
+   "Selüloz"
+  ],
+  "answer": 3,
+  "explanation": "Hücre zarı lipit ve proteinden oluşur."
+ },
+ {
+  "id": "fn903",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde terleme hangi yapıdan olur?",
+  "options": [
+   "Kök",
+   "Çiçek",
+   "Tohum",
+   "Gözenek (stoma)",
+   "Gövde"
+  ],
+  "answer": 3,
+  "explanation": "Stomalar gaz ve su buharı çıkışı sağlar."
+ },
+ {
+  "id": "fn904",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Çiçekli bitkilerin üreme organı hangisidir?",
+  "options": [
+   "Çiçek",
+   "Dal",
+   "Kök",
+   "Gövde",
+   "Yaprak"
+  ],
+  "answer": 0,
+  "explanation": "Çiçek üreme organıdır."
+ },
+ {
+  "id": "fn905",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tohumun çimlenmesi için gerekli olanlardan biri hangisidir?",
+  "options": [
+   "Gübre şart",
+   "Rüzgar",
+   "Işık şart",
+   "Su",
+   "Tuz"
+  ],
+  "answer": 3,
+  "explanation": "Su, ısı ve oksijen gerekir."
+ },
+ {
+  "id": "fn906",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Memelilerin ortak özelliği hangisidir?",
+  "options": [
+   "Yumurtlar",
+   "Yavrularını sütle besler",
+   "Pul taşır",
+   "Soğukkanlı",
+   "Solungaçla solur"
+  ],
+  "answer": 1,
+  "explanation": "Memeliler süt verir."
+ },
+ {
+  "id": "fn907",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Böceklerin vücut bölümleri kaçtır?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "2",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Baş, göğüs, karın."
  },
  {
   "id": "fg001",
