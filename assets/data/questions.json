@@ -11025,6 +11025,261 @@
   "explanation": "Aşırı hızlı anlamında mecazdır."
  },
  {
+  "id": "tr736",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Okumak insanı geliştirir.\" cümlesi hangi tür yargı içerir?",
+  "options": [
+   "Emir",
+   "Dilek",
+   "Kişisel görüş",
+   "Soru",
+   "Genel yargı"
+  ],
+  "answer": 4,
+  "explanation": "Genel doğruyu ifade eder."
+ },
+ {
+  "id": "tr737",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bence bu film çok güzeldi.\" cümlesi ne tür yargıdır?",
+  "options": [
+   "Öznel yargı",
+   "Nesnel yargı",
+   "Kanıtlanabilir",
+   "Bilimsel",
+   "Matematiksel"
+  ],
+  "answer": 0,
+  "explanation": "Kişisel görüştür."
+ },
+ {
+  "id": "tr738",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Su 100 °C'de kaynar.\" cümlesi ne tür yargıdır?",
+  "options": [
+   "Tahmin",
+   "Öznel yargı",
+   "Nesnel yargı",
+   "Duygusal",
+   "Kişisel"
+  ],
+  "answer": 2,
+  "explanation": "Doğrulanabilir bilgidir."
+ },
+ {
+  "id": "tr739",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Keşke yarın hava güzel olsa.\" cümlesinde hangi anlam vardır?",
+  "options": [
+   "Şaşkınlık",
+   "Soru",
+   "Dilek",
+   "Sonuç",
+   "Emir"
+  ],
+  "answer": 2,
+  "explanation": "Keşke dilek bildirir."
+ },
+ {
+  "id": "tr740",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Hadi yardım et!\" cümlesinde hangi anlam vardır?",
+  "options": [
+   "Emir",
+   "Övgü",
+   "Şaşkınlık",
+   "Dilek",
+   "Soru"
+  ],
+  "answer": 0,
+  "explanation": "İstek-emir bildirir."
+ },
+ {
+  "id": "tr741",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bu ne güzel manzara!\" cümlesinde hangi anlam vardır?",
+  "options": [
+   "Şaşkınlık/beğeni",
+   "Koşul",
+   "Emir",
+   "Soru",
+   "Dilek"
+  ],
+  "answer": 0,
+  "explanation": "Ünlem cümlesidir."
+ },
+ {
+  "id": "tr742",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir metinde olayların sırasıyla anlatılmasına ne ad verilir?",
+  "options": [
+   "Öyküleyici anlatım",
+   "Betimleyici anlatım",
+   "Tartışmacı anlatım",
+   "Bilimsel anlatım",
+   "Açıklayıcı anlatım"
+  ],
+  "answer": 0,
+  "explanation": "Olayları anlatan metinler öyküleyicidir."
+ },
+ {
+  "id": "tr743",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bir varlığın özelliklerinin ayrıntılı anlatılmasına ne denir?",
+  "options": [
+   "Savunma",
+   "Açıklama",
+   "Betimleme",
+   "Öyküleme",
+   "Tartışma"
+  ],
+  "answer": 2,
+  "explanation": "Betimleme resmetmektir."
+ },
+ {
+  "id": "tr744",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bilgi vermek amacıyla yazılan metne ne denir?",
+  "options": [
+   "Açıklayıcı metin",
+   "Öyküleyici metin",
+   "Roman",
+   "Şiir",
+   "Tiyatro"
+  ],
+  "answer": 0,
+  "explanation": "Bilgi vermek amaçtır."
+ },
+ {
+  "id": "tr745",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Tiyatro eseri hangi türe girer?",
+  "options": [
+   "Anı",
+   "Makale",
+   "Anlatı",
+   "Hikaye",
+   "Sahne eseri"
+  ],
+  "answer": 4,
+  "explanation": "Sahnede oynanır."
+ },
+ {
+  "id": "tr746",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"-lık\" eki hangi tür ektir?",
+  "options": [
+   "Hâl eki",
+   "Yapım eki",
+   "İyelik eki",
+   "Çoğul eki",
+   "Çekim eki"
+  ],
+  "answer": 1,
+  "explanation": "Yeni sözcük türetir."
+ },
+ {
+  "id": "tr747",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi çekim ekidir?",
+  "options": [
+   "-li",
+   "-siz",
+   "-lik",
+   "-ci",
+   "-ler"
+  ],
+  "answer": 4,
+  "explanation": "-ler çoğul çekim ekidir."
+ },
+ {
+  "id": "tr748",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi yapım ekidir?",
+  "options": [
+   "-e",
+   "-siz",
+   "-ler",
+   "-de",
+   "-i"
+  ],
+  "answer": 1,
+  "explanation": "-siz yapım ekidir."
+ },
+ {
+  "id": "tr749",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okuma\" sözcüğündeki -ma eki ne ekidir?",
+  "options": [
+   "İsimden fiil yapan",
+   "Çoğul",
+   "Hâl",
+   "İyelik",
+   "Fiilden isim yapan"
+  ],
+  "answer": 4,
+  "explanation": "Okumak fiilinden isim türetir."
+ },
+ {
+  "id": "tr750",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Süslemek\" sözcüğündeki -le eki ne yapar?",
+  "options": [
+   "Çoğul",
+   "Fiilden isim",
+   "İsimden fiil",
+   "Zaman",
+   "İyelik"
+  ],
+  "answer": 2,
+  "explanation": "Süs+le ile fiil yapılır."
+ },
+ {
+  "id": "tr751",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Bak\" kökünden türeyen sözcük hangisidir?",
+  "options": [
+   "Okul",
+   "Dağ",
+   "Bakış",
+   "Gül",
+   "Kalem"
+  ],
+  "answer": 2,
+  "explanation": "-ış ile türemiştir."
+ },
+ {
+  "id": "tr752",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Evler\" sözcüğündeki ek hangisidir?",
+  "options": [
+   "-lik",
+   "-lar",
+   "-ri",
+   "-ci",
+   "-ler"
+  ],
+  "answer": 4,
+  "explanation": "Çoğul ekidir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -53940,6 +54195,276 @@
   "explanation": "Şüphecilik."
  },
  {
+  "id": "sb860",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türkiye'de ilk çok partili genel seçim hangi yıl yapılmıştır?",
+  "options": [
+   "1923",
+   "1950",
+   "1946",
+   "1930",
+   "1960"
+  ],
+  "answer": 2,
+  "explanation": "1946'da çok partili seçim yapıldı."
+ },
+ {
+  "id": "sb861",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birleşmiş Milletler hangi yıl kurulmuştur?",
+  "options": [
+   "1939",
+   "1946",
+   "1950",
+   "1945",
+   "1919"
+  ],
+  "answer": 3,
+  "explanation": "BM 1945'te kuruldu."
+ },
+ {
+  "id": "sb862",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "İkinci Dünya Savaşı hangi yıllar arasında yaşanmıştır?",
+  "options": [
+   "1939-1945",
+   "1945-1950",
+   "1914-1918",
+   "1941-1949",
+   "1936-1940"
+  ],
+  "answer": 0,
+  "explanation": "II. Dünya Savaşı 1939'da başladı."
+ },
+ {
+  "id": "sb863",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Milletler Cemiyeti hangi savaştan sonra kurulmuştur?",
+  "options": [
+   "Kırım Savaşı",
+   "Balkan Savaşları",
+   "I. Dünya Savaşı",
+   "II. Dünya Savaşı",
+   "Soğuk Savaş"
+  ],
+  "answer": 2,
+  "explanation": "1920'de kuruldu."
+ },
+ {
+  "id": "sb864",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fransız İhtilali hangi yıl gerçekleşmiştir?",
+  "options": [
+   "1848",
+   "1789",
+   "1815",
+   "1776",
+   "1689"
+  ],
+  "answer": 1,
+  "explanation": "Fransız İhtilali 1789'da başladı."
+ },
+ {
+  "id": "sb865",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sanayi Devrimi hangi ülkede başlamıştır?",
+  "options": [
+   "Almanya",
+   "İtalya",
+   "Fransa",
+   "İngiltere",
+   "Rusya"
+  ],
+  "answer": 3,
+  "explanation": "Sanayi Devrimi İngiltere'de başladı."
+ },
+ {
+  "id": "sb866",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Amerika kıtası kim tarafından keşfedilmiştir?",
+  "options": [
+   "Vasco da Gama",
+   "Macellan",
+   "Cabot",
+   "Marco Polo",
+   "Kristof Kolomb"
+  ],
+  "answer": 4,
+  "explanation": "Kolomb 1492'de Amerika'ya ulaştı."
+ },
+ {
+  "id": "sb867",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Gutenberg neyi icat etmiştir?",
+  "options": [
+   "Barut",
+   "Matbaa",
+   "Kâğıt",
+   "Pusula",
+   "Buhar makinesi"
+  ],
+  "answer": 1,
+  "explanation": "Hareketli harfli matbaa Gutenberg'e aittir."
+ },
+ {
+  "id": "sb868",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Nüfus yoğunluğu nasıl hesaplanır?",
+  "options": [
+   "Nüfus − yüzölçümü",
+   "Nüfus · yüzölçümü",
+   "Nüfus + yüzölçümü",
+   "Nüfus / yüzölçümü",
+   "Yüzölçümü / nüfus"
+  ],
+  "answer": 3,
+  "explanation": "Km² başına düşen kişi sayısıdır."
+ },
+ {
+  "id": "sb869",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Kırsal alandan kente yapılan göçe ne ad verilir?",
+  "options": [
+   "Beyin göçü",
+   "Dış göç",
+   "Zorunlu göç",
+   "İç göç",
+   "Mevsimlik göç"
+  ],
+  "answer": 3,
+  "explanation": "Ülke içinde yapılan göçtür."
+ },
+ {
+  "id": "sb870",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dağ eteklerinde ve ovalarda toprak taşınmasına ne denir?",
+  "options": [
+   "Erozyon",
+   "Sulama",
+   "Dikim",
+   "Depolama",
+   "Sürme"
+  ],
+  "answer": 0,
+  "explanation": "Toprağın taşınmasına erozyon denir."
+ },
+ {
+  "id": "sb871",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de hangi iklim kışın soğuk ve kar yağışlıdır?",
+  "options": [
+   "Karasal iklim",
+   "Akdeniz iklimi",
+   "Muson iklimi",
+   "Ekvator iklimi",
+   "Karadeniz iklimi"
+  ],
+  "answer": 0,
+  "explanation": "İç Anadolu ve Doğu Anadolu'da karasal iklim görülür."
+ },
+ {
+  "id": "sb872",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Akdeniz ikliminde yazlar nasıldır?",
+  "options": [
+   "Karlı",
+   "Yağışlı",
+   "Soğuk",
+   "Serin",
+   "Sıcak ve kurak"
+  ],
+  "answer": 4,
+  "explanation": "Yazlar sıcak ve kurak geçer."
+ },
+ {
+  "id": "sb873",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de fındık en çok hangi bölgede yetişir?",
+  "options": [
+   "Akdeniz",
+   "İç Anadolu",
+   "Karadeniz",
+   "Marmara",
+   "Ege"
+  ],
+  "answer": 2,
+  "explanation": "Fındık Karadeniz kıyısında yetişir."
+ },
+ {
+  "id": "sb874",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kurban Bayramı hangi ibadetle ilişkilidir?",
+  "options": [
+   "Teravih",
+   "Zekât",
+   "Namaz",
+   "Oruç",
+   "Hac"
+  ],
+  "answer": 4,
+  "explanation": "Kurban Bayramı hac ayındadır."
+ },
+ {
+  "id": "sb875",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Siyaset felsefesinin konusu nedir?",
+  "options": [
+   "Varlık",
+   "Devlet ve iktidar",
+   "Bilgi",
+   "Güzellik",
+   "Dil"
+  ],
+  "answer": 1,
+  "explanation": "Yönetim ve adalet incelenir."
+ },
+ {
+  "id": "sb876",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "\"Bildiğim tek şey hiçbir şey bilmediğimdir\" sözü kime atfedilir?",
+  "options": [
+   "Kant",
+   "Sokrates",
+   "Aristoteles",
+   "Descartes",
+   "Platon"
+  ],
+  "answer": 1,
+  "explanation": "Sokrates'in alçak gönüllülüğüdür."
+ },
+ {
+  "id": "sb877",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilimsel yöntemin ilk adımı genellikle hangisidir?",
+  "options": [
+   "Gözlem",
+   "Kanun",
+   "Teori",
+   "Sonuç",
+   "Rapor"
+  ],
+  "answer": 0,
+  "explanation": "Önce gözlem yapılır."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -66838,6 +67363,381 @@
   ],
   "answer": 1,
   "explanation": "İnsülin kan şekerini düzenler."
+ },
+ {
+  "id": "fn861",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 10 m/s olan 4 kg kütleli cismin kinetik enerjisi kaç J'dür?",
+  "options": [
+   "200",
+   "80",
+   "400",
+   "40",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "Ek = ½ m v² = ½ · 4 · 100."
+ },
+ {
+  "id": "fn862",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Hızı 30 m/s'den 50 m/s'ye 4 saniyede çıkan cismin ivmesi kaç m/s² olur?",
+  "options": [
+   "2",
+   "20",
+   "10",
+   "5",
+   "80"
+  ],
+  "answer": 3,
+  "explanation": "a = Δv / t = 20 / 4."
+ },
+ {
+  "id": "fn863",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Durgun halden başlayıp 3 m/s² ivmeyle hızlanan cismin 4 saniye sonra hızı kaç m/s olur?",
+  "options": [
+   "7",
+   "0,75",
+   "1",
+   "81",
+   "12"
+  ],
+  "answer": 4,
+  "explanation": "v = a · t."
+ },
+ {
+  "id": "fn864",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin ağırlığı 80 N ise kütlesi kaç kg'dır? (g=10)",
+  "options": [
+   "8",
+   "70",
+   "0,8",
+   "90",
+   "800"
+  ],
+  "answer": 0,
+  "explanation": "m = G / g."
+ },
+ {
+  "id": "fn865",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Birim zamanda geçen yük miktarı neyi verir?",
+  "options": [
+   "Gücü",
+   "Akım şiddetini",
+   "Gerilimi",
+   "Direnci",
+   "Enerjiyi"
+  ],
+  "answer": 1,
+  "explanation": "I = q / t."
+ },
+ {
+  "id": "fn866",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde gerilimi ölçen alet nasıl bağlanır?",
+  "options": [
+   "Paralel",
+   "Açık devre",
+   "Ters",
+   "Seri",
+   "Dik"
+  ],
+  "answer": 0,
+  "explanation": "Voltmetre elemana paralel bağlanır."
+ },
+ {
+  "id": "fn867",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dünya'nın manyetik kutupları nasıl yer alır?",
+  "options": [
+   "Okyanuslardadır",
+   "Coğrafi kutuplara yakın",
+   "Ay'dadır",
+   "Hiç yoktur",
+   "Ekvator'da"
+  ],
+  "answer": 1,
+  "explanation": "Manyetik kutuplar coğrafi kutuplara yakındır."
+ },
+ {
+  "id": "fn868",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Pusula neyi gösterir?",
+  "options": [
+   "Manyetik kuzeyi",
+   "Yoğunluğu",
+   "Basıncı",
+   "Hızı",
+   "Doğu"
+  ],
+  "answer": 0,
+  "explanation": "İbre manyetik kuzeyi gösterir."
+ },
+ {
+  "id": "fn869",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Cisimlerin elektrikle yüklenmesine ne denir?",
+  "options": [
+   "Isınma",
+   "Erime",
+   "Çözünme",
+   "Sürtünme",
+   "Elektriklenme"
+  ],
+  "answer": 4,
+  "explanation": "Sürtünmeyle elektriklenme olur."
+ },
+ {
+  "id": "fn870",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Aynı cins yüklü iki cisim birbirini nasıl etkiler?",
+  "options": [
+   "Etkilemez",
+   "Birleştirir",
+   "Çeker",
+   "İter",
+   "Yok eder"
+  ],
+  "answer": 3,
+  "explanation": "Aynı yükler iter."
+ },
+ {
+  "id": "fn871",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yıldız kayması denilen olay nedir?",
+  "options": [
+   "Yıldızın düşmesi",
+   "Meteorların atmosferde yanması",
+   "Güneş patlaması",
+   "Ay tutulması",
+   "Gezegen çarpışması"
+  ],
+  "answer": 1,
+  "explanation": "Meteorlar atmosferde yanar."
+ },
+ {
+  "id": "fn872",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atomun çekirdeğinde hangi parçacıklar bulunur?",
+  "options": [
+   "Yalnız elektron",
+   "Elektron ve nötron",
+   "Elektron ve proton",
+   "Yalnız foton",
+   "Proton ve nötron"
+  ],
+  "answer": 4,
+  "explanation": "Çekirdekte proton ve nötron vardır."
+ },
+ {
+  "id": "fn873",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kütle numarası neye eşittir?",
+  "options": [
+   "Proton sayısı",
+   "Proton + nötron sayısı",
+   "Proton − nötron",
+   "Nötron sayısı",
+   "Elektron sayısı"
+  ],
+  "answer": 1,
+  "explanation": "A = p + n."
+ },
+ {
+  "id": "fn874",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Atom numarası 11 olan nötr atomda kaç elektron vardır?",
+  "options": [
+   "10",
+   "22",
+   "1",
+   "11",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Nötr atomda elektron sayısı protona eşittir."
+ },
+ {
+  "id": "fn875",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "İyon nedir?",
+  "options": [
+   "Yüklü atom veya atom grubu",
+   "Karışım",
+   "Molekül",
+   "Alaşım",
+   "Yüksüz atom"
+  ],
+  "answer": 0,
+  "explanation": "Elektron alıp vererek oluşur."
+ },
+ {
+  "id": "fn876",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Metaller elektron verirse ne olur?",
+  "options": [
+   "Ametal olur",
+   "Pozitif iyon oluşur",
+   "Negatif iyon",
+   "Nötr kalır",
+   "Gaz olur"
+  ],
+  "answer": 1,
+  "explanation": "Elektron veren katyon olur."
+ },
+ {
+  "id": "fn877",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tunç (bronz) hangi metallerin alaşımıdır?",
+  "options": [
+   "Altın ve gümüş",
+   "Kurşun ve cıva",
+   "Demir ve karbon",
+   "Bakır ve kalay",
+   "Alüminyum ve çinko"
+  ],
+  "answer": 3,
+  "explanation": "Bronz bakır-kalay alaşımıdır."
+ },
+ {
+  "id": "fn878",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Yanma olayı için gerekli gaz hangisidir?",
+  "options": [
+   "Karbondioksit",
+   "Azot",
+   "Hidrojen",
+   "Oksijen",
+   "Helyum"
+  ],
+  "answer": 3,
+  "explanation": "Yanma oksijenle gerçekleşir."
+ },
+ {
+  "id": "fn879",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitki hücresinde bulunup hayvan hücresinde bulunmayan organel hangisidir?",
+  "options": [
+   "Golgi",
+   "Çekirdek",
+   "Mitokondri",
+   "Kloroplast",
+   "Ribozom"
+  ],
+  "answer": 3,
+  "explanation": "Kloroplast bitkilere özgüdür."
+ },
+ {
+  "id": "fn880",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan basıncını ölçen alet hangisidir?",
+  "options": [
+   "Tansiyon aleti",
+   "Stetoskop",
+   "Termometre",
+   "Barometre",
+   "Voltmetre"
+  ],
+  "answer": 0,
+  "explanation": "Tansiyon aleti kan basıncını ölçer."
+ },
+ {
+  "id": "fn881",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Solunumda alınan gaz hangisidir?",
+  "options": [
+   "Azot",
+   "Helyum",
+   "Oksijen",
+   "Metan",
+   "Karbondioksit"
+  ],
+  "answer": 2,
+  "explanation": "Soluk alınca oksijen girer."
+ },
+ {
+  "id": "fn882",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Solunumda atılan gaz hangisidir?",
+  "options": [
+   "Azot",
+   "Neon",
+   "Hidrojen",
+   "Oksijen",
+   "Karbondioksit"
+  ],
+  "answer": 4,
+  "explanation": "Soluk verince CO₂ çıkar."
+ },
+ {
+  "id": "fn883",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi organ safra salgılar?",
+  "options": [
+   "Pankreas",
+   "Mide",
+   "Karaciğer",
+   "Böbrek",
+   "Dalak"
+  ],
+  "answer": 2,
+  "explanation": "Safra karaciğerde üretilir."
+ },
+ {
+  "id": "fn884",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi vitamin eksikliğinde gece körlüğü görülür?",
+  "options": [
+   "C vitamini",
+   "K vitamini",
+   "D vitamini",
+   "B12",
+   "A vitamini"
+  ],
+  "answer": 4,
+  "explanation": "A vitamini göz sağlığı için gereklidir."
+ },
+ {
+  "id": "fn885",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hangi vitamin kemik gelişimi için gereklidir?",
+  "options": [
+   "B1",
+   "D vitamini",
+   "C vitamini",
+   "A vitamini",
+   "K vitamini"
+  ],
+  "answer": 1,
+  "explanation": "D vitamini kalsiyum emilimini sağlar."
  },
  {
   "id": "fg001",
