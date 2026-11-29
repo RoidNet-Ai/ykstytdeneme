@@ -33,6 +33,6 @@ TYT'ye hazırlanan lise son sınıf öğrencileri, mezunlar, YKS'ye yeniden gire
 İÇERİK HAKKINDA
 Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. ÖSYM veya MEB sorusu değildir. Sınav yapısı ve tarihler ÖSYM duyurularına dayanır. Uygulama ÖSYM ile bağlantılı değildir. Güncel bilgi için osym.gov.tr adresine bak.
 
-İlk sürümde 8310 soru var (1826 Türkçe, 1575 Sosyal, 2937 Matematik, 1972 Fen); yeni sorular güncellemelerle eklenecek.
+İlk sürümde 8386 soru var (1852 Türkçe, 1593 Sosyal, 2937 Matematik, 2004 Fen); yeni sorular güncellemelerle eklenecek.
 
 PRO (isteğe bağlı): Sınırsız deneme ve reklamsız çalışma. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Google Play hesabından tahsil edilir ve abonelik Play Store ayarlarından iptal edilebilir. Reklamları kaldırma tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
