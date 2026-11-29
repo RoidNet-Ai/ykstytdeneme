@@ -7,7 +7,7 @@ import '../../core/config/iap_config.dart';
 import '../../core/services/pro_service.dart';
 
 /// Pro paywall: weekly / monthly / yearly subscriptions plus a one-time
-/// "reklamları kaldır" purchase. Prices always come from the store offering;
+/// one-time support purchase. Prices always come from the store offering;
 /// when the store is unreachable (or keys are absent) the plans are hidden
 /// instead of showing invented prices.
 class PaywallPage extends StatefulWidget {
@@ -135,7 +135,7 @@ class _PaywallPageState extends State<PaywallPage> {
             const SizedBox(height: 16),
             for (final t in const [
               'Sınırsız mini deneme (ücretsizde günde 1)',
-              'Reklamsız çalışma',
+              'Geliştirmeye destek',
               'Tüm derslerde tüm sorular ve açıklamalar',
             ])
               Padding(
@@ -199,7 +199,7 @@ class _PaywallPageState extends State<PaywallPage> {
               OutlinedButton(
                 onPressed: _busy ? null : () => _buy(adPack),
                 style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48)),
-                child: Text('Sadece reklamları kaldır, tek sefer ${adPack.storeProduct.priceString}'),
+                child: Text('Geliştirmeye destek, tek sefer ${adPack.storeProduct.priceString}'),
               ),
             ],
             const SizedBox(height: 12),
@@ -218,7 +218,7 @@ class _PaywallPageState extends State<PaywallPage> {
               'alma onayında Apple Kimliği veya Google Play hesabından tahsil edilir. '
               'Aboneliği istediğin zaman mağaza hesabının abonelik ayarlarından '
               '(Google Play: Ödemeler ve abonelikler; App Store: Apple Kimliği, Abonelikler) '
-              'iki dokunuşla iptal edebilirsin; iptal edersen dönem sonuna kadar Pro kalır. Reklamları kaldırma tek seferlik '
+              'iki dokunuşla iptal edebilirsin; iptal edersen dönem sonuna kadar Pro kalır. Geliştirmeye destek paketi tek seferlik '
               'bir satın alımdır ve yenilenmez.',
               style: Theme.of(context).textTheme.bodySmall,
             ),

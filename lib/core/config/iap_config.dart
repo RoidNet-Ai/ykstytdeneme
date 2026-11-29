@@ -11,7 +11,7 @@ class IAPConfig {
   /// Subscriptions (weekly / monthly / yearly) unlock this entitlement.
   static const String entitlementPro = 'pro';
 
-  /// One-time "remove ads" purchase unlocks this entitlement (ads only).
+  /// One-time support purchase unlocks this entitlement (ads only).
   static const String entitlementNoAds = 'no_ads';
 
   /// Offering ids (the RevenueCat dashboard owns contents and order).

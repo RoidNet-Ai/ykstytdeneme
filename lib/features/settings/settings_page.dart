@@ -40,8 +40,8 @@ class SettingsPage extends StatelessWidget {
                 leading: const Icon(Icons.workspace_premium_rounded),
                 title: Text(pro ? 'Pro aktif' : 'Pro\'ya geç'),
                 subtitle: Text(pro
-                    ? 'Sınırsız deneme ve reklamsız çalışma'
-                    : 'Sınırsız deneme ve reklamsız çalışma'),
+                    ? 'Sınırsız deneme ve Pro özellikleri; geliştirmeye destek olur'
+                    : 'Sınırsız deneme ve Pro özellikleri; geliştirmeye destek olur'),
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () => PaywallPage.show(context),
               ),
