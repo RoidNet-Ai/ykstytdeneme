@@ -58125,6 +58125,7746 @@
   "explanation": "EKOK = 5·4 / EBOB = 20."
  },
  {
+  "id": "mt2422",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/8 + 4/6 işleminin sonucu kaçtır?",
+  "options": [
+   "7/48",
+   "25/24",
+   "7/14",
+   "12/48",
+   "51/48"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 25/24."
+ },
+ {
+  "id": "mt2423",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 40 km hızla giden araç 4 saatte kaç km yol alır?",
+  "options": [
+   "200",
+   "160",
+   "161",
+   "44",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 160."
+ },
+ {
+  "id": "mt2424",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %10 basit faizle 1 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "501",
+   "499",
+   "500",
+   "5500",
+   "1000"
+  ],
+  "answer": 2,
+  "explanation": "Faiz = 5000·10·1/100 = 500."
+ },
+ {
+  "id": "mt2425",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 4'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "14",
+   "10",
+   "16",
+   "20",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "n(n+1)/2 = 10."
+ },
+ {
+  "id": "mt2426",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 19, fiziği 35 öğrenci seviyor. İkisini de seven 3 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "52",
+   "57",
+   "16",
+   "54",
+   "51"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 19+35−3 = 51."
+ },
+ {
+  "id": "mt2427",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√121 değeri kaçtır?",
+  "options": [
+   "10",
+   "22",
+   "12",
+   "121",
+   "11"
+  ],
+  "answer": 4,
+  "explanation": "11² = 121."
+ },
+ {
+  "id": "mt2428",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-19| + |20| işleminin sonucu kaçtır?",
+  "options": [
+   "1",
+   "380",
+   "39",
+   "40",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "|-19| = 19, |20| = 20."
+ },
+ {
+  "id": "mt2429",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-8 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "21",
+   "17",
+   "20",
+   "18",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "-8 ile 12 arasında 19 tam sayı vardır."
+ },
+ {
+  "id": "mt2430",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 29 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "7",
+   "23",
+   "22",
+   "36",
+   "29"
+  ],
+  "answer": 2,
+  "explanation": "29 − 7 = 22."
+ },
+ {
+  "id": "mt2431",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 8 kırmızı, 3 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "8/3",
+   "9/11",
+   "3/11",
+   "8/11",
+   "8/12"
+  ],
+  "answer": 3,
+  "explanation": "8/11 olasılığı verir."
+ },
+ {
+  "id": "mt2432",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 4 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "20",
+   "69",
+   "12",
+   "68",
+   "67"
+  ],
+  "answer": 3,
+  "explanation": "64 + 4 = 68."
+ },
+ {
+  "id": "mt2433",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "88 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "10",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "88 sayısı 4'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2434",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "7/6 = x/42 orantısında x kaçtır?",
+  "options": [
+   "13",
+   "56",
+   "42",
+   "49",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "x = 7·42/6 = 49."
+ },
+ {
+  "id": "mt2435",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/7 + 1/8 işleminin sonucu kaçtır?",
+  "options": [
+   "6/56",
+   "55/56",
+   "7/56",
+   "56/56",
+   "7/15"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 55/56."
+ },
+ {
+  "id": "mt2436",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 41 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "83",
+   "43",
+   "123",
+   "82",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 82."
+ },
+ {
+  "id": "mt2437",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %30 basit faizle 4 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "6001",
+   "6000",
+   "12000",
+   "11000",
+   "1500"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 5000·30·4/100 = 6000."
+ },
+ {
+  "id": "mt2438",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 11'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "77",
+   "121",
+   "55",
+   "66",
+   "132"
+  ],
+  "answer": 3,
+  "explanation": "n(n+1)/2 = 66."
+ },
+ {
+  "id": "mt2439",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 37, fiziği 30 öğrenci seviyor. İkisini de seven 13 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "54",
+   "67",
+   "80",
+   "55",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 37+30−13 = 54."
+ },
+ {
+  "id": "mt2440",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√441 değeri kaçtır?",
+  "options": [
+   "441",
+   "42",
+   "22",
+   "20",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "21² = 441."
+ },
+ {
+  "id": "mt2441",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-12| + |19| işleminin sonucu kaçtır?",
+  "options": [
+   "228",
+   "30",
+   "7",
+   "32",
+   "31"
+  ],
+  "answer": 4,
+  "explanation": "|-12| = 12, |19| = 19."
+ },
+ {
+  "id": "mt2442",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "1 < x < 9 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "8",
+   "5",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "1 ile 9 arasında 7 tam sayı vardır."
+ },
+ {
+  "id": "mt2443",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 48 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "39",
+   "48",
+   "58",
+   "10",
+   "38"
+  ],
+  "answer": 4,
+  "explanation": "48 − 10 = 38."
+ },
+ {
+  "id": "mt2444",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 4 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "7/4",
+   "4/11",
+   "7/11",
+   "8/11",
+   "7/12"
+  ],
+  "answer": 2,
+  "explanation": "7/11 olasılığı verir."
+ },
+ {
+  "id": "mt2445",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 5 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "23",
+   "28",
+   "24",
+   "13",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "4 + 20 = 24."
+ },
+ {
+  "id": "mt2446",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "528 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "5",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "528 sayısı 6'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2447",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/8 = x/64 orantısında x kaçtır?",
+  "options": [
+   "13",
+   "64",
+   "48",
+   "40",
+   "41"
+  ],
+  "answer": 3,
+  "explanation": "x = 5·64/8 = 40."
+ },
+ {
+  "id": "mt2448",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/4 + 5/9 işleminin sonucu kaçtır?",
+  "options": [
+   "14/9",
+   "20/36",
+   "9/13",
+   "9/36",
+   "57/36"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 14/9."
+ },
+ {
+  "id": "mt2449",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 100 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "100",
+   "200",
+   "201",
+   "300",
+   "102"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 200."
+ },
+ {
+  "id": "mt2450",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %10 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "10000",
+   "5001",
+   "1000",
+   "5000",
+   "15000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 10000·10·5/100 = 5000."
+ },
+ {
+  "id": "mt2451",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 12'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "144",
+   "156",
+   "78",
+   "66",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "n(n+1)/2 = 78."
+ },
+ {
+  "id": "mt2452",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 37, fiziği 27 öğrenci seviyor. İkisini de seven 12 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "64",
+   "52",
+   "53",
+   "25",
+   "76"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 37+27−12 = 52."
+ },
+ {
+  "id": "mt2453",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√484 değeri kaçtır?",
+  "options": [
+   "22",
+   "484",
+   "23",
+   "44",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "22² = 484."
+ },
+ {
+  "id": "mt2454",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-4| + |10| işleminin sonucu kaçtır?",
+  "options": [
+   "14",
+   "13",
+   "40",
+   "6",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "|-4| = 4, |10| = 10."
+ },
+ {
+  "id": "mt2455",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-4 < x < 17 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "20",
+   "19",
+   "18",
+   "21",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "-4 ile 17 arasında 20 tam sayı vardır."
+ },
+ {
+  "id": "mt2456",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 5 yaşında, babası 17 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "5",
+   "17",
+   "13",
+   "12",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "17 − 5 = 12."
+ },
+ {
+  "id": "mt2457",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 6 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "6/9",
+   "7/8",
+   "6/2",
+   "3/4",
+   "2/8"
+  ],
+  "answer": 3,
+  "explanation": "6/8 olasılığı verir."
+ },
+ {
+  "id": "mt2458",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 3 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "66",
+   "19",
+   "11",
+   "67",
+   "68"
+  ],
+  "answer": 3,
+  "explanation": "64 + 3 = 67."
+ },
+ {
+  "id": "mt2459",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "462 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "0",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "462 sayısı 6'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2460",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/9 = x/45 orantısında x kaçtır?",
+  "options": [
+   "45",
+   "44",
+   "50",
+   "18",
+   "46"
+  ],
+  "answer": 0,
+  "explanation": "x = 9·45/9 = 45."
+ },
+ {
+  "id": "mt2461",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/6 + 2/5 işleminin sonucu kaçtır?",
+  "options": [
+   "5/30",
+   "28/30",
+   "6/30",
+   "5/11",
+   "9/10"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 9/10."
+ },
+ {
+  "id": "mt2462",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 93 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "93",
+   "279",
+   "186",
+   "95",
+   "187"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 186."
+ },
+ {
+  "id": "mt2463",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %10 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "200",
+   "1000",
+   "3000",
+   "1001",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 2000·10·5/100 = 1000."
+ },
+ {
+  "id": "mt2464",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 29 öğrenci seviyor. İkisini de seven 5 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "10",
+   "40",
+   "39",
+   "44",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 15+29−5 = 39."
+ },
+ {
+  "id": "mt2465",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√729 değeri kaçtır?",
+  "options": [
+   "27",
+   "28",
+   "26",
+   "729",
+   "54"
+  ],
+  "answer": 0,
+  "explanation": "27² = 729."
+ },
+ {
+  "id": "mt2466",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-18| + |3| işleminin sonucu kaçtır?",
+  "options": [
+   "20",
+   "22",
+   "15",
+   "54",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "|-18| = 18, |3| = 3."
+ },
+ {
+  "id": "mt2467",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 61 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "9",
+   "61",
+   "53",
+   "52",
+   "70"
+  ],
+  "answer": 3,
+  "explanation": "61 − 9 = 52."
+ },
+ {
+  "id": "mt2468",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 6 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "40",
+   "89",
+   "56",
+   "74",
+   "88"
+  ],
+  "answer": 4,
+  "explanation": "64 + 24 = 88."
+ },
+ {
+  "id": "mt2469",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "704 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "7",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "704 sayısı 8'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2470",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "4/2 = x/6 orantısında x kaçtır?",
+  "options": [
+   "12",
+   "6",
+   "13",
+   "15",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "x = 4·6/2 = 12."
+ },
+ {
+  "id": "mt2471",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/8 + 2/7 işleminin sonucu kaçtır?",
+  "options": [
+   "37/56",
+   "6/56",
+   "38/56",
+   "5/15",
+   "5/56"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 37/56."
+ },
+ {
+  "id": "mt2472",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 76 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "304",
+   "380",
+   "456",
+   "381",
+   "81"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 380."
+ },
+ {
+  "id": "mt2473",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %40 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "6000",
+   "4000",
+   "800",
+   "8000",
+   "4001"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 2000·40·5/100 = 4000."
+ },
+ {
+  "id": "mt2474",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 13'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "182",
+   "104",
+   "169",
+   "78",
+   "91"
+  ],
+  "answer": 4,
+  "explanation": "n(n+1)/2 = 91."
+ },
+ {
+  "id": "mt2475",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 23, fiziği 28 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "50",
+   "49",
+   "21",
+   "53",
+   "51"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 23+28−2 = 49."
+ },
+ {
+  "id": "mt2476",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√841 değeri kaçtır?",
+  "options": [
+   "28",
+   "841",
+   "29",
+   "58",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "29² = 841."
+ },
+ {
+  "id": "mt2477",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-6| + |19| işleminin sonucu kaçtır?",
+  "options": [
+   "114",
+   "13",
+   "26",
+   "25",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "|-6| = 6, |19| = 19."
+ },
+ {
+  "id": "mt2478",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 6 yaşında, babası 45 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "39",
+   "6",
+   "51",
+   "40",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "45 − 6 = 39."
+ },
+ {
+  "id": "mt2479",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 5 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "5/7",
+   "6/7",
+   "5/2",
+   "5/8",
+   "2/7"
+  ],
+  "answer": 0,
+  "explanation": "5/7 olasılığı verir."
+ },
+ {
+  "id": "mt2480",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 3 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "19",
+   "18",
+   "12",
+   "25",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "4 + 15 = 19."
+ },
+ {
+  "id": "mt2481",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "7/9 = x/90 orantısında x kaçtır?",
+  "options": [
+   "16",
+   "70",
+   "80",
+   "71",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "x = 7·90/9 = 70."
+ },
+ {
+  "id": "mt2482",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/8 + 5/2 işleminin sonucu kaçtır?",
+  "options": [
+   "30/16",
+   "11/16",
+   "13/4",
+   "11/10",
+   "53/16"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 13/4."
+ },
+ {
+  "id": "mt2483",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 81 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "567",
+   "568",
+   "88",
+   "648",
+   "486"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 567."
+ },
+ {
+  "id": "mt2484",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %40 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "4000",
+   "40000",
+   "30000",
+   "20001",
+   "20000"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 10000·40·5/100 = 20000."
+ },
+ {
+  "id": "mt2485",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 6'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "21",
+   "36",
+   "42",
+   "27",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "n(n+1)/2 = 21."
+ },
+ {
+  "id": "mt2486",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 36, fiziği 22 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "34",
+   "58",
+   "57",
+   "56",
+   "60"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 36+22−2 = 56."
+ },
+ {
+  "id": "mt2487",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√16 değeri kaçtır?",
+  "options": [
+   "16",
+   "4",
+   "3",
+   "8",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "4² = 16."
+ },
+ {
+  "id": "mt2488",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-9| + |9| işleminin sonucu kaçtır?",
+  "options": [
+   "18",
+   "19",
+   "17",
+   "0",
+   "81"
+  ],
+  "answer": 0,
+  "explanation": "|-9| = 9, |9| = 9."
+ },
+ {
+  "id": "mt2489",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-8 < x < 25 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "32",
+   "31",
+   "30",
+   "33",
+   "34"
+  ],
+  "answer": 0,
+  "explanation": "-8 ile 25 arasında 32 tam sayı vardır."
+ },
+ {
+  "id": "mt2490",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 5 yaşında, babası 37 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "32",
+   "5",
+   "37",
+   "42",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "37 − 5 = 32."
+ },
+ {
+  "id": "mt2491",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 7 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "79",
+   "78",
+   "30",
+   "73",
+   "77"
+  ],
+  "answer": 1,
+  "explanation": "64 + 14 = 78."
+ },
+ {
+  "id": "mt2492",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "264 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "7",
+   "1",
+   "3",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "264 sayısı 8'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2493",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "3/4 = x/48 orantısında x kaçtır?",
+  "options": [
+   "35",
+   "7",
+   "37",
+   "48",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "x = 3·48/4 = 36."
+ },
+ {
+  "id": "mt2494",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/3 + 6/2 işleminin sonucu kaçtır?",
+  "options": [
+   "12/6",
+   "8/6",
+   "8/5",
+   "23/6",
+   "11/3"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 11/3."
+ },
+ {
+  "id": "mt2495",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 46 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "323",
+   "368",
+   "53",
+   "322",
+   "276"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 322."
+ },
+ {
+  "id": "mt2496",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %30 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "12500",
+   "7500",
+   "15000",
+   "1500",
+   "7501"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 5000·30·5/100 = 7500."
+ },
+ {
+  "id": "mt2497",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A ustası 12 günde, B ustası 4 günde yapıyor. İkisi birlikte kaç günde yapar?",
+  "options": [
+   "16",
+   "3",
+   "4",
+   "12",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "1/12 + 1/4 toplam hızıdır; 3 gün."
+ },
+ {
+  "id": "mt2498",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 28, fiziği 33 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "21",
+   "55",
+   "61",
+   "54",
+   "68"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 28+33−7 = 54."
+ },
+ {
+  "id": "mt2499",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√196 değeri kaçtır?",
+  "options": [
+   "14",
+   "196",
+   "13",
+   "28",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "14² = 196."
+ },
+ {
+  "id": "mt2500",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-2| + |9| işleminin sonucu kaçtır?",
+  "options": [
+   "18",
+   "10",
+   "12",
+   "7",
+   "11"
+  ],
+  "answer": 4,
+  "explanation": "|-2| = 2, |9| = 9."
+ },
+ {
+  "id": "mt2501",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-3 < x < 15 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "17",
+   "19",
+   "16",
+   "15",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "-3 ile 15 arasında 17 tam sayı vardır."
+ },
+ {
+  "id": "mt2502",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 3 yaşında, babası 14 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "17",
+   "14",
+   "3",
+   "12",
+   "11"
+  ],
+  "answer": 4,
+  "explanation": "14 − 3 = 11."
+ },
+ {
+  "id": "mt2503",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "4/5",
+   "3/6",
+   "2/5",
+   "3/2",
+   "3/5"
+  ],
+  "answer": 4,
+  "explanation": "3/5 olasılığı verir."
+ },
+ {
+  "id": "mt2504",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 2 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "92",
+   "55",
+   "91",
+   "88",
+   "28"
+  ],
+  "answer": 2,
+  "explanation": "81 + 10 = 91."
+ },
+ {
+  "id": "mt2505",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "616 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "6",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "616 sayısı 7'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2506",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "7/9 = x/108 orantısında x kaçtır?",
+  "options": [
+   "108",
+   "84",
+   "85",
+   "96",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "x = 7·108/9 = 84."
+ },
+ {
+  "id": "mt2507",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/6 + 3/6 işleminin sonucu kaçtır?",
+  "options": [
+   "4/3",
+   "15/36",
+   "8/36",
+   "49/36",
+   "8/12"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 4/3."
+ },
+ {
+  "id": "mt2508",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 31 km hızla giden araç 8 saatte kaç km yol alır?",
+  "options": [
+   "248",
+   "39",
+   "249",
+   "217",
+   "279"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 248."
+ },
+ {
+  "id": "mt2509",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %30 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "12000",
+   "16000",
+   "6001",
+   "6000",
+   "3000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 10000·30·2/100 = 6000."
+ },
+ {
+  "id": "mt2510",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 7'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "28",
+   "35",
+   "56",
+   "49",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "n(n+1)/2 = 28."
+ },
+ {
+  "id": "mt2511",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 17, fiziği 33 öğrenci seviyor. İkisini de seven 3 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "53",
+   "14",
+   "47",
+   "50",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 17+33−3 = 47."
+ },
+ {
+  "id": "mt2512",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-15| + |20| işleminin sonucu kaçtır?",
+  "options": [
+   "5",
+   "300",
+   "35",
+   "34",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "|-15| = 15, |20| = 20."
+ },
+ {
+  "id": "mt2513",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-2 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "23",
+   "25",
+   "27",
+   "26",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "-2 ile 24 arasında 25 tam sayı vardır."
+ },
+ {
+  "id": "mt2514",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 24 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "10",
+   "34",
+   "15",
+   "14",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "24 − 10 = 14."
+ },
+ {
+  "id": "mt2515",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 8 kırmızı, 7 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "7/15",
+   "9/15",
+   "8/16",
+   "8/7",
+   "8/15"
+  ],
+  "answer": 4,
+  "explanation": "8/15 olasılığı verir."
+ },
+ {
+  "id": "mt2516",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 7 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "40",
+   "39",
+   "38",
+   "34",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "25 + 14 = 39."
+ },
+ {
+  "id": "mt2517",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "264 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "10",
+   "3",
+   "1",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "264 sayısı 3'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2518",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/4 = x/32 orantısında x kaçtır?",
+  "options": [
+   "80",
+   "72",
+   "32",
+   "13",
+   "73"
+  ],
+  "answer": 1,
+  "explanation": "x = 9·32/4 = 72."
+ },
+ {
+  "id": "mt2519",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/8 + 2/6 işleminin sonucu kaçtır?",
+  "options": [
+   "4/14",
+   "7/12",
+   "4/48",
+   "29/48",
+   "28/14"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 7/12."
+ },
+ {
+  "id": "mt2520",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 109 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "763",
+   "654",
+   "764",
+   "116",
+   "872"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 763."
+ },
+ {
+  "id": "mt2521",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %30 basit faizle 1 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1300",
+   "300",
+   "600",
+   "299",
+   "301"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 1000·30·1/100 = 300."
+ },
+ {
+  "id": "mt2522",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 38, fiziği 33 öğrenci seviyor. İkisini de seven 12 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "59",
+   "26",
+   "71",
+   "83",
+   "60"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 38+33−12 = 59."
+ },
+ {
+  "id": "mt2523",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√289 değeri kaçtır?",
+  "options": [
+   "289",
+   "34",
+   "18",
+   "16",
+   "17"
+  ],
+  "answer": 4,
+  "explanation": "17² = 289."
+ },
+ {
+  "id": "mt2524",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-4| + |15| işleminin sonucu kaçtır?",
+  "options": [
+   "60",
+   "20",
+   "18",
+   "11",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "|-4| = 4, |15| = 15."
+ },
+ {
+  "id": "mt2525",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-4 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "14",
+   "13",
+   "15",
+   "17",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "-4 ile 12 arasında 15 tam sayı vardır."
+ },
+ {
+  "id": "mt2526",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 28 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "8",
+   "36",
+   "28",
+   "21",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "28 − 8 = 20."
+ },
+ {
+  "id": "mt2527",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 6 kırmızı, 5 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "6/11",
+   "7/11",
+   "6/5",
+   "6/12",
+   "5/11"
+  ],
+  "answer": 0,
+  "explanation": "6/11 olasılığı verir."
+ },
+ {
+  "id": "mt2528",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "4² + 6 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "22",
+   "10",
+   "23",
+   "14",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "16 + 6 = 22."
+ },
+ {
+  "id": "mt2529",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "594 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "8",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "594 sayısı 9'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2530",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "4/7 = x/77 orantısında x kaçtır?",
+  "options": [
+   "44",
+   "55",
+   "11",
+   "77",
+   "45"
+  ],
+  "answer": 0,
+  "explanation": "x = 4·77/7 = 44."
+ },
+ {
+  "id": "mt2531",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/6 + 4/3 işleminin sonucu kaçtır?",
+  "options": [
+   "9/9",
+   "40/18",
+   "13/6",
+   "9/18",
+   "20/18"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 13/6."
+ },
+ {
+  "id": "mt2532",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 52 km hızla giden araç 8 saatte kaç km yol alır?",
+  "options": [
+   "60",
+   "416",
+   "364",
+   "417",
+   "468"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 416."
+ },
+ {
+  "id": "mt2533",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %10 basit faizle 4 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "200",
+   "801",
+   "1600",
+   "800",
+   "2800"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 2000·10·4/100 = 800."
+ },
+ {
+  "id": "mt2534",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 36, fiziği 13 öğrenci seviyor. İkisini de seven 4 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "32",
+   "46",
+   "53",
+   "49",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 36+13−4 = 45."
+ },
+ {
+  "id": "mt2535",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√784 değeri kaçtır?",
+  "options": [
+   "28",
+   "27",
+   "29",
+   "784",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "28² = 784."
+ },
+ {
+  "id": "mt2536",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-7| + |12| işleminin sonucu kaçtır?",
+  "options": [
+   "20",
+   "18",
+   "19",
+   "5",
+   "84"
+  ],
+  "answer": 2,
+  "explanation": "|-7| = 7, |12| = 12."
+ },
+ {
+  "id": "mt2537",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "3 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "3 ile 12 arasında 8 tam sayı vardır."
+ },
+ {
+  "id": "mt2538",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 12 yaşında, babası 76 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "88",
+   "76",
+   "12",
+   "65",
+   "64"
+  ],
+  "answer": 4,
+  "explanation": "76 − 12 = 64."
+ },
+ {
+  "id": "mt2539",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "4² + 9 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "25",
+   "13",
+   "17",
+   "26",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "16 + 9 = 25."
+ },
+ {
+  "id": "mt2540",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "198 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "3",
+   "0",
+   "10",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "198 sayısı 3'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2541",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/3 = x/18 orantısında x kaçtır?",
+  "options": [
+   "9",
+   "42",
+   "18",
+   "37",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "x = 6·18/3 = 36."
+ },
+ {
+  "id": "mt2542",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 98 km hızla giden araç 3 saatte kaç km yol alır?",
+  "options": [
+   "196",
+   "101",
+   "392",
+   "294",
+   "295"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 294."
+ },
+ {
+  "id": "mt2543",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 9'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "81",
+   "90",
+   "36",
+   "54",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "n(n+1)/2 = 45."
+ },
+ {
+  "id": "mt2544",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 17, fiziği 34 öğrenci seviyor. İkisini de seven 9 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "43",
+   "42",
+   "51",
+   "60",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 17+34−9 = 42."
+ },
+ {
+  "id": "mt2545",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-7| + |6| işleminin sonucu kaçtır?",
+  "options": [
+   "13",
+   "14",
+   "12",
+   "1",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "|-7| = 7, |6| = 6."
+ },
+ {
+  "id": "mt2546",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "5 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "20",
+   "17",
+   "19",
+   "16",
+   "18"
+  ],
+  "answer": 4,
+  "explanation": "5 ile 24 arasında 18 tam sayı vardır."
+ },
+ {
+  "id": "mt2547",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 11 yaşında, babası 76 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "11",
+   "76",
+   "65",
+   "66",
+   "87"
+  ],
+  "answer": 2,
+  "explanation": "76 − 11 = 65."
+ },
+ {
+  "id": "mt2548",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 9 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "9/16",
+   "8/16",
+   "7/17",
+   "7/16",
+   "7/9"
+  ],
+  "answer": 3,
+  "explanation": "7/16 olasılığı verir."
+ },
+ {
+  "id": "mt2549",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 6 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "15",
+   "18",
+   "17",
+   "12",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "4 + 12 = 16."
+ },
+ {
+  "id": "mt2550",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "792 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "2",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "792 sayısı 9'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2551",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/3 = x/36 orantısında x kaçtır?",
+  "options": [
+   "120",
+   "36",
+   "108",
+   "109",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "x = 9·36/3 = 108."
+ },
+ {
+  "id": "mt2552",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/4 + 4/7 işleminin sonucu kaçtır?",
+  "options": [
+   "20/28",
+   "51/28",
+   "52/28",
+   "9/11",
+   "9/28"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 51/28."
+ },
+ {
+  "id": "mt2553",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 74 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "518",
+   "81",
+   "592",
+   "444",
+   "519"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 518."
+ },
+ {
+  "id": "mt2554",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %20 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "3001",
+   "1000",
+   "8000",
+   "3000",
+   "6000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 5000·20·3/100 = 3000."
+ },
+ {
+  "id": "mt2555",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 36, fiziği 17 öğrenci seviyor. İkisini de seven 4 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "50",
+   "53",
+   "49",
+   "57",
+   "32"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 36+17−4 = 49."
+ },
+ {
+  "id": "mt2556",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-16| + |1| işleminin sonucu kaçtır?",
+  "options": [
+   "18",
+   "17",
+   "15",
+   "19",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "|-16| = 16, |1| = 1."
+ },
+ {
+  "id": "mt2557",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-7 < x < 22 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "27",
+   "29",
+   "28",
+   "30",
+   "26"
+  ],
+  "answer": 2,
+  "explanation": "-7 ile 22 arasında 28 tam sayı vardır."
+ },
+ {
+  "id": "mt2558",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 54 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "54",
+   "7",
+   "48",
+   "61",
+   "47"
+  ],
+  "answer": 4,
+  "explanation": "54 − 7 = 47."
+ },
+ {
+  "id": "mt2559",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 6 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "6/13",
+   "8/13",
+   "7/13",
+   "7/14",
+   "7/6"
+  ],
+  "answer": 2,
+  "explanation": "7/13 olasılığı verir."
+ },
+ {
+  "id": "mt2560",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "3² + 3 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "25",
+   "17",
+   "21",
+   "30",
+   "24"
+  ],
+  "answer": 4,
+  "explanation": "9 + 15 = 24."
+ },
+ {
+  "id": "mt2561",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "385 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "3",
+   "2",
+   "6",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "385 sayısı 7'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2562",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "7/9 = x/54 orantısında x kaçtır?",
+  "options": [
+   "42",
+   "48",
+   "16",
+   "43",
+   "54"
+  ],
+  "answer": 0,
+  "explanation": "x = 7·54/9 = 42."
+ },
+ {
+  "id": "mt2563",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/4 + 4/5 işleminin sonucu kaçtır?",
+  "options": [
+   "6/9",
+   "27/20",
+   "13/10",
+   "8/20",
+   "6/20"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 13/10."
+ },
+ {
+  "id": "mt2564",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 102 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "612",
+   "107",
+   "408",
+   "511",
+   "510"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 510."
+ },
+ {
+  "id": "mt2565",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %20 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "3200",
+   "1200",
+   "1201",
+   "400",
+   "2400"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 2000·20·3/100 = 1200."
+ },
+ {
+  "id": "mt2566",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A ustası 6 günde, B ustası 12 günde yapıyor. İkisi birlikte kaç günde yapar?",
+  "options": [
+   "5",
+   "12",
+   "4",
+   "6",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "1/6 + 1/12 toplam hızıdır; 4 gün."
+ },
+ {
+  "id": "mt2567",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 39, fiziği 35 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "67",
+   "74",
+   "32",
+   "81",
+   "68"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 39+35−7 = 67."
+ },
+ {
+  "id": "mt2568",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-20| + |16| işleminin sonucu kaçtır?",
+  "options": [
+   "4",
+   "320",
+   "37",
+   "35",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "|-20| = 20, |16| = 16."
+ },
+ {
+  "id": "mt2569",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "1 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "20",
+   "22",
+   "24",
+   "21",
+   "23"
+  ],
+  "answer": 1,
+  "explanation": "1 ile 24 arasında 22 tam sayı vardır."
+ },
+ {
+  "id": "mt2570",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 3 yaşında, babası 25 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "23",
+   "22",
+   "28",
+   "3",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "25 − 3 = 22."
+ },
+ {
+  "id": "mt2571",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 2 kırmızı, 7 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "3/9",
+   "2/7",
+   "7/9",
+   "2/9",
+   "2/10"
+  ],
+  "answer": 3,
+  "explanation": "2/9 olasılığı verir."
+ },
+ {
+  "id": "mt2572",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 7 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "37",
+   "45",
+   "60",
+   "59",
+   "61"
+  ],
+  "answer": 2,
+  "explanation": "25 + 35 = 60."
+ },
+ {
+  "id": "mt2573",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/9 = x/45 orantısında x kaçtır?",
+  "options": [
+   "25",
+   "14",
+   "26",
+   "45",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "x = 5·45/9 = 25."
+ },
+ {
+  "id": "mt2574",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 99 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "106",
+   "694",
+   "792",
+   "594",
+   "693"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 693."
+ },
+ {
+  "id": "mt2575",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %20 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "400",
+   "2000",
+   "1999",
+   "4000",
+   "2001"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 2000·20·5/100 = 2000."
+ },
+ {
+  "id": "mt2576",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 25 öğrenci seviyor. İkisini de seven 12 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "52",
+   "3",
+   "40",
+   "29",
+   "28"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 15+25−12 = 28."
+ },
+ {
+  "id": "mt2577",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-16| + |8| işleminin sonucu kaçtır?",
+  "options": [
+   "8",
+   "128",
+   "23",
+   "24",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "|-16| = 16, |8| = 8."
+ },
+ {
+  "id": "mt2578",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "3 < x < 17 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "14",
+   "12",
+   "15",
+   "13",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "3 ile 17 arasında 13 tam sayı vardır."
+ },
+ {
+  "id": "mt2579",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 12 yaşında, babası 77 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "66",
+   "12",
+   "77",
+   "89",
+   "65"
+  ],
+  "answer": 4,
+  "explanation": "77 − 12 = 65."
+ },
+ {
+  "id": "mt2580",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 9 kırmızı, 8 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "8/17",
+   "9/8",
+   "9/17",
+   "9/18",
+   "10/17"
+  ],
+  "answer": 2,
+  "explanation": "9/17 olasılığı verir."
+ },
+ {
+  "id": "mt2581",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "6² + 8 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "44",
+   "56",
+   "48",
+   "69",
+   "68"
+  ],
+  "answer": 4,
+  "explanation": "36 + 32 = 68."
+ },
+ {
+  "id": "mt2582",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "440 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "1",
+   "7",
+   "3",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "440 sayısı 8'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2583",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/2 = x/18 orantısında x kaçtır?",
+  "options": [
+   "54",
+   "8",
+   "18",
+   "63",
+   "55"
+  ],
+  "answer": 0,
+  "explanation": "x = 6·18/2 = 54."
+ },
+ {
+  "id": "mt2584",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/9 + 6/2 işleminin sonucu kaçtır?",
+  "options": [
+   "11/11",
+   "11/18",
+   "65/18",
+   "30/18",
+   "32/9"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 32/9."
+ },
+ {
+  "id": "mt2585",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 92 km hızla giden araç 3 saatte kaç km yol alır?",
+  "options": [
+   "277",
+   "95",
+   "184",
+   "368",
+   "276"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 276."
+ },
+ {
+  "id": "mt2586",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %40 basit faizle 4 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "13000",
+   "8001",
+   "16000",
+   "8000",
+   "2000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 5000·40·4/100 = 8000."
+ },
+ {
+  "id": "mt2587",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 14'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "91",
+   "119",
+   "196",
+   "210",
+   "105"
+  ],
+  "answer": 4,
+  "explanation": "n(n+1)/2 = 105."
+ },
+ {
+  "id": "mt2588",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 21, fiziği 23 öğrenci seviyor. İkisini de seven 15 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "30",
+   "59",
+   "6",
+   "44",
+   "29"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 21+23−15 = 29."
+ },
+ {
+  "id": "mt2589",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√144 değeri kaçtır?",
+  "options": [
+   "24",
+   "11",
+   "12",
+   "144",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "12² = 144."
+ },
+ {
+  "id": "mt2590",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-13| + |1| işleminin sonucu kaçtır?",
+  "options": [
+   "12",
+   "15",
+   "16",
+   "14",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "|-13| = 13, |1| = 1."
+ },
+ {
+  "id": "mt2591",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 36 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "28",
+   "9",
+   "45",
+   "27",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "36 − 9 = 27."
+ },
+ {
+  "id": "mt2592",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 2 kırmızı, 5 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "2/8",
+   "2/5",
+   "2/7",
+   "3/7",
+   "5/7"
+  ],
+  "answer": 2,
+  "explanation": "2/7 olasılığı verir."
+ },
+ {
+  "id": "mt2593",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "6² + 8 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "47",
+   "61",
+   "42",
+   "60",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "36 + 24 = 60."
+ },
+ {
+  "id": "mt2594",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "495 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "0",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "495 sayısı 5'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2595",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/9 = x/54 orantısında x kaçtır?",
+  "options": [
+   "15",
+   "36",
+   "37",
+   "42",
+   "54"
+  ],
+  "answer": 1,
+  "explanation": "x = 6·54/9 = 36."
+ },
+ {
+  "id": "mt2596",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/4 + 6/7 işleminin sonucu kaçtır?",
+  "options": [
+   "12/28",
+   "39/28",
+   "8/11",
+   "19/14",
+   "8/28"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 19/14."
+ },
+ {
+  "id": "mt2597",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 58 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "58",
+   "117",
+   "116",
+   "174",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 116."
+ },
+ {
+  "id": "mt2598",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %30 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "4501",
+   "1500",
+   "9000",
+   "4500",
+   "9500"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 5000·30·3/100 = 4500."
+ },
+ {
+  "id": "mt2599",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 14, fiziği 24 öğrenci seviyor. İkisini de seven 6 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "33",
+   "44",
+   "38",
+   "8",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 14+24−6 = 32."
+ },
+ {
+  "id": "mt2600",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√36 değeri kaçtır?",
+  "options": [
+   "12",
+   "7",
+   "36",
+   "6",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "6² = 36."
+ },
+ {
+  "id": "mt2601",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-17| + |19| işleminin sonucu kaçtır?",
+  "options": [
+   "35",
+   "323",
+   "2",
+   "37",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "|-17| = 17, |19| = 19."
+ },
+ {
+  "id": "mt2602",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2 < x < 22 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "19",
+   "18",
+   "21",
+   "17",
+   "20"
+  ],
+  "answer": 0,
+  "explanation": "2 ile 22 arasında 19 tam sayı vardır."
+ },
+ {
+  "id": "mt2603",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 30 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "40",
+   "20",
+   "10",
+   "21",
+   "30"
+  ],
+  "answer": 1,
+  "explanation": "30 − 10 = 20."
+ },
+ {
+  "id": "mt2604",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 5 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "12",
+   "55",
+   "19",
+   "54",
+   "53"
+  ],
+  "answer": 3,
+  "explanation": "49 + 5 = 54."
+ },
+ {
+  "id": "mt2605",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "88 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "88 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2606",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/7 = x/28 orantısında x kaçtır?",
+  "options": [
+   "36",
+   "28",
+   "33",
+   "15",
+   "32"
+  ],
+  "answer": 4,
+  "explanation": "x = 8·28/7 = 32."
+ },
+ {
+  "id": "mt2607",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/4 + 4/3 işleminin sonucu kaçtır?",
+  "options": [
+   "10/7",
+   "17/6",
+   "35/12",
+   "10/12",
+   "24/12"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 17/6."
+ },
+ {
+  "id": "mt2608",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 118 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "590",
+   "709",
+   "708",
+   "826",
+   "124"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 708."
+ },
+ {
+  "id": "mt2609",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %40 basit faizle 1 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1600",
+   "799",
+   "2800",
+   "800",
+   "801"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 2000·40·1/100 = 800."
+ },
+ {
+  "id": "mt2610",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A ustası 4 günde, B ustası 12 günde yapıyor. İkisi birlikte kaç günde yapar?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "12",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "1/4 + 1/12 toplam hızıdır; 3 gün."
+ },
+ {
+  "id": "mt2611",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 10'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "100",
+   "65",
+   "45",
+   "110",
+   "55"
+  ],
+  "answer": 4,
+  "explanation": "n(n+1)/2 = 55."
+ },
+ {
+  "id": "mt2612",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 38, fiziği 20 öğrenci seviyor. İkisini de seven 14 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "58",
+   "44",
+   "72",
+   "45",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 38+20−14 = 44."
+ },
+ {
+  "id": "mt2613",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-3| + |12| işleminin sonucu kaçtır?",
+  "options": [
+   "15",
+   "16",
+   "14",
+   "36",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "|-3| = 3, |12| = 12."
+ },
+ {
+  "id": "mt2614",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-2 < x < 20 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "22",
+   "23",
+   "20",
+   "19",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "-2 ile 20 arasında 21 tam sayı vardır."
+ },
+ {
+  "id": "mt2615",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 12 yaşında, babası 48 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "12",
+   "37",
+   "60",
+   "36",
+   "48"
+  ],
+  "answer": 3,
+  "explanation": "48 − 12 = 36."
+ },
+ {
+  "id": "mt2616",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 4 kırmızı, 6 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "5/10",
+   "6/10",
+   "4/6",
+   "4/11",
+   "2/5"
+  ],
+  "answer": 4,
+  "explanation": "4/10 olasılığı verir."
+ },
+ {
+  "id": "mt2617",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 4 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "30",
+   "13",
+   "23",
+   "24",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "4 + 20 = 24."
+ },
+ {
+  "id": "mt2618",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "198 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "8",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "198 sayısı 9'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2619",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "4/6 = x/30 orantısında x kaçtır?",
+  "options": [
+   "30",
+   "10",
+   "20",
+   "25",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "x = 4·30/6 = 20."
+ },
+ {
+  "id": "mt2620",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/7 + 2/2 işleminin sonucu kaçtır?",
+  "options": [
+   "10/14",
+   "12/7",
+   "7/14",
+   "25/14",
+   "7/9"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 12/7."
+ },
+ {
+  "id": "mt2621",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 111 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "666",
+   "555",
+   "444",
+   "116",
+   "556"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 555."
+ },
+ {
+  "id": "mt2622",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %40 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1201",
+   "2200",
+   "400",
+   "1200",
+   "2400"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 1000·40·3/100 = 1200."
+ },
+ {
+  "id": "mt2623",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 16, fiziği 20 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "36",
+   "30",
+   "43",
+   "9",
+   "29"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 16+20−7 = 29."
+ },
+ {
+  "id": "mt2624",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-9| + |20| işleminin sonucu kaçtır?",
+  "options": [
+   "11",
+   "29",
+   "30",
+   "180",
+   "28"
+  ],
+  "answer": 1,
+  "explanation": "|-9| = 9, |20| = 20."
+ },
+ {
+  "id": "mt2625",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-1 < x < 16 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "17",
+   "18"
+  ],
+  "answer": 1,
+  "explanation": "-1 ile 16 arasında 16 tam sayı vardır."
+ },
+ {
+  "id": "mt2626",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 12 yaşında, babası 68 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "68",
+   "12",
+   "57",
+   "80",
+   "56"
+  ],
+  "answer": 4,
+  "explanation": "68 − 12 = 56."
+ },
+ {
+  "id": "mt2627",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 2 kırmızı, 9 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "2/11",
+   "2/12",
+   "9/11",
+   "3/11",
+   "2/9"
+  ],
+  "answer": 0,
+  "explanation": "2/11 olasılığı verir."
+ },
+ {
+  "id": "mt2628",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 5 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "18",
+   "19",
+   "12",
+   "21",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "4 + 15 = 19."
+ },
+ {
+  "id": "mt2629",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "66 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "0",
+   "1",
+   "10",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "66 sayısı 3'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2630",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/9 = x/99 orantısında x kaçtır?",
+  "options": [
+   "66",
+   "55",
+   "99",
+   "14",
+   "56"
+  ],
+  "answer": 1,
+  "explanation": "x = 5·99/9 = 55."
+ },
+ {
+  "id": "mt2631",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/2 + 2/5 işleminin sonucu kaçtır?",
+  "options": [
+   "17/5",
+   "12/10",
+   "8/7",
+   "8/10",
+   "35/10"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 17/5."
+ },
+ {
+  "id": "mt2632",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %40 basit faizle 1 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "7000",
+   "2000",
+   "4000",
+   "2001",
+   "1999"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 5000·40·1/100 = 2000."
+ },
+ {
+  "id": "mt2633",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 21, fiziği 20 öğrenci seviyor. İkisini de seven 10 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "41",
+   "11",
+   "31",
+   "32",
+   "51"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 21+20−10 = 31."
+ },
+ {
+  "id": "mt2634",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√25 değeri kaçtır?",
+  "options": [
+   "6",
+   "4",
+   "25",
+   "5",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "5² = 25."
+ },
+ {
+  "id": "mt2635",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-15| + |18| işleminin sonucu kaçtır?",
+  "options": [
+   "270",
+   "3",
+   "32",
+   "33",
+   "34"
+  ],
+  "answer": 3,
+  "explanation": "|-15| = 15, |18| = 18."
+ },
+ {
+  "id": "mt2636",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "3 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "19",
+   "18",
+   "21",
+   "22",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "3 ile 24 arasında 20 tam sayı vardır."
+ },
+ {
+  "id": "mt2637",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 37 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "10",
+   "28",
+   "47",
+   "37",
+   "27"
+  ],
+  "answer": 4,
+  "explanation": "37 − 10 = 27."
+ },
+ {
+  "id": "mt2638",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 9 kırmızı, 5 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "9/14",
+   "9/5",
+   "10/14",
+   "9/15",
+   "5/14"
+  ],
+  "answer": 0,
+  "explanation": "9/14 olasılığı verir."
+ },
+ {
+  "id": "mt2639",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "4² + 5 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "45",
+   "26",
+   "42",
+   "41",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "16 + 25 = 41."
+ },
+ {
+  "id": "mt2640",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "154 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "1",
+   "6",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "154 sayısı 7'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2641",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/9 = x/108 orantısında x kaçtır?",
+  "options": [
+   "95",
+   "17",
+   "96",
+   "97",
+   "108"
+  ],
+  "answer": 2,
+  "explanation": "x = 8·108/9 = 96."
+ },
+ {
+  "id": "mt2642",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %40 basit faizle 4 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "16000",
+   "32000",
+   "26000",
+   "16001",
+   "4000"
+  ],
+  "answer": 0,
+  "explanation": "Faiz = 10000·40·4/100 = 16000."
+ },
+ {
+  "id": "mt2643",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 26, fiziği 24 öğrenci seviyor. İkisini de seven 5 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "46",
+   "55",
+   "45",
+   "50",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 26+24−5 = 45."
+ },
+ {
+  "id": "mt2644",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√100 değeri kaçtır?",
+  "options": [
+   "20",
+   "9",
+   "100",
+   "11",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "10² = 100."
+ },
+ {
+  "id": "mt2645",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-12| + |9| işleminin sonucu kaçtır?",
+  "options": [
+   "108",
+   "20",
+   "21",
+   "3",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "|-12| = 12, |9| = 9."
+ },
+ {
+  "id": "mt2646",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "5 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "4",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "5 ile 12 arasında 6 tam sayı vardır."
+ },
+ {
+  "id": "mt2647",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 4 yaşında, babası 25 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "25",
+   "29",
+   "21",
+   "4",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "25 − 4 = 21."
+ },
+ {
+  "id": "mt2648",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 9 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "9/11",
+   "2/11",
+   "10/11",
+   "9/2",
+   "9/12"
+  ],
+  "answer": 0,
+  "explanation": "9/11 olasılığı verir."
+ },
+ {
+  "id": "mt2649",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 2 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "67",
+   "10",
+   "66",
+   "65",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "64 + 2 = 66."
+ },
+ {
+  "id": "mt2650",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "110 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "110 sayısı 5'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2651",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/2 = x/10 orantısında x kaçtır?",
+  "options": [
+   "11",
+   "10",
+   "9",
+   "15",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "x = 2·10/2 = 10."
+ },
+ {
+  "id": "mt2652",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 59 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "119",
+   "118",
+   "177",
+   "61",
+   "59"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 118."
+ },
+ {
+  "id": "mt2653",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %30 basit faizle 1 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1499",
+   "1500",
+   "6500",
+   "3000",
+   "1501"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 5000·30·1/100 = 1500."
+ },
+ {
+  "id": "mt2654",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 15 öğrenci seviyor. İkisini de seven 5 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "35",
+   "30",
+   "26",
+   "10",
+   "25"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 15+15−5 = 25."
+ },
+ {
+  "id": "mt2655",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-3 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "11",
+   "8",
+   "12",
+   "10",
+   "9"
+  ],
+  "answer": 3,
+  "explanation": "-3 ile 8 arasında 10 tam sayı vardır."
+ },
+ {
+  "id": "mt2656",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 12 yaşında, babası 45 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "33",
+   "57",
+   "45",
+   "12",
+   "34"
+  ],
+  "answer": 0,
+  "explanation": "45 − 12 = 33."
+ },
+ {
+  "id": "mt2657",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 6 kırmızı, 9 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "9/15",
+   "6/16",
+   "6/9",
+   "2/5",
+   "7/15"
+  ],
+  "answer": 3,
+  "explanation": "6/15 olasılığı verir."
+ },
+ {
+  "id": "mt2658",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 3 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "61",
+   "40",
+   "26",
+   "62",
+   "56"
+  ],
+  "answer": 0,
+  "explanation": "49 + 12 = 61."
+ },
+ {
+  "id": "mt2659",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "66 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "10",
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "66 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2660",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/4 = x/20 orantısında x kaçtır?",
+  "options": [
+   "31",
+   "30",
+   "20",
+   "10",
+   "35"
+  ],
+  "answer": 1,
+  "explanation": "x = 6·20/4 = 30."
+ },
+ {
+  "id": "mt2661",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/8 + 4/3 işleminin sonucu kaçtır?",
+  "options": [
+   "5/11",
+   "4/24",
+   "36/24",
+   "35/24",
+   "5/24"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 35/24."
+ },
+ {
+  "id": "mt2662",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 63 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "378",
+   "69",
+   "315",
+   "441",
+   "379"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 378."
+ },
+ {
+  "id": "mt2663",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %10 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "400",
+   "401",
+   "800",
+   "200",
+   "2400"
+  ],
+  "answer": 0,
+  "explanation": "Faiz = 2000·10·2/100 = 400."
+ },
+ {
+  "id": "mt2664",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 32, fiziği 16 öğrenci seviyor. İkisini de seven 8 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "41",
+   "48",
+   "24",
+   "40",
+   "56"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 32+16−8 = 40."
+ },
+ {
+  "id": "mt2665",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√529 değeri kaçtır?",
+  "options": [
+   "23",
+   "529",
+   "22",
+   "24",
+   "46"
+  ],
+  "answer": 0,
+  "explanation": "23² = 529."
+ },
+ {
+  "id": "mt2666",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-10| + |19| işleminin sonucu kaçtır?",
+  "options": [
+   "29",
+   "30",
+   "9",
+   "28",
+   "190"
+  ],
+  "answer": 0,
+  "explanation": "|-10| = 10, |19| = 19."
+ },
+ {
+  "id": "mt2667",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-3 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "25",
+   "26",
+   "28",
+   "24",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "-3 ile 24 arasında 26 tam sayı vardır."
+ },
+ {
+  "id": "mt2668",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 45 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "10",
+   "45",
+   "35",
+   "36",
+   "55"
+  ],
+  "answer": 2,
+  "explanation": "45 − 10 = 35."
+ },
+ {
+  "id": "mt2669",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 3 kırmızı, 4 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "3/8",
+   "4/7",
+   "3/4",
+   "3/7",
+   "4/3"
+  ],
+  "answer": 3,
+  "explanation": "3/7 olasılığı verir."
+ },
+ {
+  "id": "mt2670",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 8 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "33",
+   "18",
+   "32",
+   "34",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "25 + 8 = 33."
+ },
+ {
+  "id": "mt2671",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "231 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "2",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "231 sayısı 7'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2672",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/7 = x/28 orantısında x kaçtır?",
+  "options": [
+   "9",
+   "12",
+   "8",
+   "28",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "x = 2·28/7 = 8."
+ },
+ {
+  "id": "mt2673",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/6 + 3/5 işleminin sonucu kaçtır?",
+  "options": [
+   "5/30",
+   "14/15",
+   "5/11",
+   "29/30",
+   "6/30"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 14/15."
+ },
+ {
+  "id": "mt2674",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 38 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "44",
+   "228",
+   "190",
+   "266",
+   "229"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 228."
+ },
+ {
+  "id": "mt2675",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %10 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "100",
+   "301",
+   "1300",
+   "600",
+   "300"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 1000·10·3/100 = 300."
+ },
+ {
+  "id": "mt2676",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 35 öğrenci seviyor. İkisini de seven 5 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "45",
+   "55",
+   "46",
+   "10",
+   "50"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 15+35−5 = 45."
+ },
+ {
+  "id": "mt2677",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√49 değeri kaçtır?",
+  "options": [
+   "49",
+   "6",
+   "14",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "7² = 49."
+ },
+ {
+  "id": "mt2678",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-20| + |17| işleminin sonucu kaçtır?",
+  "options": [
+   "340",
+   "3",
+   "37",
+   "36",
+   "38"
+  ],
+  "answer": 2,
+  "explanation": "|-20| = 20, |17| = 17."
+ },
+ {
+  "id": "mt2679",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "4 < x < 21 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "15",
+   "17",
+   "16",
+   "18",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "4 ile 21 arasında 16 tam sayı vardır."
+ },
+ {
+  "id": "mt2680",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 3 yaşında, babası 17 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "20",
+   "14",
+   "17",
+   "3",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "17 − 3 = 14."
+ },
+ {
+  "id": "mt2681",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 5 kırmızı, 3 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "5/9",
+   "5/8",
+   "5/3",
+   "6/8",
+   "3/8"
+  ],
+  "answer": 1,
+  "explanation": "5/8 olasılığı verir."
+ },
+ {
+  "id": "mt2682",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 5 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "40",
+   "46",
+   "30",
+   "34",
+   "45"
+  ],
+  "answer": 4,
+  "explanation": "25 + 20 = 45."
+ },
+ {
+  "id": "mt2683",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "308 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "10",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "308 sayısı 4'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2684",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/3 = x/18 orantısında x kaçtır?",
+  "options": [
+   "18",
+   "48",
+   "54",
+   "49",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "x = 8·18/3 = 48."
+ },
+ {
+  "id": "mt2685",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/6 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "1/24",
+   "11/24",
+   "2/24",
+   "5/12",
+   "2/10"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 5/12."
+ },
+ {
+  "id": "mt2686",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 68 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "408",
+   "409",
+   "74",
+   "476",
+   "340"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 408."
+ },
+ {
+  "id": "mt2687",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %40 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "15000",
+   "20000",
+   "10001",
+   "10000",
+   "2000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 5000·40·5/100 = 10000."
+ },
+ {
+  "id": "mt2688",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 26, fiziği 13 öğrenci seviyor. İkisini de seven 9 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "39",
+   "48",
+   "30",
+   "31",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 26+13−9 = 30."
+ },
+ {
+  "id": "mt2689",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-14| + |7| işleminin sonucu kaçtır?",
+  "options": [
+   "98",
+   "7",
+   "22",
+   "20",
+   "21"
+  ],
+  "answer": 4,
+  "explanation": "|-14| = 14, |7| = 7."
+ },
+ {
+  "id": "mt2690",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2 < x < 24 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "19",
+   "22",
+   "20",
+   "21",
+   "23"
+  ],
+  "answer": 3,
+  "explanation": "2 ile 24 arasında 21 tam sayı vardır."
+ },
+ {
+  "id": "mt2691",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 6 yaşında, babası 50 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "50",
+   "6",
+   "56",
+   "44",
+   "45"
+  ],
+  "answer": 3,
+  "explanation": "50 − 6 = 44."
+ },
+ {
+  "id": "mt2692",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 8 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "19",
+   "21",
+   "22",
+   "20",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "4 + 16 = 20."
+ },
+ {
+  "id": "mt2693",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "385 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "385 sayısı 5'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2694",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/3 = x/6 orantısında x kaçtır?",
+  "options": [
+   "17",
+   "11",
+   "18",
+   "6",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "x = 8·6/3 = 16."
+ },
+ {
+  "id": "mt2695",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/9 + 1/8 işleminin sonucu kaçtır?",
+  "options": [
+   "25/72",
+   "3/17",
+   "26/72",
+   "3/72",
+   "2/72"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 25/72."
+ },
+ {
+  "id": "mt2696",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 99 km hızla giden araç 4 saatte kaç km yol alır?",
+  "options": [
+   "396",
+   "103",
+   "495",
+   "297",
+   "397"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 396."
+ },
+ {
+  "id": "mt2697",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %40 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "2001",
+   "3000",
+   "4000",
+   "2000",
+   "400"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 1000·40·5/100 = 2000."
+ },
+ {
+  "id": "mt2698",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 5'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "10",
+   "20",
+   "15",
+   "25",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "n(n+1)/2 = 15."
+ },
+ {
+  "id": "mt2699",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 10, fiziği 35 öğrenci seviyor. İkisini de seven 14 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "32",
+   "30",
+   "59",
+   "45",
+   "31"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 10+35−14 = 31."
+ },
+ {
+  "id": "mt2700",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-17| + |5| işleminin sonucu kaçtır?",
+  "options": [
+   "12",
+   "22",
+   "23",
+   "85",
+   "21"
+  ],
+  "answer": 1,
+  "explanation": "|-17| = 17, |5| = 5."
+ },
+ {
+  "id": "mt2701",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-6 < x < 14 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "18",
+   "19",
+   "21",
+   "17",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "-6 ile 14 arasında 19 tam sayı vardır."
+ },
+ {
+  "id": "mt2702",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 11 yaşında, babası 85 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "11",
+   "85",
+   "75",
+   "96",
+   "74"
+  ],
+  "answer": 4,
+  "explanation": "85 − 11 = 74."
+ },
+ {
+  "id": "mt2703",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 8 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "36",
+   "40",
+   "35",
+   "37",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "4 + 32 = 36."
+ },
+ {
+  "id": "mt2704",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "165 sayısının 3 ile bölümünden kalan kaçtır?",
+  "options": [
+   "10",
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "165 sayısı 3'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2705",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/9 = x/45 orantısında x kaçtır?",
+  "options": [
+   "35",
+   "15",
+   "45",
+   "31",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "x = 6·45/9 = 30."
+ },
+ {
+  "id": "mt2706",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/3 + 2/9 işleminin sonucu kaçtır?",
+  "options": [
+   "5/9",
+   "2/27",
+   "16/27",
+   "3/27",
+   "3/12"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 5/9."
+ },
+ {
+  "id": "mt2707",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 87 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "89",
+   "175",
+   "261",
+   "174",
+   "87"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 174."
+ },
+ {
+  "id": "mt2708",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %20 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "2000",
+   "200",
+   "1001",
+   "999",
+   "1000"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 1000·20·5/100 = 1000."
+ },
+ {
+  "id": "mt2709",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 35, fiziği 24 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "53",
+   "66",
+   "28",
+   "52",
+   "59"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 35+24−7 = 52."
+ },
+ {
+  "id": "mt2710",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-1| + |2| işleminin sonucu kaçtır?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "|-1| = 1, |2| = 2."
+ },
+ {
+  "id": "mt2711",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-1 < x < 10 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "9",
+   "11",
+   "8",
+   "12",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "-1 ile 10 arasında 10 tam sayı vardır."
+ },
+ {
+  "id": "mt2712",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 6 yaşında, babası 34 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "6",
+   "34",
+   "40",
+   "28",
+   "29"
+  ],
+  "answer": 3,
+  "explanation": "34 − 6 = 28."
+ },
+ {
+  "id": "mt2713",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "7/2",
+   "8/9",
+   "7/10",
+   "2/9",
+   "7/9"
+  ],
+  "answer": 4,
+  "explanation": "7/9 olasılığı verir."
+ },
+ {
+  "id": "mt2714",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 4 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "45",
+   "44",
+   "34",
+   "30",
+   "46"
+  ],
+  "answer": 0,
+  "explanation": "25 + 20 = 45."
+ },
+ {
+  "id": "mt2715",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "396 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "3",
+   "1",
+   "2",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "396 sayısı 6'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2716",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/5 + 3/4 işleminin sonucu kaçtır?",
+  "options": [
+   "7/20",
+   "7/9",
+   "12/20",
+   "31/20",
+   "32/20"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 31/20."
+ },
+ {
+  "id": "mt2717",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 77 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "82",
+   "308",
+   "462",
+   "385",
+   "386"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 385."
+ },
+ {
+  "id": "mt2718",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %40 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "2401",
+   "4800",
+   "800",
+   "2400",
+   "4400"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 2000·40·3/100 = 2400."
+ },
+ {
+  "id": "mt2719",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 16, fiziği 28 öğrenci seviyor. İkisini de seven 6 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "10",
+   "39",
+   "38",
+   "50",
+   "44"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 16+28−6 = 38."
+ },
+ {
+  "id": "mt2720",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-12| + |12| işleminin sonucu kaçtır?",
+  "options": [
+   "144",
+   "24",
+   "25",
+   "23",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "|-12| = 12, |12| = 12."
+ },
+ {
+  "id": "mt2721",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "0 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "9",
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "0 ile 8 arasında 7 tam sayı vardır."
+ },
+ {
+  "id": "mt2722",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 35 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "29",
+   "35",
+   "42",
+   "28",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "35 − 7 = 28."
+ },
+ {
+  "id": "mt2723",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 5 kırmızı, 8 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "5/8",
+   "6/13",
+   "8/13",
+   "5/14",
+   "5/13"
+  ],
+  "answer": 4,
+  "explanation": "5/13 olasılığı verir."
+ },
+ {
+  "id": "mt2724",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "3² + 5 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "20",
+   "19",
+   "18",
+   "21",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "9 + 10 = 19."
+ },
+ {
+  "id": "mt2725",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "330 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "5",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "330 sayısı 6'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2726",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/8 = x/16 orantısında x kaçtır?",
+  "options": [
+   "16",
+   "13",
+   "12",
+   "10",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "x = 5·16/8 = 10."
+ },
+ {
+  "id": "mt2727",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/8 + 5/5 işleminin sonucu kaçtır?",
+  "options": [
+   "66/40",
+   "10/40",
+   "13/8",
+   "10/13",
+   "25/40"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 13/8."
+ },
+ {
+  "id": "mt2728",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 45 km hızla giden araç 8 saatte kaç km yol alır?",
+  "options": [
+   "361",
+   "315",
+   "405",
+   "53",
+   "360"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 360."
+ },
+ {
+  "id": "mt2729",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 8'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "28",
+   "72",
+   "64",
+   "44",
+   "36"
+  ],
+  "answer": 4,
+  "explanation": "n(n+1)/2 = 36."
+ },
+ {
+  "id": "mt2730",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 16, fiziği 33 öğrenci seviyor. İkisini de seven 13 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "37",
+   "3",
+   "62",
+   "36",
+   "49"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 16+33−13 = 36."
+ },
+ {
+  "id": "mt2731",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√256 değeri kaçtır?",
+  "options": [
+   "32",
+   "17",
+   "256",
+   "15",
+   "16"
+  ],
+  "answer": 4,
+  "explanation": "16² = 256."
+ },
+ {
+  "id": "mt2732",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-16| + |17| işleminin sonucu kaçtır?",
+  "options": [
+   "34",
+   "32",
+   "272",
+   "33",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "|-16| = 16, |17| = 17."
+ },
+ {
+  "id": "mt2733",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-8 < x < 17 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "25",
+   "22",
+   "23",
+   "24",
+   "26"
+  ],
+  "answer": 3,
+  "explanation": "-8 ile 17 arasında 24 tam sayı vardır."
+ },
+ {
+  "id": "mt2734",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 71 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "80",
+   "63",
+   "62",
+   "9",
+   "71"
+  ],
+  "answer": 2,
+  "explanation": "71 − 9 = 62."
+ },
+ {
+  "id": "mt2735",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 4 kırmızı, 3 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "4/8",
+   "5/7",
+   "3/7",
+   "4/3",
+   "4/7"
+  ],
+  "answer": 4,
+  "explanation": "4/7 olasılığı verir."
+ },
+ {
+  "id": "mt2736",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "6² + 7 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "33",
+   "46",
+   "57",
+   "58",
+   "39"
+  ],
+  "answer": 2,
+  "explanation": "36 + 21 = 57."
+ },
+ {
+  "id": "mt2737",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "198 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "10",
+   "0",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "198 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2738",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/5 = x/50 orantısında x kaçtır?",
+  "options": [
+   "100",
+   "91",
+   "14",
+   "90",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "x = 9·50/5 = 90."
+ },
+ {
+  "id": "mt2739",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/8 + 6/6 işleminin sonucu kaçtır?",
+  "options": [
+   "67/48",
+   "9/14",
+   "18/48",
+   "11/8",
+   "9/48"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 11/8."
+ },
+ {
+  "id": "mt2740",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 44 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "46",
+   "44",
+   "88",
+   "89",
+   "132"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 88."
+ },
+ {
+  "id": "mt2741",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %20 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "200",
+   "800",
+   "401",
+   "400",
+   "1400"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 1000·20·2/100 = 400."
+ },
+ {
+  "id": "mt2742",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 27, fiziği 11 öğrenci seviyor. İkisini de seven 12 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "50",
+   "26",
+   "27",
+   "38",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 27+11−12 = 26."
+ },
+ {
+  "id": "mt2743",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-4 < x < 9 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "11",
+   "12",
+   "10",
+   "14",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "-4 ile 9 arasında 12 tam sayı vardır."
+ },
+ {
+  "id": "mt2744",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 26 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "10",
+   "36",
+   "17",
+   "16",
+   "26"
+  ],
+  "answer": 3,
+  "explanation": "26 − 10 = 16."
+ },
+ {
+  "id": "mt2745",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 3 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "7/3",
+   "3/10",
+   "8/10",
+   "7/11",
+   "7/10"
+  ],
+  "answer": 4,
+  "explanation": "7/10 olasılığı verir."
+ },
+ {
+  "id": "mt2746",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 5 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "26",
+   "75",
+   "71",
+   "74",
+   "73"
+  ],
+  "answer": 3,
+  "explanation": "64 + 10 = 74."
+ },
+ {
+  "id": "mt2747",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "176 sayısının 8 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "7",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "176 sayısı 8'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2748",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/9 = x/54 orantısında x kaçtır?",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "18",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "x = 2·54/9 = 12."
+ },
+ {
+  "id": "mt2749",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/9 + 3/2 işleminin sonucu kaçtır?",
+  "options": [
+   "6/11",
+   "34/18",
+   "6/18",
+   "11/6",
+   "9/18"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 11/6."
+ },
+ {
+  "id": "mt2750",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 91 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "364",
+   "546",
+   "455",
+   "456",
+   "96"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 455."
+ },
+ {
+  "id": "mt2751",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 33 öğrenci seviyor. İkisini de seven 9 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "57",
+   "40",
+   "6",
+   "48",
+   "39"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 15+33−9 = 39."
+ },
+ {
+  "id": "mt2752",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-18| + |6| işleminin sonucu kaçtır?",
+  "options": [
+   "24",
+   "25",
+   "108",
+   "23",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "|-18| = 18, |6| = 6."
+ },
+ {
+  "id": "mt2753",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "5 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "0",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "5 ile 8 arasında 2 tam sayı vardır."
+ },
+ {
+  "id": "mt2754",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 11 yaşında, babası 62 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "11",
+   "73",
+   "51",
+   "62",
+   "52"
+  ],
+  "answer": 2,
+  "explanation": "62 − 11 = 51."
+ },
+ {
+  "id": "mt2755",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 4 kırmızı, 7 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "4/12",
+   "5/11",
+   "4/7",
+   "7/11",
+   "4/11"
+  ],
+  "answer": 4,
+  "explanation": "4/11 olasılığı verir."
+ },
+ {
+  "id": "mt2756",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "4² + 4 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "22",
+   "23",
+   "25",
+   "24",
+   "16"
+  ],
+  "answer": 3,
+  "explanation": "16 + 8 = 24."
+ },
+ {
+  "id": "mt2757",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/6 = x/18 orantısında x kaçtır?",
+  "options": [
+   "11",
+   "14",
+   "15",
+   "16",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "x = 5·18/6 = 15."
+ },
+ {
+  "id": "mt2758",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/3 + 6/5 işleminin sonucu kaçtır?",
+  "options": [
+   "39/15",
+   "10/8",
+   "24/15",
+   "38/15",
+   "10/15"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 38/15."
+ },
+ {
+  "id": "mt2759",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %20 basit faizle 4 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "3200",
+   "3600",
+   "1600",
+   "400",
+   "1601"
+  ],
+  "answer": 2,
+  "explanation": "Faiz = 2000·20·4/100 = 1600."
+ },
+ {
+  "id": "mt2760",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 21, fiziği 15 öğrenci seviyor. İkisini de seven 4 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "17",
+   "40",
+   "32",
+   "36",
+   "33"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 21+15−4 = 32."
+ },
+ {
+  "id": "mt2761",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-12| + |14| işleminin sonucu kaçtır?",
+  "options": [
+   "26",
+   "168",
+   "2",
+   "27",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "|-12| = 12, |14| = 14."
+ },
+ {
+  "id": "mt2762",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-6 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "18",
+   "17",
+   "16",
+   "15",
+   "19"
+  ],
+  "answer": 1,
+  "explanation": "-6 ile 12 arasında 17 tam sayı vardır."
+ },
+ {
+  "id": "mt2763",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 4 yaşında, babası 16 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "12",
+   "4",
+   "20",
+   "16",
+   "13"
+  ],
+  "answer": 0,
+  "explanation": "16 − 4 = 12."
+ },
+ {
+  "id": "mt2764",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "2² + 2 · 4 işleminin sonucu kaçtır?",
+  "options": [
+   "16",
+   "11",
+   "10",
+   "12",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "4 + 8 = 12."
+ },
+ {
+  "id": "mt2765",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/3 = x/21 orantısında x kaçtır?",
+  "options": [
+   "42",
+   "8",
+   "36",
+   "21",
+   "35"
+  ],
+  "answer": 4,
+  "explanation": "x = 5·21/3 = 35."
+ },
+ {
+  "id": "mt2766",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/5 + 3/2 işleminin sonucu kaçtır?",
+  "options": [
+   "20/10",
+   "5/10",
+   "5/7",
+   "6/10",
+   "19/10"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 19/10."
+ },
+ {
+  "id": "mt2767",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 103 km hızla giden araç 8 saatte kaç km yol alır?",
+  "options": [
+   "111",
+   "721",
+   "825",
+   "824",
+   "927"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 824."
+ },
+ {
+  "id": "mt2768",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %30 basit faizle 5 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1501",
+   "2500",
+   "300",
+   "1500",
+   "3000"
+  ],
+  "answer": 3,
+  "explanation": "Faiz = 1000·30·5/100 = 1500."
+ },
+ {
+  "id": "mt2769",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 24, fiziği 17 öğrenci seviyor. İkisini de seven 10 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "31",
+   "51",
+   "41",
+   "32",
+   "14"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 24+17−10 = 31."
+ },
+ {
+  "id": "mt2770",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-8| + |19| işleminin sonucu kaçtır?",
+  "options": [
+   "152",
+   "11",
+   "28",
+   "27",
+   "26"
+  ],
+  "answer": 3,
+  "explanation": "|-8| = 8, |19| = 19."
+ },
+ {
+  "id": "mt2771",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-5 < x < 9 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "14",
+   "13",
+   "12",
+   "15",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "-5 ile 9 arasında 13 tam sayı vardır."
+ },
+ {
+  "id": "mt2772",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 4 yaşında, babası 34 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "38",
+   "30",
+   "31",
+   "4",
+   "34"
+  ],
+  "answer": 1,
+  "explanation": "34 − 4 = 30."
+ },
+ {
+  "id": "mt2773",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "6² + 5 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "47",
+   "43",
+   "22",
+   "45",
+   "46"
+  ],
+  "answer": 4,
+  "explanation": "36 + 10 = 46."
+ },
+ {
+  "id": "mt2774",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "891 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "8",
+   "0",
+   "2",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "891 sayısı 9'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2775",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/8 = x/64 orantısında x kaçtır?",
+  "options": [
+   "17",
+   "64",
+   "72",
+   "80",
+   "73"
+  ],
+  "answer": 2,
+  "explanation": "x = 9·64/8 = 72."
+ },
+ {
+  "id": "mt2776",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/4 + 3/8 işleminin sonucu kaçtır?",
+  "options": [
+   "8/32",
+   "8/12",
+   "15/32",
+   "13/8",
+   "53/32"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 13/8."
+ },
+ {
+  "id": "mt2777",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 60 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "301",
+   "360",
+   "300",
+   "240",
+   "65"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 300."
+ },
+ {
+  "id": "mt2778",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %30 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "600",
+   "1801",
+   "3600",
+   "3800",
+   "1800"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 2000·30·3/100 = 1800."
+ },
+ {
+  "id": "mt2779",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 30, fiziği 38 öğrenci seviyor. İkisini de seven 15 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "54",
+   "15",
+   "68",
+   "83",
+   "53"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 30+38−15 = 53."
+ },
+ {
+  "id": "mt2780",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-10| + |10| işleminin sonucu kaçtır?",
+  "options": [
+   "21",
+   "0",
+   "20",
+   "100",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "|-10| = 10, |10| = 10."
+ },
+ {
+  "id": "mt2781",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "3 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "3 ile 8 arasında 4 tam sayı vardır."
+ },
+ {
+  "id": "mt2782",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 62 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "8",
+   "54",
+   "62",
+   "70",
+   "55"
+  ],
+  "answer": 1,
+  "explanation": "62 − 8 = 54."
+ },
+ {
+  "id": "mt2783",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 9 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "63",
+   "126",
+   "95",
+   "90",
+   "127"
+  ],
+  "answer": 1,
+  "explanation": "81 + 45 = 126."
+ },
+ {
+  "id": "mt2784",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "693 sayısının 7 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "693 sayısı 7'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2785",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "9/8 = x/96 orantısında x kaçtır?",
+  "options": [
+   "120",
+   "109",
+   "96",
+   "108",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "x = 9·96/8 = 108."
+ },
+ {
+  "id": "mt2786",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 84 km hızla giden araç 3 saatte kaç km yol alır?",
+  "options": [
+   "168",
+   "252",
+   "87",
+   "253",
+   "336"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 252."
+ },
+ {
+  "id": "mt2787",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %40 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "6001",
+   "11000",
+   "2000",
+   "12000",
+   "6000"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 5000·40·3/100 = 6000."
+ },
+ {
+  "id": "mt2788",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A ustası 2 günde, B ustası 2 günde yapıyor. İkisi birlikte kaç günde yapar?",
+  "options": [
+   "0",
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "1/2 + 1/2 toplam hızıdır; 1 gün."
+ },
+ {
+  "id": "mt2789",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 26, fiziği 13 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "37",
+   "39",
+   "38",
+   "24",
+   "41"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 26+13−2 = 37."
+ },
+ {
+  "id": "mt2790",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-14| + |8| işleminin sonucu kaçtır?",
+  "options": [
+   "6",
+   "21",
+   "22",
+   "23",
+   "112"
+  ],
+  "answer": 2,
+  "explanation": "|-14| = 14, |8| = 8."
+ },
+ {
+  "id": "mt2791",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-5 < x < 19 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "23",
+   "24",
+   "21",
+   "25",
+   "22"
+  ],
+  "answer": 0,
+  "explanation": "-5 ile 19 arasında 23 tam sayı vardır."
+ },
+ {
+  "id": "mt2792",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 59 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "8",
+   "67",
+   "52",
+   "59",
+   "51"
+  ],
+  "answer": 4,
+  "explanation": "59 − 8 = 51."
+ },
+ {
+  "id": "mt2793",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 9 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "54",
+   "108",
+   "45",
+   "93",
+   "109"
+  ],
+  "answer": 1,
+  "explanation": "81 + 27 = 108."
+ },
+ {
+  "id": "mt2794",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/2 = x/18 orantısında x kaçtır?",
+  "options": [
+   "17",
+   "4",
+   "18",
+   "27",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "x = 2·18/2 = 18."
+ },
+ {
+  "id": "mt2795",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/2 + 1/5 işleminin sonucu kaçtır?",
+  "options": [
+   "6/10",
+   "7/7",
+   "16/5",
+   "7/10",
+   "33/10"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 16/5."
+ },
+ {
+  "id": "mt2796",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 59 km hızla giden araç 4 saatte kaç km yol alır?",
+  "options": [
+   "295",
+   "237",
+   "177",
+   "236",
+   "63"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 236."
+ },
+ {
+  "id": "mt2797",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %20 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "2000",
+   "4000",
+   "14000",
+   "4001",
+   "8000"
+  ],
+  "answer": 1,
+  "explanation": "Faiz = 10000·20·2/100 = 4000."
+ },
+ {
+  "id": "mt2798",
+  "subject": "matematik",
+  "topic": "İşçi Problemleri",
+  "q": "Bir işi A ustası 6 günde, B ustası 6 günde yapıyor. İkisi birlikte kaç günde yapar?",
+  "options": [
+   "3",
+   "6",
+   "12",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "1/6 + 1/6 toplam hızıdır; 3 gün."
+ },
+ {
+  "id": "mt2799",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 21, fiziği 19 öğrenci seviyor. İkisini de seven 10 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "40",
+   "31",
+   "11",
+   "50",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 21+19−10 = 30."
+ },
+ {
+  "id": "mt2800",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-15| + |3| işleminin sonucu kaçtır?",
+  "options": [
+   "18",
+   "45",
+   "17",
+   "12",
+   "19"
+  ],
+  "answer": 0,
+  "explanation": "|-15| = 15, |3| = 3."
+ },
+ {
+  "id": "mt2801",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-2 < x < 23 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "26",
+   "23",
+   "24",
+   "25",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "-2 ile 23 arasında 24 tam sayı vardır."
+ },
+ {
+  "id": "mt2802",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 56 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "9",
+   "65",
+   "47",
+   "56",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "56 − 9 = 47."
+ },
+ {
+  "id": "mt2803",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "8² + 8 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "71",
+   "16",
+   "72",
+   "24",
+   "73"
+  ],
+  "answer": 2,
+  "explanation": "64 + 8 = 72."
+ },
+ {
+  "id": "mt2804",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/2 = x/8 orantısında x kaçtır?",
+  "options": [
+   "24",
+   "28",
+   "25",
+   "8",
+   "23"
+  ],
+  "answer": 0,
+  "explanation": "x = 6·8/2 = 24."
+ },
+ {
+  "id": "mt2805",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/2 + 5/7 işleminin sonucu kaçtır?",
+  "options": [
+   "19/7",
+   "9/14",
+   "20/14",
+   "39/14",
+   "9/9"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 19/7."
+ },
+ {
+  "id": "mt2806",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 40 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "200",
+   "280",
+   "241",
+   "46",
+   "240"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 240."
+ },
+ {
+  "id": "mt2807",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 15'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "225",
+   "120",
+   "240",
+   "105",
+   "135"
+  ],
+  "answer": 1,
+  "explanation": "n(n+1)/2 = 120."
+ },
+ {
+  "id": "mt2808",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 40, fiziği 17 öğrenci seviyor. İkisini de seven 5 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "57",
+   "35",
+   "62",
+   "52",
+   "53"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 40+17−5 = 52."
+ },
+ {
+  "id": "mt2809",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-7 < x < 14 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "18",
+   "20",
+   "19",
+   "21",
+   "22"
+  ],
+  "answer": 1,
+  "explanation": "-7 ile 14 arasında 20 tam sayı vardır."
+ },
+ {
+  "id": "mt2810",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 60 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "60",
+   "52",
+   "53",
+   "68",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "60 − 8 = 52."
+ },
+ {
+  "id": "mt2811",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 6 kırmızı, 7 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "6/7",
+   "7/6",
+   "6/14",
+   "6/13",
+   "7/13"
+  ],
+  "answer": 3,
+  "explanation": "6/13 olasılığı verir."
+ },
+ {
+  "id": "mt2812",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "5² + 5 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "33",
+   "30",
+   "40",
+   "41",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "25 + 15 = 40."
+ },
+ {
+  "id": "mt2813",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "594 sayısının 6 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "594 sayısı 6'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2814",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "3/3 = x/30 orantısında x kaçtır?",
+  "options": [
+   "6",
+   "31",
+   "29",
+   "40",
+   "30"
+  ],
+  "answer": 4,
+  "explanation": "x = 3·30/3 = 30."
+ },
+ {
+  "id": "mt2815",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/8 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "6/12",
+   "5/32",
+   "7/8",
+   "29/32",
+   "6/32"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 7/8."
+ },
+ {
+  "id": "mt2816",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 117 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "235",
+   "117",
+   "234",
+   "119",
+   "351"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 234."
+ },
+ {
+  "id": "mt2817",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %30 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1200",
+   "300",
+   "600",
+   "1600",
+   "601"
+  ],
+  "answer": 2,
+  "explanation": "Faiz = 1000·30·2/100 = 600."
+ },
+ {
+  "id": "mt2818",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 11, fiziği 36 öğrenci seviyor. İkisini de seven 14 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "61",
+   "47",
+   "32",
+   "34",
+   "33"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 11+36−14 = 33."
+ },
+ {
+  "id": "mt2819",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-8| + |2| işleminin sonucu kaçtır?",
+  "options": [
+   "10",
+   "6",
+   "9",
+   "16",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "|-8| = 8, |2| = 2."
+ },
+ {
+  "id": "mt2820",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-1 < x < 14 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "14",
+   "15",
+   "12",
+   "13",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "-1 ile 14 arasında 14 tam sayı vardır."
+ },
+ {
+  "id": "mt2821",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 50 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "50",
+   "44",
+   "7",
+   "57",
+   "43"
+  ],
+  "answer": 4,
+  "explanation": "50 − 7 = 43."
+ },
+ {
+  "id": "mt2822",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 4 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "87",
+   "26",
+   "88",
+   "90",
+   "89"
+  ],
+  "answer": 4,
+  "explanation": "81 + 8 = 89."
+ },
+ {
+  "id": "mt2823",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "110 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "10",
+   "0",
+   "2",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "110 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2824",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "7/7 = x/77 orantısında x kaçtır?",
+  "options": [
+   "76",
+   "77",
+   "78",
+   "88",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "x = 7·77/7 = 77."
+ },
+ {
+  "id": "mt2825",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "1/8 + 3/3 işleminin sonucu kaçtır?",
+  "options": [
+   "9/8",
+   "4/24",
+   "3/24",
+   "28/24",
+   "4/11"
+  ],
+  "answer": 0,
+  "explanation": "Paydalar eşitlenir: 9/8."
+ },
+ {
+  "id": "mt2826",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 32 km hızla giden araç 2 saatte kaç km yol alır?",
+  "options": [
+   "96",
+   "34",
+   "32",
+   "65",
+   "64"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 64."
+ },
+ {
+  "id": "mt2827",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 39, fiziği 22 öğrenci seviyor. İkisini de seven 3 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "61",
+   "64",
+   "59",
+   "36",
+   "58"
+  ],
+  "answer": 4,
+  "explanation": "|A∪B| = 39+22−3 = 58."
+ },
+ {
+  "id": "mt2828",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√900 değeri kaçtır?",
+  "options": [
+   "30",
+   "60",
+   "29",
+   "31",
+   "900"
+  ],
+  "answer": 0,
+  "explanation": "30² = 900."
+ },
+ {
+  "id": "mt2829",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-4| + |2| işleminin sonucu kaçtır?",
+  "options": [
+   "8",
+   "2",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "|-4| = 4, |2| = 2."
+ },
+ {
+  "id": "mt2830",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-1 < x < 18 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "19",
+   "18",
+   "20",
+   "16",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "-1 ile 18 arasında 18 tam sayı vardır."
+ },
+ {
+  "id": "mt2831",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 30 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "30",
+   "7",
+   "24",
+   "37",
+   "23"
+  ],
+  "answer": 4,
+  "explanation": "30 − 7 = 23."
+ },
+ {
+  "id": "mt2832",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "6² + 8 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "77",
+   "52",
+   "76",
+   "70",
+   "49"
+  ],
+  "answer": 2,
+  "explanation": "36 + 40 = 76."
+ },
+ {
+  "id": "mt2833",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "5/8 = x/24 orantısında x kaçtır?",
+  "options": [
+   "15",
+   "18",
+   "13",
+   "24",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "x = 5·24/8 = 15."
+ },
+ {
+  "id": "mt2834",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/6 + 2/4 işleminin sonucu kaçtır?",
+  "options": [
+   "6/24",
+   "29/24",
+   "6/10",
+   "8/24",
+   "7/6"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 7/6."
+ },
+ {
+  "id": "mt2835",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %20 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "600",
+   "1200",
+   "601",
+   "1600",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "Faiz = 1000·20·3/100 = 600."
+ },
+ {
+  "id": "mt2836",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 19, fiziği 34 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "12",
+   "60",
+   "46",
+   "53",
+   "47"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 19+34−7 = 46."
+ },
+ {
+  "id": "mt2837",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√9 değeri kaçtır?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "4",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "3² = 9."
+ },
+ {
+  "id": "mt2838",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-8| + |11| işleminin sonucu kaçtır?",
+  "options": [
+   "19",
+   "88",
+   "20",
+   "18",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "|-8| = 8, |11| = 11."
+ },
+ {
+  "id": "mt2839",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "4",
+   "7",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "2 ile 8 arasında 5 tam sayı vardır."
+ },
+ {
+  "id": "mt2840",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 11 yaşında, babası 84 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "73",
+   "95",
+   "74",
+   "84",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "84 − 11 = 73."
+ },
+ {
+  "id": "mt2841",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "154 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "10",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "154 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2842",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "4/6 = x/18 orantısında x kaçtır?",
+  "options": [
+   "12",
+   "15",
+   "13",
+   "10",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "x = 4·18/6 = 12."
+ },
+ {
+  "id": "mt2843",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/3 + 1/6 işleminin sonucu kaçtır?",
+  "options": [
+   "4/18",
+   "22/18",
+   "3/18",
+   "7/6",
+   "4/9"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 7/6."
+ },
+ {
+  "id": "mt2844",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 37 km hızla giden araç 3 saatte kaç km yol alır?",
+  "options": [
+   "112",
+   "111",
+   "40",
+   "74",
+   "148"
+  ],
+  "answer": 1,
+  "explanation": "Yol = hız · süre = 111."
+ },
+ {
+  "id": "mt2845",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "10000 TL anaparaya yıllık %10 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "12000",
+   "4000",
+   "1000",
+   "2001",
+   "2000"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 10000·10·2/100 = 2000."
+ },
+ {
+  "id": "mt2846",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 27, fiziği 20 öğrenci seviyor. İkisini de seven 7 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "40",
+   "47",
+   "41",
+   "20",
+   "54"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 27+20−7 = 40."
+ },
+ {
+  "id": "mt2847",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√576 değeri kaçtır?",
+  "options": [
+   "23",
+   "24",
+   "576",
+   "25",
+   "48"
+  ],
+  "answer": 1,
+  "explanation": "24² = 576."
+ },
+ {
+  "id": "mt2848",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-9 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "21",
+   "19",
+   "18",
+   "20",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "-9 ile 12 arasında 20 tam sayı vardır."
+ },
+ {
+  "id": "mt2849",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 3 kırmızı, 6 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "1/3",
+   "4/9",
+   "3/6",
+   "3/10",
+   "6/9"
+  ],
+  "answer": 0,
+  "explanation": "3/9 olasılığı verir."
+ },
+ {
+  "id": "mt2850",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "3² + 2 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "14",
+   "13",
+   "12",
+   "10",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "9 + 4 = 13."
+ },
+ {
+  "id": "mt2851",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/4 = x/40 orantısında x kaçtır?",
+  "options": [
+   "20",
+   "40",
+   "6",
+   "30",
+   "21"
+  ],
+  "answer": 0,
+  "explanation": "x = 2·40/4 = 20."
+ },
+ {
+  "id": "mt2852",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/8 + 3/7 işleminin sonucu kaçtır?",
+  "options": [
+   "12/56",
+   "7/15",
+   "7/56",
+   "53/56",
+   "13/14"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 13/14."
+ },
+ {
+  "id": "mt2853",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 69 km hızla giden araç 8 saatte kaç km yol alır?",
+  "options": [
+   "77",
+   "553",
+   "552",
+   "483",
+   "621"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 552."
+ },
+ {
+  "id": "mt2854",
+  "subject": "matematik",
+  "topic": "Sayı Dizileri",
+  "q": "1'den 3'e kadar doğal sayıların toplamı kaçtır?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "12",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "n(n+1)/2 = 6."
+ },
+ {
+  "id": "mt2855",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 26, fiziği 40 öğrenci seviyor. İkisini de seven 9 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "66",
+   "75",
+   "57",
+   "58",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 26+40−9 = 57."
+ },
+ {
+  "id": "mt2856",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-18| + |5| işleminin sonucu kaçtır?",
+  "options": [
+   "13",
+   "24",
+   "22",
+   "23",
+   "90"
+  ],
+  "answer": 3,
+  "explanation": "|-18| = 18, |5| = 5."
+ },
+ {
+  "id": "mt2857",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-6 < x < 13 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "18",
+   "17",
+   "20",
+   "19",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "-6 ile 13 arasında 18 tam sayı vardır."
+ },
+ {
+  "id": "mt2858",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 10 yaşında, babası 49 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "39",
+   "49",
+   "40",
+   "10",
+   "59"
+  ],
+  "answer": 0,
+  "explanation": "49 − 10 = 39."
+ },
+ {
+  "id": "mt2859",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 4 kırmızı, 2 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "2/3",
+   "5/6",
+   "4/2",
+   "2/6",
+   "4/7"
+  ],
+  "answer": 0,
+  "explanation": "4/6 olasılığı verir."
+ },
+ {
+  "id": "mt2860",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "3² + 5 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "23",
+   "17",
+   "21",
+   "24",
+   "25"
+  ],
+  "answer": 3,
+  "explanation": "9 + 15 = 24."
+ },
+ {
+  "id": "mt2861",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "3/3 = x/24 orantısında x kaçtır?",
+  "options": [
+   "23",
+   "32",
+   "24",
+   "25",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "x = 3·24/3 = 24."
+ },
+ {
+  "id": "mt2862",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/6 + 2/8 işleminin sonucu kaçtır?",
+  "options": [
+   "8/14",
+   "12/48",
+   "8/48",
+   "5/4",
+   "61/48"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 5/4."
+ },
+ {
+  "id": "mt2863",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 94 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "100",
+   "470",
+   "564",
+   "658",
+   "565"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 564."
+ },
+ {
+  "id": "mt2864",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 10, fiziği 24 öğrenci seviyor. İkisini de seven 8 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "2",
+   "26",
+   "27",
+   "34",
+   "42"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 10+24−8 = 26."
+ },
+ {
+  "id": "mt2865",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "5 < x < 11 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "7",
+   "3",
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "5 ile 11 arasında 5 tam sayı vardır."
+ },
+ {
+  "id": "mt2866",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 3 yaşında, babası 34 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "34",
+   "3",
+   "32",
+   "31",
+   "37"
+  ],
+  "answer": 3,
+  "explanation": "34 − 3 = 31."
+ },
+ {
+  "id": "mt2867",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 3 kırmızı, 5 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "4/8",
+   "3/5",
+   "5/8",
+   "3/9",
+   "3/8"
+  ],
+  "answer": 4,
+  "explanation": "3/8 olasılığı verir."
+ },
+ {
+  "id": "mt2868",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 9 · 1 işleminin sonucu kaçtır?",
+  "options": [
+   "27",
+   "18",
+   "91",
+   "89",
+   "90"
+  ],
+  "answer": 4,
+  "explanation": "81 + 9 = 90."
+ },
+ {
+  "id": "mt2869",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "176 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "0",
+   "3",
+   "2",
+   "1",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "176 sayısı 4'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2870",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "4/7 = x/42 orantısında x kaçtır?",
+  "options": [
+   "24",
+   "30",
+   "11",
+   "25",
+   "42"
+  ],
+  "answer": 0,
+  "explanation": "x = 4·42/7 = 24."
+ },
+ {
+  "id": "mt2871",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/8 + 5/9 işleminin sonucu kaçtır?",
+  "options": [
+   "20/72",
+   "9/17",
+   "9/72",
+   "77/72",
+   "19/18"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 19/18."
+ },
+ {
+  "id": "mt2872",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 42 km hızla giden araç 6 saatte kaç km yol alır?",
+  "options": [
+   "48",
+   "210",
+   "253",
+   "252",
+   "294"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 252."
+ },
+ {
+  "id": "mt2873",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "5000 TL anaparaya yıllık %40 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "4001",
+   "9000",
+   "4000",
+   "2000",
+   "8000"
+  ],
+  "answer": 2,
+  "explanation": "Faiz = 5000·40·2/100 = 4000."
+ },
+ {
+  "id": "mt2874",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 34, fiziği 29 öğrenci seviyor. İkisini de seven 15 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "19",
+   "48",
+   "63",
+   "78",
+   "49"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 34+29−15 = 48."
+ },
+ {
+  "id": "mt2875",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-5| + |10| işleminin sonucu kaçtır?",
+  "options": [
+   "15",
+   "5",
+   "16",
+   "14",
+   "50"
+  ],
+  "answer": 0,
+  "explanation": "|-5| = 5, |10| = 10."
+ },
+ {
+  "id": "mt2876",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-6 < x < 21 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "26",
+   "28",
+   "24",
+   "27",
+   "25"
+  ],
+  "answer": 0,
+  "explanation": "-6 ile 21 arasında 26 tam sayı vardır."
+ },
+ {
+  "id": "mt2877",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 8 yaşında, babası 51 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "44",
+   "59",
+   "43",
+   "8",
+   "51"
+  ],
+  "answer": 2,
+  "explanation": "51 − 8 = 43."
+ },
+ {
+  "id": "mt2878",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 4 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "70",
+   "55",
+   "58",
+   "69",
+   "34"
+  ],
+  "answer": 3,
+  "explanation": "49 + 20 = 69."
+ },
+ {
+  "id": "mt2879",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "220 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "220 sayısı 5'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2880",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "2/6 = x/36 orantısında x kaçtır?",
+  "options": [
+   "13",
+   "18",
+   "12",
+   "8",
+   "36"
+  ],
+  "answer": 2,
+  "explanation": "x = 2·36/6 = 12."
+ },
+ {
+  "id": "mt2881",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "2/4 + 6/3 işleminin sonucu kaçtır?",
+  "options": [
+   "8/12",
+   "12/12",
+   "5/2",
+   "31/12",
+   "8/7"
+  ],
+  "answer": 2,
+  "explanation": "Paydalar eşitlenir: 5/2."
+ },
+ {
+  "id": "mt2882",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 37 km hızla giden araç 4 saatte kaç km yol alır?",
+  "options": [
+   "185",
+   "149",
+   "41",
+   "111",
+   "148"
+  ],
+  "answer": 4,
+  "explanation": "Yol = hız · süre = 148."
+ },
+ {
+  "id": "mt2883",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 10, fiziği 21 öğrenci seviyor. İkisini de seven 14 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "17",
+   "31",
+   "45",
+   "16",
+   "18"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 10+21−14 = 17."
+ },
+ {
+  "id": "mt2884",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-17| + |18| işleminin sonucu kaçtır?",
+  "options": [
+   "34",
+   "36",
+   "35",
+   "306",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "|-17| = 17, |18| = 18."
+ },
+ {
+  "id": "mt2885",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-4 < x < 22 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "26",
+   "27",
+   "24",
+   "25",
+   "23"
+  ],
+  "answer": 3,
+  "explanation": "-4 ile 22 arasında 25 tam sayı vardır."
+ },
+ {
+  "id": "mt2886",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 48 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "7",
+   "48",
+   "42",
+   "41",
+   "55"
+  ],
+  "answer": 3,
+  "explanation": "48 − 7 = 41."
+ },
+ {
+  "id": "mt2887",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 7 kırmızı, 5 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "5/12",
+   "8/12",
+   "7/13",
+   "7/5",
+   "7/12"
+  ],
+  "answer": 4,
+  "explanation": "7/12 olasılığı verir."
+ },
+ {
+  "id": "mt2888",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "330 sayısının 5 ile bölümünden kalan kaçtır?",
+  "options": [
+   "4",
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "330 sayısı 5'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2889",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/9 = x/27 orantısında x kaçtır?",
+  "options": [
+   "27",
+   "18",
+   "21",
+   "19",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "x = 6·27/9 = 18."
+ },
+ {
+  "id": "mt2890",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/7 + 2/9 işleminin sonucu kaçtır?",
+  "options": [
+   "8/63",
+   "6/16",
+   "6/63",
+   "50/63",
+   "51/63"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 50/63."
+ },
+ {
+  "id": "mt2891",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 38 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "266",
+   "267",
+   "304",
+   "45",
+   "228"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 266."
+ },
+ {
+  "id": "mt2892",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 30, fiziği 28 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "56",
+   "60",
+   "58",
+   "57",
+   "28"
+  ],
+  "answer": 0,
+  "explanation": "|A∪B| = 30+28−2 = 56."
+ },
+ {
+  "id": "mt2893",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-11| + |10| işleminin sonucu kaçtır?",
+  "options": [
+   "20",
+   "110",
+   "1",
+   "21",
+   "22"
+  ],
+  "answer": 3,
+  "explanation": "|-11| = 11, |10| = 10."
+ },
+ {
+  "id": "mt2894",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-2 < x < 8 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "8",
+   "7",
+   "10",
+   "9",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "-2 ile 8 arasında 9 tam sayı vardır."
+ },
+ {
+  "id": "mt2895",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 41 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "9",
+   "41",
+   "32",
+   "33",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "41 − 9 = 32."
+ },
+ {
+  "id": "mt2896",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "9² + 3 · 5 işleminin sonucu kaçtır?",
+  "options": [
+   "89",
+   "60",
+   "96",
+   "97",
+   "33"
+  ],
+  "answer": 2,
+  "explanation": "81 + 15 = 96."
+ },
+ {
+  "id": "mt2897",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "44 sayısının 2 ile bölümünden kalan kaçtır?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "10",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "44 sayısı 2'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2898",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/2 = x/12 orantısında x kaçtır?",
+  "options": [
+   "10",
+   "12",
+   "48",
+   "49",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "x = 8·12/2 = 48."
+ },
+ {
+  "id": "mt2899",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "5/2 + 6/7 işleminin sonucu kaçtır?",
+  "options": [
+   "48/14",
+   "11/14",
+   "30/14",
+   "11/9",
+   "47/14"
+  ],
+  "answer": 4,
+  "explanation": "Paydalar eşitlenir: 47/14."
+ },
+ {
+  "id": "mt2900",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 113 km hızla giden araç 3 saatte kaç km yol alır?",
+  "options": [
+   "340",
+   "452",
+   "116",
+   "339",
+   "226"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 339."
+ },
+ {
+  "id": "mt2901",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "1000 TL anaparaya yıllık %30 basit faizle 3 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "900",
+   "1900",
+   "1800",
+   "300",
+   "901"
+  ],
+  "answer": 0,
+  "explanation": "Faiz = 1000·30·3/100 = 900."
+ },
+ {
+  "id": "mt2902",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 22, fiziği 30 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "20",
+   "54",
+   "50",
+   "52",
+   "51"
+  ],
+  "answer": 2,
+  "explanation": "|A∪B| = 22+30−2 = 50."
+ },
+ {
+  "id": "mt2903",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√64 değeri kaçtır?",
+  "options": [
+   "9",
+   "16",
+   "7",
+   "64",
+   "8"
+  ],
+  "answer": 4,
+  "explanation": "8² = 64."
+ },
+ {
+  "id": "mt2904",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-7 < x < 12 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "18",
+   "20",
+   "19",
+   "17",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "-7 ile 12 arasında 18 tam sayı vardır."
+ },
+ {
+  "id": "mt2905",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 3 yaşında, babası 22 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "3",
+   "20",
+   "25",
+   "22",
+   "19"
+  ],
+  "answer": 4,
+  "explanation": "22 − 3 = 19."
+ },
+ {
+  "id": "mt2906",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "4² + 5 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "32",
+   "27",
+   "31",
+   "24",
+   "23"
+  ],
+  "answer": 2,
+  "explanation": "16 + 15 = 31."
+ },
+ {
+  "id": "mt2907",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "495 sayısının 9 ile bölümünden kalan kaçtır?",
+  "options": [
+   "8",
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": 4,
+  "explanation": "495 sayısı 9'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2908",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "6/7 = x/28 orantısında x kaçtır?",
+  "options": [
+   "23",
+   "24",
+   "28",
+   "25",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "x = 6·28/7 = 24."
+ },
+ {
+  "id": "mt2909",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "6/3 + 6/8 işleminin sonucu kaçtır?",
+  "options": [
+   "12/24",
+   "11/4",
+   "67/24",
+   "36/24",
+   "12/11"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 11/4."
+ },
+ {
+  "id": "mt2910",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 63 km hızla giden araç 5 saatte kaç km yol alır?",
+  "options": [
+   "315",
+   "68",
+   "378",
+   "316",
+   "252"
+  ],
+  "answer": 0,
+  "explanation": "Yol = hız · süre = 315."
+ },
+ {
+  "id": "mt2911",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 15, fiziği 10 öğrenci seviyor. İkisini de seven 10 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "25",
+   "5",
+   "16",
+   "15",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "|A∪B| = 15+10−10 = 15."
+ },
+ {
+  "id": "mt2912",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-14| + |10| işleminin sonucu kaçtır?",
+  "options": [
+   "4",
+   "140",
+   "25",
+   "23",
+   "24"
+  ],
+  "answer": 4,
+  "explanation": "|-14| = 14, |10| = 10."
+ },
+ {
+  "id": "mt2913",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-2 < x < 9 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "12",
+   "9",
+   "11",
+   "10",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "-2 ile 9 arasında 10 tam sayı vardır."
+ },
+ {
+  "id": "mt2914",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 7 yaşında, babası 40 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "47",
+   "40",
+   "7",
+   "33",
+   "34"
+  ],
+  "answer": 3,
+  "explanation": "40 − 7 = 33."
+ },
+ {
+  "id": "mt2915",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 5 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "24",
+   "59",
+   "58",
+   "56",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "49 + 10 = 59."
+ },
+ {
+  "id": "mt2916",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "132 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "2",
+   "10",
+   "0",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "132 sayısı 4'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2917",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "3/6 = x/24 orantısında x kaçtır?",
+  "options": [
+   "16",
+   "12",
+   "13",
+   "24",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "x = 3·24/6 = 12."
+ },
+ {
+  "id": "mt2918",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "4/3 + 1/4 işleminin sonucu kaçtır?",
+  "options": [
+   "20/12",
+   "19/12",
+   "4/12",
+   "5/7",
+   "5/12"
+  ],
+  "answer": 1,
+  "explanation": "Paydalar eşitlenir: 19/12."
+ },
+ {
+  "id": "mt2919",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 50 km hızla giden araç 4 saatte kaç km yol alır?",
+  "options": [
+   "201",
+   "150",
+   "250",
+   "200",
+   "54"
+  ],
+  "answer": 3,
+  "explanation": "Yol = hız · süre = 200."
+ },
+ {
+  "id": "mt2920",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %40 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1601",
+   "3600",
+   "800",
+   "3200",
+   "1600"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 2000·40·2/100 = 1600."
+ },
+ {
+  "id": "mt2921",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 28, fiziği 18 öğrenci seviyor. İkisini de seven 6 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "22",
+   "40",
+   "52",
+   "41",
+   "46"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 28+18−6 = 40."
+ },
+ {
+  "id": "mt2922",
+  "subject": "matematik",
+  "topic": "Karekök",
+  "q": "√4 değeri kaçtır?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "2² = 4."
+ },
+ {
+  "id": "mt2923",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-10| + |12| işleminin sonucu kaçtır?",
+  "options": [
+   "2",
+   "22",
+   "23",
+   "21",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "|-10| = 10, |12| = 12."
+ },
+ {
+  "id": "mt2924",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "-7 < x < 25 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "30",
+   "32",
+   "31",
+   "29",
+   "33"
+  ],
+  "answer": 2,
+  "explanation": "-7 ile 25 arasında 31 tam sayı vardır."
+ },
+ {
+  "id": "mt2925",
+  "subject": "matematik",
+  "topic": "Yaş Problemleri",
+  "q": "Ali 9 yaşında, babası 44 yaşındadır. Aralarındaki yaş farkı kaçtır?",
+  "options": [
+   "35",
+   "36",
+   "9",
+   "53",
+   "44"
+  ],
+  "answer": 0,
+  "explanation": "44 − 9 = 35."
+ },
+ {
+  "id": "mt2926",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 9 · 2 işleminin sonucu kaçtır?",
+  "options": [
+   "32",
+   "67",
+   "60",
+   "68",
+   "66"
+  ],
+  "answer": 1,
+  "explanation": "49 + 18 = 67."
+ },
+ {
+  "id": "mt2927",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/5 = x/30 orantısında x kaçtır?",
+  "options": [
+   "49",
+   "30",
+   "54",
+   "13",
+   "48"
+  ],
+  "answer": 4,
+  "explanation": "x = 8·30/5 = 48."
+ },
+ {
+  "id": "mt2928",
+  "subject": "matematik",
+  "topic": "Rasyonel Sayılar",
+  "q": "3/8 + 5/3 işleminin sonucu kaçtır?",
+  "options": [
+   "8/11",
+   "8/24",
+   "50/24",
+   "49/24",
+   "15/24"
+  ],
+  "answer": 3,
+  "explanation": "Paydalar eşitlenir: 49/24."
+ },
+ {
+  "id": "mt2929",
+  "subject": "matematik",
+  "topic": "Faiz Problemleri",
+  "q": "2000 TL anaparaya yıllık %30 basit faizle 2 yıl sonunda kaç TL faiz işler?",
+  "options": [
+   "1201",
+   "2400",
+   "3200",
+   "600",
+   "1200"
+  ],
+  "answer": 4,
+  "explanation": "Faiz = 2000·30·2/100 = 1200."
+ },
+ {
+  "id": "mt2930",
+  "subject": "matematik",
+  "topic": "Kümeler",
+  "q": "Bir sınıfta matematiği 31, fiziği 19 öğrenci seviyor. İkisini de seven 2 öğrenci varsa en az birini seven kaç öğrenci vardır?",
+  "options": [
+   "49",
+   "48",
+   "29",
+   "50",
+   "52"
+  ],
+  "answer": 1,
+  "explanation": "|A∪B| = 31+19−2 = 48."
+ },
+ {
+  "id": "mt2931",
+  "subject": "matematik",
+  "topic": "Mutlak Değer",
+  "q": "|-15| + |17| işleminin sonucu kaçtır?",
+  "options": [
+   "31",
+   "33",
+   "32",
+   "255",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "|-15| = 15, |17| = 17."
+ },
+ {
+  "id": "mt2932",
+  "subject": "matematik",
+  "topic": "Eşitsizlikler",
+  "q": "2 < x < 21 koşulunu sağlayan kaç tane tam sayı x vardır?",
+  "options": [
+   "19",
+   "18",
+   "16",
+   "20",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "2 ile 21 arasında 18 tam sayı vardır."
+ },
+ {
+  "id": "mt2933",
+  "subject": "matematik",
+  "topic": "Olasılık",
+  "q": "Bir torbada 9 kırmızı, 3 mavi top vardır. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+  "options": [
+   "3/12",
+   "9/13",
+   "3/4",
+   "10/12",
+   "9/3"
+  ],
+  "answer": 2,
+  "explanation": "9/12 olasılığı verir."
+ },
+ {
+  "id": "mt2934",
+  "subject": "matematik",
+  "topic": "Temel İşlemler",
+  "q": "7² + 6 · 3 işleminin sonucu kaçtır?",
+  "options": [
+   "67",
+   "39",
+   "32",
+   "58",
+   "68"
+  ],
+  "answer": 0,
+  "explanation": "49 + 18 = 67."
+ },
+ {
+  "id": "mt2935",
+  "subject": "matematik",
+  "topic": "Bölünebilme",
+  "q": "396 sayısının 4 ile bölümünden kalan kaçtır?",
+  "options": [
+   "1",
+   "10",
+   "2",
+   "0",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "396 sayısı 4'in katıdır; kalan 0."
+ },
+ {
+  "id": "mt2936",
+  "subject": "matematik",
+  "topic": "Oran Orantı",
+  "q": "8/3 = x/15 orantısında x kaçtır?",
+  "options": [
+   "40",
+   "41",
+   "15",
+   "45",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "x = 8·15/3 = 40."
+ },
+ {
+  "id": "mt2937",
+  "subject": "matematik",
+  "topic": "Hareket Problemleri",
+  "q": "Saatte 118 km hızla giden araç 7 saatte kaç km yol alır?",
+  "options": [
+   "708",
+   "827",
+   "826",
+   "125",
+   "944"
+  ],
+  "answer": 2,
+  "explanation": "Yol = hız · süre = 826."
+ },
+ {
   "id": "sb001",
   "subject": "sosyal",
   "topic": "Tarih",
