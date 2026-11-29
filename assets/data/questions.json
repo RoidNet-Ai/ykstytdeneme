@@ -9990,6 +9990,276 @@
   "explanation": "Diğerleri mecaz veya deyim içerir."
  },
  {
+  "id": "tr667",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Evde kitap okudum.\" cümlesinde \"evde\" hangi öğedir?",
+  "options": [
+   "Özne",
+   "Nesne",
+   "Sıfat",
+   "Yer tamlayıcısı (zarf tümleci)",
+   "Yüklem"
+  ],
+  "answer": 3,
+  "explanation": "Eylemin yerini bildirir."
+ },
+ {
+  "id": "tr668",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Mavi kalem\" tamlamasında \"mavi\" kelimesi nedir?",
+  "options": [
+   "Edat",
+   "Zamir",
+   "Bağlaç",
+   "Sıfat",
+   "Zarf"
+  ],
+  "answer": 3,
+  "explanation": "Kalemi niteler."
+ },
+ {
+  "id": "tr669",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Okul bahçesi\" hangi tür tamlamadır?",
+  "options": [
+   "Zarf tamlaması",
+   "Belirtisiz isim tamlaması",
+   "Sıfat tamlaması",
+   "Belirtili isim tamlaması",
+   "Takısız tamlama"
+  ],
+  "answer": 1,
+  "explanation": "Tamlayan eki yok, tamlanan eki var."
+ },
+ {
+  "id": "tr670",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelmek\" sözcüğü hangi türdendir?",
+  "options": [
+   "Ad",
+   "Edat",
+   "Zarf",
+   "Sıfat",
+   "Fiil (eylem)"
+  ],
+  "answer": 4,
+  "explanation": "Hareket bildirir."
+ },
+ {
+  "id": "tr671",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gel-di-m\" sözcüğünde hangi zaman eki vardır?",
+  "options": [
+   "-ir",
+   "-yor",
+   "-ecek",
+   "-di (görülen geçmiş zaman)",
+   "-miş"
+  ],
+  "answer": 3,
+  "explanation": "-di görülen geçmiş zaman ekidir."
+ },
+ {
+  "id": "tr672",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Geliyor\" sözcüğündeki zaman hangisidir?",
+  "options": [
+   "Emir",
+   "Geniş zaman",
+   "Gelecek zaman",
+   "Şimdiki zaman",
+   "Geçmiş zaman"
+  ],
+  "answer": 3,
+  "explanation": "-yor şimdiki zaman ekidir."
+ },
+ {
+  "id": "tr673",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gelecek\" sözcüğündeki zaman eki hangisidir?",
+  "options": [
+   "-di",
+   "-miş",
+   "-ecek",
+   "-yor",
+   "-ir"
+  ],
+  "answer": 2,
+  "explanation": "Gelecek zaman eki -ecek/-acak'tır."
+ },
+ {
+  "id": "tr674",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdakilerden hangisi olumsuz fiildir?",
+  "options": [
+   "Gelsin",
+   "Gelecek",
+   "Gelir",
+   "Gelmedi",
+   "Geldi"
+  ],
+  "answer": 3,
+  "explanation": "-me olumsuzluk ekidir."
+ },
+ {
+  "id": "tr675",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Saat\" sözcüğü hangi türdendir?",
+  "options": [
+   "Zarf",
+   "Edat",
+   "Ünlem",
+   "İsim",
+   "Fiil"
+  ],
+  "answer": 3,
+  "explanation": "Varlık adıdır."
+ },
+ {
+  "id": "tr676",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Sıralı cümleleri ayırmak için hangi işaret kullanılır?",
+  "options": [
+   "Noktalı virgül",
+   "Tırnak",
+   "Soru işareti",
+   "Ünlem",
+   "Üç nokta"
+  ],
+  "answer": 0,
+  "explanation": "Noktalı virgül sıralı cümleleri ayırır."
+ },
+ {
+  "id": "tr677",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Seslenmelerden sonra hangi işaret konur?",
+  "options": [
+   "Üç nokta",
+   "Parantez",
+   "Çift tırnak",
+   "Soru işareti",
+   "Ünlem"
+  ],
+  "answer": 4,
+  "explanation": "Hey! gibi seslenmeler ünlemle biter."
+ },
+ {
+  "id": "tr678",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Doğrudan aktarmalar hangi işaretle gösterilir?",
+  "options": [
+   "Kesme",
+   "Tırnak işareti",
+   "Virgül",
+   "Nokta",
+   "Ünlem"
+  ],
+  "answer": 1,
+  "explanation": "Başkasının sözü tırnak içine alınır."
+ },
+ {
+  "id": "tr679",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Ayağını yorgana göre uzat.\" atasözü ne öğütler?",
+  "options": [
+   "Erken kalkmayı",
+   "Gelirine göre harcama yapmayı",
+   "Yatağı toplamayı",
+   "Misafir ağırlamayı",
+   "Çok çalışmayı"
+  ],
+  "answer": 1,
+  "explanation": "Kaynaklara göre davranmak anlamındadır."
+ },
+ {
+  "id": "tr680",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bir elin nesi var, iki elin sesi var.\" atasözü neyi anlatır?",
+  "options": [
+   "El çırpmayı",
+   "Yalnızlığı",
+   "Ses çıkarmayı",
+   "Tek başına olmayı",
+   "Birlikte çalışmanın gücünü"
+  ],
+  "answer": 4,
+  "explanation": "İş birliğini vurgular."
+ },
+ {
+  "id": "tr681",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Gözden düşmek\" deyimi ne anlama gelir?",
+  "options": [
+   "Kaybolmak",
+   "Değerini kaybetmek",
+   "Uyumak",
+   "Hasta olmak",
+   "Ağlamak"
+  ],
+  "answer": 1,
+  "explanation": "Saygınlığını yitirmek demektir."
+ },
+ {
+  "id": "tr682",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Kulak vermek\" deyiminin anlamı nedir?",
+  "options": [
+   "Duymamak",
+   "Dikkatle dinlemek",
+   "Fısıldamak",
+   "Bağırmak",
+   "Sağır olmak"
+  ],
+  "answer": 1,
+  "explanation": "Dinlemek, önem vermek."
+ },
+ {
+  "id": "tr683",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Hızlı\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Seri",
+   "Çevik",
+   "Yavaş",
+   "Acele",
+   "Süratli"
+  ],
+  "answer": 2,
+  "explanation": "Hızlı olmayan yavaştır."
+ },
+ {
+  "id": "tr684",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Başlamak\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Koşmak",
+   "Bitirmek",
+   "Sürdürmek",
+   "Açmak",
+   "Girişmek"
+  ],
+  "answer": 1,
+  "explanation": "Başlamanın karşıtı bitirmektir."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -51660,6 +51930,276 @@
   "explanation": "Etik iyi ve kötüyü inceler."
  },
  {
+  "id": "sb777",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Anadolu'da ilk Türk beyliklerinin kurulmasını hızlandıran savaş hangisidir?",
+  "options": [
+   "Kosova",
+   "Dumlupınar",
+   "Çaldıran",
+   "Malazgirt Savaşı",
+   "Sakarya Savaşı"
+  ],
+  "answer": 3,
+  "explanation": "1071'den sonra Türkler Anadolu'ya yerleşti."
+ },
+ {
+  "id": "sb778",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Çaldıran Savaşı hangi iki devlet arasında yapılmıştır?",
+  "options": [
+   "Osmanlı ve Venedik",
+   "Osmanlı ve Macaristan",
+   "Osmanlı ve Bizans",
+   "Osmanlı ve Safeviler",
+   "Osmanlı ve Memlükler"
+  ],
+  "answer": 3,
+  "explanation": "1514'te Yavuz Selim Safevileri yendi."
+ },
+ {
+  "id": "sb779",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mercidabık ve Ridaniye savaşlarıyla Osmanlı hangi devleti ortadan kaldırmıştır?",
+  "options": [
+   "Akkoyunlular",
+   "Safeviler",
+   "Bizans",
+   "Timurlular",
+   "Memlükler"
+  ],
+  "answer": 4,
+  "explanation": "Mısır'ın fethiyle Memlükler yıkıldı."
+ },
+ {
+  "id": "sb780",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk anayasa hangi yıl ilan edilmiştir?",
+  "options": [
+   "1876",
+   "1839",
+   "1908",
+   "1920",
+   "1856"
+  ],
+  "answer": 0,
+  "explanation": "Kanun-i Esasi 1876'da ilan edildi."
+ },
+ {
+  "id": "sb781",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kanuni Sultan Süleyman döneminde yapılan ünlü deniz savaşı hangisidir?",
+  "options": [
+   "Preveze",
+   "Navarin",
+   "Sinop",
+   "Çeşme",
+   "Lepanto"
+  ],
+  "answer": 0,
+  "explanation": "1538'te Preveze Deniz Savaşı kazanıldı."
+ },
+ {
+  "id": "sb782",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Atatürk'ün Harf Devrimi hangi yıl yapılmıştır?",
+  "options": [
+   "1928",
+   "1934",
+   "1930",
+   "1925",
+   "1923"
+  ],
+  "answer": 0,
+  "explanation": "Yeni Türk harfleri 1928'de kabul edildi."
+ },
+ {
+  "id": "sb783",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kadınlara seçme ve seçilme hakkı Türkiye'de hangi yıl tanınmıştır?",
+  "options": [
+   "1928",
+   "1934",
+   "1930",
+   "1923",
+   "1938"
+  ],
+  "answer": 1,
+  "explanation": "Genel seçimlerde milletvekili seçilme hakkı 1934'te verildi."
+ },
+ {
+  "id": "sb784",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soyadı Kanunu hangi yıl kabul edilmiştir?",
+  "options": [
+   "1938",
+   "1928",
+   "1934",
+   "1930",
+   "1926"
+  ],
+  "answer": 2,
+  "explanation": "Soyadı Kanunu 1934'te çıktı."
+ },
+ {
+  "id": "sb785",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ekvator'un enlem değeri kaçtır?",
+  "options": [
+   "66° 33'",
+   "90°",
+   "23° 27'",
+   "180°",
+   "0°"
+  ],
+  "answer": 4,
+  "explanation": "Ekvator 0° enlemidir."
+ },
+ {
+  "id": "sb786",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritalarda ölçek neyi gösterir?",
+  "options": [
+   "Yağışı",
+   "Nüfusu",
+   "Yüksekliği",
+   "Gerçek uzunluğun haritaya küçültülme oranını",
+   "İklimi"
+  ],
+  "answer": 3,
+  "explanation": "Ölçek küçültme oranıdır."
+ },
+ {
+  "id": "sb787",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en çok pamuk yetiştirilen bölgelerden biri hangisidir?",
+  "options": [
+   "Erzurum",
+   "Sinop",
+   "Kars",
+   "Rize",
+   "Çukurova"
+  ],
+  "answer": 4,
+  "explanation": "Çukurova pamuğuyla bilinir."
+ },
+ {
+  "id": "sb788",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de çay yetiştirilen bölge hangisidir?",
+  "options": [
+   "Güneydoğu",
+   "İç Anadolu",
+   "Doğu Karadeniz",
+   "Ege",
+   "Akdeniz"
+  ],
+  "answer": 2,
+  "explanation": "Çay Rize ve çevresinde yetişir."
+ },
+ {
+  "id": "sb789",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+  "options": [
+   "Kömür",
+   "Uranyum",
+   "Rüzgar",
+   "Petrol",
+   "Doğal gaz"
+  ],
+  "answer": 2,
+  "explanation": "Rüzgar tükenmeyen bir kaynaktır."
+ },
+ {
+  "id": "sb790",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Depremlerin oluştuğu yer kabuğu çatlaklarına ne ad verilir?",
+  "options": [
+   "Falez",
+   "Plato",
+   "Delta",
+   "Fay",
+   "Kıyı"
+  ],
+  "answer": 3,
+  "explanation": "Fay hatları deprem üretir."
+ },
+ {
+  "id": "sb791",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Dünya'nın en büyük okyanusu hangisidir?",
+  "options": [
+   "Arktik",
+   "Büyük Okyanus",
+   "Hint",
+   "Atlas",
+   "Güney"
+  ],
+  "answer": 1,
+  "explanation": "Pasifik en büyük okyanustur."
+ },
+ {
+  "id": "sb792",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hicret hangi iki şehir arasında gerçekleşmiştir?",
+  "options": [
+   "Mekke ve Medine",
+   "Taif ve Mekke",
+   "Mekke ve Kudüs",
+   "Medine ve Kudüs",
+   "Mekke ve Şam"
+  ],
+  "answer": 0,
+  "explanation": "Hicret Mekke'den Medine'ye yapıldı."
+ },
+ {
+  "id": "sb793",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Mantıkta doğru çıkarım kurallarını inceleyen alan hangisidir?",
+  "options": [
+   "Psikoloji",
+   "Estetik",
+   "Sosyoloji",
+   "Etik",
+   "Mantık"
+  ],
+  "answer": 4,
+  "explanation": "Mantık düzgün düşünme ilkelerini inceler."
+ },
+ {
+  "id": "sb794",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "\"Düşünüyorum, öyleyse varım\" sözü kime aittir?",
+  "options": [
+   "Platon",
+   "Descartes",
+   "Kant",
+   "Aristoteles",
+   "Sokrates"
+  ],
+  "answer": 1,
+  "explanation": "Bu söz Descartes'a aittir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -63163,6 +63703,336 @@
   ],
   "answer": 2,
   "explanation": "Vücut hücreleri 2n = 46 kromozomludur."
+ },
+ {
+  "id": "fn768",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sabit hızla hareket eden cismin 8 saniyede aldığı yol 40 m ise hızı kaç m/s'dir?",
+  "options": [
+   "0,2",
+   "32",
+   "5",
+   "8",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "v = x / t = 40 / 8."
+ },
+ {
+  "id": "fn769",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yoğunluğu 2 g/cm³ olan 5 cm³ maddenin kütlesi kaç gramdır?",
+  "options": [
+   "25",
+   "7",
+   "2,5",
+   "0,4",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "m = d · V = 2 · 5."
+ },
+ {
+  "id": "fn770",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+  "options": [
+   "40",
+   "1200",
+   "0,33",
+   "80",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "d = m / V = 60 / 20."
+ },
+ {
+  "id": "fn771",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İş, kuvvet ve yol arasındaki bağıntı hangisidir?",
+  "options": [
+   "W = F / x",
+   "W = F · x",
+   "W = F + x",
+   "W = F − x",
+   "W = x / F"
+  ],
+  "answer": 1,
+  "explanation": "Kuvvet doğrultusunda yapılan iş W = F · x'tir."
+ },
+ {
+  "id": "fn772",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "20 N kuvvetle 3 m yol alan cisim üzerinde yapılan iş kaç J'dür?",
+  "options": [
+   "6,7",
+   "60",
+   "23",
+   "600",
+   "17"
+  ],
+  "answer": 1,
+  "explanation": "W = 20 · 3."
+ },
+ {
+  "id": "fn773",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güç birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Watt",
+   "Joule",
+   "Pascal",
+   "Newton",
+   "Volt"
+  ],
+  "answer": 0,
+  "explanation": "Güç birim zamanda yapılan iştir; birimi watttır."
+ },
+ {
+  "id": "fn774",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 J iş 5 saniyede yapılırsa güç kaç W olur?",
+  "options": [
+   "500",
+   "105",
+   "0,05",
+   "95",
+   "20"
+  ],
+  "answer": 4,
+  "explanation": "P = W / t = 100 / 5."
+ },
+ {
+  "id": "fn775",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Basınç bağıntısı hangisidir?",
+  "options": [
+   "P = F · A",
+   "P = F + A",
+   "P = m · g",
+   "P = A / F",
+   "P = F / A"
+  ],
+  "answer": 4,
+  "explanation": "Basınç birim yüzeye etki eden dik kuvvettir."
+ },
+ {
+  "id": "fn776",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kuvvet 100 N, yüzey alanı 4 m² ise basınç kaç Pa'dır?",
+  "options": [
+   "96",
+   "0,04",
+   "25",
+   "104",
+   "400"
+  ],
+  "answer": 2,
+  "explanation": "P = 100 / 4."
+ },
+ {
+  "id": "fn777",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Paralel bağlı iki özdeş lambadan biri sönerse diğeri için ne söylenir?",
+  "options": [
+   "Söner",
+   "Yanmaya devam eder",
+   "Parlaklığı sıfırlanır",
+   "Daha sönük yanar",
+   "Patlar"
+  ],
+  "answer": 1,
+  "explanation": "Paralel kollar bağımsızdır."
+ },
+ {
+  "id": "fn778",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Cisimlerin hareket durumlarını koruma eğilimine ne denir?",
+  "options": [
+   "Basınç",
+   "Eylemsizlik",
+   "Sürtünme",
+   "Yoğunluk",
+   "Verim"
+  ],
+  "answer": 1,
+  "explanation": "Newton'un birinci yasası eylemsizlik yasasıdır."
+ },
+ {
+  "id": "fn779",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Mıknatısın aynı kutupları birbirine ne yapar?",
+  "options": [
+   "Etkisiz kalır",
+   "İter",
+   "Erir",
+   "Yakar",
+   "Çeker"
+  ],
+  "answer": 1,
+  "explanation": "Aynı kutuplar iter, zıt kutuplar çeker."
+ },
+ {
+  "id": "fn780",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elementlerin en küçük yapı taşı nedir?",
+  "options": [
+   "Molekül",
+   "Bileşik",
+   "Atom",
+   "Karışım",
+   "İyon"
+  ],
+  "answer": 2,
+  "explanation": "Element atomlardan oluşur."
+ },
+ {
+  "id": "fn781",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elektronlar atomda hangi yükü taşır?",
+  "options": [
+   "Hem pozitif hem negatif",
+   "Pozitif",
+   "Yüksüz",
+   "Nötr",
+   "Negatif"
+  ],
+  "answer": 4,
+  "explanation": "Elektronlar negatif yüklüdür."
+ },
+ {
+  "id": "fn782",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Nötronun yükü nedir?",
+  "options": [
+   "Negatiftir",
+   "Önce pozitif sonra negatif",
+   "Yüksüzdür",
+   "Değişkendir",
+   "Pozitiftir"
+  ],
+  "answer": 2,
+  "explanation": "Nötron yüksüz parçacıktır."
+ },
+ {
+  "id": "fn783",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Mıknatısla ayrılabilen karışım hangisidir?",
+  "options": [
+   "Demir tozu ve kum",
+   "Tuz ve su",
+   "Zeytinyağı ve su",
+   "Alkol ve su",
+   "Şeker ve su"
+  ],
+  "answer": 0,
+  "explanation": "Demir mıknatıs tarafından çekilir."
+ },
+ {
+  "id": "fn784",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Tuzlu suyun tuz ve suya ayrılması için hangi yöntem uygundur?",
+  "options": [
+   "Süzme",
+   "Buharlaştırma",
+   "Mıknatıs",
+   "Ayırma hunisi",
+   "Eleme"
+  ],
+  "answer": 1,
+  "explanation": "Su buharlaşır, tuz kalır."
+ },
+ {
+  "id": "fn785",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kalıtım maddesi DNA hücrenin hangi bölümünde bulunur?",
+  "options": [
+   "Ribozom",
+   "Çekirdek",
+   "Lizozom",
+   "Hücre duvarı",
+   "Koful"
+  ],
+  "answer": 1,
+  "explanation": "DNA başlıca çekirdekte yer alır."
+ },
+ {
+  "id": "fn786",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda sindirimin başladığı yer neresidir?",
+  "options": [
+   "Yemek borusu",
+   "İnce bağırsak",
+   "Mide",
+   "Ağız",
+   "Karaciğer"
+  ],
+  "answer": 3,
+  "explanation": "Tükürük nişastayı ağızda sindirmeye başlar."
+ },
+ {
+  "id": "fn787",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Oksijenin kana geçtiği yer neresidir?",
+  "options": [
+   "Akciğer alveolleri",
+   "Böbrek",
+   "Mide",
+   "Kalp",
+   "Karaciğer"
+  ],
+  "answer": 0,
+  "explanation": "Gaz alışverişi alveollerde olur."
+ },
+ {
+  "id": "fn788",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İdrar oluşumunu sağlayan organ hangisidir?",
+  "options": [
+   "Pankreas",
+   "Böbrek",
+   "Mide",
+   "Karaciğer",
+   "Dalak"
+  ],
+  "answer": 1,
+  "explanation": "Böbrekler kanı süzer."
+ },
+ {
+  "id": "fn789",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Bitkilerde suyu köklerden yapraklara ileten doku hangisidir?",
+  "options": [
+   "Odun borusu",
+   "Soymuk borusu",
+   "Kambiyum",
+   "Parankima",
+   "Epidermis"
+  ],
+  "answer": 0,
+  "explanation": "Su ve mineraller odun borularıyla taşınır."
  },
  {
   "id": "fg001",
