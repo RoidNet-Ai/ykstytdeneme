@@ -12435,6 +12435,276 @@
   "explanation": "Aydınlığın karşıtı karanlıktır."
  },
  {
+  "id": "tr830",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Evin kapısı\" tamlamasında tamlanan hangisidir?",
+  "options": [
+   "ev",
+   "yoktur",
+   "kapısı",
+   "Evin",
+   "kapı"
+  ],
+  "answer": 2,
+  "explanation": "Tamlanan iyelik eki alır."
+ },
+ {
+  "id": "tr831",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Çocukların oyunu\" tamlamasının türü nedir?",
+  "options": [
+   "Belirtisiz",
+   "Sıfat",
+   "Zarf",
+   "Belirtili isim tamlaması",
+   "Takısız"
+  ],
+  "answer": 3,
+  "explanation": "Her iki ek de vardır."
+ },
+ {
+  "id": "tr832",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Gel\" fiili hangi kökten oluşur?",
+  "options": [
+   "Geldi",
+   "Gelmek",
+   "Gelecek",
+   "Gel-",
+   "Gelir"
+  ],
+  "answer": 3,
+  "explanation": "Fiil kökü gel-dir."
+ },
+ {
+  "id": "tr833",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Yürüyüş\" sözcüğü hangi yolla türemiştir?",
+  "options": [
+   "İsimden fiil",
+   "Birleşik",
+   "İsimden isim",
+   "Fiilden isim",
+   "Fiilden fiil"
+  ],
+  "answer": 3,
+  "explanation": "Yürü + yüş."
+ },
+ {
+  "id": "tr834",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Saat\" ve \"saatçi\" sözcüklerinden hangisi türemiştir?",
+  "options": [
+   "ikisi de",
+   "saatçi",
+   "saat",
+   "kalem",
+   "hiçbiri"
+  ],
+  "answer": 1,
+  "explanation": "-çi eki almıştır."
+ },
+ {
+  "id": "tr835",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Sütlü\" sözcüğündeki ek nedir?",
+  "options": [
+   "İyelik eki",
+   "Çoğul eki",
+   "Hâl eki",
+   "-lü (yapım eki)",
+   "-ü"
+  ],
+  "answer": 3,
+  "explanation": "-lü yapım ekidir."
+ },
+ {
+  "id": "tr836",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Hasta\" sözcüğü hangi türdendir?",
+  "options": [
+   "Ünlem",
+   "Sıfat veya isim",
+   "Fiil",
+   "Edat",
+   "Bağlaç"
+  ],
+  "answer": 1,
+  "explanation": "Bağlama göre değişir."
+ },
+ {
+  "id": "tr837",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Üç\" sözcüğü hangi tür sıfattır?",
+  "options": [
+   "Belgisiz sıfat",
+   "Sayı sıfatı",
+   "Soru sıfatı",
+   "Niteleme sıfatı",
+   "İşaret sıfatı"
+  ],
+  "answer": 1,
+  "explanation": "Sayı belirtir."
+ },
+ {
+  "id": "tr838",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Birkaç kitap\" ifadesinde \"birkaç\" nedir?",
+  "options": [
+   "Niteleme sıfatı",
+   "Soru sıfatı",
+   "Sayı sıfatı",
+   "İşaret sıfatı",
+   "Belgisiz sıfat"
+  ],
+  "answer": 4,
+  "explanation": "Belirsiz miktar bildirir."
+ },
+ {
+  "id": "tr839",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "\"Hangi kitap?\" sorusunda \"hangi\" nedir?",
+  "options": [
+   "Soru sıfatı",
+   "Sayı sıfatı",
+   "Belgisiz sıfat",
+   "Niteleme sıfatı",
+   "İşaret sıfatı"
+  ],
+  "answer": 0,
+  "explanation": "Soru bildirir."
+ },
+ {
+  "id": "tr840",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Doğrudan söz aktarırken hangi işaretler kullanılır?",
+  "options": [
+   "Kesme",
+   "Üç nokta",
+   "Parantez",
+   "İki nokta ve tırnak",
+   "Soru işareti"
+  ],
+  "answer": 3,
+  "explanation": "Alıntı bu işaretlerle verilir."
+ },
+ {
+  "id": "tr841",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Dünya dönüyor.\" cümlesi hangi yargıdır?",
+  "options": [
+   "Kişisel",
+   "Öznel",
+   "Nesnel",
+   "Duygusal",
+   "Hayali"
+  ],
+  "answer": 2,
+  "explanation": "Bilimsel olgudur."
+ },
+ {
+  "id": "tr842",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Bu manzara muhteşem.\" cümlesi hangi yargıdır?",
+  "options": [
+   "Matematiksel",
+   "Öznel",
+   "Bilimsel",
+   "Nesnel",
+   "Tarihsel"
+  ],
+  "answer": 1,
+  "explanation": "Kişisel beğenidir."
+ },
+ {
+  "id": "tr843",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Sessiz\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Gürültülü",
+   "Dingin",
+   "Tenha",
+   "Sakin",
+   "Suskun"
+  ],
+  "answer": 0,
+  "explanation": "Sessizin karşıtı gürültülüdür."
+ },
+ {
+  "id": "tr844",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Temiz\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Parlak",
+   "Kirli",
+   "Düzenli",
+   "Pak",
+   "Arı"
+  ],
+  "answer": 1,
+  "explanation": "Temizin karşıtı kirlidir."
+ },
+ {
+  "id": "tr845",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Yeni\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Taze",
+   "Modern",
+   "Orijinal",
+   "Eski",
+   "Güncel"
+  ],
+  "answer": 3,
+  "explanation": "Yeninin karşıtı eskidir."
+ },
+ {
+  "id": "tr846",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Hafif\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "İnce",
+   "Kolay",
+   "Narin",
+   "Yumuşak",
+   "Ağır"
+  ],
+  "answer": 4,
+  "explanation": "Hafifin karşıtı ağırdır."
+ },
+ {
+  "id": "tr847",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "\"Açık\" sözcüğünün zıt anlamlısı hangisidir?",
+  "options": [
+   "Kapalı",
+   "Net",
+   "Belirgin",
+   "Aydın",
+   "Geniş"
+  ],
+  "answer": 0,
+  "explanation": "Açığın karşıtı kapalıdır."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -56685,6 +56955,276 @@
   "explanation": "Akademia Platon'undur."
  },
  {
+  "id": "sb949",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Türklerin ilk yazılı eserleri hangi yazıtlardır?",
+  "options": [
+   "Kutadgu Bilig",
+   "Mesnevi",
+   "Seyahatname",
+   "Orhun Yazıtları",
+   "Divan"
+  ],
+  "answer": 3,
+  "explanation": "Orhun Yazıtları ilk yazılı eserlerdir."
+ },
+ {
+  "id": "sb950",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Gazneliler'in kurucusu kimdir?",
+  "options": [
+   "Sebüktigin",
+   "Alparslan",
+   "Mahmud",
+   "Tuğrul",
+   "Alptigin"
+  ],
+  "answer": 4,
+  "explanation": "Alptigin Gazne'yi kurdu."
+ },
+ {
+  "id": "sb951",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Dandanakan Savaşı hangi devletler arasındadır?",
+  "options": [
+   "Selçuklular ve Bizans",
+   "Moğollar ve Harezmşahlar",
+   "Selçuklular ve Gazneliler",
+   "Selçuklular ve Haçlılar",
+   "Gazneliler ve Karahanlılar"
+  ],
+  "answer": 2,
+  "explanation": "1040'ta Selçuklular Gazneli'yi yendi."
+ },
+ {
+  "id": "sb952",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Nizamiye Medreseleri'ni kuran vezir kimdir?",
+  "options": [
+   "Nizamülmülk",
+   "Alparslan",
+   "Sancar",
+   "Melikşah",
+   "Tuğrul"
+  ],
+  "answer": 0,
+  "explanation": "Nizamülmülk medreseleri kurdu."
+ },
+ {
+  "id": "sb953",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Cengiz Han hangi devleti kurmuştur?",
+  "options": [
+   "Harezmşah",
+   "Timur",
+   "Moğol İmparatorluğu",
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "answer": 2,
+  "explanation": "Cengiz Han Moğol İmparatorluğu'nu kurdu."
+ },
+ {
+  "id": "sb954",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Timur hangi şehirde başkent kurmuştur?",
+  "options": [
+   "Semerkant",
+   "Buhara",
+   "Kahire",
+   "Bağdat",
+   "Şam"
+  ],
+  "answer": 0,
+  "explanation": "Timur Semerkant'ı başkent yaptı."
+ },
+ {
+  "id": "sb955",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı Devleti'nin Karamanoğulları'nı etkisiz kılan padişah kimdir?",
+  "options": [
+   "Kanuni",
+   "II. Mehmet",
+   "I. Murat",
+   "Yavuz",
+   "Orhan"
+  ],
+  "answer": 1,
+  "explanation": "Fatih Karaman'ı Osmanlı'ya kattı."
+ },
+ {
+  "id": "sb956",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Ege Bölgesi'nin en yüksek dağı hangisidir?",
+  "options": [
+   "Erciyes",
+   "Kaçkar",
+   "Ağrı",
+   "Bozdağ",
+   "Uludağ"
+  ],
+  "answer": 3,
+  "explanation": "Ege'de Bozdağlar bulunur."
+ },
+ {
+  "id": "sb957",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Marmara Bölgesi'nin en yüksek dağı hangisidir?",
+  "options": [
+   "Uludağ",
+   "Bolu",
+   "Erciyes",
+   "Kaçkar",
+   "Ağrı"
+  ],
+  "answer": 0,
+  "explanation": "Uludağ Bursa'dadır."
+ },
+ {
+  "id": "sb958",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "İç Anadolu'nun en yüksek dağı hangisidir?",
+  "options": [
+   "Uludağ",
+   "Süphan",
+   "Kaçkar",
+   "Erciyes",
+   "Ağrı"
+  ],
+  "answer": 3,
+  "explanation": "Erciyes Kayseri'dedir."
+ },
+ {
+  "id": "sb959",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Doğu Karadeniz'in en yüksek dağı hangisidir?",
+  "options": [
+   "Kaçkar",
+   "Uludağ",
+   "Palandöken",
+   "Erciyes",
+   "Ağrı"
+  ],
+  "answer": 0,
+  "explanation": "Kaçkar Dağları Rize'dedir."
+ },
+ {
+  "id": "sb960",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en derin gölü hangisidir?",
+  "options": [
+   "Beyşehir",
+   "Burdur",
+   "Van Gölü",
+   "Tuz Gölü",
+   "Eğirdir"
+  ],
+  "answer": 2,
+  "explanation": "Van Gölü derindir."
+ },
+ {
+  "id": "sb961",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'nin en büyük tatlı su gölü hangisidir?",
+  "options": [
+   "Van",
+   "Beyşehir Gölü",
+   "Tuz",
+   "Eğirdir",
+   "İznik"
+  ],
+  "answer": 1,
+  "explanation": "Beyşehir en büyük tatlı su gölüdür."
+ },
+ {
+  "id": "sb962",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed kaç yaşında peygamber olmuştur?",
+  "options": [
+   "25",
+   "63",
+   "40",
+   "50",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "40 yaşında ilk vahiy geldi."
+ },
+ {
+  "id": "sb963",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Hz. Muhammed'in vefat yaşı kaçtır?",
+  "options": [
+   "70",
+   "40",
+   "60",
+   "63",
+   "50"
+  ],
+  "answer": 3,
+  "explanation": "63 yaşında vefat etti."
+ },
+ {
+  "id": "sb964",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Kâbe'yi inşa eden peygamberler kimlerdir?",
+  "options": [
+   "Yusuf ve Yakup",
+   "Musa ve Harun",
+   "İbrahim ve İsmail",
+   "Nuh ve Hud",
+   "Davut ve Süleyman"
+  ],
+  "answer": 2,
+  "explanation": "Kâbe'yi İbrahim ve İsmail yeniden inşa etti."
+ },
+ {
+  "id": "sb965",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Descartes'in yöntemi nedir?",
+  "options": [
+   "Gözlem",
+   "Hayal",
+   "Ezber",
+   "Deney",
+   "Şüphe"
+  ],
+  "answer": 4,
+  "explanation": "Metodik şüphe yöntemidir."
+ },
+ {
+  "id": "sb966",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Empirizmin önemli temsilcisi kimdir?",
+  "options": [
+   "Spinoza",
+   "Platon",
+   "John Locke",
+   "Leibniz",
+   "Descartes"
+  ],
+  "answer": 2,
+  "explanation": "Locke empiristtir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -71278,6 +71818,366 @@
   ],
   "answer": 1,
   "explanation": "Su geçişidir."
+ },
+ {
+  "id": "fn974",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "72 km/saat hızla giden aracın 3 saniyede aldığı yol kaç m'dir?",
+  "options": [
+   "20",
+   "6",
+   "24",
+   "216",
+   "60"
+  ],
+  "answer": 4,
+  "explanation": "72 km/saat = 20 m/s; 20 · 3 = 60."
+ },
+ {
+  "id": "fn975",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 12 kg olan cismin ağırlığı kaç N'dur? (g=10)",
+  "options": [
+   "22",
+   "120",
+   "12",
+   "1,2",
+   "1200"
+  ],
+  "answer": 1,
+  "explanation": "G = m · g."
+ },
+ {
+  "id": "fn976",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "3 Ω ve 6 Ω'luk dirençler paralel bağlanırsa eşdeğer direnç kaç Ω'dur?",
+  "options": [
+   "9",
+   "4,5",
+   "2",
+   "1",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "(3 · 6) / (3 + 6) = 2."
+ },
+ {
+  "id": "fn977",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Seri bağlı iki lambadan biri koparsa diğeri ne olur?",
+  "options": [
+   "Isınır",
+   "Aynı kalır",
+   "Söner",
+   "Patlar",
+   "Daha parlak yanar"
+  ],
+  "answer": 2,
+  "explanation": "Seri devrede akım kesilir."
+ },
+ {
+  "id": "fn978",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Evlerde lambalar genellikle nasıl bağlanır?",
+  "options": [
+   "Seri",
+   "Rastgele",
+   "Karışık yok",
+   "Tek kablo",
+   "Paralel"
+  ],
+  "answer": 4,
+  "explanation": "Paralel bağlamada her biri bağımsız çalışır."
+ },
+ {
+  "id": "fn979",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cismin eylemsizliği neye bağlıdır?",
+  "options": [
+   "Rengine",
+   "Sıcaklığına",
+   "Hacmine",
+   "Kütlesine",
+   "Yoğunluğuna"
+  ],
+  "answer": 3,
+  "explanation": "Kütle arttıkça eylemsizlik artar."
+ },
+ {
+  "id": "fn980",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Etki-tepki yasası hangi yasadır?",
+  "options": [
+   "Pascal yasası",
+   "Ohm yasası",
+   "Newton'un 2. yasası",
+   "Newton'un 1. yasası",
+   "Newton'un 3. yasası"
+  ],
+  "answer": 4,
+  "explanation": "Her etkiye eşit ve zıt tepki vardır."
+ },
+ {
+  "id": "fn981",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Newton'un ikinci yasası hangi bağıntıdır?",
+  "options": [
+   "F = m / a",
+   "F = m · a",
+   "F = m − a",
+   "F = a / m",
+   "F = m + a"
+  ],
+  "answer": 1,
+  "explanation": "Net kuvvet kütle ve ivme çarpımıdır."
+ },
+ {
+  "id": "fn982",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Sulu çözeltisi elektriği ileten maddeler ne adı verilir?",
+  "options": [
+   "Gaz",
+   "Metal",
+   "Elektrolit",
+   "Kristal",
+   "Alaşım"
+  ],
+  "answer": 2,
+  "explanation": "Elektrolitler iyonlaşır."
+ },
+ {
+  "id": "fn983",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangi madde asit yağmurlarına neden olur?",
+  "options": [
+   "Helyum",
+   "Azot",
+   "Oksijen",
+   "Argon",
+   "Kükürt dioksit"
+  ],
+  "answer": 4,
+  "explanation": "SO₂ asit yağmuru yapar."
+ },
+ {
+  "id": "fn984",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aşağıdakilerden hangisi gaz hâlindeki bir elementtir?",
+  "options": [
+   "Oksijen",
+   "Su",
+   "Tuz",
+   "Demir",
+   "Şeker"
+  ],
+  "answer": 0,
+  "explanation": "Oksijen oda koşullarında gazdır."
+ },
+ {
+  "id": "fn985",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Cıvanın sembolü nedir?",
+  "options": [
+   "Cı",
+   "C",
+   "Mg",
+   "Cu",
+   "Hg"
+  ],
+  "answer": 4,
+  "explanation": "Hg cıvadır."
+ },
+ {
+  "id": "fn986",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Bakırın sembolü nedir?",
+  "options": [
+   "Co",
+   "B",
+   "Ba",
+   "Cr",
+   "Cu"
+  ],
+  "answer": 4,
+  "explanation": "Cu bakırdır."
+ },
+ {
+  "id": "fn987",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kükürdün sembolü nedir?",
+  "options": [
+   "Su",
+   "K",
+   "Si",
+   "S",
+   "Sk"
+  ],
+  "answer": 3,
+  "explanation": "S kükürttür."
+ },
+ {
+  "id": "fn988",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Fosforun sembolü nedir?",
+  "options": [
+   "Fo",
+   "P",
+   "Po",
+   "F",
+   "Ph"
+  ],
+  "answer": 1,
+  "explanation": "P fosfordur."
+ },
+ {
+  "id": "fn989",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Karbon hangi gruptadır?",
+  "options": [
+   "2A",
+   "6A",
+   "1A",
+   "8A",
+   "4A"
+  ],
+  "answer": 4,
+  "explanation": "Karbon 4A grubundadır."
+ },
+ {
+  "id": "fn990",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Beyin hangi sistemin merkezidir?",
+  "options": [
+   "Boşaltım sistemi",
+   "Sinir sistemi",
+   "Solunum sistemi",
+   "Dolaşım sistemi",
+   "Sindirim sistemi"
+  ],
+  "answer": 1,
+  "explanation": "Beyin sinir sisteminin merkezidir."
+ },
+ {
+  "id": "fn991",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kemikleri birbirine bağlayan yapı hangisidir?",
+  "options": [
+   "Kas",
+   "Bağ dokusu (bağlar)",
+   "Damar",
+   "Sinir",
+   "Deri"
+  ],
+  "answer": 1,
+  "explanation": "Bağlar eklemlerde kemikleri tutar."
+ },
+ {
+  "id": "fn992",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İskelet sisteminin görevi nedir?",
+  "options": [
+   "Salgı",
+   "Solunum",
+   "Sindirim",
+   "Boşaltım",
+   "Vücuda destek ve koruma sağlamak"
+  ],
+  "answer": 4,
+  "explanation": "Kemikler destek olur."
+ },
+ {
+  "id": "fn993",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kasların kemiklere bağlandığı yapı nedir?",
+  "options": [
+   "Kıkırdak",
+   "Eklem",
+   "Tendon",
+   "Bağ",
+   "Sinir"
+  ],
+  "answer": 2,
+  "explanation": "Kasları kemiğe tendon bağlar."
+ },
+ {
+  "id": "fn994",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Gözün ışığı algıladığı tabaka hangisidir?",
+  "options": [
+   "Kornea",
+   "Göz bebeği",
+   "Ağ tabaka",
+   "Mercek",
+   "İris"
+  ],
+  "answer": 2,
+  "explanation": "Ağ tabaka ışığı algılar."
+ },
+ {
+  "id": "fn995",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kulağın denge organı hangi bölümdedir?",
+  "options": [
+   "Kulak zarı",
+   "Orta kulak",
+   "Dış kulak",
+   "Kulak yolu",
+   "İç kulak"
+  ],
+  "answer": 4,
+  "explanation": "Denge iç kulaktadır."
+ },
+ {
+  "id": "fn996",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Tat alma duyusu hangi organdadır?",
+  "options": [
+   "Deri",
+   "Dil",
+   "Burun",
+   "Göz",
+   "Kulak"
+  ],
+  "answer": 1,
+  "explanation": "Dilde tat tomurcukları vardır."
+ },
+ {
+  "id": "fn997",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Koku alma organı hangisidir?",
+  "options": [
+   "Deri",
+   "Kulak",
+   "Burun",
+   "Göz",
+   "Dil"
+  ],
+  "answer": 2,
+  "explanation": "Koku burunda alınır."
  },
  {
   "id": "fg001",
