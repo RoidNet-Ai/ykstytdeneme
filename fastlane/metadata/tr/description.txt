@@ -33,6 +33,6 @@ TYT'ye hazırlanan lise son sınıf öğrencileri, mezunlar, YKS'ye yeniden gire
 İÇERİK HAKKINDA
 Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. ÖSYM veya MEB sorusu değildir. Sınav yapısı ve tarihler ÖSYM duyurularına dayanır. Uygulama ÖSYM ile bağlantılı değildir. Güncel bilgi için osym.gov.tr adresine bak.
 
-İlk sürümde 11868 soru var (2682 Türkçe, 2778 Sosyal, 2937 Matematik, 3471 Fen); yeni sorular güncellemelerle eklenecek.
+İlk sürümde 11962 soru var (2699 Türkçe, 2807 Sosyal, 2937 Matematik, 3519 Fen); yeni sorular güncellemelerle eklenecek.
 
 PRO (isteğe bağlı): Sınırsız deneme ve Pro özellikleri; geliştirmeye destek olur. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Geliştirmeye destek paketi tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
