@@ -9390,6 +9390,291 @@
   "explanation": "Duygu ve soru."
  },
  {
+  "id": "tr627",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Annesi ona kitap aldı.” cümlesinde dolaylı tümleç hangisidir?",
+  "options": [
+   "Aldı",
+   "Annesi ona",
+   "Annesi",
+   "Ona",
+   "Kitap"
+  ],
+  "answer": 3,
+  "explanation": "Yönelme hali."
+ },
+ {
+  "id": "tr628",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Öğrenciler sınıfta ders dinliyordu.” cümlesinde yer tamlayıcısı hangisidir?",
+  "options": [
+   "Öğrenciler",
+   "Ders dinliyordu",
+   "Dinliyordu",
+   "Sınıfta",
+   "Ders"
+  ],
+  "answer": 3,
+  "explanation": "Bulunma hali."
+ },
+ {
+  "id": "tr629",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Çiçekler güneşle açar.” cümlesinde “güneşle” hangi görevdedir?",
+  "options": [
+   "Sıfat",
+   "Zarf tümleci",
+   "Özne",
+   "Nesne",
+   "Yüklem"
+  ],
+  "answer": 1,
+  "explanation": "Araç belirtir."
+ },
+ {
+  "id": "tr630",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Ben okula gittim.” cümlesinde özne hangi türdedir?",
+  "options": [
+   "İsim",
+   "Bağlaç",
+   "Sıfat",
+   "Edat",
+   "Zamir"
+  ],
+  "answer": 4,
+  "explanation": "Kişi zamiri."
+ },
+ {
+  "id": "tr631",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Sen” sözcüğü hangi tür zamirdir?",
+  "options": [
+   "Belgisiz",
+   "İşaret",
+   "Soru",
+   "Kişi zamiri",
+   "Dönüşlülük"
+  ],
+  "answer": 3,
+  "explanation": "2. tekil."
+ },
+ {
+  "id": "tr632",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Kendisi geldi.” cümlesinde “kendisi” hangi zamirdir?",
+  "options": [
+   "Dönüşlülük zamiri",
+   "Kişi",
+   "Soru",
+   "İşaret",
+   "Belgisiz"
+  ],
+  "answer": 0,
+  "explanation": "Kendi, kendisi."
+ },
+ {
+  "id": "tr633",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Bazıları geldi.” cümlesinde “bazıları” hangi zamirdir?",
+  "options": [
+   "Dönüşlülük",
+   "Belgisiz zamir",
+   "Kişi",
+   "Soru",
+   "İşaret"
+  ],
+  "answer": 1,
+  "explanation": "Belirsiz kişi."
+ },
+ {
+  "id": "tr634",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Şunu bana ver.” cümlesinde “şunu” hangi zamirdir?",
+  "options": [
+   "Belgisiz",
+   "Dönüşlülük",
+   "Soru",
+   "Kişi",
+   "İşaret zamiri"
+  ],
+  "answer": 4,
+  "explanation": "Şu, bu, o."
+ },
+ {
+  "id": "tr635",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelecek” sözcüğü “Gelecek hafta” ifadesinde hangi görevdedir?",
+  "options": [
+   "Fiil",
+   "Zamir",
+   "Zarf",
+   "Sıfat",
+   "Edat"
+  ],
+  "answer": 3,
+  "explanation": "Hafta ismini niteler."
+ },
+ {
+  "id": "tr636",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelecek hafta gelirim.” cümlesinde yüklem nedir?",
+  "options": [
+   "Gelirim",
+   "Hafta",
+   "Gelecek hafta",
+   "Gelecek",
+   "Yoktur"
+  ],
+  "answer": 0,
+  "explanation": "Fiil."
+ },
+ {
+  "id": "tr637",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gökyüzünde ak bulutlar yüzüyordu.” cümlesi için hangisi doğrudur?",
+  "options": [
+   "Öyküleme",
+   "Tartışma",
+   "Betimleme içerir",
+   "Emir",
+   "Açıklama"
+  ],
+  "answer": 2,
+  "explanation": "Görünüş anlatır."
+ },
+ {
+  "id": "tr638",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Önce kalktı, sonra kahvaltı yaptı.” cümlesinde hangi anlam vardır?",
+  "options": [
+   "Amaç",
+   "Neden",
+   "Karşılaştırma",
+   "Zaman sırası",
+   "Koşul"
+  ],
+  "answer": 3,
+  "explanation": "Önce, sonra."
+ },
+ {
+  "id": "tr639",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Hangi yoldan gidersem gideyim sonuç aynı.” cümlesinde anlam nedir?",
+  "options": [
+   "Amaç",
+   "Karşılaştırma",
+   "Koşul",
+   "Ödün/taviz",
+   "Neden"
+  ],
+  "answer": 3,
+  "explanation": "-se de anlamı."
+ },
+ {
+  "id": "tr640",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Sözleşmeyi imzalamak için notere gitti.” cümlesinde amaç hangisidir?",
+  "options": [
+   "Sözleşmeyi imzalamak",
+   "Notere gitmek",
+   "Yoktur",
+   "Noter",
+   "Sözleşme"
+  ],
+  "answer": 0,
+  "explanation": "İçin amacı bildirir."
+ },
+ {
+  "id": "tr641",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Kitap okudukça ufku genişledi.” cümlesinde hangi anlam vardır?",
+  "options": [
+   "Koşul",
+   "Karşıtlık",
+   "Neden",
+   "Amaç",
+   "Sürerlik/artarak"
+  ],
+  "answer": 4,
+  "explanation": "-dıkça."
+ },
+ {
+  "id": "tr642",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Gece gündüz çalıştı.” cümlesinde hangi söz sanatı vardır?",
+  "options": [
+   "Benzetme",
+   "Konuşturma",
+   "Abartma",
+   "Karşıtlık",
+   "Kişileştirme"
+  ],
+  "answer": 3,
+  "explanation": "Gece-gündüz."
+ },
+ {
+  "id": "tr643",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Yılan gibi sinsi” sözünde hangi söz sanatı vardır?",
+  "options": [
+   "Karşıtlık",
+   "Kişileştirme",
+   "Benzetme",
+   "Abartma",
+   "Konuşturma"
+  ],
+  "answer": 2,
+  "explanation": "Gibi."
+ },
+ {
+  "id": "tr644",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Cümle sonunda hangi işaret görev bildirir?",
+  "options": [
+   "Noktalı virgül",
+   "Nokta, soru ve ünlem",
+   "Virgül",
+   "Parantez",
+   "İki nokta"
+  ],
+  "answer": 1,
+  "explanation": "Cümle bitiş işaretleri."
+ },
+ {
+  "id": "tr645",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Aşağıdaki cümlelerin hangisinde noktalama yanlıştır?",
+  "options": [
+   "Eve gitti.",
+   "Yarın okul açık mı?",
+   "Ne güzel bir gün!",
+   "Ne güzel bir gün.?",
+   "Geliyorum, bekle!"
+  ],
+  "answer": 3,
+  "explanation": "İki işaret üst üste konmaz."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -50505,6 +50790,366 @@
   "explanation": "Hedonizm."
  },
  {
+  "id": "sb740",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da 16. yüzyıl hangi dönemi ifade eder?",
+  "options": [
+   "Yükselme",
+   "Dağılma",
+   "Gerileme",
+   "Duraklama",
+   "Kuruluş"
+  ],
+  "answer": 0,
+  "explanation": "Kanuni dönemi zirvedir."
+ },
+ {
+  "id": "sb741",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın duraklama dönemi hangi savaşla başlar?",
+  "options": [
+   "Preveze",
+   "Zitvatorok Antlaşması",
+   "Karlofça",
+   "Çaldıran",
+   "Mohaç"
+  ],
+  "answer": 1,
+  "explanation": "1606."
+ },
+ {
+  "id": "sb742",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın gerileme dönemi hangi antlaşmayla başlar?",
+  "options": [
+   "Lozan",
+   "Karlofça",
+   "Zitvatorok",
+   "Berlin",
+   "Küçük Kaynarca"
+  ],
+  "answer": 1,
+  "explanation": "1699."
+ },
+ {
+  "id": "sb743",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'nın dağılma dönemi neyle başlar?",
+  "options": [
+   "Fatih",
+   "Orhan",
+   "Küçük Kaynarca sonrası",
+   "Yavuz",
+   "Kanuni"
+  ],
+  "answer": 2,
+  "explanation": "1774 sonrası gerileme hızlanır."
+ },
+ {
+  "id": "sb744",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Sened-i İttifak hangi padişah zamanında imzalandı?",
+  "options": [
+   "Abdülhamit",
+   "Mehmet",
+   "II. Mahmut",
+   "III. Selim",
+   "Abdülmecit"
+  ],
+  "answer": 2,
+  "explanation": "1808."
+ },
+ {
+  "id": "sb745",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Nizam-ı Cedit neyi ifade eder?",
+  "options": [
+   "Yeni askeri ve idari düzen",
+   "Vergi sistemi",
+   "Eski ordu",
+   "Saray düzeni",
+   "Eğitim yasası"
+  ],
+  "answer": 0,
+  "explanation": "III. Selim reformu."
+ },
+ {
+  "id": "sb746",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da ilk resmi nüfus sayımı hangi dönemde yapıldı?",
+  "options": [
+   "I. Abdülhamit",
+   "II. Mahmut",
+   "Yavuz",
+   "Kanuni",
+   "Fatih"
+  ],
+  "answer": 1,
+  "explanation": "1831."
+ },
+ {
+  "id": "sb747",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Mühendishane-i Berri Hümayun hangi alanda eğitim verir?",
+  "options": [
+   "Hukuk",
+   "Ticaret",
+   "Askeri teknik",
+   "Sanat",
+   "Tıp"
+  ],
+  "answer": 2,
+  "explanation": "Askeri mühendislik."
+ },
+ {
+  "id": "sb748",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Tıp eğitimi veren ilk modern okul hangisidir?",
+  "options": [
+   "Mülkiye",
+   "Darülfünun",
+   "Harbiye",
+   "Enderun",
+   "Tıphane-i Âmire"
+  ],
+  "answer": 4,
+  "explanation": "1827."
+ },
+ {
+  "id": "sb749",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Osmanlı'da modern posta teşkilatı hangi dönemde kuruldu?",
+  "options": [
+   "Tanzimat",
+   "Lale",
+   "Kuruluş",
+   "Duraklama",
+   "Fetret"
+  ],
+  "answer": 0,
+  "explanation": "1840."
+ },
+ {
+  "id": "sb750",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritalarda renkler neyi gösterir?",
+  "options": [
+   "İklim yalnız",
+   "Yol",
+   "Ülke adı",
+   "Yükseklik ve derinlik",
+   "Nüfus"
+  ],
+  "answer": 3,
+  "explanation": "Fiziki haritada renk yükselti gösterir."
+ },
+ {
+  "id": "sb751",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritada yeşil renk genellikle neyi gösterir?",
+  "options": [
+   "Buzulları",
+   "Alçak yerleri",
+   "Çölleri",
+   "Denizleri",
+   "Yüksek dağları"
+  ],
+  "answer": 1,
+  "explanation": "Ovalar."
+ },
+ {
+  "id": "sb752",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritada mavi renk neyi gösterir?",
+  "options": [
+   "Ovaları",
+   "Su alanlarını",
+   "Yolları",
+   "Çölleri",
+   "Dağları"
+  ],
+  "answer": 1,
+  "explanation": "Deniz ve göller."
+ },
+ {
+  "id": "sb753",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritada kahverengi renk neyi gösterir?",
+  "options": [
+   "Denizleri",
+   "Ovaları",
+   "Nehirleri",
+   "Çölleri",
+   "Yüksek yerleri"
+  ],
+  "answer": 4,
+  "explanation": "Dağlar."
+ },
+ {
+  "id": "sb754",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritalardaki ölçek neyi gösterir?",
+  "options": [
+   "Yönü",
+   "İklimi",
+   "Yüksekliği",
+   "Küçültme oranını",
+   "Nüfusu"
+  ],
+  "answer": 3,
+  "explanation": "Gerçek uzunluk/harita uzunluğu."
+ },
+ {
+  "id": "sb755",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Haritada yön için neresi kuzeydir?",
+  "options": [
+   "Sağ",
+   "Genellikle üst taraf",
+   "Alt",
+   "Orta",
+   "Sol"
+  ],
+  "answer": 1,
+  "explanation": "Kuzey çoğunlukla üsttedir."
+ },
+ {
+  "id": "sb756",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Koordinat sisteminde enlem ve boylam ne işe yarar?",
+  "options": [
+   "Sıcaklığı",
+   "Yeri belirlemeye",
+   "Hızı",
+   "Zamanı yalnız",
+   "Nüfusu"
+  ],
+  "answer": 1,
+  "explanation": "Mutlak konum."
+ },
+ {
+  "id": "sb757",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Paralellerin sayısı yaklaşık kaçtır?",
+  "options": [
+   "180",
+   "90",
+   "24",
+   "360",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "Her derece bir paralel."
+ },
+ {
+  "id": "sb758",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Meridyen sayısı kaçtır?",
+  "options": [
+   "90",
+   "12",
+   "24",
+   "180",
+   "360"
+  ],
+  "answer": 4,
+  "explanation": "Her derece bir meridyen."
+ },
+ {
+  "id": "sb759",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İslam'da ibadetlerde niyet ne demektir?",
+  "options": [
+   "Dua okumak",
+   "Yüksek sesle okumak",
+   "Su içmek",
+   "Hediye vermek",
+   "Yapılan işe kalben yönelmek"
+  ],
+  "answer": 4,
+  "explanation": "Niyet kalple olur."
+ },
+ {
+  "id": "sb760",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "Abdest neden alınır?",
+  "options": [
+   "Oyun için",
+   "Uyku için",
+   "Yolculuk için",
+   "Yemek için",
+   "Temizlik ve namaza hazırlık için"
+  ],
+  "answer": 4,
+  "explanation": "Namazdan önce alınır."
+ },
+ {
+  "id": "sb761",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilgide doğruluk ölçütü olarak ‘tutarlılık’ ne demektir?",
+  "options": [
+   "Tek örnek",
+   "Yalnız inanç",
+   "Yalnız deney",
+   "Her şeyi kabul etmek",
+   "Önermelerin birbiriyle çelişmemesi"
+  ],
+  "answer": 4,
+  "explanation": "Tutarlılık kuramı."
+ },
+ {
+  "id": "sb762",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bilimsel bilgi ile günlük bilgi arasındaki fark nedir?",
+  "options": [
+   "Hep yanlış",
+   "Hep kuşku",
+   "Bilimsel bilgi sistemli ve denetlenebilirdir",
+   "Hep kişisel",
+   "Hep kesin"
+  ],
+  "answer": 2,
+  "explanation": "Sistematiktir."
+ },
+ {
+  "id": "sb763",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Bir görüşün çürütülebilir olması neyin ölçütüdür?",
+  "options": [
+   "Dinin",
+   "Siyasetin",
+   "Ahlakın",
+   "Bilimselliğin (Popper)",
+   "Sanatın"
+  ],
+  "answer": 3,
+  "explanation": "Yanlışlanabilirlik."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -61378,6 +62023,381 @@
   ],
   "answer": 1,
   "explanation": "Hidrojen helyuma dönüşür."
+ },
+ {
+  "id": "fn726",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Bir cisim 5 m/s hızla 10 saniye giderse kaç m yol alır?",
+  "options": [
+   "2",
+   "5",
+   "500",
+   "50",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "x = v · t = 5 · 10."
+ },
+ {
+  "id": "fn727",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Yol 120 km, süre 2 saat ise ortalama hız kaç km/saat'tir?",
+  "options": [
+   "122",
+   "240",
+   "118",
+   "60",
+   "30"
+  ],
+  "answer": 3,
+  "explanation": "v = x / t = 120 / 2."
+ },
+ {
+  "id": "fn728",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Kütlesi 5 kg olan cismin ağırlığı yaklaşık kaç N'dur? (g=10)",
+  "options": [
+   "0,5",
+   "5",
+   "50",
+   "15",
+   "500"
+  ],
+  "answer": 2,
+  "explanation": "G = m·g."
+ },
+ {
+  "id": "fn729",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "İki kuvvetin bileşkesi sıfırsa cisim için ne söylenir?",
+  "options": [
+   "Yavaşlar",
+   "Kütlesi artar",
+   "Dengededir",
+   "Hızlanır",
+   "İvmelenir"
+  ],
+  "answer": 2,
+  "explanation": "Net kuvvet sıfır."
+ },
+ {
+  "id": "fn730",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Sıvı basıncı 2 m derinlikte (d=1000 kg/m³, g=10) kaç Pa'dır?",
+  "options": [
+   "2000",
+   "200",
+   "20000",
+   "20",
+   "200000"
+  ],
+  "answer": 2,
+  "explanation": "P = h d g = 2 · 1000 · 10."
+ },
+ {
+  "id": "fn731",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Elektrik devresinde 6 V ve 2 A için direnç kaç Ω'dur?",
+  "options": [
+   "12",
+   "0,33",
+   "8",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "R = V / I = 6 / 2."
+ },
+ {
+  "id": "fn732",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "2 A akım 5 saniyede devreden geçerse yük kaç C'dur?",
+  "options": [
+   "2,5",
+   "3",
+   "7",
+   "0,4",
+   "10"
+  ],
+  "answer": 4,
+  "explanation": "q = I · t = 2 · 5."
+ },
+ {
+  "id": "fn733",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "10 Ω direnç ve 2 A akımda harcanan güç kaç W'tır?",
+  "options": [
+   "200",
+   "40",
+   "5",
+   "12",
+   "20"
+  ],
+  "answer": 1,
+  "explanation": "P = I² R = 4 · 10."
+ },
+ {
+  "id": "fn734",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "100 W'lık lamba 10 saatte kaç kWh enerji harcar?",
+  "options": [
+   "10",
+   "100",
+   "1000",
+   "0,1",
+   "1"
+  ],
+  "answer": 4,
+  "explanation": "0,1 kW · 10 h = 1 kWh."
+ },
+ {
+  "id": "fn735",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kemik sayısı yetişkinde yaklaşık kaçtır?",
+  "options": [
+   "206",
+   "400",
+   "100",
+   "300",
+   "150"
+  ],
+  "answer": 0,
+  "explanation": "Yetişkin iskeleti 206 kemikten oluşur."
+ },
+ {
+  "id": "fn736",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsan vücudunda en uzun kemik hangisidir?",
+  "options": [
+   "Omur",
+   "Kaval",
+   "Kaburga",
+   "Kol",
+   "Uyluk kemiği"
+  ],
+  "answer": 4,
+  "explanation": "Femur en uzun kemiktir."
+ },
+ {
+  "id": "fn737",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hareketli eklem örneği hangisidir?",
+  "options": [
+   "Kaburga",
+   "Diz eklemi",
+   "Kuyruk sokumu",
+   "Kalça yok",
+   "Kafatası"
+  ],
+  "answer": 1,
+  "explanation": "Hareketli eklem."
+ },
+ {
+  "id": "fn738",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kafatası kemikleri nasıl birleşmiştir?",
+  "options": [
+   "Oynamaz eklemle",
+   "Bağsız",
+   "Yarı hareketli",
+   "Hareketli",
+   "Ek yoktur"
+  ],
+  "answer": 0,
+  "explanation": "Dikişli eklem."
+ },
+ {
+  "id": "fn739",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kan basıncı ölçülürken hangi damar kullanılır?",
+  "options": [
+   "Sinir",
+   "Toplardamar",
+   "Atardamar",
+   "Lenf",
+   "Kılcal"
+  ],
+  "answer": 2,
+  "explanation": "Kol atardamarı."
+ },
+ {
+  "id": "fn740",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda kan dolaşımı hangi sistemin görevidir?",
+  "options": [
+   "Boşaltım",
+   "Sindirim",
+   "Dolaşım sistemi",
+   "Sinir",
+   "Solunum"
+  ],
+  "answer": 2,
+  "explanation": "Kalp ve damarlar."
+ },
+ {
+  "id": "fn741",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "İnsanda büyük kan dolaşımı nereden başlar?",
+  "options": [
+   "Akciğer",
+   "Sol karıncık",
+   "Sol kulakçık",
+   "Sağ karıncık",
+   "Sağ kulakçık"
+  ],
+  "answer": 1,
+  "explanation": "Aort aracılığıyla vücuda."
+ },
+ {
+  "id": "fn742",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Küçük kan dolaşımı nereye kan gönderir?",
+  "options": [
+   "Deriye",
+   "Beyne",
+   "Karaciğere",
+   "Akciğerlere",
+   "Böbreğe"
+  ],
+  "answer": 3,
+  "explanation": "Sağ karıncıktan akciğerlere."
+ },
+ {
+  "id": "fn743",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Alyuvarlar hangi organda üretilir?",
+  "options": [
+   "Dalak",
+   "Kemik iliği",
+   "Mide",
+   "Karaciğer",
+   "Böbrek"
+  ],
+  "answer": 1,
+  "explanation": "Kırmızı kemik iliği."
+ },
+ {
+  "id": "fn744",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Basit karışımlardan hangisi çözelti sınıfındadır?",
+  "options": [
+   "Sütlü kum",
+   "Kumlu su",
+   "Çamurlu su",
+   "Şekerli su",
+   "Yağlı su"
+  ],
+  "answer": 3,
+  "explanation": "Homojen karışımdır."
+ },
+ {
+  "id": "fn745",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Süspansiyon örneği hangisidir?",
+  "options": [
+   "Şekerli su",
+   "Çamurlu su",
+   "Alaşım",
+   "Tuzlu su",
+   "Hava"
+  ],
+  "answer": 1,
+  "explanation": "Katı sıvıda asılı."
+ },
+ {
+  "id": "fn746",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Emülsiyon örneği hangisidir?",
+  "options": [
+   "Çelik",
+   "Şekerli su",
+   "Tuzlu su",
+   "Süt",
+   "Hava"
+  ],
+  "answer": 3,
+  "explanation": "Sıvı-sıvı heterojen karışım."
+ },
+ {
+  "id": "fn747",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kolloid örnek hangisidir?",
+  "options": [
+   "Alkol",
+   "Şekerli su",
+   "Tuzlu su",
+   "Jelatin",
+   "Sirke"
+  ],
+  "answer": 3,
+  "explanation": "Kolloidal sistemdir."
+ },
+ {
+  "id": "fn748",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Aerosol örneği hangisidir?",
+  "options": [
+   "Çamur",
+   "Sis",
+   "Süt",
+   "Tuz",
+   "Şeker"
+  ],
+  "answer": 1,
+  "explanation": "Gaz içinde sıvı damlacık."
+ },
+ {
+  "id": "fn749",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH skalasında 3 değeri nasıl bir çözeltiyi gösterir?",
+  "options": [
+   "Yoğun",
+   "Asidik",
+   "Tuzlu",
+   "Bazik",
+   "Nötr"
+  ],
+  "answer": 1,
+  "explanation": "pH < 7 asidiktir."
+ },
+ {
+  "id": "fn750",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "pH skalasında 10 değeri nasıl bir çözeltiyi gösterir?",
+  "options": [
+   "Asidik",
+   "Tuzlu",
+   "Bazik",
+   "Ekşi",
+   "Nötr"
+  ],
+  "answer": 2,
+  "explanation": "pH > 7 baziktir."
  },
  {
   "id": "fg001",
