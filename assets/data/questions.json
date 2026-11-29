@@ -8595,6 +8595,276 @@
   "explanation": "Sevinç bildirir."
  },
  {
+  "id": "tr574",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Güneş doğdu, ortalık aydınlandı.” cümlesi hangi türdendir?",
+  "options": [
+   "Birleşik",
+   "Sıralı cümle",
+   "Devrik",
+   "Basit",
+   "Eksiltili"
+  ],
+  "answer": 1,
+  "explanation": "İki yargı sıralanmıştır."
+ },
+ {
+  "id": "tr575",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gelirsen sevinirim.” cümlesi hangi türdendir?",
+  "options": [
+   "Birleşik cümle",
+   "Eksiltili",
+   "Devrik",
+   "Basit",
+   "Sıralı"
+  ],
+  "answer": 0,
+  "explanation": "Koşul yan cümlesi."
+ },
+ {
+  "id": "tr576",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okul bahçesinde top oynayan çocuklar bağırıyordu.” cümlesinde özne nedir?",
+  "options": [
+   "Okul bahçesinde",
+   "Top oynayan çocuklar",
+   "Bağırıyordu",
+   "Okul",
+   "Top"
+  ],
+  "answer": 1,
+  "explanation": "Özne sıfat-fiil grubudur."
+ },
+ {
+  "id": "tr577",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Gülerek yürüdü.” cümlesinde fiilimsi hangisidir?",
+  "options": [
+   "Yoktur",
+   "Gülerek",
+   "Gülerek yürüdü",
+   "Yürüdü",
+   "Yürü"
+  ],
+  "answer": 1,
+  "explanation": "-erek zarf-fiildir."
+ },
+ {
+  "id": "tr578",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Yazılı sınav yapıldı.” cümlesinde “yazılı” hangi görevdedir?",
+  "options": [
+   "İsim",
+   "Sıfat",
+   "Zamir",
+   "Fiil",
+   "Zarf"
+  ],
+  "answer": 1,
+  "explanation": "Sınavı niteler."
+ },
+ {
+  "id": "tr579",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki sözcüklerden hangisi isimdir?",
+  "options": [
+   "Çabuk",
+   "Çok",
+   "Çocuk",
+   "Güzel",
+   "Hızlı"
+  ],
+  "answer": 2,
+  "explanation": "Varlık adıdır."
+ },
+ {
+  "id": "tr580",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Okumak” fiilimsisi hangi türdendir?",
+  "options": [
+   "Sıfat-fiil",
+   "Zarf-fiil",
+   "İsim-fiil",
+   "Edat",
+   "Fiil"
+  ],
+  "answer": 2,
+  "explanation": "-mak eki."
+ },
+ {
+  "id": "tr581",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerin hangisinde yüklem isim soyludur?",
+  "options": [
+   "Gülüyor.",
+   "Geldi.",
+   "Oturdu.",
+   "O bir öğretmen.",
+   "Koştu."
+  ],
+  "answer": 3,
+  "explanation": "İsim + ek-fiil."
+ },
+ {
+  "id": "tr582",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "“Hava bugün sıcaktı.” cümlesinde yüklem nedir?",
+  "options": [
+   "Hava",
+   "Sıcaktı",
+   "Yoktur",
+   "Hava bugün",
+   "Bugün"
+  ],
+  "answer": 1,
+  "explanation": "Ek-fiille yüklem."
+ },
+ {
+  "id": "tr583",
+  "subject": "turkce",
+  "topic": "Dil Bilgisi",
+  "q": "Aşağıdaki cümlelerden hangisi soru cümlesidir?",
+  "options": [
+   "Gel!",
+   "Aman!",
+   "Geldi.",
+   "Ne zaman geleceksin?",
+   "Yarın gelirim."
+  ],
+  "answer": 3,
+  "explanation": "Soru bildirir."
+ },
+ {
+  "id": "tr584",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "“Işıl ışıl parlayan gözler” ifadesinde hangi anlam vardır?",
+  "options": [
+   "Öyküleme",
+   "Betimleme",
+   "Açıklama",
+   "Tartışma",
+   "Tanım"
+  ],
+  "answer": 1,
+  "explanation": "Görünüşü anlatır."
+ },
+ {
+  "id": "tr585",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Masalların ortak başlangıç kalıbı hangisidir?",
+  "options": [
+   "Dün gece",
+   "Bilindiği üzere",
+   "Bugün hava",
+   "Bir varmış bir yokmuş",
+   "Sevgili"
+  ],
+  "answer": 3,
+  "explanation": "Masal giriş kalıbıdır."
+ },
+ {
+  "id": "tr586",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Fabl hangi tür bir eserdir?",
+  "options": [
+   "Hayvanların konuştuğu ders verici hikaye",
+   "Makale",
+   "Anı",
+   "Mektup",
+   "Gezi"
+  ],
+  "answer": 0,
+  "explanation": "Hayvanlar insanları temsil eder."
+ },
+ {
+  "id": "tr587",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Fabllarda hangi öğe yaygındır?",
+  "options": [
+   "Fizik",
+   "Coğrafya",
+   "Tarih",
+   "Ders (ahlak) verme",
+   "Matematik"
+  ],
+  "answer": 3,
+  "explanation": "Öğüt vardır."
+ },
+ {
+  "id": "tr588",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Destan hangi toplum olaylarını anlatır?",
+  "options": [
+   "Toplumu etkileyen büyük olayları",
+   "Gezi izlenimlerini",
+   "Bireysel anıları",
+   "Alışverişi",
+   "Bilimsel buluşları"
+  ],
+  "answer": 0,
+  "explanation": "Kahramanlık anlatır."
+ },
+ {
+  "id": "tr589",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Halk hikayesi için hangisi doğrudur?",
+  "options": [
+   "Hep gezi",
+   "Genellikle aşk ve kahramanlık anlatılır",
+   "Hep bilimsel",
+   "Hep matematik",
+   "Hep tiyatro"
+  ],
+  "answer": 1,
+  "explanation": "Kerem ile Aslı gibi."
+ },
+ {
+  "id": "tr590",
+  "subject": "turkce",
+  "topic": "Anlatım",
+  "q": "Bilmece nedir?",
+  "options": [
+   "Uzun roman",
+   "Zihni zorlayan kısa söz oyunu",
+   "Destan",
+   "Deneme",
+   "Biyografi"
+  ],
+  "answer": 1,
+  "explanation": "Halk edebiyatı ürünüdür."
+ },
+ {
+  "id": "tr591",
+  "subject": "turkce",
+  "topic": "Noktalama",
+  "q": "Bir cümlede ‘ama’ bağlacından önce ne kullanılır?",
+  "options": [
+   "Tırnak",
+   "Virgül",
+   "Soru işareti",
+   "İki nokta",
+   "Nokta"
+  ],
+  "answer": 1,
+  "explanation": "Ama, fakat gibi bağlaçlardan önce virgül konur."
+ },
+ {
   "id": "mt001",
   "subject": "matematik",
   "topic": "Temel Kavramlar",
@@ -48675,6 +48945,336 @@
   "explanation": "Descartes şüpheyi yöntem yaptı."
  },
  {
+  "id": "sb671",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Roma'nın ilk yazılı hukuk metni hangisidir?",
+  "options": [
+   "Hammurabi",
+   "Lozan",
+   "Kanun-i Esasi",
+   "Magna Carta",
+   "On İki Levha Kanunları"
+  ],
+  "answer": 4,
+  "explanation": "Roma hukukunun başlangıcıdır."
+ },
+ {
+  "id": "sb672",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Kavimler Göçü hangi olayla başlamıştır?",
+  "options": [
+   "Rönesans",
+   "Reform",
+   "Hunların Avrupa'ya yönelmesi",
+   "Fransız İhtilali",
+   "Haçlı seferleri"
+  ],
+  "answer": 2,
+  "explanation": "375'te Hunlar göçü tetikledi."
+ },
+ {
+  "id": "sb673",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Orta Çağ Avrupa'sında kilisenin gücü neyi gösterir?",
+  "options": [
+   "Din etkisinin yüksekliğini",
+   "Sanayiyi",
+   "Ticaretin düşüşünü",
+   "Bilimin üstünlüğünü",
+   "Demokrasiyi"
+  ],
+  "answer": 0,
+  "explanation": "Kilise yönetimde etkindi."
+ },
+ {
+  "id": "sb674",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Fransız İhtilali'nin yaydığı düşünce nedir?",
+  "options": [
+   "Mutlak monarşi",
+   "Sömürgecilik",
+   "Din devleti",
+   "Feodalite",
+   "Millet egemenliği ve eşitlik"
+  ],
+  "answer": 4,
+  "explanation": "Özgürlük, eşitlik, kardeşlik."
+ },
+ {
+  "id": "sb675",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Napolyon hangi ülkenin imparatoru olmuştur?",
+  "options": [
+   "Almanya",
+   "İngiltere",
+   "İspanya",
+   "Fransa",
+   "İtalya"
+  ],
+  "answer": 3,
+  "explanation": "1804'te imparator oldu."
+ },
+ {
+  "id": "sb676",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Viyana Kongresi hangi yılda toplandı?",
+  "options": [
+   "1789",
+   "1815",
+   "1848",
+   "1919",
+   "1914"
+  ],
+  "answer": 1,
+  "explanation": "Napolyon sonrası düzen."
+ },
+ {
+  "id": "sb677",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "II. Dünya Savaşı hangi yıllar arasındadır?",
+  "options": [
+   "1936-1942",
+   "1939-1945",
+   "1941-1950",
+   "1919-1939",
+   "1914-1918"
+  ],
+  "answer": 1,
+  "explanation": "1939'da başladı."
+ },
+ {
+  "id": "sb678",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "II. Dünya Savaşı'nda Türkiye'nin tutumu nedir?",
+  "options": [
+   "İngiltere yanında",
+   "Sovyet yanında",
+   "Almanya yanında",
+   "Japonya yanında",
+   "Tarafsızlık"
+  ],
+  "answer": 4,
+  "explanation": "Savaşa sonradan 1945'te sembolik girdi."
+ },
+ {
+  "id": "sb679",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Soğuk Savaş hangi iki güç arasındadır?",
+  "options": [
+   "İtalya-İspanya",
+   "İngiltere-Almanya",
+   "ABD ve SSCB",
+   "Fransa-Rusya",
+   "Japonya-Çin"
+  ],
+  "answer": 2,
+  "explanation": "İki kutuplu dünya."
+ },
+ {
+  "id": "sb680",
+  "subject": "sosyal",
+  "topic": "Tarih",
+  "q": "Birleşmiş Milletler hangi yıl kuruldu?",
+  "options": [
+   "1950",
+   "1939",
+   "1960",
+   "1919",
+   "1945"
+  ],
+  "answer": 4,
+  "explanation": "San Francisco'da."
+ },
+ {
+  "id": "sb681",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Türkiye'de en çok doğal gaz hangi ülkeden alınır?",
+  "options": [
+   "Rusya",
+   "Mısır",
+   "İspanya",
+   "İtalya",
+   "Brezilya"
+  ],
+  "answer": 0,
+  "explanation": "Boru hatları vardır."
+ },
+ {
+  "id": "sb682",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye'nin doğusunda yer alır?",
+  "options": [
+   "Mısır",
+   "İran",
+   "Yunanistan",
+   "İtalya",
+   "Bulgaristan"
+  ],
+  "answer": 1,
+  "explanation": "Doğu komşudur."
+ },
+ {
+  "id": "sb683",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye'nin batısında yer alır?",
+  "options": [
+   "Irak",
+   "Yunanistan",
+   "Suriye",
+   "İran",
+   "Gürcistan"
+  ],
+  "answer": 1,
+  "explanation": "Batı komşudur."
+ },
+ {
+  "id": "sb684",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye'nin güneyindedir?",
+  "options": [
+   "Ermenistan",
+   "Gürcistan",
+   "Yunanistan",
+   "Bulgaristan",
+   "Suriye"
+  ],
+  "answer": 4,
+  "explanation": "Güney komşudur."
+ },
+ {
+  "id": "sb685",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye'nin kuzeydoğusunda yer alır?",
+  "options": [
+   "Suriye",
+   "İran",
+   "Gürcistan",
+   "Irak",
+   "Bulgaristan"
+  ],
+  "answer": 2,
+  "explanation": "Kuzeydoğu komşusu."
+ },
+ {
+  "id": "sb686",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye'nin kuzeybatısında yer alır?",
+  "options": [
+   "Gürcistan",
+   "Irak",
+   "İran",
+   "Ermenistan",
+   "Bulgaristan"
+  ],
+  "answer": 4,
+  "explanation": "Kuzeybatı komşusudur."
+ },
+ {
+  "id": "sb687",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Hangi ülke Türkiye ile kara sınırı olan komşudur?",
+  "options": [
+   "Ermenistan",
+   "İtalya",
+   "Mısır",
+   "Kıbrıs",
+   "Ürdün"
+  ],
+  "answer": 0,
+  "explanation": "Doğuda komşudur."
+ },
+ {
+  "id": "sb688",
+  "subject": "sosyal",
+  "topic": "Coğrafya",
+  "q": "Fırat ve Dicle nehirleri hangi ülkeden geçer?",
+  "options": [
+   "İtalya",
+   "Mısır",
+   "Fransa",
+   "Irak",
+   "İspanya"
+  ],
+  "answer": 3,
+  "explanation": "Mezopotamya'dan akar."
+ },
+ {
+  "id": "sb689",
+  "subject": "sosyal",
+  "topic": "Din Kültürü",
+  "q": "İlk halife kimdir?",
+  "options": [
+   "Hz. Ömer",
+   "Hz. Muaviye",
+   "Hz. Osman",
+   "Hz. Ebubekir",
+   "Hz. Ali"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Muhammed'den sonra."
+ },
+ {
+  "id": "sb690",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Pozitivizm kime aittir?",
+  "options": [
+   "Kant",
+   "Hegel",
+   "Auguste Comte",
+   "Hume",
+   "Platon"
+  ],
+  "answer": 2,
+  "explanation": "Comte pozitivizmin kurucusudur."
+ },
+ {
+  "id": "sb691",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "“Her şey akar” sözü kime aittir?",
+  "options": [
+   "Platon",
+   "Parmenides",
+   "Sokrates",
+   "Herakleitos",
+   "Thales"
+  ],
+  "answer": 3,
+  "explanation": "Değişim vurgusu."
+ },
+ {
+  "id": "sb692",
+  "subject": "sosyal",
+  "topic": "Felsefe",
+  "q": "Parmenides neyi savunur?",
+  "options": [
+   "Sürekli akışı",
+   "Değişmeyen tek varlığı",
+   "Suyu",
+   "Sayıyı",
+   "Ateşi"
+  ],
+  "answer": 1,
+  "explanation": "Varlık değişmezdir."
+ },
+ {
   "id": "fn001",
   "subject": "fen",
   "topic": "Fizik",
@@ -58423,6 +59023,366 @@
   ],
   "answer": 3,
   "explanation": "Renk değiştirir."
+ },
+ {
+  "id": "fn651",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık bir gözlemciye 8 dakikada Güneş'ten ulaşır. Bu neyi gösterir?",
+  "options": [
+   "Dünya'nın düz olduğunu",
+   "Güneş'in yakın olduğunu",
+   "Işığın yavaş olduğunu",
+   "Işığın sonsuz hızlı olduğunu",
+   "Işığın hızının sonlu olduğunu"
+  ],
+  "answer": 4,
+  "explanation": "Işığın hızı sonludur."
+ },
+ {
+  "id": "fn652",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Işık yılı neyin birimidir?",
+  "options": [
+   "Hızın",
+   "Zamanın",
+   "Kütlenin",
+   "Uzunluğun",
+   "Enerjinin"
+  ],
+  "answer": 3,
+  "explanation": "Işığın bir yılda aldığı yoldur."
+ },
+ {
+  "id": "fn653",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş sisteminin merkezinde ne bulunur?",
+  "options": [
+   "Ay",
+   "Jüpiter",
+   "Güneş",
+   "Mars",
+   "Dünya"
+  ],
+  "answer": 2,
+  "explanation": "Güneş sistemin merkezidir."
+ },
+ {
+  "id": "fn654",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş sistemindeki en büyük gezegen hangisidir?",
+  "options": [
+   "Satürn",
+   "Dünya",
+   "Mars",
+   "Venüs",
+   "Jüpiter"
+  ],
+  "answer": 4,
+  "explanation": "Jüpiter en büyük gezegendir."
+ },
+ {
+  "id": "fn655",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Halkalarıyla ünlü gezegen hangisidir?",
+  "options": [
+   "Mars",
+   "Satürn",
+   "Venüs",
+   "Dünya",
+   "Merkür"
+  ],
+  "answer": 1,
+  "explanation": "Satürn halkalıdır."
+ },
+ {
+  "id": "fn656",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Güneş'e en yakın gezegen hangisidir?",
+  "options": [
+   "Jüpiter",
+   "Dünya",
+   "Venüs",
+   "Merkür",
+   "Mars"
+  ],
+  "answer": 3,
+  "explanation": "Merkür en yakındır."
+ },
+ {
+  "id": "fn657",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dünya'nın doğal uydusu hangisidir?",
+  "options": [
+   "Venüs",
+   "Titan",
+   "Mars",
+   "Güneş",
+   "Ay"
+  ],
+  "answer": 4,
+  "explanation": "Ay Dünya'nın uydusudur."
+ },
+ {
+  "id": "fn658",
+  "subject": "fen",
+  "topic": "Fizik",
+  "q": "Dünya Güneş'ten kaçıncı gezegendir?",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 4,
+  "explanation": "Merkür, Venüs, Dünya."
+ },
+ {
+  "id": "fn659",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Enzimler hangi sıcaklıkta en iyi çalışır?",
+  "options": [
+   "Sıfırda",
+   "Donarken",
+   "Çok yüksekte",
+   "Optimum sıcaklıkta",
+   "Kaynarken"
+  ],
+  "answer": 3,
+  "explanation": "Her enzimin optimum sıcaklığı vardır."
+ },
+ {
+  "id": "fn660",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Yüksek sıcaklıkta enzim ne olur?",
+  "options": [
+   "Yeni enzim doğar",
+   "Çoğalır",
+   "Hızlanır sürekli",
+   "Güçlenir",
+   "Yapısı bozulur"
+  ],
+  "answer": 4,
+  "explanation": "Denatürasyon olur."
+ },
+ {
+  "id": "fn661",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Hücrede su kaybına ne denir?",
+  "options": [
+   "Osmoz yok",
+   "Fotosentez",
+   "Plazmoliz",
+   "Difüzyon",
+   "Turgor"
+  ],
+  "answer": 2,
+  "explanation": "Hücre büzülür."
+ },
+ {
+  "id": "fn662",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Suyun yarı geçirgen zardan geçişine ne denir?",
+  "options": [
+   "Aktif taşıma",
+   "Solunum",
+   "Osmoz",
+   "Fotosentez",
+   "Difüzyon"
+  ],
+  "answer": 2,
+  "explanation": "Osmoz suyun hareketidir."
+ },
+ {
+  "id": "fn663",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Maddelerin çok yoğundan az yoğuna geçişine ne denir?",
+  "options": [
+   "Fagositoz",
+   "Osmoz",
+   "Difüzyon",
+   "Mayoz",
+   "Endositoz"
+  ],
+  "answer": 2,
+  "explanation": "Difüzyon enerji gerektirmez."
+ },
+ {
+  "id": "fn664",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Enerji harcanarak yapılan madde taşıma hangisidir?",
+  "options": [
+   "Difüzyon",
+   "Kolaylaştırılmış",
+   "Aktif taşıma",
+   "Pasif",
+   "Osmoz"
+  ],
+  "answer": 2,
+  "explanation": "ATP harcanır."
+ },
+ {
+  "id": "fn665",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Akyuvarların bakteriyi yutması olayına ne denir?",
+  "options": [
+   "Mayoz",
+   "Mitoz",
+   "Difüzyon",
+   "Fagositoz",
+   "Osmoz"
+  ],
+  "answer": 3,
+  "explanation": "Hücre yutar."
+ },
+ {
+  "id": "fn666",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Kan şekerini düzenleyen hormonlar hangi organdan salgılanır?",
+  "options": [
+   "Böbrek",
+   "Mide",
+   "Tiroit",
+   "Pankreas",
+   "Karaciğer"
+  ],
+  "answer": 3,
+  "explanation": "İnsülin ve glukagon."
+ },
+ {
+  "id": "fn667",
+  "subject": "fen",
+  "topic": "Biyoloji",
+  "q": "Adrenalin hormonu hangi bezden salgılanır?",
+  "options": [
+   "Pankreas",
+   "Timus",
+   "Hipofiz",
+   "Böbreküstü bezi",
+   "Tiroit"
+  ],
+  "answer": 3,
+  "explanation": "Stres hormonudur."
+ },
+ {
+  "id": "fn668",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi bir ametaldir?",
+  "options": [
+   "Kükürt",
+   "Bakır",
+   "Demir",
+   "Alüminyum",
+   "Sodyum"
+  ],
+  "answer": 0,
+  "explanation": "Kükürt ametaldir."
+ },
+ {
+  "id": "fn669",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Hangisi bir metaldir?",
+  "options": [
+   "Azot",
+   "Kükürt",
+   "Alüminyum",
+   "Oksijen",
+   "Karbon"
+  ],
+  "answer": 2,
+  "explanation": "Alüminyum metaldir."
+ },
+ {
+  "id": "fn670",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oda sıcaklığında sıvı olan metal hangisidir?",
+  "options": [
+   "Bakır",
+   "Altın",
+   "Cıva",
+   "Demir",
+   "Çinko"
+  ],
+  "answer": 2,
+  "explanation": "Cıva sıvı metaldir."
+ },
+ {
+  "id": "fn671",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Oda sıcaklığında sıvı olan ametal hangisidir?",
+  "options": [
+   "Kükürt",
+   "Flor",
+   "Klor",
+   "İyot",
+   "Brom"
+  ],
+  "answer": 4,
+  "explanation": "Brom sıvıdır."
+ },
+ {
+  "id": "fn672",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Elmas ve grafit hangi elementin allotroplarıdır?",
+  "options": [
+   "Silisyum",
+   "Oksijen",
+   "Kükürt",
+   "Azot",
+   "Karbon"
+  ],
+  "answer": 4,
+  "explanation": "Karbonun farklı biçimleridir."
+ },
+ {
+  "id": "fn673",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Ozon gazının formülü nedir?",
+  "options": [
+   "CO2",
+   "N2",
+   "O3",
+   "O2",
+   "H2O"
+  ],
+  "answer": 2,
+  "explanation": "Ozon üç oksijen atomludur."
+ },
+ {
+  "id": "fn674",
+  "subject": "fen",
+  "topic": "Kimya",
+  "q": "Kuru buz hangi maddenin katı halidir?",
+  "options": [
+   "Karbondioksit",
+   "Azot",
+   "Su",
+   "Oksijen",
+   "Metan"
+  ],
+  "answer": 0,
+  "explanation": "CO2 katısıdır."
  },
  {
   "id": "fg001",
