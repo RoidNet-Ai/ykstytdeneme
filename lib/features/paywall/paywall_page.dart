@@ -81,6 +81,8 @@ class _PaywallPageState extends State<PaywallPage> {
         return 'ayda bir yenilenir';
       case PackageType.annual:
         return 'yılda bir yenilenir';
+      case PackageType.lifetime:
+        return 'tek seferlik ödeme, yenilenmez';
       default:
         return '';
     }
@@ -94,6 +96,8 @@ class _PaywallPageState extends State<PaywallPage> {
         return 'Aylık';
       case PackageType.annual:
         return 'Yıllık';
+      case PackageType.lifetime:
+        return 'Ömür boyu';
       default:
         return p.storeProduct.title;
     }
@@ -106,6 +110,7 @@ class _PaywallPageState extends State<PaywallPage> {
       if (_plans?.weekly != null) _plans!.weekly!,
       if (_plans?.monthly != null) _plans!.monthly!,
       if (_plans?.annual != null) _plans!.annual!,
+      if (_plans?.lifetime != null) _plans!.lifetime!,
     ];
     final adPack = _adRemoval?.lifetime ??
         (_adRemoval?.availablePackages.isNotEmpty == true

@@ -14,10 +14,12 @@ import 'core/store/progress_store.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await _initFirebase();
-  await ProService.init();
-  final prefs = await SharedPreferences.getInstance();
-  final bank = await QuestionBank.load();
+  // Independent startup work runs concurrently to keep cold start short.
+  final prefsFuture = SharedPreferences.getInstance();
+  final bankFuture = QuestionBank.load();
+  await Future.wait([_initFirebase(), ProService.init()]);
+  final prefs = await prefsFuture;
+  final bank = await bankFuture;
   final store = ProgressStore(prefs);
 
   // Smart review prompt on the third launch.

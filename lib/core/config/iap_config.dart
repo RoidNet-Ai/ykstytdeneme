@@ -8,7 +8,8 @@ class IAPConfig {
   static const String rcIosKey =
       String.fromEnvironment('RC_IOS_KEY', defaultValue: '');
 
-  /// Subscriptions (weekly / monthly / yearly) unlock this entitlement.
+  /// Subscriptions (weekly / monthly / yearly) and the lifetime unlock
+  /// share this entitlement.
   static const String entitlementPro = 'pro';
 
   /// One-time support purchase unlocks this entitlement (ads only).
@@ -23,6 +24,7 @@ class IAPConfig {
   static const String proWeekly = '$productPrefix.pro_weekly';
   static const String proMonthly = '$productPrefix.pro_monthly';
   static const String proYearly = '$productPrefix.pro_yearly';
+  static const String proLifetime = '$productPrefix.pro_lifetime';
   static const String removeAds = '$productPrefix.remove_ads';
 
   static bool get isConfigured =>

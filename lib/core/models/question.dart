@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 enum Subject {
@@ -55,12 +56,18 @@ class QuestionBank {
   final List<Question> all;
   final Map<String, Question> _byId;
 
+  /// Decode and map off the UI isolate: the bank is several MB and a
+  /// synchronous parse would stall cold start on low-end phones.
+  static List<Question> _parseBank(String raw) {
+    final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
+    return list.map(Question.fromJson).toList();
+  }
+
   static Future<QuestionBank> load([AssetBundle? bundle]) async {
     final raw = await (bundle ?? rootBundle).loadString(
       'assets/data/questions.json',
     );
-    final list = (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
-    return QuestionBank(list.map(Question.fromJson).toList());
+    return QuestionBank(await compute(_parseBank, raw));
   }
 
   Question? byId(String id) => _byId[id];
