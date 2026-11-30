@@ -63,7 +63,7 @@ TR_N34 = [
 ("Dil Bilgisi","\"Ağaç\" sözcüğüne belirtme eki gelirse hangisi olur?","Ağacı",["Ağaçı","Ağaçta","Ağaça","Ağaçla"],"Ağacı."),
 ("Dil Bilgisi","\"Ata\" sözcüğüne çoğul eki gelirse hangisi olur?","Atalar",["Ateler","Ataler","Atlar","Atalarlar"],"Kalın ünlü olduğundan -lar."),
 ("Dil Bilgisi","\"Göz\" sözcüğüne çoğul eki gelirse hangisi olur?","Gözler",["Gözlar","Göz'ler","Gözler'","Gozlar"],"İnce ünlü olduğundan -ler."),
-("Dil Bilgisi","\"Elma\" sözcüğündeki ünlüler hangi tür ünlülerdir?","Kalın ünlüler",["İnce ünlüler","Yuvarlak ünlüler","Kalın-ince karışık","Hiçbiri"],"e ince, a kalın; birlikte karışık."),
+("Dil Bilgisi","\"Elma\" sözcüğündeki ünlüler hangi tür ünlülerdir?","Kalın-ince karışık",["İnce ünlüler","Yuvarlak ünlüler","Kalın ünlüler","Hiçbiri"],"e ince, a kalın; birlikte karışık."),
 ("Noktalama","Soru cümlesinin sonunda hangi işaret kullanılır?","Soru işareti",["Nokta","Ünlem","Virgül","Kesme"],"Soru işareti konur."),
 ("Noktalama","Cümlede sıralı sözcüklerin arasına hangi işaret konur?","Virgül",["Nokta","Ünlem","Soru işareti","Tırnak"],"Aynı görevde sözcükler virgülle ayrılır."),
 ("Anlatım","\"Dil\" sözcüğü hangi anlamlarda kullanılabilir?","Hem organ hem iletişim aracı",["Yalnız organ","Yalnız renk","Yalnız hayvan","Yalnız zaman"],"Çok anlamlı sözcüktür."),

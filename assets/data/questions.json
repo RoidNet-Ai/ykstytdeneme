@@ -11735,13 +11735,13 @@
   "topic": "Dil Bilgisi",
   "q": "\"Elma\" sözcüğündeki ünlüler hangi tür ünlülerdir?",
   "options": [
-   "Kalın ünlüler",
-   "İnce ünlüler",
    "Kalın-ince karışık",
+   "İnce ünlüler",
+   "Kalın ünlüler",
    "Hiçbiri",
    "Yuvarlak ünlüler"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanation": "e ince, a kalın; birlikte karışık."
  },
  {
