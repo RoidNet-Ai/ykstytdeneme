@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyD7pKXAIjJTjslVW2uLnkEMGfY3295E4lM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>338088003643</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.roidnet.ykstytdeneme</string>
+	<key>PROJECT_ID</key>
+	<string>roidnet-ai-4</string>
+	<key>STORAGE_BUCKET</key>
+	<string>roidnet-ai-4.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:338088003643:ios:4f8894b1e9375e59d3341e</string>
+</dict>
+</plist>

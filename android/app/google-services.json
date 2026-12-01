@@ -1,0 +1,276 @@
+{
+  "project_info": {
+    "project_number": "338088003643",
+    "project_id": "roidnet-ai-4",
+    "storage_bucket": "roidnet-ai-4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:ab29df6b52293eb1d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.ncertnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:3e9f1e7290846ba2d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.neetmcq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:41c59d9e9e8039edd3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.oabprep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:9453b2060f6712c4d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.oabtprep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:bc4c7063f669ed29d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.pajakcalc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:3c59bc1c5c52a4aad3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.qudurat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:e4f2e5d45344a4dbd3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.satprep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:06e131d282b537b2d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.ssccgl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:dd40be88d39c063fd3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.stepexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:d9d65747c29940add3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.thanaweyacalculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:905c55ffbea896b8d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.tusprep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:eeba34c1779fd09ed3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.upscprelims"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:ef8445e71bb566f0d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.utbksnbt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338088003643:android:e8a52edaf34ef6c1d3341e",
+        "android_client_info": {
+          "package_name": "com.roidnet.ykstytdeneme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJojMg8jrruikDOM8H4jiTqtTWDghDjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
