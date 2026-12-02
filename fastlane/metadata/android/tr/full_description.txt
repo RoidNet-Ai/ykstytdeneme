@@ -18,7 +18,7 @@ NELER VAR?
 • YKS geri sayımı: ÖSYM tarihi otomatik gelir, yılını seç, açıklanmamış yıllarda tarihi kendin gir
 • Kaldığın yerden devam: uygulamayı kapatsan bile soru ve deneme tam kaldığın yerden açılır
 • Aralıklı tekrar: yanlışların 1, 3, 7 ve 14 gün sonra tekrar önüne gelir
-• İnternet gerekmez, hesap gerekmez; verilerin sadece telefonunda kalır
+• İnternet gerekmez, hesap gerekmez; reklamlar Google AdMob ile gösterilir (Google gizlilik politikası geçerlidir)
 • Koyu tema desteği
 
 NASIL ÇALIŞIR?

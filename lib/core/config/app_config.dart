@@ -13,11 +13,9 @@ class AppConfig {
 
   // Feature flags. Ads and purchases are configured by the owner later.
   // Ads need real units (release) or test units (debug); purchases need
-  // RC keys; Firebase needs the owner's config files. All guarded at runtime.
+  // RC keys; All guarded at runtime.
   static bool get adsEnabled => AdConfig.anyUnitConfigured;
   static bool get iapEnabled => IAPConfig.isConfigured;
-  static const bool firebaseEnabled =
-      bool.fromEnvironment('FIREBASE_ENABLED', defaultValue: true); // project roidnet-ai-4
 
   /// Official first-session (TYT) dates published by ÖSYM, by exam year.
   /// Only years ÖSYM has announced are listed; never guess a year. Add the
