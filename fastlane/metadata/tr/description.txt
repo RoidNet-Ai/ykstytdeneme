@@ -35,4 +35,4 @@ Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. Ö
 
 İlk sürümde 22043 soru var (5605 Türkçe, 6106 Sosyal, 2937 Matematik, 7395 Fen); yeni sorular güncellemelerle eklenecek.
 
-PRO (isteğe bağlı): Sınırsız deneme ve Pro özellikleri; geliştirmeye destek olur. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Geliştirmeye destek paketi tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
+PRO (isteğe bağlı): Sınırsız deneme ve Pro özellikleri; geliştirmeye destek olur. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Ömür boyu Pro seçeneği tek seferlik satın alımdır. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Geliştirmeye destek paketi tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
