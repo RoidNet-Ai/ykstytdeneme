@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 class AppColors {
   AppColors._();
 
-  static const Color seed = Color(0xFF1F3A8A);
+  static const Color seed = Color(0xFF7B1F3D);
   static const Color amber = Color(0xFFF59E0B);
   static const Color successLight = Color(0xFF166534);
   static const Color successDark = Color(0xFF4ADE80);
