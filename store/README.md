@@ -1,7 +1,7 @@
 # Store notes
 
 - Listing text: `fastlane/metadata/android/tr` (Google Play) and `fastlane/metadata/tr` (App Store), Turkish only.
-- Screenshots: framed in store/screenshots (cream/ink/teal identity, 10 per store size, 7 app screens + 3 fact panels); regenerate raw renders with `flutter test --tags screenshots` when Flutter is available (current frames reuse the Nov 30 renders).
+- Screenshots: framed in store/screenshots (cream/ink/teal identity, 10 per store size, 7 app screens + 3 fact panels); regenerate raw renders with `flutter test --tags screenshots` when Flutter is available (frames reuse the Nov 30 renders; day counters and the unsolved-question count were retouched to non-expiring text: exam date and 22043).
 - Content: `assets/data/questions.json`, built from `tools/content_tr.py`, `tools/content_math.py` with `tools/build_questions.py` (asserts every numeric answer).
 - Facts used: YKS 2027 on 19-20 June 2027 (https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak); TYT has 40 Turkce, 40 Temel Matematik, 20 Sosyal, 20 Fen questions; four wrong answers cancel one correct.
 - Not done yet: AdMob ids and RevenueCat (owner), Firebase files (registration workflow), Play/App Store assets upload.
