@@ -6357,7 +6357,7 @@
    "Görülen geçmiş zaman"
   ],
   "answer": 4,
-  "explanation": "-di eki. Doğru cevap: Görülen geçmiş zaman."
+  "explanation": "Yüklemdeki -di eki, geçmişte görülmüş ya da bilinen bir işi bildirir. Bu yüzden “gitmedi” fiili görülen geçmiş zaman kipindedir."
  },
  {
   "id": "tr425",
@@ -6372,7 +6372,7 @@
    "Geçmiş zaman"
   ],
   "answer": 1,
-  "explanation": "-acak eki. Doğru cevap: Gelecek zaman."
+  "explanation": "“Okuyacak” fiilindeki -acak eki, işin henüz yapılmadığını, ileride yapılacağını bildirir. Bu nedenle fiil gelecek zamandadır."
  },
  {
   "id": "tr426",
@@ -6732,7 +6732,7 @@
    "Ağladı."
   ],
   "answer": 0,
-  "explanation": "Nesne alır. Doğru cevap: Kitabı okudu.."
+  "explanation": "Geçişli fiil, işin yapıldığı bir nesne (belirtili ya da belirtisiz) alır. “Kitabı okudu.” cümlesinde “ne okudu?” sorusuna “kitabı” cevap verir; yani yüklem nesne almıştır."
  },
  {
   "id": "tr450",
@@ -6747,7 +6747,7 @@
    "Kapıyı açtı."
   ],
   "answer": 2,
-  "explanation": "Nesne almaz. Doğru cevap: Çocuk uyudu.."
+  "explanation": "Geçişsiz fiil nesne almaz. “Çocuk uyudu.” cümlesinde “neyi uyudu?” sorusu anlamsızdır; bu yüzden yüklem geçişsizdir."
  },
  {
   "id": "tr451",
@@ -6942,7 +6942,7 @@
    "Gözlü"
   ],
   "answer": 0,
-  "explanation": "Kök göz. Doğru cevap: Göz."
+  "explanation": "Üç sözcükten ekleri çıkarınca (gözlük, gözcü, gözlem → göz-lük, göz-cü, göz-lem) geriye ortak parça “göz” kalır. Ortak kök budur."
  },
  {
   "id": "tr464",
@@ -6957,7 +6957,7 @@
    "Kalemli"
   ],
   "answer": 1,
-  "explanation": "Kök kalem. Doğru cevap: Kalem."
+  "explanation": "“Kalemlik” sözcüğü kalem + -lik biçiminde ayrılır. -lik yapım ekidir, geriye kalan anlamlı parça “kalem” köktür."
  },
  {
   "id": "tr465",
@@ -7392,7 +7392,7 @@
    "Gezmeyi"
   ],
   "answer": 2,
-  "explanation": "Ertelememek. Doğru cevap: İşleri zamanında yapmayı."
+  "explanation": "Söz, bugün yapılabilecek işi yarına ertelememeyi öğütler. Anlamı, işleri zamanında yapmaktır."
  },
  {
   "id": "tr494",
@@ -7497,7 +7497,7 @@
    "İyelik, çoğul"
   ],
   "answer": 3,
-  "explanation": "ev-ler-imiz. Doğru cevap: Çoğul, iyelik."
+  "explanation": "“Evlerimiz” sözcüğü ev + -ler + -imiz diye ayrılır. -ler çoğul ekidir, -imiz iyelik (1. çoğul kişi) ekidir. Sıra: çoğul, iyelik."
  },
  {
   "id": "tr501",
@@ -7527,7 +7527,7 @@
    "Yaz"
   ],
   "answer": 4,
-  "explanation": "Yaz-ar-lar. Doğru cevap: Yaz."
+  "explanation": "“Yazarlar” sözcüğü yaz + -ar + -lar diye ayrılır. Ekler çıkarılınca anlamlı en küçük parça “yaz” kalır; kök budur."
  },
  {
   "id": "tr503",
@@ -7602,7 +7602,7 @@
    "Yansıma"
   ],
   "answer": 4,
-  "explanation": "Ses taklidi. Doğru cevap: Yansıma."
+  "explanation": "“Cık cık” bir sesin (dil damağa vurulurken çıkan sesin) taklididir. Doğadaki ya da insanın çıkardığı sesleri taklit eden sözcüklere yansıma denir."
  },
  {
   "id": "tr508",
@@ -7632,7 +7632,7 @@
    "Çok tatlı"
   ],
   "answer": 1,
-  "explanation": "Benzetme. Doğru cevap: Çok sert."
+  "explanation": "“Taş gibi” sözünde bir şey taşa benzetilir. Taş sertliğiyle bilindiği için söz “çok sert” anlamını verir."
  },
  {
   "id": "tr510",
@@ -7677,7 +7677,7 @@
    "Mutsuz"
   ],
   "answer": 2,
-  "explanation": "Cesaret. Doğru cevap: Korkusuz."
+  "explanation": "“Gözü pek” deyimi, hiçbir şeyden çekinmeyen, cesur kişi için kullanılır. Anlamı korkusuzdur."
  },
  {
   "id": "tr513",
@@ -7887,7 +7887,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Sayı zamiri. Doğru cevap: Zamir."
+  "explanation": "“Biri” sözcüğü “çocuklardan” grubundaki bir kişinin yerini tutar. İsim yerine kullanılan sözcüğe zamir denir."
  },
  {
   "id": "tr527",
@@ -7917,7 +7917,7 @@
    "Koşul"
   ],
   "answer": 2,
-  "explanation": "Hem...hem. Doğru cevap: Ekleme."
+  "explanation": "“Hem … hem …” bağlacı iki özelliği yan yana getirip birbirine ekler. Cümledeki ilişki ekleme ilişkisidir."
  },
  {
   "id": "tr529",
@@ -7932,7 +7932,7 @@
    "Koşul"
   ],
   "answer": 0,
-  "explanation": "Ne...ne de. Doğru cevap: Olumsuzluk toplama."
+  "explanation": "“Ne … ne de …” iki işin de yapılmadığını bildirir. Olumsuz iki yargıyı toplar; bu nedenle ilişki olumsuzluk toplamadır."
  },
  {
   "id": "tr530",
@@ -7947,7 +7947,7 @@
    "Seçenek (veya)"
   ],
   "answer": 4,
-  "explanation": "Ya...ya. Doğru cevap: Seçenek (veya)."
+  "explanation": "“Ya … ya …” iki durumdan yalnızca birinin seçilmesini bildirir. Bu bir seçenek (veya) ilişkisidir."
  },
  {
   "id": "tr531",
@@ -7977,7 +7977,7 @@
    "Ekleme"
   ],
   "answer": 1,
-  "explanation": "-sa koşul. Doğru cevap: Koşul-sonuç."
+  "explanation": "“Çalışırsan” sözcüğündeki -sa/-se (-ırsa) eki koşul bildirir: başarma, çalışma koşuluna bağlıdır. Cümlede koşul-sonuç ilişkisi vardır."
  },
  {
   "id": "tr533",
@@ -8457,7 +8457,7 @@
    "Kimdi"
   ],
   "answer": 3,
-  "explanation": "-an eki. Doğru cevap: Çalan."
+  "explanation": "Sıfat-fiil, fiilden türeyip bir ismi niteleyen sözcüktür. “Çalan” sözcüğü -an ekiyle yapılmıştır ve “kişi” adını niteler."
  },
  {
   "id": "tr565",
@@ -8547,7 +8547,7 @@
    "Deneme"
   ],
   "answer": 4,
-  "explanation": "Montaigne. Doğru cevap: Deneme."
+  "explanation": "Yazarın kişisel görüşlerini kanıtlama kaygısı olmadan, samimi biçimde anlattığı türe deneme denir. Türün öncüsü Montaigne'dir."
  },
  {
   "id": "tr571",
@@ -8697,7 +8697,7 @@
    "Fiil"
   ],
   "answer": 2,
-  "explanation": "-mak eki. Doğru cevap: İsim-fiil."
+  "explanation": "“Okumak” sözcüğündeki -mak eki fiili isim yapar. -mak/-mek ekli fiilimsiler isim-fiil türündedir."
  },
  {
   "id": "tr581",
@@ -8802,7 +8802,7 @@
    "Matematik"
   ],
   "answer": 3,
-  "explanation": "Öğüt vardır. Doğru cevap: Ders (ahlak) verme."
+  "explanation": "Fabllarda hayvanlar insan gibi konuşur ve davranır. Amaç, okura bir ders (ahlak) vermektir."
  },
  {
   "id": "tr588",
@@ -8907,7 +8907,7 @@
    "Birleşme"
   ],
   "answer": 1,
-  "explanation": "Gör + üş. Doğru cevap: Yapım ekiyle."
+  "explanation": "“Görüş” sözcüğü gör- fiil köküne -üş ekinin gelmesiyle oluşmuştur. -üş yeni bir sözcük türettiği için yapım ekidir."
  },
  {
   "id": "tr595",
@@ -8937,7 +8937,7 @@
    "Yaz"
   ],
   "answer": 4,
-  "explanation": "Yaz-gı. Doğru cevap: Yaz."
+  "explanation": "“Yazgı” sözcüğü yaz- fiil köküne -gı ekinin gelmesiyle oluşmuştur. Kök “yaz” olur."
  },
  {
   "id": "tr597",
@@ -8952,7 +8952,7 @@
    "Ses düşmesi"
   ],
   "answer": 3,
-  "explanation": "p → b. Doğru cevap: Ünsüz yumuşaması."
+  "explanation": "“Kitap” sözcüğü ünlüyle başlayan bir ek alınca sondaki p ünsüzü b'ye dönüşür (kitap → kitabı). Bu olaya ünsüz yumuşaması denir."
  },
  {
   "id": "tr598",
@@ -8967,7 +8967,7 @@
    "Ses düşmesi"
   ],
   "answer": 2,
-  "explanation": "e → i. Doğru cevap: Ünlü daralması."
+  "explanation": "“Gidiyor” sözcüğünde gide- fiilinin son ünlüsü e, -yor ekinden önce i'ye dönüşür. Dar olmayan ünlünün daralması olayıdır: ünlü daralması."
  },
  {
   "id": "tr599",
@@ -9147,7 +9147,7 @@
    "-um"
   ],
   "answer": 1,
-  "explanation": "Okul-a. Doğru cevap: -a."
+  "explanation": "“Okula” sözcüğü okul + -a biçimindedir. -a eki, işin yöneldiği yeri gösterir; bu ek yönelme (-e) hali ekidir."
  },
  {
   "id": "tr611",
@@ -9177,7 +9177,7 @@
    "Zaman"
   ],
   "answer": 3,
-  "explanation": "Başarı yok. Doğru cevap: Yokluk."
+  "explanation": "“Başarısız” sözcüğü başarı + -sız biçimindedir. -sız eki, kökteki şeyin bulunmadığını anlatır; anlamı yokluktur."
  },
  {
   "id": "tr613",
@@ -9207,7 +9207,7 @@
    "Zaman"
   ],
   "answer": 4,
-  "explanation": "Akşam vakti. Doğru cevap: Zaman."
+  "explanation": "“Akşamleyin” sözcüğündeki -leyin eki akşam vaktinde anlamı katar. Ek zaman bildirir."
  },
  {
   "id": "tr615",
@@ -9252,7 +9252,7 @@
    "Basittir"
   ],
   "answer": 2,
-  "explanation": "Odun + luk. Doğru cevap: Yapım ekiyle türemiştir."
+  "explanation": "“Odunluk” sözcüğü odun + -luk biçimindedir. -luk yeni bir sözcük (odun konan yer) türettiği için yapım ekidir."
  },
  {
   "id": "tr618",
@@ -9267,7 +9267,7 @@
    "Biri"
   ],
   "answer": 2,
-  "explanation": "Bir + lik. Doğru cevap: Bir."
+  "explanation": "“Birlik” sözcüğü bir + -lik diye ayrılır. -lik yapım ekidir, kök “bir” olur."
  },
  {
   "id": "tr619",
@@ -9282,7 +9282,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Yaş-lı-lık. Doğru cevap: 2."
+  "explanation": "“Yaşlılık” sözcüğü yaş + -lı + -lık diye ayrılır. İki ek de yeni sözcük türettiği için 2 yapım eki vardır."
  },
  {
   "id": "tr620",
@@ -9327,7 +9327,7 @@
    "Koşul"
   ],
   "answer": 2,
-  "explanation": "Hem...hem. Doğru cevap: Ekleme."
+  "explanation": "“Hem … hem …” bağlacı iki işi birbirine ekler. Cümlede ekleme ilişkisi vardır."
  },
  {
   "id": "tr623",
@@ -9447,7 +9447,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Kişi zamiri. Doğru cevap: Zamir."
+  "explanation": "“Ben” sözcüğü bir kişinin adı yerine kullanılır. Kişi zamiridir ve cümlede özne olmuştur."
  },
  {
   "id": "tr631",
@@ -9462,7 +9462,7 @@
    "Dönüşlülük"
   ],
   "answer": 3,
-  "explanation": "2. tekil. Doğru cevap: Kişi zamiri."
+  "explanation": "“Sen” sözcüğü ikinci tekil kişiyi gösterir. Kişilerin adı yerine kullanılan zamirler kişi zamiridir."
  },
  {
   "id": "tr632",
@@ -9507,7 +9507,7 @@
    "İşaret zamiri"
   ],
   "answer": 4,
-  "explanation": "Şu, bu, o. Doğru cevap: İşaret zamiri."
+  "explanation": "“Şunu” sözcüğü (şu, bu, o) bir varlığı işaret ederek onun yerini tutar. Bu yüzden işaret zamiridir."
  },
  {
   "id": "tr635",
@@ -9537,7 +9537,7 @@
    "Yoktur"
   ],
   "answer": 0,
-  "explanation": "Fiil. Doğru cevap: Gelirim."
+  "explanation": "Cümlenin yargısını bildiren, kişi eki alan sözcük yüklemdir. “Gelirim” yüklemdir; “gelecek” ise “hafta” ismini niteleyen bir sıfat-fiildir."
  },
  {
   "id": "tr637",
@@ -9567,7 +9567,7 @@
    "Koşul"
   ],
   "answer": 3,
-  "explanation": "Önce, sonra. Doğru cevap: Zaman sırası."
+  "explanation": "“Önce” ve “sonra” sözcükleri işlerin hangi sırayla yapıldığını gösterir. Cümlede zaman sırası anlamı vardır."
  },
  {
   "id": "tr639",
@@ -9612,7 +9612,7 @@
    "Sürerlik/artarak"
   ],
   "answer": 4,
-  "explanation": "-dıkça. Doğru cevap: Sürerlik/artarak."
+  "explanation": "“Okudukça” sözcüğündeki -dıkça eki, işin sürdüğü sürece başka bir işin de arttığını bildirir. Anlam sürerlik/artarak anlamıdır."
  },
  {
   "id": "tr642",
@@ -9627,7 +9627,7 @@
    "Kişileştirme"
   ],
   "answer": 3,
-  "explanation": "Gece-gündüz. Doğru cevap: Karşıtlık."
+  "explanation": "“Gece” ile “gündüz” birbirine karşıt kavramlardır. Zıt kavramların bir arada kullanılmasına karşıtlık (tezat) sanatı denir."
  },
  {
   "id": "tr643",
@@ -9642,7 +9642,7 @@
    "Konuşturma"
   ],
   "answer": 2,
-  "explanation": "Gibi. Doğru cevap: Benzetme."
+  "explanation": "“Gibi” edatıyla bir kişi yılana benzetilir. Benzeyen ile benzetilen arasındaki bu ilişki benzetme sanatıdır."
  },
  {
   "id": "tr644",
