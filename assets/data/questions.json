@@ -114429,10 +114429,10 @@
    "7",
    "40",
    "23",
-   "37"
+   "37,5"
   ],
   "answer": 4,
-  "explanation": "Zam = 7; yeni fiyat 37."
+  "explanation": "Zam tutarı 30 · 25 / 100 = 15/2 TL'dir. Yeni fiyat = eski fiyat + zam = 30 + 15/2 = 75/2 TL."
  },
  {
   "id": "mt2025",
@@ -114639,10 +114639,10 @@
    "163",
    "98",
    "175",
-   "162"
+   "162,5"
   ],
   "answer": 4,
-  "explanation": "Zam = 32; yeni fiyat 162."
+  "explanation": "Zam tutarı 130 · 25 / 100 = 65/2 TL'dir. Yeni fiyat = eski fiyat + zam = 130 + 65/2 = 325/2 TL."
  },
  {
   "id": "mt2039",
@@ -114834,10 +114834,10 @@
    "229",
    "42",
    "128",
-   "212"
+   "212,5"
   ],
   "answer": 4,
-  "explanation": "Zam = 42; yeni fiyat 212."
+  "explanation": "Zam tutarı 170 · 25 / 100 = 85/2 TL'dir. Yeni fiyat = eski fiyat + zam = 170 + 85/2 = 425/2 TL."
  },
  {
   "id": "mt2052",
@@ -117036,13 +117036,13 @@
   "q": "70 TL'lik bir ürüne %25 zam yapılırsa yeni fiyat kaç TL olur?",
   "options": [
    "88",
-   "87",
+   "87,5",
    "53",
    "94",
    "17"
   ],
   "answer": 1,
-  "explanation": "Zam = 17; yeni fiyat 87."
+  "explanation": "Zam tutarı 70 · 25 / 100 = 35/2 TL'dir. Yeni fiyat = eski fiyat + zam = 70 + 35/2 = 175/2 TL."
  },
  {
   "id": "mt2199",
