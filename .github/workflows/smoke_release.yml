@@ -12,6 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android/sdk/ndk /opt/hostedtoolcache/CodeQL /usr/local/.ghcup || true
+
       - name: Resolve ref (release tag if present, else main)
         id: tag
         env:
@@ -51,6 +54,13 @@ jobs:
         run: |
           flutter pub get
           flutter build apk --release --target-platform android-x64
+
+      - name: Free build intermediates
+        run: |
+          mkdir -p /tmp/keep && cp build/app/outputs/flutter-apk/app-release.apk /tmp/keep/
+          rm -rf build .dart_tool ~/.gradle/caches android/.gradle
+          mkdir -p build/app/outputs/flutter-apk && cp /tmp/keep/app-release.apk build/app/outputs/flutter-apk/
+          df -h /
 
       - name: Enable KVM
         run: |
