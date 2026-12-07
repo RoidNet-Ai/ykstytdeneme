@@ -76,7 +76,7 @@ class OptionTile extends StatelessWidget {
             borderRadius: BorderRadius.circular(16),
             onTap: onTap,
             child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 56),
+              constraints: const BoxConstraints(minHeight: 60),
               child: Padding(
                 padding: const EdgeInsets.symmetric(
                   horizontal: 12,
@@ -104,7 +104,7 @@ class OptionTile extends StatelessWidget {
                         style: Theme.of(context)
                             .textTheme
                             .bodyLarge
-                            ?.copyWith(height: 1.3),
+                            ?.copyWith(height: 1.3, fontSize: 17),
                       ),
                     ),
                   ],
@@ -132,7 +132,7 @@ class QuestionText extends StatelessWidget {
     if (parts.length < 2) {
       return Text(
         text,
-        style: theme.titleMedium?.copyWith(height: 1.4, fontWeight: FontWeight.w700),
+        style: theme.titleLarge?.copyWith(height: 1.4, fontWeight: FontWeight.w800),
       );
     }
     final passage = parts.sublist(0, parts.length - 1).join('\n\n');
@@ -151,7 +151,7 @@ class QuestionText extends StatelessWidget {
         const SizedBox(height: 14),
         Text(
           parts.last,
-          style: theme.titleMedium?.copyWith(height: 1.4, fontWeight: FontWeight.w700),
+          style: theme.titleLarge?.copyWith(height: 1.4, fontWeight: FontWeight.w800),
         ),
       ],
     );
