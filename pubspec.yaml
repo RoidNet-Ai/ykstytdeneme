@@ -32,6 +32,22 @@ dev_dependencies:
   flutter_launcher_icons: ^0.14.4
 
 flutter:
+  fonts:
+    - family: Almarai
+      fonts:
+        - asset: assets/fonts/almarai/Almarai-Light.ttf
+          weight: 300
+        - asset: assets/fonts/almarai/Almarai-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/almarai/Almarai-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/almarai/Almarai-ExtraBold.ttf
+          weight: 800
+    - family: PT Sans
+      fonts:
+        - asset: assets/fonts/ptsans/PTSans-Regular.ttf
+        - asset: assets/fonts/ptsans/PTSans-Bold.ttf
+          weight: 700
   uses-material-design: true
   assets:
     - assets/data/questions.json
