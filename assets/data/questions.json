@@ -221382,7 +221382,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "a = F / m = 12 / 3 = 4 m/s²."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m. Net kuvvet 12 N, kütle 3 kg olduğundan a = 12 / 3 = 4 m/s²."
  },
  {
   "id": "fn112",
@@ -224097,7 +224097,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "a = F / m = 20 / 4 = 5 m/s²."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m. Net kuvvet 20 N, kütle 4 kg olduğundan a = 20 / 4 = 5 m/s²."
  },
  {
   "id": "fn293",
@@ -225807,7 +225807,7 @@
    "100"
   ],
   "answer": 4,
-  "explanation": "x = v · t = 20 · 5 = 100 m."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 20 · 5 = 100 m."
  },
  {
   "id": "fn407",
@@ -225822,7 +225822,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "a = F / m = 10 / 2 = 5."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m = 10 / 2 = 5 m/s²."
  },
  {
   "id": "fn408",
@@ -225852,7 +225852,7 @@
    "110"
   ],
   "answer": 2,
-  "explanation": "P = V · I = 220 · 2 = 440 W."
+  "explanation": "Elektriksel güç P = V · I formülüyle bulunur: 220 · 2 = 440 W."
  },
  {
   "id": "fn410",
@@ -227997,7 +227997,7 @@
    "120"
   ],
   "answer": 4,
-  "explanation": "W = F · x = 40 · 3 = 120 J."
+  "explanation": "İş W = F · x formülüyle bulunur: 40 · 3 = 120 J."
  },
  {
   "id": "fn553",
@@ -228012,7 +228012,7 @@
    "0,08"
   ],
   "answer": 2,
-  "explanation": "P = W / t = 60 / 5 = 12 W."
+  "explanation": "Güç P = W / t formülüyle bulunur: 60 / 5 = 12 W."
  },
  {
   "id": "fn554",
@@ -228057,7 +228057,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "m = d · V = 2 · 5 = 10 g."
+  "explanation": "Kütle m = d · V formülüyle bulunur: 2 · 5 = 10 g."
  },
  {
   "id": "fn557",
@@ -228072,7 +228072,7 @@
    "4"
   ],
   "answer": 4,
-  "explanation": "d = 20 / 5 = 4."
+  "explanation": "Yoğunluk d = m / V formülüyle bulunur: 20 / 5 = 4 g/cm³."
  },
  {
   "id": "fn558",
@@ -228102,7 +228102,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "I = V / R = 12 / 4 = 3 A."
+  "explanation": "Ohm yasasına göre I = V / R: 12 / 4 = 3 A."
  },
  {
   "id": "fn560",
@@ -228117,7 +228117,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "Seri bağlamada toplanır."
+  "explanation": "Seri bağlı dirençlerde eşdeğer direnç toplamdır: 2 + 3 = 5 Ω."
  },
  {
   "id": "fn561",
@@ -228402,7 +228402,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "√(3²+4²) = 5."
+  "explanation": "Dik iki kuvvetin bileşkesi Pisagor teoremiyle bulunur: √(3² + 4²) = √25 = 5 N."
  },
  {
   "id": "fn580",
@@ -228417,7 +228417,7 @@
    "1,5"
   ],
   "answer": 1,
-  "explanation": "Aynı yönlerde toplanır."
+  "explanation": "Aynı yönlü kuvvetlerin bileşkesi toplamlarına eşittir: 6 + 4 = 10 N."
  },
  {
   "id": "fn581",
@@ -228432,7 +228432,7 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "Zıt yönlerde fark alınır."
+  "explanation": "Zıt yönlü kuvvetlerin bileşkesi büyükten küçüğün çıkarılmasıyla bulunur: 8 − 3 = 5 N, yönü büyük kuvvetin yönündedir."
  },
  {
   "id": "fn582",
@@ -229107,7 +229107,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "36 km/h ÷ 3,6 = 10 m/s."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 36 / 3,6 = 10 m/s."
  },
  {
   "id": "fn627",
@@ -229122,7 +229122,7 @@
    "200"
   ],
   "answer": 2,
-  "explanation": "20 · 3,6 = 72."
+  "explanation": "m/s birimini km/saat'e çevirmek için 3,6 ile çarpılır: 20 · 3,6 = 72 km/saat."
  },
  {
   "id": "fn628",
@@ -229137,7 +229137,7 @@
    "43"
   ],
   "answer": 3,
-  "explanation": "v = a · t = 4 · 3 = 12."
+  "explanation": "Durgun halden hızlanan cismin hızı v = a · t ile bulunur: 4 · 3 = 12 m/s."
  },
  {
   "id": "fn629",
@@ -229152,7 +229152,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "x = ½ a t² = ½ · 5 · 16 = 40."
+  "explanation": "Durgun halden yol x = ½ · a · t² ile bulunur: ½ · 5 · 4² = ½ · 5 · 16 = 40 m."
  },
  {
   "id": "fn630",
@@ -229182,7 +229182,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "F = m a = 4 · 3 = 12 N."
+  "explanation": "Net kuvvet F = m · a formülüyle bulunur: 4 · 3 = 12 N."
  },
  {
   "id": "fn632",
@@ -230607,7 +230607,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "x = v · t = 5 · 10."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 5 · 10 = 50 m."
  },
  {
   "id": "fn727",
@@ -230622,7 +230622,7 @@
    "30"
   ],
   "answer": 3,
-  "explanation": "v = x / t = 120 / 2."
+  "explanation": "Hız v = yol / süre: 120 / 2 = 60 km/saat."
  },
  {
   "id": "fn728",
@@ -230697,7 +230697,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "q = I · t = 2 · 5."
+  "explanation": "Yük q = I · t: 2 · 5 = 10 C."
  },
  {
   "id": "fn733",
@@ -230712,7 +230712,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "P = I² R = 4 · 10."
+  "explanation": "Direncin gücü P = I² · R: 2² · 10 = 4 · 10 = 40 W."
  },
  {
   "id": "fn734",
@@ -230997,7 +230997,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "a = F / m = 10 / 2."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m. Net kuvvet 10 N, kütle 2 kg olduğundan a = 10 / 2 = 5 m/s²."
  },
  {
   "id": "fn753",
@@ -231027,7 +231027,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "Ek = ½ m v² = ½ · 2 · 9."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 2 · 3² = ½ · 2 · 9 = 9 J."
  },
  {
   "id": "fn755",
@@ -231252,7 +231252,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "m = d · V = 2 · 5."
+  "explanation": "Kütle m = d · V formülüyle bulunur: 2 · 5 = 10 g."
  },
  {
   "id": "fn770",
@@ -231267,7 +231267,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "d = m / V = 60 / 20."
+  "explanation": "Yoğunluk d = m / V formülüyle bulunur: 60 / 20 = 3 g/cm³."
  },
  {
   "id": "fn771",
@@ -231327,7 +231327,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "P = W / t = 100 / 5."
+  "explanation": "Güç P = W / t formülüyle bulunur: 100 / 5 = 20 W."
  },
  {
   "id": "fn775",
@@ -232257,7 +232257,7 @@
    "200"
   ],
   "answer": 1,
-  "explanation": "72 / 3,6 = 20."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 72 / 3,6 = 20 m/s."
  },
  {
   "id": "fn837",
@@ -232272,7 +232272,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 24."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 6 · 4 = 24 m."
  },
  {
   "id": "fn838",
@@ -232287,7 +232287,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "v = 90 / 3. Doğru cevap: 30."
+  "explanation": "Hız v = yol / süre: 90 / 3 = 30 km/saat."
  },
  {
   "id": "fn839",
@@ -232632,7 +232632,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "Ek = ½ m v² = ½ · 4 · 100."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 4 · 10² = ½ · 4 · 100 = 200 J."
  },
  {
   "id": "fn862",
@@ -232647,7 +232647,7 @@
    "80"
   ],
   "answer": 3,
-  "explanation": "a = Δv / t = 20 / 4."
+  "explanation": "İvme a = Δv / t: (50 − 30) / 4 = 20 / 4 = 5 m/s²."
  },
  {
   "id": "fn863",
@@ -232662,7 +232662,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "v = a · t. Doğru cevap: 12."
+  "explanation": "Durgun halden hızlanan cismin hızı v = a · t ile bulunur: 3 · 4 = 12 m/s."
  },
  {
   "id": "fn864",
@@ -233007,7 +233007,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "x = v · t. Doğru cevap: 90."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 15 · 6 = 90 m."
  },
  {
   "id": "fn887",
@@ -233022,7 +233022,7 @@
    "80"
   ],
   "answer": 0,
-  "explanation": "v = x / t. Doğru cevap: 5."
+  "explanation": "Hız v = yol / süre: 100 / 20 = 5 m/s."
  },
  {
   "id": "fn888",
@@ -233037,7 +233037,7 @@
    "194"
   ],
   "answer": 3,
-  "explanation": "54 / 3,6 = 15."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 54 / 3,6 = 15 m/s."
  },
  {
   "id": "fn889",
@@ -233067,7 +233067,7 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "Aynı yönde kuvvetler toplanır."
+  "explanation": "Aynı yönlü kuvvetlerin bileşkesi toplamlarına eşittir: 8 + 6 = 14 N."
  },
  {
   "id": "fn891",
@@ -233082,7 +233082,7 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "Zıt yönde kuvvetler çıkarılır."
+  "explanation": "Zıt yönlü kuvvetlerin bileşkesi büyükten küçüğün çıkarılmasıyla bulunur: 8 − 6 = 2 N, yönü büyük kuvvetin yönündedir."
  },
  {
   "id": "fn892",
@@ -233337,7 +233337,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "x = v · t = 25 · 8."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 25 · 8 = 200 m."
  },
  {
   "id": "fn909",
@@ -233352,7 +233352,7 @@
    "315"
   ],
   "answer": 1,
-  "explanation": "v = x / t. Doğru cevap: 20."
+  "explanation": "Hız v = yol / süre: 300 / 15 = 20 m/s."
  },
  {
   "id": "fn910",
@@ -233382,7 +233382,7 @@
    "49,2"
   ],
   "answer": 0,
-  "explanation": "m = d · V. Doğru cevap: 40."
+  "explanation": "Kütle m = d · V formülüyle bulunur: 0,8 · 50 = 40 g."
  },
  {
   "id": "fn912",
@@ -233727,7 +233727,7 @@
    "252"
   ],
   "answer": 3,
-  "explanation": "v = x / t. Doğru cevap: 20."
+  "explanation": "Hız v = yol / süre: 240 / 12 = 20 m/s."
  },
  {
   "id": "fn935",
@@ -233742,7 +233742,7 @@
    "36"
   ],
   "answer": 1,
-  "explanation": "v = a · t. Doğru cevap: 12."
+  "explanation": "Durgun halden hızlanan cismin hızı v = a · t ile bulunur: 2 · 6 = 12 m/s."
  },
  {
   "id": "fn936",
@@ -233862,7 +233862,7 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "P = V · I. Doğru cevap: 24."
+  "explanation": "Elektriksel güç P = V · I: 12 · 2 = 24 W."
  },
  {
   "id": "fn944",
@@ -234042,7 +234042,7 @@
    "0,05"
   ],
   "answer": 2,
-  "explanation": "v = x / t. Doğru cevap: 20."
+  "explanation": "Hız v = yol / süre: 180 / 9 = 20 m/s."
  },
  {
   "id": "fn956",
@@ -234057,7 +234057,7 @@
    "25"
   ],
   "answer": 3,
-  "explanation": "v = a · t. Doğru cevap: 20."
+  "explanation": "Durgun halden hızlanan cismin hızı v = a · t ile bulunur: 5 · 4 = 20 m/s."
  },
  {
   "id": "fn957",
@@ -234357,7 +234357,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "(3 · 6) / (3 + 6) = 2."
+  "explanation": "İki paralel direncin eşdeğeri (R₁ · R₂) / (R₁ + R₂): (3 · 6) / (3 + 6) = 18 / 9 = 2 Ω."
  },
  {
   "id": "fn977",
@@ -236112,7 +236112,7 @@
    "72"
   ],
   "answer": 1,
-  "explanation": "Ek = ½ · 2 · 36 = 36 J."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 2 · 6² = ½ · 2 · 36 = 36 J."
  },
  {
   "id": "fn1094",
@@ -236157,7 +236157,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "V = I·R = 3·4 = 12 V."
+  "explanation": "Ohm yasasına göre V = I · R: 3 · 4 = 12 V."
  },
  {
   "id": "fn1097",
@@ -246072,7 +246072,7 @@
    "36"
   ],
   "answer": 1,
-  "explanation": "36 / 3,6 = 10 m/s."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 36 / 3,6 = 10 m/s."
  },
  {
   "id": "fn1758",
@@ -249207,7 +249207,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "d = m / V. Doğru cevap: 5."
+  "explanation": "Yoğunluk d = m / V formülüyle bulunur: 60 / 12 = 5 g/cm³."
  },
  {
   "id": "fn1967",
@@ -249267,7 +249267,7 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "d = m / V. Doğru cevap: 5."
+  "explanation": "Yoğunluk d = m / V formülüyle bulunur: 180 / 36 = 5 g/cm³."
  },
  {
   "id": "fn1971",
@@ -285192,7 +285192,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "Bölü 3,6. Doğru cevap: 10."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 36 / 3,6 = 10 m/s."
  },
  {
   "id": "fn4366",
@@ -326442,7 +326442,7 @@
    "21"
   ],
   "answer": 4,
-  "explanation": "x = v · t. Doğru cevap: 21."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 3 · 7 = 21 m."
  },
  {
   "id": "fn7116",
@@ -326457,7 +326457,7 @@
    "46"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 36."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 4 · 9 = 36 m."
  },
  {
   "id": "fn7117",
@@ -326472,7 +326472,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "x = v · t. Doğru cevap: 30."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 6 · 5 = 30 m."
  },
  {
   "id": "fn7118",
@@ -326487,7 +326487,7 @@
    "112"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 56."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 7 · 8 = 56 m."
  },
  {
   "id": "fn7119",
@@ -326502,7 +326502,7 @@
    "64"
   ],
   "answer": 0,
-  "explanation": "x = v · t. Doğru cevap: 54."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 9 · 6 = 54 m."
  },
  {
   "id": "fn7120",
@@ -326517,7 +326517,7 @@
    "54"
   ],
   "answer": 2,
-  "explanation": "x = v · t. Doğru cevap: 44."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 11 · 4 = 44 m."
  },
  {
   "id": "fn7121",
@@ -326532,7 +326532,7 @@
    "19,5"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 39."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 13 · 3 = 39 m."
  },
  {
   "id": "fn7122",
@@ -326547,7 +326547,7 @@
    "110"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 120."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 15 · 8 = 120 m."
  },
  {
   "id": "fn7123",
@@ -326562,7 +326562,7 @@
    "80"
   ],
   "answer": 1,
-  "explanation": "x = v · t. Doğru cevap: 90."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 18 · 5 = 90 m."
  },
  {
   "id": "fn7124",
@@ -326577,7 +326577,7 @@
    "78"
   ],
   "answer": 2,
-  "explanation": "x = v · t. Doğru cevap: 88."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 22 · 4 = 88 m."
  },
  {
   "id": "fn7125",
@@ -326592,7 +326592,7 @@
    "140"
   ],
   "answer": 0,
-  "explanation": "x = v · t. Doğru cevap: 150."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 25 · 6 = 150 m."
  },
  {
   "id": "fn7126",
@@ -326607,7 +326607,7 @@
    "35"
   ],
   "answer": 0,
-  "explanation": "x = v · t. Doğru cevap: 70."
+  "explanation": "Sabit hızlı harekette yol x = v · t: 35 · 2 = 70 m."
  },
  {
   "id": "fn7127",
@@ -326982,7 +326982,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 2 · 4² = ½ · 2 · 16 = 16 J."
  },
  {
   "id": "fn7152",
@@ -326997,7 +326997,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 4 · 3² = ½ · 4 · 9 = 18 J."
  },
  {
   "id": "fn7153",
@@ -327012,7 +327012,7 @@
    "85"
   ],
   "answer": 0,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 6 · 5² = ½ · 6 · 25 = 75 J."
  },
  {
   "id": "fn7154",
@@ -327027,7 +327027,7 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 8 · 2² = ½ · 8 · 4 = 16 J."
  },
  {
   "id": "fn7155",
@@ -327042,7 +327042,7 @@
    "55"
   ],
   "answer": 0,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 10 · 3² = ½ · 10 · 9 = 45 J."
  },
  {
   "id": "fn7156",
@@ -327057,7 +327057,7 @@
    "54"
   ],
   "answer": 4,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 3 · 6² = ½ · 3 · 36 = 54 J."
  },
  {
   "id": "fn7157",
@@ -327072,7 +327072,7 @@
    "40"
   ],
   "answer": 4,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 5 · 4² = ½ · 5 · 16 = 40 J."
  },
  {
   "id": "fn7158",
@@ -327087,7 +327087,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Ek = ½ · m · v²."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²: ½ · 12 · 1² = ½ · 12 · 1 = 6 J."
  },
  {
   "id": "fn7159",
@@ -327702,7 +327702,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 36 / 3,6 = 10 m/s."
  },
  {
   "id": "fn7200",
@@ -327717,7 +327717,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 72 / 3,6 = 20 m/s."
  },
  {
   "id": "fn7201",
@@ -327732,7 +327732,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 108 / 3,6 = 30 m/s."
  },
  {
   "id": "fn7202",
@@ -327747,7 +327747,7 @@
    "15"
   ],
   "answer": 4,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 54 / 3,6 = 15 m/s."
  },
  {
   "id": "fn7203",
@@ -327762,7 +327762,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 90 / 3,6 = 25 m/s."
  },
  {
   "id": "fn7204",
@@ -327777,7 +327777,7 @@
    "40"
   ],
   "answer": 4,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 144 / 3,6 = 40 m/s."
  },
  {
   "id": "fn7205",
@@ -327792,7 +327792,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 180 / 3,6 = 50 m/s."
  },
  {
   "id": "fn7206",
@@ -327807,7 +327807,7 @@
    "17,5"
   ],
   "answer": 0,
-  "explanation": "km/saat değeri 3,6'ya bölünür."
+  "explanation": "km/saat birimini m/s'ye çevirmek için 3,6'ya bölünür: 126 / 3,6 = 35 m/s."
  },
  {
   "id": "fn7207",
@@ -327822,7 +327822,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 200 / 4 = 50 W."
  },
  {
   "id": "fn7208",
@@ -327837,7 +327837,7 @@
    "50"
   ],
   "answer": 4,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 450 / 9 = 50 W."
  },
  {
   "id": "fn7209",
@@ -327852,7 +327852,7 @@
    "60"
   ],
   "answer": 2,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 600 / 12 = 50 W."
  },
  {
   "id": "fn7210",
@@ -327867,7 +327867,7 @@
    "25"
   ],
   "answer": 3,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 300 / 6 = 50 W."
  },
  {
   "id": "fn7211",
@@ -327882,7 +327882,7 @@
    "50"
   ],
   "answer": 4,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 800 / 16 = 50 W."
  },
  {
   "id": "fn7212",
@@ -327897,7 +327897,7 @@
    "25"
   ],
   "answer": 0,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 1000 / 20 = 50 W."
  },
  {
   "id": "fn7213",
@@ -327912,7 +327912,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "P = W / t. Doğru cevap: 30."
+  "explanation": "Güç P = W / t formülüyle bulunur: 360 / 12 = 30 W."
  },
  {
   "id": "fn7214",
@@ -327927,7 +327927,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "P = W / t. Doğru cevap: 50."
+  "explanation": "Güç P = W / t formülüyle bulunur: 150 / 3 = 50 W."
  },
  {
   "id": "fn7215",
@@ -329007,7 +329007,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 0 + 2 · 5 = 0 + 10 = 10 m/s."
  },
  {
   "id": "fn7287",
@@ -329022,7 +329022,7 @@
    "24"
   ],
   "answer": 0,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 0 + 3 · 4 = 0 + 12 = 12 m/s."
  },
  {
   "id": "fn7288",
@@ -329037,7 +329037,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 5 + 2 · 3 = 5 + 6 = 11 m/s."
  },
  {
   "id": "fn7289",
@@ -329052,7 +329052,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 10 + 4 · 2 = 10 + 8 = 18 m/s."
  },
  {
   "id": "fn7290",
@@ -329067,7 +329067,7 @@
    "19"
   ],
   "answer": 0,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 0 + 6 · 3 = 0 + 18 = 18 m/s."
  },
  {
   "id": "fn7291",
@@ -329082,7 +329082,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 2 + 3 · 4 = 2 + 12 = 14 m/s."
  },
  {
   "id": "fn7292",
@@ -329097,7 +329097,7 @@
    "36"
   ],
   "answer": 1,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 8 + 2 · 5 = 8 + 10 = 18 m/s."
  },
  {
   "id": "fn7293",
@@ -329112,7 +329112,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 0 + 5 · 6 = 0 + 30 = 30 m/s."
  },
  {
   "id": "fn7294",
@@ -329127,7 +329127,7 @@
    "21"
   ],
   "answer": 2,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 4 + 4 · 4 = 4 + 16 = 20 m/s."
  },
  {
   "id": "fn7295",
@@ -329142,7 +329142,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "v = v₀ + a · t."
+  "explanation": "Son hız v = v₀ + a · t: 0 + 10 · 2 = 0 + 20 = 20 m/s."
  },
  {
   "id": "fn7296",
