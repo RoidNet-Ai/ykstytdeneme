@@ -10467,7 +10467,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "El-ma. Doğru cevap: 2."
+  "explanation": "“Elma” sözcüğü el-ma diye okunur. Her ünlü bir hece oluşturduğu için sözcükte 2 hece vardır."
  },
  {
   "id": "tr699",
@@ -10482,7 +10482,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "o-kul. Doğru cevap: 2."
+  "explanation": "“Okul” sözcüğü o-kul diye hecelenir. İki ünlü (o, u) olduğundan 2 hecelidir."
  },
  {
   "id": "tr700",
@@ -10497,7 +10497,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "ka-lem-lik. Doğru cevap: 3."
+  "explanation": "“Kalemlik” sözcüğü ka-lem-lik diye hecelenir. Üç ünlü (a, e, i) olduğundan 3 hecelidir."
  },
  {
   "id": "tr701",
@@ -10932,7 +10932,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "öğ-ret-men. Doğru cevap: 3."
+  "explanation": "“Öğretmen” sözcüğü öğ-ret-men diye hecelenir. Üç ünlü (ö, e, e) olduğundan 3 hecelidir."
  },
  {
   "id": "tr730",
@@ -11697,7 +11697,7 @@
    "Ağaçı"
   ],
   "answer": 1,
-  "explanation": "Ağacı. Doğru cevap: Ağacı."
+  "explanation": "Belirtme eki -(y)ı/-i/-u/-ü'dür. “Ağaç” sözcüğü ünsüzle bittiği için araya kaynaştırma harfi girmez; ünlü uyumuna göre -ı gelir ve ç ünsüzü c'ye yumuşar: ağacı."
  },
  {
   "id": "tr781",
@@ -11817,7 +11817,7 @@
    "Sadece sayı"
   ],
   "answer": 3,
-  "explanation": "Sesteştir. Doğru cevap: Renk ve yer parçası."
+  "explanation": "“Kara” sözcüğü hem bir rengi (siyah) hem de denizin karşıtı olan yer parçasını (kara parçası) anlatır. Yazılışı ve okunuşu aynı, anlamı farklı sözcüklere sesteş denir."
  },
  {
   "id": "tr789",
@@ -12492,7 +12492,7 @@
    "Fiilden fiil"
   ],
   "answer": 3,
-  "explanation": "Yürü + yüş. Doğru cevap: Fiilden isim."
+  "explanation": "“Yürüyüş” sözcüğü yürü- fiil köküne -yüş ekinin gelmesiyle oluşur. Fiilden yeni bir isim türetildiği için “fiilden isim” yapılmıştır."
  },
  {
   "id": "tr834",
@@ -12852,7 +12852,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "göz-lük-çü. Doğru cevap: 3."
+  "explanation": "“Gözlükçü” sözcüğü göz-lük-çü diye hecelenir. Üç ünlü (ö, ü, ü) olduğundan 3 hecelidir."
  },
  {
   "id": "tr858",
@@ -12867,7 +12867,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "ki-tap-lık. Doğru cevap: 3."
+  "explanation": "“Kitaplık” sözcüğü ki-tap-lık diye hecelenir. Üç ünlü (i, a, ı) olduğundan 3 hecelidir."
  },
  {
   "id": "tr859",
@@ -12912,7 +12912,7 @@
    "0"
   ],
   "answer": 3,
-  "explanation": "Güzel + lik. Doğru cevap: 1."
+  "explanation": "“Güzellik” sözcüğü güzel + -lik biçimindedir. Köke yalnızca bir ek (-lik) gelmiştir; bu yüzden 1 ek vardır."
  },
  {
   "id": "tr862",
@@ -13062,7 +13062,7 @@
    "41"
   ],
   "answer": 2,
-  "explanation": "Kırk 40'tır. Doğru cevap: 40."
+  "explanation": "“Kırk” sayısı rakamla 40 diye yazılır."
  },
  {
   "id": "tr872",
@@ -13167,7 +13167,7 @@
    "Örnekleme"
   ],
   "answer": 4,
-  "explanation": "Örnek verir. Doğru cevap: Örnekleme."
+  "explanation": "“Örneğin” sözcüğü, söylenen düşünceyi bir örnekle açıklamak için kullanılır. Cümleler arasında örnekleme ilişkisi kurar."
  },
  {
   "id": "tr879",
@@ -13302,7 +13302,7 @@
    "Gölde"
   ],
   "answer": 2,
-  "explanation": "Göl + ün. Doğru cevap: Gölün."
+  "explanation": "İlgi eki -(n)in/-ın/-un/-ün'dür. “Göl” sözcüğü ünsüzle bittiği için kaynaştırma harfi almaz; ünlü uyumuna göre -ün gelir: gölün."
  },
  {
   "id": "tr888",
@@ -13317,7 +13317,7 @@
    "Kalemam"
   ],
   "answer": 0,
-  "explanation": "Kalem + im. Doğru cevap: Kalemim."
+  "explanation": "“Benim” anlamı katan 1. tekil iyelik eki -(ı)m/-im/-um/-üm'dür. “Kalem” ünsüzle bittiği için ünlü uyumuna göre -im gelir: kalemim."
  },
  {
   "id": "tr889",
@@ -13362,7 +13362,7 @@
    "Nesi"
   ],
   "answer": 3,
-  "explanation": "Ne + yi. Doğru cevap: Neyi."
+  "explanation": "Belirtme eki ünlüyle biten sözcüklerde araya y kaynaştırma ünsüzü alır. “Ne” sözcüğü ünlüyle bittiğinden ne + y + i = neyi olur."
  },
  {
   "id": "tr892",
@@ -13377,7 +13377,7 @@
    "Suyi"
   ],
   "answer": 1,
-  "explanation": "Su + yu. Doğru cevap: Suyu."
+  "explanation": "Belirtme eki ünlüyle biten sözcüklerde araya y kaynaştırması alır. “Su” sözcüğü ünlüyle bittiği için su + y + u = suyu olur."
  },
  {
   "id": "tr893",
@@ -13872,7 +13872,7 @@
    "Ünlem"
   ],
   "answer": 0,
-  "explanation": "Adı niteler. Doğru cevap: Sıfat."
+  "explanation": "“Yeşil” sözcüğü bir ismin rengini bildirerek onu niteler. İsmi niteleyen sözcük sıfattır."
  },
  {
   "id": "tr926",
@@ -14487,7 +14487,7 @@
    "okumak"
   ],
   "answer": 3,
-  "explanation": "Kök oku-dur. Doğru cevap: oku-."
+  "explanation": "“Okumak” mastar halindedir. -mak ekini atınca geriye fiil kökü oku- kalır."
  },
  {
   "id": "tr967",
@@ -14817,7 +14817,7 @@
    "Ölçü"
   ],
   "answer": 2,
-  "explanation": "Uyak/kafiye. Doğru cevap: Uyak."
+  "explanation": "Dize (mısra) sonlarında yinelenen ses benzerliğine uyak (kafiye) denir."
  },
  {
   "id": "tr989",
@@ -14892,7 +14892,7 @@
    "Kişileştirme"
   ],
   "answer": 0,
-  "explanation": "İntak denir. Doğru cevap: Konuşturma."
+  "explanation": "Hayvan, bitki ya da nesnelerin insan gibi konuşturulmasına konuşturma (intak) sanatı denir."
  },
  {
   "id": "tr994",
@@ -15282,7 +15282,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "29 − 8 = 21. Doğru cevap: 21."
+  "explanation": "Türkçede 29 harf vardır ve bunların 8'i ünlüdür (a, e, ı, i, o, ö, u, ü). Ünsüz sayısı 29 − 8 = 21'dir."
  },
  {
   "id": "tr1020",
@@ -16002,7 +16002,7 @@
    "Çay demledi."
   ],
   "answer": 4,
-  "explanation": "İçecektir. Doğru cevap: Çay demledi.."
+  "explanation": "“Çay” sözcüğü “demledi” fiiliyle birlikte kullanıldığında içilen sıcak içeceği anlatır. Doğru seçenek bu anlamdaki cümledir."
  },
  {
   "id": "tr1068",
@@ -16062,7 +16062,7 @@
    "Mavi"
   ],
   "answer": 0,
-  "explanation": "Ak ↔ kara. Doğru cevap: Kara."
+  "explanation": "“Ak” sözcüğünün anlamca tam karşıtı “kara”dır. Zıt anlamlı sözcük çiftleri bu şekilde kurulur."
  },
  {
   "id": "tr1072",
@@ -17277,7 +17277,7 @@
    "Kitabı al."
   ],
   "answer": 0,
-  "explanation": "Renk anlamı. Doğru cevap: Al bir elbise giydi.."
+  "explanation": "“Al” sözcüğü bu cümlede “elbise” ismini niteleyerek kırmızı rengi bildirir. Fiil olan “al-” (almak) ile karıştırılmamalıdır."
  },
  {
   "id": "tr1153",
@@ -17382,7 +17382,7 @@
    "okuyucu"
   ],
   "answer": 2,
-  "explanation": "Oku + -yucu. Doğru cevap: oku."
+  "explanation": "“Okuyucu” sözcüğü oku- fiil kökü, -yucu eki biçimindedir. Köke yapım eki gelmiştir; kök “oku”dur."
  },
  {
   "id": "tr1160",
@@ -17397,7 +17397,7 @@
    "-şü"
   ],
   "answer": 0,
-  "explanation": "Düşün-ce. Doğru cevap: -ce."
+  "explanation": "“Düşünce” sözcüğü düşün- fiil köküne -ce ekinin gelmesiyle oluşmuştur. Yeni bir isim türettiği için -ce yapım ekidir."
  },
  {
   "id": "tr1161",
@@ -17412,7 +17412,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "Eğit-im-li. Doğru cevap: 2."
+  "explanation": "“Eğitimli” sözcüğü eğit + -im + -li diye ayrılır. -im ve -li yeni sözcük türettiği için 2 yapım eki vardır."
  },
  {
   "id": "tr1162",
@@ -17427,7 +17427,7 @@
    "0"
   ],
   "answer": 3,
-  "explanation": "Göz-lük-çü. Doğru cevap: 2."
+  "explanation": "“Gözlükçü” sözcüğü göz + -lük + -çü diye ayrılır. İki ek de yapım eki olduğundan 2 yapım eki vardır."
  },
  {
   "id": "tr1163",
@@ -17577,7 +17577,7 @@
    "Sıfat"
   ],
   "answer": 0,
-  "explanation": "İlgeçtir. Doğru cevap: Edat."
+  "explanation": "“İle” sözcüğü tek başına anlamı olmayan, başka sözcüklerle ilişki kuran bir sözcüktür. Bu tür sözcüklere edat (ilgeç) denir."
  },
  {
   "id": "tr1173",
@@ -17622,7 +17622,7 @@
    "Kısaltma"
   ],
   "answer": 1,
-  "explanation": "Göz + -lük. Doğru cevap: Türemiş."
+  "explanation": "“Gözlük” sözcüğü göz köküne -lük yapım ekinin gelmesiyle oluşmuştur. Yapım eki almış sözcük yapı bakımından türemiştir."
  },
  {
   "id": "tr1176",
@@ -17802,7 +17802,7 @@
    "Çok bakan"
   ],
   "answer": 2,
-  "explanation": "Deyimdir. Doğru cevap: Korkusuz."
+  "explanation": "“Gözü pek” bir deyimdir ve hiçbir şeyden korkmayan kişi için kullanılır. Anlamı korkusuzdur."
  },
  {
   "id": "tr1188",
@@ -18732,7 +18732,7 @@
    "Fiil"
   ],
   "answer": 1,
-  "explanation": "Evi niteler. Doğru cevap: Sıfat-fiil."
+  "explanation": "“Yanan” sözcüğü yan- fiilinden -an ekiyle türemiştir ve “ev” ismini niteler. İsmi niteleyen fiilimsi sıfat-fiildir."
  },
  {
   "id": "tr1250",
@@ -18972,7 +18972,7 @@
    "Bağlaç"
   ],
   "answer": 1,
-  "explanation": "İlgeçtir. Doğru cevap: Edat."
+  "explanation": "“İçin” sözcüğü tek başına anlamı olmayan, başka sözcüklerle ilişki kuran bir sözcüktür. Bu tür sözcüklere edat (ilgeç) denir."
  },
  {
   "id": "tr1266",
@@ -19647,7 +19647,7 @@
    "Emir"
   ],
   "answer": 1,
-  "explanation": "Bilgi sorar. Doğru cevap: Soru."
+  "explanation": "“Saat kaç oldu?” cümlesiyle bir bilgi istenir. Bilgi isteyen cümleler anlamca soru cümlesidir."
  },
  {
   "id": "tr1311",
@@ -19917,7 +19917,7 @@
    "Sıfat"
   ],
   "answer": 0,
-  "explanation": "Edatlardır. Doğru cevap: Edat."
+  "explanation": "“Gibi”, “kadar” ve “için” tek başına anlamı olmayan, başka sözcüklerle ilişki kuran sözcüklerdir. Bunlar edattır."
  },
  {
   "id": "tr1329",
@@ -20442,7 +20442,7 @@
    "Basit"
   ],
   "answer": 0,
-  "explanation": "Kitap + lık. Doğru cevap: Türemiş."
+  "explanation": "“Kitaplık” sözcüğü kitap köküne -lık yapım ekinin gelmesiyle oluşmuştur. Yapım eki almış sözcük yapı bakımından türemiştir."
  },
  {
   "id": "tr1364",
@@ -20787,7 +20787,7 @@
    "Türemiş"
   ],
   "answer": 4,
-  "explanation": "Akıl + lı. Doğru cevap: Türemiş."
+  "explanation": "“Akıllı” sözcüğü akıl köküne -lı yapım ekinin gelmesiyle oluşmuştur. Yapım eki almış sözcük yapı bakımından türemiştir."
  },
  {
   "id": "tr1387",
@@ -21747,7 +21747,7 @@
    "Sıfat"
   ],
   "answer": 2,
-  "explanation": "İş bildirir. Doğru cevap: Fiil."
+  "explanation": "“Ağlamak” bir iş ya da oluş bildirir ve mastar eki -mak almıştır. İş bildiren sözcükler fiildir."
  },
  {
   "id": "tr1451",
@@ -22107,7 +22107,7 @@
    "Kırkayak"
   ],
   "answer": 4,
-  "explanation": "Kırk + ayak. Doğru cevap: Kırkayak."
+  "explanation": "“Kırkayak” sözcüğü kırk ve ayak sözcüklerinin birleşmesiyle yeni bir anlam kazanmıştır. İki sözcüğün birleşmesiyle oluşan sözcük birleşik sözcüktür."
  },
  {
   "id": "tr1475",
@@ -22512,7 +22512,7 @@
    "Basit"
   ],
   "answer": 3,
-  "explanation": "Akça + ağaç. Doğru cevap: Birleşik."
+  "explanation": "“Akçaağaç” sözcüğü akça ve ağaç sözcüklerinin birleşmesiyle oluşmuştur. Bu yüzden yapı bakımından birleşiktir."
  },
  {
   "id": "tr1502",
@@ -22977,7 +22977,7 @@
    "Zarf"
   ],
   "answer": 2,
-  "explanation": "Koş + ucu. Doğru cevap: İsim."
+  "explanation": "“Koşucu” sözcüğü koş- fiil köküne -ucu ekinin gelmesiyle oluşur. Koşan kişiyi adlandırdığı için isimdir."
  },
  {
   "id": "tr1533",
@@ -23112,7 +23112,7 @@
    "Zarf"
   ],
   "answer": 2,
-  "explanation": "İş bildirir. Doğru cevap: Fiil."
+  "explanation": "“Koşmak” bir iş bildirir ve mastar eki -mak almıştır. İş bildiren sözcükler fiildir."
  },
  {
   "id": "tr1542",
@@ -23142,7 +23142,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Kişi zamiri. Doğru cevap: Zamir."
+  "explanation": "“O” sözcüğü bu cümlede gelen kişinin adı yerine kullanılmıştır. Kişi adı yerine geçen sözcük kişi zamiridir."
  },
  {
   "id": "tr1544",
@@ -23262,7 +23262,7 @@
    "-sel"
   ],
   "answer": 0,
-  "explanation": "Ses + -siz. Doğru cevap: -siz."
+  "explanation": "“Sessiz” sözcüğü ses köküne -siz yapım ekinin gelmesiyle oluşmuştur. Ek, yokluk anlamı katar."
  },
  {
   "id": "tr1552",
@@ -23277,7 +23277,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "A-ğaç-lar. Doğru cevap: 3."
+  "explanation": "“Ağaçlar” sözcüğü a-ğaç-lar diye hecelenir. Üç ünlü (a, a, a) olduğundan 3 hecelidir."
  },
  {
   "id": "tr1553",
