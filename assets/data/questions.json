@@ -23292,7 +23292,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "Ka-lem. Doğru cevap: 2."
+  "explanation": "“Kalem” sözcüğü ka-lem diye hecelenir. Ünlüler (a, e) hece sayısını belirler, bu yüzden 2 hecelidir."
  },
  {
   "id": "tr1554",
@@ -23307,7 +23307,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "o ve u. Doğru cevap: 2."
+  "explanation": "“Okul” sözcüğündeki ünlüler o ve u'dur. Ünsüzler (k, l) sayılmaz, bu yüzden 2 ünlü vardır."
  },
  {
   "id": "tr1555",
@@ -23322,7 +23322,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "29 harf. Doğru cevap: 29."
+  "explanation": "Türk alfabesi 29 harften oluşur: 8 ünlü ve 21 ünsüz."
  },
  {
   "id": "tr1556",
@@ -23427,7 +23427,7 @@
    "Geniş zaman"
   ],
   "answer": 1,
-  "explanation": "Emir kipi. Doğru cevap: Emir."
+  "explanation": "“Gel” fiili bir işin yapılmasını ister (emir). Bu yüzden emir kipindedir."
  },
  {
   "id": "tr1563",
@@ -23607,7 +23607,7 @@
    "Emir"
   ],
   "answer": 1,
-  "explanation": "-yor eki. Doğru cevap: Şimdiki zaman."
+  "explanation": "“Gidiyorum” sözcüğündeki -yor eki işin şu anda yapıldığını bildirir. Zaman şimdiki zamandır."
  },
  {
   "id": "tr1575",
@@ -23622,7 +23622,7 @@
    "Şimdiki"
   ],
   "answer": 0,
-  "explanation": "-ecek eki. Doğru cevap: Gelecek zaman."
+  "explanation": "“Gelecek” fiilindeki -ecek eki işin ileride yapılacağını bildirir. Zaman gelecek zamandır."
  },
  {
   "id": "tr1576",
@@ -23637,7 +23637,7 @@
    "Şimdiki"
   ],
   "answer": 1,
-  "explanation": "-dı eki. Doğru cevap: Görülen geçmiş zaman."
+  "explanation": "“Okudu” fiilindeki -dı eki işin geçmişte yapıldığını ve görüldüğünü bildirir. Zaman görülen geçmiş zamandır."
  },
  {
   "id": "tr1577",
@@ -23652,7 +23652,7 @@
    "Şimdiki"
   ],
   "answer": 1,
-  "explanation": "-ar eki. Doğru cevap: Geniş zaman."
+  "explanation": "“Yazar” fiilindeki -ar eki işin sürekli ya da alışkanlık olarak yapıldığını bildirir. Zaman geniş zamandır."
  },
  {
   "id": "tr1578",
@@ -23667,7 +23667,7 @@
    "Dilek-şart"
   ],
   "answer": 4,
-  "explanation": "-sa eki. Doğru cevap: Dilek-şart."
+  "explanation": "“Okusam” fiilindeki -sa eki, işin bir koşula bağlı olduğunu ve istenildiğini bildirir. Kip dilek-şarttır."
  },
  {
   "id": "tr1579",
@@ -23727,7 +23727,7 @@
    "Dolaylı tümleç"
   ],
   "answer": 4,
-  "explanation": "-e hali. Doğru cevap: Dolaylı tümleç."
+  "explanation": "“Eve” sözcüğündeki -e eki yönelme halidir. “Nereye gitti?” sorusuna cevap veren, yönelme hali ekli sözcük dolaylı tümleçtir."
  },
  {
   "id": "tr1583",
@@ -23862,7 +23862,7 @@
    "Hanımeli"
   ],
   "answer": 4,
-  "explanation": "Hanım + eli. Doğru cevap: Hanımeli."
+  "explanation": "“Hanımeli” sözcüğü hanım ve eli sözcüklerinin birleşip yeni bir anlam (bir çiçek adı) kazanmasıyla oluşur. Bu yüzden birleşik sözcüktür."
  },
  {
   "id": "tr1592",
@@ -23907,7 +23907,7 @@
    "Korkak"
   ],
   "answer": 3,
-  "explanation": "Mecaz anlam. Doğru cevap: Girişken, candan."
+  "explanation": "“Sıcak kanlı” ifadesi, sıcaklığı ya da kanı değil kişinin huyunu anlatır. Yani sözcükler mecaz anlamla kullanılır; girişken, candan kişi demektir."
  },
  {
   "id": "tr1595",
@@ -23937,7 +23937,7 @@
    "Hasta olmak"
   ],
   "answer": 0,
-  "explanation": "Evlendirmek. Doğru cevap: Evlendirmek."
+  "explanation": "“Baş göz etmek” deyimi, bir genç kızı ya da erkeği evlendirmek anlamına gelir."
  },
  {
   "id": "tr1597",
@@ -23952,7 +23952,7 @@
    "Hava durumunu anlatmak"
   ],
   "answer": 3,
-  "explanation": "Boş sohbet. Doğru cevap: Önemsiz şeyler konuşmak."
+  "explanation": "“Havadan sudan konuşmak” deyimi, ciddi ve önemli olmayan, gelişigüzel şeyler konuşmak demektir."
  },
  {
   "id": "tr1598",
@@ -23967,7 +23967,7 @@
    "Tırnak"
   ],
   "answer": 4,
-  "explanation": "Alıntı için. Doğru cevap: Tırnak."
+  "explanation": "Başkasından aktarılan sözlerin başına ve sonuna tırnak işareti (“ ”) konur."
  },
  {
   "id": "tr1599",
@@ -24237,7 +24237,7 @@
    "İsimdir"
   ],
   "answer": 4,
-  "explanation": "Meyve adı. Doğru cevap: İsimdir."
+  "explanation": "“Ayva” bir meyvenin adıdır. Varlıkları karşılayan sözcükler isimdir."
  },
  {
   "id": "tr1617",
@@ -24372,7 +24372,7 @@
    "Çokluk eki"
   ],
   "answer": 3,
-  "explanation": "Zarf yapar. Doğru cevap: Yapım eki."
+  "explanation": "“Güzelce” sözcüğünde güzel sıfatına -ce eki gelmiştir. Ek yeni bir sözcük (zarf) türettiği için yapım ekidir."
  },
  {
   "id": "tr1626",
@@ -24417,7 +24417,7 @@
    "-ala"
   ],
   "answer": 0,
-  "explanation": "Göz-lük. Doğru cevap: -lık."
+  "explanation": "İsimden isim yapan ek, bir isim köküne gelip yeni bir isim türetir. -lık (kitap → kitaplık) bu işi yapar."
  },
  {
   "id": "tr1629",
@@ -24432,7 +24432,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "Söz-lük. Doğru cevap: 2."
+  "explanation": "“Sözlük” sözcüğü söz-lük diye hecelenir. Ünlüler (ö, ü) hece sayısını belirler, bu yüzden 2 hecelidir."
  },
  {
   "id": "tr1630",
@@ -24447,7 +24447,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "Türk-çe. Doğru cevap: 2."
+  "explanation": "“Türkçe” sözcüğü türk-çe diye hecelenir. Ünlüler (ü, e) hece sayısını belirler, bu yüzden 2 hecelidir."
  },
  {
   "id": "tr1631",
@@ -24477,7 +24477,7 @@
    "Yalnız kalın ünlüdür"
   ],
   "answer": 0,
-  "explanation": "a ve e. Doğru cevap: Hayır, uymaz."
+  "explanation": "Büyük ünlü uyumunda bir sözcükteki ünlüler hep kalın ya da hep ince olmalıdır. “Kalem” sözcüğünde a kalın, e ince olduğundan sözcük büyük ünlü uyumuna uymaz."
  },
  {
   "id": "tr1633",
@@ -24522,7 +24522,7 @@
    "Kaynaştırma"
   ],
   "answer": 1,
-  "explanation": "p → b. Doğru cevap: Ünsüz yumuşaması."
+  "explanation": "“Kitap” sözcüğü ünlüyle başlayan bir ek alınca sondaki p ünsüzü b'ye dönüşür. Bu olaya ünsüz yumuşaması denir."
  },
  {
   "id": "tr1636",
@@ -24537,7 +24537,7 @@
    "Ünsüz yumuşaması"
   ],
   "answer": 0,
-  "explanation": "Ağız → ağzı. Doğru cevap: Ünlü düşmesi."
+  "explanation": "“Ağız” sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki ı ünlüsü düşer (ağız → ağzı). Bu olay ünlü düşmesidir."
  },
  {
   "id": "tr1637",
@@ -24552,7 +24552,7 @@
    "Emir"
   ],
   "answer": 3,
-  "explanation": "Öznel yargı. Doğru cevap: Kişisel görüş."
+  "explanation": "“Bence” ifadesi, bir kişinin kendi görüşünü bildirir. Kişiden kişiye değişen bu yargı öznel, yani kişisel görüştür."
  },
  {
   "id": "tr1638",
@@ -24642,7 +24642,7 @@
    "Kitap masada."
   ],
   "answer": 2,
-  "explanation": "Daha ile. Doğru cevap: Ali Veli'den daha uzun.."
+  "explanation": "“Daha” sözcüğüyle iki varlık arasında üstünlük karşılaştırması yapılır. “Ali Veli'den daha uzun.” cümlesi bu yüzden karşılaştırma cümlesidir."
  },
  {
   "id": "tr1644",
@@ -24657,7 +24657,7 @@
    "Çocuk güçlü."
   ],
   "answer": 0,
-  "explanation": "Gibi ile. Doğru cevap: Çocuk aslan gibi güçlü.."
+  "explanation": "“Gibi” edatı bir varlığı başka bir varlığa benzetir. “Çocuk aslan gibi güçlü.” cümlesinde çocuk aslana benzetilmiştir."
  },
  {
   "id": "tr1645",
@@ -24702,7 +24702,7 @@
    "Yazarın vermek istediği temel mesajı"
   ],
   "answer": 4,
-  "explanation": "Ana fikir. Doğru cevap: Yazarın vermek istediği temel mesajı."
+  "explanation": "Paragrafın ana düşüncesi, yazarın metinle okura vermek istediği temel mesajdır."
  },
  {
   "id": "tr1648",
@@ -24762,7 +24762,7 @@
    "Fransızca"
   ],
   "answer": 3,
-  "explanation": "Farsçadır. Doğru cevap: Farsça."
+  "explanation": "“Pencere” sözcüğü Farsça kökenlidir ve Türkçeye Farsçadan geçmiştir."
  },
  {
   "id": "tr1652",
@@ -24792,7 +24792,7 @@
    "Fransızca"
   ],
   "answer": 1,
-  "explanation": "Arapçadır. Doğru cevap: Arapça."
+  "explanation": "“Kalem” ve “kitap” sözcükleri Arapça kökenlidir ve Türkçeye Arapçadan geçmiştir."
  },
  {
   "id": "tr1654",
@@ -24867,7 +24867,7 @@
    "-git"
   ],
   "answer": 0,
-  "explanation": "Biz şahsı. Doğru cevap: -k."
+  "explanation": "“Gittik” sözcüğünde gitti- gövdesinden sonra gelen -k eki, 1. çoğul kişiyi (biz) bildiren kişi ekidir."
  },
  {
   "id": "tr1659",
@@ -24882,7 +24882,7 @@
    "2. çoğul"
   ],
   "answer": 2,
-  "explanation": "Sen. Doğru cevap: 2. tekil kişi."
+  "explanation": "“Geliyorsun” fiilindeki -sun kişi eki, ikinci tekil kişiyi (sen) bildirir."
  },
  {
   "id": "tr1660",
@@ -24912,7 +24912,7 @@
    "-abil"
   ],
   "answer": 4,
-  "explanation": "Yeterlilik. Doğru cevap: -abil."
+  "explanation": "“Bakabilirim” fiilinde -abil eki, işi yapabilme gücünü anlatır. Bu ek yeterlilik fiilini oluşturur."
  },
  {
   "id": "tr1662",
@@ -24927,7 +24927,7 @@
    "Etken"
   ],
   "answer": 2,
-  "explanation": "-ıl eki. Doğru cevap: Edilgen."
+  "explanation": "“Yazıldı” fiilinde -ıl eki, işi yapanı belirsiz bırakır ve işin bir nesne üzerinde gerçekleştiğini bildirir. Bu çatı edilgendir."
  },
  {
   "id": "tr1663",
@@ -24942,7 +24942,7 @@
    "Ettirgen"
   ],
   "answer": 3,
-  "explanation": "-n eki. Doğru cevap: Dönüşlü."
+  "explanation": "“Yıkandı” fiilinde -n eki, işi yapanın kendi kendine yaptığını bildirir. Bu çatı dönüşlüdür."
  },
  {
   "id": "tr1664",
@@ -24957,7 +24957,7 @@
    "Dönüşlü"
   ],
   "answer": 2,
-  "explanation": "-ter eki. Doğru cevap: Ettirgen."
+  "explanation": "“Gösterdi” fiilindeki -ter eki, işin başkasına yaptırıldığını bildirir. Bu çatı ettirgendir."
  },
  {
   "id": "tr1665",
@@ -24972,7 +24972,7 @@
    "Edilgen"
   ],
   "answer": 1,
-  "explanation": "-iş eki. Doğru cevap: İşteş."
+  "explanation": "“Sevişmek” fiilindeki -iş eki, işin birden fazla kişi tarafından karşılıklı yapıldığını bildirir. Bu çatı işteştir."
  },
  {
   "id": "tr1666",
@@ -24987,7 +24987,7 @@
    "Komşu"
   ],
   "answer": 0,
-  "explanation": "Zıttır. Doğru cevap: Düşman."
+  "explanation": "“Dost” ile “düşman” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1667",
@@ -25002,7 +25002,7 @@
    "Sulh"
   ],
   "answer": 3,
-  "explanation": "Zıttır. Doğru cevap: Savaş."
+  "explanation": "“Barış” ile “savaş” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1668",
@@ -25017,7 +25017,7 @@
    "Zor"
   ],
   "answer": 4,
-  "explanation": "Zıttır. Doğru cevap: Zor."
+  "explanation": "“Kolay” ile “zor” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1669",
@@ -25032,7 +25032,7 @@
    "Bitmek"
   ],
   "answer": 4,
-  "explanation": "Zıttır. Doğru cevap: Bitmek."
+  "explanation": "“Başlamak” ile “bitmek” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1670",
@@ -25047,7 +25047,7 @@
    "Azimli"
   ],
   "answer": 2,
-  "explanation": "Zıttır. Doğru cevap: Tembel."
+  "explanation": "“Çalışkan” ile “tembel” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1671",
@@ -25092,7 +25092,7 @@
    "Uzun"
   ],
   "answer": 1,
-  "explanation": "Zıttır. Doğru cevap: Geniş."
+  "explanation": "“Dar” ile “geniş” birbirine zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1674",
@@ -25137,7 +25137,7 @@
    "Yürümek"
   ],
   "answer": 3,
-  "explanation": "Dayanışma. Doğru cevap: Birleşip yardımlaşmak."
+  "explanation": "“El ele vermek” deyimi, güçlerini birleştirip birbirine yardım etmek anlamına gelir."
  },
  {
   "id": "tr1677",
@@ -25152,7 +25152,7 @@
    "Çok yorgun"
   ],
   "answer": 1,
-  "explanation": "Sevinç. Doğru cevap: Çok sevinçli."
+  "explanation": "“Ağzı kulaklarında” deyimi, çok sevinçli olan kişi için kullanılır."
  },
  {
   "id": "tr1678",
@@ -25167,7 +25167,7 @@
    "Çalışmak"
   ],
   "answer": 1,
-  "explanation": "Aldırmamak. Doğru cevap: Önemsememek."
+  "explanation": "“Boş vermek” deyimi, bir şeye aldırmamak, önemsememek anlamına gelir."
  },
  {
   "id": "tr1679",
@@ -25197,7 +25197,7 @@
    "Nokta"
   ],
   "answer": 1,
-  "explanation": "Diyalog. Doğru cevap: Tire."
+  "explanation": "Diyalog (konuşma) metinlerinde konuşan kişinin sözünün başına tire (–) konur; tırnak yerine konuşma çizgisi kullanılır."
  },
  {
   "id": "tr1681",
@@ -25227,7 +25227,7 @@
    "Geniş"
   ],
   "answer": 1,
-  "explanation": "-miş eki. Doğru cevap: Duyulan geçmiş zaman."
+  "explanation": "“Gelmiş” fiilindeki -miş eki, işin duyulduğunu ya da sonradan öğrenildiğini bildirir. Zaman duyulan geçmiş zamandır."
  },
  {
   "id": "tr1683",
@@ -25242,7 +25242,7 @@
    "Şimdiki zamanın hikâyesi"
   ],
   "answer": 4,
-  "explanation": "-yor + idi. Doğru cevap: Şimdiki zamanın hikâyesi."
+  "explanation": "“Geliyordu” sözcüğü geliyor (şimdiki zaman) + idi (hikâye) biçimindedir. Bu nedenle şimdiki zamanın hikâyesidir."
  },
  {
   "id": "tr1684",
@@ -25257,7 +25257,7 @@
    "Gereklilik"
   ],
   "answer": 4,
-  "explanation": "-meli. Doğru cevap: Gereklilik."
+  "explanation": "“Gitmeliyim” fiilindeki -meli eki, işin yapılmasının gerekli olduğunu bildirir. Kip gereklilik kipidir."
  },
  {
   "id": "tr1685",
@@ -25272,7 +25272,7 @@
    "Haber"
   ],
   "answer": 3,
-  "explanation": "-eyim. Doğru cevap: İstek."
+  "explanation": "“Gideyim” fiilindeki -eyim eki, konuşanın bir işi yapmak istediğini bildirir. Kip istek kipidir."
  },
  {
   "id": "tr1686",
