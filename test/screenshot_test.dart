@@ -31,6 +31,15 @@ Future<void> _loadFonts() async {
   final inter = await File('test/fonts/InterVariable.ttf').readAsBytes();
   await (FontLoader('Roboto')..addFont(Future.value(ByteData.sublistView(inter))))
       .load();
+  Future<ByteData> fb(String p) async => ByteData.sublistView(await File(p).readAsBytes());
+  await (FontLoader('PT Sans')
+        ..addFont(fb('assets/fonts/ptsans/PTSans-Regular.ttf'))
+        ..addFont(fb('assets/fonts/ptsans/PTSans-Bold.ttf')))
+      .load();
+  await (FontLoader('Almarai')
+        ..addFont(fb('assets/fonts/almarai/Almarai-Regular.ttf'))
+        ..addFont(fb('assets/fonts/almarai/Almarai-Bold.ttf')))
+      .load();
   final icons = await File('test/fonts/MaterialIcons-Regular.otf').readAsBytes();
   await (FontLoader('MaterialIcons')
         ..addFont(Future.value(ByteData.sublistView(icons))))
