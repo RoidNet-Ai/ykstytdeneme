@@ -30,7 +30,7 @@ jobs:
         env:
           FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: |
-          if [ -f .github/scripts/fetch_google_services.sh ] && [ -n "$FIREBASE_SA_JSON" ] && [ ! -f android/app/google-services.json ]; then bash .github/scripts/fetch_google_services.sh; else echo "skip firebase fetch"; fi
+          if grep -q firebase_core pubspec.yaml && [ -f .github/scripts/fetch_google_services.sh ] && [ -n "$FIREBASE_SA_JSON" ] && [ ! -f android/app/google-services.json ]; then bash .github/scripts/fetch_google_services.sh; else echo "skip firebase fetch"; fi
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
