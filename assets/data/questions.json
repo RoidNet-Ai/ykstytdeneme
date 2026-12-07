@@ -85812,7 +85812,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "2^2 = 2 · 2 = 4."
+  "explanation": "2^2, 2 sayısının 2 kez kendisiyle çarpımıdır: 2 · 2 = 4."
  },
  {
   "id": "mt117",
@@ -87297,7 +87297,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "f(4) = 3 · 4 - 2 = 10."
+  "explanation": "x yerine 4 yazılır: f(4) = 3 · 4 − 2 = 12 − 2 = 10."
  },
  {
   "id": "mt216",
@@ -87732,7 +87732,7 @@
    "48"
   ],
   "answer": 1,
-  "explanation": "4! = 4 · 3 · 2 · 1 = 24."
+  "explanation": "4 nesnenin sıralanışı 4! ile bulunur: 4 · 3 · 2 · 1 = 24."
  },
  {
   "id": "mt245",
@@ -87882,7 +87882,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "Alan = 7 · 7 = 49 cm²."
+  "explanation": "Karenin alanı kenar uzunluğunun karesidir: 7 · 7 = 49 cm²."
  },
  {
   "id": "mt255",
@@ -87897,7 +87897,7 @@
    "94"
   ],
   "answer": 0,
-  "explanation": "Hacim = 3 · 4 · 5 = 60 cm³."
+  "explanation": "Hacim üç ayrıtın çarpımıdır: 3 · 4 · 5 = 60 cm³."
  },
  {
   "id": "mt256",
@@ -88602,7 +88602,7 @@
    "18"
   ],
   "answer": 0,
-  "explanation": "Hacim = 3 · 3 · 3 = 27 cm³."
+  "explanation": "Küpün hacmi ayrıt uzunluğunun küpüdür: 3 · 3 · 3 = 27 cm³."
  },
  {
   "id": "mt303",
@@ -88872,7 +88872,7 @@
    "48"
   ],
   "answer": 3,
-  "explanation": "Hacim = 2 · 3 · 4 = 24 cm³."
+  "explanation": "Hacim üç ayrıtın çarpımıdır: 2 · 3 · 4 = 24 cm³."
  },
  {
   "id": "mt321",
@@ -89082,7 +89082,7 @@
    "18π"
   ],
   "answer": 0,
-  "explanation": "Alan = π r² = 9π cm²."
+  "explanation": "Dairenin alanı π · r² formülüyle bulunur: π · 3² = 9π cm²."
  },
  {
   "id": "mt335",
@@ -90327,7 +90327,7 @@
    "4320"
   ],
   "answer": 3,
-  "explanation": "6! = 720. Doğru cevap: 720."
+  "explanation": "6 nesnenin sıralanışı 6! ile bulunur: 6 · 5 · 4 · 3 · 2 · 1 = 720."
  },
  {
   "id": "mt418",
@@ -90342,7 +90342,7 @@
    "56"
   ],
   "answer": 2,
-  "explanation": "n(n+1)/2 = 7·8/2 = 28."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 7 · 8 / 2 = 28."
  },
  {
   "id": "mt419",
@@ -90522,7 +90522,7 @@
    "18"
   ],
   "answer": 3,
-  "explanation": "3! = 6. Doğru cevap: 6."
+  "explanation": "3 nesnenin sıralanışı 3! ile bulunur: 3 · 2 · 1 = 6."
  },
  {
   "id": "mt431",
@@ -90537,7 +90537,7 @@
    "14"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 4·5/2 = 10."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 4 · 5 / 2 = 10."
  },
  {
   "id": "mt432",
@@ -90882,7 +90882,7 @@
    "78"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 13·14/2 = 91."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 13 · 14 / 2 = 91."
  },
  {
   "id": "mt455",
@@ -91227,7 +91227,7 @@
    "120"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 15·16/2 = 120."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 15 · 16 / 2 = 120."
  },
  {
   "id": "mt478",
@@ -91407,7 +91407,7 @@
    "342"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 18·19/2 = 171."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 18 · 19 / 2 = 171."
  },
  {
   "id": "mt490",
@@ -91602,7 +91602,7 @@
    "105"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 14·15/2 = 105."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 14 · 15 / 2 = 105."
  },
  {
   "id": "mt503",
@@ -91767,7 +91767,7 @@
    "5047"
   ],
   "answer": 2,
-  "explanation": "7! = 5040. Doğru cevap: 5040."
+  "explanation": "7 nesnenin sıralanışı 7! ile bulunur: 7 · 6 · 5 · 4 · 3 · 2 · 1 = 5040."
  },
  {
   "id": "mt514",
@@ -92247,7 +92247,7 @@
    "153"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 17·18/2 = 153."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 17 · 18 / 2 = 153."
  },
  {
   "id": "mt546",
@@ -92742,7 +92742,7 @@
    "78"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 12·13/2 = 78."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 12 · 13 / 2 = 78."
  },
  {
   "id": "mt579",
@@ -92922,7 +92922,7 @@
    "66"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 11·12/2 = 66."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 11 · 12 / 2 = 66."
  },
  {
   "id": "mt591",
@@ -93582,7 +93582,7 @@
    "81"
   ],
   "answer": 2,
-  "explanation": "n(n+1)/2 = 9·10/2 = 45."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 9 · 10 / 2 = 45."
  },
  {
   "id": "mt635",
@@ -93747,7 +93747,7 @@
    "6"
   ],
   "answer": 0,
-  "explanation": "n(n+1)/2 = 2·3/2 = 3."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 2 · 3 / 2 = 3."
  },
  {
   "id": "mt646",
@@ -94467,7 +94467,7 @@
    "120"
   ],
   "answer": 2,
-  "explanation": "n(n+1)/2 = 16·17/2 = 136."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 16 · 17 / 2 = 136."
  },
  {
   "id": "mt694",
@@ -94797,7 +94797,7 @@
    "21"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 6·7/2 = 21."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 6 · 7 / 2 = 21."
  },
  {
   "id": "mt716",
@@ -95742,7 +95742,7 @@
    "380"
   ],
   "answer": 1,
-  "explanation": "n(n+1)/2 = 19·20/2 = 190."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 19 · 20 / 2 = 190."
  },
  {
   "id": "mt779",
@@ -96192,7 +96192,7 @@
    "30"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 5·6/2 = 15."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 5 · 6 / 2 = 15."
  },
  {
   "id": "mt809",
@@ -97827,7 +97827,7 @@
    "400"
   ],
   "answer": 1,
-  "explanation": "n(n+1)/2 = 20·21/2 = 210."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 20 · 21 / 2 = 210."
  },
  {
   "id": "mt918",
@@ -102207,7 +102207,7 @@
    "9"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 3·4/2 = 6."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 3 · 4 / 2 = 6."
  },
  {
   "id": "mt1210",
@@ -114117,7 +114117,7 @@
    "18"
   ],
   "answer": 1,
-  "explanation": "EKOK = 8·10 / EBOB = 40."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(8, 10) = 2. Böylece EKOK = 80 / 2 = 40."
  },
  {
   "id": "mt2004",
@@ -114222,7 +114222,7 @@
    "175"
   ],
   "answer": 4,
-  "explanation": "Zam = 35; yeni fiyat 175."
+  "explanation": "Zam tutarı 140 · 25 / 100 = 35 TL'dir. Yeni fiyat = eski fiyat + zam = 140 + 35 = 175 TL."
  },
  {
   "id": "mt2011",
@@ -114252,7 +114252,7 @@
    "49"
   ],
   "answer": 2,
-  "explanation": "7 sayısı 3 kez çarpılır: 343."
+  "explanation": "7^3, 7 sayısının 3 kez kendisiyle çarpımıdır: 7 · 7 · 7 = 343."
  },
  {
   "id": "mt2013",
@@ -114267,7 +114267,7 @@
    "47"
   ],
   "answer": 4,
-  "explanation": "188/4 = 47. Doğru cevap: 47."
+  "explanation": "1 ile 188 arasındaki 4'in katlarını saymak için 188 / 4 işleminin tam kısmı alınır: 47. 0 sayısına kadar 0 kat vardır. Fark: 47 − 0 = 47."
  },
  {
   "id": "mt2014",
@@ -114282,7 +114282,7 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "C(5,2) = 10. Doğru cevap: 10."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(5, 2) = 5! / (2! · 3!) = 10."
  },
  {
   "id": "mt2015",
@@ -114297,7 +114297,7 @@
    "5040"
   ],
   "answer": 4,
-  "explanation": "7! = 5040. Doğru cevap: 5040."
+  "explanation": "7 nesnenin sıralanışı 7! ile bulunur: 7 · 6 · 5 · 4 · 3 · 2 · 1 = 5040."
  },
  {
   "id": "mt2016",
@@ -114327,7 +114327,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "EKOK = 3·12 / EBOB = 12."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(3, 12) = 3. Böylece EKOK = 36 / 3 = 12."
  },
  {
   "id": "mt2018",
@@ -114462,7 +114462,7 @@
    "729"
   ],
   "answer": 1,
-  "explanation": "9 sayısı 4 kez çarpılır: 6561."
+  "explanation": "9^4, 9 sayısının 4 kez kendisiyle çarpımıdır: 9 · 9 · 9 · 9 = 6561."
  },
  {
   "id": "mt2027",
@@ -114477,7 +114477,7 @@
    "60"
   ],
   "answer": 1,
-  "explanation": "413/7 = 59. Doğru cevap: 59."
+  "explanation": "1 ile 413 arasındaki 7'in katlarını saymak için 413 / 7 işleminin tam kısmı alınır: 59. 0 sayısına kadar 0 kat vardır. Fark: 59 − 0 = 59."
  },
  {
   "id": "mt2028",
@@ -114492,7 +114492,7 @@
    "30"
   ],
   "answer": 0,
-  "explanation": "C(6,2) = 15. Doğru cevap: 15."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(6, 2) = 6! / (2! · 4!) = 15."
  },
  {
   "id": "mt2029",
@@ -114507,7 +114507,7 @@
    "24"
   ],
   "answer": 4,
-  "explanation": "4! = 24. Doğru cevap: 24."
+  "explanation": "4 nesnenin sıralanışı 4! ile bulunur: 4 · 3 · 2 · 1 = 24."
  },
  {
   "id": "mt2030",
@@ -114537,7 +114537,7 @@
    "30"
   ],
   "answer": 3,
-  "explanation": "EKOK = 15·15 / EBOB = 15."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(15, 15) = 15. Böylece EKOK = 225 / 15 = 15."
  },
  {
   "id": "mt2032",
@@ -114672,7 +114672,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "2 sayısı 3 kez çarpılır: 8."
+  "explanation": "2^3, 2 sayısının 3 kez kendisiyle çarpımıdır: 2 · 2 · 2 = 8."
  },
  {
   "id": "mt2041",
@@ -114687,7 +114687,7 @@
    "57"
   ],
   "answer": 1,
-  "explanation": "168/3 = 56. Doğru cevap: 56."
+  "explanation": "1 ile 168 arasındaki 3'in katlarını saymak için 168 / 3 işleminin tam kısmı alınır: 56. 0 sayısına kadar 0 kat vardır. Fark: 56 − 0 = 56."
  },
  {
   "id": "mt2042",
@@ -114702,7 +114702,7 @@
    "91"
   ],
   "answer": 4,
-  "explanation": "C(14,2) = 91."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(14, 2) = 14! / (2! · 12!) = 91."
  },
  {
   "id": "mt2043",
@@ -114732,7 +114732,7 @@
    "25"
   ],
   "answer": 0,
-  "explanation": "EKOK = 12·13 / EBOB = 156."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(12, 13) = 1. Böylece EKOK = 156 / 1 = 156."
  },
  {
   "id": "mt2045",
@@ -114867,7 +114867,7 @@
    "2401"
   ],
   "answer": 4,
-  "explanation": "7 sayısı 4 kez çarpılır: 2401."
+  "explanation": "7^4, 7 sayısının 4 kez kendisiyle çarpımıdır: 7 · 7 · 7 · 7 = 2401."
  },
  {
   "id": "mt2054",
@@ -114882,7 +114882,7 @@
    "61"
   ],
   "answer": 2,
-  "explanation": "354/6 = 59. Doğru cevap: 59."
+  "explanation": "1 ile 354 arasındaki 6'in katlarını saymak için 354 / 6 işleminin tam kısmı alınır: 59. 0 sayısına kadar 0 kat vardır. Fark: 59 − 0 = 59."
  },
  {
   "id": "mt2055",
@@ -114897,7 +114897,7 @@
    "720"
   ],
   "answer": 0,
-  "explanation": "5! = 120. Doğru cevap: 120."
+  "explanation": "5 nesnenin sıralanışı 5! ile bulunur: 5 · 4 · 3 · 2 · 1 = 120."
  },
  {
   "id": "mt2056",
@@ -114927,7 +114927,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "EKOK = 6·10 / EBOB = 30."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(6, 10) = 2. Böylece EKOK = 60 / 2 = 30."
  },
  {
   "id": "mt2058",
@@ -115032,7 +115032,7 @@
    "260"
   ],
   "answer": 0,
-  "explanation": "Zam = 40; yeni fiyat 240."
+  "explanation": "Zam tutarı 200 · 20 / 100 = 40 TL'dir. Yeni fiyat = eski fiyat + zam = 200 + 40 = 240 TL."
  },
  {
   "id": "mt2065",
@@ -115062,7 +115062,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "7 sayısı 2 kez çarpılır: 49."
+  "explanation": "7^2, 7 sayısının 2 kez kendisiyle çarpımıdır: 7 · 7 = 49."
  },
  {
   "id": "mt2067",
@@ -115077,7 +115077,7 @@
    "9"
   ],
   "answer": 3,
-  "explanation": "80/8 = 10. Doğru cevap: 10."
+  "explanation": "1 ile 80 arasındaki 8'in katlarını saymak için 80 / 8 işleminin tam kısmı alınır: 10. 0 sayısına kadar 0 kat vardır. Fark: 10 − 0 = 10."
  },
  {
   "id": "mt2068",
@@ -115092,7 +115092,7 @@
    "42"
   ],
   "answer": 0,
-  "explanation": "C(7,2) = 21. Doğru cevap: 21."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(7, 2) = 7! / (2! · 5!) = 21."
  },
  {
   "id": "mt2069",
@@ -115122,7 +115122,7 @@
    "121"
   ],
   "answer": 0,
-  "explanation": "EKOK = 15·8 / EBOB = 120."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(15, 8) = 1. Böylece EKOK = 120 / 1 = 120."
  },
  {
   "id": "mt2071",
@@ -115227,7 +115227,7 @@
    "196"
   ],
   "answer": 4,
-  "explanation": "Zam = 56; yeni fiyat 196."
+  "explanation": "Zam tutarı 140 · 40 / 100 = 56 TL'dir. Yeni fiyat = eski fiyat + zam = 140 + 56 = 196 TL."
  },
  {
   "id": "mt2078",
@@ -115257,7 +115257,7 @@
    "9"
   ],
   "answer": 3,
-  "explanation": "9 sayısı 2 kez çarpılır: 81."
+  "explanation": "9^2, 9 sayısının 2 kez kendisiyle çarpımıdır: 9 · 9 = 81."
  },
  {
   "id": "mt2080",
@@ -115272,7 +115272,7 @@
    "21"
   ],
   "answer": 3,
-  "explanation": "88/4 = 22. Doğru cevap: 22."
+  "explanation": "1 ile 88 arasındaki 4'in katlarını saymak için 88 / 4 işleminin tam kısmı alınır: 22. 0 sayısına kadar 0 kat vardır. Fark: 22 − 0 = 22."
  },
  {
   "id": "mt2081",
@@ -115287,7 +115287,7 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "3! = 6. Doğru cevap: 6."
+  "explanation": "3 nesnenin sıralanışı 3! ile bulunur: 3 · 2 · 1 = 6."
  },
  {
   "id": "mt2082",
@@ -115317,7 +115317,7 @@
    "130"
   ],
   "answer": 3,
-  "explanation": "EKOK = 13·5 / EBOB = 65."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(13, 5) = 1. Böylece EKOK = 65 / 1 = 65."
  },
  {
   "id": "mt2084",
@@ -115422,7 +115422,7 @@
    "120"
   ],
   "answer": 4,
-  "explanation": "Zam = 20; yeni fiyat 120."
+  "explanation": "Zam tutarı 100 · 20 / 100 = 20 TL'dir. Yeni fiyat = eski fiyat + zam = 100 + 20 = 120 TL."
  },
  {
   "id": "mt2091",
@@ -115452,7 +115452,7 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "3 sayısı 3 kez çarpılır: 27."
+  "explanation": "3^3, 3 sayısının 3 kez kendisiyle çarpımıdır: 3 · 3 · 3 = 27."
  },
  {
   "id": "mt2093",
@@ -115467,7 +115467,7 @@
    "43"
   ],
   "answer": 0,
-  "explanation": "294/7 = 42. Doğru cevap: 42."
+  "explanation": "1 ile 294 arasındaki 7'in katlarını saymak için 294 / 7 işleminin tam kısmı alınır: 42. 0 sayısına kadar 0 kat vardır. Fark: 42 − 0 = 42."
  },
  {
   "id": "mt2094",
@@ -115482,7 +115482,7 @@
    "84"
   ],
   "answer": 1,
-  "explanation": "C(9,2) = 36. Doğru cevap: 36."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(9, 2) = 9! / (2! · 7!) = 36."
  },
  {
   "id": "mt2095",
@@ -115512,7 +115512,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "EKOK = 3·5 / EBOB = 15."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(3, 5) = 1. Böylece EKOK = 15 / 1 = 15."
  },
  {
   "id": "mt2097",
@@ -115617,7 +115617,7 @@
    "141"
   ],
   "answer": 0,
-  "explanation": "Zam = 40; yeni fiyat 140."
+  "explanation": "Zam tutarı 100 · 40 / 100 = 40 TL'dir. Yeni fiyat = eski fiyat + zam = 100 + 40 = 140 TL."
  },
  {
   "id": "mt2104",
@@ -115647,7 +115647,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "4 sayısı 3 kez çarpılır: 64."
+  "explanation": "4^3, 4 sayısının 3 kez kendisiyle çarpımıdır: 4 · 4 · 4 = 64."
  },
  {
   "id": "mt2106",
@@ -115662,7 +115662,7 @@
    "21"
   ],
   "answer": 1,
-  "explanation": "95/5 = 19. Doğru cevap: 19."
+  "explanation": "1 ile 95 arasındaki 5'in katlarını saymak için 95 / 5 işleminin tam kısmı alınır: 19. 0 sayısına kadar 0 kat vardır. Fark: 19 − 0 = 19."
  },
  {
   "id": "mt2107",
@@ -115677,7 +115677,7 @@
    "165"
   ],
   "answer": 3,
-  "explanation": "C(11,2) = 55."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(11, 2) = 11! / (2! · 9!) = 55."
  },
  {
   "id": "mt2108",
@@ -115692,7 +115692,7 @@
    "5040"
   ],
   "answer": 3,
-  "explanation": "6! = 720. Doğru cevap: 720."
+  "explanation": "6 nesnenin sıralanışı 6! ile bulunur: 6 · 5 · 4 · 3 · 2 · 1 = 720."
  },
  {
   "id": "mt2109",
@@ -115722,7 +115722,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "EKOK = 11·9 / EBOB = 99."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(11, 9) = 1. Böylece EKOK = 99 / 1 = 99."
  },
  {
   "id": "mt2111",
@@ -115827,7 +115827,7 @@
    "60"
   ],
   "answer": 0,
-  "explanation": "Zam = 60; yeni fiyat 210."
+  "explanation": "Zam tutarı 150 · 40 / 100 = 60 TL'dir. Yeni fiyat = eski fiyat + zam = 150 + 60 = 210 TL."
  },
  {
   "id": "mt2118",
@@ -115857,7 +115857,7 @@
    "7776"
   ],
   "answer": 1,
-  "explanation": "6 sayısı 4 kez çarpılır: 1296."
+  "explanation": "6^4, 6 sayısının 4 kez kendisiyle çarpımıdır: 6 · 6 · 6 · 6 = 1296."
  },
  {
   "id": "mt2120",
@@ -115872,7 +115872,7 @@
    "52"
   ],
   "answer": 4,
-  "explanation": "312/6 = 52. Doğru cevap: 52."
+  "explanation": "1 ile 312 arasındaki 6'in katlarını saymak için 312 / 6 işleminin tam kısmı alınır: 52. 0 sayısına kadar 0 kat vardır. Fark: 52 − 0 = 52."
  },
  {
   "id": "mt2121",
@@ -115902,7 +115902,7 @@
    "85"
   ],
   "answer": 3,
-  "explanation": "EKOK = 14·12 / EBOB = 84."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(14, 12) = 2. Böylece EKOK = 168 / 2 = 84."
  },
  {
   "id": "mt2123",
@@ -116007,7 +116007,7 @@
    "26"
   ],
   "answer": 2,
-  "explanation": "Zam = 5; yeni fiyat 25."
+  "explanation": "Zam tutarı 20 · 25 / 100 = 5 TL'dir. Yeni fiyat = eski fiyat + zam = 20 + 5 = 25 TL."
  },
  {
   "id": "mt2130",
@@ -116037,7 +116037,7 @@
    "51"
   ],
   "answer": 0,
-  "explanation": "156/3 = 52. Doğru cevap: 52."
+  "explanation": "1 ile 156 arasındaki 3'in katlarını saymak için 156 / 3 işleminin tam kısmı alınır: 52. 0 sayısına kadar 0 kat vardır. Fark: 52 − 0 = 52."
  },
  {
   "id": "mt2132",
@@ -116052,7 +116052,7 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "C(8,2) = 28. Doğru cevap: 28."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(8, 2) = 8! / (2! · 6!) = 28."
  },
  {
   "id": "mt2133",
@@ -116082,7 +116082,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "EKOK = 2·5 / EBOB = 10."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(2, 5) = 1. Böylece EKOK = 10 / 1 = 10."
  },
  {
   "id": "mt2135",
@@ -116187,7 +116187,7 @@
    "114"
   ],
   "answer": 0,
-  "explanation": "Zam = 76; yeni fiyat 266."
+  "explanation": "Zam tutarı 190 · 40 / 100 = 76 TL'dir. Yeni fiyat = eski fiyat + zam = 190 + 76 = 266 TL."
  },
  {
   "id": "mt2142",
@@ -116217,7 +116217,7 @@
    "9"
   ],
   "answer": 4,
-  "explanation": "81/9 = 9. Doğru cevap: 9."
+  "explanation": "1 ile 81 arasındaki 9'in katlarını saymak için 81 / 9 işleminin tam kısmı alınır: 9. 0 sayısına kadar 0 kat vardır. Fark: 9 − 0 = 9."
  },
  {
   "id": "mt2144",
@@ -116232,7 +116232,7 @@
    "24"
   ],
   "answer": 1,
-  "explanation": "C(12,2) = 66."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(12, 2) = 12! / (2! · 10!) = 66."
  },
  {
   "id": "mt2145",
@@ -116352,7 +116352,7 @@
    "75"
   ],
   "answer": 2,
-  "explanation": "Zam = 25; yeni fiyat 125."
+  "explanation": "Zam tutarı 100 · 25 / 100 = 25 TL'dir. Yeni fiyat = eski fiyat + zam = 100 + 25 = 125 TL."
  },
  {
   "id": "mt2153",
@@ -116382,7 +116382,7 @@
    "46"
   ],
   "answer": 2,
-  "explanation": "329/7 = 47. Doğru cevap: 47."
+  "explanation": "1 ile 329 arasındaki 7'in katlarını saymak için 329 / 7 işleminin tam kısmı alınır: 47. 0 sayısına kadar 0 kat vardır. Fark: 47 − 0 = 47."
  },
  {
   "id": "mt2155",
@@ -116397,7 +116397,7 @@
    "120"
   ],
   "answer": 0,
-  "explanation": "C(10,2) = 45."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(10, 2) = 10! / (2! · 8!) = 45."
  },
  {
   "id": "mt2156",
@@ -116427,7 +116427,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "EKOK = 2·13 / EBOB = 26."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(2, 13) = 1. Böylece EKOK = 26 / 1 = 26."
  },
  {
   "id": "mt2158",
@@ -116532,7 +116532,7 @@
    "48"
   ],
   "answer": 2,
-  "explanation": "Zam = 48; yeni fiyat 168."
+  "explanation": "Zam tutarı 120 · 40 / 100 = 48 TL'dir. Yeni fiyat = eski fiyat + zam = 120 + 48 = 168 TL."
  },
  {
   "id": "mt2165",
@@ -116562,7 +116562,7 @@
    "62"
   ],
   "answer": 0,
-  "explanation": "124/4 = 31. Doğru cevap: 31."
+  "explanation": "1 ile 124 arasındaki 4'in katlarını saymak için 124 / 4 işleminin tam kısmı alınır: 31. 0 sayısına kadar 0 kat vardır. Fark: 31 − 0 = 31."
  },
  {
   "id": "mt2167",
@@ -116577,7 +116577,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "C(4,2) = 6. Doğru cevap: 6."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(4, 2) = 4! / (2! · 2!) = 6."
  },
  {
   "id": "mt2168",
@@ -116607,7 +116607,7 @@
    "130"
   ],
   "answer": 0,
-  "explanation": "EKOK = 5·13 / EBOB = 65."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(5, 13) = 1. Böylece EKOK = 65 / 1 = 65."
  },
  {
   "id": "mt2170",
@@ -116712,7 +116712,7 @@
    "29"
   ],
   "answer": 2,
-  "explanation": "Zam = 10; yeni fiyat 30."
+  "explanation": "Zam tutarı 20 · 50 / 100 = 10 TL'dir. Yeni fiyat = eski fiyat + zam = 20 + 10 = 30 TL."
  },
  {
   "id": "mt2177",
@@ -116742,7 +116742,7 @@
    "199"
   ],
   "answer": 2,
-  "explanation": "399/7 = 57. Doğru cevap: 57."
+  "explanation": "1 ile 399 arasındaki 7'in katlarını saymak için 399 / 7 işleminin tam kısmı alınır: 57. 0 sayısına kadar 0 kat vardır. Fark: 57 − 0 = 57."
  },
  {
   "id": "mt2179",
@@ -116772,7 +116772,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "EKOK = 11·7 / EBOB = 77."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(11, 7) = 1. Böylece EKOK = 77 / 1 = 77."
  },
  {
   "id": "mt2181",
@@ -116877,7 +116877,7 @@
    "224"
   ],
   "answer": 0,
-  "explanation": "Zam = 70; yeni fiyat 210."
+  "explanation": "Zam tutarı 140 · 50 / 100 = 70 TL'dir. Yeni fiyat = eski fiyat + zam = 140 + 70 = 210 TL."
  },
  {
   "id": "mt2188",
@@ -116907,7 +116907,7 @@
    "19"
   ],
   "answer": 3,
-  "explanation": "54/3 = 18. Doğru cevap: 18."
+  "explanation": "1 ile 54 arasındaki 3'in katlarını saymak için 54 / 3 işleminin tam kısmı alınır: 18. 0 sayısına kadar 0 kat vardır. Fark: 18 − 0 = 18."
  },
  {
   "id": "mt2190",
@@ -116937,7 +116937,7 @@
    "60"
   ],
   "answer": 3,
-  "explanation": "EKOK = 10·3 / EBOB = 30."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(10, 3) = 1. Böylece EKOK = 30 / 1 = 30."
  },
  {
   "id": "mt2192",
@@ -117072,7 +117072,7 @@
    "216"
   ],
   "answer": 4,
-  "explanation": "6 sayısı 3 kez çarpılır: 216."
+  "explanation": "6^3, 6 sayısının 3 kez kendisiyle çarpımıdır: 6 · 6 · 6 = 216."
  },
  {
   "id": "mt2201",
@@ -117087,7 +117087,7 @@
    "41"
   ],
   "answer": 4,
-  "explanation": "123/3 = 41. Doğru cevap: 41."
+  "explanation": "1 ile 123 arasındaki 3'in katlarını saymak için 123 / 3 işleminin tam kısmı alınır: 41. 0 sayısına kadar 0 kat vardır. Fark: 41 − 0 = 41."
  },
  {
   "id": "mt2202",
@@ -117117,7 +117117,7 @@
    "17"
   ],
   "answer": 2,
-  "explanation": "EKOK = 9·8 / EBOB = 72."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(9, 8) = 1. Böylece EKOK = 72 / 1 = 72."
  },
  {
   "id": "mt2204",
@@ -117222,7 +117222,7 @@
    "135"
   ],
   "answer": 4,
-  "explanation": "Zam = 45; yeni fiyat 135."
+  "explanation": "Zam tutarı 90 · 50 / 100 = 45 TL'dir. Yeni fiyat = eski fiyat + zam = 90 + 45 = 135 TL."
  },
  {
   "id": "mt2211",
@@ -117252,7 +117252,7 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "6 sayısı 2 kez çarpılır: 36."
+  "explanation": "6^2, 6 sayısının 2 kez kendisiyle çarpımıdır: 6 · 6 = 36."
  },
  {
   "id": "mt2213",
@@ -117267,7 +117267,7 @@
    "182"
   ],
   "answer": 0,
-  "explanation": "364/7 = 52. Doğru cevap: 52."
+  "explanation": "1 ile 364 arasındaki 7'in katlarını saymak için 364 / 7 işleminin tam kısmı alınır: 52. 0 sayısına kadar 0 kat vardır. Fark: 52 − 0 = 52."
  },
  {
   "id": "mt2214",
@@ -117387,7 +117387,7 @@
    "133"
   ],
   "answer": 2,
-  "explanation": "Zam = 12; yeni fiyat 132."
+  "explanation": "Zam tutarı 120 · 10 / 100 = 12 TL'dir. Yeni fiyat = eski fiyat + zam = 120 + 12 = 132 TL."
  },
  {
   "id": "mt2222",
@@ -117417,7 +117417,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "2 sayısı 4 kez çarpılır: 16."
+  "explanation": "2^4, 2 sayısının 4 kez kendisiyle çarpımıdır: 2 · 2 · 2 · 2 = 16."
  },
  {
   "id": "mt2224",
@@ -117432,7 +117432,7 @@
    "86"
   ],
   "answer": 0,
-  "explanation": "172/4 = 43. Doğru cevap: 43."
+  "explanation": "1 ile 172 arasındaki 4'in katlarını saymak için 172 / 4 işleminin tam kısmı alınır: 43. 0 sayısına kadar 0 kat vardır. Fark: 43 − 0 = 43."
  },
  {
   "id": "mt2225",
@@ -117462,7 +117462,7 @@
    "64"
   ],
   "answer": 2,
-  "explanation": "EKOK = 7·9 / EBOB = 63."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(7, 9) = 1. Böylece EKOK = 63 / 1 = 63."
  },
  {
   "id": "mt2227",
@@ -117567,7 +117567,7 @@
    "256"
   ],
   "answer": 3,
-  "explanation": "Zam = 80; yeni fiyat 240."
+  "explanation": "Zam tutarı 160 · 50 / 100 = 80 TL'dir. Yeni fiyat = eski fiyat + zam = 160 + 80 = 240 TL."
  },
  {
   "id": "mt2234",
@@ -117597,7 +117597,7 @@
    "32"
   ],
   "answer": 1,
-  "explanation": "217/7 = 31. Doğru cevap: 31."
+  "explanation": "1 ile 217 arasındaki 7'in katlarını saymak için 217 / 7 işleminin tam kısmı alınır: 31. 0 sayısına kadar 0 kat vardır. Fark: 31 − 0 = 31."
  },
  {
   "id": "mt2236",
@@ -117717,7 +117717,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "Zam = 8; yeni fiyat 48."
+  "explanation": "Zam tutarı 40 · 20 / 100 = 8 TL'dir. Yeni fiyat = eski fiyat + zam = 40 + 8 = 48 TL."
  },
  {
   "id": "mt2244",
@@ -117747,7 +117747,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "3 sayısı 4 kez çarpılır: 81."
+  "explanation": "3^4, 3 sayısının 4 kez kendisiyle çarpımıdır: 3 · 3 · 3 · 3 = 81."
  },
  {
   "id": "mt2246",
@@ -117762,7 +117762,7 @@
    "56"
   ],
   "answer": 1,
-  "explanation": "513/9 = 57. Doğru cevap: 57."
+  "explanation": "1 ile 513 arasındaki 9'in katlarını saymak için 513 / 9 işleminin tam kısmı alınır: 57. 0 sayısına kadar 0 kat vardır. Fark: 57 − 0 = 57."
  },
  {
   "id": "mt2247",
@@ -117792,7 +117792,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "EKOK = 15·3 / EBOB = 15."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(15, 3) = 3. Böylece EKOK = 45 / 3 = 15."
  },
  {
   "id": "mt2249",
@@ -117912,7 +117912,7 @@
    "8"
   ],
   "answer": 0,
-  "explanation": "8 sayısı 2 kez çarpılır: 64."
+  "explanation": "8^2, 8 sayısının 2 kez kendisiyle çarpımıdır: 8 · 8 = 64."
  },
  {
   "id": "mt2257",
@@ -117927,7 +117927,7 @@
    "34"
   ],
   "answer": 2,
-  "explanation": "99/3 = 33. Doğru cevap: 33."
+  "explanation": "1 ile 99 arasındaki 3'in katlarını saymak için 99 / 3 işleminin tam kısmı alınır: 33. 0 sayısına kadar 0 kat vardır. Fark: 33 − 0 = 33."
  },
  {
   "id": "mt2258",
@@ -117957,7 +117957,7 @@
    "105"
   ],
   "answer": 0,
-  "explanation": "EKOK = 8·13 / EBOB = 104."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(8, 13) = 1. Böylece EKOK = 104 / 1 = 104."
  },
  {
   "id": "mt2260",
@@ -118062,7 +118062,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "Zam = 9; yeni fiyat 99."
+  "explanation": "Zam tutarı 90 · 10 / 100 = 9 TL'dir. Yeni fiyat = eski fiyat + zam = 90 + 9 = 99 TL."
  },
  {
   "id": "mt2267",
@@ -118092,7 +118092,7 @@
    "33"
   ],
   "answer": 3,
-  "explanation": "93/3 = 31. Doğru cevap: 31."
+  "explanation": "1 ile 93 arasındaki 3'in katlarını saymak için 93 / 3 işleminin tam kısmı alınır: 31. 0 sayısına kadar 0 kat vardır. Fark: 31 − 0 = 31."
  },
  {
   "id": "mt2269",
@@ -118122,7 +118122,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "EKOK = 11·11 / EBOB = 11."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(11, 11) = 11. Böylece EKOK = 121 / 11 = 11."
  },
  {
   "id": "mt2271",
@@ -118212,7 +118212,7 @@
    "54"
   ],
   "answer": 0,
-  "explanation": "Zam = 36; yeni fiyat 126."
+  "explanation": "Zam tutarı 90 · 40 / 100 = 36 TL'dir. Yeni fiyat = eski fiyat + zam = 90 + 36 = 126 TL."
  },
  {
   "id": "mt2277",
@@ -118242,7 +118242,7 @@
    "62"
   ],
   "answer": 1,
-  "explanation": "240/4 = 60. Doğru cevap: 60."
+  "explanation": "1 ile 240 arasındaki 4'in katlarını saymak için 240 / 4 işleminin tam kısmı alınır: 60. 0 sayısına kadar 0 kat vardır. Fark: 60 − 0 = 60."
  },
  {
   "id": "mt2279",
@@ -118272,7 +118272,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "EKOK = 2·11 / EBOB = 22."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(2, 11) = 1. Böylece EKOK = 22 / 1 = 22."
  },
  {
   "id": "mt2281",
@@ -118377,7 +118377,7 @@
    "112"
   ],
   "answer": 2,
-  "explanation": "Zam = 28; yeni fiyat 168."
+  "explanation": "Zam tutarı 140 · 20 / 100 = 28 TL'dir. Yeni fiyat = eski fiyat + zam = 140 + 28 = 168 TL."
  },
  {
   "id": "mt2288",
@@ -118407,7 +118407,7 @@
    "29"
   ],
   "answer": 1,
-  "explanation": "90/3 = 30. Doğru cevap: 30."
+  "explanation": "1 ile 90 arasındaki 3'in katlarını saymak için 90 / 3 işleminin tam kısmı alınır: 30. 0 sayısına kadar 0 kat vardır. Fark: 30 − 0 = 30."
  },
  {
   "id": "mt2290",
@@ -118437,7 +118437,7 @@
    "40"
   ],
   "answer": 4,
-  "explanation": "EKOK = 10·8 / EBOB = 40."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(10, 8) = 2. Böylece EKOK = 80 / 2 = 40."
  },
  {
   "id": "mt2292",
@@ -118542,7 +118542,7 @@
    "85"
   ],
   "answer": 0,
-  "explanation": "Zam = 14; yeni fiyat 84."
+  "explanation": "Zam tutarı 70 · 20 / 100 = 14 TL'dir. Yeni fiyat = eski fiyat + zam = 70 + 14 = 84 TL."
  },
  {
   "id": "mt2299",
@@ -118572,7 +118572,7 @@
    "14"
   ],
   "answer": 0,
-  "explanation": "72/6 = 12. Doğru cevap: 12."
+  "explanation": "1 ile 72 arasındaki 6'in katlarını saymak için 72 / 6 işleminin tam kısmı alınır: 12. 0 sayısına kadar 0 kat vardır. Fark: 12 − 0 = 12."
  },
  {
   "id": "mt2301",
@@ -118602,7 +118602,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "EKOK = 12·11 / EBOB = 132."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(12, 11) = 1. Böylece EKOK = 132 / 1 = 132."
  },
  {
   "id": "mt2303",
@@ -118722,7 +118722,7 @@
    "148"
   ],
   "answer": 1,
-  "explanation": "296/8 = 37. Doğru cevap: 37."
+  "explanation": "1 ile 296 arasındaki 8'in katlarını saymak için 296 / 8 işleminin tam kısmı alınır: 37. 0 sayısına kadar 0 kat vardır. Fark: 37 − 0 = 37."
  },
  {
   "id": "mt2311",
@@ -118752,7 +118752,7 @@
    "60"
   ],
   "answer": 0,
-  "explanation": "EKOK = 6·5 / EBOB = 30."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(6, 5) = 1. Böylece EKOK = 30 / 1 = 30."
  },
  {
   "id": "mt2313",
@@ -118857,7 +118857,7 @@
    "229"
   ],
   "answer": 2,
-  "explanation": "Zam = 38; yeni fiyat 228."
+  "explanation": "Zam tutarı 190 · 20 / 100 = 38 TL'dir. Yeni fiyat = eski fiyat + zam = 190 + 38 = 228 TL."
  },
  {
   "id": "mt2320",
@@ -118887,7 +118887,7 @@
    "49"
   ],
   "answer": 2,
-  "explanation": "240/5 = 48. Doğru cevap: 48."
+  "explanation": "1 ile 240 arasındaki 5'in katlarını saymak için 240 / 5 işleminin tam kısmı alınır: 48. 0 sayısına kadar 0 kat vardır. Fark: 48 − 0 = 48."
  },
  {
   "id": "mt2322",
@@ -118902,7 +118902,7 @@
    "78"
   ],
   "answer": 4,
-  "explanation": "C(13,2) = 78."
+  "explanation": "Sıra önemli olmadığından kombinasyon kullanılır: C(13, 2) = 13! / (2! · 11!) = 78."
  },
  {
   "id": "mt2323",
@@ -118932,7 +118932,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "EKOK = 12·7 / EBOB = 84."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(12, 7) = 1. Böylece EKOK = 84 / 1 = 84."
  },
  {
   "id": "mt2325",
@@ -119037,7 +119037,7 @@
    "28"
   ],
   "answer": 4,
-  "explanation": "Zam = 8; yeni fiyat 28."
+  "explanation": "Zam tutarı 20 · 40 / 100 = 8 TL'dir. Yeni fiyat = eski fiyat + zam = 20 + 8 = 28 TL."
  },
  {
   "id": "mt2332",
@@ -119067,7 +119067,7 @@
    "29"
   ],
   "answer": 3,
-  "explanation": "112/4 = 28. Doğru cevap: 28."
+  "explanation": "1 ile 112 arasındaki 4'in katlarını saymak için 112 / 4 işleminin tam kısmı alınır: 28. 0 sayısına kadar 0 kat vardır. Fark: 28 − 0 = 28."
  },
  {
   "id": "mt2334",
@@ -119097,7 +119097,7 @@
    "72"
   ],
   "answer": 1,
-  "explanation": "EKOK = 9·4 / EBOB = 36."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(9, 4) = 1. Böylece EKOK = 36 / 1 = 36."
  },
  {
   "id": "mt2336",
@@ -119202,7 +119202,7 @@
    "90"
   ],
   "answer": 3,
-  "explanation": "Zam = 30; yeni fiyat 150."
+  "explanation": "Zam tutarı 120 · 25 / 100 = 30 TL'dir. Yeni fiyat = eski fiyat + zam = 120 + 30 = 150 TL."
  },
  {
   "id": "mt2343",
@@ -119232,7 +119232,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "4 sayısı 4 kez çarpılır: 256."
+  "explanation": "4^4, 4 sayısının 4 kez kendisiyle çarpımıdır: 4 · 4 · 4 · 4 = 256."
  },
  {
   "id": "mt2345",
@@ -119247,7 +119247,7 @@
    "51"
   ],
   "answer": 1,
-  "explanation": "350/7 = 50. Doğru cevap: 50."
+  "explanation": "1 ile 350 arasındaki 7'in katlarını saymak için 350 / 7 işleminin tam kısmı alınır: 50. 0 sayısına kadar 0 kat vardır. Fark: 50 − 0 = 50."
  },
  {
   "id": "mt2346",
@@ -119277,7 +119277,7 @@
    "21"
   ],
   "answer": 4,
-  "explanation": "EKOK = 3·7 / EBOB = 21."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(3, 7) = 1. Böylece EKOK = 21 / 1 = 21."
  },
  {
   "id": "mt2348",
@@ -119382,7 +119382,7 @@
    "284"
   ],
   "answer": 3,
-  "explanation": "Zam = 95; yeni fiyat 285."
+  "explanation": "Zam tutarı 190 · 50 / 100 = 95 TL'dir. Yeni fiyat = eski fiyat + zam = 190 + 95 = 285 TL."
  },
  {
   "id": "mt2355",
@@ -119412,7 +119412,7 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "3 sayısı 2 kez çarpılır: 9."
+  "explanation": "3^2, 3 sayısının 2 kez kendisiyle çarpımıdır: 3 · 3 = 9."
  },
  {
   "id": "mt2357",
@@ -119427,7 +119427,7 @@
    "60"
   ],
   "answer": 3,
-  "explanation": "232/4 = 58. Doğru cevap: 58."
+  "explanation": "1 ile 232 arasındaki 4'in katlarını saymak için 232 / 4 işleminin tam kısmı alınır: 58. 0 sayısına kadar 0 kat vardır. Fark: 58 − 0 = 58."
  },
  {
   "id": "mt2358",
@@ -119457,7 +119457,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "EKOK = 14·2 / EBOB = 14."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(14, 2) = 2. Böylece EKOK = 28 / 2 = 14."
  },
  {
   "id": "mt2360",
@@ -119562,7 +119562,7 @@
    "80"
   ],
   "answer": 0,
-  "explanation": "Zam = 25; yeni fiyat 75."
+  "explanation": "Zam tutarı 50 · 50 / 100 = 25 TL'dir. Yeni fiyat = eski fiyat + zam = 50 + 25 = 75 TL."
  },
  {
   "id": "mt2367",
@@ -119592,7 +119592,7 @@
    "11"
   ],
   "answer": 4,
-  "explanation": "88/8 = 11. Doğru cevap: 11."
+  "explanation": "1 ile 88 arasındaki 8'in katlarını saymak için 88 / 8 işleminin tam kısmı alınır: 11. 0 sayısına kadar 0 kat vardır. Fark: 11 − 0 = 11."
  },
  {
   "id": "mt2369",
@@ -119712,7 +119712,7 @@
    "101"
   ],
   "answer": 3,
-  "explanation": "Zam = 20; yeni fiyat 100."
+  "explanation": "Zam tutarı 80 · 25 / 100 = 20 TL'dir. Yeni fiyat = eski fiyat + zam = 80 + 20 = 100 TL."
  },
  {
   "id": "mt2377",
@@ -119757,7 +119757,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "EKOK = 2·7 / EBOB = 14."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(2, 7) = 1. Böylece EKOK = 14 / 1 = 14."
  },
  {
   "id": "mt2380",
@@ -119847,7 +119847,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "Zam = 10; yeni fiyat 50."
+  "explanation": "Zam tutarı 40 · 25 / 100 = 10 TL'dir. Yeni fiyat = eski fiyat + zam = 40 + 10 = 50 TL."
  },
  {
   "id": "mt2386",
@@ -119877,7 +119877,7 @@
    "51"
   ],
   "answer": 4,
-  "explanation": "408/8 = 51. Doğru cevap: 51."
+  "explanation": "1 ile 408 arasındaki 8'in katlarını saymak için 408 / 8 işleminin tam kısmı alınır: 51. 0 sayısına kadar 0 kat vardır. Fark: 51 − 0 = 51."
  },
  {
   "id": "mt2388",
@@ -119907,7 +119907,7 @@
    "6"
   ],
   "answer": 1,
-  "explanation": "EKOK = 4·2 / EBOB = 4."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(4, 2) = 2. Böylece EKOK = 8 / 2 = 4."
  },
  {
   "id": "mt2390",
@@ -120027,7 +120027,7 @@
    "125"
   ],
   "answer": 4,
-  "explanation": "5 sayısı 3 kez çarpılır: 125."
+  "explanation": "5^3, 5 sayısının 3 kez kendisiyle çarpımıdır: 5 · 5 · 5 = 125."
  },
  {
   "id": "mt2398",
@@ -120042,7 +120042,7 @@
    "49"
   ],
   "answer": 3,
-  "explanation": "336/7 = 48. Doğru cevap: 48."
+  "explanation": "1 ile 336 arasındaki 7'in katlarını saymak için 336 / 7 işleminin tam kısmı alınır: 48. 0 sayısına kadar 0 kat vardır. Fark: 48 − 0 = 48."
  },
  {
   "id": "mt2399",
@@ -120072,7 +120072,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "EKOK = 12·5 / EBOB = 60."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(12, 5) = 1. Böylece EKOK = 60 / 1 = 60."
  },
  {
   "id": "mt2401",
@@ -120177,7 +120177,7 @@
    "239"
   ],
   "answer": 3,
-  "explanation": "Zam = 68; yeni fiyat 238."
+  "explanation": "Zam tutarı 170 · 40 / 100 = 68 TL'dir. Yeni fiyat = eski fiyat + zam = 170 + 68 = 238 TL."
  },
  {
   "id": "mt2408",
@@ -120207,7 +120207,7 @@
    "59"
   ],
   "answer": 1,
-  "explanation": "285/5 = 57. Doğru cevap: 57."
+  "explanation": "1 ile 285 arasındaki 5'in katlarını saymak için 285 / 5 işleminin tam kısmı alınır: 57. 0 sayısına kadar 0 kat vardır. Fark: 57 − 0 = 57."
  },
  {
   "id": "mt2410",
@@ -120222,7 +120222,7 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "EKOK = 3·15 / EBOB = 15."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(3, 15) = 3. Böylece EKOK = 45 / 3 = 15."
  },
  {
   "id": "mt2411",
@@ -120327,7 +120327,7 @@
    "96"
   ],
   "answer": 1,
-  "explanation": "Zam = 24; yeni fiyat 144."
+  "explanation": "Zam tutarı 120 · 20 / 100 = 24 TL'dir. Yeni fiyat = eski fiyat + zam = 120 + 24 = 144 TL."
  },
  {
   "id": "mt2418",
@@ -120357,7 +120357,7 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "24/3 = 8. Doğru cevap: 8."
+  "explanation": "1 ile 24 arasındaki 3'in katlarını saymak için 24 / 3 işleminin tam kısmı alınır: 8. 0 sayısına kadar 0 kat vardır. Fark: 8 − 0 = 8."
  },
  {
   "id": "mt2420",
@@ -120387,7 +120387,7 @@
    "21"
   ],
   "answer": 3,
-  "explanation": "EKOK = 5·4 / EBOB = 20."
+  "explanation": "EKOK = (iki sayının çarpımı) / EBOB. EBOB(5, 4) = 1. Böylece EKOK = 20 / 1 = 20."
  },
  {
   "id": "mt2422",
@@ -120402,7 +120402,7 @@
    "51/48"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 25/24."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 6) = 24. 3/8 = 9/24 ve 4/6 = 16/24. Paylar toplanır: 9 + 16 = 25, sonuç 25/24 olur ve sadeleştirilince 25/24 bulunur."
  },
  {
   "id": "mt2423",
@@ -120447,7 +120447,7 @@
    "6"
   ],
   "answer": 1,
-  "explanation": "n(n+1)/2 = 10."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 4 · 5 / 2 = 10."
  },
  {
   "id": "mt2426",
@@ -120477,7 +120477,7 @@
    "11"
   ],
   "answer": 4,
-  "explanation": "11² = 121. Doğru cevap: 11."
+  "explanation": "11 · 11 = 121 olduğundan √121 = 11."
  },
  {
   "id": "mt2428",
@@ -120537,7 +120537,7 @@
    "8/12"
   ],
   "answer": 3,
-  "explanation": "8/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 8, toplam top 8 + 3 = 11. Olasılık 8/11."
  },
  {
   "id": "mt2432",
@@ -120597,7 +120597,7 @@
    "7/15"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 55/56."
+  "explanation": "Paydalar eşitlenir: EKOK(7, 8) = 56. 6/7 = 48/56 ve 1/8 = 7/56. Paylar toplanır: 48 + 7 = 55, sonuç 55/56 olur ve sadeleştirilince 55/56 bulunur."
  },
  {
   "id": "mt2436",
@@ -120642,7 +120642,7 @@
    "132"
   ],
   "answer": 3,
-  "explanation": "n(n+1)/2 = 66."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 11 · 12 / 2 = 66."
  },
  {
   "id": "mt2439",
@@ -120672,7 +120672,7 @@
    "21"
   ],
   "answer": 4,
-  "explanation": "21² = 441. Doğru cevap: 21."
+  "explanation": "21 · 21 = 441 olduğundan √441 = 21."
  },
  {
   "id": "mt2441",
@@ -120732,7 +120732,7 @@
    "7/12"
   ],
   "answer": 2,
-  "explanation": "7/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 4 = 11. Olasılık 7/11."
  },
  {
   "id": "mt2445",
@@ -120792,7 +120792,7 @@
    "57/36"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 14/9."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 9) = 36. 4/4 = 36/36 ve 5/9 = 20/36. Paylar toplanır: 36 + 20 = 56, sonuç 56/36 olur ve sadeleştirilince 14/9 bulunur."
  },
  {
   "id": "mt2449",
@@ -120837,7 +120837,7 @@
    "90"
   ],
   "answer": 2,
-  "explanation": "n(n+1)/2 = 78."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 12 · 13 / 2 = 78."
  },
  {
   "id": "mt2452",
@@ -120867,7 +120867,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "22² = 484. Doğru cevap: 22."
+  "explanation": "22 · 22 = 484 olduğundan √484 = 22."
  },
  {
   "id": "mt2454",
@@ -120927,7 +120927,7 @@
    "2/8"
   ],
   "answer": 3,
-  "explanation": "6/8 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 6, toplam top 6 + 2 = 8. Olasılık 6/8, sadeleşince 3/4."
  },
  {
   "id": "mt2458",
@@ -120987,7 +120987,7 @@
    "9/10"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 9/10."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 5) = 30. 3/6 = 15/30 ve 2/5 = 12/30. Paylar toplanır: 15 + 12 = 27, sonuç 27/30 olur ve sadeleştirilince 9/10 bulunur."
  },
  {
   "id": "mt2462",
@@ -121047,7 +121047,7 @@
    "54"
   ],
   "answer": 0,
-  "explanation": "27² = 729. Doğru cevap: 27."
+  "explanation": "27 · 27 = 729 olduğundan √729 = 27."
  },
  {
   "id": "mt2466",
@@ -121137,7 +121137,7 @@
    "5/56"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 37/56."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 7) = 56. 3/8 = 21/56 ve 2/7 = 16/56. Paylar toplanır: 21 + 16 = 37, sonuç 37/56 olur ve sadeleştirilince 37/56 bulunur."
  },
  {
   "id": "mt2472",
@@ -121182,7 +121182,7 @@
    "91"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 91."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 13 · 14 / 2 = 91."
  },
  {
   "id": "mt2475",
@@ -121212,7 +121212,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "29² = 841. Doğru cevap: 29."
+  "explanation": "29 · 29 = 841 olduğundan √841 = 29."
  },
  {
   "id": "mt2477",
@@ -121257,7 +121257,7 @@
    "2/7"
   ],
   "answer": 0,
-  "explanation": "5/7 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 5, toplam top 5 + 2 = 7. Olasılık 5/7."
  },
  {
   "id": "mt2480",
@@ -121302,7 +121302,7 @@
    "53/16"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 13/4."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 2) = 8. 6/8 = 6/8 ve 5/2 = 20/8. Paylar toplanır: 6 + 20 = 26, sonuç 26/8 olur ve sadeleştirilince 13/4 bulunur."
  },
  {
   "id": "mt2483",
@@ -121347,7 +121347,7 @@
    "15"
   ],
   "answer": 0,
-  "explanation": "n(n+1)/2 = 21."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 6 · 7 / 2 = 21."
  },
  {
   "id": "mt2486",
@@ -121377,7 +121377,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "4² = 16. Doğru cevap: 4."
+  "explanation": "4 · 4 = 16 olduğundan √16 = 4."
  },
  {
   "id": "mt2488",
@@ -121482,7 +121482,7 @@
    "11/3"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 11/3."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 2) = 6. 2/3 = 4/6 ve 6/2 = 18/6. Paylar toplanır: 4 + 18 = 22, sonuç 22/6 olur ve sadeleştirilince 11/3 bulunur."
  },
  {
   "id": "mt2495",
@@ -121557,7 +121557,7 @@
    "15"
   ],
   "answer": 0,
-  "explanation": "14² = 196. Doğru cevap: 14."
+  "explanation": "14 · 14 = 196 olduğundan √196 = 14."
  },
  {
   "id": "mt2500",
@@ -121617,7 +121617,7 @@
    "3/5"
   ],
   "answer": 4,
-  "explanation": "3/5 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 3, toplam top 3 + 2 = 5. Olasılık 3/5."
  },
  {
   "id": "mt2504",
@@ -121677,7 +121677,7 @@
    "8/12"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 4/3."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 6) = 6. 5/6 = 5/6 ve 3/6 = 3/6. Paylar toplanır: 5 + 3 = 8, sonuç 8/6 olur ve sadeleştirilince 4/3 bulunur."
  },
  {
   "id": "mt2508",
@@ -121722,7 +121722,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "n(n+1)/2 = 28."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 7 · 8 / 2 = 28."
  },
  {
   "id": "mt2511",
@@ -121797,7 +121797,7 @@
    "8/15"
   ],
   "answer": 4,
-  "explanation": "8/15 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 8, toplam top 8 + 7 = 15. Olasılık 8/15."
  },
  {
   "id": "mt2516",
@@ -121857,7 +121857,7 @@
    "28/14"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 7/12."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 6) = 24. 2/8 = 6/24 ve 2/6 = 8/24. Paylar toplanır: 6 + 8 = 14, sonuç 14/24 olur ve sadeleştirilince 7/12 bulunur."
  },
  {
   "id": "mt2520",
@@ -121917,7 +121917,7 @@
    "17"
   ],
   "answer": 4,
-  "explanation": "17² = 289. Doğru cevap: 17."
+  "explanation": "17 · 17 = 289 olduğundan √289 = 17."
  },
  {
   "id": "mt2524",
@@ -121977,7 +121977,7 @@
    "5/11"
   ],
   "answer": 0,
-  "explanation": "6/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 6, toplam top 6 + 5 = 11. Olasılık 6/11."
  },
  {
   "id": "mt2528",
@@ -122037,7 +122037,7 @@
    "20/18"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 13/6."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 3) = 6. 5/6 = 5/6 ve 4/3 = 8/6. Paylar toplanır: 5 + 8 = 13, sonuç 13/6 olur ve sadeleştirilince 13/6 bulunur."
  },
  {
   "id": "mt2532",
@@ -122097,7 +122097,7 @@
    "56"
   ],
   "answer": 0,
-  "explanation": "28² = 784. Doğru cevap: 28."
+  "explanation": "28 · 28 = 784 olduğundan √784 = 28."
  },
  {
   "id": "mt2536",
@@ -122217,7 +122217,7 @@
    "45"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 45."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 9 · 10 / 2 = 45."
  },
  {
   "id": "mt2544",
@@ -122292,7 +122292,7 @@
    "7/9"
   ],
   "answer": 3,
-  "explanation": "7/16 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 9 = 16. Olasılık 7/16."
  },
  {
   "id": "mt2549",
@@ -122352,7 +122352,7 @@
    "9/28"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 51/28."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 7) = 28. 5/4 = 35/28 ve 4/7 = 16/28. Paylar toplanır: 35 + 16 = 51, sonuç 51/28 olur ve sadeleştirilince 51/28 bulunur."
  },
  {
   "id": "mt2553",
@@ -122457,7 +122457,7 @@
    "7/6"
   ],
   "answer": 2,
-  "explanation": "7/13 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 6 = 13. Olasılık 7/13."
  },
  {
   "id": "mt2560",
@@ -122517,7 +122517,7 @@
    "6/20"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 13/10."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 5) = 20. 2/4 = 10/20 ve 4/5 = 16/20. Paylar toplanır: 10 + 16 = 26, sonuç 26/20 olur ve sadeleştirilince 13/10 bulunur."
  },
  {
   "id": "mt2564",
@@ -122637,7 +122637,7 @@
    "2/10"
   ],
   "answer": 3,
-  "explanation": "2/9 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 2, toplam top 2 + 7 = 9. Olasılık 2/9."
  },
  {
   "id": "mt2572",
@@ -122772,7 +122772,7 @@
    "10/17"
   ],
   "answer": 2,
-  "explanation": "9/17 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 9, toplam top 9 + 8 = 17. Olasılık 9/17."
  },
  {
   "id": "mt2581",
@@ -122832,7 +122832,7 @@
    "32/9"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 32/9."
+  "explanation": "Paydalar eşitlenir: EKOK(9, 2) = 18. 5/9 = 10/18 ve 6/2 = 54/18. Paylar toplanır: 10 + 54 = 64, sonuç 64/18 olur ve sadeleştirilince 32/9 bulunur."
  },
  {
   "id": "mt2585",
@@ -122877,7 +122877,7 @@
    "105"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 105."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 14 · 15 / 2 = 105."
  },
  {
   "id": "mt2588",
@@ -122907,7 +122907,7 @@
    "13"
   ],
   "answer": 2,
-  "explanation": "12² = 144. Doğru cevap: 12."
+  "explanation": "12 · 12 = 144 olduğundan √144 = 12."
  },
  {
   "id": "mt2590",
@@ -122952,7 +122952,7 @@
    "5/7"
   ],
   "answer": 2,
-  "explanation": "2/7 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 2, toplam top 2 + 5 = 7. Olasılık 2/7."
  },
  {
   "id": "mt2593",
@@ -123012,7 +123012,7 @@
    "8/28"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 19/14."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 7) = 28. 2/4 = 14/28 ve 6/7 = 24/28. Paylar toplanır: 14 + 24 = 38, sonuç 38/28 olur ve sadeleştirilince 19/14 bulunur."
  },
  {
   "id": "mt2597",
@@ -123072,7 +123072,7 @@
    "5"
   ],
   "answer": 3,
-  "explanation": "6² = 36. Doğru cevap: 6."
+  "explanation": "6 · 6 = 36 olduğundan √36 = 6."
  },
  {
   "id": "mt2601",
@@ -123177,7 +123177,7 @@
    "24/12"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 17/6."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 3) = 12. 6/4 = 18/12 ve 4/3 = 16/12. Paylar toplanır: 18 + 16 = 34, sonuç 34/12 olur ve sadeleştirilince 17/6 bulunur."
  },
  {
   "id": "mt2608",
@@ -123237,7 +123237,7 @@
    "55"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 55."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 10 · 11 / 2 = 55."
  },
  {
   "id": "mt2612",
@@ -123312,7 +123312,7 @@
    "2/5"
   ],
   "answer": 4,
-  "explanation": "4/10 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 4, toplam top 4 + 6 = 10. Olasılık 4/10, sadeleşince 2/5."
  },
  {
   "id": "mt2617",
@@ -123372,7 +123372,7 @@
    "7/9"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 12/7."
+  "explanation": "Paydalar eşitlenir: EKOK(7, 2) = 14. 5/7 = 10/14 ve 2/2 = 14/14. Paylar toplanır: 10 + 14 = 24, sonuç 24/14 olur ve sadeleştirilince 12/7 bulunur."
  },
  {
   "id": "mt2621",
@@ -123477,7 +123477,7 @@
    "2/9"
   ],
   "answer": 0,
-  "explanation": "2/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 2, toplam top 2 + 9 = 11. Olasılık 2/11."
  },
  {
   "id": "mt2628",
@@ -123537,7 +123537,7 @@
    "35/10"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 17/5."
+  "explanation": "Paydalar eşitlenir: EKOK(2, 5) = 10. 6/2 = 30/10 ve 2/5 = 4/10. Paylar toplanır: 30 + 4 = 34, sonuç 34/10 olur ve sadeleştirilince 17/5 bulunur."
  },
  {
   "id": "mt2632",
@@ -123582,7 +123582,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "5² = 25. Doğru cevap: 5."
+  "explanation": "5 · 5 = 25 olduğundan √25 = 5."
  },
  {
   "id": "mt2635",
@@ -123642,7 +123642,7 @@
    "5/14"
   ],
   "answer": 0,
-  "explanation": "9/14 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 9, toplam top 9 + 5 = 14. Olasılık 9/14."
  },
  {
   "id": "mt2639",
@@ -123732,7 +123732,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "10² = 100. Doğru cevap: 10."
+  "explanation": "10 · 10 = 100 olduğundan √100 = 10."
  },
  {
   "id": "mt2645",
@@ -123792,7 +123792,7 @@
    "9/12"
   ],
   "answer": 0,
-  "explanation": "9/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 9, toplam top 9 + 2 = 11. Olasılık 9/11."
  },
  {
   "id": "mt2649",
@@ -123927,7 +123927,7 @@
    "7/15"
   ],
   "answer": 3,
-  "explanation": "6/15 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 6, toplam top 6 + 9 = 15. Olasılık 6/15, sadeleşince 2/5."
  },
  {
   "id": "mt2658",
@@ -123987,7 +123987,7 @@
    "5/24"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 35/24."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 3) = 24. 1/8 = 3/24 ve 4/3 = 32/24. Paylar toplanır: 3 + 32 = 35, sonuç 35/24 olur ve sadeleştirilince 35/24 bulunur."
  },
  {
   "id": "mt2662",
@@ -124047,7 +124047,7 @@
    "46"
   ],
   "answer": 0,
-  "explanation": "23² = 529. Doğru cevap: 23."
+  "explanation": "23 · 23 = 529 olduğundan √529 = 23."
  },
  {
   "id": "mt2666",
@@ -124107,7 +124107,7 @@
    "4/3"
   ],
   "answer": 3,
-  "explanation": "3/7 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 3, toplam top 3 + 4 = 7. Olasılık 3/7."
  },
  {
   "id": "mt2670",
@@ -124167,7 +124167,7 @@
    "6/30"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 14/15."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 5) = 30. 2/6 = 10/30 ve 3/5 = 18/30. Paylar toplanır: 10 + 18 = 28, sonuç 28/30 olur ve sadeleştirilince 14/15 bulunur."
  },
  {
   "id": "mt2674",
@@ -124227,7 +124227,7 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "7² = 49. Doğru cevap: 7."
+  "explanation": "7 · 7 = 49 olduğundan √49 = 7."
  },
  {
   "id": "mt2678",
@@ -124287,7 +124287,7 @@
    "3/8"
   ],
   "answer": 1,
-  "explanation": "5/8 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 5, toplam top 5 + 3 = 8. Olasılık 5/8."
  },
  {
   "id": "mt2682",
@@ -124347,7 +124347,7 @@
    "2/10"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 5/12."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 4) = 12. 1/6 = 2/12 ve 1/4 = 3/12. Paylar toplanır: 2 + 3 = 5, sonuç 5/12 olur ve sadeleştirilince 5/12 bulunur."
  },
  {
   "id": "mt2686",
@@ -124497,7 +124497,7 @@
    "2/72"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 25/72."
+  "explanation": "Paydalar eşitlenir: EKOK(9, 8) = 72. 2/9 = 16/72 ve 1/8 = 9/72. Paylar toplanır: 16 + 9 = 25, sonuç 25/72 olur ve sadeleştirilince 25/72 bulunur."
  },
  {
   "id": "mt2696",
@@ -124542,7 +124542,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "n(n+1)/2 = 15."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 5 · 6 / 2 = 15."
  },
  {
   "id": "mt2699",
@@ -124662,7 +124662,7 @@
    "3/12"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 5/9."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 9) = 9. 1/3 = 3/9 ve 2/9 = 2/9. Paylar toplanır: 3 + 2 = 5, sonuç 5/9 olur ve sadeleştirilince 5/9 bulunur."
  },
  {
   "id": "mt2707",
@@ -124767,7 +124767,7 @@
    "7/9"
   ],
   "answer": 4,
-  "explanation": "7/9 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 2 = 9. Olasılık 7/9."
  },
  {
   "id": "mt2714",
@@ -124812,7 +124812,7 @@
    "32/20"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 31/20."
+  "explanation": "Paydalar eşitlenir: EKOK(5, 4) = 20. 4/5 = 16/20 ve 3/4 = 15/20. Paylar toplanır: 16 + 15 = 31, sonuç 31/20 olur ve sadeleştirilince 31/20 bulunur."
  },
  {
   "id": "mt2717",
@@ -124917,7 +124917,7 @@
    "5/13"
   ],
   "answer": 4,
-  "explanation": "5/13 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 5, toplam top 5 + 8 = 13. Olasılık 5/13."
  },
  {
   "id": "mt2724",
@@ -124977,7 +124977,7 @@
    "25/40"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 13/8."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 5) = 40. 5/8 = 25/40 ve 5/5 = 40/40. Paylar toplanır: 25 + 40 = 65, sonuç 65/40 olur ve sadeleştirilince 13/8 bulunur."
  },
  {
   "id": "mt2728",
@@ -125007,7 +125007,7 @@
    "36"
   ],
   "answer": 4,
-  "explanation": "n(n+1)/2 = 36."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 8 · 9 / 2 = 36."
  },
  {
   "id": "mt2730",
@@ -125037,7 +125037,7 @@
    "16"
   ],
   "answer": 4,
-  "explanation": "16² = 256. Doğru cevap: 16."
+  "explanation": "16 · 16 = 256 olduğundan √256 = 16."
  },
  {
   "id": "mt2732",
@@ -125097,7 +125097,7 @@
    "4/7"
   ],
   "answer": 4,
-  "explanation": "4/7 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 4, toplam top 4 + 3 = 7. Olasılık 4/7."
  },
  {
   "id": "mt2736",
@@ -125157,7 +125157,7 @@
    "9/48"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 11/8."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 6) = 24. 3/8 = 9/24 ve 6/6 = 24/24. Paylar toplanır: 9 + 24 = 33, sonuç 33/24 olur ve sadeleştirilince 11/8 bulunur."
  },
  {
   "id": "mt2740",
@@ -125247,7 +125247,7 @@
    "7/10"
   ],
   "answer": 4,
-  "explanation": "7/10 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 3 = 10. Olasılık 7/10."
  },
  {
   "id": "mt2746",
@@ -125307,7 +125307,7 @@
    "9/18"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 11/6."
+  "explanation": "Paydalar eşitlenir: EKOK(9, 2) = 18. 3/9 = 6/18 ve 3/2 = 27/18. Paylar toplanır: 6 + 27 = 33, sonuç 33/18 olur ve sadeleştirilince 11/6 bulunur."
  },
  {
   "id": "mt2750",
@@ -125397,7 +125397,7 @@
    "4/11"
   ],
   "answer": 4,
-  "explanation": "4/11 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 4, toplam top 4 + 7 = 11. Olasılık 4/11."
  },
  {
   "id": "mt2756",
@@ -125442,7 +125442,7 @@
    "10/15"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 38/15."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 5) = 15. 4/3 = 20/15 ve 6/5 = 18/15. Paylar toplanır: 20 + 18 = 38, sonuç 38/15 olur ve sadeleştirilince 38/15 bulunur."
  },
  {
   "id": "mt2759",
@@ -125562,7 +125562,7 @@
    "19/10"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 19/10."
+  "explanation": "Paydalar eşitlenir: EKOK(5, 2) = 10. 2/5 = 4/10 ve 3/2 = 15/10. Paylar toplanır: 4 + 15 = 19, sonuç 19/10 olur ve sadeleştirilince 19/10 bulunur."
  },
  {
   "id": "mt2767",
@@ -125712,7 +125712,7 @@
    "53/32"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 13/8."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 8) = 8. 5/4 = 10/8 ve 3/8 = 3/8. Paylar toplanır: 10 + 3 = 13, sonuç 13/8 olur ve sadeleştirilince 13/8 bulunur."
  },
  {
   "id": "mt2777",
@@ -125997,7 +125997,7 @@
    "33/10"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 16/5."
+  "explanation": "Paydalar eşitlenir: EKOK(2, 5) = 10. 6/2 = 30/10 ve 1/5 = 2/10. Paylar toplanır: 30 + 2 = 32, sonuç 32/10 olur ve sadeleştirilince 16/5 bulunur."
  },
  {
   "id": "mt2796",
@@ -126147,7 +126147,7 @@
    "9/9"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 19/7."
+  "explanation": "Paydalar eşitlenir: EKOK(2, 7) = 14. 4/2 = 28/14 ve 5/7 = 10/14. Paylar toplanır: 28 + 10 = 38, sonuç 38/14 olur ve sadeleştirilince 19/7 bulunur."
  },
  {
   "id": "mt2806",
@@ -126177,7 +126177,7 @@
    "135"
   ],
   "answer": 1,
-  "explanation": "n(n+1)/2 = 120."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 15 · 16 / 2 = 120."
  },
  {
   "id": "mt2808",
@@ -126237,7 +126237,7 @@
    "7/13"
   ],
   "answer": 3,
-  "explanation": "6/13 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 6, toplam top 6 + 7 = 13. Olasılık 6/13."
  },
  {
   "id": "mt2812",
@@ -126297,7 +126297,7 @@
    "6/32"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 7/8."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 4) = 8. 5/8 = 5/8 ve 1/4 = 2/8. Paylar toplanır: 5 + 2 = 7, sonuç 7/8 olur ve sadeleştirilince 7/8 bulunur."
  },
  {
   "id": "mt2816",
@@ -126447,7 +126447,7 @@
    "4/11"
   ],
   "answer": 0,
-  "explanation": "Paydalar eşitlenir: 9/8."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 3) = 24. 1/8 = 3/24 ve 3/3 = 24/24. Paylar toplanır: 3 + 24 = 27, sonuç 27/24 olur ve sadeleştirilince 9/8 bulunur."
  },
  {
   "id": "mt2826",
@@ -126492,7 +126492,7 @@
    "900"
   ],
   "answer": 0,
-  "explanation": "30² = 900. Doğru cevap: 30."
+  "explanation": "30 · 30 = 900 olduğundan √900 = 30."
  },
  {
   "id": "mt2829",
@@ -126582,7 +126582,7 @@
    "7/6"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 7/6."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 4) = 12. 4/6 = 8/12 ve 2/4 = 6/12. Paylar toplanır: 8 + 6 = 14, sonuç 14/12 olur ve sadeleştirilince 7/6 bulunur."
  },
  {
   "id": "mt2835",
@@ -126627,7 +126627,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "3² = 9. Doğru cevap: 3."
+  "explanation": "3 · 3 = 9 olduğundan √9 = 3."
  },
  {
   "id": "mt2838",
@@ -126717,7 +126717,7 @@
    "4/9"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 7/6."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 6) = 6. 3/3 = 6/6 ve 1/6 = 1/6. Paylar toplanır: 6 + 1 = 7, sonuç 7/6 olur ve sadeleştirilince 7/6 bulunur."
  },
  {
   "id": "mt2844",
@@ -126777,7 +126777,7 @@
    "48"
   ],
   "answer": 1,
-  "explanation": "24² = 576. Doğru cevap: 24."
+  "explanation": "24 · 24 = 576 olduğundan √576 = 24."
  },
  {
   "id": "mt2848",
@@ -126807,7 +126807,7 @@
    "6/9"
   ],
   "answer": 0,
-  "explanation": "3/9 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 3, toplam top 3 + 6 = 9. Olasılık 3/9, sadeleşince 1/3."
  },
  {
   "id": "mt2850",
@@ -126852,7 +126852,7 @@
    "13/14"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 13/14."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 7) = 56. 4/8 = 28/56 ve 3/7 = 24/56. Paylar toplanır: 28 + 24 = 52, sonuç 52/56 olur ve sadeleştirilince 13/14 bulunur."
  },
  {
   "id": "mt2853",
@@ -126882,7 +126882,7 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "n(n+1)/2 = 6."
+  "explanation": "1'den n'e kadar sayıların toplamı n · (n + 1) / 2 formülüyle bulunur: 3 · 4 / 2 = 6."
  },
  {
   "id": "mt2855",
@@ -126957,7 +126957,7 @@
    "4/7"
   ],
   "answer": 0,
-  "explanation": "4/6 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 4, toplam top 4 + 2 = 6. Olasılık 4/6, sadeleşince 2/3."
  },
  {
   "id": "mt2860",
@@ -127002,7 +127002,7 @@
    "61/48"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 5/4."
+  "explanation": "Paydalar eşitlenir: EKOK(6, 8) = 24. 6/6 = 24/24 ve 2/8 = 6/24. Paylar toplanır: 24 + 6 = 30, sonuç 30/24 olur ve sadeleştirilince 5/4 bulunur."
  },
  {
   "id": "mt2863",
@@ -127077,7 +127077,7 @@
    "3/8"
   ],
   "answer": 4,
-  "explanation": "3/8 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 3, toplam top 3 + 5 = 8. Olasılık 3/8."
  },
  {
   "id": "mt2868",
@@ -127137,7 +127137,7 @@
    "19/18"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 19/18."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 9) = 72. 4/8 = 36/72 ve 5/9 = 40/72. Paylar toplanır: 36 + 40 = 76, sonuç 76/72 olur ve sadeleştirilince 19/18 bulunur."
  },
  {
   "id": "mt2872",
@@ -127287,7 +127287,7 @@
    "8/7"
   ],
   "answer": 2,
-  "explanation": "Paydalar eşitlenir: 5/2."
+  "explanation": "Paydalar eşitlenir: EKOK(4, 3) = 12. 2/4 = 6/12 ve 6/3 = 24/12. Paylar toplanır: 6 + 24 = 30, sonuç 30/12 olur ve sadeleştirilince 5/2 bulunur."
  },
  {
   "id": "mt2882",
@@ -127377,7 +127377,7 @@
    "7/12"
   ],
   "answer": 4,
-  "explanation": "7/12 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 7, toplam top 7 + 5 = 12. Olasılık 7/12."
  },
  {
   "id": "mt2888",
@@ -127422,7 +127422,7 @@
    "51/63"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 50/63."
+  "explanation": "Paydalar eşitlenir: EKOK(7, 9) = 63. 4/7 = 36/63 ve 2/9 = 14/63. Paylar toplanır: 36 + 14 = 50, sonuç 50/63 olur ve sadeleştirilince 50/63 bulunur."
  },
  {
   "id": "mt2891",
@@ -127557,7 +127557,7 @@
    "47/14"
   ],
   "answer": 4,
-  "explanation": "Paydalar eşitlenir: 47/14."
+  "explanation": "Paydalar eşitlenir: EKOK(2, 7) = 14. 5/2 = 35/14 ve 6/7 = 12/14. Paylar toplanır: 35 + 12 = 47, sonuç 47/14 olur ve sadeleştirilince 47/14 bulunur."
  },
  {
   "id": "mt2900",
@@ -127617,7 +127617,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "8² = 64. Doğru cevap: 8."
+  "explanation": "8 · 8 = 64 olduğundan √64 = 8."
  },
  {
   "id": "mt2904",
@@ -127707,7 +127707,7 @@
    "12/11"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 11/4."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 8) = 24. 6/3 = 48/24 ve 6/8 = 18/24. Paylar toplanır: 48 + 18 = 66, sonuç 66/24 olur ve sadeleştirilince 11/4 bulunur."
  },
  {
   "id": "mt2910",
@@ -127842,7 +127842,7 @@
    "5/12"
   ],
   "answer": 1,
-  "explanation": "Paydalar eşitlenir: 19/12."
+  "explanation": "Paydalar eşitlenir: EKOK(3, 4) = 12. 4/3 = 16/12 ve 1/4 = 3/12. Paylar toplanır: 16 + 3 = 19, sonuç 19/12 olur ve sadeleştirilince 19/12 bulunur."
  },
  {
   "id": "mt2919",
@@ -127902,7 +127902,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "2² = 4. Doğru cevap: 2."
+  "explanation": "2 · 2 = 4 olduğundan √4 = 2."
  },
  {
   "id": "mt2923",
@@ -127992,7 +127992,7 @@
    "15/24"
   ],
   "answer": 3,
-  "explanation": "Paydalar eşitlenir: 49/24."
+  "explanation": "Paydalar eşitlenir: EKOK(8, 3) = 24. 3/8 = 9/24 ve 5/3 = 40/24. Paylar toplanır: 9 + 40 = 49, sonuç 49/24 olur ve sadeleştirilince 49/24 bulunur."
  },
  {
   "id": "mt2929",
@@ -128067,7 +128067,7 @@
    "9/3"
   ],
   "answer": 2,
-  "explanation": "9/12 olasılığı verir."
+  "explanation": "Olasılık = istenen durum sayısı / tüm durum sayısı. Kırmızı top 9, toplam top 9 + 3 = 12. Olasılık 9/12, sadeleşince 3/4."
  },
  {
   "id": "mt2934",
