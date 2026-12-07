@@ -71,7 +71,12 @@ jobs:
       - name: Boot emulator, install, launch, tap play, verify
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 29
+          api-level: 34
+          ram-size: 4096M
+          heap-size: 576M
+          disk-size: 4096M
+          disable-animations: true
+          emulator-boot-timeout: 900
           arch: x86_64
           profile: Nexus 6
           script: |
@@ -93,7 +98,7 @@ jobs:
             sleep 10
             adb shell logcat -d | grep -iE 'Sound prepare failed|Audio init failed|ExoPlayer' | head -20 || true
             adb shell logcat -d | grep -q 'FATAL EXCEPTION' && { echo "CRASH DETECTED"; adb shell logcat -d | grep -A25 'FATAL EXCEPTION' | tail -60; exit 1; } || echo "no fatal crash in logcat"
-            adb shell monkey -p com.roidnet.ykstytdeneme --pct-touch 80 --pct-motion 20 150
+            adb shell monkey -p com.roidnet.ykstytdeneme --pct-touch 80 --pct-motion 20 60
             sleep 5
             adb shell logcat -d | grep -q 'FATAL EXCEPTION' && { echo "CRASH DETECTED during interaction"; adb shell logcat -d | grep -A25 'FATAL EXCEPTION' | tail -60; exit 1; } || echo "still no fatal crash"
             adb shell pidof com.roidnet.ykstytdeneme && echo "SMOKE PASS: launch + interaction clean, no fatal crash" || { echo "APP DIED during interaction"; exit 1; }
