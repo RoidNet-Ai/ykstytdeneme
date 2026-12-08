@@ -7,7 +7,7 @@ Türkçe, Matematik, Fen ve Sosyal bölümleri için soru bankası.
 - İlerleme ve net takibi
 - Hesap yok, internetsiz çalışır
 
-Ücretsiz: her konunun ilk 20 sorusu açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve mini deneme, yanlışları tekrar çözme ve tüm reklamların kaldırılması.
+Ücretsiz: her konunun %30'u (en az 20 soru) açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve mini deneme, yanlışları tekrar çözme ve tüm reklamların kaldırılması.
 
 Uygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.
 

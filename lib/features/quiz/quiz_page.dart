@@ -129,7 +129,7 @@ class _QuizPageState extends State<QuizPage> {
       builder: (ctx) => AlertDialog(
         title: const Text('Günlük ücretsiz sınır doldu'),
         content: const Text(
-            'Bugün 10 soru daha için kısa bir reklam izleyebilir ya da sınırsız çalışma için Pro\'ya geçebilirsin.'),
+            'Bugün 10 soru daha çözmek için kısa bir reklam izleyebilir ya da sınırsız çalışma için Pro\'ya geçebilirsin.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(ctx).pop('later'),

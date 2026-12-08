@@ -417,7 +417,7 @@ class _WeakTopicCard extends StatelessWidget {
           backgroundColor: scheme.tertiaryContainer,
           child: Icon(Icons.trending_up_rounded, color: scheme.onTertiaryContainer),
         ),
-        title: const Text('En zayıf konum'),
+        title: const Text('En zayıf konun'),
         subtitle: Text(w == null
             ? 'Birkaç soru çözünce zayıf konun burada çıkar'
             : '${w.$2} (%${(w.$3 * 100).round()} doğru), şimdi çalış'),

@@ -373,7 +373,7 @@ class _Hero extends StatelessWidget {
       case PaywallSource.firstOpen:
         return (
           'YKS TYT için her şeyin kilidini aç',
-          'Ücretsizde her konudan 20 soru, günde 25 soru ve günde 1 mini deneme. Pro sınırları kaldırır.'
+          'Ücretsizde her konunun %30\'u (en az 20 soru), günde 25 soru ve günde 1 mini deneme. Pro sınırları kaldırır.'
         );
       case PaywallSource.settings:
         return (
@@ -441,7 +441,7 @@ class _CompareCard extends StatelessWidget {
     (
       Icons.quiz_rounded,
       'Sorular ve açıklamalar',
-      'Konu başına 20, günde 25',
+      'Konu başına %30 (en az 20), günde 25',
       'Tümü, sınırsız'
     ),
     (Icons.timer_rounded, 'Mini deneme', 'Günde 1', 'Sınırsız'),

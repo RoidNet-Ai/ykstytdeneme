@@ -69,7 +69,7 @@ class AppConfig {
     final isArabic = languageCode == 'ar';
     final waName = appName;
     final message = isArabic
-        ? 'السلام عليكم، أنا قادم من تطبيق ($waName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
+        ? 'السلام عليكم، أنا قادم من تطبيق ($waName) وأرغب في الاستفسار عن خدمات تطوير تطبيقات مخصصة.'
         : 'Hello, I am coming from ($waName) app and I want to inquire about custom app development services.';
     return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
   }
