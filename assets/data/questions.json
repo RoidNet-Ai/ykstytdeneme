@@ -170112,7 +170112,7 @@
    "Irak"
   ],
   "answer": 1,
-  "explanation": "Kahire. Doğru cevap: Mısır."
+  "explanation": "Memlükler Mısır merkezli bir devlet olarak (Suriye'yi de yöneterek) hüküm sürmüştür."
  },
  {
   "id": "sb2800",
@@ -170157,7 +170157,7 @@
    "İç Anadolu Platosu"
   ],
   "answer": 4,
-  "explanation": "Orta. Doğru cevap: İç Anadolu Platosu."
+  "explanation": "Anadolu'nun ortasında İç Anadolu Platosu bulunur."
  },
  {
   "id": "sb2803",
@@ -170172,7 +170172,7 @@
    "Akdeniz"
   ],
   "answer": 4,
-  "explanation": "Güney. Doğru cevap: Akdeniz."
+  "explanation": "Toros Dağları Akdeniz kıyısına paralel uzanır."
  },
  {
   "id": "sb2804",
@@ -170187,7 +170187,7 @@
    "Marmara"
   ],
   "answer": 1,
-  "explanation": "Doğu-batı. Doğru cevap: Karadeniz."
+  "explanation": "Kuzey Anadolu Dağları Karadeniz kıyısına paralel uzanır."
  },
  {
   "id": "sb2805",
@@ -170217,7 +170217,7 @@
    "İç Anadolu"
   ],
   "answer": 2,
-  "explanation": "İstanbul. Doğru cevap: Marmara."
+  "explanation": "Nüfus bakımından en kalabalık bölge Marmara'dır (İstanbul etkisiyle)."
  },
  {
   "id": "sb2807",
@@ -170247,7 +170247,7 @@
    "Ege"
   ],
   "answer": 2,
-  "explanation": "Mera. Doğru cevap: Doğu Anadolu."
+  "explanation": "Geniş çayır ve meralar nedeniyle hayvancılık en çok Doğu Anadolu'da yaygındır."
  },
  {
   "id": "sb2809",
@@ -170292,7 +170292,7 @@
    "Doğum artışı"
   ],
   "answer": 3,
-  "explanation": "Kentleşme. Doğru cevap: Nüfusun kentlerde toplanması."
+  "explanation": "Şehirleşme, nüfusun kentlerde toplanmasıdır."
  },
  {
   "id": "sb2812",
@@ -170307,7 +170307,7 @@
    "Sanayi"
   ],
   "answer": 1,
-  "explanation": "Üçüncül. Doğru cevap: Hizmet."
+  "explanation": "Turizm hizmet sektörüne girer."
  },
  {
   "id": "sb2813",
@@ -170337,7 +170337,7 @@
    "İkincil"
   ],
   "answer": 4,
-  "explanation": "İşleme. Doğru cevap: İkincil."
+  "explanation": "İmalat sanayi hammaddeyi işlediği için ikincil (sanayi) sektördür."
  },
  {
   "id": "sb2815",
@@ -170442,7 +170442,7 @@
    "Mevlid"
   ],
   "answer": 1,
-  "explanation": "Şevval. Doğru cevap: Ramazan Bayramı."
+  "explanation": "Ramazan ayının sonunda Ramazan Bayramı kutlanır."
  },
  {
   "id": "sb2822",
@@ -170457,7 +170457,7 @@
    "İbranice"
   ],
   "answer": 1,
-  "explanation": "Vahiy. Doğru cevap: Arapça."
+  "explanation": "Kur'an-ı Kerim Arapça inmiştir."
  },
  {
   "id": "sb2823",
@@ -170472,7 +170472,7 @@
    "Fatiha"
   ],
   "answer": 0,
-  "explanation": "Oku! Doğru cevap: Alak."
+  "explanation": "İlk vahiy, Alak suresinin ilk ayetleridir."
  },
  {
   "id": "sb2824",
@@ -170487,7 +170487,7 @@
    "II. Mahmut"
   ],
   "answer": 2,
-  "explanation": "1839. Doğru cevap: Abdülmecit."
+  "explanation": "Tanzimat Fermanı 1839'da Abdülmecit döneminde ilan edilmiştir."
  },
  {
   "id": "sb2825",
@@ -170502,7 +170502,7 @@
    "V. Mehmet"
   ],
   "answer": 0,
-  "explanation": "1876. Doğru cevap: II. Abdülhamid."
+  "explanation": "Kanun-i Esasi 1876'da II. Abdülhamid döneminde ilan edilmiştir."
  },
  {
   "id": "sb2826",
@@ -170517,7 +170517,7 @@
    "Sened-i İttifak"
   ],
   "answer": 2,
-  "explanation": "1878. Doğru cevap: 93 Harbi gerekçesiyle."
+  "explanation": "II. Abdülhamid, 93 Harbi'ni gerekçe göstererek 1878'de meclisi kapatmıştır."
  },
  {
   "id": "sb2827",
@@ -170547,7 +170547,7 @@
    "1915"
   ],
   "answer": 3,
-  "explanation": "Kasım. Doğru cevap: 1914."
+  "explanation": "Osmanlı Devleti I. Dünya Savaşı'na 1914'te girmiştir."
  },
  {
   "id": "sb2829",
@@ -170622,7 +170622,7 @@
    "1920"
   ],
   "answer": 2,
-  "explanation": "1 Kasım. Doğru cevap: 1922."
+  "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır."
  },
  {
   "id": "sb2834",
@@ -170652,7 +170652,7 @@
    "1928"
   ],
   "answer": 1,
-  "explanation": "Kanun. Doğru cevap: 1925."
+  "explanation": "Tekke ve zaviyeler 1925'te kapatılmıştır."
  },
  {
   "id": "sb2836",
@@ -170682,7 +170682,7 @@
    "1930"
   ],
   "answer": 3,
-  "explanation": "Devletçilik. Doğru cevap: 1933."
+  "explanation": "Sümerbank 1933'te kurulmuştur."
  },
  {
   "id": "sb2838",
@@ -170697,7 +170697,7 @@
    "1928"
   ],
   "answer": 1,
-  "explanation": "Altı ok. Doğru cevap: 1937."
+  "explanation": "Devletçilik ilkesi 1937'de anayasaya girmiştir."
  },
  {
   "id": "sb2839",
@@ -170727,7 +170727,7 @@
    "Artırır"
   ],
   "answer": 1,
-  "explanation": "Ilıman etki. Doğru cevap: Azaltır."
+  "explanation": "Denize yakınlık, suyun ısıyı geç alıp geç vermesi nedeniyle sıcaklık farkını azaltır."
  },
  {
   "id": "sb2841",
@@ -170742,7 +170742,7 @@
    "Azdır"
   ],
   "answer": 2,
-  "explanation": "Denize uzak. Doğru cevap: Fazladır."
+  "explanation": "Karasal iklimde yaz ile kış arasındaki yıllık sıcaklık farkı fazladır."
  },
  {
   "id": "sb2842",
@@ -170757,7 +170757,7 @@
    "Yalnız yaz"
   ],
   "answer": 1,
-  "explanation": "Batı Avrupa. Doğru cevap: Her mevsim yağışlıdır."
+  "explanation": "Okyanusal iklimde her mevsim yağış görülür."
  },
  {
   "id": "sb2843",
@@ -170772,7 +170772,7 @@
    "Ekvatorda"
   ],
   "answer": 0,
-  "explanation": "Soğuk. Doğru cevap: Kutba yakın bölgelerde."
+  "explanation": "Tundra iklimi kutba yakın bölgelerde görülür."
  },
  {
   "id": "sb2844",
@@ -170787,7 +170787,7 @@
    "Yazları serin"
   ],
   "answer": 2,
-  "explanation": "Yağışlı. Doğru cevap: Yıl boyu yüksektir."
+  "explanation": "Ekvatoral iklimde sıcaklık yıl boyu yüksektir."
  },
  {
   "id": "sb2845",
@@ -170802,7 +170802,7 @@
    "Ekonomi"
   ],
   "answer": 1,
-  "explanation": "Okyanus. Doğru cevap: Rüzgar ve sıcaklık farkı."
+  "explanation": "Deniz akıntıları rüzgar ve sıcaklık (özkütle) farkı ile oluşur."
  },
  {
   "id": "sb2846",
@@ -170817,7 +170817,7 @@
    "Deprem"
   ],
   "answer": 3,
-  "explanation": "Çekim. Doğru cevap: Ay ve Güneş'in çekimi."
+  "explanation": "Gel-git, Ay ve Güneş'in çekim kuvvetinden kaynaklanır."
  },
  {
   "id": "sb2847",
@@ -170832,7 +170832,7 @@
    "Akıntı"
   ],
   "answer": 3,
-  "explanation": "Dev dalga. Doğru cevap: Deniz altı deprem."
+  "explanation": "Tsunami, genellikle deniz altı depremleriyle oluşur."
  },
  {
   "id": "sb2848",
@@ -170847,7 +170847,7 @@
    "Palandöken"
   ],
   "answer": 0,
-  "explanation": "Kayseri. Doğru cevap: Erciyes."
+  "explanation": "Erciyes, sönmüş bir volkan dağıdır."
  },
  {
   "id": "sb2849",
@@ -170862,7 +170862,7 @@
    "Muğla"
   ],
   "answer": 3,
-  "explanation": "Termal. Doğru cevap: Denizli."
+  "explanation": "Pamukkale travertenleri Denizli'dedir."
  },
  {
   "id": "sb2850",
@@ -170877,7 +170877,7 @@
    "Niğde"
   ],
   "answer": 3,
-  "explanation": "Göreme. Doğru cevap: Nevşehir."
+  "explanation": "Kapadokya'nın merkezi Nevşehir'dir."
  },
  {
   "id": "sb2851",
@@ -170892,7 +170892,7 @@
    "Gözlem"
   ],
   "answer": 2,
-  "explanation": "Öncül-sonuç. Doğru cevap: Kıyas (Silojizm)."
+  "explanation": "Aristoteles mantıkta kıyas (silojizm) yöntemini geliştirmiştir."
  },
  {
   "id": "sb2852",
@@ -170907,7 +170907,7 @@
    "Taklit"
   ],
   "answer": 2,
-  "explanation": "Eleştirel. Doğru cevap: Sorgulayıcılık."
+  "explanation": "Felsefi düşünce sorgulayıcıdır."
  },
  {
   "id": "sb2853",
@@ -170922,7 +170922,7 @@
    "Etik"
   ],
   "answer": 2,
-  "explanation": "Ne var? Doğru cevap: Ontoloji."
+  "explanation": "Varlık sorusunu felsefede ontoloji inceler."
  },
  {
   "id": "sb2854",
@@ -170952,7 +170952,7 @@
    "Önyargı"
   ],
   "answer": 3,
-  "explanation": "Sorgulama. Doğru cevap: Kanıt ve akıl yürütme."
+  "explanation": "Eleştirel düşünme kanıt ve akıl yürütmeye dayanır."
  },
  {
   "id": "sb2856",
@@ -170982,7 +170982,7 @@
    "Hz. Muhammed"
   ],
   "answer": 4,
-  "explanation": "Rebiülevvel. Doğru cevap: Hz. Muhammed."
+  "explanation": "Mevlid Kandili, Hz. Muhammed'in doğumuyla ilgilidir."
  },
  {
   "id": "sb2858",
@@ -171012,13 +171012,13 @@
    "İyonlar"
   ],
   "answer": 3,
-  "explanation": "Çivi yazısı. Doğru cevap: Sümerler."
+  "explanation": "Yazıyı ilk bulan uygarlık Sümerlerdir."
  },
  {
   "id": "sb2860",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "İlk yazılı kanunları hazırlayan Mezopotamya kralı kimdir?",
+  "q": "Kanun maddeleriyle (Hammurabi Kanunları) tanınan Mezopotamya kralı kimdir?",
   "options": [
    "Kiros",
    "Hammurabi",
@@ -171027,7 +171027,7 @@
    "Ramses"
   ],
   "answer": 1,
-  "explanation": "Babil. Doğru cevap: Hammurabi."
+  "explanation": "Hammurabi, Babil kralıdır ve kanunlarıyla ünlüdür."
  },
  {
   "id": "sb2861",
@@ -171042,7 +171042,7 @@
    "Ege (Çanakkale)"
   ],
   "answer": 4,
-  "explanation": "Homeros. Doğru cevap: Ege (Çanakkale)."
+  "explanation": "Troya, Ege kıyısında Çanakkale'de kurulmuştur."
  },
  {
   "id": "sb2862",
@@ -171057,7 +171057,7 @@
    "Lidya ve Frigya"
   ],
   "answer": 1,
-  "explanation": "Barış. Doğru cevap: Hititler ve Mısır."
+  "explanation": "Kadeş Antlaşması (MÖ 1274) Hititler ile Mısır arasında yapılmıştır."
  },
  {
   "id": "sb2863",
@@ -171072,7 +171072,7 @@
    "Neolitik"
   ],
   "answer": 4,
-  "explanation": "Tarım. Doğru cevap: Neolitik."
+  "explanation": "İnsanlar Neolitik (Cilalı Taş) Çağı'nda yerleşik hayata geçmiştir."
  },
  {
   "id": "sb2864",
@@ -171087,7 +171087,7 @@
    "Demir"
   ],
   "answer": 1,
-  "explanation": "Bakır+kalay. Doğru cevap: Tunç (bronz)."
+  "explanation": "Tunç Çağı'nda tunç (bronz) kullanılmıştır."
  },
  {
   "id": "sb2865",
@@ -171117,7 +171117,7 @@
    "Din"
   ],
   "answer": 0,
-  "explanation": "Sart-Susa. Doğru cevap: Haberleşme ve ticaret."
+  "explanation": "Kral Yolu haberleşme ve ticaret için yapılmıştır."
  },
  {
   "id": "sb2867",
@@ -171132,7 +171132,7 @@
    "Pers"
   ],
   "answer": 3,
-  "explanation": "Meclis. Doğru cevap: Antik Yunan."
+  "explanation": "Atina'da demokrasi Antik Yunan döneminde gelişmiştir."
  },
  {
   "id": "sb2868",
@@ -171177,7 +171177,7 @@
    "Sezar"
   ],
   "answer": 0,
-  "explanation": "330. Doğru cevap: Konstantin."
+  "explanation": "Konstantinopolis'i İmparator Konstantin kurmuştur (330)."
  },
  {
   "id": "sb2871",
@@ -171192,7 +171192,7 @@
    "Mohaç"
   ],
   "answer": 3,
-  "explanation": "Yeni Çağ. Doğru cevap: İstanbul'un fethi (1453)."
+  "explanation": "Orta Çağ'ın sonu İstanbul'un fethi (1453) kabul edilir."
  },
  {
   "id": "sb2872",
@@ -171207,7 +171207,7 @@
    "Malazgirt"
   ],
   "answer": 1,
-  "explanation": "15. yüzyıl. Doğru cevap: Coğrafi Keşifler."
+  "explanation": "Coğrafi Keşifler Yeni Çağ'ı başlatan olaylardandır."
  },
  {
   "id": "sb2873",
@@ -171222,7 +171222,7 @@
    "İlk Çağ"
   ],
   "answer": 3,
-  "explanation": "1789. Doğru cevap: Yakın Çağ."
+  "explanation": "Fransız İhtilali (1789) ile Yakın Çağ başlar."
  },
  {
   "id": "sb2874",
@@ -171237,7 +171237,7 @@
    "Geniş alanı az ayrıntıyla"
   ],
   "answer": 4,
-  "explanation": "1/1.000.000. Doğru cevap: Geniş alanı az ayrıntıyla."
+  "explanation": "Küçük ölçekli haritalar geniş alanı az ayrıntıyla gösterir."
  },
  {
   "id": "sb2875",
@@ -171282,7 +171282,7 @@
    "Çapraz"
   ],
   "answer": 3,
-  "explanation": "Enlem. Doğru cevap: Doğu-batı."
+  "explanation": "Paralel daireleri doğu-batı yönünde uzanır."
  },
  {
   "id": "sb2878",
@@ -171297,7 +171297,7 @@
    "Doğu-batı"
   ],
   "answer": 2,
-  "explanation": "Boylam. Doğru cevap: Kuzey-güney."
+  "explanation": "Meridyenler kuzey-güney yönünde uzanır."
  },
  {
   "id": "sb2879",
@@ -171312,7 +171312,7 @@
    "36°-42° K"
   ],
   "answer": 4,
-  "explanation": "Orta kuşak. Doğru cevap: 36°-42° K."
+  "explanation": "Türkiye 36°-42° kuzey enlemleri arasındadır."
  },
  {
   "id": "sb2880",
@@ -171327,7 +171327,7 @@
    "10°-20°"
   ],
   "answer": 3,
-  "explanation": "Doğu. Doğru cevap: 26°-45° D."
+  "explanation": "Türkiye 26°-45° doğu boylamları arasındadır."
  },
  {
   "id": "sb2881",
@@ -171342,7 +171342,7 @@
    "30 dakika"
   ],
   "answer": 1,
-  "explanation": "19° × 4. Doğru cevap: 76 dakika."
+  "explanation": "Batı-doğu arası 19 boylam; 19 × 4 = 76 dakika yerel saat farkı eder."
  },
  {
   "id": "sb2882",
@@ -171357,7 +171357,7 @@
    "60° Doğu"
   ],
   "answer": 0,
-  "explanation": "Ortak saat. Doğru cevap: 45° Doğu (UTC+3)."
+  "explanation": "Türkiye'de ortak saat 45° doğu boylamına göredir (UTC+3)."
  },
  {
   "id": "sb2883",
@@ -171372,7 +171372,7 @@
    "Dönme"
   ],
   "answer": 3,
-  "explanation": "Wegener. Doğru cevap: Kıtaların kayması."
+  "explanation": "Kıtaların ayrılıp kaydığını öne süren kuram kıtaların kayması (Wegener) kuramıdır."
  },
  {
   "id": "sb2884",
@@ -171387,7 +171387,7 @@
    "Buzlanma"
   ],
   "answer": 1,
-  "explanation": "Hareket. Doğru cevap: Deprem ve volkanizma."
+  "explanation": "Levha sınırlarında deprem ve volkanizma en çok görülür."
  },
  {
   "id": "sb2885",
@@ -171402,7 +171402,7 @@
    "Ahlak"
   ],
   "answer": 1,
-  "explanation": "Çıkarım. Doğru cevap: Doğru düşünme kuralları."
+  "explanation": "Mantık, doğru düşünme kurallarını araştırır."
  },
  {
   "id": "sb2886",
@@ -171417,7 +171417,7 @@
    "Sabah"
   ],
   "answer": 0,
-  "explanation": "Ramazan. Doğru cevap: İmsak ile akşam arası."
+  "explanation": "Oruç imsak vaktinden akşam ezanına (güneş batışına) kadar tutulur."
  },
  {
   "id": "sb2887",
@@ -171432,7 +171432,7 @@
    "İkindi"
   ],
   "answer": 3,
-  "explanation": "Fecir. Doğru cevap: Sabah."
+  "explanation": "Beş vakit namazın ilki sabah namazıdır."
  },
  {
   "id": "sb2888",
