@@ -39972,7 +39972,7 @@
       "Ay"
     ],
     "answer": 0,
-    "explanation": "Eş anlam. Doğru cevap: Yıl."
+    "explanation": "'Sene'nin eş anlamlısı 'yıl'dır; ikisi de aynı kavramı karşılar."
   },
   {
     "id": "tr2666",
@@ -39987,7 +39987,7 @@
       "Bugün"
     ],
     "answer": 1,
-    "explanation": "Zıt. Doğru cevap: Yarın."
+    "explanation": "'Dün'ün zıt anlamlısı 'yarın'dır; geçmiş gün ile gelecek gün karşıtlığı vardır."
   },
   {
     "id": "tr2667",
@@ -40002,7 +40002,7 @@
       "Çekmek"
     ],
     "answer": 0,
-    "explanation": "Zıt. Doğru cevap: Kapamak."
+    "explanation": "'Açmak'ın zıt anlamlısı 'kapamak'tır."
   },
   {
     "id": "tr2668",
@@ -40017,7 +40017,7 @@
       "Durmak"
     ],
     "answer": 0,
-    "explanation": "Zıt. Doğru cevap: Gitmek."
+    "explanation": "'Gelmek'in zıt anlamlısı 'gitmek'tir."
   },
   {
     "id": "tr2669",
@@ -40032,7 +40032,7 @@
       "Yapmak"
     ],
     "answer": 3,
-    "explanation": "Zıt. Doğru cevap: Bitirmek."
+    "explanation": "'Başlamak'ın zıt anlamlısı 'bitirmek'tir."
   },
   {
     "id": "tr2670",
@@ -40047,7 +40047,7 @@
       "Öğüt verir yalnız"
     ],
     "answer": 2,
-    "explanation": "Kalıplaşmış. Doğru cevap: Mecaz anlamlıdır ve kalıplaşmıştır."
+    "explanation": "Deyimler mecaz anlamlı ve kalıplaşmış söz gruplarıdır; gerçek anlamlarından uzaklaşmışlardır."
   },
   {
     "id": "tr2671",
@@ -40062,7 +40062,7 @@
       "3"
     ],
     "answer": 4,
-    "explanation": "Ka-lem-lik. Doğru cevap: 3."
+    "explanation": "'Kalemlik' 3 hecelidir: ka-lem-lik."
   },
   {
     "id": "tr2672",
@@ -40077,7 +40077,7 @@
       "3"
     ],
     "answer": 4,
-    "explanation": "Ça-lış-kan. Doğru cevap: 3."
+    "explanation": "'Çalışkan' 3 hecelidir: ça-lış-kan."
   },
   {
     "id": "tr2673",
@@ -40092,7 +40092,7 @@
       "1"
     ],
     "answer": 1,
-    "explanation": "Mer-ha-ba. Doğru cevap: 3."
+    "explanation": "'Merhaba' 3 hecelidir: mer-ha-ba."
   },
   {
     "id": "tr2674",
@@ -40107,7 +40107,7 @@
       "2"
     ],
     "answer": 4,
-    "explanation": "Bah-çe. Doğru cevap: 2."
+    "explanation": "'Bahçe' 2 hecelidir: bah-çe."
   },
   {
     "id": "tr2675",
@@ -40122,7 +40122,7 @@
       "1"
     ],
     "answer": 4,
-    "explanation": "ı. Doğru cevap: 1."
+    "explanation": "'Sınıf' sözcüğünde 1 ünlü harf vardır (ı)."
   },
   {
     "id": "tr2676",
@@ -40137,7 +40137,7 @@
       "5"
     ],
     "answer": 3,
-    "explanation": "k, t, p. Doğru cevap: 3."
+    "explanation": "'Kitap' sözcüğünde 3 ünsüz harf vardır: k, t, p."
   },
   {
     "id": "tr2677",
@@ -40152,7 +40152,7 @@
       "4"
     ],
     "answer": 2,
-    "explanation": "e, a. Doğru cevap: 2."
+    "explanation": "'Elma' sözcüğünde 2 ünlü harf vardır: e, a."
   },
   {
     "id": "tr2678",
@@ -40167,7 +40167,7 @@
       "u"
     ],
     "answer": 1,
-    "explanation": "e ince. Doğru cevap: e."
+    "explanation": "İnce ünlüler e, i, ö, ü'dür; seçeneklerde ince ünlü 'e'dir."
   },
   {
     "id": "tr2679",
@@ -40182,7 +40182,7 @@
       "ü"
     ],
     "answer": 3,
-    "explanation": "a kalın. Doğru cevap: a."
+    "explanation": "Kalın ünlüler a, ı, o, u'dur; seçeneklerde kalın ünlü 'a'dır."
   },
   {
     "id": "tr2680",
@@ -40197,7 +40197,7 @@
       "Kızlarlar"
     ],
     "answer": 0,
-    "explanation": "-lar. Doğru cevap: Kızlar."
+    "explanation": "'Kız'ın çoğulu 'kızlar'dır; -lar çokluk eki büyük ünlü uyumuna uyar."
   },
   {
     "id": "tr2681",
@@ -40212,7 +40212,7 @@
       "Evlerler"
     ],
     "answer": 1,
-    "explanation": "-ler. Doğru cevap: Evler."
+    "explanation": "'Ev'in çoğulu 'evler'dir; -ler çokluk eki ince ünlüden sonra gelir."
   },
   {
     "id": "tr2682",
@@ -40227,7 +40227,7 @@
       "-mak"
     ],
     "answer": 1,
-    "explanation": "Koşan. Doğru cevap: -an / -en."
+    "explanation": "Sıfat-fiil (ortaç) ekleri -an/-en, -dık, -ecek, -mış, -r'dir; seçeneklerden -an/-en doğrudur."
   },
   {
     "id": "tr2683",
@@ -40242,7 +40242,7 @@
       "-an"
     ],
     "answer": 2,
-    "explanation": "Koşup. Doğru cevap: -ıp / -ip."
+    "explanation": "Zarf-fiil (bağ-fiil) eklerinden biri -ıp/-ip'tir; eylemleri bağlar ('koşup geldi')."
   },
   {
     "id": "tr2684",
@@ -40257,7 +40257,7 @@
       "-ken"
     ],
     "answer": 3,
-    "explanation": "Koşmak. Doğru cevap: -mak / -mek."
+    "explanation": "İsim-fiil (mastar) ekleri -ma/-me, -mak/-mek, -ış/-iş'tir; fiili isimleştirir."
   },
   {
     "id": "tr2685",
@@ -40272,7 +40272,7 @@
       "Karşıtlık"
     ],
     "answer": 0,
-    "explanation": "Gibi. Doğru cevap: Benzetme."
+    "explanation": "'Dağ gibi adam' ifadesinde benzetme sanatı vardır; 'gibi' edatıyla iki varlık karşılaştırılmıştır."
   },
   {
     "id": "tr2686",
@@ -40287,7 +40287,7 @@
       "Fıkra"
     ],
     "answer": 1,
-    "explanation": "Yargı. Doğru cevap: Atasözü."
+    "explanation": "'Gün doğmadan neler doğar', deneyimlere dayalı öğüt veren kalıplaşmış bir sözdür: atasözü."
   },
   {
     "id": "tr2687",
@@ -40317,7 +40317,7 @@
       "Kaside"
     ],
     "answer": 2,
-    "explanation": "Anonim. Doğru cevap: Mani."
+    "explanation": "Halk edebiyatında dörtlüklerden oluşan yedi heceli şiir türü manidir; kafiye düzeni aaxa'dır."
   },
   {
     "id": "tr2689",
@@ -40332,7 +40332,7 @@
       "Dize"
     ],
     "answer": 3,
-    "explanation": "İkilik. Doğru cevap: Beyit."
+    "explanation": "Divan edebiyatında iki dizelik birime beyit denir; gazel ve kaside beyitlerle kurulur."
   },
   {
     "id": "tr2690",
@@ -40347,7 +40347,7 @@
       "Bent"
     ],
     "answer": 2,
-    "explanation": "Bölüm. Doğru cevap: Perde."
+    "explanation": "Tiyatro eserinde olayların bölümlerine perde denir; sahneler perdeleri oluşturur."
   },
   {
     "id": "tr2691",
@@ -40362,7 +40362,7 @@
       "Yazı"
     ],
     "answer": 3,
-    "explanation": "Karşılıklı. Doğru cevap: İki kişi arasındaki konuşma."
+    "explanation": "Diyalog, iki kişi arasındaki karşılıklı konuşmadır."
   },
   {
     "id": "tr2692",
@@ -40377,7 +40377,7 @@
       "Hikâye"
     ],
     "answer": 1,
-    "explanation": "Tek kişi. Doğru cevap: Tek kişinin kendi kendine konuşması."
+    "explanation": "Monolog, bir kişinin kendi kendine yaptığı iç konuşmadır."
   },
   {
     "id": "tr2693",
@@ -40407,7 +40407,7 @@
       "Gözlemci"
     ],
     "answer": 0,
-    "explanation": "Üçüncü kişi. Doğru cevap: İlahi (hâkim) bakış açısı."
+    "explanation": "Anlatıcının her şeyi bildiği bakış açısı ilahi (hâkim) bakış açısıdır."
   },
   {
     "id": "tr2695",
@@ -40422,7 +40422,7 @@
       "Tema"
     ],
     "answer": 3,
-    "explanation": "Yer. Doğru cevap: Mekân."
+    "explanation": "Olayın geçtiği yere mekân denir; zaman, kişi ve olayla birlikte hikâyenin ögelerindendir."
   },
   {
     "id": "tr2696",
@@ -40437,7 +40437,7 @@
       "Kişi"
     ],
     "answer": 3,
-    "explanation": "Süre. Doğru cevap: Zaman."
+    "explanation": "Olayın geçtiği süreye zaman denir; hikâyenin temel ögelerindendir."
   },
   {
     "id": "tr2697",
@@ -40452,7 +40452,7 @@
       "Tema"
     ],
     "answer": 4,
-    "explanation": "Evrensel. Doğru cevap: Tema."
+    "explanation": "Eserin vermek istediği ana düşünceye tema (ana fikir) denir; konu ise işlenen olaydır."
   },
   {
     "id": "tr2698",
@@ -40467,7 +40467,7 @@
       "Basit"
     ],
     "answer": 2,
-    "explanation": "Gün + aydın. Doğru cevap: Birleşik."
+    "explanation": "'Günaydın' birleşik sözcüktür; 'gün' ve 'aydın' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2699",
@@ -40482,7 +40482,7 @@
       "Birleşik"
     ],
     "answer": 4,
-    "explanation": "Kızıl + ay. Doğru cevap: Birleşik."
+    "explanation": "'Kızılay' birleşik sözcüktür; 'kızıl' ve 'ay' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2700",
@@ -40512,7 +40512,7 @@
       "Fiil"
     ],
     "answer": 0,
-    "explanation": "Yaz-ı. Doğru cevap: İsim."
+    "explanation": "'Yazı' isimdir; 'yaz-' fiilinden türemiş varlık adıdır."
   },
   {
     "id": "tr2702",
@@ -40542,7 +40542,7 @@
       "Zarf"
     ],
     "answer": 4,
-    "explanation": "Zaman. Doğru cevap: Zarf."
+    "explanation": "'Bugün' burada zarftır; eylemin zamanını belirtir."
   },
   {
     "id": "tr2704",
@@ -40557,7 +40557,7 @@
       "Bağlaç"
     ],
     "answer": 1,
-    "explanation": "Niteler. Doğru cevap: Sıfat."
+    "explanation": "'Yaşlı adam' ifadesinde 'yaşlı' sıfattır; ismi niteler."
   },
   {
     "id": "tr2705",
@@ -40587,7 +40587,7 @@
       "Zarf-fiil"
     ],
     "answer": 3,
-    "explanation": "-an. Doğru cevap: Sıfat-fiil."
+    "explanation": "'Okuyan çocuk' ifadesinde 'okuyan' sıfat-fiildir; -an ekiyle ismi niteler."
   },
   {
     "id": "tr2707",
@@ -40602,7 +40602,7 @@
       "Fiil"
     ],
     "answer": 0,
-    "explanation": "-arak. Doğru cevap: Zarf-fiil."
+    "explanation": "'Koşarak geldi' ifadesinde 'koşarak' zarf-fiildir; -arak ekiyle eyleme durum bildirir."
   },
   {
     "id": "tr2708",
@@ -40617,7 +40617,7 @@
       "Zarf-fiil"
     ],
     "answer": 1,
-    "explanation": "-mek. Doğru cevap: İsim-fiil."
+    "explanation": "'Yürümek sağlıklıdır' cümlesinde 'yürümek' isim-fiildir; cümlede özne görevindedir."
   },
   {
     "id": "tr2709",
@@ -40632,7 +40632,7 @@
       "Gelen"
     ],
     "answer": 2,
-    "explanation": "-m 1. kişi. Doğru cevap: Geldim."
+    "explanation": "'Geldim' sözcüğünde -m kişi eki vardır (1. tekil); diğer seçeneklerde kişi eki yoktur."
   },
   {
     "id": "tr2710",
@@ -40647,7 +40647,7 @@
       "-i"
     ],
     "answer": 0,
-    "explanation": "Çoğul. Doğru cevap: -ler (3. çoğul)."
+    "explanation": "'Gelirler' fiilindeki kişi eki -ler'dir (3. çoğul kişi)."
   },
   {
     "id": "tr2711",
@@ -40662,7 +40662,7 @@
       "-uz"
     ],
     "answer": 3,
-    "explanation": "Siz. Doğru cevap: -sunuz (2. çoğul)."
+    "explanation": "'Okursunuz' fiilindeki kişi eki -sunuz'dur (2. çoğul kişi)."
   },
   {
     "id": "tr2712",
@@ -40677,7 +40677,7 @@
       "-um (1. tekil)"
     ],
     "answer": 4,
-    "explanation": "Ben. Doğru cevap: -um (1. tekil)."
+    "explanation": "'Gidiyorum' fiilindeki kişi eki -um'dur (1. tekil kişi)."
   },
   {
     "id": "tr2713",
@@ -40692,7 +40692,7 @@
       "-tı"
     ],
     "answer": 2,
-    "explanation": "Biz. Doğru cevap: -k (1. çoğul)."
+    "explanation": "'Yaptık' fiilindeki kişi eki -k'tir (1. çoğul kişi)."
   },
   {
     "id": "tr2714",
@@ -40707,7 +40707,7 @@
       "-an"
     ],
     "answer": 3,
-    "explanation": "Gelme. Doğru cevap: -ma/-me."
+    "explanation": "Fiillerde olumsuzluk eki -ma/-me'dir: 'gel-me-di'."
   },
   {
     "id": "tr2715",
@@ -40722,7 +40722,7 @@
       "Yazdı"
     ],
     "answer": 1,
-    "explanation": "-ıl. Doğru cevap: Yazıldı."
+    "explanation": "'Yazıldı' edilgen fiildir; -ıl eki işi yapanın belli olmadığını bildirir."
   },
   {
     "id": "tr2716",
@@ -40752,7 +40752,7 @@
       "Gitmek"
     ],
     "answer": 1,
-    "explanation": "Nesne alır. Doğru cevap: Okumak."
+    "explanation": "'Okumak' geçişli fiildir; nesne alır ('kitap okudu'). Oturmak, koşmak nesne almaz."
   },
   {
     "id": "tr2718",
@@ -40767,7 +40767,7 @@
       "Yemek"
     ],
     "answer": 1,
-    "explanation": "Nesne almaz. Doğru cevap: Gelmek."
+    "explanation": "'Gelmek' geçişsiz fiildir; nesne almaz. İçmek, yazmak, okumak, yemek nesne alır."
   },
   {
     "id": "tr2719",
@@ -40827,7 +40827,7 @@
       "Haber"
     ],
     "answer": 1,
-    "explanation": "-sem. Doğru cevap: Dilek-şart."
+    "explanation": "'Gelsem' dilek-şart kipindedir; -sa eki koşul ve dilek anlamı verir."
   },
   {
     "id": "tr2723",
@@ -40842,7 +40842,7 @@
       "Neden"
     ],
     "answer": 2,
-    "explanation": "Dilek. Doğru cevap: Dilek."
+    "explanation": "'Keşke' sözcüğü dilek (istek) anlamı verir; gerçekleşmemiş isteği bildirir."
   },
   {
     "id": "tr2724",
@@ -40857,7 +40857,7 @@
       "Eş anlam"
     ],
     "answer": 0,
-    "explanation": "Kayma. Doğru cevap: Gerçek anlamın dışında kullanım."
+    "explanation": "Mecaz anlam, sözcüğün gerçek anlamı dışında, benzetme ya da başka ilgiyle kullanılmasıdır."
   },
   {
     "id": "tr2725",
@@ -40872,7 +40872,7 @@
       "Bilim ve sanat dalına özgü anlam"
     ],
     "answer": 4,
-    "explanation": "Ör. hücre. Doğru cevap: Bilim ve sanat dalına özgü anlam."
+    "explanation": "Terim anlam, bir bilim ya da sanat dalına özgü özel anlamdır ('perde'nin tiyatro anlamı gibi)."
   },
   {
     "id": "tr2726",
@@ -40902,7 +40902,7 @@
       "Alıntı"
     ],
     "answer": 1,
-    "explanation": "Tasvir. Doğru cevap: Betimleme."
+    "explanation": "Bir varlığı ayrıntılarıyla göz önünde canlandırarak anlatmaya betimleme denir."
   },
   {
     "id": "tr2728",
@@ -40917,7 +40917,7 @@
       "Açıklama"
     ],
     "answer": 2,
-    "explanation": "Hikâye. Doğru cevap: Öyküleme."
+    "explanation": "Bir olayın zaman akışına göre anlatılmasına öyküleme denir."
   },
   {
     "id": "tr2729",
@@ -40947,7 +40947,7 @@
       "Öyküleme"
     ],
     "answer": 3,
-    "explanation": "Savunma. Doğru cevap: Tartışma."
+    "explanation": "Bir görüşü karşı görüşle çürütme çabasına tartışma denir."
   },
   {
     "id": "tr2731",
@@ -40962,7 +40962,7 @@
       "-yi"
     ],
     "answer": 1,
-    "explanation": "Kitapta. Doğru cevap: -ta."
+    "explanation": "Sert ünsüzlerden (f, s, t, k, ç, ş, h, p) sonra -da eki sertleşir: -ta ('sokakta')."
   },
   {
     "id": "tr2732",
@@ -40977,7 +40977,7 @@
       "-çi"
     ],
     "answer": 3,
-    "explanation": "Evde. Doğru cevap: -da."
+    "explanation": "Yumuşak ünsüzlerden ve ünlülerden sonra -da biçimi korunur: 'evde', 'odada'."
   },
   {
     "id": "tr2733",
@@ -40992,7 +40992,7 @@
       "Kaynaşma"
     ],
     "answer": 3,
-    "explanation": "k→ğ. Doğru cevap: Ünsüz yumuşaması."
+    "explanation": "'Sokak + ı → sokağı' biçiminde k ünsüsü ğ'ye dönüşür: ünsüz yumuşaması."
   },
   {
     "id": "tr2734",
@@ -41007,7 +41007,7 @@
       "Ünlü düşmesi"
     ],
     "answer": 4,
-    "explanation": "ağzı. Doğru cevap: Ünlü düşmesi."
+    "explanation": "'Ağız + ı → ağzı' biçiminde ikinci hecedeki ünlü düşer: ünlü düşmesi."
   },
   {
     "id": "tr2735",
@@ -41022,7 +41022,7 @@
       "Arabayla gitti."
     ],
     "answer": 3,
-    "explanation": "Eş görev. Doğru cevap: Ali ile Veli geldi.."
+    "explanation": "'Ali ile Veli geldi' cümlesinde 'ile' iki ismi bağlar, bağlaç görevindedir; diğerlerinde araç bildiren edattır."
   },
   {
     "id": "tr2736",
