@@ -157512,7 +157512,7 @@
    "Stoacılık"
   ],
   "answer": 0,
-  "explanation": "Haz. Doğru cevap: Hazcılık."
+  "explanation": "Epiküros, mutluluğun hazdan geçtiğini savunduğu için hazcılık (hedonizm) görüşüyle anılır."
  },
  {
   "id": "sb1960",
@@ -157527,7 +157527,7 @@
    "Yararcılık"
   ],
   "answer": 2,
-  "explanation": "Şüphe. Doğru cevap: Şüphecilik."
+  "explanation": "Septisizm, her şeyden şüphe etmeyi savunan görüştür. Türkçe karşılığı şüphecilik'tir."
  },
  {
   "id": "sb1961",
@@ -157542,7 +157542,7 @@
    "Kant"
   ],
   "answer": 3,
-  "explanation": "Fayda. Doğru cevap: J. S. Mill."
+  "explanation": "Yararcılık (utilitarizm), eylemin doğruluğunu sağladığı faydaya göre ölçer. Temsilcilerinden biri John Stuart Mill'dir."
  },
  {
   "id": "sb1962",
@@ -157557,7 +157557,7 @@
    "Öğle"
   ],
   "answer": 4,
-  "explanation": "Öğle yerine. Doğru cevap: Öğle."
+  "explanation": "Cuma namazı, öğle vaktinde kılınır ve o günün öğle namazının yerine geçer."
  },
  {
   "id": "sb1963",
@@ -157572,7 +157572,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "4 rekat. Doğru cevap: 4."
+  "explanation": "İkindi namazının farzı 4 rekâttır."
  },
  {
   "id": "sb1964",
@@ -157587,7 +157587,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "4 rekat. Doğru cevap: 4."
+  "explanation": "Yatsı namazının farzı 4 rekâttır."
  },
  {
   "id": "sb1965",
@@ -157602,7 +157602,7 @@
    "İklimi"
   ],
   "answer": 1,
-  "explanation": "Ölçek. Doğru cevap: Gerçek uzaklığın haritadaki küçülme oranını."
+  "explanation": "Harita ölçeği, gerçek uzaklığın haritada ne kadar küçültüldüğünü gösterir."
  },
  {
   "id": "sb1966",
@@ -157647,7 +157647,7 @@
    "Büyük alanı ayrıntısız"
   ],
   "answer": 1,
-  "explanation": "Ayrıntılı. Doğru cevap: Küçük alanı ayrıntılı."
+  "explanation": "Büyük ölçekli haritalar (örneğin 1/10 000) küçük bir alanı çok ayrıntılı gösterir."
  },
  {
   "id": "sb1969",
@@ -157662,7 +157662,7 @@
    "Aynı yükseklikteki yerleri"
   ],
   "answer": 4,
-  "explanation": "Yükselti. Doğru cevap: Aynı yükseklikteki yerleri."
+  "explanation": "İzohips (eş yükselti) eğrileri, deniz seviyesinden aynı yükseklikteki noktaları birleştirir."
  },
  {
   "id": "sb1970",
@@ -157692,7 +157692,7 @@
    "Aynı yüksekliği"
   ],
   "answer": 3,
-  "explanation": "Sıcaklık. Doğru cevap: Aynı sıcaklıktaki yerleri."
+  "explanation": "İzoterm eğrileri, aynı sıcaklık değerine sahip yerleri birleştirir."
  },
  {
   "id": "sb1972",
@@ -157707,7 +157707,7 @@
    "Aynı basınçtaki yerleri"
   ],
   "answer": 4,
-  "explanation": "Basınç. Doğru cevap: Aynı basınçtaki yerleri."
+  "explanation": "İzobar eğrileri, aynı basınç değerine sahip yerleri birleştirir."
  },
  {
   "id": "sb1973",
@@ -157767,7 +157767,7 @@
    "Kuzey Amerika"
   ],
   "answer": 2,
-  "explanation": "Mevsimlik. Doğru cevap: Güney ve Güneydoğu Asya."
+  "explanation": "Muson rüzgârları mevsime göre yön değiştirir ve en çok Güney ile Güneydoğu Asya'da etkilidir."
  },
  {
   "id": "sb1977",
@@ -157797,7 +157797,7 @@
    "Büyüktür"
   ],
   "answer": 4,
-  "explanation": "Nem azlığı. Doğru cevap: Büyüktür."
+  "explanation": "Çöllerde nem azdır ve gökyüzü açıktır. Gündüz güneş çok ısıtır, gece ısı hızla kaybolur; bu yüzden gece-gündüz sıcaklık farkı büyüktür."
  },
  {
   "id": "sb1979",
@@ -157812,7 +157812,7 @@
    "Çekirdek"
   ],
   "answer": 2,
-  "explanation": "Taşküre. Doğru cevap: Yer kabuğu."
+  "explanation": "Dünya'nın en dış katmanı, taşküre olarak da bilinen yer kabuğudur."
  },
  {
   "id": "sb1980",
@@ -157842,7 +157842,7 @@
    "Tsunami"
   ],
   "answer": 2,
-  "explanation": "Hiposantr. Doğru cevap: Odak (iç merkez)."
+  "explanation": "Depremin yer içinde başladığı noktaya odak (iç merkez, hiposantr) denir."
  },
  {
   "id": "sb1982",
@@ -157857,7 +157857,7 @@
    "Fay"
   ],
   "answer": 2,
-  "explanation": "Odağın üstü. Doğru cevap: Dış merkez (episantr)."
+  "explanation": "Depremin yeryüzünde en şiddetli hissedildiği nokta, odağın tam üstündeki dış merkezdir (episantr)."
  },
  {
   "id": "sb1983",
@@ -157872,7 +157872,7 @@
    "Termometre"
   ],
   "answer": 2,
-  "explanation": "Kayıt. Doğru cevap: Sismograf."
+  "explanation": "Depremleri kaydeden alete sismograf denir."
  },
  {
   "id": "sb1984",
@@ -157902,7 +157902,7 @@
    "Nizamiye"
   ],
   "answer": 4,
-  "explanation": "Bağdat'ta. Doğru cevap: Nizamiye."
+  "explanation": "Büyük Selçuklu veziri Nizamülmülk, Bağdat'ta ve başka kentlerde Nizamiye Medreselerini kurdu."
  },
  {
   "id": "sb1986",
@@ -157917,7 +157917,7 @@
    "Memlük"
   ],
   "answer": 3,
-  "explanation": "Nizamülmülk. Doğru cevap: Büyük Selçuklu."
+  "explanation": "Nizamiye Medreseleri, Büyük Selçuklu Devleti döneminde vezir Nizamülmülk tarafından kuruldu."
  },
  {
   "id": "sb1987",
@@ -157947,7 +157947,7 @@
    "Kılıçarslan"
   ],
   "answer": 0,
-  "explanation": "1187. Doğru cevap: Selahaddin Eyyubi."
+  "explanation": "Kudüs'ü 1187'de Hıttin Savaşı'ndan sonra Haçlılardan Selahaddin Eyyubi geri aldı."
  },
  {
   "id": "sb1989",
@@ -157962,7 +157962,7 @@
    "Pasinler"
   ],
   "answer": 0,
-  "explanation": "1243. Doğru cevap: Kösedağ."
+  "explanation": "Anadolu Selçuklu Devleti, 1243 Kösedağ Savaşı'nda Moğollara yenildi ve bu savaşla zayıflayarak yıkılış sürecine girdi."
  },
  {
   "id": "sb1990",
@@ -157977,7 +157977,7 @@
    "Safevi"
   ],
   "answer": 1,
-  "explanation": "Birlik. Doğru cevap: Osmanlı."
+  "explanation": "Anadolu'daki beylikleri sonunda birleştiren devlet Osmanlı Devleti'dir."
  },
  {
   "id": "sb1991",
@@ -158022,7 +158022,7 @@
    "Yavuz"
   ],
   "answer": 1,
-  "explanation": "Kanuni. Doğru cevap: I. Süleyman."
+  "explanation": "Osmanlı'da “Kanuni” lakaplı padişah I. (Kanuni) Süleyman'dır; yasalara önem verdiği için bu adı almıştır."
  },
  {
   "id": "sb1994",
@@ -158037,7 +158037,7 @@
    "Medeni hukuk"
   ],
   "answer": 4,
-  "explanation": "1876. Doğru cevap: Medeni hukuk."
+  "explanation": "Mecelle, Osmanlı'da medeni hukuk (özel hukuk) alanını düzenleyen kanun derlemesidir."
  },
  {
   "id": "sb1995",
@@ -158127,7 +158127,7 @@
    "İklimi"
   ],
   "answer": 1,
-  "explanation": "Demografi. Doğru cevap: Yaş ve cinsiyet dağılımını."
+  "explanation": "Nüfus piramidi, bir yerdeki nüfusun yaş ve cinsiyet dağılımını gösterir."
  },
  {
   "id": "sb2001",
@@ -158142,7 +158142,7 @@
    "Doğum, ölüm ve göç"
   ],
   "answer": 4,
-  "explanation": "Üç öğe. Doğru cevap: Doğum, ölüm ve göç."
+  "explanation": "Nüfus artış hızı, doğum, ölüm ve göç sayılarına bağlıdır."
  },
  {
   "id": "sb2002",
@@ -158157,7 +158157,7 @@
    "1000"
   ],
   "answer": 1,
-  "explanation": "1000/50. Doğru cevap: 20."
+  "explanation": "Nüfus yoğunluğu = nüfus / yüzölçümü = 1000 / 50 = 20 kişi/km²."
  },
  {
   "id": "sb2003",
@@ -158172,7 +158172,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "3000/100. Doğru cevap: 30."
+  "explanation": "Nüfus yoğunluğu = nüfus / yüzölçümü = 3000 / 100 = 30 kişi/km²."
  },
  {
   "id": "sb2004",
@@ -158187,7 +158187,7 @@
    "Kent nüfusunun artması"
   ],
   "answer": 4,
-  "explanation": "Kentleşme. Doğru cevap: Kent nüfusunun artması."
+  "explanation": "Kentleşme, kent nüfusunun artması ve kentlerin büyümesidir."
  },
  {
   "id": "sb2005",
@@ -158232,7 +158232,7 @@
    "İstanbul-Bursa"
   ],
   "answer": 2,
-  "explanation": "2009. Doğru cevap: Ankara ve Eskişehir."
+  "explanation": "Türkiye'de ilk hızlı tren 2009'da Ankara ile Eskişehir arasında hizmete girdi."
  },
  {
   "id": "sb2008",
@@ -158247,7 +158247,7 @@
    "Doğu ve Batı Anadolu"
   ],
   "answer": 1,
-  "explanation": "Boğaz altı. Doğru cevap: Avrupa ve Asya yakası."
+  "explanation": "Marmaray, İstanbul Boğazı'nın altından geçerek Avrupa ve Asya yakalarını birbirine bağlar."
  },
  {
   "id": "sb2009",
@@ -158262,7 +158262,7 @@
    "Tarım"
   ],
   "answer": 0,
-  "explanation": "Yeraltı. Doğru cevap: Maden."
+  "explanation": "Maden, yer altında bulunan ve çıkarılarak kullanılan bir doğal kaynaktır."
  },
  {
   "id": "sb2010",
@@ -158277,7 +158277,7 @@
    "Madencilik"
   ],
   "answer": 3,
-  "explanation": "Uludağ. Doğru cevap: Kış turizmi."
+  "explanation": "Kış turizmi, kar ve kayak gibi etkinlikleri kapsayan bir turizm türüdür. Uludağ örnektir."
  },
  {
   "id": "sb2011",
@@ -158292,7 +158292,7 @@
    "Alanya"
   ],
   "answer": 1,
-  "explanation": "Kayak. Doğru cevap: Erzurum (Palandöken)."
+  "explanation": "Erzurum'daki Palandöken, kayak yapılan bir kış turizmi merkezidir."
  },
  {
   "id": "sb2012",
@@ -158307,7 +158307,7 @@
    "Kars"
   ],
   "answer": 2,
-  "explanation": "Ege kıyısı. Doğru cevap: Bodrum."
+  "explanation": "Bodrum, Ege kıyısında yer alan bir kıyı (deniz) turizmi merkezidir."
  },
  {
   "id": "sb2013",
@@ -158322,7 +158322,7 @@
    "Hunlar"
   ],
   "answer": 0,
-  "explanation": "Tarım. Doğru cevap: Uygurlar."
+  "explanation": "Uygurlar, tarımla uğraşıp şehirler kurarak yerleşik hayata geçen ilk Türk topluluğudur."
  },
  {
   "id": "sb2014",
@@ -158337,7 +158337,7 @@
    "Bilge Kağan ve Kül Tigin"
   ],
   "answer": 4,
-  "explanation": "Orhun. Doğru cevap: Bilge Kağan ve Kül Tigin."
+  "explanation": "Orhun Abideleri, Göktürk hükümdarları Bilge Kağan ve kardeşi Kül Tigin adına dikilmiştir."
  },
  {
   "id": "sb2015",
@@ -158352,7 +158352,7 @@
    "Tonyukuk"
   ],
   "answer": 4,
-  "explanation": "Vezir. Doğru cevap: Tonyukuk."
+  "explanation": "Tonyukuk Yazıtı, Göktürk veziri Tonyukuk adına yazılmıştır."
  },
  {
   "id": "sb2016",
@@ -158367,7 +158367,7 @@
    "Karahanlı Türkçesi"
   ],
   "answer": 4,
-  "explanation": "Türkçe. Doğru cevap: Karahanlı Türkçesi."
+  "explanation": "Kutadgu Bilig, Karahanlı Türkçesiyle yazılmıştır."
  },
  {
   "id": "sb2017",
@@ -158382,7 +158382,7 @@
    "Sultan"
   ],
   "answer": 3,
-  "explanation": "Eğitim. Doğru cevap: Şehzade eğitimcisi."
+  "explanation": "Selçuklularda atabey, şehzadelerin eğitimiyle görevlendirilen kişidir."
  },
  {
   "id": "sb2018",
@@ -158397,7 +158397,7 @@
    "Darüşşifa"
   ],
   "answer": 3,
-  "explanation": "Han. Doğru cevap: Kervansaray (han)."
+  "explanation": "Anadolu Selçuklu döneminde kervanların konakladığı yapılara kervansaray (han) denir."
  },
  {
   "id": "sb2019",
@@ -158412,7 +158412,7 @@
    "Memlük"
   ],
   "answer": 0,
-  "explanation": "13. yüzyıl. Doğru cevap: Anadolu Selçuklu."
+  "explanation": "Sivas Gökmedrese, 13. yüzyılda Anadolu Selçuklu döneminde yapılmıştır."
  },
  {
   "id": "sb2020",
@@ -158427,7 +158427,7 @@
    "Söğüt, Bursa, Edirne, İstanbul"
   ],
   "answer": 4,
-  "explanation": "Sıra. Doğru cevap: Söğüt, Bursa, Edirne, İstanbul."
+  "explanation": "Osmanlı'nın başkentleri sırasıyla Söğüt, Bursa, Edirne ve İstanbul'dur."
  },
  {
   "id": "sb2021",
@@ -158472,7 +158472,7 @@
    "Yavuz Sultan Selim"
   ],
   "answer": 4,
-  "explanation": "1517. Doğru cevap: Yavuz Sultan Selim."
+  "explanation": "Halifelik 1517'de Mısır seferi sonrasında Yavuz Sultan Selim ile Osmanlılara geçti."
  },
  {
   "id": "sb2024",
@@ -158517,7 +158517,7 @@
    "1853-1856"
   ],
   "answer": 4,
-  "explanation": "Osmanlı-Rus. Doğru cevap: 1853-1856."
+  "explanation": "Kırım Savaşı 1853-1856 yılları arasında Osmanlı ile Rusya arasında yapıldı."
  },
  {
   "id": "sb2027",
@@ -158547,7 +158547,7 @@
    "Korunmuştur"
   ],
   "answer": 2,
-  "explanation": "Lozan. Doğru cevap: Kaldırılmıştır."
+  "explanation": "Kapitülasyonlar, 1923 Lozan Antlaşması ile kaldırılmıştır."
  },
  {
   "id": "sb2029",
@@ -158577,7 +158577,7 @@
    "Şükrü Saracoğlu"
   ],
   "answer": 3,
-  "explanation": "1938. Doğru cevap: İsmet İnönü."
+  "explanation": "Atatürk'ün ölümünden sonra 1938'de ikinci Cumhurbaşkanı İsmet İnönü oldu."
  },
  {
   "id": "sb2031",
@@ -158592,7 +158592,7 @@
    "Eleştirel olması"
   ],
   "answer": 4,
-  "explanation": "Sorgulayıcı. Doğru cevap: Eleştirel olması."
+  "explanation": "Felsefi düşünce her şeyi sorgular ve eleştirel bir tutum taşır."
  },
  {
   "id": "sb2032",
@@ -158607,7 +158607,7 @@
    "Epistemoloji"
   ],
   "answer": 0,
-  "explanation": "Ahlak. Doğru cevap: Etik."
+  "explanation": "Ahlak felsefesinin (etik) konusu “iyi nedir?” gibi doğru ve yanlış davranış sorularıdır."
  },
  {
   "id": "sb2033",
@@ -158622,7 +158622,7 @@
    "Aristoteles"
   ],
   "answer": 1,
-  "explanation": "Politeia. Doğru cevap: Platon."
+  "explanation": "“Devlet” (Politeia) adlı eser Platon'a aittir ve ideal devlet düzenini tartışır."
  },
  {
   "id": "sb2034",
@@ -158637,7 +158637,7 @@
    "Medine"
   ],
   "answer": 4,
-  "explanation": "632. Doğru cevap: Medine."
+  "explanation": "Hz. Muhammed 632'de Medine'de vefat etti."
  },
  {
   "id": "sb2035",
@@ -158652,7 +158652,7 @@
    "661"
   ],
   "answer": 1,
-  "explanation": "632. Doğru cevap: 632."
+  "explanation": "Hz. Muhammed 632 yılında vefat etti."
  },
  {
   "id": "sb2036",
@@ -158667,7 +158667,7 @@
    "Uhud"
   ],
   "answer": 2,
-  "explanation": "Cebel-i Nur. Doğru cevap: Hira."
+  "explanation": "İlk vahiy, Mekke yakınlarındaki Cebel-i Nur'da bulunan Hira Mağarası'nda geldi."
  },
  {
   "id": "sb2037",
@@ -158682,7 +158682,7 @@
    "Rüzgar"
   ],
   "answer": 2,
-  "explanation": "İç kuvvet. Doğru cevap: Deprem."
+  "explanation": "Deprem, yerin içindeki kuvvetlerin etkisiyle oluşur; bu yüzden iç kuvvettir."
  },
  {
   "id": "sb2038",
@@ -158697,7 +158697,7 @@
    "Deprem"
   ],
   "answer": 2,
-  "explanation": "Dış kuvvet. Doğru cevap: Akarsu aşındırması."
+  "explanation": "Akarsuların aşındırması, yerin dışındaki etkenlerle oluşan bir dış kuvvettir."
  },
  {
   "id": "sb2039",
@@ -158712,7 +158712,7 @@
    "İç kuvvet"
   ],
   "answer": 4,
-  "explanation": "Magma. Doğru cevap: İç kuvvet."
+  "explanation": "Volkanizma, yerin içindeki magmanın yüzeye çıkmasıdır ve iç kuvvetlerin etkisidir."
  },
  {
   "id": "sb2040",
@@ -158727,7 +158727,7 @@
    "Taşınma"
   ],
   "answer": 3,
-  "explanation": "Kıvrılma. Doğru cevap: Orojenez."
+  "explanation": "Dağ oluşumu olayına orojenez denir. Katmanların kıvrılması ve kırılmasıyla olur."
  },
  {
   "id": "sb2041",
@@ -158772,7 +158772,7 @@
    "Vadi"
   ],
   "answer": 3,
-  "explanation": "Akarsu ağzı. Doğru cevap: Delta."
+  "explanation": "Delta, akarsuyun denize döküldüğü yerde taşıdığı malzemeyi biriktirmesiyle oluşan birikim şeklidir."
  },
  {
   "id": "sb2044",
@@ -158787,7 +158787,7 @@
    "Moren"
   ],
   "answer": 2,
-  "explanation": "Kireç taşı. Doğru cevap: Düden."
+  "explanation": "Düden, kireç taşı bölgelerinde suyun çözünmesiyle oluşan karstik bir yer şeklidir."
  },
  {
   "id": "sb2045",
