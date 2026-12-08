@@ -286122,7 +286122,7 @@
    "Atomların 2 nötron alması"
   ],
   "answer": 0,
-  "explanation": "Kararlılık. Doğru cevap: Atomların son katmanında 8 elektron istemesi."
+  "explanation": "Oktet kuralına göre atomlar son katmanlarında 8 elektron bulunduğunda kararlı olur."
  },
  {
   "id": "fn4428",
@@ -286167,7 +286167,7 @@
    "Kök"
   ],
   "answer": 3,
-  "explanation": "Kloroplast. Doğru cevap: Yaprak."
+  "explanation": "Fotosentez en çok yaprakta, kloroplastlı hücrelerde gerçekleşir."
  },
  {
   "id": "fn4431",
@@ -286182,7 +286182,7 @@
    "Yaprak"
   ],
   "answer": 1,
-  "explanation": "Kıl kökler. Doğru cevap: Kök."
+  "explanation": "Su ve mineralleri kök (kök tüyleri) emer."
  },
  {
   "id": "fn4432",
@@ -286197,7 +286197,7 @@
    "Kök"
   ],
   "answer": 3,
-  "explanation": "Su buharı. Doğru cevap: Stoma."
+  "explanation": "Bitkilerde terleme yapraktaki stomalardan olur."
  },
  {
   "id": "fn4433",
@@ -286212,7 +286212,7 @@
    "Yalnız gübre"
   ],
   "answer": 3,
-  "explanation": "Su zorunlu. Doğru cevap: Su ve uygun sıcaklık."
+  "explanation": "Tohumun çimlenmesi için su, uygun sıcaklık ve oksijen gerekir; ışık ve toprak zorunlu değildir."
  },
  {
   "id": "fn4434",
@@ -286227,7 +286227,7 @@
    "Termotropizma"
   ],
   "answer": 0,
-  "explanation": "Suya. Doğru cevap: Hidrotropizma."
+  "explanation": "Kökün suya yönelmesine hidrotropizma denir."
  },
  {
   "id": "fn4435",
@@ -286257,7 +286257,7 @@
    "Köke"
   ],
   "answer": 0,
-  "explanation": "Ovaryum. Doğru cevap: Meyveye."
+  "explanation": "Döllenmeden sonra yumurtalık (ovaryum) meyveye dönüşür."
  },
  {
   "id": "fn4437",
@@ -286272,7 +286272,7 @@
    "Gövdeden"
   ],
   "answer": 0,
-  "explanation": "Ovül. Doğru cevap: Döllenmiş yumurtalardan (ovül)."
+  "explanation": "Tohum, döllenmiş ovülden gelişir."
  },
  {
   "id": "fn4438",
@@ -286302,7 +286302,7 @@
    "Sürüngenlerde"
   ],
   "answer": 3,
-  "explanation": "Suda. Doğru cevap: Balıklarda."
+  "explanation": "Balıklarda döllenme suda, vücut dışında olur (dış döllenme)."
  },
  {
   "id": "fn4440",
@@ -286317,7 +286317,7 @@
    "Toprakta"
   ],
   "answer": 0,
-  "explanation": "Plasenta. Doğru cevap: Rahimde."
+  "explanation": "Memelilerde embriyo anne rahminde gelişir."
  },
  {
   "id": "fn4441",
@@ -286332,7 +286332,7 @@
    "3"
   ],
   "answer": 0,
-  "explanation": "40 hafta. Doğru cevap: 9."
+  "explanation": "İnsanda gebelik yaklaşık 9 ay (40 hafta) sürer."
  },
  {
   "id": "fn4442",
@@ -286392,7 +286392,7 @@
    "15"
   ],
   "answer": 2,
-  "explanation": "G=m·g. Doğru cevap: 50."
+  "explanation": "G = m·g = 5·10 = 50 N."
  },
  {
   "id": "fn4446",
@@ -286437,7 +286437,7 @@
    "Gazlar"
   ],
   "answer": 0,
-  "explanation": "F=k·x. Doğru cevap: Yaylar."
+  "explanation": "Hooke yasası (F = k·x) yaylar gibi esnek cisimler için geçerlidir."
  },
  {
   "id": "fn4449",
@@ -286452,7 +286452,7 @@
    "m/N"
   ],
   "answer": 0,
-  "explanation": "k. Doğru cevap: N/m."
+  "explanation": "Yay sabiti k = F/x olduğundan birimi N/m'dir."
  },
  {
   "id": "fn4450",
@@ -286467,7 +286467,7 @@
    "Kütleye"
   ],
   "answer": 0,
-  "explanation": "T=2π√(L/g). Doğru cevap: İp uzunluğuna."
+  "explanation": "Basit sarkacın periyodu ip uzunluğuna ve yerçekimi ivmesine bağlıdır; kütleye bağlı değildir."
  },
  {
   "id": "fn4451",
@@ -286482,7 +286482,7 @@
    "Işığa"
   ],
   "answer": 3,
-  "explanation": "T=2π√(m/k). Doğru cevap: Kütle ve yay sabitine."
+  "explanation": "Kütle-yay sisteminde T = 2π√(m/k); periyot kütleye ve yay sabitine bağlıdır."
  },
  {
   "id": "fn4452",
@@ -286527,7 +286527,7 @@
    "Mekaniği ışığa"
   ],
   "answer": 3,
-  "explanation": "Fotovoltaik. Doğru cevap: Işık enerjisini elektrik enerjisine."
+  "explanation": "Güneş panelleri ışık enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn4455",
@@ -286557,7 +286557,7 @@
    "Güneş"
   ],
   "answer": 3,
-  "explanation": "Baraj. Doğru cevap: Suyun potansiyel enerjisi."
+  "explanation": "Hidroelektrik santralde barajdaki suyun potansiyel enerjisi elektriğe dönüşür."
  },
  {
   "id": "fn4457",
@@ -286602,7 +286602,7 @@
    "Su"
   ],
   "answer": 4,
-  "explanation": "H-O. Doğru cevap: Su."
+  "explanation": "Hidrojen bağı H ile F, O, N arasında oluşur; suda güçlüdür."
  },
  {
   "id": "fn4460",
@@ -286632,7 +286632,7 @@
    "Aynıdır"
   ],
   "answer": 0,
-  "explanation": "Buz yüzer. Doğru cevap: Daha küçüktür."
+  "explanation": "Buzun yoğunluğu sudan küçüktür; bu yüzden buz suda yüzer."
  },
  {
   "id": "fn4462",
@@ -286662,7 +286662,7 @@
    "Yalnız yağla"
   ],
   "answer": 1,
-  "explanation": "Elektrolit. Doğru cevap: Evet, iyonlar nedeniyle."
+  "explanation": "Tuz çözeltisinde serbest iyonlar vardır; elektriği iletir."
  },
  {
   "id": "fn4464",
@@ -286692,7 +286692,7 @@
    "Sesi elektriğe"
   ],
   "answer": 1,
-  "explanation": "Redoks. Doğru cevap: Kimyasal enerjiyi elektrik enerjisine."
+  "explanation": "Pil, kimyasal enerjiyi elektrik enerjisine çevirir."
  },
  {
   "id": "fn4466",
@@ -286707,7 +286707,7 @@
    "Metallerin kimyasal aşınmasını"
   ],
   "answer": 4,
-  "explanation": "Paslanma. Doğru cevap: Metallerin kimyasal aşınmasını."
+  "explanation": "Korozyon, metallerin çevresiyle tepkimeye girerek kimyasal aşınmasıdır."
  },
  {
   "id": "fn4467",
@@ -286722,7 +286722,7 @@
    "Suya batırma"
   ],
   "answer": 1,
-  "explanation": "Galvaniz. Doğru cevap: Boyama veya çinko kaplama."
+  "explanation": "Paslanmayı önlemek için demir boyanır veya çinko ile kaplanır (galvaniz)."
  },
  {
   "id": "fn4468",
@@ -286752,7 +286752,7 @@
    "Azot"
   ],
   "answer": 1,
-  "explanation": "CO zehirli. Doğru cevap: Karbonmonoksit."
+  "explanation": "Karbonmonoksit (CO) hava kirliliğine neden olan zehirli bir gazdır."
  },
  {
   "id": "fn4470",
@@ -286782,7 +286782,7 @@
    "Lizozom"
   ],
   "answer": 2,
-  "explanation": "Krebs. Doğru cevap: Mitokondri."
+  "explanation": "Glikozun oksijenle tam yıkımı mitokondride olur."
  },
  {
   "id": "fn4472",
@@ -286812,7 +286812,7 @@
    "Mayalar"
   ],
   "answer": 1,
-  "explanation": "Laktik asit. Doğru cevap: Bakteriler."
+  "explanation": "Yoğurt, süt şekerini laktik aside çeviren bakterilerle yapılır."
  },
  {
   "id": "fn4474",
@@ -286827,7 +286827,7 @@
    "Mantar ve bakteri"
   ],
   "answer": 0,
-  "explanation": "Mutualizm. Doğru cevap: Mantar ve alg."
+  "explanation": "Likenler mantar ve alg (veya siyanobakteri) ortak yaşamıdır."
  },
  {
   "id": "fn4475",
@@ -286842,7 +286842,7 @@
    "İki canlının karşılıklı yarar sağlaması"
   ],
   "answer": 4,
-  "explanation": "Ortak yaşam. Doğru cevap: İki canlının karşılıklı yarar sağlaması."
+  "explanation": "Mutualizmde iki canlı da karşılıklı yarar sağlar."
  },
  {
   "id": "fn4476",
@@ -286872,7 +286872,7 @@
    "Karşılıklı yarar"
   ],
   "answer": 0,
-  "explanation": "Yarar-nötr. Doğru cevap: Birinin yararlandığı diğerinin etkilenmediği ilişki."
+  "explanation": "Kommensalizmde bir canlı yarar sağlar, diğeri ne yarar ne zarar görür."
  },
  {
   "id": "fn4478",
@@ -286887,7 +286887,7 @@
    "Kommensalizm"
   ],
   "answer": 1,
-  "explanation": "Aynı niş. Doğru cevap: Rekabet."
+  "explanation": "Aynı kaynağı paylaşan canlılar arasındaki etkileşime rekabet denir."
  },
  {
   "id": "fn4479",
@@ -286917,7 +286917,7 @@
    "Fotosentez"
   ],
   "answer": 2,
-  "explanation": "CO2 verir. Doğru cevap: Solunum ve yanma."
+  "explanation": "Solunum ve yanma karbondioksiti atmosfere verir; fotosentez ise alır."
  },
  {
   "id": "fn4481",
@@ -286932,7 +286932,7 @@
    "Gövdede"
   ],
   "answer": 2,
-  "explanation": "Rhizobium. Doğru cevap: Baklagil köklerinde."
+  "explanation": "Azot bağlayan bakteriler baklagil köklerindeki nodüllerde yaşar."
  },
  {
   "id": "fn4482",
@@ -286962,7 +286962,7 @@
    "Orman kesilir"
   ],
   "answer": 2,
-  "explanation": "Doğa koruma. Doğru cevap: Koruma alanları oluşturulur."
+  "explanation": "Nesli tükenmekte olan türleri korumak için koruma alanları oluşturulur."
  },
  {
   "id": "fn4484",
@@ -286992,7 +286992,7 @@
    "Ampermetre"
   ],
   "answer": 2,
-  "explanation": "Derece. Doğru cevap: Termometre."
+  "explanation": "Sıcaklık termometreyle ölçülür."
  },
  {
   "id": "fn4486",
@@ -287007,7 +287007,7 @@
    "373"
   ],
   "answer": 1,
-  "explanation": "0 °C. Doğru cevap: 273."
+  "explanation": "Suyun donma noktası 0°C = 273 K'dir."
  },
  {
   "id": "fn4487",
@@ -287022,7 +287022,7 @@
    "273"
   ],
   "answer": 2,
-  "explanation": "0 K. Doğru cevap: −273."
+  "explanation": "Mutlak sıfır noktası −273°C'dir (0 K)."
  },
  {
   "id": "fn4488",
@@ -287052,7 +287052,7 @@
    "Aynı hızla"
   ],
   "answer": 1,
-  "explanation": "Su örneği. Doğru cevap: Daha geç ısınır."
+  "explanation": "Özısısı büyük madde aynı ısıyla daha geç ısınır."
  },
  {
   "id": "fn4490",
@@ -287067,7 +287067,7 @@
    "Q = m+c+ΔT"
   ],
   "answer": 2,
-  "explanation": "Isı formülü. Doğru cevap: Q = m·c·ΔT."
+  "explanation": "Alınan ısı Q = m·c·ΔT bağıntısıyla bulunur."
  },
  {
   "id": "fn4491",
@@ -287082,7 +287082,7 @@
    "Kütle artar"
   ],
   "answer": 0,
-  "explanation": "Gizli ısı. Doğru cevap: Isı hal değişimine harcanır."
+  "explanation": "Hâl değişiminde verilen ısı sıcaklığı değil, hâl değişimini sağlar; sıcaklık sabit kalır."
  },
  {
   "id": "fn4492",
@@ -287097,7 +287097,7 @@
    "Soğuma"
   ],
   "answer": 0,
-  "explanation": "Hacim artar. Doğru cevap: Isınma."
+  "explanation": "Genleşme maddelerin ısınınca hacminin artmasıdır."
  },
  {
   "id": "fn4493",
@@ -287142,7 +287142,7 @@
    "Strafor"
   ],
   "answer": 4,
-  "explanation": "Havalı yapı. Doğru cevap: Strafor."
+  "explanation": "Strafor ısıyı iyi iletmez; ısı yalıtkanıdır. Metaller iyi ısı iletkenidir."
  },
  {
   "id": "fn4496",
@@ -287157,7 +287157,7 @@
    "Propan ve bütan"
   ],
   "answer": 4,
-  "explanation": "Tüp gaz. Doğru cevap: Propan ve bütan."
+  "explanation": "LPG, propan ve bütan karışımıdır."
  },
  {
   "id": "fn4497",
@@ -287202,7 +287202,7 @@
    "Süzme"
   ],
   "answer": 1,
-  "explanation": "Sıvı-sıvı. Doğru cevap: Ayırma hunisi."
+  "explanation": "Yoğunlukları farklı birbirine karışmayan sıvılar ayırma hunisiyle ayrılır."
  },
  {
   "id": "fn4500",
@@ -287217,7 +287217,7 @@
    "Hacim"
   ],
   "answer": 3,
-  "explanation": "Tuz eldesi. Doğru cevap: Çözünürlük farkı."
+  "explanation": "Kristallendirme, maddelerin çözünürlük farkına dayanır."
  },
  {
   "id": "fn4501",
@@ -287232,7 +287232,7 @@
    "Alaşım"
   ],
   "answer": 0,
-  "explanation": "Filtre. Doğru cevap: Katı-sıvı karışımı."
+  "explanation": "Süzme, katı-sıvı karışımlarını (çözünmeyen katıyı) ayırır."
  },
  {
   "id": "fn4502",
@@ -287247,7 +287247,7 @@
    "Kum"
   ],
   "answer": 0,
-  "explanation": "Mürekkep. Doğru cevap: Renk maddelerini."
+  "explanation": "Kromatografi renk maddelerini (boyar maddeleri) ayırmak için kullanılır."
  },
  {
   "id": "fn4503",
@@ -287277,7 +287277,7 @@
    "Hep 100°C"
   ],
   "answer": 0,
-  "explanation": "Aralıkta. Doğru cevap: Sabit değildir."
+  "explanation": "Karışımların erime ve kaynama noktaları sabit değildir; saf maddelerde sabittir."
  },
  {
   "id": "fn4505",
@@ -287337,7 +287337,7 @@
    "Metalik olmaları"
   ],
   "answer": 3,
-  "explanation": "Oktet. Doğru cevap: Son katman dolu."
+  "explanation": "Soygazların son katmanı doludur; bu yüzden kararlıdırlar."
  },
  {
   "id": "fn4509",
@@ -287352,7 +287352,7 @@
    "CH3COOH"
   ],
   "answer": 3,
-  "explanation": "OH⁻. Doğru cevap: NaOH."
+  "explanation": "NaOH suda OH⁻ iyonu verir; bazdır. Diğerleri asittir."
  },
  {
   "id": "fn4510",
@@ -287382,7 +287382,7 @@
    "Yanma"
   ],
   "answer": 0,
-  "explanation": "Tuz ve su. Doğru cevap: Nötrleşme."
+  "explanation": "Asit ile bazın tepkimesine nötrleşme denir."
  },
  {
   "id": "fn4512",
@@ -287397,7 +287397,7 @@
    "CaCl2"
   ],
   "answer": 0,
-  "explanation": "Sofra tuzu. Doğru cevap: NaCl."
+  "explanation": "HCl + NaOH → NaCl + H2O. Oluşan tuz NaCl'dir."
  },
  {
   "id": "fn4513",
@@ -287457,7 +287457,7 @@
    "Yalnız iletim"
   ],
   "answer": 3,
-  "explanation": "Kemik, kan. Doğru cevap: Destek ve bağlantı."
+  "explanation": "Bağ doku vücutta destek ve bağlantı sağlar."
  },
  {
   "id": "fn4517",
@@ -287487,7 +287487,7 @@
    "Protein"
   ],
   "answer": 0,
-  "explanation": "%60-70. Doğru cevap: Su."
+  "explanation": "İnsan vücudunun yaklaşık %65-70'i sudur."
  },
  {
   "id": "fn4519",
@@ -287502,7 +287502,7 @@
    "Kasları yapmak"
   ],
   "answer": 1,
-  "explanation": "Glikoz. Doğru cevap: Enerji vermek."
+  "explanation": "Karbonhidratların temel görevi enerji vermektir."
  },
  {
   "id": "fn4520",
@@ -287517,7 +287517,7 @@
    "Vitaminler"
   ],
   "answer": 1,
-  "explanation": "Trigliserit. Doğru cevap: Gliserol ve yağ asitleri."
+  "explanation": "Yağlar gliserol ve yağ asitlerinden oluşur."
  },
  {
   "id": "fn4521",
@@ -287532,7 +287532,7 @@
    "Folik asit"
   ],
   "answer": 3,
-  "explanation": "A, D, E, K. Doğru cevap: A vitamini."
+  "explanation": "A vitamini yağda çözünür; C, B1, B12 ve folik asit suda çözünür."
  },
  {
   "id": "fn4522",
@@ -287562,7 +287562,7 @@
    "Kan pıhtılaşması"
   ],
   "answer": 4,
-  "explanation": "Pıhtı. Doğru cevap: Kan pıhtılaşması."
+  "explanation": "K vitamini kanın pıhtılaşmasıyla ilgilidir."
  },
  {
   "id": "fn4524",
@@ -287577,7 +287577,7 @@
    "Sarı"
   ],
   "answer": 2,
-  "explanation": "Lugol. Doğru cevap: Mavi-mor."
+  "explanation": "Nişasta, iyot çözeltisiyle mavi-mor renk verir."
  },
  {
   "id": "fn4525",
@@ -287607,7 +287607,7 @@
    "Yer değiştirmeyi"
   ],
   "answer": 4,
-  "explanation": "Alan = yol. Doğru cevap: Yer değiştirmeyi."
+  "explanation": "Hız-zaman grafiğinde eğrinin altındaki alan yer değiştirmeyi verir."
  },
  {
   "id": "fn4527",
