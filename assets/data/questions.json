@@ -295092,7 +295092,7 @@
    "Tuzludur"
   ],
   "answer": 0,
-  "explanation": "NH3. Doğru cevap: Baziktir."
+  "explanation": "Amonyak suda OH⁻ iyonu oluşturur; çözeltisi baziktir."
  },
  {
   "id": "fn5026",
@@ -295122,7 +295122,7 @@
    "Süt"
   ],
   "answer": 4,
-  "explanation": "Yağ ve su. Doğru cevap: Süt."
+  "explanation": "Süt, bir kolloit sistemdir (yağ damlacıkları sıvı içinde dağılmıştır)."
  },
  {
   "id": "fn5028",
@@ -295152,7 +295152,7 @@
    "Çürüme"
   ],
   "answer": 3,
-  "explanation": "Hızlı. Doğru cevap: Patlama."
+  "explanation": "Patlama çok hızlı gerçekleşen bir tepkimedir; paslanma, çürüme ve olgunlaşma yavaştır."
  },
  {
   "id": "fn5030",
@@ -295167,7 +295167,7 @@
    "Yanma"
   ],
   "answer": 0,
-  "explanation": "Saatlerce. Doğru cevap: Paslanma."
+  "explanation": "Paslanma yavaş gerçekleşen bir tepkimedir."
  },
  {
   "id": "fn5031",
@@ -295212,7 +295212,7 @@
    "Kokar"
   ],
   "answer": 0,
-  "explanation": "Osmoz. Doğru cevap: Mikrop gelişimini engeller."
+  "explanation": "Tuz ve şeker ortamın su aktivitesini düşürür; mikropların gelişmesini engeller."
  },
  {
   "id": "fn5034",
@@ -295227,7 +295227,7 @@
    "Ayrıştırıcılar"
   ],
   "answer": 2,
-  "explanation": "Besin yapar. Doğru cevap: Fotosentez yapanlar."
+  "explanation": "Üreticiler fotosentez yapıp kendi besinlerini üreten canlılardır."
  },
  {
   "id": "fn5035",
@@ -295242,7 +295242,7 @@
    "Ayrıştırıcı"
   ],
   "answer": 3,
-  "explanation": "Bitki yer. Doğru cevap: Birincil tüketici."
+  "explanation": "Otçullar bitkilerle beslenir; birincil tüketicidir."
  },
  {
   "id": "fn5036",
@@ -295257,7 +295257,7 @@
    "Ayrıştırıcı"
   ],
   "answer": 3,
-  "explanation": "Etçil. Doğru cevap: İkincil tüketici."
+  "explanation": "Zebra birincil tüketici, zebrayı yiyen aslan ikincil tüketicidir."
  },
  {
   "id": "fn5037",
@@ -295302,7 +295302,7 @@
    "Terleme"
   ],
   "answer": 3,
-  "explanation": "CO2 alınır. Doğru cevap: Fotosentez."
+  "explanation": "Fotosentez atmosferdeki karbondioksiti alır."
  },
  {
   "id": "fn5040",
@@ -295332,7 +295332,7 @@
    "Ozon oluşumu"
   ],
   "answer": 2,
-  "explanation": "CO2, CH4. Doğru cevap: Atmosferde ısıyı tutan gazlar."
+  "explanation": "Sera etkisi, atmosferdeki gazların (CO2, CH4 gibi) ısıyı tutmasının sonucudur."
  },
  {
   "id": "fn5042",
@@ -295347,7 +295347,7 @@
    "Yalnız gökyüzü"
   ],
   "answer": 1,
-  "explanation": "Ekosistem. Doğru cevap: Ormanlar ve göl canlıları."
+  "explanation": "Asit yağmurları ormanları ve göl canlılarını olumsuz etkiler."
  },
  {
   "id": "fn5043",
@@ -295392,7 +295392,7 @@
    "Kimyasal ilaç"
   ],
   "answer": 3,
-  "explanation": "Uğur böceği. Doğru cevap: Zararlıya karşı doğal düşman kullanmak."
+  "explanation": "Biyolojik savaşta zararlıya karşı doğal düşmanı kullanılır."
  },
  {
   "id": "fn5046",
@@ -295422,7 +295422,7 @@
    "Yağışlı"
   ],
   "answer": 1,
-  "explanation": "Permafrost. Doğru cevap: Çok soğuk ve donmuş toprak."
+  "explanation": "Tundrada hava çok soğuktur ve toprak yıl boyu donuk kalır."
  },
  {
   "id": "fn5048",
@@ -295467,7 +295467,7 @@
    "Guanin"
   ],
   "answer": 0,
-  "explanation": "A=T, G≡C. Doğru cevap: Timin."
+  "explanation": "DNA'da adenin timinle eşleşir."
  },
  {
   "id": "fn5051",
@@ -295842,7 +295842,7 @@
    "Emülsiyon"
   ],
   "answer": 2,
-  "explanation": "İyon içerir. Doğru cevap: Elektrolit."
+  "explanation": "Elektriği ileten sıvı çözeltilere elektrolit denir."
  },
  {
   "id": "fn5076",
@@ -296007,7 +296007,7 @@
    "Kütle x Hacim"
   ],
   "answer": 1,
-  "explanation": "d = m / V. Doğru cevap: Kütle / Hacim."
+  "explanation": "Yoğunluk d = kütle / hacim."
  },
  {
   "id": "fn5087",
@@ -296727,7 +296727,7 @@
    "Eşit"
   ],
   "answer": 3,
-  "explanation": "v = λ f. Doğru cevap: Ters orantılı."
+  "explanation": "v = λ·f olduğundan aynı hızda dalga boyu ile frekans ters orantılıdır."
  },
  {
   "id": "fn5135",
@@ -297327,7 +297327,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "2 x 1 + 16. Doğru cevap: 18."
+  "explanation": "H2O: 2·1 + 16 = 18 g/mol."
  },
  {
   "id": "fn5175",
@@ -297342,7 +297342,7 @@
    "44"
   ],
   "answer": 4,
-  "explanation": "12 + 2 x 16. Doğru cevap: 44."
+  "explanation": "CO2: 12 + 2·16 = 44 g/mol."
  },
  {
   "id": "fn5176",
@@ -297627,7 +297627,7 @@
    "Rüzgar"
   ],
   "answer": 4,
-  "explanation": "Tükenmez. Doğru cevap: Rüzgar."
+  "explanation": "Rüzgâr yenilenebilir bir enerji kaynağıdır; petrol, doğalgaz, uranyum ve kömür tükenir."
  },
  {
   "id": "fn5195",
@@ -297912,7 +297912,7 @@
    "Mutant"
   ],
   "answer": 2,
-  "explanation": "Melezdir. Doğru cevap: Heterozigot."
+  "explanation": "Aa, farklı alellere sahip olduğundan heterozigottur."
  },
  {
   "id": "fn5214",
@@ -297957,7 +297957,7 @@
    "18. kromozom eksik"
   ],
   "answer": 0,
-  "explanation": "Trizomi 21. Doğru cevap: 21. kromozomda fazlalık."
+  "explanation": "Down sendromu, 21. kromozomun fazladan bulunmasından (trizomi 21) kaynaklanır."
  },
  {
   "id": "fn5217",
@@ -298227,7 +298227,7 @@
    "CO2"
   ],
   "answer": 2,
-  "explanation": "Sud kostik. Doğru cevap: NaOH."
+  "explanation": "NaOH (kostik) güçlü ve aşındırıcı bir bazdır."
  },
  {
   "id": "fn5235",
@@ -298242,7 +298242,7 @@
    "0-100"
   ],
   "answer": 2,
-  "explanation": "7 nötrdür. Doğru cevap: 0-14."
+  "explanation": "pH skalası 0'dan 14'e kadardır."
  },
  {
   "id": "fn5236",
@@ -298287,7 +298287,7 @@
    "0"
   ],
   "answer": 0,
-  "explanation": "Nötrdür. Doğru cevap: 7."
+  "explanation": "25°C'de saf suyun pH değeri 7'dir."
  },
  {
   "id": "fn5239",
@@ -298332,7 +298332,7 @@
    "Üçlü bağ"
   ],
   "answer": 0,
-  "explanation": "Doymamıştır. Doğru cevap: Çift bağ."
+  "explanation": "Alkenlerde karbon atomları arasında çift bağ bulunur."
  },
  {
   "id": "fn5242",
@@ -298422,7 +298422,7 @@
    "Yön değiştirir"
   ],
   "answer": 0,
-  "explanation": "Eylemsizlik. Doğru cevap: Sabit hızla hareket eder veya durur."
+  "explanation": "Net kuvvet sıfırsa cisim durur ya da sabit hızla hareket eder (eylemsizlik)."
  },
  {
   "id": "fn5248",
@@ -298572,7 +298572,7 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "v = √(2gh). Doğru cevap: 14."
+  "explanation": "v = √(2gh) = √(2·10·10) = √200 ≈ 14 m/s."
  },
  {
   "id": "fn5258",
@@ -298602,7 +298602,7 @@
    "İlk düşey hıza"
   ],
   "answer": 4,
-  "explanation": "t = v/g. Doğru cevap: İlk düşey hıza."
+  "explanation": "Çıkış süresi t = v0y/g olduğundan ilk düşey hıza bağlıdır."
  },
  {
   "id": "fn5260",
@@ -299112,7 +299112,7 @@
    "35"
   ],
   "answer": 3,
-  "explanation": "7A grubu. Doğru cevap: 17."
+  "explanation": "Klorun atom numarası 17'dir."
  },
  {
   "id": "fn5294",
@@ -299172,7 +299172,7 @@
    "Karbondioksit"
   ],
   "answer": 4,
-  "explanation": "Süblimleşir. Doğru cevap: Karbondioksit."
+  "explanation": "Kuru buz katı karbondioksittir (CO2)."
  },
  {
   "id": "fn5298",
@@ -299187,7 +299187,7 @@
    "Çözücü"
   ],
   "answer": 1,
-  "explanation": "Girenlerdir. Doğru cevap: Reaktif."
+  "explanation": "Tepkimeye girenlere reaktif denir."
  },
  {
   "id": "fn5299",
@@ -299202,7 +299202,7 @@
    "Çözücü"
   ],
   "answer": 1,
-  "explanation": "Çıkanlardır. Doğru cevap: Ürün."
+  "explanation": "Tepkime sonunda oluşan maddelere ürün denir."
  },
  {
   "id": "fn5300",
@@ -299382,7 +299382,7 @@
    "760"
   ],
   "answer": 0,
-  "explanation": "1 atmosfer. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde açık hava basıncı 76 cmHg'dir."
  },
  {
   "id": "fn5312",
@@ -299922,7 +299922,7 @@
    "44"
   ],
   "answer": 1,
-  "explanation": "2 x 16. Doğru cevap: 32."
+  "explanation": "O2: 2·16 = 32 g/mol."
  },
  {
   "id": "fn5348",
@@ -299937,7 +299937,7 @@
    "28"
   ],
   "answer": 4,
-  "explanation": "2 x 14. Doğru cevap: 28."
+  "explanation": "N2: 2·14 = 28 g/mol."
  },
  {
   "id": "fn5349",
@@ -299967,7 +299967,7 @@
    "16"
   ],
   "answer": 4,
-  "explanation": "12 + 4 x 1. Doğru cevap: 16."
+  "explanation": "CH4: 12 + 4 = 16 g/mol."
  },
  {
   "id": "fn5351",
@@ -299982,7 +299982,7 @@
    "80"
   ],
   "answer": 0,
-  "explanation": "23 + 35,5. Doğru cevap: 58,5."
+  "explanation": "NaCl: 23 + 35,5 = 58,5 g/mol."
  },
  {
   "id": "fn5352",
@@ -299997,7 +299997,7 @@
    "Joule"
   ],
   "answer": 3,
-  "explanation": "mol / litre. Doğru cevap: Molarite."
+  "explanation": "Molarite (mol/L) bir derişim birimidir."
  },
  {
   "id": "fn5353",
@@ -300012,7 +300012,7 @@
    "Hacim yüzdesi"
   ],
   "answer": 2,
-  "explanation": "Yüzde ifade. Doğru cevap: 100 g çözeltideki çözünen kütlesini."
+  "explanation": "Kütlece yüzde derişim, 100 g çözeltide çözünen maddenin kütlesini gösterir."
  },
  {
   "id": "fn5354",
@@ -300162,7 +300162,7 @@
    "-Cl"
   ],
   "answer": 1,
-  "explanation": "Hidroksil. Doğru cevap: -OH."
+  "explanation": "Alkollerin fonksiyonel grubu –OH'tır."
  },
  {
   "id": "fn5364",
@@ -300192,7 +300192,7 @@
    "Laktik asit"
   ],
   "answer": 1,
-  "explanation": "CH3COOH. Doğru cevap: Asetik asit."
+  "explanation": "Sirkenin asidik maddesi asetik asittir."
  },
  {
   "id": "fn5366",
@@ -300297,7 +300297,7 @@
    "Toplam yol / toplam zaman"
   ],
   "answer": 4,
-  "explanation": "v = x/t. Doğru cevap: Toplam yol / toplam zaman."
+  "explanation": "Ortalama hız = toplam yol / toplam zaman."
  },
  {
   "id": "fn5373",
@@ -300417,7 +300417,7 @@
    "Kütle x hız"
   ],
   "answer": 0,
-  "explanation": "P = W/t. Doğru cevap: İş / zaman."
+  "explanation": "Güç = iş / zaman."
  },
  {
   "id": "fn5381",
@@ -300447,7 +300447,7 @@
    "Rengine"
   ],
   "answer": 3,
-  "explanation": "P = V x I. Doğru cevap: Gücüne."
+  "explanation": "Ampulün parlaklığı gücüne bağlıdır."
  },
  {
   "id": "fn5383",
@@ -300927,7 +300927,7 @@
    "O"
   ],
   "answer": 1,
-  "explanation": "Flor. Doğru cevap: F."
+  "explanation": "Flor 2. periyotta, 7A (halojen) grubundadır."
  },
  {
   "id": "fn5415",
@@ -301122,7 +301122,7 @@
    "Katının sıvıya"
   ],
   "answer": 3,
-  "explanation": "Isı verir. Doğru cevap: Gazın sıvıya dönüşmesi."
+  "explanation": "Yoğunlaşma, gazın sıvıya dönüşmesidir."
  },
  {
   "id": "fn5428",
@@ -301137,7 +301137,7 @@
    "Hiçbiri"
   ],
   "answer": 3,
-  "explanation": "Ekzotermik. Doğru cevap: Donma."
+  "explanation": "Donma ısı verir; süblimleşme, buharlaşma ve erime ısı alır."
  },
  {
   "id": "fn5429",
@@ -301152,7 +301152,7 @@
    "Kırağılaşma"
   ],
   "answer": 1,
-  "explanation": "Endotermik. Doğru cevap: Erime."
+  "explanation": "Erime ısı alır; donma, yoğunlaşma ve kırağılaşma ısı verir."
  },
  {
   "id": "fn5430",
@@ -301287,7 +301287,7 @@
    "Watt"
   ],
   "answer": 1,
-  "explanation": "dB. Doğru cevap: Desibel."
+  "explanation": "Ses şiddeti desibel (dB) ile ölçülür."
  },
  {
   "id": "fn5439",
@@ -301362,7 +301362,7 @@
    "Renklerine ayırır"
   ],
   "answer": 4,
-  "explanation": "Dispersiyon. Doğru cevap: Renklerine ayırır."
+  "explanation": "Prizma beyaz ışığı renklerine ayırır (ışık tayfı)."
  },
  {
   "id": "fn5444",
@@ -301827,7 +301827,7 @@
    "Belirli enerji katmanlarında"
   ],
   "answer": 4,
-  "explanation": "Yörüngeler. Doğru cevap: Belirli enerji katmanlarında."
+  "explanation": "Bohr modelinde elektronlar çekirdek çevresinde belirli enerji katmanlarında bulunur."
  },
  {
   "id": "fn5475",
@@ -301992,7 +301992,7 @@
    "Soygaz"
   ],
   "answer": 3,
-  "explanation": "d bloğu. Doğru cevap: B grupları."
+  "explanation": "Geçiş metalleri periyodik tabloda B gruplarındadır."
  },
  {
   "id": "fn5486",
@@ -302052,7 +302052,7 @@
    "Dış katmanları doludur"
   ],
   "answer": 4,
-  "explanation": "Kararlıdır. Doğru cevap: Dış katmanları doludur."
+  "explanation": "Soygazların son katmanı doludur; kararlı olduklarından tepkimeye isteksizdirler."
  },
  {
   "id": "fn5490",
@@ -302187,7 +302187,7 @@
    "Amorf"
   ],
   "answer": 3,
-  "explanation": "Çok sert. Doğru cevap: Kovalent ağ katısı."
+  "explanation": "Elmasta her karbon atomu dört komşuya bağlanır; kovalent ağ katısıdır."
  },
  {
   "id": "fn5499",
@@ -302247,7 +302247,7 @@
    "Hızı"
   ],
   "answer": 1,
-  "explanation": "F = k x. Doğru cevap: Yayın sertliğini."
+  "explanation": "Yay sabiti yayın sertliğini gösterir (N/m)."
  },
  {
   "id": "fn5503",
@@ -302262,7 +302262,7 @@
    "Ters orantılı"
   ],
   "answer": 1,
-  "explanation": "F = k.x. Doğru cevap: Doğru orantılı."
+  "explanation": "Hooke yasasında F = k·x olduğundan uzama kuvvetle doğru orantılıdır."
  },
  {
   "id": "fn5504",
@@ -302277,7 +302277,7 @@
    "Sürtünme kuvvetinin büyüklüğünü"
   ],
   "answer": 4,
-  "explanation": "F = μ N. Doğru cevap: Sürtünme kuvvetinin büyüklüğünü."
+  "explanation": "Sürtünme katsayısı sürtünme kuvvetinin büyüklüğünü etkiler (F = k·N)."
  },
  {
   "id": "fn5505",
@@ -302337,7 +302337,7 @@
    "Hızın birimi"
   ],
   "answer": 0,
-  "explanation": "T = 1/f. Doğru cevap: Bir tam turun süresi."
+  "explanation": "Periyot, bir tam turun veya titreşimin süresidir."
  },
  {
   "id": "fn5509",
@@ -302352,7 +302352,7 @@
    "Birim zamandaki tur sayısı"
   ],
   "answer": 4,
-  "explanation": "f = 1/T. Doğru cevap: Birim zamandaki tur sayısı."
+  "explanation": "Frekans, birim zamandaki (1 saniyedeki) tur veya titreşim sayısıdır."
  },
  {
   "id": "fn5510",
