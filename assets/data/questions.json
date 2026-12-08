@@ -274542,7 +274542,7 @@
    "Amino asit dizilişine"
   ],
   "answer": 4,
-  "explanation": "Gen bilgisi. Doğru cevap: Amino asit dizilişine."
+  "explanation": "Bir proteinin yapısını ve işlevini amino asit dizilişi belirler; bu dizilişi de DNA'daki gen kodlar."
  },
  {
   "id": "fn3656",
@@ -274572,7 +274572,7 @@
    "Kedi"
   ],
   "answer": 3,
-  "explanation": "1996. Doğru cevap: Koyun Dolly."
+  "explanation": "Yetişkin hücreden klonlanan ilk memeli, Dolly adlı koyundur (1996)."
  },
  {
   "id": "fn3658",
@@ -274587,7 +274587,7 @@
    "Hatalı geni düzeltmek"
   ],
   "answer": 4,
-  "explanation": "Tedavi. Doğru cevap: Hatalı geni düzeltmek."
+  "explanation": "Gen terapisi, hatalı geni düzeltmeyi ya da sağlam gen eklemeyi amaçlar."
  },
  {
   "id": "fn3659",
@@ -274602,7 +274602,7 @@
    "Guatr"
   ],
   "answer": 2,
-  "explanation": "Virüs. Doğru cevap: Kızamık."
+  "explanation": "Kızamık virüsle oluşan bir hastalıktır ve aşıyla önlenir. Astım, şeker, anemi ve guatr aşıyla önlenen hastalıklar değildir."
  },
  {
   "id": "fn3660",
@@ -274662,7 +274662,7 @@
    "300"
   ],
   "answer": 3,
-  "explanation": "Dinlenmede. Doğru cevap: 70-80."
+  "explanation": "Dinlenen sağlıklı bir yetişkinde kalp dakikada yaklaşık 70-80 kez atar."
  },
  {
   "id": "fn3664",
@@ -274677,7 +274677,7 @@
    "Kalp kasılırken basıncı"
   ],
   "answer": 4,
-  "explanation": "Sistolik. Doğru cevap: Kalp kasılırken basıncı."
+  "explanation": "Büyük tansiyon (sistolik), kalp kasılırken atardamarlardaki basıncı gösterir."
  },
  {
   "id": "fn3665",
@@ -274692,7 +274692,7 @@
    "Yüksek kan basıncı"
   ],
   "answer": 4,
-  "explanation": "Risk. Doğru cevap: Yüksek kan basıncı."
+  "explanation": "Hipertansiyon, yüksek kan basıncı demektir."
  },
  {
   "id": "fn3666",
@@ -274707,7 +274707,7 @@
    "C2H6"
   ],
   "answer": 4,
-  "explanation": "CnH2n+2. Doğru cevap: C2H6."
+  "explanation": "Alkanlar doymuş hidrokarbonlardır (CnH2n+2). C2H6 etandır, alkandır."
  },
  {
   "id": "fn3667",
@@ -274722,7 +274722,7 @@
    "C2H4"
   ],
   "answer": 4,
-  "explanation": "CnH2n. Doğru cevap: C2H4."
+  "explanation": "Alkenlerin genel formülü CnH2n'dir ve çift bağ taşır. C2H4 eten, yani alkendir."
  },
  {
   "id": "fn3668",
@@ -274737,7 +274737,7 @@
    "C2H6"
   ],
   "answer": 3,
-  "explanation": "CnH2n-2. Doğru cevap: C2H2."
+  "explanation": "Alkinlerin genel formülü CnH2n−2'dir ve üçlü bağ taşır. C2H2 etin, yani alkindir."
  },
  {
   "id": "fn3669",
@@ -274752,7 +274752,7 @@
    "C3H8"
   ],
   "answer": 1,
-  "explanation": "Aromatik. Doğru cevap: C6H6."
+  "explanation": "Benzenin formülü C6H6'dır; altı karbonlu halkalı bir bileşiktir."
  },
  {
   "id": "fn3670",
@@ -274767,7 +274767,7 @@
    "CH3COOH"
   ],
   "answer": 3,
-  "explanation": "Alkol. Doğru cevap: C2H5OH."
+  "explanation": "Etanolün (etil alkol) formülü C2H5OH'dir."
  },
  {
   "id": "fn3671",
@@ -274782,7 +274782,7 @@
    "C2H5OH"
   ],
   "answer": 1,
-  "explanation": "Odun alkolü. Doğru cevap: CH3OH."
+  "explanation": "Metanolün (metil alkol) formülü CH3OH'dir."
  },
  {
   "id": "fn3672",
@@ -274797,7 +274797,7 @@
    "CH3COOH"
   ],
   "answer": 4,
-  "explanation": "Sirke asidi. Doğru cevap: CH3COOH."
+  "explanation": "Asetik asidin (sirke asidi) formülü CH3COOH'dir."
  },
  {
   "id": "fn3673",
@@ -274812,7 +274812,7 @@
    "C6H6"
   ],
   "answer": 3,
-  "explanation": "Basit şeker. Doğru cevap: C6H12O6."
+  "explanation": "Glikozun formülü C6H12O6'dır."
  },
  {
   "id": "fn3674",
@@ -274827,7 +274827,7 @@
    "CH4"
   ],
   "answer": 1,
-  "explanation": "Çift şeker. Doğru cevap: C12H22O11."
+  "explanation": "Sakkaroz (sofra şekeri) C12H22O11 formülüne sahiptir."
  },
  {
   "id": "fn3675",
@@ -274872,7 +274872,7 @@
    "Halka içerir"
   ],
   "answer": 0,
-  "explanation": "Katı yağ. Doğru cevap: Çift bağ içermez."
+  "explanation": "Doymuş yağ asitlerinin karbon zincirinde çift bağ bulunmaz."
  },
  {
   "id": "fn3678",
@@ -274887,7 +274887,7 @@
    "Demir"
   ],
   "answer": 1,
-  "explanation": "Amino grubu. Doğru cevap: Azot."
+  "explanation": "Proteinlerin amino asitlerinde amino grubu (-NH2) bulunduğundan proteinler mutlaka azot içerir."
  },
  {
   "id": "fn3679",
@@ -274917,7 +274917,7 @@
    "Yağ"
   ],
   "answer": 2,
-  "explanation": "Kemik. Doğru cevap: Süt ürünleri."
+  "explanation": "Kalsiyum süt ve süt ürünlerinde bol bulunur; kemik ve diş yapısı için gereklidir."
  },
  {
   "id": "fn3681",
@@ -274947,7 +274947,7 @@
    "İlişkisiz"
   ],
   "answer": 1,
-  "explanation": "F=ma. Doğru cevap: Doğru orantılı."
+  "explanation": "F = m·a olduğundan kütle sabitken ivme kuvvetle doğru orantılıdır."
  },
  {
   "id": "fn3683",
@@ -274962,7 +274962,7 @@
    "Ters orantılı"
   ],
   "answer": 4,
-  "explanation": "a=F/m. Doğru cevap: Ters orantılı."
+  "explanation": "a = F/m olduğundan kuvvet sabitken ivme kütleyle ters orantılıdır."
  },
  {
   "id": "fn3684",
@@ -274992,7 +274992,7 @@
    "Azalır"
   ],
   "answer": 3,
-  "explanation": "Korunum. Doğru cevap: Korunur."
+  "explanation": "Dış kuvvet yoksa çarpışmada toplam momentum korunur."
  },
  {
   "id": "fn3686",
@@ -275007,7 +275007,7 @@
    "Rengine"
   ],
   "answer": 2,
-  "explanation": "g·sinθ. Doğru cevap: Eğim açısına."
+  "explanation": "Sürtünmesiz eğik düzlemde ivme g·sinθ'dır; eğim açısına bağlıdır."
  },
  {
   "id": "fn3687",
@@ -275022,7 +275022,7 @@
    "Daha yüksek"
   ],
   "answer": 1,
-  "explanation": "Ortalama. Doğru cevap: İkisi arasında."
+  "explanation": "Sıcak ve soğuk su karışınca denge sıcaklığı iki sıcaklığın arasında bir değerde olur."
  },
  {
   "id": "fn3688",
@@ -275037,7 +275037,7 @@
    "Daha ağır olan"
   ],
   "answer": 2,
-  "explanation": "ΔT=Q/mc. Doğru cevap: Özısısı küçük olan."
+  "explanation": "Q = m·c·ΔT bağıntısında Q ve m aynıysa özısısı (c) küçük olan maddenin sıcaklığı daha çok artar."
  },
  {
   "id": "fn3689",
@@ -275052,7 +275052,7 @@
    "Yoğunluğu azdır"
   ],
   "answer": 3,
-  "explanation": "4,18 J/g°C. Doğru cevap: Özısısı büyüktür."
+  "explanation": "Suyun özısısı büyüktür; sıcaklığını bir derece artırmak için çok ısı gerekir. Bu yüzden deniz geç ısınır."
  },
  {
   "id": "fn3690",
@@ -275082,7 +275082,7 @@
    "540"
   ],
   "answer": 3,
-  "explanation": "Gizli ısı. Doğru cevap: 80."
+  "explanation": "Buzun erime ısısı yaklaşık 80 cal/g'dır."
  },
  {
   "id": "fn3692",
@@ -275097,7 +275097,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Gizli ısı. Doğru cevap: 540."
+  "explanation": "Suyun buharlaşma ısısı yaklaşık 540 cal/g'dır."
  },
  {
   "id": "fn3693",
@@ -275127,7 +275127,7 @@
    "Hiçbiri"
   ],
   "answer": 3,
-  "explanation": "Üç besin. Doğru cevap: Karbonhidrat, protein ve yağı sindirir."
+  "explanation": "Pankreas özsuyu karbonhidrat, protein ve yağları sindiren enzimler içerir."
  },
  {
   "id": "fn3695",
@@ -275172,7 +275172,7 @@
    "Kan kılcalı"
   ],
   "answer": 2,
-  "explanation": "Yağ emilimi. Doğru cevap: Lenf kılcalı."
+  "explanation": "Yağ asitleri ve gliserol villusun lenf kılcalına geçer; amino asit ve glikoz kan kılcalına geçer."
  },
  {
   "id": "fn3698",
@@ -275217,7 +275217,7 @@
    "Kör bağırsak"
   ],
   "answer": 0,
-  "explanation": "Çıkış. Doğru cevap: Anüs."
+  "explanation": "Dışkı, sindirim sisteminin son açıklığı olan anüsten atılır."
  },
  {
   "id": "fn3701",
@@ -275247,7 +275247,7 @@
    "Boşaltım"
   ],
   "answer": 4,
-  "explanation": "Sistem. Doğru cevap: Boşaltım."
+  "explanation": "Böbrek taşı, boşaltım sisteminin sorunudur."
  },
  {
   "id": "fn3703",
@@ -275277,7 +275277,7 @@
    "Mesane"
   ],
   "answer": 3,
-  "explanation": "Glomerulus. Doğru cevap: Bowman kapsülü."
+  "explanation": "Nefronda kanın süzülmesi Bowman kapsülünde olur."
  },
  {
   "id": "fn3705",
@@ -275322,7 +275322,7 @@
    "Babadan (X veya Y)"
   ],
   "answer": 4,
-  "explanation": "Anne hep X. Doğru cevap: Babadan (X veya Y)."
+  "explanation": "Anne her zaman X verir; çocuğun cinsiyetini babanın verdiği X veya Y kromozomu belirler."
  },
  {
   "id": "fn3708",
@@ -275367,7 +275367,7 @@
    "Homozigot olduğunda"
   ],
   "answer": 4,
-  "explanation": "aa. Doğru cevap: Homozigot olduğunda."
+  "explanation": "Çekinik alel yalnızca homozigot çekinik (aa) durumda fenotipte görülür."
  },
  {
   "id": "fn3711",
@@ -275382,7 +275382,7 @@
    "1/2"
   ],
   "answer": 3,
-  "explanation": "Aa×Aa. Doğru cevap: 1/4."
+  "explanation": "Aa x Aa çaprazında çekinik fenotip (aa) olasılığı 1/4'tür."
  },
  {
   "id": "fn3712",
@@ -275427,7 +275427,7 @@
    "2,8,2"
   ],
   "answer": 1,
-  "explanation": "Sodyum. Doğru cevap: 2,8,1."
+  "explanation": "Atom numarası 11 ise 11 elektron vardır; dizilim 2, 8, 1'dir."
  },
  {
   "id": "fn3715",
@@ -275442,7 +275442,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "Klor. Doğru cevap: 7."
+  "explanation": "Atom numarası 17 (klor) için dizilim 2, 8, 7'dir; son katmanda 7 elektron bulunur."
  },
  {
   "id": "fn3716",
@@ -275457,7 +275457,7 @@
    "2,6"
   ],
   "answer": 4,
-  "explanation": "Oksijen. Doğru cevap: 2,6."
+  "explanation": "Atom numarası 8 (oksijen) için elektron dizilimi 2, 6'dır."
  },
  {
   "id": "fn3717",
@@ -275472,7 +275472,7 @@
    "3A"
   ],
   "answer": 1,
-  "explanation": "Kalsiyum. Doğru cevap: 2A."
+  "explanation": "Atom numarası 20 (kalsiyum) için dizilim 2, 8, 8, 2'dir; son katmanda 2 elektron olduğu için 2A grubundadır."
  },
  {
   "id": "fn3718",
@@ -275487,7 +275487,7 @@
    "PV = nT"
   ],
   "answer": 1,
-  "explanation": "Gaz yasası. Doğru cevap: PV = nRT."
+  "explanation": "İdeal gaz denklemi PV = nRT'dir."
  },
  {
   "id": "fn3719",
@@ -275502,7 +275502,7 @@
    "Değişmez"
   ],
   "answer": 3,
-  "explanation": "Gay-Lussac. Doğru cevap: Artar."
+  "explanation": "Sabit hacimde basınç mutlak sıcaklıkla doğru orantılıdır; sıcaklık artınca basınç artar."
  },
  {
   "id": "fn3720",
@@ -275532,7 +275532,7 @@
    "İletim"
   ],
   "answer": 4,
-  "explanation": "Temas. Doğru cevap: İletim."
+  "explanation": "Katıda ısı, parçacıklar arasında iletimle yayılır; metal kaşık iletimle ısınır."
  },
  {
   "id": "fn3722",
@@ -275547,7 +275547,7 @@
    "Donma"
   ],
   "answer": 2,
-  "explanation": "Hava akımı. Doğru cevap: Konveksiyon."
+  "explanation": "Petekle ısınan hava yükselir, soğuyan hava alçalır; ısınma ağırlıklı olarak konveksiyonla olur."
  },
  {
   "id": "fn3723",
@@ -275562,7 +275562,7 @@
    "Elektrik → hareket"
   ],
   "answer": 4,
-  "explanation": "Motor. Doğru cevap: Elektrik → hareket."
+  "explanation": "Elektrik motoru elektrik enerjisini hareket enerjisine çevirir."
  },
  {
   "id": "fn3724",
@@ -275577,7 +275577,7 @@
    "Kimyasal → ısı"
   ],
   "answer": 3,
-  "explanation": "Jeneratör. Doğru cevap: Hareket → elektrik."
+  "explanation": "Dinamo hareket enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn3725",
@@ -275592,7 +275592,7 @@
    "Elektrik → ışık"
   ],
   "answer": 1,
-  "explanation": "Fotovoltaik. Doğru cevap: Işık → elektrik."
+  "explanation": "Güneş pili ışık enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn3726",
@@ -275607,7 +275607,7 @@
    "Işık → elektrik"
   ],
   "answer": 2,
-  "explanation": "Akkor. Doğru cevap: Elektrik → ışık ve ısı."
+  "explanation": "Ampul elektrik enerjisini ışık ve ısı enerjisine çevirir."
  },
  {
   "id": "fn3727",
@@ -275622,7 +275622,7 @@
    "Nükleer"
   ],
   "answer": 3,
-  "explanation": "Metabolizma. Doğru cevap: Kimyasal enerji."
+  "explanation": "Besinler kimyasal enerji depolar."
  },
  {
   "id": "fn3728",
@@ -275637,7 +275637,7 @@
    "Kinetik"
   ],
   "answer": 3,
-  "explanation": "Yükseklik. Doğru cevap: Potansiyel enerji."
+  "explanation": "Barajda yüksekte tutulan su potansiyel enerjiye sahiptir."
  },
  {
   "id": "fn3729",
@@ -275652,7 +275652,7 @@
    "Ses"
   ],
   "answer": 3,
-  "explanation": "Deformasyon. Doğru cevap: Esneklik potansiyel enerjisi."
+  "explanation": "Gerilmiş yay esneklik potansiyel enerjisine sahiptir."
  },
  {
   "id": "fn3730",
@@ -275697,7 +275697,7 @@
    "Protein sentezi"
   ],
   "answer": 3,
-  "explanation": "ATP üretir. Doğru cevap: Hücresel solunum."
+  "explanation": "Mitokondri, hücresel solunumun yapıldığı ve ATP üretilen organeldir."
  },
  {
   "id": "fn3733",
@@ -275742,7 +275742,7 @@
    "Bitkiler"
   ],
   "answer": 0,
-  "explanation": "Prokaryot. Doğru cevap: Bakteriler alemi."
+  "explanation": "Bakteriler, kendi başlarına ayrı bir aleme (bakteriler alemi) aittir."
  },
  {
   "id": "fn3736",
@@ -275817,7 +275817,7 @@
    "Calvin döngüsü"
   ],
   "answer": 4,
-  "explanation": "Stromada. Doğru cevap: Calvin döngüsü."
+  "explanation": "Fotosentezde CO2, ışıktan bağımsız evrede (Calvin döngüsünde) kullanılır."
  },
  {
   "id": "fn3741",
@@ -275832,7 +275832,7 @@
    "Kloroplast"
   ],
   "answer": 1,
-  "explanation": "Oksijensiz. Doğru cevap: Sitoplazmada."
+  "explanation": "Glikoliz, hücre sitoplazmasında gerçekleşir."
  },
  {
   "id": "fn3742",
@@ -275907,7 +275907,7 @@
    "Adenin"
   ],
   "answer": 0,
-  "explanation": "A-T. Doğru cevap: Timin."
+  "explanation": "DNA'da adenin, timin ile eşleşir (A=T)."
  },
  {
   "id": "fn3747",
@@ -275922,7 +275922,7 @@
    "Timin"
   ],
   "answer": 1,
-  "explanation": "G-C. Doğru cevap: Sitozin."
+  "explanation": "Guanin, sitozin ile eşleşir (G≡C)."
  },
  {
   "id": "fn3748",
@@ -275937,7 +275937,7 @@
    "Protein"
   ],
   "answer": 3,
-  "explanation": "Çekirdekte. Doğru cevap: mRNA."
+  "explanation": "Transkripsiyon sonucunda mRNA oluşur."
  },
  {
   "id": "fn3749",
@@ -275997,7 +275997,7 @@
    "Oksijen"
   ],
   "answer": 0,
-  "explanation": "F. Doğru cevap: Flor."
+  "explanation": "En elektronegatif element flordur."
  },
  {
   "id": "fn3753",
@@ -276042,7 +276042,7 @@
    "İyonik"
   ],
   "answer": 4,
-  "explanation": "Sofra tuzu. Doğru cevap: İyonik."
+  "explanation": "NaCl, metal ile ametal arasında elektron aktarımıyla oluşan iyonik bağ içerir."
  },
  {
   "id": "fn3756",
