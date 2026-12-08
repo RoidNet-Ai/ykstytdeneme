@@ -176817,7 +176817,7 @@
    "Realizm"
   ],
   "answer": 0,
-  "explanation": "Pyrrhon. Doğru cevap: Septisizm (şüphecilik)."
+  "explanation": "Bilginin imkanini reddeden, kesin bilgiye ulasilamayacagini savunan gorus septisizmdir (suphecilik)."
  },
  {
   "id": "sb3247",
@@ -176832,7 +176832,7 @@
    "Berat"
   ],
   "answer": 2,
-  "explanation": "Ramazan. Doğru cevap: Kadir Gecesi."
+  "explanation": "Ilk vahiy, Ramazan ayinin 27. gecesi oldugu kabul edilen Kadir Gecesi'nde, Hira magarasinda baslamistir."
  },
  {
   "id": "sb3248",
@@ -176862,7 +176862,7 @@
    "Vahiy"
   ],
   "answer": 0,
-  "explanation": "Rebiülevvel. Doğru cevap: Hz. Peygamber'in doğumu."
+  "explanation": "Mevlit Kandili, Hz. Muhammed'in dogumunun yildonumudur; Rebiulevvel ayinin 12. gecesi kutlanir."
  },
  {
   "id": "sb3250",
@@ -176877,7 +176877,7 @@
    "Fetih"
   ],
   "answer": 1,
-  "explanation": "622. Doğru cevap: Hicret."
+  "explanation": "Hicri takvim, Hz. Muhammed ve ashabinin 622'de Mekke'den Medine'ye hicretini baslangic alir."
  },
  {
   "id": "sb3251",
@@ -176892,7 +176892,7 @@
    "Mescid-i Aksa"
   ],
   "answer": 2,
-  "explanation": "Hicret. Doğru cevap: Kuba Mescidi."
+  "explanation": "Islam tarihinde ilk mescit, hicret yolunda insa edilen Kuba Mescidi'dir (Medine yakinlari)."
  },
  {
   "id": "sb3252",
@@ -176907,7 +176907,7 @@
    "Cardiff"
   ],
   "answer": 1,
-  "explanation": "Thames. Doğru cevap: Londra."
+  "explanation": "Ingiltere'nin baskenti Londra'dir."
  },
  {
   "id": "sb3253",
@@ -176922,7 +176922,7 @@
    "Chicago"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Washington D.C.."
+  "explanation": "ABD'nin baskenti Washington D.C.'dir; New York en buyuk sehri olsa da baskent degildir."
  },
  {
   "id": "sb3254",
@@ -176937,7 +176937,7 @@
    "Varna"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Sofya."
+  "explanation": "Bulgaristan'in baskenti Sofya'dir."
  },
  {
   "id": "sb3255",
@@ -176952,7 +176952,7 @@
    "Poznan"
   ],
   "answer": 1,
-  "explanation": "Başkent. Doğru cevap: Varşova."
+  "explanation": "Polonya'nin baskenti Varsova'dir."
  },
  {
   "id": "sb3256",
@@ -176967,7 +176967,7 @@
    "Eindhoven"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Amsterdam."
+  "explanation": "Hollanda'nin baskenti Amsterdam'dir; hukumet merkezi ise Lahey'dedir."
  },
  {
   "id": "sb3257",
@@ -176982,7 +176982,7 @@
    "Lozan"
   ],
   "answer": 1,
-  "explanation": "Başkent. Doğru cevap: Bern."
+  "explanation": "Isvicre'nin baskenti Bern'dir; Cenevre ve Zurih onemli ama baskent degildir."
  },
  {
   "id": "sb3258",
@@ -176997,7 +176997,7 @@
    "Graz"
   ],
   "answer": 0,
-  "explanation": "Başkent. Doğru cevap: Viyana."
+  "explanation": "Avusturya'nin baskenti Viyana'dir."
  },
  {
   "id": "sb3259",
@@ -177012,7 +177012,7 @@
    "Coimbra"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Lizbon."
+  "explanation": "Portekiz'in baskenti Lizbon'dur."
  },
  {
   "id": "sb3260",
@@ -177027,7 +177027,7 @@
    "Stockholm"
   ],
   "answer": 3,
-  "explanation": "Başkent. Doğru cevap: Oslo."
+  "explanation": "Norvec'in baskenti Oslo'dur."
  },
  {
   "id": "sb3261",
@@ -177042,7 +177042,7 @@
    "Oslo"
   ],
   "answer": 1,
-  "explanation": "Başkent. Doğru cevap: Stockholm."
+  "explanation": "Isvec'in baskenti Stockholm'dur."
  },
  {
   "id": "sb3262",
@@ -177057,7 +177057,7 @@
    "Duşanbe"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Astana."
+  "explanation": "Kazakistan'in baskenti Astana'dir (bir donem Nur-Sultan olarak anildi)."
  },
  {
   "id": "sb3263",
@@ -177072,7 +177072,7 @@
    "Taşkent"
   ],
   "answer": 4,
-  "explanation": "Başkent. Doğru cevap: Taşkent."
+  "explanation": "Ozbekistan'in baskenti Taskent'tir."
  },
  {
   "id": "sb3264",
@@ -177087,7 +177087,7 @@
    "Bab-ı Ali"
   ],
   "answer": 1,
-  "explanation": "Topkapı. Doğru cevap: Kubbealtı."
+  "explanation": "Osmanli'da divan toplantilari Topkapi Sarayi'ndaki Kubbealti'nda yapilirdi."
  },
  {
   "id": "sb3265",
@@ -177102,7 +177102,7 @@
    "Enderun"
   ],
   "answer": 4,
-  "explanation": "Devşirme. Doğru cevap: Enderun."
+  "explanation": "Osmanli'da saray okuluna Enderun denir; devsirme cocuklari burada devlet adami olarak yetistirilirdi."
  },
  {
   "id": "sb3266",
@@ -177117,7 +177117,7 @@
    "Rüştiye"
   ],
   "answer": 2,
-  "explanation": "Mahalle. Doğru cevap: Sıbyan mektebi."
+  "explanation": "Osmanli'da ilkogretim duzeyindeki okullara sibyan mektebi denirdi."
  },
  {
   "id": "sb3267",
@@ -177132,7 +177132,7 @@
    "Medrese yalnız"
   ],
   "answer": 0,
-  "explanation": "19. yy. Doğru cevap: Darülfünun."
+  "explanation": "Osmanli'da universite benzeri ilk yuksekogretim kurumu, 1863'te acilan Darulfunun'dur."
  },
  {
   "id": "sb3268",
@@ -177147,7 +177147,7 @@
    "1928"
   ],
   "answer": 3,
-  "explanation": "Takvim. Doğru cevap: 1926."
+  "explanation": "Miladi takvim Turkiye'de 1926'da kabul edildi; takvim, saat ve olculerde batili sisteme gecildi."
  },
  {
   "id": "sb3269",
@@ -177177,7 +177177,7 @@
    "Yalnız madde"
   ],
   "answer": 0,
-  "explanation": "Ontoloji. Doğru cevap: Var olan her şey."
+  "explanation": "Felsefede varlik, var olan her seyi kapsar; maddi ve dusunsel tum olgulari ifade eder."
  },
  {
   "id": "sb3271",
@@ -177192,7 +177192,7 @@
    "Ontoloji"
   ],
   "answer": 3,
-  "explanation": "Değer. Doğru cevap: Aksiyoloji."
+  "explanation": "Degerlerin felsefesi aksiyolojidir; iyi, guzel, dogru gibi degerleri konu alir."
  },
  {
   "id": "sb3272",
@@ -177207,7 +177207,7 @@
    "Faiz"
   ],
   "answer": 4,
-  "explanation": "Haram. Doğru cevap: Faiz."
+  "explanation": "Islam'da faiz (riba) kesin olarak yasaklanmistir; helal kazanc emek, ticaret ve uretimle saglanir."
  },
  {
   "id": "sb3273",
@@ -177222,7 +177222,7 @@
    "Muhteşem"
   ],
   "answer": 4,
-  "explanation": "Batıda. Doğru cevap: Muhteşem."
+  "explanation": "Kanuni Sultan Suleyman, Batili kaynaklarda 'Muhtesem Suleyman' (Suleiman the Magnificent) unvaniyla anilir."
  },
  {
   "id": "sb3274",
@@ -177237,7 +177237,7 @@
    "Fatih"
   ],
   "answer": 1,
-  "explanation": "16. yy. Doğru cevap: Kanuni dönemi."
+  "explanation": "Osmanli Devleti en genis sinirlarina Kanuni Sultan Suleyman doneminde ulasti."
  },
  {
   "id": "sb3275",
@@ -177252,7 +177252,7 @@
    "Mısır"
   ],
   "answer": 4,
-  "explanation": "1517. Doğru cevap: Mısır."
+  "explanation": "Ridaniye Savasi (1517) sonunda Misir Osmanli topraklarina katildi; halifelik Osmanlilara gecti."
  },
  {
   "id": "sb3276",
@@ -177267,7 +177267,7 @@
    "II. Bayezid"
   ],
   "answer": 2,
-  "explanation": "1522. Doğru cevap: Kanuni."
+  "explanation": "Rodos, 1522'de Kanuni Sultan Suleyman doneminde fethedildi."
  },
  {
   "id": "sb3277",
@@ -177282,7 +177282,7 @@
    "Orhan"
   ],
   "answer": 2,
-  "explanation": "1521. Doğru cevap: Kanuni."
+  "explanation": "Belgrad, 1521'de Kanuni Sultan Suleyman doneminde fethedildi."
  },
  {
   "id": "sb3278",
@@ -177297,7 +177297,7 @@
    "III. Murad"
   ],
   "answer": 3,
-  "explanation": "1571. Doğru cevap: II. Selim."
+  "explanation": "Kibris, 1571'de II. Selim doneminde Venediklilerden alindi."
  },
  {
   "id": "sb3279",
@@ -177312,7 +177312,7 @@
    "V. Mehmed"
   ],
   "answer": 2,
-  "explanation": "1922. Doğru cevap: VI. Mehmed (Vahdettin)."
+  "explanation": "Osmanli Devleti'nin son padisahi VI. Mehmed Vahdettin'dir."
  },
  {
   "id": "sb3280",
@@ -177327,7 +177327,7 @@
    "II. Abdülmecid"
   ],
   "answer": 4,
-  "explanation": "1924. Doğru cevap: II. Abdülmecid."
+  "explanation": "Son halife II. Abdulmecid'dir; 1924'te halifeligin kaldirilmasiyla yurt disina gonderildi."
  },
  {
   "id": "sb3281",
@@ -177342,7 +177342,7 @@
    "Antlaşmayla"
   ],
   "answer": 2,
-  "explanation": "1922. Doğru cevap: TBMM kararıyla."
+  "explanation": "Saltanat, 1 Kasim 1922'de TBMM karariyla kaldirildi."
  },
  {
   "id": "sb3282",
@@ -177357,7 +177357,7 @@
    "Rauf Orbay"
   ],
   "answer": 1,
-  "explanation": "1923. Doğru cevap: İsmet İnönü."
+  "explanation": "Lozan Baris Konferansi'nda Turk heyetine Ismet Inonu baskanlik etti."
  },
  {
   "id": "sb3283",
@@ -177372,7 +177372,7 @@
    "Meclis"
   ],
   "answer": 2,
-  "explanation": "Bağımsızlık. Doğru cevap: Kapitülasyonlar."
+  "explanation": "Lozan Antlasmasi (1923) ile kapitulasyonlar tamamen kaldirildi; bagimsizligimiz uluslararasi alanda tescil edildi."
  },
  {
   "id": "sb3284",
@@ -177387,7 +177387,7 @@
    "Korsika"
   ],
   "answer": 0,
-  "explanation": "İtalya. Doğru cevap: Sicilya."
+  "explanation": "Akdeniz'in en buyuk adasi Sicilya'dir (Italya)."
  },
  {
   "id": "sb3285",
@@ -177417,7 +177417,7 @@
    "Pasifik"
   ],
   "answer": 4,
-  "explanation": "Adalar. Doğru cevap: Pasifik."
+  "explanation": "Japonya, Buyuk Okyanus'ta (Pasifik) yer alan bir ada ulkesidir."
  },
  {
   "id": "sb3287",
@@ -177432,7 +177432,7 @@
    "Atlas"
   ],
   "answer": 2,
-  "explanation": "ABD. Doğru cevap: Pasifik."
+  "explanation": "Hawaii takimadalari Buyuk Okyanus'un (Pasifik) ortasinda yer alir."
  },
  {
   "id": "sb3288",
@@ -177447,7 +177447,7 @@
    "Pasifik"
   ],
   "answer": 3,
-  "explanation": "İspanya. Doğru cevap: Atlas."
+  "explanation": "Kanarya Adalari, Atlas Okyanusu'nda, Afrika'nin kuzeybati aciklarindadir (Ispanya'ya bagli)."
  },
  {
   "id": "sb3289",
@@ -177462,7 +177462,7 @@
    "Arktik"
   ],
   "answer": 3,
-  "explanation": "Adalar. Doğru cevap: Hint Okyanusu."
+  "explanation": "Maldivler, Hint Okyanusu'nda yer alan bir ada ulkesidir."
  },
  {
   "id": "sb3290",
@@ -177477,7 +177477,7 @@
    "Atlas"
   ],
   "answer": 4,
-  "explanation": "Karayipler. Doğru cevap: Atlas."
+  "explanation": "Bahamalar, Atlas Okyanusu'nda, Karayipler'in kuzeyinde yer alir."
  },
  {
   "id": "sb3291",
@@ -177492,7 +177492,7 @@
    "Güney"
   ],
   "answer": 4,
-  "explanation": "Kutup. Doğru cevap: Güney."
+  "explanation": "Antarktika, Guney Yarimkure'de, Guney Kutbu cevresinde yer alir."
  },
  {
   "id": "sb3292",
@@ -177507,7 +177507,7 @@
    "Kiel"
   ],
   "answer": 3,
-  "explanation": "1869. Doğru cevap: Süveyş Kanalı."
+  "explanation": "Afrika kitasini Asya'dan Suveys Kanali ayirir; Akdeniz ile Kizildeniz'i birlestirir."
  },
  {
   "id": "sb3293",
@@ -177522,7 +177522,7 @@
    "Pasifik ve Hint"
   ],
   "answer": 1,
-  "explanation": "1914. Doğru cevap: Atlas ve Pasifik."
+  "explanation": "Panama Kanali, Atlas Okyanusu ile Buyuk Okyanus'u birlestirir."
  },
  {
   "id": "sb3294",
@@ -177552,7 +177552,7 @@
    "Platon"
   ],
   "answer": 2,
-  "explanation": "18. yy. Doğru cevap: Voltaire."
+  "explanation": "Voltaire, Aydinlanma Cagi'nin onde gelen Fransiz filozoflarindandir; dusunce ozgurlugunu savunur."
  },
  {
   "id": "sb3296",
@@ -177567,7 +177567,7 @@
    "Pozitivizm"
   ],
   "answer": 2,
-  "explanation": "Kapital. Doğru cevap: Tarihsel materyalizm."
+  "explanation": "Karl Marx, tarihsel materyalizmin kurucusudur; tarihi ekonomik uretim iliskileriyle aciklar."
  },
  {
   "id": "sb3297",
@@ -177597,7 +177597,7 @@
    "Küfür"
   ],
   "answer": 3,
-  "explanation": "Temel. Doğru cevap: Tevhid."
+  "explanation": "Allah'in birligine inanmaya tevhid denir; Islam inancinin temelidir."
  },
  {
   "id": "sb3299",
@@ -177612,7 +177612,7 @@
    "Moğollar"
   ],
   "answer": 2,
-  "explanation": "1176. Doğru cevap: Bizans."
+  "explanation": "Miryokefalon Savasi (1176), Anadolu Selcuklulari ile Bizans Imparatorlugu arasinda yapildi."
  },
  {
   "id": "sb3300",
@@ -177627,7 +177627,7 @@
    "Bizans"
   ],
   "answer": 3,
-  "explanation": "1243. Doğru cevap: Moğollar."
+  "explanation": "Kosedag Savasi (1243), Anadolu Selcuklulari ile Mogollar arasinda yapildi; Mogol zaferiyle sonuclandi."
  },
  {
   "id": "sb3301",
@@ -177642,7 +177642,7 @@
    "II. Murat"
   ],
   "answer": 3,
-  "explanation": "1453. Doğru cevap: II. Mehmed."
+  "explanation": "Istanbul'u 1453'te fetheden padisah II. Mehmed'dir (Fatih Sultan Mehmed)."
  },
  {
   "id": "sb3302",
@@ -177657,7 +177657,7 @@
    "Yavuz Sultan Selim"
   ],
   "answer": 4,
-  "explanation": "1517. Doğru cevap: Yavuz Sultan Selim."
+  "explanation": "Misir Seferi'ni 1516-1517'de Yavuz Sultan Selim yapti; Mercidabik ve Ridaniye zaferleriyle Misir alindi."
  },
  {
   "id": "sb3303",
@@ -177672,7 +177672,7 @@
    "Kanuni Sultan Süleyman"
   ],
   "answer": 4,
-  "explanation": "1526. Doğru cevap: Kanuni Sultan Süleyman."
+  "explanation": "Mohac Savasi (1526), Kanuni Sultan Suleyman doneminde yapildi."
  },
  {
   "id": "sb3304",
@@ -177687,7 +177687,7 @@
    "Kılıç Ali Paşa"
   ],
   "answer": 1,
-  "explanation": "1538. Doğru cevap: Barbaros Hayreddin Paşa."
+  "explanation": "Preveze Deniz Savasi'nda (1538) Osmanli donanmasini Barbaros Hayreddin Pasa yonetti; Akdeniz Turk golu haline geldi."
  },
  {
   "id": "sb3305",
@@ -177732,7 +177732,7 @@
    "Büyük Okyanus"
   ],
   "answer": 4,
-  "explanation": "Pasifik. Doğru cevap: Büyük Okyanus."
+  "explanation": "Dunyanin en buyuk okyanusu Buyuk Okyanus'tur (Pasifik)."
  },
  {
   "id": "sb3308",
@@ -177747,7 +177747,7 @@
    "Kuzey Amerika"
   ],
   "answer": 2,
-  "explanation": "Yüzölçümü. Doğru cevap: Asya."
+  "explanation": "Dunyanin en buyuk kitasi Asya'dir; hem yuzolcumu hem nufus bakimindan en buyuktur."
  },
  {
   "id": "sb3309",
@@ -177837,7 +177837,7 @@
    "Pragmatizm"
   ],
   "answer": 1,
-  "explanation": "Descartes. Doğru cevap: Rasyonalizm."
+  "explanation": "Akil yoluyla dogru bilgiye ulasilabilecegini savunan gorus rasyonalizmdir (akilcilik)."
  },
  {
   "id": "sb3315",
@@ -177852,7 +177852,7 @@
    "Idealizm"
   ],
   "answer": 1,
-  "explanation": "Locke, Hume. Doğru cevap: Empirizm."
+  "explanation": "Deney ve gozlemi bilginin temel kaynagi sayan gorus empirizmdir (deneycilik)."
  },
  {
   "id": "sb3316",
@@ -177897,7 +177897,7 @@
    "Medine"
   ],
   "answer": 4,
-  "explanation": "622. Doğru cevap: Medine."
+  "explanation": "Hz. Muhammed, 622'de Mekke'den Medine'ye hicret etti."
  },
  {
   "id": "sb3319",
@@ -177972,7 +177972,7 @@
    "Kaşgarlı Mahmut"
   ],
   "answer": 0,
-  "explanation": "1893. Doğru cevap: Vilhelm Thomsen."
+  "explanation": "Orhun Yazitlari'ni 1893'te Danimarkali bilim insani Vilhelm Thomsen okudu."
  },
  {
   "id": "sb3324",
