@@ -162462,7 +162462,7 @@
    "Abdülhamid"
   ],
   "answer": 0,
-  "explanation": "1808. Doğru cevap: II. Mahmud."
+  "explanation": "Sened-i İttifak 1808'de II. Mahmud döneminde, ayanlarla merkezi yönetim arasında imzalanmıştır."
  },
  {
   "id": "sb2290",
@@ -162507,7 +162507,7 @@
    "Zenon"
   ],
   "answer": 2,
-  "explanation": "Bahçe. Doğru cevap: Epikür."
+  "explanation": "Haz (zevk) felsefesi, Epikür'ün kurduğu Epikürcülüktür."
  },
  {
   "id": "sb2293",
@@ -162522,7 +162522,7 @@
    "Mistik"
   ],
   "answer": 1,
-  "explanation": "Eleştiri. Doğru cevap: Eleştirel."
+  "explanation": "Kant, aklın sınırlarını sorguladığı için bilgi anlayışı eleştirel (kritik) olarak adlandırılır."
  },
  {
   "id": "sb2294",
@@ -162537,7 +162537,7 @@
    "İnanç"
   ],
   "answer": 1,
-  "explanation": "Sonuç. Doğru cevap: Faydalılık."
+  "explanation": "Pragmatizmde bir düşüncenin doğruluğu, işe yarayıp yaramamasına, yani faydalılığına bağlıdır."
  },
  {
   "id": "sb2295",
@@ -162552,7 +162552,7 @@
    "Akıl her şey"
   ],
   "answer": 3,
-  "explanation": "Sartre. Doğru cevap: Varoluş özden önce gelir."
+  "explanation": "Varoluşçulukta temel ilke “varoluş özden önce gelir” ilkesidir."
  },
  {
   "id": "sb2296",
@@ -162567,7 +162567,7 @@
    "622"
   ],
   "answer": 1,
-  "explanation": "Hicri 2. Doğru cevap: 624."
+  "explanation": "Bedir Savaşı 624'te yapılmıştır."
  },
  {
   "id": "sb2297",
@@ -162582,7 +162582,7 @@
    "632"
   ],
   "answer": 0,
-  "explanation": "Hicri 8. Doğru cevap: 630."
+  "explanation": "Mekke 630'da fethedilmiştir."
  },
  {
   "id": "sb2298",
@@ -162612,7 +162612,7 @@
    "Hz. Ömer"
   ],
   "answer": 2,
-  "explanation": "Ebu Bekir. Doğru cevap: Hz. Ebu Bekir."
+  "explanation": "Dört büyük halifenin ilki Hz. Ebu Bekir'dir."
  },
  {
   "id": "sb2300",
@@ -162627,7 +162627,7 @@
    "Türkçe"
   ],
   "answer": 1,
-  "explanation": "Arapça. Doğru cevap: Arapça."
+  "explanation": "Kur'an-ı Kerim Arapça indirilmiştir."
  },
  {
   "id": "sb2301",
@@ -162642,7 +162642,7 @@
    "Kuzey ve Doğu"
   ],
   "answer": 4,
-  "explanation": "Konum. Doğru cevap: Kuzey ve Doğu."
+  "explanation": "Türkiye, Ekvator'un kuzeyinde ve başlangıç meridyeninin doğusunda yer alır: Kuzey ve Doğu yarım küre."
  },
  {
   "id": "sb2302",
@@ -162657,7 +162657,7 @@
    "20°-30° K"
   ],
   "answer": 2,
-  "explanation": "Orta kuşak. Doğru cevap: 36°-42° K."
+  "explanation": "Türkiye yaklaşık 36° ile 42° kuzey enlemleri arasındadır."
  },
  {
   "id": "sb2303",
@@ -162672,7 +162672,7 @@
    "10°-20° D"
   ],
   "answer": 2,
-  "explanation": "Doğu. Doğru cevap: 26°-45° D."
+  "explanation": "Türkiye yaklaşık 26° ile 45° doğu boylamları arasındadır."
  },
  {
   "id": "sb2304",
@@ -162687,7 +162687,7 @@
    "19"
   ],
   "answer": 4,
-  "explanation": "45-26. Doğru cevap: 19."
+  "explanation": "Aynı yarım kürede iki boylam farkı çıkarılarak bulunur: 45 − 26 = 19."
  },
  {
   "id": "sb2305",
@@ -162702,7 +162702,7 @@
    "Doğu Anadolu"
   ],
   "answer": 4,
-  "explanation": "Büyük. Doğru cevap: Doğu Anadolu."
+  "explanation": "Yüzölçümü bakımından Türkiye'nin en büyük bölgesi Doğu Anadolu'dur."
  },
  {
   "id": "sb2306",
@@ -162717,7 +162717,7 @@
    "Ege"
   ],
   "answer": 3,
-  "explanation": "Küçük. Doğru cevap: Marmara."
+  "explanation": "Yüzölçümü bakımından Türkiye'nin en küçük bölgesi Marmara'dır."
  },
  {
   "id": "sb2307",
@@ -162732,7 +162732,7 @@
    "Greenwich"
   ],
   "answer": 2,
-  "explanation": "Kuzey-Güney. Doğru cevap: Ekvator."
+  "explanation": "Dünya'yı Kuzey ve Güney yarım kürelere ayıran çizgi Ekvator'dur."
  },
  {
   "id": "sb2308",
@@ -162747,7 +162747,7 @@
    "90°"
   ],
   "answer": 1,
-  "explanation": "Başlangıç. Doğru cevap: 0°."
+  "explanation": "Ekvator 0° enlemidir."
  },
  {
   "id": "sb2309",
@@ -162762,7 +162762,7 @@
    "45°"
   ],
   "answer": 3,
-  "explanation": "Kutup. Doğru cevap: 90°."
+  "explanation": "Kutup noktaları 90° enlemindedir."
  },
  {
   "id": "sb2310",
@@ -162792,7 +162792,7 @@
    "Nüfus"
   ],
   "answer": 0,
-  "explanation": "Eş yükselti. Doğru cevap: Yükselti."
+  "explanation": "İzohips (eş yükselti) eğrileri, aynı yükseltideki noktaları birleştirir ve yükseltiyi gösterir."
  },
  {
   "id": "sb2312",
@@ -162807,7 +162807,7 @@
    "İzoterm"
   ],
   "answer": 1,
-  "explanation": "Yağış. Doğru cevap: İzohyet."
+  "explanation": "Eş yağış eğrilerine izohyet denir."
  },
  {
   "id": "sb2313",
@@ -162837,7 +162837,7 @@
    "Demir, Tunç, Taş"
   ],
   "answer": 0,
-  "explanation": "Sıra. Doğru cevap: Taş, Tunç, Demir."
+  "explanation": "Tarih öncesi çağlar sırasıyla Taş, Tunç ve Demir çağlarıdır."
  },
  {
   "id": "sb2315",
@@ -162852,7 +162852,7 @@
    "Tunç öncesi"
   ],
   "answer": 0,
-  "explanation": "Sümerler. Doğru cevap: Tarih çağları."
+  "explanation": "Yazının icadıyla tarih çağları başlar; öncesi tarih öncesi çağlardır."
  },
  {
   "id": "sb2316",
@@ -162867,7 +162867,7 @@
    "Mısırlılar"
   ],
   "answer": 3,
-  "explanation": "Çivi yazısı. Doğru cevap: Sümerler."
+  "explanation": "Yazıyı ilk bulan medeniyet Sümerlerdir."
  },
  {
   "id": "sb2317",
@@ -162882,7 +162882,7 @@
    "Kiril"
   ],
   "answer": 0,
-  "explanation": "Çivi. Doğru cevap: Çivi yazısı."
+  "explanation": "Sümerler çivi yazısını kullanmıştır."
  },
  {
   "id": "sb2318",
@@ -162912,7 +162912,7 @@
    "Lozan"
   ],
   "answer": 2,
-  "explanation": "Hitit-Mısır. Doğru cevap: Kadeş."
+  "explanation": "Tarihte bilinen ilk yazılı antlaşma Mısırlılar ile Hititler arasındaki Kadeş Antlaşması'dır."
  },
  {
   "id": "sb2320",
@@ -162927,7 +162927,7 @@
    "Lidyalılar"
   ],
   "answer": 4,
-  "explanation": "Lidya. Doğru cevap: Lidyalılar."
+  "explanation": "Parayı ilk kullanan Anadolu medeniyeti Lidyalılardır."
  },
  {
   "id": "sb2321",
@@ -162942,7 +162942,7 @@
    "Kral Yolu"
   ],
   "answer": 4,
-  "explanation": "Sard-Susa. Doğru cevap: Kral Yolu."
+  "explanation": "Persler Sardes'ten Susa'ya uzanan Kral Yolu'nu yaptırmıştır."
  },
  {
   "id": "sb2322",
@@ -162957,7 +162957,7 @@
    "Marmara"
   ],
   "answer": 0,
-  "explanation": "Efes. Doğru cevap: Ege."
+  "explanation": "Efes Artemis Tapınağı Ege Bölgesi'ndedir (İzmir, Selçuk)."
  },
  {
   "id": "sb2323",
@@ -162972,7 +162972,7 @@
    "Reform"
   ],
   "answer": 3,
-  "explanation": "476. Doğru cevap: Batı Roma'nın yıkılması."
+  "explanation": "İlk Çağ, Batı Roma İmparatorluğu'nun yıkılışıyla (476) sona erer."
  },
  {
   "id": "sb2324",
@@ -163002,7 +163002,7 @@
    "284"
   ],
   "answer": 2,
-  "explanation": "Doğu-Batı. Doğru cevap: 395."
+  "explanation": "Roma İmparatorluğu 395'te Doğu ve Batı olarak ikiye ayrılmıştır."
  },
  {
   "id": "sb2326",
@@ -163017,7 +163017,7 @@
    "Pers"
   ],
   "answer": 3,
-  "explanation": "İstanbul. Doğru cevap: Bizans."
+  "explanation": "Doğu Roma İmparatorluğu'nun diğer adı Bizans'tır."
  },
  {
   "id": "sb2327",
@@ -163032,7 +163032,7 @@
    "Fatımi"
   ],
   "answer": 0,
-  "explanation": "Râşidîn. Doğru cevap: Dört Halife."
+  "explanation": "Hz. Muhammed'in vefatından sonra hilafeti Dört Halife dönemi sürdürmüştür."
  },
  {
   "id": "sb2328",
@@ -163047,7 +163047,7 @@
    "Selçuklular"
   ],
   "answer": 0,
-  "explanation": "Şam. Doğru cevap: Emeviler."
+  "explanation": "İslam'da ilk hanedan (babadan oğula geçen) devlet Emevilerdir."
  },
  {
   "id": "sb2329",
@@ -163062,7 +163062,7 @@
    "Hunlar"
   ],
   "answer": 3,
-  "explanation": "Karluk. Doğru cevap: Karluklar."
+  "explanation": "Talas Savaşı'nda (751) Araplarla birlikte Karluklar Çin'e karşı savaşmıştır."
  },
  {
   "id": "sb2330",
@@ -163077,7 +163077,7 @@
    "Zerdüşt yalnız"
   ],
   "answer": 0,
-  "explanation": "Din. Doğru cevap: Maniheizm, Budizm."
+  "explanation": "Uygurlar Maniheizm ve Budizm ile tanışmıştır."
  },
  {
   "id": "sb2331",
@@ -163107,7 +163107,7 @@
    "Tümdengelim"
   ],
   "answer": 4,
-  "explanation": "Dedüksiyon. Doğru cevap: Tümdengelim."
+  "explanation": "Genelden özele giden akıl yürütme yöntemi tümdengelimdir."
  },
  {
   "id": "sb2333",
@@ -163122,7 +163122,7 @@
    "Tümevarım"
   ],
   "answer": 4,
-  "explanation": "İndüksiyon. Doğru cevap: Tümevarım."
+  "explanation": "Özelden genele giden akıl yürütme yöntemi tümevarımdır."
  },
  {
   "id": "sb2334",
@@ -163137,7 +163137,7 @@
    "Duyu"
   ],
   "answer": 1,
-  "explanation": "Descartes. Doğru cevap: Akıl."
+  "explanation": "Rasyonalizm (akılcılık), bilgi kaynağı olarak akla öncelik verir."
  },
  {
   "id": "sb2335",
@@ -163152,7 +163152,7 @@
    "Akıl"
   ],
   "answer": 0,
-  "explanation": "Locke. Doğru cevap: Deney."
+  "explanation": "Empirizm (deneycilik), bilginin deney ve gözlemden geldiğini savunur."
  },
  {
   "id": "sb2336",
@@ -163167,7 +163167,7 @@
    "Küfür"
   ],
   "answer": 2,
-  "explanation": "Tek. Doğru cevap: Tevhid."
+  "explanation": "Allah'ın birliğine inanmaya tevhid denir."
  },
  {
   "id": "sb2337",
@@ -163182,7 +163182,7 @@
    "Yolcular"
   ],
   "answer": 0,
-  "explanation": "Şartlar. Doğru cevap: Şartları taşıyan erkekler."
+  "explanation": "Cuma namazı, şartları taşıyan (akıllı, sağlıklı, mukim, ergen) erkeklere farzdır."
  },
  {
   "id": "sb2338",
@@ -163197,7 +163197,7 @@
    "Dış kuvvetler"
   ],
   "answer": 2,
-  "explanation": "Yer içinden. Doğru cevap: İç kuvvetler."
+  "explanation": "Tektonik olaylar yerin iç kuvvetlerinden kaynaklanır."
  },
  {
   "id": "sb2339",
@@ -163212,7 +163212,7 @@
    "Kıvrım"
   ],
   "answer": 2,
-  "explanation": "İçte. Doğru cevap: Odak (hiposantr)."
+  "explanation": "Depremin yer içinde başladığı noktaya odak (hiposantr) denir."
  },
  {
   "id": "sb2340",
@@ -163227,7 +163227,7 @@
    "Kırık"
   ],
   "answer": 0,
-  "explanation": "Yüzeydeki. Doğru cevap: Episantr."
+  "explanation": "Odağın yer yüzeyindeki dik izdüşümüne episantr (dış merkez) denir."
  },
  {
   "id": "sb2341",
@@ -163242,7 +163242,7 @@
    "Richter"
   ],
   "answer": 2,
-  "explanation": "Hasara göre. Doğru cevap: Mercalli."
+  "explanation": "Depremin şiddetini (etkisini) Mercalli ölçeği gösterir."
  },
  {
   "id": "sb2342",
@@ -163257,7 +163257,7 @@
    "Richter"
   ],
   "answer": 4,
-  "explanation": "Enerji. Doğru cevap: Richter."
+  "explanation": "Depremin büyüklüğünü (açığa çıkan enerjiyi) Richter ölçeği gösterir."
  },
  {
   "id": "sb2343",
@@ -163272,7 +163272,7 @@
    "Kaçkar"
   ],
   "answer": 2,
-  "explanation": "Volkan. Doğru cevap: Erciyes."
+  "explanation": "Erciyes, volkanik bir dağdır."
  },
  {
   "id": "sb2344",
@@ -163287,7 +163287,7 @@
    "Taşıma"
   ],
   "answer": 2,
-  "explanation": "Erozyon. Doğru cevap: Aşındırma."
+  "explanation": "Akarsuların vadi açması aşındırma olayıdır."
  },
  {
   "id": "sb2345",
@@ -163362,7 +163362,7 @@
    "60°"
   ],
   "answer": 1,
-  "explanation": "Dinamik. Doğru cevap: 30° çevresinde."
+  "explanation": "Dinamik yüksek basınç alanları 30° enlemleri çevresinde oluşur."
  },
  {
   "id": "sb2350",
@@ -163377,7 +163377,7 @@
    "Dinamik yüksek"
   ],
   "answer": 2,
-  "explanation": "Sıcak. Doğru cevap: Alçak (termik)."
+  "explanation": "Ekvator çevresinde sıcaklık yüksek olduğundan hava yükselir; termik alçak basınç oluşur."
  },
  {
   "id": "sb2351",
@@ -163392,7 +163392,7 @@
    "Antarktika"
   ],
   "answer": 2,
-  "explanation": "Mevsimlik. Doğru cevap: Güney ve Güneydoğu Asya."
+  "explanation": "Muson rüzgarları Güney ve Güneydoğu Asya'da görülür."
  },
  {
   "id": "sb2352",
@@ -163407,7 +163407,7 @@
    "Ekvatoral"
   ],
   "answer": 4,
-  "explanation": "Bol. Doğru cevap: Ekvatoral."
+  "explanation": "Yağış en çok ekvatoral iklimde görülür."
  },
  {
   "id": "sb2353",
@@ -163422,7 +163422,7 @@
    "Muson"
   ],
   "answer": 1,
-  "explanation": "Az yağış. Doğru cevap: Çöl."
+  "explanation": "En kurak iklim çöl iklimidir."
  },
  {
   "id": "sb2354",
@@ -163437,7 +163437,7 @@
    "Dağ"
   ],
   "answer": 0,
-  "explanation": "Soğuk. Doğru cevap: Kutup çevresinde."
+  "explanation": "Tundra iklimi kutup çevresinde görülür."
  },
  {
   "id": "sb2355",
@@ -163467,7 +163467,7 @@
    "Kazasker"
   ],
   "answer": 0,
-  "explanation": "Fetva. Doğru cevap: Şeyhülislam."
+  "explanation": "Osmanlı'da dini ve şer'i işlerin en yüksek görevlisi şeyhülislamdır."
  },
  {
   "id": "sb2357",
@@ -163482,7 +163482,7 @@
    "Reisülküttab"
   ],
   "answer": 1,
-  "explanation": "Mali. Doğru cevap: Defterdar."
+  "explanation": "Osmanlı'da maliye işlerinden defterdar sorumludur."
  },
  {
   "id": "sb2358",
@@ -163497,7 +163497,7 @@
    "Kadı"
   ],
   "answer": 2,
-  "explanation": "Tuğra. Doğru cevap: Nişancı."
+  "explanation": "Fermanları padişah tuğrasıyla süsleyen görevli nişancıdır."
  },
  {
   "id": "sb2359",
@@ -163512,7 +163512,7 @@
    "İkta"
   ],
   "answer": 0,
-  "explanation": "Sipahi. Doğru cevap: Tımar."
+  "explanation": "Osmanlı'nın klasik toprak sistemi tımar sistemidir."
  },
  {
   "id": "sb2360",
@@ -163527,7 +163527,7 @@
    "Yeniçeri"
   ],
   "answer": 1,
-  "explanation": "Sipahi. Doğru cevap: Sipahi."
+  "explanation": "Tımar sahibi atlı asker sipahidir."
  },
  {
   "id": "sb2361",
@@ -163542,7 +163542,7 @@
    "Yeniçeri"
   ],
   "answer": 4,
-  "explanation": "Kapıkulu. Doğru cevap: Yeniçeri."
+  "explanation": "Devşirme sistemiyle yetiştirilen kapıkulu askeri Yeniçeridir."
  },
  {
   "id": "sb2362",
