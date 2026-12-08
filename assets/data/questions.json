@@ -212202,7 +212202,7 @@
       "Ege"
     ],
     "answer": 2,
-    "explanation": "Bursa'da. Doğru cevap: Marmara."
+    "explanation": "İznik Gölü Marmara Bölgesi'ndedir (Bursa); Marmara'nın en büyük gölüdür."
   },
   {
     "id": "sb5606",
@@ -212217,7 +212217,7 @@
       "Doğu Anadolu"
     ],
     "answer": 3,
-    "explanation": "Bursa'da. Doğru cevap: Marmara."
+    "explanation": "Uluabat (Apolyont) Gölü Marmara Bölgesi'ndedir (Bursa); alüvyon set gölüdür."
   },
   {
     "id": "sb5607",
@@ -212247,7 +212247,7 @@
       "Karadeniz"
     ],
     "answer": 4,
-    "explanation": "Bolu'da. Doğru cevap: Karadeniz."
+    "explanation": "Abant Gölü Karadeniz Bölgesi'ndedir (Bolu); heyelan set gölüdür."
   },
   {
     "id": "sb5609",
@@ -212262,7 +212262,7 @@
       "Marmara"
     ],
     "answer": 0,
-    "explanation": "Bolu'da. Doğru cevap: Karadeniz."
+    "explanation": "Yedigöller Karadeniz Bölgesi'ndedir (Bolu); heyelan set gölleri milli park içindedir."
   },
   {
     "id": "sb5610",
@@ -212277,7 +212277,7 @@
       "Akdeniz"
     ],
     "answer": 2,
-    "explanation": "Trabzon'da. Doğru cevap: Karadeniz."
+    "explanation": "Sera Gölü Karadeniz Bölgesi'ndedir (Trabzon-Akçaabat); heyelan set gölüdür."
   },
   {
     "id": "sb5611",
@@ -212292,7 +212292,7 @@
       "Marmara"
     ],
     "answer": 0,
-    "explanation": "Trabzon'da. Doğru cevap: Karadeniz."
+    "explanation": "Uzungöl Karadeniz Bölgesi'ndedir (Trabzon-Çaykara); heyelan set gölü ve turizm merkezidir."
   },
   {
     "id": "sb5612",
@@ -212307,7 +212307,7 @@
       "Ege"
     ],
     "answer": 3,
-    "explanation": "Erzurum'da. Doğru cevap: Doğu Anadolu."
+    "explanation": "Tortum Gölü Doğu Anadolu Bölgesi'ndedir (Erzurum); Türkiye'nin en büyük heyelan set gölüdür."
   },
   {
     "id": "sb5613",
@@ -212337,7 +212337,7 @@
       "Doğu Anadolu"
     ],
     "answer": 4,
-    "explanation": "Elazığ'da. Doğru cevap: Doğu Anadolu."
+    "explanation": "Hazar Gölü Doğu Anadolu Bölgesi'ndedir (Elazığ); tektonik göldür ve Fırat'ın kaynaklarındandır."
   },
   {
     "id": "sb5615",
@@ -212352,7 +212352,7 @@
       "Doğu Anadolu"
     ],
     "answer": 4,
-    "explanation": "Elazığ'da. Doğru cevap: Doğu Anadolu."
+    "explanation": "Keban Baraj Gölü Doğu Anadolu Bölgesi'ndedir (Elazığ); Fırat üzerindedir."
   },
   {
     "id": "sb5616",
@@ -212367,7 +212367,7 @@
       "Marmara"
     ],
     "answer": 3,
-    "explanation": "Malatya'da. Doğru cevap: Doğu Anadolu."
+    "explanation": "Karakaya Baraj Gölü Doğu Anadolu Bölgesi'ndedir (Malatya-Elazığ); Fırat üzerindedir."
   },
   {
     "id": "sb5617",
@@ -212397,7 +212397,7 @@
       "Karadeniz"
     ],
     "answer": 1,
-    "explanation": "Mardin'de. Doğru cevap: Güneydoğu Anadolu."
+    "explanation": "Ilısu Baraj Gölü Güneydoğu Anadolu Bölgesi'ndedir (Mardin-Şırnak); Dicle üzerindedir, GAP kapsamındadır."
   },
   {
     "id": "sb5619",
@@ -212412,7 +212412,7 @@
       "Doğu Anadolu"
     ],
     "answer": 2,
-    "explanation": "Samsun'da. Doğru cevap: Karadeniz."
+    "explanation": "Altınkaya Baraj Gölü Karadeniz Bölgesi'ndedir (Samsun); Kızılırmak üzerindedir."
   },
   {
     "id": "sb5620",
@@ -212427,7 +212427,7 @@
       "Marmara"
     ],
     "answer": 3,
-    "explanation": "Samsun'da. Doğru cevap: Karadeniz."
+    "explanation": "Derbent Baraj Gölü Karadeniz Bölgesi'ndedir (Samsun); Kızılırmak üzerindedir."
   },
   {
     "id": "sb5621",
@@ -212442,7 +212442,7 @@
       "İç Anadolu"
     ],
     "answer": 1,
-    "explanation": "Sinop'ta. Doğru cevap: Karadeniz."
+    "explanation": "Boyabat Baraj Gölü Karadeniz Bölgesi'ndedir (Sinop); Kızılırmak üzerindedir."
   },
   {
     "id": "sb5622",
@@ -212532,7 +212532,7 @@
       "Ege"
     ],
     "answer": 3,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Büyükada, Marmara Denizi'ndedir; Prens Adaları'nın en büyüğüdür."
   },
   {
     "id": "sb5628",
@@ -212547,7 +212547,7 @@
       "Ege"
     ],
     "answer": 1,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Kınalıada, Marmara Denizi'ndedir; İstanbul'a en yakın Prens Adası'dır."
   },
   {
     "id": "sb5629",
@@ -212562,7 +212562,7 @@
       "Ege"
     ],
     "answer": 0,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Heybeliada, Marmara Denizi'ndedir; Prens Adaları'nın ikinci büyüğüdür."
   },
   {
     "id": "sb5630",
@@ -212577,7 +212577,7 @@
       "Hazar"
     ],
     "answer": 3,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Burgazada, Marmara Denizi'ndedir; Prens Adaları'ndandır."
   },
   {
     "id": "sb5631",
@@ -212592,7 +212592,7 @@
       "Karadeniz"
     ],
     "answer": 0,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Sedef Adası, Marmara Denizi'ndedir; Prens Adaları'nın küçüklerindendir."
   },
   {
     "id": "sb5632",
@@ -212607,7 +212607,7 @@
       "Marmara"
     ],
     "answer": 4,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Tavşan Adası, Marmara Denizi'ndedir; Prens Adaları'na komşu küçük adadır."
   },
   {
     "id": "sb5633",
@@ -212622,7 +212622,7 @@
       "Karadeniz"
     ],
     "answer": 1,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Yassıada, Marmara Denizi'ndedir; 1960 sonrası yargılamaların yapıldığı adadır."
   },
   {
     "id": "sb5634",
@@ -212637,7 +212637,7 @@
       "Marmara"
     ],
     "answer": 4,
-    "explanation": "İstanbul'da. Doğru cevap: Marmara."
+    "explanation": "Sivriada, Marmara Denizi'ndedir; Yassıada'nın batısındaki küçük adadır."
   },
   {
     "id": "sb5635",
@@ -212652,7 +212652,7 @@
       "Akdeniz"
     ],
     "answer": 1,
-    "explanation": "Bursa'da. Doğru cevap: Marmara."
+    "explanation": "İmralı Adası, Marmara Denizi'ndedir (Bursa açıkları)."
   },
   {
     "id": "sb5636",
@@ -212667,7 +212667,7 @@
       "Marmara"
     ],
     "answer": 1,
-    "explanation": "İzmir'de. Doğru cevap: Ege."
+    "explanation": "Uzunada, Ege Denizi'ndedir (İzmir Körfezi'nin girişinde)."
   },
   {
     "id": "sb5637",
@@ -212682,7 +212682,7 @@
       "Ege"
     ],
     "answer": 4,
-    "explanation": "İzmir'de. Doğru cevap: Ege."
+    "explanation": "Foça Adaları, Ege Denizi'ndedir (İzmir-Foça açıkları)."
   },
   {
     "id": "sb5638",
@@ -212697,7 +212697,7 @@
       "Yunanistan"
     ],
     "answer": 4,
-    "explanation": "Ege'de. Doğru cevap: Yunanistan."
+    "explanation": "Sakız Adası Yunanistan'a aittir; Ege'de Türkiye kıyılarına yakın adalardandır."
   },
   {
     "id": "sb5639",
@@ -212712,7 +212712,7 @@
       "İngiltere"
     ],
     "answer": 0,
-    "explanation": "Ege'de. Doğru cevap: Yunanistan."
+    "explanation": "Rodos Adası Yunanistan'a aittir; On İki Ada'nın en büyüğüdür."
   },
   {
     "id": "sb5640",
@@ -212757,7 +212757,7 @@
       "Fransa"
     ],
     "answer": 1,
-    "explanation": "Akdeniz'de. Doğru cevap: İtalya."
+    "explanation": "Sicilya Adası İtalya'ya aittir; Akdeniz'in en büyük adasıdır."
   },
   {
     "id": "sb5643",
@@ -212772,7 +212772,7 @@
       "Türkiye"
     ],
     "answer": 2,
-    "explanation": "Akdeniz'de. Doğru cevap: Fransa."
+    "explanation": "Korsika Adası Fransa'ya aittir; Akdeniz'de İtalya'nın batısındadır."
   },
   {
     "id": "sb5644",
@@ -212787,7 +212787,7 @@
       "Yunanistan"
     ],
     "answer": 1,
-    "explanation": "Akdeniz'de. Doğru cevap: İtalya."
+    "explanation": "Sardinya Adası İtalya'ya aittir; Akdeniz'in ikinci büyük adasıdır."
   },
   {
     "id": "sb5645",
@@ -212802,7 +212802,7 @@
       "Türkiye"
     ],
     "answer": 0,
-    "explanation": "Akdeniz'de. Doğru cevap: İspanya."
+    "explanation": "Mallorca Adası İspanya'ya aittir; Balear Adaları'nın en büyüğüdür."
   },
   {
     "id": "sb5646",
@@ -212817,7 +212817,7 @@
       "Kuzey Amerika"
     ],
     "answer": 4,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Küba, Kuzey Amerika kıtasındadır (Karayipler); Karayipler'in en büyük adasıdır."
   },
   {
     "id": "sb5647",
@@ -213012,7 +213012,7 @@
       "Okyanusya"
     ],
     "answer": 3,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Bahamalar, Kuzey Amerika kıtasındadır (Atlas Okyanusu, Karayipler bölgesi)."
   },
   {
     "id": "sb5660",
@@ -213027,7 +213027,7 @@
       "Güney Amerika"
     ],
     "answer": 1,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Jamaika, Kuzey Amerika kıtasındadır (Karayipler)."
   },
   {
     "id": "sb5661",
@@ -213042,7 +213042,7 @@
       "Okyanusya"
     ],
     "answer": 2,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Haiti, Kuzey Amerika kıtasındadır (Karayipler, Hispaniola Adası'nın batısı)."
   },
   {
     "id": "sb5662",
@@ -213057,7 +213057,7 @@
       "Güney Amerika"
     ],
     "answer": 2,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Dominik Cumhuriyeti, Kuzey Amerika kıtasındadır (Karayipler, Hispaniola Adası'nın doğusu)."
   },
   {
     "id": "sb5663",
@@ -213072,7 +213072,7 @@
       "Kuzey Amerika"
     ],
     "answer": 4,
-    "explanation": "Karayipler. Doğru cevap: Kuzey Amerika."
+    "explanation": "Puerto Rico, Kuzey Amerika kıtasındadır (Karayipler); ABD'ye bağlı özerk bölgedir."
   },
   {
     "id": "sb5664",
@@ -213087,7 +213087,7 @@
       "Şili"
     ],
     "answer": 0,
-    "explanation": "Pasifik. Doğru cevap: Ekvador."
+    "explanation": "Galapagos Adaları Ekvador'a aittir; Büyük Okyanus'ta, Darwin'in evrim çalışmalarıyla ünlüdür."
   },
   {
     "id": "sb5665",
@@ -213117,7 +213117,7 @@
       "Fiji"
     ],
     "answer": 3,
-    "explanation": "Pasifik. Doğru cevap: ABD."
+    "explanation": "Hawaii, ABD'ye aittir; Büyük Okyanus'un ortasındaki ada eyaletidir."
   },
   {
     "id": "sb5667",
@@ -213132,7 +213132,7 @@
       "ABD"
     ],
     "answer": 4,
-    "explanation": "Pasifik. Doğru cevap: ABD."
+    "explanation": "Guam, ABD'ye aittir (Büyük Okyanus, Mikronezya); ABD'nin denizaşırı toprağıdır."
   },
   {
     "id": "sb5668",
@@ -213147,7 +213147,7 @@
       "Avustralya"
     ],
     "answer": 2,
-    "explanation": "Pasifik. Doğru cevap: Fransa."
+    "explanation": "Tahiti, Fransa'ya aittir; Fransız Polinezyası'nın merkez adasıdır (Büyük Okyanus)."
   },
   {
     "id": "sb5669",
@@ -213162,7 +213162,7 @@
       "Fransa"
     ],
     "answer": 4,
-    "explanation": "Pasifik. Doğru cevap: Fransa."
+    "explanation": "Bora Bora, Fransa'ya aittir; Fransız Polinezyası'nın turizm adasıdır."
   },
   {
     "id": "sb5670",
@@ -213252,7 +213252,7 @@
       "Borneo"
     ],
     "answer": 4,
-    "explanation": "Asya'da. Doğru cevap: Borneo."
+    "explanation": "Dünyanın üçüncü büyük adası Borneo'dur (Kalimantan); Grönland ve Yeni Gine'den sonra gelir."
   },
   {
     "id": "sb5676",
@@ -213267,13 +213267,13 @@
       "Sumatra"
     ],
     "answer": 3,
-    "explanation": "Afrika'da. Doğru cevap: Madagaskar."
+    "explanation": "Dünyanın dördüncü büyük adası Madagaskar'dır; Afrika'nın güneydoğusundadır."
   },
   {
     "id": "sb5677",
     "subject": "sosyal",
     "topic": "Coğrafya",
-    "q": "Dünyanın en büyük beşinci adası hangisidir?",
+    "q": "Dünyanın en büyük altıncı adası hangisidir?",
     "options": [
       "Madagaskar",
       "Grönland",
@@ -213282,7 +213282,7 @@
       "Borneo"
     ],
     "answer": 3,
-    "explanation": "Asya'da. Doğru cevap: Sumatra."
+    "explanation": "Dünyanın altıncı büyük adası Sumatra'dır (Endonezya); sıralama: Grönland, Yeni Gine, Borneo, Madagaskar, Baffin, Sumatra."
   },
   {
     "id": "sb5678",
@@ -213387,7 +213387,7 @@
       "1912-1913"
     ],
     "answer": 0,
-    "explanation": "İtalya ile. Doğru cevap: 1911-1912."
+    "explanation": "Trablusgarp Savaşı 1911-1912 yılları arasında Osmanlı ile İtalya arasında yapılmıştır; Uşi Antlaşması ile bitmiştir."
   },
   {
     "id": "sb5685",
@@ -213417,7 +213417,7 @@
       "1924"
     ],
     "answer": 4,
-    "explanation": "3 Mart. Doğru cevap: 1924."
+    "explanation": "Hilafet, 3 Mart 1924'te çıkarılan kanunla kaldırılmıştır; aynı gün Tevhid-i Tedrisat ve Şer'iye ve Evkaf Vekaleti'nin kaldırılması da kabul edilmiştir."
   },
   {
     "id": "sb5687",
@@ -213492,7 +213492,7 @@
       "Hazar"
     ],
     "answer": 1,
-    "explanation": "1695 km. Doğru cevap: Karadeniz."
+    "explanation": "Türkiye'nin en uzun kıyısı Karadeniz'dedir (yaklaşık 1.695 km); ardından Akdeniz ve Ege gelir."
   },
   {
     "id": "sb5692",
@@ -213612,7 +213612,7 @@
       "Bakanlar Kurulu"
     ],
     "answer": 2,
-    "explanation": "Bağımsızdır. Doğru cevap: Mahkemeler."
+    "explanation": "Anayasaya göre yargı yetkisi, Türk milleti adına bağımsız mahkemelerce kullanılır."
   },
   {
     "id": "sb5700",
@@ -213822,7 +213822,7 @@
       "Muhafazakârlık"
     ],
     "answer": 2,
-    "explanation": "Devrimcilik. Doğru cevap: Yenilik ve çağdaşlaşma."
+    "explanation": "İnkılapçılık (devrimcilik), yapılan yenilikleri korumayı ve çağdaş uygarlık yönünde sürekli gelişmeyi ifade eder."
   },
   {
     "id": "sb5714",
@@ -213927,7 +213927,7 @@
       "1923"
     ],
     "answer": 2,
-    "explanation": "7 Temmuz. Doğru cevap: 1939."
+    "explanation": "Hatay, 1939'da (29 Haziran kararıyla) anavatana katılmıştır; 1938'de bağımsız Hatay Devleti kurulmuştu."
   },
   {
     "id": "sb5721",
@@ -213987,7 +213987,7 @@
       "Düzce"
     ],
     "answer": 0,
-    "explanation": "17 Ağustos. Doğru cevap: Kocaeli."
+    "explanation": "1999 Marmara depreminin merkez üssü Kocaeli (Gölcük)'dir; 17 Ağustos 1999'da olmuştur."
   },
   {
     "id": "sb5725",
@@ -214032,7 +214032,7 @@
       "Güneydoğu Anadolu"
     ],
     "answer": 1,
-    "explanation": "Beyaz altın. Doğru cevap: Ege ve Akdeniz."
+    "explanation": "Türkiye'de pamuk en fazla Ege ve Akdeniz (Çukurova) bölgelerinde yetişir; Güneydoğu (GAP sonrası Şanlıurfa) da önemli paya sahiptir."
   },
   {
     "id": "sb5728",
@@ -214242,7 +214242,7 @@
       "İhlas"
     ],
     "answer": 0,
-    "explanation": "286 ayettir. Doğru cevap: Bakara."
+    "explanation": "Kur'an-ı Kerim'in en uzun suresi Bakara suresidir (286 ayet)."
   },
   {
     "id": "sb5742",
@@ -214257,7 +214257,7 @@
       "Fatiha"
     ],
     "answer": 2,
-    "explanation": "Üç ayettir. Doğru cevap: Kevser."
+    "explanation": "Kur'an-ı Kerim'in en kısa suresi Kevser suresidir (3 ayet)."
   },
   {
     "id": "sb5743",
@@ -214272,7 +214272,7 @@
       "Güney"
     ],
     "answer": 3,
-    "explanation": "Mekke'dedir. Doğru cevap: Kâbe'ye doğru."
+    "explanation": "İslam'da kıble Kâbe yönüdür; namazlar Kâbe'ye dönülerek kılınır."
   },
   {
     "id": "sb5744",
@@ -214287,7 +214287,7 @@
       "632"
     ],
     "answer": 3,
-    "explanation": "Mekke'de. Doğru cevap: 570."
+    "explanation": "Hz. Muhammed (s.a.v.) 570'te (Fil Yılı) Mekke'de doğmuştur."
   },
   {
     "id": "sb5745",
@@ -214317,7 +214317,7 @@
       "610"
     ],
     "answer": 3,
-    "explanation": "Medine'de. Doğru cevap: 632."
+    "explanation": "Hz. Muhammed (s.a.v.) 632'de Medine'de vefat etmiştir."
   },
   {
     "id": "sb5747",
@@ -214377,7 +214377,7 @@
       "Tercüman-ı Ahval"
     ],
     "answer": 2,
-    "explanation": "1831'de. Doğru cevap: Takvim-i Vekayi."
+    "explanation": "Osmanlı'nın ilk resmî gazetesi Takvim-i Vekayi'dir (1831). Ceride-i Havadis ilk yarı resmî, Tercüman-ı Ahval ilk özel gazetedir."
   },
   {
     "id": "sb5751",
@@ -214422,7 +214422,7 @@
       "1908"
     ],
     "answer": 2,
-    "explanation": "İzmir-Aydın. Doğru cevap: 1866."
+    "explanation": "Osmanlı'da ilk demiryolu (İzmir-Aydın) 1866'da işletmeye açılmıştır; inşası 1856'da başlamıştır."
   },
   {
     "id": "sb5754",
