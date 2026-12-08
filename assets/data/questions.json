@@ -166812,7 +166812,7 @@
    "1921"
   ],
   "answer": 4,
-  "explanation": "İlk anayasa. Doğru cevap: 1921."
+  "explanation": "Teşkilat-ı Esasiye Kanunu 1921'de TBMM tarafından kabul edilmiştir."
  },
  {
   "id": "sb2580",
@@ -166857,7 +166857,7 @@
    "Güç"
   ],
   "answer": 1,
-  "explanation": "Dengeli. Doğru cevap: Orta yol."
+  "explanation": "Aristoteles'e göre erdem, aşırılık ile eksiklik arasındaki orta yoldur."
  },
  {
   "id": "sb2583",
@@ -166872,7 +166872,7 @@
    "Kritik"
   ],
   "answer": 3,
-  "explanation": "Yöntem. Doğru cevap: Yöntem Üzerine Konuşma."
+  "explanation": "Descartes'ın temel eseri “Yöntem Üzerine Konuşma”dır."
  },
  {
   "id": "sb2584",
@@ -166917,13 +166917,13 @@
    "Dil"
   ],
   "answer": 0,
-  "explanation": "Mal. Doğru cevap: Malî ibadet."
+  "explanation": "Kurban, mal harcanarak yapıldığı için malî ibadettir."
  },
  {
   "id": "sb2587",
   "subject": "sosyal",
   "topic": "Din",
-  "q": "Arefe günü hangi ibadetle ilgilidir?",
+  "q": "Arefe günü Arafat'ta yapılan vakfe hangi ibadetin rüknüdür?",
   "options": [
    "Oruç",
    "Zekat",
@@ -166932,7 +166932,7 @@
    "Namaz"
   ],
   "answer": 2,
-  "explanation": "Arafat. Doğru cevap: Hac (vakfe)."
+  "explanation": "Arefe günü Arafat'ta yapılan vakfe, hac ibadetinin temel rüknüdür."
  },
  {
   "id": "sb2588",
@@ -166947,7 +166947,7 @@
    "Gece-gündüz oluşması"
   ],
   "answer": 4,
-  "explanation": "Dönme. Doğru cevap: Gece-gündüz oluşması."
+  "explanation": "Dünya'nın 24 saatlik dönüşü (kendi ekseni etrafında) gece-gündüzü oluşturur."
  },
  {
   "id": "sb2589",
@@ -166977,7 +166977,7 @@
    "Gündüz yok"
   ],
   "answer": 1,
-  "explanation": "12 saat. Doğru cevap: Yıl boyu eşit."
+  "explanation": "Ekvator'da gece ve gündüz yıl boyunca yaklaşık 12'şer saattir; eşittir."
  },
  {
   "id": "sb2591",
@@ -166992,7 +166992,7 @@
    "Yok"
   ],
   "answer": 1,
-  "explanation": "Kutup. Doğru cevap: 6 ay gece 6 ay gündüz."
+  "explanation": "Kutup noktalarında yılın yarısı (6 ay) gündüz, yarısı gecedir."
  },
  {
   "id": "sb2592",
@@ -167022,7 +167022,7 @@
    "Doğu"
   ],
   "answer": 4,
-  "explanation": "Doğu. Doğru cevap: Doğu."
+  "explanation": "Dünya batıdan doğuya döndüğü için Güneş doğudan doğar."
  },
  {
   "id": "sb2594",
@@ -167037,7 +167037,7 @@
    "Nemi"
   ],
   "answer": 0,
-  "explanation": "Manyetik. Doğru cevap: Yönü."
+  "explanation": "Pusula yön bulmaya yarar."
  },
  {
   "id": "sb2595",
@@ -167052,7 +167052,7 @@
    "Küçük alanı ayrıntılı"
   ],
   "answer": 4,
-  "explanation": "Ayrıntı. Doğru cevap: Küçük alanı ayrıntılı."
+  "explanation": "Büyük ölçekli harita küçük bir alanı ayrıntılı gösterir."
  },
  {
   "id": "sb2596",
@@ -167067,7 +167067,7 @@
    "Bahçe"
   ],
   "answer": 2,
-  "explanation": "Geniş alan. Doğru cevap: Geniş alanı az ayrıntılı."
+  "explanation": "Küçük ölçekli harita geniş alanı az ayrıntıyla gösterir."
  },
  {
   "id": "sb2597",
@@ -167082,7 +167082,7 @@
    "Afrika"
   ],
   "answer": 0,
-  "explanation": "Küçük. Doğru cevap: Okyanusya (Avustralya)."
+  "explanation": "Kıtaların en küçüğü Okyanusya'dır (Avustralya)."
  },
  {
   "id": "sb2598",
@@ -167097,7 +167097,7 @@
    "Antarktika"
   ],
   "answer": 2,
-  "explanation": "En büyük. Doğru cevap: Asya."
+  "explanation": "Dünya'nın en büyük kıtası Asya'dır."
  },
  {
   "id": "sb2599",
@@ -167127,7 +167127,7 @@
    "Asya-Avustralya"
   ],
   "answer": 1,
-  "explanation": "Süveyş. Doğru cevap: Afrika ve Asya."
+  "explanation": "Kızıldeniz, Afrika ile Asya'yı ayırır."
  },
  {
   "id": "sb2601",
@@ -167157,7 +167157,7 @@
    "Karadeniz"
   ],
   "answer": 1,
-  "explanation": "Boğazlar. Doğru cevap: Marmara Denizi ve Boğazlar."
+  "explanation": "Anadolu ile Trakya'yı Boğazlar ve Marmara Denizi ayırır."
  },
  {
   "id": "sb2603",
@@ -167172,7 +167172,7 @@
    "Neron"
   ],
   "answer": 3,
-  "explanation": "MÖ 27. Doğru cevap: Augustus."
+  "explanation": "Roma'nın ilk imparatoru Augustus'tur (MÖ 27)."
  },
  {
   "id": "sb2604",
@@ -167187,7 +167187,7 @@
    "Neron"
   ],
   "answer": 3,
-  "explanation": "330. Doğru cevap: I. Konstantin."
+  "explanation": "I. Konstantin, İstanbul'u (Konstantinopolis) başkent yapmıştır (330)."
  },
  {
   "id": "sb2605",
@@ -167202,7 +167202,7 @@
    "Neron"
   ],
   "answer": 3,
-  "explanation": "380. Doğru cevap: I. Theodosius."
+  "explanation": "I. Theodosius, 392'de Hristiyanlığı Roma'nın resmî dini yapmıştır."
  },
  {
   "id": "sb2606",
@@ -167217,7 +167217,7 @@
    "İslam"
   ],
   "answer": 0,
-  "explanation": "325. Doğru cevap: Hristiyanlık."
+  "explanation": "İznik Konsili (325), Hristiyanlıkla ilgili bir toplantıdır."
  },
  {
   "id": "sb2607",
@@ -167232,7 +167232,7 @@
    "Avarlar"
   ],
   "answer": 3,
-  "explanation": "375. Doğru cevap: Hunlar."
+  "explanation": "Kavimler Göçü'nü Hunların Batı'ya ilerlemesi başlatmıştır."
  },
  {
   "id": "sb2608",
@@ -167262,7 +167262,7 @@
    "Taş"
   ],
   "answer": 3,
-  "explanation": "Derebeylik. Doğru cevap: Orta Çağ."
+  "explanation": "Feodalite, Avrupa'da Orta Çağ'da yaygındı."
  },
  {
   "id": "sb2610",
@@ -167277,7 +167277,7 @@
    "Rokoko"
   ],
   "answer": 3,
-  "explanation": "İtalya. Doğru cevap: Rönesans."
+  "explanation": "Leonardo da Vinci, Rönesans dönemi sanatçısıdır."
  },
  {
   "id": "sb2611",
@@ -167292,7 +167292,7 @@
    "Din"
   ],
   "answer": 1,
-  "explanation": "Ticaret. Doğru cevap: Baharat yolu ve yeni ticaret yolları."
+  "explanation": "Coğrafi Keşiflerin ekonomik nedeni, baharat yolu ve yeni ticaret yolları arayışıdır."
  },
  {
   "id": "sb2612",
@@ -167307,7 +167307,7 @@
    "Portekiz"
   ],
   "answer": 4,
-  "explanation": "Denizcilik. Doğru cevap: Portekiz."
+  "explanation": "Coğrafi Keşiflerin öncüsü Portekiz'dir."
  },
  {
   "id": "sb2613",
@@ -167322,7 +167322,7 @@
    "Cook"
   ],
   "answer": 2,
-  "explanation": "1519. Doğru cevap: Magellan."
+  "explanation": "Dünyayı ilk dolaşan seferi Magellan başlatmıştır."
  },
  {
   "id": "sb2614",
@@ -167337,7 +167337,7 @@
    "Özgürlük, eşitlik, kardeşlik"
   ],
   "answer": 4,
-  "explanation": "1789. Doğru cevap: Özgürlük, eşitlik, kardeşlik."
+  "explanation": "Fransız İhtilali'nin ilkeleri özgürlük, eşitlik ve kardeşliktir."
  },
  {
   "id": "sb2615",
@@ -167352,7 +167352,7 @@
    "Rusya"
   ],
   "answer": 1,
-  "explanation": "Fransa. Doğru cevap: Fransa."
+  "explanation": "Napolyon Fransa imparatoru idi."
  },
  {
   "id": "sb2616",
@@ -167382,7 +167382,7 @@
    "1914"
   ],
   "answer": 3,
-  "explanation": "Bismarck. Doğru cevap: 1871."
+  "explanation": "Alman birliği 1871'de kurulmuştur."
  },
  {
   "id": "sb2618",
@@ -167397,7 +167397,7 @@
    "1914"
   ],
   "answer": 3,
-  "explanation": "Garibaldi. Doğru cevap: 1870."
+  "explanation": "İtalyan birliği 1870'te Roma'nın alınmasıyla tamamlanmıştır."
  },
  {
   "id": "sb2619",
@@ -167412,7 +167412,7 @@
    "Saraybosna suikastı"
   ],
   "answer": 4,
-  "explanation": "1914. Doğru cevap: Saraybosna suikastı."
+  "explanation": "I. Dünya Savaşı, 1914'te Saraybosna suikastıyla başlamıştır."
  },
  {
   "id": "sb2620",
@@ -167427,7 +167427,7 @@
    "1905"
   ],
   "answer": 0,
-  "explanation": "Bolşevik. Doğru cevap: 1917."
+  "explanation": "Rus Devrimi 1917'de olmuştur."
  },
  {
   "id": "sb2621",
@@ -167442,7 +167442,7 @@
    "Kırım"
   ],
   "answer": 2,
-  "explanation": "1919. Doğru cevap: I. Dünya Savaşı."
+  "explanation": "Versay Antlaşması (1919) I. Dünya Savaşı'nı bitirmiştir."
  },
  {
   "id": "sb2622",
@@ -167472,7 +167472,7 @@
    "Rusya yenilgisi"
   ],
   "answer": 3,
-  "explanation": "1945. Doğru cevap: Almanya ve Japonya'nın yenilgisi."
+  "explanation": "II. Dünya Savaşı, Almanya ve Japonya'nın yenilgisiyle sona ermiştir."
  },
  {
   "id": "sb2624",
@@ -167487,7 +167487,7 @@
    "Almanya ve Fransa"
   ],
   "answer": 1,
-  "explanation": "Doğu-Batı. Doğru cevap: ABD ve SSCB."
+  "explanation": "Soğuk Savaş ABD ile SSCB arasında yaşanmıştır."
  },
  {
   "id": "sb2625",
@@ -167517,7 +167517,7 @@
    "1995"
   ],
   "answer": 3,
-  "explanation": "Dağıldı. Doğru cevap: 1991."
+  "explanation": "SSCB 1991'de dağılmıştır."
  },
  {
   "id": "sb2627",
@@ -167547,7 +167547,7 @@
    "Çoğunluğun"
   ],
   "answer": 0,
-  "explanation": "Koherans. Doğru cevap: Diğer bilgilerle çelişmeyen."
+  "explanation": "Tutarlılık kuramında doğru bilgi, diğer bilgilerle çelişmeyen bilgidir."
  },
  {
   "id": "sb2629",
@@ -167562,7 +167562,7 @@
    "Tutarlılık"
   ],
   "answer": 2,
-  "explanation": "Sonuç. Doğru cevap: Yararlılık."
+  "explanation": "Pragmatizmde doğruluk ölçütü yararlılıktır."
  },
  {
   "id": "sb2630",
@@ -167577,7 +167577,7 @@
    "Spor"
   ],
   "answer": 3,
-  "explanation": "Bilim. Doğru cevap: Bilimin yöntemi ve doğası."
+  "explanation": "Bilim felsefesi, bilimin yöntemini ve doğasını inceler."
  },
  {
   "id": "sb2631",
@@ -167592,7 +167592,7 @@
    "Mısır"
   ],
   "answer": 3,
-  "explanation": "615. Doğru cevap: Habeşistan."
+  "explanation": "Müslümanların ilk hicret ettiği yer Habeşistan'dır."
  },
  {
   "id": "sb2632",
@@ -167622,7 +167622,7 @@
    "Hac"
   ],
   "answer": 2,
-  "explanation": "Mucize. Doğru cevap: Hz. Peygamber'in gece yolculuğu."
+  "explanation": "İsra ve Miraç, Hz. Peygamber'in gece yolculuğunu anlatır."
  },
  {
   "id": "sb2634",
@@ -167637,7 +167637,7 @@
    "Beş vakit namaz"
   ],
   "answer": 4,
-  "explanation": "Namaz. Doğru cevap: Beş vakit namaz."
+  "explanation": "Beş vakit namaz Miraç gecesinde farz kılınmıştır."
  },
  {
   "id": "sb2635",
@@ -167652,7 +167652,7 @@
    "Hira"
   ],
   "answer": 4,
-  "explanation": "Nur Dağı. Doğru cevap: Hira."
+  "explanation": "Kur'an'ın ilk indiği mağara Hira'dır."
  },
  {
   "id": "sb2636",
@@ -167682,7 +167682,7 @@
    "Yavuz Sultan Selim"
   ],
   "answer": 0,
-  "explanation": "1453. Doğru cevap: II. Mehmet."
+  "explanation": "İstanbul'u 1453'te II. Mehmet (Fatih) fethetmiştir."
  },
  {
   "id": "sb2638",
@@ -167697,7 +167697,7 @@
    "Yavuz Sultan Selim"
   ],
   "answer": 4,
-  "explanation": "1517. Doğru cevap: Yavuz Sultan Selim."
+  "explanation": "Mısır Seferi (1517) ve halifeliğin Osmanlı'ya geçişi Yavuz Sultan Selim döneminde olmuştur."
  },
  {
   "id": "sb2639",
@@ -167787,7 +167787,7 @@
    "1925"
   ],
   "answer": 2,
-  "explanation": "3 Mart. Doğru cevap: 1924."
+  "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır."
  },
  {
   "id": "sb2645",
@@ -167817,7 +167817,7 @@
    "Ankara"
   ],
   "answer": 1,
-  "explanation": "İç Anadolu. Doğru cevap: Konya."
+  "explanation": "Yüzölçümü en büyük il Konya'dır."
  },
  {
   "id": "sb2647",
@@ -167862,7 +167862,7 @@
    "Marmara"
   ],
   "answer": 1,
-  "explanation": "Yağış azdır. Doğru cevap: İç Anadolu."
+  "explanation": "Bozkır (step) en çok İç Anadolu'da görülür."
  },
  {
   "id": "sb2650",
@@ -167892,7 +167892,7 @@
    "Gece-gündüz"
   ],
   "answer": 4,
-  "explanation": "Dönme. Doğru cevap: Gece-gündüz."
+  "explanation": "Dünya'nın günlük hareketinin sonucu gece-gündüzün oluşmasıdır."
  },
  {
   "id": "sb2652",
@@ -167922,7 +167922,7 @@
    "Septisizm"
   ],
   "answer": 2,
-  "explanation": "Descartes. Doğru cevap: Rasyonalizm."
+  "explanation": "Bilginin kaynağını akılda gören görüşe rasyonalizm denir."
  },
  {
   "id": "sb2654",
@@ -167937,7 +167937,7 @@
    "İdealizm"
   ],
   "answer": 0,
-  "explanation": "Locke, Hume. Doğru cevap: Empirizm."
+  "explanation": "Bilginin kaynağını deneyde gören görüşe empirizm denir."
  },
  {
   "id": "sb2655",
@@ -167952,7 +167952,7 @@
    "Septisizm"
   ],
   "answer": 4,
-  "explanation": "Şüphecilik. Doğru cevap: Septisizm."
+  "explanation": "Bilginin imkânsız olduğunu savunan görüşe septisizm (kuşkuculuk) denir."
  },
  {
   "id": "sb2656",
@@ -168072,7 +168072,7 @@
    "Katip Çelebi"
   ],
   "answer": 1,
-  "explanation": "1727. Doğru cevap: İbrahim Müteferrika."
+  "explanation": "Matbaayı 1727'de İbrahim Müteferrika Osmanlı'ya getirmiştir."
  },
  {
   "id": "sb2664",
@@ -168132,7 +168132,7 @@
    "Sivas Kongresi"
   ],
   "answer": 0,
-  "explanation": "1920. Doğru cevap: Osmanlı Mebusan Meclisi."
+  "explanation": "Misak-ı Millî, 1920'de Osmanlı Mebusan Meclisi'nde kabul edilmiştir."
  },
  {
   "id": "sb2668",
@@ -168192,7 +168192,7 @@
    "Seyhan"
   ],
   "answer": 4,
-  "explanation": "Güneye akar. Doğru cevap: Seyhan."
+  "explanation": "Seyhan Nehri Akdeniz'e dökülür."
  },
  {
   "id": "sb2672",
@@ -168237,7 +168237,7 @@
    "Amazon"
   ],
   "answer": 1,
-  "explanation": "Afrika. Doğru cevap: Nil."
+  "explanation": "Dünya'nın en uzun nehri olarak sık anılan Nil'dir."
  },
  {
   "id": "sb2675",
@@ -168252,7 +168252,7 @@
    "Kalahari"
   ],
   "answer": 2,
-  "explanation": "Afrika. Doğru cevap: Büyük Sahra."
+  "explanation": "Dünya'nın en büyük sıcak çölü Büyük Sahra'dır."
  },
  {
   "id": "sb2676",
@@ -168282,7 +168282,7 @@
    "Etik"
   ],
   "answer": 2,
-  "explanation": "Metafizik. Doğru cevap: Ontoloji."
+  "explanation": "Varlık üzerine felsefe dalı ontolojidir."
  },
  {
   "id": "sb2678",
@@ -168312,7 +168312,7 @@
    "Bilgi imkânsızdır"
   ],
   "answer": 1,
-  "explanation": "Temel ilke. Doğru cevap: Bir şey hem A hem A değil olamaz."
+  "explanation": "Çelişmezlik ilkesi, bir şeyin hem A hem de A değil olamayacağını söyler."
  },
  {
   "id": "sb2680",
@@ -168327,7 +168327,7 @@
    "Sevr"
   ],
   "answer": 3,
-  "explanation": "Mekke. Doğru cevap: Hira."
+  "explanation": "Kur'an-ı Kerim ilk olarak Hira Mağarası'nda inmeye başlamıştır."
  },
  {
   "id": "sb2681",
