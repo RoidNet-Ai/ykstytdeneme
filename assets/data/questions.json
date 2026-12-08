@@ -202062,7 +202062,7 @@
       "8"
     ],
     "answer": 0,
-    "explanation": "Altı ok. Doğru cevap: 6."
+    "explanation": "Atatürk ilkeleri altı tanedir: cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık. 1937'de anayasaya girmiştir."
   },
   {
     "id": "sb4930",
@@ -202152,7 +202152,7 @@
       "Yangtze"
     ],
     "answer": 0,
-    "explanation": "Afrika'da. Doğru cevap: Nil."
+    "explanation": "Dünyanın en uzun nehri Nil'dir (yaklaşık 6.650 km). Amazon en fazla su taşıyan nehirdir."
   },
   {
     "id": "sb4936",
@@ -202182,7 +202182,7 @@
       "Paris"
     ],
     "answer": 1,
-    "explanation": "İngiltere. Doğru cevap: Greenwich."
+    "explanation": "Başlangıç meridyeni (0° boylamı), Londra yakınındaki Greenwich'ten geçer; boylam dereceleri buradan doğu ve batıya sayılır."
   },
   {
     "id": "sb4938",
@@ -202542,7 +202542,7 @@
       "Akıl yanılmazdır"
     ],
     "answer": 0,
-    "explanation": "Septisizm. Doğru cevap: Kesin bilgiye ulaşılamayacağı."
+    "explanation": "Şüphecilik (septisizm), kesin bilgiye ulaşılamayacağını savunur; bilginin doğruluğundan emin olunamayacağını ileri sürer."
   },
   {
     "id": "sb4962",
@@ -202587,7 +202587,7 @@
       "640"
     ],
     "answer": 3,
-    "explanation": "Medine'de. Doğru cevap: 632."
+    "explanation": "Hz. Muhammed 632'de Medine'de vefat etmiştir. 622 Hicret, 610 ilk vahiy yılıdır."
   },
   {
     "id": "sb4965",
@@ -202662,7 +202662,7 @@
       "Mikail"
     ],
     "answer": 0,
-    "explanation": "Ölüm meleği. Doğru cevap: Azrail."
+    "explanation": "Can almakla görevli melek Azrail'dir. Cebrail vahyi getirir, Mikail doğa olayları, İsrafil suru üfler."
   },
   {
     "id": "sb4970",
@@ -202962,7 +202962,7 @@
       "Vasco da Gama"
     ],
     "answer": 2,
-    "explanation": "1519-1522. Doğru cevap: Macellan."
+    "explanation": "Dünyanın çevresini ilk dolaşan denizci Magellan'dır (1519-1522); kendisi yolda öldü, seferi Elcano tamamladı."
   },
   {
     "id": "sb4990",
@@ -203082,7 +203082,7 @@
       "Viyana"
     ],
     "answer": 1,
-    "explanation": "1856'da. Doğru cevap: Paris Antlaşması."
+    "explanation": "Kırım Savaşı'nı 1856 Paris Antlaşması bitirmiştir; Osmanlı Avrupa devleti sayılmış, Karadeniz gayri askerî hale getirilmiştir."
   },
   {
     "id": "sb4998",
@@ -203097,7 +203097,7 @@
       "Sofya"
     ],
     "answer": 3,
-    "explanation": "1878'de. Doğru cevap: Berlin."
+    "explanation": "Ayastefanos yerine, büyük devletlerin baskısıyla 1878 Berlin Antlaşması imzalanmıştır; Balkan sınırları yeniden çizilmiştir."
   },
   {
     "id": "sb4999",
@@ -203127,7 +203127,7 @@
       "Genelkurmay Başkanı"
     ],
     "answer": 1,
-    "explanation": "Mayıs 1919. Doğru cevap: 9. Ordu Müfettişi."
+    "explanation": "Mustafa Kemal, 9. Ordu Müfettişi göreviyle 16 Mayıs 1919'da İstanbul'dan ayrılıp 19 Mayıs'ta Samsun'a çıkmıştır."
   },
   {
     "id": "sb5001",
@@ -203352,7 +203352,7 @@
       "Mustafa Fehmi"
     ],
     "answer": 0,
-    "explanation": "1930'da. Doğru cevap: Kubilay."
+    "explanation": "Menemen Olayı'nda (1930) şehit edilen subay, asteğmen Kubilay'dır; olay cumhuriyet karşıtı bir kalkışmaydı."
   },
   {
     "id": "sb5016",
@@ -203397,7 +203397,7 @@
       "Volkanik"
     ],
     "answer": 4,
-    "explanation": "Kayseri'de. Doğru cevap: Volkanik."
+    "explanation": "Erciyes Dağı (Kayseri) volkanik bir dağdır; Ağrı ve Süphan gibi sönmüş bir yanardağdır."
   },
   {
     "id": "sb5019",
@@ -203487,7 +203487,7 @@
       "Karadeniz"
     ],
     "answer": 0,
-    "explanation": "Step iklimi. Doğru cevap: İç Anadolu."
+    "explanation": "Koyun yetiştiriciliği en yaygın İç Anadolu Bölgesi'ndedir; bozkır bitki örtüsü küçükbaş hayvancılığa uygundur."
   },
   {
     "id": "sb5025",
@@ -203532,7 +203532,7 @@
       "Mardin"
     ],
     "answer": 2,
-    "explanation": "Seydişehir. Doğru cevap: Konya."
+    "explanation": "Alüminyum üretim tesisi Seydişehir (Konya)'dedir; ham madde boksit yöreden çıkarılır."
   },
   {
     "id": "sb5028",
@@ -203592,7 +203592,7 @@
       "Mersin"
     ],
     "answer": 4,
-    "explanation": "Akkuyu. Doğru cevap: Mersin."
+    "explanation": "Türkiye'nin ilk nükleer santrali Akkuyu Nükleer Güç Santrali, Mersin'de inşa edilmektedir."
   },
   {
     "id": "sb5032",
@@ -203847,7 +203847,7 @@
       "Felak"
     ],
     "answer": 1,
-    "explanation": "36. sure. Doğru cevap: Yasin."
+    "explanation": "Kur'an'ın kalbi olarak Yasin suresi bilinir. Fatiha 'surelerin açılışı' olarak anılır."
   },
   {
     "id": "sb5049",
@@ -204102,7 +204102,7 @@
       "Ensar"
     ],
     "answer": 2,
-    "explanation": "Göç edenler. Doğru cevap: Muhacir."
+    "explanation": "Mekke'den Medine'ye göç eden Müslümanlara Muhacir denir; onlara yardım eden Medineli Müslümanlara Ensar denir."
   },
   {
     "id": "sb5066",
@@ -204147,7 +204147,7 @@
       "Haçlılar"
     ],
     "answer": 1,
-    "explanation": "636'da. Doğru cevap: Bizans."
+    "explanation": "Yermük Savaşı'nda (636) Müslüman Arap ordusu Bizans'a karşı kazanılmıştır; Suriye'nin fethini hızlandırmıştır."
   },
   {
     "id": "sb5069",
@@ -204162,7 +204162,7 @@
       "Sasani"
     ],
     "answer": 4,
-    "explanation": "636'da. Doğru cevap: Sasani."
+    "explanation": "Kadisiye Savaşı'nda (636) Müslüman Araplar Sasani Devleti'ni yenmiştir; Irak'ın fethinin kapısını açmıştır."
   },
   {
     "id": "sb5070",
@@ -204207,7 +204207,7 @@
       "Emevi - Abbasi"
     ],
     "answer": 1,
-    "explanation": "657'de. Doğru cevap: Hz. Ali - Hz. Muaviye."
+    "explanation": "Sıffın Savaşı (657), Hz. Ali ile Hz. Muaviye arasında yapılmıştır; hakem olayıyla sonuçlanmıştır."
   },
   {
     "id": "sb5073",
@@ -204252,7 +204252,7 @@
       "Selçuklu baskını"
     ],
     "answer": 0,
-    "explanation": "1258'de. Doğru cevap: Moğolların Bağdat'ı alması."
+    "explanation": "Abbasi Devleti, 1258'de Hülagü Han komutasındaki Moğolların Bağdat'ı almasıyla sona ermiştir."
   },
   {
     "id": "sb5076",
@@ -204282,7 +204282,7 @@
       "Gırnata"
     ],
     "answer": 2,
-    "explanation": "Toledo. Doğru cevap: Tuleytula."
+    "explanation": "Endülüs'te bilimsel çevirilerin merkezi Tuleytula'dır (Toledo); antik eserler burada Latinceye çevrilmiştir."
   },
   {
     "id": "sb5078",
@@ -205242,7 +205242,7 @@
       "Sadrazam"
     ],
     "answer": 0,
-    "explanation": "Fetva verir. Doğru cevap: Şeyhülislam."
+    "explanation": "Osmanlı'da dini konulardaki en yetkili kişi şeyhülislamdır; padişahın kararlarına uygunluk fetvası verirdi."
   },
   {
     "id": "sb5142",
@@ -205452,7 +205452,7 @@
       "Kanuni"
     ],
     "answer": 1,
-    "explanation": "1461'de. Doğru cevap: Fatih."
+    "explanation": "Trabzon Rum İmparatorluğu'nu 1461'de Fatih Sultan Mehmet ortadan kaldırmıştır."
   },
   {
     "id": "sb5156",
@@ -205482,7 +205482,7 @@
       "II. Murat"
     ],
     "answer": 2,
-    "explanation": "1475'te. Doğru cevap: Fatih."
+    "explanation": "Kırım Hanlığı, Fatih döneminde (1475) Gedik Ahmet Paşa'nın seferiyle Osmanlı'ya bağlanmıştır."
   },
   {
     "id": "sb5158",
@@ -205497,7 +205497,7 @@
       "Orhan Bey"
     ],
     "answer": 2,
-    "explanation": "15. yüzyıl. Doğru cevap: Fatih."
+    "explanation": "Osmanlı'da ilk altın para, Fatih Sultan Mehmet döneminde (1478) bastırılmıştır."
   },
   {
     "id": "sb5159",
@@ -205542,7 +205542,7 @@
       "II. Selim"
     ],
     "answer": 1,
-    "explanation": "1521'de. Doğru cevap: Kanuni."
+    "explanation": "Belgrad, Kanuni döneminde (1521) fethedilmiştir; Orta Avrupa seferlerinin üssü olmuştur."
   },
   {
     "id": "sb5162",
@@ -205677,7 +205677,7 @@
       "Yaş"
     ],
     "answer": 0,
-    "explanation": "1639'da. Doğru cevap: Kasr-ı Şirin."
+    "explanation": "Osmanlı-İran sınırını günümüze yakın biçimde çizen antlaşma, 1639 Kasr-ı Şirin Antlaşması'dır (IV. Murat dönemi)."
   },
   {
     "id": "sb5171",
@@ -205827,7 +205827,7 @@
       "Pamukkale"
     ],
     "answer": 4,
-    "explanation": "Denizli'de. Doğru cevap: Pamukkale."
+    "explanation": "Traverten oluşumuna ülkemizden en bilinen örnek Pamukkale'dir (Denizli); kalsiyum karbonat çökelmesiyle oluşur."
   },
   {
     "id": "sb5181",
@@ -205842,7 +205842,7 @@
       "Göreme"
     ],
     "answer": 0,
-    "explanation": "Alanya'da. Doğru cevap: Damlataş Mağarası."
+    "explanation": "Karstik mağaraya örnek Damlataş Mağarası'dır (Alanya); kireçtaşı içinde damlataşlarla oluşmuştur."
   },
   {
     "id": "sb5182",
@@ -205857,7 +205857,7 @@
       "Tuz"
     ],
     "answer": 0,
-    "explanation": "Konya'da. Doğru cevap: Beyşehir."
+    "explanation": "Türkiye'nin en büyük doğal tatlı su gölü Beyşehir Gölü'dür (Konya-Konya/Isparta). Van Gölü daha büyük ancak sodalıdır."
   },
   {
     "id": "sb5183",
@@ -206472,7 +206472,7 @@
       "Zorunlu ibadet"
     ],
     "answer": 3,
-    "explanation": "Samimiyet. Doğru cevap: İbadeti sadece Allah için yapmak."
+    "explanation": "İhlas, ibadet ve davranışları yalnızca Allah için, gösterişsiz yapmak demektir; riyanın karşıtıdır."
   },
   {
     "id": "sb5224",
@@ -206607,7 +206607,7 @@
       "İç Anadolu"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Akdeniz iklimi, Akdeniz ve Ege kıyılarında görülür; yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır."
   },
   {
     "id": "sb5233",
@@ -206622,7 +206622,7 @@
       "Kurak yaz"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Karadeniz ikliminin en belirgin özelliği her mevsim yağışlı olmasıdır; yaz serinliği ve nem tipiktir."
   },
   {
     "id": "sb5234",
@@ -206637,7 +206637,7 @@
       "İç ve Doğu Anadolu"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Karasal iklim İç Anadolu ve Doğu Anadolu'da görülür; kışlar soğuk ve kar yağışlı, yazlar sıcak ve kuraktır."
   },
   {
     "id": "sb5235",
@@ -206652,7 +206652,7 @@
       "Doğu Anadolu"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Van Gölü Doğu Anadolu Bölgesi'ndedir; Türkiye'nin en büyük gölü olup suları sodalıdır."
   },
   {
     "id": "sb5236",
@@ -206667,7 +206667,7 @@
       "Marmara"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "GAP (Güneydoğu Anadolu Projesi) Güneydoğu Anadolu Bölgesi'ndedir; Fırat ve Dicle üzerindeki barajları kapsar."
   },
   {
     "id": "sb5237",
@@ -206682,7 +206682,7 @@
       "Çay"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Ege Bölgesi'nin en önemli tarım ürünleri zeytin ve incirdir; Akdeniz iklim kuşağında yetişirler."
   },
   {
     "id": "sb5238",
@@ -206697,7 +206697,7 @@
       "Ordu"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Çay en çok Rize'de yetişir; bol yağışlı ve ılıman Doğu Karadeniz kıyısı çay tarımına uygundur."
   },
   {
     "id": "sb5239",
@@ -206712,7 +206712,7 @@
       "Karadeniz"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Pamuk en çok Ege ve Güneydoğu Anadolu bölgelerinde yetişir; Çukurova da önemli bir pamuk havzasıdır."
   },
   {
     "id": "sb5240",
@@ -206727,7 +206727,7 @@
       "Bursa"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Türkiye'nin başkenti Ankara'dır; 13 Ekim 1923'te başkent ilan edilmiştir."
   },
   {
     "id": "sb5241",
@@ -206742,7 +206742,7 @@
       "Çanakkale"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Türkiye'nin en batı ili Edirne'dir; Meriç havzası Trakya'da yer alır."
   },
   {
     "id": "sb5242",
@@ -206757,7 +206757,7 @@
       "Ağrı"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Türkiye'nin en doğu ili Iğdır'dır; Iğdır'ın Dilucu sınır kapısı en doğu noktadır."
   },
   {
     "id": "sb5243",
@@ -206772,7 +206772,7 @@
       "Akdeniz ve Karadeniz"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "İstanbul Boğazı, Marmara Denizi ile Karadeniz'i birleştirir; Asya ile Avrupa'yı ayırır."
   },
   {
     "id": "sb5244",
@@ -206787,7 +206787,7 @@
       "7"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Çanakkale Boğazı, Ege Denizi ile Marmara Denizi'ni birleştirir; İstanbul Boğazı ile birlikte Türk Boğazları'nı oluşturur."
   },
   {
     "id": "sb5245",
@@ -206802,7 +206802,7 @@
       "Keban"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Türkiye'nin en büyük barajı Atatürk Barajı'dır (Şanlıurfa-Adıyaman, Fırat üzerinde); GAP'ın en büyük yapısıdır."
   },
   {
     "id": "sb5246",
@@ -206817,7 +206817,7 @@
       "Marmara"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "İzmir, Ege Bölgesi'ndedir; bölgenin en büyük kenti ve ihracat limanıdır."
   },
   {
     "id": "sb5247",
@@ -206832,7 +206832,7 @@
       "Konya Ovası"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Bursa, Marmara Bölgesi'ndedir; sanayi ve tekstil kenti olarak öne çıkar."
   },
   {
     "id": "sb5248",
@@ -206847,7 +206847,7 @@
       "Akdeniz"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Kayseri, İç Anadolu Bölgesi'ndedir; Erciyes Dağı eteğinde önemli bir ticaret ve sanayi merkezidir."
   },
   {
     "id": "sb5249",
@@ -206862,7 +206862,7 @@
       "1516"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Erzurum, Doğu Anadolu Bölgesi'ndedir; yüksek rakımıyla sert karasal iklime sahiptir."
   },
   {
     "id": "sb5250",
@@ -206877,7 +206877,7 @@
       "1924"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Diyarbakır, Güneydoğu Anadolu Bölgesi'ndedir; Dicle kıyısında tarihi surlarıyla ünlüdür."
   },
   {
     "id": "sb5251",
@@ -206892,7 +206892,7 @@
       "Yunanlar"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Anadolu'da kurulan İlk Çağ uygarlıklarından biri Hititlerdir; başkentleri Hattuşaş'tır (Çorum)."
   },
   {
     "id": "sb5252",
@@ -206907,7 +206907,7 @@
       "1922"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Hititlerin başkenti Hattuşaş'tır (Boğazköy, Çorum); çivi yazılı tabletleriyle bilinir."
   },
   {
     "id": "sb5253",
@@ -206922,7 +206922,7 @@
       "Hitit-Mısır"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Kadeş Antlaşması (MÖ 1274 civarı), Hititler ile Mısırlılar arasında imzalanan tarihin bilinen ilk yazılı antlaşmasıdır."
   },
   {
     "id": "sb5254",
@@ -206937,7 +206937,7 @@
       "Frigler"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Tarihte ilk parayı Lidyalılar kullanmıştır (MÖ 7. yüzyıl); başkentleri Sard'dır."
   },
   {
     "id": "sb5255",
@@ -206952,7 +206952,7 @@
       "Hitit"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Anadolu'daki ilk yazılı belgeler, Asur Ticaret Kolonileri Çağı'na (Kültepe/Kaniş, MÖ 2. binyıl başı) aittir."
   },
   {
     "id": "sb5256",
@@ -206967,7 +206967,7 @@
       "Hattuşaş"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Friglerin başkenti Gordion'dur (Polatlı yakınları); Midas efsaneleriyle bilinir."
   },
   {
     "id": "sb5257",
@@ -206982,7 +206982,7 @@
       "Sard"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Lidyalıların başkenti Sard'dır (Sart, Manisa); Gediz (Hermos) havzasında kurulmuştur, ilk para burada basılmıştır."
   },
   {
     "id": "sb5258",
@@ -206997,7 +206997,7 @@
       "Orta Anadolu"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "İyonlar Batı Anadolu'da (Ege kıyıları) kurulmuştur; Efes ve Milet önemli İyon kentleridir."
   },
   {
     "id": "sb5259",
@@ -207012,7 +207012,7 @@
       "Kur'an'ın inişi"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Hicri takvim, Hz. Muhammed'in 622'de Mekke'den Medine'ye hicretiyle başlar; Hz. Ömer döneminde takvim başlangıcı kabul edilmiştir."
   },
   {
     "id": "sb5260",
