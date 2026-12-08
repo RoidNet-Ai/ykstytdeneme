@@ -107,7 +107,7 @@ class _TopicRow extends StatelessWidget {
             topic,
             ProService.isPro
                 ? questions
-                : questions.take(AppConfig.freeQuestionsPerTopic).toList()),
+                : questions.take(AppConfig.freeCountForTopic(questions.length)).toList()),
         child: Padding(
           padding: const EdgeInsets.all(16),
           child: Row(
@@ -127,7 +127,7 @@ class _TopicRow extends StatelessWidget {
                     Text(
                       ProService.isPro
                           ? '$done / ${questions.length} doğru'
-                          : '$done / ${questions.length} doğru · ilk ${AppConfig.freeQuestionsPerTopic} ücretsiz',
+                          : '$done / ${questions.length} doğru · ilk ${AppConfig.freeCountForTopic(questions.length)} ücretsiz',
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 8),

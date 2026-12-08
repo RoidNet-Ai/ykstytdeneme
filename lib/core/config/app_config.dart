@@ -11,9 +11,17 @@ class AppConfig {
   static String get packageSuffix =>
       packageName.replaceFirst('com.roidnet.', '');
 
-  /// Free tier: a taste of every topic plus a daily practice cap. Pro opens
-  /// the full bank with no daily limit.
-  static const int freeQuestionsPerTopic = 20;
+  /// Free tier: the first 30% of every topic stays free (at least the first
+  /// 20 questions; the whole topic when it is smaller). Pro opens the full
+  /// bank with no daily limit.
+  static const double freeFractionPerTopic = 0.30;
+  static const int freeMinPerTopic = 20;
+  static int freeCountForTopic(int topicSize) {
+    final byFraction = (topicSize * freeFractionPerTopic).floor();
+    final n = byFraction > freeMinPerTopic ? byFraction : freeMinPerTopic;
+    return n > topicSize ? topicSize : n;
+  }
+
   static const int freePracticePerDay = 25;
 
   // Feature flags. Ads and purchases are configured by the owner later.
