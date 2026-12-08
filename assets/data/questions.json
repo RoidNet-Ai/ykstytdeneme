@@ -255222,7 +255222,7 @@
    "Sabit kaynama noktası vardır"
   ],
   "answer": 1,
-  "explanation": "Fiziksel. Doğru cevap: Bileşenleri kendi özelliklerini korur."
+  "explanation": "Karışımlarda maddeler kimyasal olarak birleşmez; bileşenler kendi özelliklerini korur ve fiziksel yöntemlerle ayrılabilir."
  },
  {
   "id": "fn2368",
@@ -255237,7 +255237,7 @@
    "Formülü yoktur"
   ],
   "answer": 3,
-  "explanation": "Kimyasal. Doğru cevap: Sabit oranda birleşir."
+  "explanation": "Bileşiklerde elementler kimyasal olarak, her zaman sabit kütle oranında birleşir."
  },
  {
   "id": "fn2369",
@@ -255267,7 +255267,7 @@
    "Saf madde"
   ],
   "answer": 1,
-  "explanation": "Çözelti. Doğru cevap: Homojen gaz karışımı."
+  "explanation": "Havayı oluşturan gazlar her yerde aynı oranda dağılmıştır. Bu yüzden hava homojen bir gaz karışımıdır (çözeltidir)."
  },
  {
   "id": "fn2371",
@@ -255282,7 +255282,7 @@
    "Süt"
   ],
   "answer": 0,
-  "explanation": "Homojen. Doğru cevap: Şekerli su."
+  "explanation": "Şekerli su, şekerin suda her yerde aynı biçimde dağıldığı homojen bir karışımdır; yani çözeltidir."
  },
  {
   "id": "fn2372",
@@ -255297,7 +255297,7 @@
    "Sıfıra"
   ],
   "answer": 1,
-  "explanation": "Doyma. Doğru cevap: Çözünürlük sınırına."
+  "explanation": "Doymuş çözeltide çözünen madde miktarı, o sıcaklıktaki çözünürlük sınırına ulaşmıştır; daha fazla madde çözünmez."
  },
  {
   "id": "fn2373",
@@ -255342,7 +255342,7 @@
    "Omurilik soğanı"
   ],
   "answer": 0,
-  "explanation": "Ara beyin. Doğru cevap: Hipotalamus."
+  "explanation": "Vücut ısısını ara beyinde bulunan hipotalamus düzenler."
  },
  {
   "id": "fn2376",
@@ -255357,7 +255357,7 @@
    "Adrenalin"
   ],
   "answer": 1,
-  "explanation": "Epifiz. Doğru cevap: Melatonin."
+  "explanation": "Uyku ve uyanıklık düzenini epifiz bezinin salgıladığı melatonin hormonu etkiler."
  },
  {
   "id": "fn2377",
@@ -255387,7 +255387,7 @@
    "Adrenalin"
   ],
   "answer": 2,
-  "explanation": "Hipofiz. Doğru cevap: Prolaktin."
+  "explanation": "Süt salgısını başlatan hormon, hipofizden salgılanan prolaktindir."
  },
  {
   "id": "fn2379",
@@ -255402,7 +255402,7 @@
    "Oksitosin"
   ],
   "answer": 4,
-  "explanation": "Doğum. Doğru cevap: Oksitosin."
+  "explanation": "Doğum sırasında rahim kasılmasını sağlayan hormon oksitosindir."
  },
  {
   "id": "fn2380",
@@ -255432,7 +255432,7 @@
    "30"
   ],
   "answer": 2,
-  "explanation": "9 ay. Doğru cevap: 40."
+  "explanation": "İnsanda hamilelik süresi yaklaşık 9 aydır. Bu da yaklaşık 40 haftaya karşılık gelir."
  },
  {
   "id": "fn2382",
@@ -255462,7 +255462,7 @@
    "Tomurcuklanma"
   ],
   "answer": 4,
-  "explanation": "Hidra. Doğru cevap: Tomurcuklanma."
+  "explanation": "Tomurcuklanma, hidra gibi canlılarda görülen bir eşeysiz üreme yöntemidir."
  },
  {
   "id": "fn2384",
@@ -255477,7 +255477,7 @@
    "İkiye bölünme"
   ],
   "answer": 4,
-  "explanation": "Eşeysiz. Doğru cevap: İkiye bölünme."
+  "explanation": "Amipler eşeysiz üreme yöntemiyle ikiye bölünerek çoğalır."
  },
  {
   "id": "fn2385",
@@ -255492,7 +255492,7 @@
    "Partenogenez"
   ],
   "answer": 1,
-  "explanation": "Yenilenme. Doğru cevap: Rejenerasyon."
+  "explanation": "Planaryanın parçalandığında her parçadan yeni bir canlı oluşturması rejenerasyon (yenilenme) örneğidir."
  },
  {
   "id": "fn2386",
@@ -255507,7 +255507,7 @@
    "Tomurcuklanma"
   ],
   "answer": 2,
-  "explanation": "Arıda erkek. Doğru cevap: Partenogenez."
+  "explanation": "Döllenmemiş yumurtadan canlı oluşmasına partenogenez denir. Örneğin arılarda erkek bireyler böyle oluşur."
  },
  {
   "id": "fn2387",
@@ -255522,7 +255522,7 @@
    "Tohum"
   ],
   "answer": 2,
-  "explanation": "Gövde. Doğru cevap: Patates yumrusu."
+  "explanation": "Patates yumrusu, bitkinin bir gövde parçasıdır. Yumrudan yeni bitki oluşması vejetatif üremedir."
  },
  {
   "id": "fn2388",
@@ -255552,7 +255552,7 @@
    "Gece"
   ],
   "answer": 3,
-  "explanation": "Dağılım. Doğru cevap: Rüzgar."
+  "explanation": "Rüzgâr hafif tohumları ve meyveleri uzaklara taşıyarak tohumların dağılmasını sağlar."
  },
  {
   "id": "fn2390",
@@ -255567,7 +255567,7 @@
    "Sirke"
   ],
   "answer": 1,
-  "explanation": "Baz. Doğru cevap: Sabunlu su."
+  "explanation": "Sabunlu su bazik (alkali) özellik gösterir."
  },
  {
   "id": "fn2391",
@@ -255582,7 +255582,7 @@
    "Limon suyu"
   ],
   "answer": 4,
-  "explanation": "Sitrik. Doğru cevap: Limon suyu."
+  "explanation": "Limon suyu sitrik asit içerdiği için asidik özellik gösterir."
  },
  {
   "id": "fn2392",
@@ -255597,7 +255597,7 @@
    "Yeşil"
   ],
   "answer": 3,
-  "explanation": "Baz. Doğru cevap: Mavi."
+  "explanation": "Turnusol kâğıdı bazik ortamda mavi olur."
  },
  {
   "id": "fn2393",
@@ -255612,7 +255612,7 @@
    "Yeşil"
   ],
   "answer": 2,
-  "explanation": "Asit. Doğru cevap: Kırmızı."
+  "explanation": "Turnusol kâğıdı asidik ortamda kırmızı olur."
  },
  {
   "id": "fn2394",
@@ -255627,7 +255627,7 @@
    "Nötr"
   ],
   "answer": 1,
-  "explanation": "pH<7. Doğru cevap: Asidik."
+  "explanation": "pH değeri 7'den küçük olan çözeltiler asidiktir. pH 3 asidik bir çözeltidir."
  },
  {
   "id": "fn2395",
@@ -255657,7 +255657,7 @@
    "Moleküller"
   ],
   "answer": 0,
-  "explanation": "İyonlaşma. Doğru cevap: İyonlar."
+  "explanation": "Tuz suda çözündüğünde (+) ve (−) yüklü iyonlarına ayrışır. Bu olaya iyonlaşma denir."
  },
  {
   "id": "fn2397",
@@ -255672,7 +255672,7 @@
    "Nitrik asit"
   ],
   "answer": 1,
-  "explanation": "Sirke. Doğru cevap: Asetik asit."
+  "explanation": "Asetik asit (sirke asidi) karbon içeren, canlılardan elde edilen organik bir asittir."
  },
  {
   "id": "fn2398",
@@ -255687,7 +255687,7 @@
    "Formik asit"
   ],
   "answer": 2,
-  "explanation": "Mineral. Doğru cevap: Sülfürik asit."
+  "explanation": "Sülfürik asit (H₂SO₄), mineral (anorganik) bir asittir."
  },
  {
   "id": "fn2399",
@@ -255702,7 +255702,7 @@
    "Çökelme"
   ],
   "answer": 2,
-  "explanation": "Oksijenle. Doğru cevap: Yükseltgenme."
+  "explanation": "Demirin paslanması, demirin oksijenle tepkimeye girmesidir. Bu tepkimeye yükseltgenme (oksitlenme) denir."
  },
  {
   "id": "fn2400",
@@ -255717,7 +255717,7 @@
    "Elektron kazanma"
   ],
   "answer": 0,
-  "explanation": "Kayıp. Doğru cevap: Elektron kaybı."
+  "explanation": "Yükseltgenmede madde elektron kaybeder."
  },
  {
   "id": "fn2401",
@@ -255732,7 +255732,7 @@
    "Nötron kazancı"
   ],
   "answer": 3,
-  "explanation": "Kazanç. Doğru cevap: Elektron kazanımı."
+  "explanation": "İndirgenmede madde elektron kazanır."
  },
  {
   "id": "fn2402",
@@ -255747,7 +255747,7 @@
    "Helyum"
   ],
   "answer": 3,
-  "explanation": "H2. Doğru cevap: Hidrojen."
+  "explanation": "Alkali metaller suyla tepkimeye girince hidrojen gazı (H₂) açığa çıkar."
  },
  {
   "id": "fn2403",
@@ -255762,7 +255762,7 @@
    "Mıknatıssal"
   ],
   "answer": 2,
-  "explanation": "Ortaklaşma. Doğru cevap: Kovalent."
+  "explanation": "Kovalent bağ, atomların elektron ortaklaşmasıyla oluşan bir kimyasal bağ türüdür."
  },
  {
   "id": "fn2404",
@@ -255777,7 +255777,7 @@
    "Ortaklaşa kullanılır"
   ],
   "answer": 0,
-  "explanation": "Transfer. Doğru cevap: Bir atomdan diğerine geçer."
+  "explanation": "İyonik bağda metal atomu elektron verir, ametal atomu elektron alır. Elektronlar bir atomdan diğerine geçer."
  },
  {
   "id": "fn2405",
@@ -255792,7 +255792,7 @@
    "Bir atomdan diğerine geçer"
   ],
   "answer": 1,
-  "explanation": "Ortaklaşma. Doğru cevap: Ortaklaşa kullanılır."
+  "explanation": "Kovalent bağda atomlar elektronlarını ortaklaşa kullanır."
  },
  {
   "id": "fn2406",
@@ -255822,7 +255822,7 @@
    "Kırılgandır"
   ],
   "answer": 0,
-  "explanation": "Dövülgen. Doğru cevap: Tel ve levha haline getirilebilir."
+  "explanation": "Metaller dövülgendir; tel ve levha haline getirilebilir."
  },
  {
   "id": "fn2408",
@@ -255837,7 +255837,7 @@
    "Parlaktır"
   ],
   "answer": 3,
-  "explanation": "Yalıtkan. Doğru cevap: Isı ve elektriği iyi iletmez."
+  "explanation": "Ametaller genellikle ısıyı ve elektriği iyi iletmez; yalıtkandırlar."
  },
  {
   "id": "fn2409",
@@ -255852,7 +255852,7 @@
    "Ortama"
   ],
   "answer": 0,
-  "explanation": "İnce-kalın. Doğru cevap: Frekansa."
+  "explanation": "Sesin yüksekliği (incelik-kalınlık), kaynağın titreşim frekansına bağlıdır."
  },
  {
   "id": "fn2410",
@@ -255867,7 +255867,7 @@
    "Ortama yalnız"
   ],
   "answer": 3,
-  "explanation": "Güçlü-zayıf. Doğru cevap: Genliğe."
+  "explanation": "Sesin şiddeti (güçlü-zayıf), ses kaynağının titreşim genliğine bağlıdır."
  },
  {
   "id": "fn2411",
@@ -255912,7 +255912,7 @@
    "Yer çekimi"
   ],
   "answer": 3,
-  "explanation": "Yankı. Doğru cevap: Sesin yansıması."
+  "explanation": "Sonar, gönderilen sesin engelden yansıyıp geri dönmesini ölçerek uzaklık bulan bir sistemdir. Sesin yansımasına dayanır."
  },
  {
   "id": "fn2414",
@@ -255927,7 +255927,7 @@
    "1,5"
   ],
   "answer": 3,
-  "explanation": "Eşit. Doğru cevap: 3."
+  "explanation": "Düz aynada görüntü, aynanın arkasında cisimle aynı uzaklıktadır. Cisim 3 m ise görüntü de 3 m uzaktadır."
  },
  {
   "id": "fn2415",
@@ -255942,7 +255942,7 @@
    "4"
   ],
   "answer": 4,
-  "explanation": "Yarısı. Doğru cevap: 4."
+  "explanation": "Düz aynada cisim ile görüntü aynadan eşit uzaklıktadır. Aralarındaki uzaklık 8 m ise cisim aynaya 8 / 2 = 4 m uzaktadır."
  },
  {
   "id": "fn2416",
@@ -255957,7 +255957,7 @@
    "Normalden uzaklaşır"
   ],
   "answer": 0,
-  "explanation": "Yoğun ortam. Doğru cevap: Normale yaklaşır."
+  "explanation": "Işık seyrek ortamdan (hava) yoğun ortama (su) geçerken normale yaklaşarak kırılır."
  },
  {
   "id": "fn2417",
@@ -255972,7 +255972,7 @@
    "Yansır"
   ],
   "answer": 3,
-  "explanation": "Az yoğun. Doğru cevap: Normalden uzaklaşır."
+  "explanation": "Işık yoğun ortamdan (su) seyrek ortama (hava) geçerken normalden uzaklaşarak kırılır."
  },
  {
   "id": "fn2418",
@@ -255987,7 +255987,7 @@
    "Boşluk"
   ],
   "answer": 0,
-  "explanation": "Sınır açısı. Doğru cevap: Yoğun ortamdan az yoğun ortama."
+  "explanation": "Tam yansıma, ışık yoğun ortamdan az yoğun ortama sınır açısından büyük bir açıyla geldiğinde olur."
  },
  {
   "id": "fn2419",
@@ -256017,7 +256017,7 @@
    "Çukur ayna"
   ],
   "answer": 0,
-  "explanation": "Miyop. Doğru cevap: Iraksak mercek."
+  "explanation": "Miyop gözde görüntü retinanın önünde oluşur. Bunu düzeltmek için ışınları dağıtan ıraksak (çukur) mercek kullanılır."
  },
  {
   "id": "fn2421",
@@ -256032,7 +256032,7 @@
    "Iraksak mercek"
   ],
   "answer": 1,
-  "explanation": "Hipermetrop. Doğru cevap: Yakınsak mercek."
+  "explanation": "Hipermetrop gözde görüntü retinanın arkasında oluşur. Bunu düzeltmek için ışınları toplayan yakınsak (tümsek) mercek kullanılır."
  },
  {
   "id": "fn2422",
@@ -256047,7 +256047,7 @@
    "Düz ayna"
   ],
   "answer": 0,
-  "explanation": "Büyütür. Doğru cevap: Yakınsak (ince kenarlı) mercek."
+  "explanation": "Büyüteç, ortası kalın kenarı ince olan yakınsak mercektir ve cismi büyük gösterir."
  },
  {
   "id": "fn2423",
@@ -256062,7 +256062,7 @@
    "Işık yanar"
   ],
   "answer": 2,
-  "explanation": "Açık devre. Doğru cevap: Akım geçmez."
+  "explanation": "Anahtar açık olduğunda devre kesilmiştir; açık devrede akım geçmez."
  },
  {
   "id": "fn2424",
@@ -256077,7 +256077,7 @@
    "Akımın sıfır olması"
   ],
   "answer": 1,
-  "explanation": "Aşırı akım. Doğru cevap: Direnç olmadan yolun kısalması."
+  "explanation": "Kısa devre, akımın direnç göstermeyen kısa bir yoldan akmasıdır. Devreden çok büyük akım geçer."
  },
  {
   "id": "fn2425",
@@ -256092,7 +256092,7 @@
    "Yavaşlar"
   ],
   "answer": 1,
-  "explanation": "Newton 1. Doğru cevap: Sabit hızla veya durur."
+  "explanation": "Newton'un birinci yasasına göre net kuvvet sıfırsa cisim duruyorsa durmaya, hareket ediyorsa sabit hızla gitmeye devam eder."
  },
  {
   "id": "fn2426",
@@ -256107,7 +256107,7 @@
    "Sıcaklığı"
   ],
   "answer": 0,
-  "explanation": "Vektör. Doğru cevap: Hareketin yönünü."
+  "explanation": "Hız bir vektördür ve yönü hareketin yönünü gösterir."
  },
  {
   "id": "fn2427",
@@ -256137,7 +256137,7 @@
    "İkisi de vektör"
   ],
   "answer": 0,
-  "explanation": "Vektör. Doğru cevap: Yer değiştirme vektörel, yol skalerdir."
+  "explanation": "Yer değiştirme ilk ve son konum arasındaki vektördür (yönü vardır). Yol ise alınan toplam uzunluktur ve skalerdir."
  },
  {
   "id": "fn2429",
@@ -256167,7 +256167,7 @@
    "Durgun"
   ],
   "answer": 3,
-  "explanation": "İvme sıfır. Doğru cevap: Sabit hızlı."
+  "explanation": "Hız-zaman grafiği yatay bir çizgiyse hız değişmiyordur; ivme sıfırdır ve hareket sabit hızlıdır."
  },
  {
   "id": "fn2431",
@@ -256182,7 +256182,7 @@
    "Durgun"
   ],
   "answer": 4,
-  "explanation": "Eğim sıfır. Doğru cevap: Durgun."
+  "explanation": "Konum-zaman grafiği yatay bir çizgiyse konum değişmiyordur; eğim sıfırdır ve cisim durgundur."
  },
  {
   "id": "fn2432",
@@ -256197,7 +256197,7 @@
    "İşi"
   ],
   "answer": 1,
-  "explanation": "Δv. Doğru cevap: Hız değişimini."
+  "explanation": "İvme-zaman grafiğinin altında kalan alan, hız değişimini (Δv) verir."
  },
  {
   "id": "fn2433",
@@ -256212,7 +256212,7 @@
    "Azalır"
   ],
   "answer": 0,
-  "explanation": "İvme yok. Doğru cevap: Sabit."
+  "explanation": "Sürtünmesiz atış hareketlerinde yatay yönde kuvvet olmadığından yatay hız sabit kalır."
  },
  {
   "id": "fn2434",
@@ -256227,7 +256227,7 @@
    "Düzgün"
   ],
   "answer": 3,
-  "explanation": "g ile. Doğru cevap: Serbest düşme."
+  "explanation": "Yatay atışta cismin düşey hareketi, yer çekimi ivmesi (g) etkisinde serbest düşme hareketidir."
  },
  {
   "id": "fn2435",
@@ -256257,7 +256257,7 @@
    "Sonsuz"
   ],
   "answer": 0,
-  "explanation": "Sürekli g. Doğru cevap: g yönünde (aşağı)."
+  "explanation": "Düşey yukarı atılan cisim en üst noktada anlık durur; ancak yer çekimi ivmesi (g) sürekli aşağı yönde etki eder."
  },
  {
   "id": "fn2437",
@@ -256287,7 +256287,7 @@
    "Tepedeki top"
   ],
   "answer": 0,
-  "explanation": "Geri döner. Doğru cevap: Çukur kaptaki top."
+  "explanation": "Kararlı dengede cisim dengeden uzaklaştırılınca eski konumuna geri döner. Çukur kaptaki top buna örnektir."
  },
  {
   "id": "fn2439",
@@ -256302,7 +256302,7 @@
    "M = F.d"
   ],
   "answer": 4,
-  "explanation": "Tork. Doğru cevap: M = F.d."
+  "explanation": "Kuvvet momenti (tork) kuvvet ile kuvvet kolunun çarpımıdır: M = F · d."
  },
  {
   "id": "fn2440",
@@ -256317,7 +256317,7 @@
    "Kuvvetler eşit"
   ],
   "answer": 0,
-  "explanation": "Moment. Doğru cevap: Kuvvet x kuvvet kolu eşit."
+  "explanation": "Kaldıraç dengede ise iki tarafta kuvvet · kuvvet kolu çarpımları (momentler) birbirine eşittir."
  },
  {
   "id": "fn2441",
@@ -256332,7 +256332,7 @@
    "İş kazancı"
   ],
   "answer": 0,
-  "explanation": "Yol artar. Doğru cevap: Kuvvetten kazanç."
+  "explanation": "Eğik düzlem, cismi yükseğe çıkarmak için gereken kuvveti azaltır; karşılığında alınan yol artar. Yani kuvvetten kazanç sağlar."
  },
  {
   "id": "fn2442",
@@ -256347,7 +256347,7 @@
    "Eğik düzlem türevi"
   ],
   "answer": 4,
-  "explanation": "Sarmal. Doğru cevap: Eğik düzlem türevi."
+  "explanation": "Vida, eğik düzlemin bir silindire sarılmasıyla oluşan basit makinedir."
  },
  {
   "id": "fn2443",
@@ -256362,7 +256362,7 @@
    "Kama"
   ],
   "answer": 0,
-  "explanation": "Dönen kol. Doğru cevap: Kaldıraç türevi."
+  "explanation": "Çıkrık, dönen bir kol ve silindirden oluşur; kaldıraç türevi bir basit makinedir."
  },
  {
   "id": "fn2444",
@@ -256392,7 +256392,7 @@
    "Böcekler"
   ],
   "answer": 3,
-  "explanation": "Homoyoterm. Doğru cevap: Kuşlar."
+  "explanation": "Kuşlar ve memeliler sıcakkanlıdır (homoyoterm); vücut sıcaklıklarını sabit tutarlar."
  },
  {
   "id": "fn2446",
@@ -256407,7 +256407,7 @@
    "Kurbağa"
   ],
   "answer": 0,
-  "explanation": "Sürüngen. Doğru cevap: Yılan."
+  "explanation": "Yılan sürüngenler sınıfındandır."
  },
  {
   "id": "fn2447",
@@ -256422,7 +256422,7 @@
    "Salyangoz"
   ],
   "answer": 3,
-  "explanation": "Omurga. Doğru cevap: Balık."
+  "explanation": "Balıklar omurgası olan canlılardır, yani omurgalıdır."
  },
  {
   "id": "fn2448",
@@ -256452,7 +256452,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "Altı. Doğru cevap: 6."
+  "explanation": "Böceklerin 3 çift, yani 6 bacağı vardır."
  },
  {
   "id": "fn2450",
