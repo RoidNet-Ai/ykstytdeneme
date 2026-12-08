@@ -289197,7 +289197,7 @@
    "Uranyum"
   ],
   "answer": 3,
-  "explanation": "Tükenmez. Doğru cevap: Güneş."
+  "explanation": "Güneş yenilenebilir bir enerji kaynağıdır; doğal gaz, petrol, kömür ve uranyum tükenir."
  },
  {
   "id": "fn4633",
@@ -289212,7 +289212,7 @@
    "Taştan"
   ],
   "answer": 0,
-  "explanation": "Biyodizel. Doğru cevap: Bitkisel ürünlerden."
+  "explanation": "Biyoyakıt, bitkisel ürünlerden ve organik atıklardan elde edilir."
  },
  {
   "id": "fn4634",
@@ -289227,7 +289227,7 @@
    "Fiziksel olay"
   ],
   "answer": 0,
-  "explanation": "Yeni madde. Doğru cevap: Kimyasal olay."
+  "explanation": "Süt kesilirken yeni maddeler oluşur; bu kimyasal olaydır."
  },
  {
   "id": "fn4635",
@@ -289242,7 +289242,7 @@
    "Çözünme"
   ],
   "answer": 3,
-  "explanation": "Oksitlenme. Doğru cevap: Kimyasal olay."
+  "explanation": "Gümüş havadaki kükürtlü bileşiklerle tepkimeye girip kararır; bu kimyasal olaydır."
  },
  {
   "id": "fn4636",
@@ -289272,7 +289272,7 @@
    "Golgi"
   ],
   "answer": 1,
-  "explanation": "ATP. Doğru cevap: Mitokondri."
+  "explanation": "Mitokondri ATP üreterek hücrenin enerji santrali olarak çalışır."
  },
  {
   "id": "fn4638",
@@ -289287,7 +289287,7 @@
    "Sitoplazma"
   ],
   "answer": 3,
-  "explanation": "Tilakoitler. Doğru cevap: Granum."
+  "explanation": "Işık reaksiyonları kloroplastta granum (tilakoit) zarlarında gerçekleşir."
  },
  {
   "id": "fn4639",
@@ -289377,7 +289377,7 @@
    "Kulak kepçesi"
   ],
   "answer": 4,
-  "explanation": "Sesi toplar. Doğru cevap: Kulak kepçesi."
+  "explanation": "Kulağın en dışta kalan parçası kulak kepçesidir."
  },
  {
   "id": "fn4645",
@@ -289437,7 +289437,7 @@
    "Karaciğer"
   ],
   "answer": 1,
-  "explanation": "T = timüs. Doğru cevap: Timüs."
+  "explanation": "T hücreleri timüste olgunlaşır."
  },
  {
   "id": "fn4649",
@@ -289467,7 +289467,7 @@
    "Zararsız maddelere aşırı bağışıklık tepkisi"
   ],
   "answer": 4,
-  "explanation": "Polen vb. Doğru cevap: Zararsız maddelere aşırı bağışıklık tepkisi."
+  "explanation": "Alerji, zararsız maddelere karşı bağışıklık sisteminin aşırı tepki vermesidir."
  },
  {
   "id": "fn4651",
@@ -289497,7 +289497,7 @@
    "Kontrolsüz hücre bölünmesi"
   ],
   "answer": 4,
-  "explanation": "Tümör. Doğru cevap: Kontrolsüz hücre bölünmesi."
+  "explanation": "Kanser, hücrelerin kontrolsüz bölünmesiyle oluşan bir hastalıktır."
  },
  {
   "id": "fn4653",
@@ -289527,7 +289527,7 @@
    "Enerji üretimi"
   ],
   "answer": 3,
-  "explanation": "S fazı. Doğru cevap: DNA'nın kendini eşlemesi."
+  "explanation": "Replikasyon, DNA'nın kendini eşlemesidir."
  },
  {
   "id": "fn4655",
@@ -289542,7 +289542,7 @@
    "Enerji üretimi"
   ],
   "answer": 0,
-  "explanation": "mRNA. Doğru cevap: DNA'dan RNA sentezi."
+  "explanation": "Transkripsiyon, DNA'daki bilgiden mRNA sentezlenmesidir."
  },
  {
   "id": "fn4656",
@@ -289557,7 +289557,7 @@
    "mRNA'dan protein sentezi"
   ],
   "answer": 4,
-  "explanation": "Ribozomda. Doğru cevap: mRNA'dan protein sentezi."
+  "explanation": "Translasyon, mRNA'daki bilgiye göre ribozomda protein sentezlenmesidir."
  },
  {
   "id": "fn4657",
@@ -289572,7 +289572,7 @@
    "Alel"
   ],
   "answer": 3,
-  "explanation": "Amino asit. Doğru cevap: Kodon."
+  "explanation": "Üç nükleotitlik koda kodon denir; bir amino asidi kodlar."
  },
  {
   "id": "fn4658",
@@ -289632,7 +289632,7 @@
    "Timin"
   ],
   "answer": 4,
-  "explanation": "A-T, G-C. Doğru cevap: Timin."
+  "explanation": "DNA'da adenin timinle eşleşir (A=T)."
  },
  {
   "id": "fn4662",
@@ -289662,7 +289662,7 @@
    "Trombosit"
   ],
   "answer": 4,
-  "explanation": "Kan pulcuğu. Doğru cevap: Trombosit."
+  "explanation": "Trombositler (kan pulcukları) kanın pıhtılaşmasında görev alır."
  },
  {
   "id": "fn4664",
@@ -289818,7 +289818,7 @@
   "id": "fn4674",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Elementleri atom numarasına göre sıralayan tabloyu kim geliştirmiştir (ilk düzenli tablo)?",
+  "q": "İlk düzenli periyodik tabloyu hazırlayan bilim insanı kimdir?",
   "options": [
    "Rutherford",
    "Mendeleyev",
@@ -289827,7 +289827,7 @@
    "Dalton"
   ],
   "answer": 1,
-  "explanation": "1869. Doğru cevap: Mendeleyev."
+  "explanation": "İlk düzenli periyodik tabloyu Mendeleyev hazırlamıştır (1869)."
  },
  {
   "id": "fn4675",
@@ -289842,7 +289842,7 @@
    "Foton"
   ],
   "answer": 3,
-  "explanation": "Yüksüzdür. Doğru cevap: Nötron."
+  "explanation": "Nötron yüksüz bir parçacıktır ve çekirdekte bulunur."
  },
  {
   "id": "fn4676",
@@ -290052,7 +290052,7 @@
    "Epifiz"
   ],
   "answer": 2,
-  "explanation": "Otonom. Doğru cevap: Omurilik soğanı."
+  "explanation": "Kalp atışını ve solunumu omurilik soğanı kontrol eder."
  },
  {
   "id": "fn4690",
@@ -290097,7 +290097,7 @@
    "Silisyum"
   ],
   "answer": 1,
-  "explanation": "CaCO3. Doğru cevap: Kalsiyum karbonat."
+  "explanation": "Mermer ve kireç taşının ana bileşeni kalsiyum karbonattır (CaCO3)."
  },
  {
   "id": "fn4693",
@@ -290277,7 +290277,7 @@
    "Homozigot"
   ],
   "answer": 4,
-  "explanation": "AA veya aa. Doğru cevap: Homozigot."
+  "explanation": "Aynı alel çiftine sahip birey homozigottur (AA veya aa)."
  },
  {
   "id": "fn4705",
@@ -290307,7 +290307,7 @@
    "48"
   ],
   "answer": 1,
-  "explanation": "23 çift. Doğru cevap: 46."
+  "explanation": "İnsanın vücut hücrelerinde 46 kromozom vardır."
  },
  {
   "id": "fn4707",
@@ -290322,7 +290322,7 @@
    "44"
   ],
   "answer": 3,
-  "explanation": "Haploit. Doğru cevap: 23."
+  "explanation": "Gamet hücreleri 23 kromozom taşır (n)."
  },
  {
   "id": "fn4708",
@@ -290352,7 +290352,7 @@
    "IAIA"
   ],
   "answer": 3,
-  "explanation": "Kodominans. Doğru cevap: IAIB."
+  "explanation": "AB kan grubunun genotipi IAIB'dir."
  },
  {
   "id": "fn4710",
@@ -290367,7 +290367,7 @@
    "IAIA"
   ],
   "answer": 2,
-  "explanation": "Çekinik. Doğru cevap: ii."
+  "explanation": "O kan grubunun genotipi ii'dir."
  },
  {
   "id": "fn4711",
@@ -290427,7 +290427,7 @@
    "Gen"
   ],
   "answer": 1,
-  "explanation": "mRNA'da. Doğru cevap: Kodon."
+  "explanation": "Bir amino asidi kodlayan üç nükleotitlik diziye kodon denir."
  },
  {
   "id": "fn4715",
@@ -290457,7 +290457,7 @@
    "Ekosistem"
   ],
   "answer": 2,
-  "explanation": "Tür düzeyi. Doğru cevap: Popülasyon."
+  "explanation": "Aynı türün belli bir bölgedeki bireylerinin tamamı bir popülasyondur."
  },
  {
   "id": "fn4717",
@@ -290517,7 +290517,7 @@
    "Tüketici"
   ],
   "answer": 2,
-  "explanation": "Bit, tenya. Doğru cevap: Parazit."
+  "explanation": "Parazit, konağından beslenir ve ona zarar verir."
  },
  {
   "id": "fn4721",
@@ -290622,7 +290622,7 @@
    "Bileşik"
   ],
   "answer": 1,
-  "explanation": "Fe, O2. Doğru cevap: Element."
+  "explanation": "Aynı cins atomlardan oluşan saf maddeye element denir."
  },
  {
   "id": "fn4728",
@@ -290637,7 +290637,7 @@
    "Karışım"
   ],
   "answer": 1,
-  "explanation": "H2O. Doğru cevap: Bileşik."
+  "explanation": "Farklı cins atomların sabit oranda birleşmesiyle oluşan saf maddeye bileşik denir."
  },
  {
   "id": "fn4729",
@@ -290727,7 +290727,7 @@
    "Halojenler"
   ],
   "answer": 1,
-  "explanation": "Li, Na, K. Doğru cevap: Alkali metaller."
+  "explanation": "1A grubu elementlerine (H hariç) alkali metaller denir."
  },
  {
   "id": "fn4735",
@@ -290742,7 +290742,7 @@
    "Heterojen karışım"
   ],
   "answer": 3,
-  "explanation": "Çözelti. Doğru cevap: Homojen karışım."
+  "explanation": "Tuz suda her yerde aynı dağılır; homojen karışım (çözelti) oluşur."
  },
  {
   "id": "fn4736",
@@ -290832,7 +290832,7 @@
    "Rengi"
   ],
   "answer": 2,
-  "explanation": "Gürlük. Doğru cevap: Genliği."
+  "explanation": "Sesin şiddetini dalganın genliği belirler."
  },
  {
   "id": "fn4742",
@@ -290922,7 +290922,7 @@
    "Yarıya iner"
   ],
   "answer": 0,
-  "explanation": "Kütle sabit. Doğru cevap: Değişmez."
+  "explanation": "Kütle cismin özelliğidir; Ay'da da değişmez. Değişen yalnızca ağırlıktır."
  },
  {
   "id": "fn4748",
@@ -291072,7 +291072,7 @@
    "Joule"
   ],
   "answer": 0,
-  "explanation": "K. Doğru cevap: Kelvin."
+  "explanation": "SI birim sisteminde sıcaklık birimi Kelvin'dir."
  },
  {
   "id": "fn4758",
@@ -291102,7 +291102,7 @@
    "273"
   ],
   "answer": 4,
-  "explanation": "K = C + 273. Doğru cevap: 273."
+  "explanation": "K = °C + 273 olduğundan 0°C = 273 K."
  },
  {
   "id": "fn4760",
@@ -291117,7 +291117,7 @@
    "373"
   ],
   "answer": 4,
-  "explanation": "100 + 273. Doğru cevap: 373."
+  "explanation": "100°C + 273 = 373 K."
  },
  {
   "id": "fn4761",
@@ -291132,7 +291132,7 @@
    "Hafifler"
   ],
   "answer": 0,
-  "explanation": "Boyut artar. Doğru cevap: Genleşir."
+  "explanation": "Katı maddeler ısıtılınca genleşir."
  },
  {
   "id": "fn4762",
@@ -291177,7 +291177,7 @@
    "Süzülme"
   ],
   "answer": 0,
-  "explanation": "Akım oluşur. Doğru cevap: Konveksiyon."
+  "explanation": "Sıvı ve gazlarda ısı, maddenin kendisinin hareket etmesiyle yayılır; buna konveksiyon denir."
  },
  {
   "id": "fn4765",
@@ -291237,7 +291237,7 @@
    "Buharlaşır"
   ],
   "answer": 1,
-  "explanation": "d > 1 g/cm³. Doğru cevap: Batar."
+  "explanation": "Yoğunluğu sudan büyük cisim suda batar."
  },
  {
   "id": "fn4769",
@@ -291267,7 +291267,7 @@
    "Kuş"
   ],
   "answer": 2,
-  "explanation": "Yumuşakça. Doğru cevap: Ahtapot."
+  "explanation": "Ahtapot omurgasızdır; yılan, kurbağa, balık ve kuş omurgalıdır."
  },
  {
   "id": "fn4771",
@@ -291282,7 +291282,7 @@
    "Kabukludur"
   ],
   "answer": 3,
-  "explanation": "Süt bezleri. Doğru cevap: Yavrularını sütle besler."
+  "explanation": "Memeliler yavrularını sütle besler."
  },
  {
   "id": "fn4772",
@@ -291312,7 +291312,7 @@
    "Memeliler"
   ],
   "answer": 0,
-  "explanation": "Pullu deri. Doğru cevap: Sürüngenler."
+  "explanation": "Yılanlar sürüngenler sınıfındandır."
  },
  {
   "id": "fn4774",
@@ -291357,7 +291357,7 @@
    "Stoma"
   ],
   "answer": 4,
-  "explanation": "Terleme. Doğru cevap: Stoma."
+  "explanation": "Bitkilerde su kaybı (terleme) esas olarak stomalardan olur."
  },
  {
   "id": "fn4777",
@@ -291402,7 +291402,7 @@
    "Sağ karıncık"
   ],
   "answer": 3,
-  "explanation": "Aort. Doğru cevap: Sol karıncık."
+  "explanation": "Temiz kanı vücuda sol karıncık gönderir (aort yoluyla)."
  },
  {
   "id": "fn4780",
@@ -291462,7 +291462,7 @@
    "Isıyı ışığa"
   ],
   "answer": 0,
-  "explanation": "Redoks. Doğru cevap: Kimyasal enerjiyi elektrik enerjisine."
+  "explanation": "Pil, kimyasal enerjiyi elektrik enerjisine çevirir."
  },
  {
   "id": "fn4784",
@@ -291477,7 +291477,7 @@
    "Su"
   ],
   "answer": 1,
-  "explanation": "Polimerler. Doğru cevap: Petrol."
+  "explanation": "Plastiklerin ana hammaddesi petroldür."
  },
  {
   "id": "fn4785",
@@ -291492,7 +291492,7 @@
    "Kil"
   ],
   "answer": 1,
-  "explanation": "SiO2. Doğru cevap: Kum (silis)."
+  "explanation": "Camın ana hammaddesi kumdur (silis, SiO2)."
  },
  {
   "id": "fn4786",
@@ -291522,7 +291522,7 @@
    "Değiştirmez"
   ],
   "answer": 2,
-  "explanation": "Temizleme. Doğru cevap: Azaltır."
+  "explanation": "Sabun ve deterjan suyun yüzey gerilimini azaltır."
  },
  {
   "id": "fn4788",
@@ -291537,7 +291537,7 @@
    "Alkol"
   ],
   "answer": 4,
-  "explanation": "Etil alkol. Doğru cevap: Alkol."
+  "explanation": "Kolonya etil alkol (ve su) içerir."
  },
  {
   "id": "fn4789",
@@ -291567,7 +291567,7 @@
    "Oksijen"
   ],
   "answer": 0,
-  "explanation": "Yakıt. Doğru cevap: Odun."
+  "explanation": "Odun yanıcı bir maddedir. Oksijen yanmayı sağlar, kendisi yanıcı değildir."
  },
  {
   "id": "fn4791",
@@ -291582,7 +291582,7 @@
    "Ateşi besler"
   ],
   "answer": 3,
-  "explanation": "Boğucu etki. Doğru cevap: Oksijeni uzaklaştırır."
+  "explanation": "CO2 yanmayı sürdüren oksijenin ortamdan uzaklaşmasını sağlar ve yangını söndürür."
  },
  {
   "id": "fn4792",
@@ -291657,7 +291657,7 @@
    "Sitrik asit"
   ],
   "answer": 0,
-  "explanation": "HCl. Doğru cevap: Hidroklorik asit."
+  "explanation": "Mide özsuyundaki asit hidroklorik asittir (HCl)."
  },
  {
   "id": "fn4797",
@@ -291672,7 +291672,7 @@
    "Üreter"
   ],
   "answer": 0,
-  "explanation": "Mesane. Doğru cevap: İdrar kesesi."
+  "explanation": "İdrar, idrar kesesinde (mesane) depolanır."
  },
  {
   "id": "fn4798",
@@ -291687,7 +291687,7 @@
    "Bronş"
   ],
   "answer": 0,
-  "explanation": "İki tane. Doğru cevap: Üreter."
+  "explanation": "İdrarı böbrekten idrar kesesine üreter taşır."
  },
  {
   "id": "fn4799",
@@ -291702,7 +291702,7 @@
    "Kürek kemiği"
   ],
   "answer": 1,
-  "explanation": "Femur. Doğru cevap: Uyluk kemiği."
+  "explanation": "İnsan vücudunun en büyük kemiği uyluk kemiğidir."
  },
  {
   "id": "fn4800",
@@ -291747,7 +291747,7 @@
    "Hep yorulur"
   ],
   "answer": 2,
-  "explanation": "İç organlar. Doğru cevap: İstemsiz."
+  "explanation": "Düz kaslar istemsiz çalışır ve çabuk yorulmaz."
  },
  {
   "id": "fn4803",
@@ -291762,7 +291762,7 @@
    "Düz ve istemli"
   ],
   "answer": 1,
-  "explanation": "Özel yapı. Doğru cevap: Çizgili ve istemsiz."
+  "explanation": "Kalp kası çizgili görünümlüdür ve istemsiz çalışır."
  },
  {
   "id": "fn4804",
@@ -291822,7 +291822,7 @@
    "Buğday"
   ],
   "answer": 3,
-  "explanation": "Spor ile. Doğru cevap: Karayosunu."
+  "explanation": "Karayosunu çiçeksiz bir bitkidir; çam, elma, gül ve buğday tohumlu bitkidir."
  },
  {
   "id": "fn4808",
@@ -291837,7 +291837,7 @@
    "Gül"
   ],
   "answer": 1,
-  "explanation": "Kozalak. Doğru cevap: Çam."
+  "explanation": "Çam açık tohumlu bir bitkidir; tohumları meyve içinde değildir."
  },
  {
   "id": "fn4809",
