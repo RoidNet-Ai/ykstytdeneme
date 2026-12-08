@@ -324702,7 +324702,7 @@
    "Sodyum"
   ],
   "answer": 0,
-  "explanation": "16. grup. Doğru cevap: Kükürt."
+  "explanation": "S, kükürdün (sülfür) sembolüdür."
  },
  {
   "id": "fn7000",
@@ -324717,7 +324717,7 @@
    "Krom"
   ],
   "answer": 1,
-  "explanation": "17. grup. Doğru cevap: Klor."
+  "explanation": "Cl, klorun sembolüdür."
  },
  {
   "id": "fn7001",
@@ -324732,7 +324732,7 @@
    "Argon"
   ],
   "answer": 4,
-  "explanation": "18. grup. Doğru cevap: Argon."
+  "explanation": "Ar, argonun sembolüdür."
  },
  {
   "id": "fn7002",
@@ -324747,7 +324747,7 @@
    "Karbon"
   ],
   "answer": 1,
-  "explanation": "2A grubu. Doğru cevap: Kalsiyum."
+  "explanation": "Ca, kalsiyumun sembolüdür."
  },
  {
   "id": "fn7003",
@@ -324762,7 +324762,7 @@
    "Mendelevyum"
   ],
   "answer": 0,
-  "explanation": "2A grubu. Doğru cevap: Magnezyum."
+  "explanation": "Mg, magnezyumun sembolüdür."
  },
  {
   "id": "fn7004",
@@ -324807,7 +324807,7 @@
    "Burun, soluk borusu, akciğerler"
   ],
   "answer": 2,
-  "explanation": "Hava yolu. Doğru cevap: Burun, yutak, gırtlak, soluk borusu, akciğerler."
+  "explanation": "Solunum sistemi: burun, yutak, gırtlak, soluk borusu ve akciğerler."
  },
  {
   "id": "fn7007",
@@ -324957,7 +324957,7 @@
    "0,2"
   ],
   "answer": 2,
-  "explanation": "P = F/A. Doğru cevap: 5."
+  "explanation": "P = F/A = 10/2 = 5 Pa."
  },
  {
   "id": "fn7017",
@@ -324972,7 +324972,7 @@
    "Derinlik + Yoğunluk"
   ],
   "answer": 2,
-  "explanation": "P = h.d.g. Doğru cevap: Derinlik x Yoğunluk x g."
+  "explanation": "Sıvı basıncı P = derinlik × yoğunluk × g (P = h·d·g)."
  },
  {
   "id": "fn7018",
@@ -324987,7 +324987,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "P = h.d.g. Doğru cevap: 100.000."
+  "explanation": "P = h·d·g = 10·1000·10 = 100 000 Pa."
  },
  {
   "id": "fn7019",
@@ -325002,7 +325002,7 @@
    "100 cm Hg"
   ],
   "answer": 3,
-  "explanation": "1 atm. Doğru cevap: 76 cm Hg."
+  "explanation": "Deniz seviyesinde açık hava basıncı 76 cm Hg (1 atm)'dir."
  },
  {
   "id": "fn7020",
@@ -325017,7 +325017,7 @@
    "Termometre ile"
   ],
   "answer": 2,
-  "explanation": "U tüpü. Doğru cevap: Manometre ile."
+  "explanation": "Kapalı kaplardaki gaz basıncı manometreyle ölçülür; açık hava basıncı barometreyle."
  },
  {
   "id": "fn7021",
@@ -325032,7 +325032,7 @@
    "Sıvının cismi yukarı itmesi"
   ],
   "answer": 4,
-  "explanation": "Arşimet. Doğru cevap: Sıvının cismi yukarı itmesi."
+  "explanation": "Kaldırma kuvveti, sıvının cismi yukarı doğru itmesidir."
  },
  {
   "id": "fn7022",
@@ -325047,7 +325047,7 @@
    "Yoğunluk / Batan hacim"
   ],
   "answer": 1,
-  "explanation": "F = V.d.g. Doğru cevap: Batan hacim x Yoğunluk x g."
+  "explanation": "Kaldırma kuvveti F = batan hacim × sıvı yoğunluğu × g."
  },
  {
   "id": "fn7023",
@@ -325062,7 +325062,7 @@
    "Ağırlıktan küçüktür"
   ],
   "answer": 3,
-  "explanation": "Denge. Doğru cevap: Ağırlığa eşittir."
+  "explanation": "Yüzen cisimde kaldırma kuvveti, cismin ağırlığına eşittir."
  },
  {
   "id": "fn7024",
@@ -325077,7 +325077,7 @@
    "Ağırlığa eşittir"
   ],
   "answer": 1,
-  "explanation": "Batar. Doğru cevap: Ağırlıktan küçüktür."
+  "explanation": "Batan cisimde kaldırma kuvveti ağırlıktan küçüktür."
  },
  {
   "id": "fn7025",
@@ -325107,7 +325107,7 @@
    "Katı-sıvı karışımlar"
   ],
   "answer": 4,
-  "explanation": "Süspansiyon. Doğru cevap: Katı-sıvı karışımlar."
+  "explanation": "Süzme (filtrasyon), katı-sıvı karışımlarını ayırmak için kullanılır."
  },
  {
   "id": "fn7027",
@@ -325122,7 +325122,7 @@
    "Sıvı-gaz karışımlar"
   ],
   "answer": 3,
-  "explanation": "Tuzlu su. Doğru cevap: Katı-sıvı çözeltiler."
+  "explanation": "Buharlaştırma, çözünmüş katıyı sıvıdan ayırmak için (katı-sıvı çözeltiler) kullanılır."
  },
  {
   "id": "fn7028",
@@ -325137,7 +325137,7 @@
    "Gaz-gaz karışımlar"
   ],
   "answer": 2,
-  "explanation": "Alkol-su. Doğru cevap: Sıvı-sıvı karışımlar."
+  "explanation": "Damıtma (destilasyon), sıvı-sıvı karışımlarını kaynama noktası farkıyla ayırmak için kullanılır."
  },
  {
   "id": "fn7029",
@@ -325152,7 +325152,7 @@
    "Metal içeren katı karışımlar"
   ],
   "answer": 4,
-  "explanation": "Demir tozu. Doğru cevap: Metal içeren katı karışımlar."
+  "explanation": "Mıknatısla ayırma, mıknatıslanan metal içeren katı karışımlar için kullanılır."
  },
  {
   "id": "fn7030",
@@ -325167,7 +325167,7 @@
    "Yoğunluğu farklı katılar"
   ],
   "answer": 4,
-  "explanation": "Kum-talaş. Doğru cevap: Yoğunluğu farklı katılar."
+  "explanation": "Yüzdürme, yoğunlukları farklı katı karışımlarını ayırmak için kullanılır."
  },
  {
   "id": "fn7031",
@@ -325197,7 +325197,7 @@
    "İki katının eriyik hali"
   ],
   "answer": 4,
-  "explanation": "Alaşımlar. Doğru cevap: İki katının eriyik hali."
+  "explanation": "Erimiş karışım (alaşım), iki katının eriyik hâlde karışmasıyla oluşur."
  },
  {
   "id": "fn7033",
@@ -325212,7 +325212,7 @@
    "Bakır-çinko"
   ],
   "answer": 4,
-  "explanation": "Sarı renkli. Doğru cevap: Bakır-çinko."
+  "explanation": "Pirinç, bakır-çinko alaşımıdır."
  },
  {
   "id": "fn7034",
@@ -325272,7 +325272,7 @@
    "Maltoz"
   ],
   "answer": 4,
-  "explanation": "Disakkarit. Doğru cevap: Maltoz."
+  "explanation": "Maltaz, maltozu glikoza sindirir."
  },
  {
   "id": "fn7038",
@@ -325287,7 +325287,7 @@
    "Nişasta"
   ],
   "answer": 3,
-  "explanation": "Çay şekeri. Doğru cevap: Sükroz."
+  "explanation": "Sükraz, sükrozu (çay şekerini) sindirir."
  },
  {
   "id": "fn7039",
@@ -325302,7 +325302,7 @@
    "Glikoz"
   ],
   "answer": 3,
-  "explanation": "Süt şekeri. Doğru cevap: Laktoz."
+  "explanation": "Laktaz, laktozu (süt şekerini) sindirir."
  },
  {
   "id": "fn7040",
@@ -325347,7 +325347,7 @@
    "Sarı, turuncu, mor"
   ],
   "answer": 0,
-  "explanation": "RGB. Doğru cevap: Kırmızı, yeşil, mavi."
+  "explanation": "Işığın birincil (ana) renkleri kırmızı, yeşil ve mavidir."
  },
  {
   "id": "fn7043",
@@ -325362,7 +325362,7 @@
    "Turuncu, mor, yeşil"
   ],
   "answer": 0,
-  "explanation": "CMY. Doğru cevap: Sarı, magenta, cyan."
+  "explanation": "Işığın ikincil renkleri sarı, magenta ve cyan'dır."
  },
  {
   "id": "fn7044",
@@ -325422,7 +325422,7 @@
    "Siyah"
   ],
   "answer": 1,
-  "explanation": "Tüm renkler. Doğru cevap: Beyaz."
+  "explanation": "Kırmızı + yeşil + mavi ışık beyazı verir."
  },
  {
   "id": "fn7048",
@@ -325437,7 +325437,7 @@
    "Sadece kırmızı"
   ],
   "answer": 2,
-  "explanation": "Gökkuşağı. Doğru cevap: Tüm renkler."
+  "explanation": "Beyaz ışık, tüm renklerin karışımıdır."
  },
  {
   "id": "fn7049",
@@ -325467,7 +325467,7 @@
    "Yeşil"
   ],
   "answer": 2,
-  "explanation": "Dışta. Doğru cevap: Kırmızı."
+  "explanation": "Görünür ışıkta en uzun dalga boyu kırmızındır."
  },
  {
   "id": "fn7051",
@@ -325482,7 +325482,7 @@
    "Mavi"
   ],
   "answer": 0,
-  "explanation": "İçte. Doğru cevap: Mor."
+  "explanation": "Görünür ışıkta en kısa dalga boyu morundur."
  },
  {
   "id": "fn7052",
@@ -325647,7 +325647,7 @@
    "Fertilizasyon"
   ],
   "answer": 0,
-  "explanation": "Tek birey. Doğru cevap: Gametsiz çoğalma."
+  "explanation": "Eşeysiz üreme, gametler olmadan tek bireyden gerçekleşen çoğalmadır."
  },
  {
   "id": "fn7063",
@@ -325707,7 +325707,7 @@
    "Omurgasızlar"
   ],
   "answer": 0,
-  "explanation": "Sporangium. Doğru cevap: Eğrelti otları ve mantarlar."
+  "explanation": "Sporla üreme, eğrelti otları ve mantarlarda görülür."
  },
  {
   "id": "fn7067",
@@ -325722,7 +325722,7 @@
    "Kütle / hız"
   ],
   "answer": 1,
-  "explanation": "p = m.v. Doğru cevap: Kütle x hız."
+  "explanation": "Momentum = kütle × hız (p = m·v)."
  },
  {
   "id": "fn7068",
@@ -325752,7 +325752,7 @@
    "7 kg.m/s"
   ],
   "answer": 3,
-  "explanation": "p = m.v. Doğru cevap: 10 kg.m/s."
+  "explanation": "p = m·v = 2·5 = 10 kg·m/s."
  },
  {
   "id": "fn7070",
@@ -325782,7 +325782,7 @@
    "Sadece kütle"
   ],
   "answer": 3,
-  "explanation": "Bilyeler. Doğru cevap: Momentum ve kinetik enerji."
+  "explanation": "Esnek çarpışmada hem momentum hem kinetik enerji korunur."
  },
  {
   "id": "fn7072",
@@ -325812,7 +325812,7 @@
    "Zaman / kuvvet"
   ],
   "answer": 2,
-  "explanation": "F.t = Δp. Doğru cevap: Kuvvet x zaman."
+  "explanation": "İtme = kuvvet × zaman (I = F·Δt)."
  },
  {
   "id": "fn7074",
@@ -325842,7 +325842,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "F.t. Doğru cevap: 50."
+  "explanation": "I = F·Δt = 10·5 = 50 N·s."
  },
  {
   "id": "fn7076",
@@ -325857,7 +325857,7 @@
    "İtme = Hız"
   ],
   "answer": 0,
-  "explanation": "F.t = m.Δv. Doğru cevap: İtme = Momentum değişimi."
+  "explanation": "İtme-momentum teoremi: itme, momentum değişimine eşittir."
  },
  {
   "id": "fn7077",
@@ -325872,7 +325872,7 @@
    "Toplam enerji"
   ],
   "answer": 3,
-  "explanation": "mol/L.s. Doğru cevap: Birim zamanda değişen madde miktarı."
+  "explanation": "Tepkime hızı, birim zamanda değişen madde miktarıdır."
  },
  {
   "id": "fn7078",
@@ -325887,7 +325887,7 @@
    "Sadece sıcaklık"
   ],
   "answer": 2,
-  "explanation": "Dört faktör. Doğru cevap: Sıcaklık, derişim, yüzey, katalizör."
+  "explanation": "Tepkime hızını sıcaklık, derişim, temas yüzeyi ve katalizör etkiler."
  },
  {
   "id": "fn7079",
@@ -325962,7 +325962,7 @@
    "Tepkimenin dengesi"
   ],
   "answer": 2,
-  "explanation": "Ea. Doğru cevap: Tepkimenin başlaması için gereken enerji."
+  "explanation": "Aktivasyon enerjisi, tepkimenin başlaması için gereken en az enerjidir."
  },
  {
   "id": "fn7084",
@@ -326037,7 +326037,7 @@
    "Omurilikte"
   ],
   "answer": 0,
-  "explanation": "Ana bez. Doğru cevap: Beyin tabanında."
+  "explanation": "Hipofiz bezi, beynin tabanında bulunur."
  },
  {
   "id": "fn7089",
@@ -326052,7 +326052,7 @@
    "Beyinde"
   ],
   "answer": 0,
-  "explanation": "Metabolizma. Doğru cevap: Boyunda."
+  "explanation": "Tiroit bezi, boyunda (gırtlağın önünde) bulunur."
  },
  {
   "id": "fn7090",
@@ -326067,7 +326067,7 @@
    "Dalakta"
   ],
   "answer": 0,
-  "explanation": "Adrenalin. Doğru cevap: Böbreklerin üstünde."
+  "explanation": "Böbrek üstü bezi, adı üstünde böbreklerin üstünde bulunur."
  },
  {
   "id": "fn7091",
@@ -326112,7 +326112,7 @@
    "Solunumu yavaşlatmak"
   ],
   "answer": 3,
-  "explanation": "Hipoglisemi. Doğru cevap: Kan şekerini yükseltmek."
+  "explanation": "Glukagon kan şekerini yükseltir; insülin düşürür."
  },
  {
   "id": "fn7094",
@@ -326202,7 +326202,7 @@
    "1 kg suyu 1°C yükselten ısı"
   ],
   "answer": 3,
-  "explanation": "cal. Doğru cevap: 1 g suyu 1°C yükselten ısı."
+  "explanation": "1 kalori, 1 g suyun sıcaklığını 1°C yükselten ısıdır."
  },
  {
   "id": "fn7100",
@@ -326292,7 +326292,7 @@
    "V/T = sabit"
   ],
   "answer": 0,
-  "explanation": "Üç değişken. Doğru cevap: P.V/T = sabit."
+  "explanation": "Birleşik gaz kanunu: P·V/T = sabit."
  },
  {
   "id": "fn7106",
@@ -326322,7 +326322,7 @@
    "0,082"
   ],
   "answer": 4,
-  "explanation": "L.atm/mol.K. Doğru cevap: 0,082."
+  "explanation": "Evrensel gaz sabiti R = 0,082 L·atm/(mol·K) (SI'da 8,314 J/(mol·K))."
  },
  {
   "id": "fn7108",
@@ -326337,7 +326337,7 @@
    "373 K ve 1 atm"
   ],
   "answer": 0,
-  "explanation": "NŞA. Doğru cevap: 273 K ve 1 atm."
+  "explanation": "Standart sıcaklık ve basınç: 273 K (0°C) ve 1 atm."
  },
  {
   "id": "fn7109",
@@ -326352,7 +326352,7 @@
    "373 K ve 1 atm"
   ],
   "answer": 2,
-  "explanation": "25°C. Doğru cevap: 298 K ve 1 atm."
+  "explanation": "Oda koşulları: 298 K (25°C) ve 1 atm."
  },
  {
   "id": "fn7110",
@@ -326427,7 +326427,7 @@
    "Madde taşıma"
   ],
   "answer": 2,
-  "explanation": "DNA içerir. Doğru cevap: Hücreyi yönetme."
+  "explanation": "Çekirdek, hücreyi yönetir ve kalıtım materyalini (DNA) taşır."
  },
  {
   "id": "fn7115",
@@ -326622,7 +326622,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "v = x / t. Doğru cevap: 10."
+  "explanation": "v = 60/6 = 10 m/s."
  },
  {
   "id": "fn7128",
@@ -326637,7 +326637,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "v = x / t. Doğru cevap: 30."
+  "explanation": "v = 150/5 = 30 m/s."
  },
  {
   "id": "fn7129",
@@ -326652,7 +326652,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "v = x / t. Doğru cevap: 7."
+  "explanation": "v = 84/12 = 7 m/s."
  },
  {
   "id": "fn7130",
@@ -326667,7 +326667,7 @@
    "35"
   ],
   "answer": 1,
-  "explanation": "v = x / t. Doğru cevap: 25."
+  "explanation": "v = 200/8 = 25 m/s."
  },
  {
   "id": "fn7131",
@@ -326682,7 +326682,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "v = x / t. Doğru cevap: 6."
+  "explanation": "v = 96/16 = 6 m/s."
  },
  {
   "id": "fn7132",
@@ -326697,7 +326697,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "v = x / t. Doğru cevap: 50."
+  "explanation": "v = 450/9 = 50 m/s."
  },
  {
   "id": "fn7133",
@@ -326712,7 +326712,7 @@
    "200"
   ],
   "answer": 0,
-  "explanation": "v = x / t. Doğru cevap: 20."
+  "explanation": "v = 280/14 = 20 m/s."
  },
  {
   "id": "fn7134",
@@ -326727,7 +326727,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "v = x / t. Doğru cevap: 30."
+  "explanation": "v = 360/12 = 30 m/s."
  },
  {
   "id": "fn7135",
