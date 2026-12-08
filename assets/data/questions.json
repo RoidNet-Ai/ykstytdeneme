@@ -282252,7 +282252,7 @@
    "v = a·t"
   ],
   "answer": 4,
-  "explanation": "Hız. Doğru cevap: v = a·t."
+  "explanation": "v0 = 0 iken sabit ivmeli harekette v = a·t'dir."
  },
  {
   "id": "fn4170",
@@ -282267,7 +282267,7 @@
    "x = ½at²"
   ],
   "answer": 4,
-  "explanation": "Yol. Doğru cevap: x = ½at²."
+  "explanation": "v0 = 0 iken yol x = ½·a·t²'dir."
  },
  {
   "id": "fn4171",
@@ -282282,7 +282282,7 @@
    "Ağız, kalın bağırsak, mide"
   ],
   "answer": 3,
-  "explanation": "Sıra. Doğru cevap: Ağız, yemek borusu, mide, ince bağırsak, kalın bağırsak."
+  "explanation": "Sindirim kanalı sırasıyla ağız, yemek borusu, mide, ince bağırsak ve kalın bağırsaktır."
  },
  {
   "id": "fn4172",
@@ -282297,7 +282297,7 @@
    "Sarkaç"
   ],
   "answer": 0,
-  "explanation": "Dalga. Doğru cevap: Peristaltik hareket."
+  "explanation": "Yemek borusunda besin, kasların dalga şeklinde kasılıp gevşemesiyle (peristaltik hareket) ilerler."
  },
  {
   "id": "fn4173",
@@ -282357,7 +282357,7 @@
    "Proteinleri parçalar"
   ],
   "answer": 0,
-  "explanation": "Emülsiyon. Doğru cevap: Yağları küçük damlacıklara ayırır."
+  "explanation": "Safra enzim içermez; yağları küçük damlacıklara ayırarak sindirimini kolaylaştırır."
  },
  {
   "id": "fn4177",
@@ -282387,7 +282387,7 @@
    "Ağız"
   ],
   "answer": 2,
-  "explanation": "Villus. Doğru cevap: İnce bağırsak."
+  "explanation": "Besinlerin emilimi en çok villuslarla kaplı ince bağırsakta olur."
  },
  {
   "id": "fn4179",
@@ -282402,7 +282402,7 @@
    "Körlük"
   ],
   "answer": 0,
-  "explanation": "Mineral. Doğru cevap: Kemik ve diş zayıflığı."
+  "explanation": "Kalsiyum eksikliğinde kemik ve diş zayıflığı görülür."
  },
  {
   "id": "fn4180",
@@ -282417,7 +282417,7 @@
    "Kansızlık"
   ],
   "answer": 4,
-  "explanation": "Anemi. Doğru cevap: Kansızlık."
+  "explanation": "Demir hemoglobin yapımında gerekir; eksikliğinde kansızlık (anemi) olur."
  },
  {
   "id": "fn4181",
@@ -282432,7 +282432,7 @@
    "Guatr"
   ],
   "answer": 4,
-  "explanation": "Tiroit. Doğru cevap: Guatr."
+  "explanation": "İyot tiroksin yapımında gerekir; eksikliğinde guatr görülür."
  },
  {
   "id": "fn4182",
@@ -282447,7 +282447,7 @@
    "Guatr"
   ],
   "answer": 2,
-  "explanation": "Pernisiyöz. Doğru cevap: Kansızlık."
+  "explanation": "B12 vitamini kan yapımında gerekir; eksikliğinde kansızlık görülebilir."
  },
  {
   "id": "fn4183",
@@ -282462,7 +282462,7 @@
    "Lif"
   ],
   "answer": 0,
-  "explanation": "Ana kaynak. Doğru cevap: Karbonhidrat."
+  "explanation": "Dengeli beslenmede enerjinin büyük kısmı karbonhidratlardan sağlanır."
  },
  {
   "id": "fn4184",
@@ -282477,7 +282477,7 @@
    "Vitamin"
   ],
   "answer": 0,
-  "explanation": "9 kcal. Doğru cevap: Yağ."
+  "explanation": "Gram başına en fazla enerjiyi yağ verir (yaklaşık 9 kcal)."
  },
  {
   "id": "fn4185",
@@ -282507,7 +282507,7 @@
    "Kan yapmak"
   ],
   "answer": 0,
-  "explanation": "Ter. Doğru cevap: Vücut ısısını düzenlemek."
+  "explanation": "Deri vücut ısısını düzenler, terle atık atar ve vücudu korur."
  },
  {
   "id": "fn4187",
@@ -282522,7 +282522,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "m=W/g. Doğru cevap: 6."
+  "explanation": "G = m·g olduğundan m = 60/10 = 6 kg."
  },
  {
   "id": "fn4188",
@@ -282537,7 +282537,7 @@
    "15"
   ],
   "answer": 0,
-  "explanation": "mg. Doğru cevap: 50."
+  "explanation": "G = m·g = 5·10 = 50 N."
  },
  {
   "id": "fn4189",
@@ -282552,7 +282552,7 @@
    "Sıcaklığı"
   ],
   "answer": 3,
-  "explanation": "Yoğunluk. Doğru cevap: Sıvı yoğunluğunu."
+  "explanation": "Hidrometre sıvıların yoğunluğunu ölçer."
  },
  {
   "id": "fn4190",
@@ -282567,7 +282567,7 @@
    "Gerilimi"
   ],
   "answer": 4,
-  "explanation": "V. Doğru cevap: Gerilimi."
+  "explanation": "Voltmetre gerilimi ölçer."
  },
  {
   "id": "fn4191",
@@ -282582,7 +282582,7 @@
    "Akımı"
   ],
   "answer": 4,
-  "explanation": "A. Doğru cevap: Akımı."
+  "explanation": "Ampermetre akım şiddetini ölçer."
  },
  {
   "id": "fn4192",
@@ -282597,7 +282597,7 @@
    "Gücü"
   ],
   "answer": 3,
-  "explanation": "Ω. Doğru cevap: Direnci."
+  "explanation": "Ohmmetre direnci ölçer."
  },
  {
   "id": "fn4193",
@@ -282612,7 +282612,7 @@
    "Rüzgâr"
   ],
   "answer": 2,
-  "explanation": "Sismik. Doğru cevap: Deprem dalgalarını."
+  "explanation": "Sismograf deprem dalgalarını kaydeder."
  },
  {
   "id": "fn4194",
@@ -282627,7 +282627,7 @@
    "3·10^4"
   ],
   "answer": 2,
-  "explanation": "Işık hızı. Doğru cevap: 3·10^8."
+  "explanation": "Işığın boşluktaki hızı yaklaşık 3·10⁸ m/s'dir."
  },
  {
   "id": "fn4195",
@@ -282687,7 +282687,7 @@
    "Yük"
   ],
   "answer": 1,
-  "explanation": "Aynı uçlar. Doğru cevap: Gerilim."
+  "explanation": "Paralel bağlı kolların uçları aynı noktalara bağlıdır; gerilim ortaktır."
  },
  {
   "id": "fn4199",
@@ -282702,7 +282702,7 @@
    "Sanal ve büyük"
   ],
   "answer": 0,
-  "explanation": "Düz ayna. Doğru cevap: Sanal ve cisimle aynı boyda."
+  "explanation": "Düzlem aynada görüntü sanal, düz ve cisimle aynı boydadır."
  },
  {
   "id": "fn4200",
@@ -282762,7 +282762,7 @@
    "Sabit hızlı"
   ],
   "answer": 1,
-  "explanation": "İvme g'dir. Doğru cevap: Sabit ivmeli."
+  "explanation": "Serbest düşen cisim, yerçekimi ivmesiyle sabit ivmeli hareket yapar."
  },
  {
   "id": "fn4204",
@@ -282837,7 +282837,7 @@
    "Tuzlu"
   ],
   "answer": 3,
-  "explanation": "Asit. Doğru cevap: Asidik."
+  "explanation": "pH 7'den küçükse çözelti asidiktir."
  },
  {
   "id": "fn4209",
@@ -282852,7 +282852,7 @@
    "Yağlı"
   ],
   "answer": 0,
-  "explanation": "Baz. Doğru cevap: Bazik."
+  "explanation": "pH 7'den büyükse çözelti baziktir."
  },
  {
   "id": "fn4210",
@@ -282867,7 +282867,7 @@
    "Kloroplast"
   ],
   "answer": 0,
-  "explanation": "ATP üretir. Doğru cevap: Mitokondri."
+  "explanation": "Hücresel solunumun büyük kısmı (Krebs ve ETS) mitokondride gerçekleşir."
  },
  {
   "id": "fn4211",
@@ -282882,7 +282882,7 @@
    "Guanin"
   ],
   "answer": 3,
-  "explanation": "A=T. Doğru cevap: Timin."
+  "explanation": "DNA'da adenin timinle eşleşir."
  },
  {
   "id": "fn4212",
@@ -282927,7 +282927,7 @@
    "Plazma"
   ],
   "answer": 3,
-  "explanation": "Savunma. Doğru cevap: Akyuvar."
+  "explanation": "Akyuvarlar (lökositler) vücudu mikroplara karşı savunur."
  },
  {
   "id": "fn4215",
@@ -282972,7 +282972,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "p=m·v. Doğru cevap: 12."
+  "explanation": "p = m·v = 4·3 = 12 kg·m/s."
  },
  {
   "id": "fn4218",
@@ -282987,7 +282987,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "½mv². Doğru cevap: 16."
+  "explanation": "Ek = ½mv² = ½·2·16 = 16 J."
  },
  {
   "id": "fn4219",
@@ -283002,7 +283002,7 @@
    "300"
   ],
   "answer": 1,
-  "explanation": "W=F·x. Doğru cevap: 30."
+  "explanation": "W = F·x = 10·3 = 30 J."
  },
  {
   "id": "fn4220",
@@ -283017,7 +283017,7 @@
    "30"
   ],
   "answer": 3,
-  "explanation": "P=W/t. Doğru cevap: 3."
+  "explanation": "P = W/t = 60/20 = 3 W."
  },
  {
   "id": "fn4221",
@@ -283047,7 +283047,7 @@
    "Yalnız hacme"
   ],
   "answer": 3,
-  "explanation": "G=m·g. Doğru cevap: Kütleye ve yer çekimi ivmesine."
+  "explanation": "Ağırlık G = m·g'dir; kütleye ve yerçekimi ivmesine bağlıdır."
  },
  {
   "id": "fn4223",
@@ -283152,7 +283152,7 @@
    "Watt"
   ],
   "answer": 0,
-  "explanation": "Yük birimi. Doğru cevap: Coulomb."
+  "explanation": "Elektrik yükünün birimi coulomb'dur (C)."
  },
  {
   "id": "fn4230",
@@ -283167,7 +283167,7 @@
    "Çekirdek yükü yalnız"
   ],
   "answer": 1,
-  "explanation": "Son katman. Doğru cevap: Değerlik elektronları."
+  "explanation": "Atomun kimyasal özelliklerini değerlik (son katman) elektronları belirler."
  },
  {
   "id": "fn4231",
@@ -283272,7 +283272,7 @@
    "Lamarck"
   ],
   "answer": 3,
-  "explanation": "Çaprazlama. Doğru cevap: Mendel."
+  "explanation": "Kalıtımın temel yasalarını bezelyelerle yaptığı çaprazlamalarla Mendel bulmuştur."
  },
  {
   "id": "fn4238",
@@ -283287,7 +283287,7 @@
    "Linnaeus ve Lamarck"
   ],
   "answer": 1,
-  "explanation": "1953. Doğru cevap: Watson ve Crick."
+  "explanation": "DNA'nın çift sarmal modelini Watson ve Crick açıklamıştır (1953)."
  },
  {
   "id": "fn4239",
@@ -283347,7 +283347,7 @@
    "Kökler"
   ],
   "answer": 2,
-  "explanation": "Gözenekler. Doğru cevap: Stomalar."
+  "explanation": "Bitkilerde gaz alışverişi yapraktaki stomalarla olur."
  },
  {
   "id": "fn4243",
@@ -283377,7 +283377,7 @@
    "Karbondioksit"
   ],
   "answer": 4,
-  "explanation": "CO2 ve su. Doğru cevap: Karbondioksit."
+  "explanation": "Fotosentezin ham maddeleri karbondioksit ve sudur."
  },
  {
   "id": "fn4245",
@@ -283407,7 +283407,7 @@
    "Bronşlar"
   ],
   "answer": 3,
-  "explanation": "Alveol. Doğru cevap: Akciğer kesecikleri."
+  "explanation": "İnsanda gaz alışverişi akciğer keseciklerinde (alveol) olur."
  },
  {
   "id": "fn4247",
@@ -283422,7 +283422,7 @@
    "Havayı içeri çekmek için aşağı iner"
   ],
   "answer": 4,
-  "explanation": "Soluk alma. Doğru cevap: Havayı içeri çekmek için aşağı iner."
+  "explanation": "Diyafram kasılınca aşağı iner, göğüs boşluğu genişler ve hava içeri girer."
  },
  {
   "id": "fn4248",
@@ -283437,7 +283437,7 @@
    "Böbrek"
   ],
   "answer": 4,
-  "explanation": "Kanı süzer. Doğru cevap: Böbrek."
+  "explanation": "İdrarı böbrekler oluşturur."
  },
  {
   "id": "fn4249",
@@ -283587,7 +283587,7 @@
    "Statik akım"
   ],
   "answer": 1,
-  "explanation": "Yönü sabit. Doğru cevap: Doğru akım."
+  "explanation": "Pil, doğru akım (DC) sağlar."
  },
  {
   "id": "fn4259",
@@ -283602,7 +283602,7 @@
    "kW"
   ],
   "answer": 0,
-  "explanation": "Kilovatsaat. Doğru cevap: kWh."
+  "explanation": "Elektrik enerjisi kilowatt saat (kWh) ile faturalandırılır."
  },
  {
   "id": "fn4260",
@@ -283677,7 +283677,7 @@
    "Buharlaşma"
   ],
   "answer": 4,
-  "explanation": "Isı alınır. Doğru cevap: Buharlaşma."
+  "explanation": "Sıvının gaza geçmesine buharlaşma denir."
  },
  {
   "id": "fn4265",
@@ -283692,7 +283692,7 @@
    "Buharlaşma"
   ],
   "answer": 1,
-  "explanation": "Isı verilir. Doğru cevap: Yoğuşma."
+  "explanation": "Gazın sıvıya geçmesine yoğuşma denir."
  },
  {
   "id": "fn4266",
@@ -283722,7 +283722,7 @@
    "90"
   ],
   "answer": 0,
-  "explanation": "1 atm. Doğru cevap: 100."
+  "explanation": "Normal basınçta suyun kaynama noktası 100°C'dir."
  },
  {
   "id": "fn4268",
@@ -283767,7 +283767,7 @@
    "Element"
   ],
   "answer": 2,
-  "explanation": "Çözelti. Doğru cevap: Homojen karışım."
+  "explanation": "Tuzlu suda tuz her yerde aynı dağılır; bu yüzden homojen karışımdır."
  },
  {
   "id": "fn4271",
@@ -283827,7 +283827,7 @@
    "Amalgam"
   ],
   "answer": 0,
-  "explanation": "Cu + Zn. Doğru cevap: Pirinç."
+  "explanation": "Bakır ve çinko alaşımı pirinçtir."
  },
  {
   "id": "fn4275",
@@ -283842,7 +283842,7 @@
    "Lehim"
   ],
   "answer": 3,
-  "explanation": "Fe + C. Doğru cevap: Çelik."
+  "explanation": "Demir ve karbon alaşımı çeliktir."
  },
  {
   "id": "fn4276",
@@ -283902,7 +283902,7 @@
    "Hayvanlar"
   ],
   "answer": 1,
-  "explanation": "Çekirdeksiz. Doğru cevap: Bakteriler âlemi."
+  "explanation": "Bakteriler, bakteriler âlemine girer."
  },
  {
   "id": "fn4280",
@@ -283917,7 +283917,7 @@
    "Zigot"
   ],
   "answer": 0,
-  "explanation": "Bakteri. Doğru cevap: Prokaryot."
+  "explanation": "Çekirdeksiz (zarla çevrili çekirdeği olmayan) hücrelere prokaryot denir."
  },
  {
   "id": "fn4281",
@@ -283947,7 +283947,7 @@
    "Derisi çıplak"
   ],
   "answer": 2,
-  "explanation": "Yumurtlar. Doğru cevap: Tüylü ve sıcakkanlı."
+  "explanation": "Kuşlar tüylü ve sıcakkanlıdır."
  },
  {
   "id": "fn4283",
@@ -283977,7 +283977,7 @@
    "Memeliler"
   ],
   "answer": 1,
-  "explanation": "Kurbağa. Doğru cevap: İkiyaşamlılar."
+  "explanation": "Hem suda hem karada yaşayabilen omurgalılar ikiyaşamlılardır (kurbağa gibi)."
  },
  {
   "id": "fn4285",
@@ -284112,7 +284112,7 @@
    "5"
   ],
   "answer": 3,
-  "explanation": "g ≈ 9,8. Doğru cevap: 10."
+  "explanation": "Dünya yüzeyinde yerçekimi ivmesi yaklaşık 10 m/s²'dir (tam değeri 9,8)."
  },
  {
   "id": "fn4294",
@@ -284127,7 +284127,7 @@
    "Negatif sonsuz"
   ],
   "answer": 3,
-  "explanation": "Anlık durur. Doğru cevap: Sıfır."
+  "explanation": "Yukarı atılan cismin hızı en üst noktada anlık olarak sıfırdır."
  },
  {
   "id": "fn4295",
@@ -284247,7 +284247,7 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "Na'dan Ar'a. Doğru cevap: 8."
+  "explanation": "3. periyotta 8 element vardır (Na'dan Ar'a)."
  },
  {
   "id": "fn4303",
@@ -284292,7 +284292,7 @@
    "Magnezyum"
   ],
   "answer": 4,
-  "explanation": "2A grubu. Doğru cevap: Magnezyum."
+  "explanation": "Magnezyum 2A grubundadır; alkali toprak metalidir. Sodyum alkali metaldir."
  },
  {
   "id": "fn4306",
@@ -284307,7 +284307,7 @@
    "Helyum"
   ],
   "answer": 0,
-  "explanation": "SO2. Doğru cevap: Kükürt dioksit."
+  "explanation": "Kükürt dioksit (SO2) asit yağmurlarına neden olan gazlardandır."
  },
  {
   "id": "fn4307",
