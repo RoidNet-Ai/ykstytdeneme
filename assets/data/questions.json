@@ -37887,7 +37887,7 @@
    "Hece ölçüsü"
   ],
   "answer": 4,
-  "explanation": "Milli ölçü. Doğru cevap: Hece ölçüsü."
+  "explanation": "Şiirde hece sayısına dayanan ölçüye hece ölçüsü denir."
  },
  {
   "id": "tr2527",
@@ -37902,7 +37902,7 @@
    "Ömer Seyfettin"
   ],
   "answer": 2,
-  "explanation": "Feride. Doğru cevap: Reşat Nuri Güntekin."
+  "explanation": "'Çalıkuşu' romanı Reşat Nuri Güntekin'indir."
  },
  {
   "id": "tr2528",
@@ -37932,7 +37932,7 @@
    "Kemal Tahir"
   ],
   "answer": 0,
-  "explanation": "Köy romanı. Doğru cevap: Sabahattin Ali."
+  "explanation": "'Kuyucaklı Yusuf' romanı Sabahattin Ali'nindir."
  },
  {
   "id": "tr2530",
@@ -37947,7 +37947,7 @@
    "Kemal Tahir"
   ],
   "answer": 0,
-  "explanation": "Çukurova. Doğru cevap: Yaşar Kemal."
+  "explanation": "'İnce Memed' romanı Yaşar Kemal'indir."
  },
  {
   "id": "tr2531",
@@ -37962,7 +37962,7 @@
    "Kitap masada."
   ],
   "answer": 1,
-  "explanation": "Daha, kadar. Doğru cevap: Ali, Veli'den daha çalışkandır.."
+  "explanation": "'-den daha' kalıbı iki varlığı karşılaştırır."
  },
  {
   "id": "tr2532",
@@ -38007,7 +38007,7 @@
    "Tezat"
   ],
   "answer": 3,
-  "explanation": "Konuşturma. Doğru cevap: İntak."
+  "explanation": "Bir varlığı konuşturma sanatına intak denir; teşhis ise kişileştirmedir."
  },
  {
   "id": "tr2535",
@@ -38022,7 +38022,7 @@
    "Teşbih"
   ],
   "answer": 1,
-  "explanation": "Karşıtlık. Doğru cevap: Tezat."
+  "explanation": "Zıt kavramların bir arada kullanılmasına tezat denir."
  },
  {
   "id": "tr2536",
@@ -38052,7 +38052,7 @@
    "Uzun"
   ],
   "answer": 3,
-  "explanation": "Eş anlamlı. Doğru cevap: Çabuk."
+  "explanation": "'Hızlı' ile 'çabuk' eş anlamlıdır."
  },
  {
   "id": "tr2538",
@@ -38067,7 +38067,7 @@
    "Neşeli"
   ],
   "answer": 3,
-  "explanation": "Olumsuz. Doğru cevap: Mutsuz."
+  "explanation": "'Mutlu' sözcüğünün zıttı 'mutsuz'dur."
  },
  {
   "id": "tr2539",
@@ -38142,7 +38142,7 @@
    "bazı"
   ],
   "answer": 3,
-  "explanation": "Gösterir. Doğru cevap: bu."
+  "explanation": "'Bu', ismi işaret ederek belirttiği için işaret sıfatıdır; diğerleri niceleme ya da belgisizlik bildirir."
  },
  {
   "id": "tr2544",
@@ -38202,7 +38202,7 @@
    "Kişi zamiri"
   ],
   "answer": 4,
-  "explanation": "2. tekil. Doğru cevap: Kişi zamiri."
+  "explanation": "'Sen', kişi zamiridir."
  },
  {
   "id": "tr2548",
@@ -38217,7 +38217,7 @@
    "Belgisiz zamir"
   ],
   "answer": 0,
-  "explanation": "Öz. Doğru cevap: Dönüşlülük zamiri."
+  "explanation": "'Kendi', dönüşlülük zamiridir."
  },
  {
   "id": "tr2549",
@@ -38232,7 +38232,7 @@
    "Geldi"
   ],
   "answer": 0,
-  "explanation": "-me eki. Doğru cevap: Gelmedi."
+  "explanation": "'Gelmedi', '-me' olumsuzluk ekini taşır."
  },
  {
   "id": "tr2550",
@@ -38247,7 +38247,7 @@
    "Etken"
   ],
   "answer": 2,
-  "explanation": "-t eki. Doğru cevap: Ettirgen."
+  "explanation": "'Okutmak', '-t' eki işi başkasına yaptırdığı için ettirgen çatıdadır."
  },
  {
   "id": "tr2551",
@@ -38277,7 +38277,7 @@
    "İşteş"
   ],
   "answer": 2,
-  "explanation": "-n eki. Doğru cevap: Dönüşlü."
+  "explanation": "'Yıkandı' (kendi kendini) fiilinde iş, özneye döndüğü için dönüşlü çatıdır."
  },
  {
   "id": "tr2553",
@@ -38292,7 +38292,7 @@
    "İşteş"
   ],
   "answer": 4,
-  "explanation": "-ş eki. Doğru cevap: İşteş."
+  "explanation": "'Görüştüler' fiilinde '-ş' eki karşılıklı iş bildirdiği için işteş çatıdır."
  },
  {
   "id": "tr2554",
@@ -38307,7 +38307,7 @@
    "Edat"
   ],
   "answer": 0,
-  "explanation": "-mak eki. Doğru cevap: İsim-fiil."
+  "explanation": "'Okumak', fiilden türeyen ve isim gibi kullanılan isim-fiildir."
  },
  {
   "id": "tr2555",
@@ -38337,7 +38337,7 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "Te-le-fon. Doğru cevap: 3."
+  "explanation": "Te-le-fon, 3 hece."
  },
  {
   "id": "tr2557",
@@ -38352,7 +38352,7 @@
    "kitap → kitapta"
   ],
   "answer": 1,
-  "explanation": "p → b. Doğru cevap: kitap → kitabı."
+  "explanation": "'Kitap' sözcüğündeki 'p', 'kitabı'da 'b'ye dönüşür; ünsüz yumuşamasıdır."
  },
  {
   "id": "tr2558",
@@ -38367,7 +38367,7 @@
    "Ünsüz benzeşmesi"
   ],
   "answer": 2,
-  "explanation": "Ses düşer. Doğru cevap: Ünlü düşmesi."
+  "explanation": "'Burun → burnu' sözcüğünde ek gelince 'u' ünlüsü düşer; ünlü düşmesidir."
  },
  {
   "id": "tr2559",
@@ -38382,7 +38382,7 @@
    "Kaynaşma"
   ],
   "answer": 2,
-  "explanation": "ı düşer. Doğru cevap: Ünlü düşmesi."
+  "explanation": "'Alın → alnı' sözcüğünde 'ı' ünlüsü düşer; ünlü düşmesidir."
  },
  {
   "id": "tr2560",
@@ -38397,7 +38397,7 @@
    "Ünsüz yumuşaması"
   ],
   "answer": 4,
-  "explanation": "t → d. Doğru cevap: Ünsüz yumuşaması."
+  "explanation": "'Gitmek → gidiyor' sözcüğünde 't', 'd'ye dönüşür; ünsüz yumuşamasıdır."
  },
  {
   "id": "tr2561",
@@ -38412,7 +38412,7 @@
    "Ünlü düşmesi"
   ],
   "answer": 2,
-  "explanation": "y. Doğru cevap: Kaynaştırma ünsüzü (y)."
+  "explanation": "'Yaşlı + a' → 'yaşlıya'; iki ünlüyü ayıran 'y', kaynaştırma ünsüzüdür."
  },
  {
   "id": "tr2562",
@@ -38427,7 +38427,7 @@
    "Ünlü düşmesi"
   ],
   "answer": 3,
-  "explanation": "s. Doğru cevap: Kaynaştırma ünsüzü (s)."
+  "explanation": "'Anne + si' → 'annesi'; iki ünlü arasındaki 's', kaynaştırma ünsüzüdür."
  },
  {
   "id": "tr2563",
@@ -38517,7 +38517,7 @@
    "Ben yarın"
   ],
   "answer": 1,
-  "explanation": "Zaman. Doğru cevap: yarın."
+  "explanation": "'Ne zaman geldi?' sorusunun cevabı 'yarın'dır; zarf tümlecidir."
  },
  {
   "id": "tr2569",
@@ -38532,7 +38532,7 @@
    "Zaman"
   ],
   "answer": 3,
-  "explanation": "Zarf-fiil. Doğru cevap: Durum."
+  "explanation": "'Koşarak' fiilin nasıl yapıldığını bildirir; durum belirtir."
  },
  {
   "id": "tr2570",
@@ -38562,7 +38562,7 @@
    "Nesne"
   ],
   "answer": 2,
-  "explanation": "İlgi eki. Doğru cevap: Tamlayan."
+  "explanation": "'Ali'nin' sözcüğü, 'kitabı'nın sahibini gösterdiği için tamlayandır."
  },
  {
   "id": "tr2572",
@@ -38577,7 +38577,7 @@
    "kapağı"
   ],
   "answer": 4,
-  "explanation": "İyelik eki. Doğru cevap: kapağı."
+  "explanation": "'Kitabın kapağı' tamlamasında '-ı' iyelik ekini alan 'kapağı' tamlananıdır."
  },
  {
   "id": "tr2573",
@@ -38607,7 +38607,7 @@
    "Hemen eve gel!"
   ],
   "answer": 4,
-  "explanation": "Emir kipi. Doğru cevap: Hemen eve gel!."
+  "explanation": "Bir işin yapılmasını isteyen cümle emir cümlesidir: 'Hemen eve gel!'"
  },
  {
   "id": "tr2575",
@@ -38622,7 +38622,7 @@
    "Geldi mi?"
   ],
   "answer": 0,
-  "explanation": "Keşke. Doğru cevap: Keşke yarın gelse.."
+  "explanation": "'Keşke' ile bir isteği ya da arzuyu dile getiren cümle dilek bildirir."
  },
  {
   "id": "tr2576",
@@ -38637,7 +38637,7 @@
    "Bağlaç"
   ],
   "answer": 4,
-  "explanation": "Eş görevli. Doğru cevap: Bağlaç."
+  "explanation": "'Hem gelir hem gider' cümlesinde 'hem' eş görevli sözcükleri bağlar; bağlaçtır."
  },
  {
   "id": "tr2577",
@@ -38652,7 +38652,7 @@
    "Zamir"
   ],
   "answer": 3,
-  "explanation": "Benzetme. Doğru cevap: Edat."
+  "explanation": "'Gibi', benzetme bildiren bir edattır."
  },
  {
   "id": "tr2578",
@@ -38682,7 +38682,7 @@
    "Yansıma"
   ],
   "answer": 3,
-  "explanation": "Gök + kuşak. Doğru cevap: Birleşik isim."
+  "explanation": "'Gökkuşağı', 'gök' ile 'kuşağı' sözcüklerinden oluşan birleşik isimdir."
  },
  {
   "id": "tr2580",
@@ -38727,7 +38727,7 @@
    "İtalik"
   ],
   "answer": 2,
-  "explanation": "Genelde. Doğru cevap: Büyük harfle."
+  "explanation": "Kısaltmalar çoğunlukla büyük harfle yazılır (TBMM, TDK)."
  },
  {
   "id": "tr2583",
@@ -38742,7 +38742,7 @@
    "Noktayla"
   ],
   "answer": 2,
-  "explanation": "Ankara'da. Doğru cevap: Kesme işaretiyle."
+  "explanation": "Özel isimlere gelen ekler kesme işaretiyle ayrılır."
  },
  {
   "id": "tr2584",
@@ -38787,7 +38787,7 @@
    "Şunları aldım: elma, armut, muz."
   ],
   "answer": 4,
-  "explanation": "Açıklama. Doğru cevap: Şunları aldım: elma, armut, muz.."
+  "explanation": "İki nokta, sıralanacak örneklerden önce kullanılır: 'Şunları aldım: elma, armut, muz.'"
  },
  {
   "id": "tr2587",
@@ -38802,7 +38802,7 @@
    "Soru sorarken"
   ],
   "answer": 2,
-  "explanation": "Duraksama. Doğru cevap: Söz yarım bırakılırken."
+  "explanation": "Üç nokta, söz yarım bırakıldığında kullanılır."
  },
  {
   "id": "tr2588",
@@ -38817,13 +38817,13 @@
    "Cümle sonunda"
   ],
   "answer": 1,
-  "explanation": "Heceleme. Doğru cevap: Satır sonunda sözcük bölünürken."
+  "explanation": "Kısa çizgi, satır sonunda sözcük bölünürken kullanılır."
  },
  {
   "id": "tr2589",
   "subject": "turkce",
   "topic": "Türkçe",
-  "q": "'Kasım' sözcüğü hangi türdendir?",
+  "q": "'Kasım Bey geldi.' cümlesindeki 'Kasım' sözcüğü hangi türdendir?",
   "options": [
    "Sıfat",
    "Zarf",
@@ -38832,7 +38832,7 @@
    "Özel isim"
   ],
   "answer": 4,
-  "explanation": "Ay adı. Doğru cevap: Özel isim."
+  "explanation": "'Kasım Bey' ifadesinde 'Kasım' bir kişiye verilen ad olduğundan özel isimdir."
  },
  {
   "id": "tr2590",
@@ -38862,7 +38862,7 @@
    "Topluluk ismi"
   ],
   "answer": 4,
-  "explanation": "Çok kişi. Doğru cevap: Topluluk ismi."
+  "explanation": "'Kalabalık', birçok kişiden oluşan bir topluluğu bildirir; topluluk ismidir."
  },
  {
   "id": "tr2592",
@@ -38907,7 +38907,7 @@
    "Belgisiz zamir"
   ],
   "answer": 0,
-  "explanation": "Tek başına. Doğru cevap: Soru zamiri."
+  "explanation": "'Hangisi', soru yoluyla isim yerine geçer; soru zamiridir."
  },
  {
   "id": "tr2595",
@@ -38922,7 +38922,7 @@
    "Soru zamiri"
   ],
   "answer": 1,
-  "explanation": "Hiç. Doğru cevap: Belgisiz zamir."
+  "explanation": "'Hiçbiri', varlığı belirsiz biçimde bildirir; belgisiz zamirdir."
  },
  {
   "id": "tr2596",
@@ -38937,7 +38937,7 @@
    "Sıfat"
   ],
   "answer": 1,
-  "explanation": "Gösterir. Doğru cevap: İşaret zamiri."
+  "explanation": "'Bunlar', varlığı işaret ederek onun yerini tutar; işaret zamiridir."
  },
  {
   "id": "tr2597",
@@ -38952,7 +38952,7 @@
    "Yalnız konu"
   ],
   "answer": 3,
-  "explanation": "Ses uyumu. Doğru cevap: Ölçü, uyak ve redifle."
+  "explanation": "Şiirde ahenk ölçü, uyak ve redifle sağlanır."
  },
  {
   "id": "tr2598",
@@ -38967,7 +38967,7 @@
    "Şiirin konusu"
   ],
   "answer": 1,
-  "explanation": "Dize. Doğru cevap: Şiirin her bir satırı."
+  "explanation": "Mısra, şiirin her bir satırıdır."
  },
  {
   "id": "tr2599",
@@ -38982,7 +38982,7 @@
    "Didaktik"
   ],
   "answer": 3,
-  "explanation": "Kahramanlık. Doğru cevap: Epik."
+  "explanation": "Destan, olağanüstü olayları anlatan epik bir türdür."
  },
  {
   "id": "tr2600",
@@ -39027,7 +39027,7 @@
    "Hikâyeci"
   ],
   "answer": 3,
-  "explanation": "Saz şairi. Doğru cevap: Âşık."
+  "explanation": "Halk edebiyatı şairlerine âşık denir."
  },
  {
   "id": "tr2603",
@@ -39042,7 +39042,7 @@
    "Batı"
   ],
   "answer": 2,
-  "explanation": "Tasavvuf. Doğru cevap: Tekke edebiyatı."
+  "explanation": "Yunus Emre, tekke edebiyatının önemli bir temsilcisidir."
  },
  {
   "id": "tr2604",
@@ -39057,7 +39057,7 @@
    "Başta, ortada veya sonda olabilir"
   ],
   "answer": 4,
-  "explanation": "Yazara göre. Doğru cevap: Başta, ortada veya sonda olabilir."
+  "explanation": "Ana düşünce paragrafın başında, ortasında ya da sonunda olabilir."
  },
  {
   "id": "tr2605",
@@ -39072,7 +39072,7 @@
    "Noktalama"
   ],
   "answer": 3,
-  "explanation": "Anlama. Doğru cevap: Ana fikri bulma."
+  "explanation": "Paragrafı başlıkla özetlemek, ana fikri bulma becerisidir."
  },
  {
   "id": "tr2606",
@@ -39087,7 +39087,7 @@
    "Başlığı"
   ],
   "answer": 0,
-  "explanation": "Ayrıntı. Doğru cevap: Ana düşünceyi destekleyen düşünceleri."
+  "explanation": "Yardımcı düşünceler ana düşünceyi destekler."
  },
  {
   "id": "tr2607",
@@ -39102,7 +39102,7 @@
    "Duyguyu"
   ],
   "answer": 3,
-  "explanation": "Tanım. Doğru cevap: Bir şeyin ne olduğunu açıklamayı."
+  "explanation": "Tanımlama, bir şeyin ne olduğunu açıklar."
  },
  {
   "id": "tr2608",
@@ -39132,7 +39132,7 @@
    "Duyguyu anlatmak"
   ],
   "answer": 3,
-  "explanation": "Kanıt. Doğru cevap: Bir kaynaktan alıntı yaparak düşünceyi desteklemek."
+  "explanation": "Tanık gösterme, bir kaynaktan alıntı yaparak düşünceyi desteklemektir."
  },
  {
   "id": "tr2610",
@@ -39162,7 +39162,7 @@
    "Yükseğe çıktı."
   ],
   "answer": 0,
-  "explanation": "Pleonazm. Doğru cevap: Yükseğe doğru yukarı çıktı.."
+  "explanation": "'Yükseğe doğru yukarı çıktı.' cümlesinde 'yükseğe doğru' ile 'yukarı' aynı anlamı tekrar eder."
  },
  {
   "id": "tr2612",
@@ -39177,7 +39177,7 @@
    "Olumsuz anlamda"
   ],
   "answer": 3,
-  "explanation": "Mecaz. Doğru cevap: Sözcüklerin gerçek anlamından farklı."
+  "explanation": "Deyim, sözcüklerin gerçek anlamından farklı bir anlam taşır."
  },
  {
   "id": "tr2613",
@@ -39192,7 +39192,7 @@
    "Kör"
   ],
   "answer": 2,
-  "explanation": "Cesur. Doğru cevap: Korkusuz."
+  "explanation": "'Gözü kara', korkusuz anlamındadır."
  },
  {
   "id": "tr2614",
@@ -39207,7 +39207,7 @@
    "Ses çıkarmak"
   ],
   "answer": 2,
-  "explanation": "Dinlemek. Doğru cevap: Dikkatle dinlemek."
+  "explanation": "'Kulak vermek', dikkatle dinlemek demektir."
  },
  {
   "id": "tr2615",
@@ -39222,7 +39222,7 @@
    "Dans etmek"
   ],
   "answer": 3,
-  "explanation": "Şaşırma. Doğru cevap: Telaşlanmak."
+  "explanation": "'Eli ayağı birbirine dolaşmak', telaşlanmak demektir."
  },
  {
   "id": "tr2616",
@@ -39237,7 +39237,7 @@
    "Birlikte iş yapmanın önemini"
   ],
   "answer": 4,
-  "explanation": "Dayanışma. Doğru cevap: Birlikte iş yapmanın önemini."
+  "explanation": "Atasözü, birlikte iş yapmanın önemini anlatır."
  },
  {
   "id": "tr2617",
@@ -39252,7 +39252,7 @@
    "Eğitimin küçük yaşta verilmesi gerektiğini"
   ],
   "answer": 4,
-  "explanation": "Terbiye. Doğru cevap: Eğitimin küçük yaşta verilmesi gerektiğini."
+  "explanation": "Atasözü, eğitimin küçük yaşta verilmesi gerektiğini anlatır."
  },
  {
   "id": "tr2618",
