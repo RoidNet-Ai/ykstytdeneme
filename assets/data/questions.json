@@ -281232,7 +281232,7 @@
    "2,8,1"
   ],
   "answer": 4,
-  "explanation": "Z=11. Doğru cevap: 2,8,1."
+  "explanation": "Sodyum (Z=11) için elektron dizilimi 2, 8, 1'dir."
  },
  {
   "id": "fn4102",
@@ -281247,7 +281247,7 @@
    "2,8,4"
   ],
   "answer": 3,
-  "explanation": "Z=16. Doğru cevap: 2,8,6."
+  "explanation": "Kükürt (Z=16) için elektron dizilimi 2, 8, 6'dır."
  },
  {
   "id": "fn4103",
@@ -281262,7 +281262,7 @@
    "2,8,7"
   ],
   "answer": 1,
-  "explanation": "Z=15. Doğru cevap: 2,8,5."
+  "explanation": "Fosfor (Z=15) için elektron dizilimi 2, 8, 5'tir."
  },
  {
   "id": "fn4104",
@@ -281277,7 +281277,7 @@
    "2,8,3"
   ],
   "answer": 4,
-  "explanation": "Z=13. Doğru cevap: 2,8,3."
+  "explanation": "Alüminyum (Z=13) için elektron dizilimi 2, 8, 3'tür."
  },
  {
   "id": "fn4105",
@@ -281292,7 +281292,7 @@
    "2,8,2"
   ],
   "answer": 3,
-  "explanation": "Z=14. Doğru cevap: 2,8,4."
+  "explanation": "Silisyum (Z=14) için elektron dizilimi 2, 8, 4'tür."
  },
  {
   "id": "fn4106",
@@ -281307,7 +281307,7 @@
    "2,8,10"
   ],
   "answer": 1,
-  "explanation": "Z=20. Doğru cevap: 2,8,8,2."
+  "explanation": "Kalsiyum (Z=20) için elektron dizilimi 2, 8, 8, 2'dir."
  },
  {
   "id": "fn4107",
@@ -281322,7 +281322,7 @@
    "2,8,9"
   ],
   "answer": 3,
-  "explanation": "Z=19. Doğru cevap: 2,8,8,1."
+  "explanation": "Potasyum (Z=19) için elektron dizilimi 2, 8, 8, 1'dir."
  },
  {
   "id": "fn4108",
@@ -281337,7 +281337,7 @@
    "8A"
   ],
   "answer": 0,
-  "explanation": "Klor. Doğru cevap: 7A."
+  "explanation": "Son katmanda 7 elektron varsa atom 7A (halojen) grubundadır."
  },
  {
   "id": "fn4109",
@@ -281352,7 +281352,7 @@
    "8A"
   ],
   "answer": 2,
-  "explanation": "Magnezyum. Doğru cevap: 2A."
+  "explanation": "Son katmanda 2 elektron varsa atom 2A grubundadır."
  },
  {
   "id": "fn4110",
@@ -281367,7 +281367,7 @@
    "Soygaz (Argon)"
   ],
   "answer": 4,
-  "explanation": "Kararlı. Doğru cevap: Soygaz (Argon)."
+  "explanation": "2, 8, 8 dizilimi argonundur (Z=18); son katmanı doludur, soygazdır."
  },
  {
   "id": "fn4111",
@@ -281382,7 +281382,7 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "Son katman. Doğru cevap: 8."
+  "explanation": "Oktet kuralına göre atomlar son katmanlarında 8 elektron bulunduğunda kararlıdır."
  },
  {
   "id": "fn4112",
@@ -281397,7 +281397,7 @@
    "Nötronları"
   ],
   "answer": 0,
-  "explanation": "Son katman. Doğru cevap: Değerlik elektronlarını."
+  "explanation": "Lewis formülünde noktalar değerlik elektronlarını gösterir."
  },
  {
   "id": "fn4113",
@@ -281412,7 +281412,7 @@
    "Dört çift"
   ],
   "answer": 3,
-  "explanation": "O=O. Doğru cevap: İki elektron çiftinin ortaklaşılması."
+  "explanation": "Çift bağda iki atom, iki elektron çiftini ortak kullanır."
  },
  {
   "id": "fn4114",
@@ -281427,7 +281427,7 @@
    "Tek"
   ],
   "answer": 2,
-  "explanation": "O=O. Doğru cevap: Çift kovalent."
+  "explanation": "O2 molekülünde atomlar iki elektron çiftini paylaşır; bağ çift kovalenttir."
  },
  {
   "id": "fn4115",
@@ -281442,7 +281442,7 @@
    "İyonik"
   ],
   "answer": 0,
-  "explanation": "N≡N. Doğru cevap: Üçlü kovalent."
+  "explanation": "N2 molekülünde atomlar üç elektron çiftini paylaşır; bağ üçlü kovalenttir."
  },
  {
   "id": "fn4116",
@@ -281457,7 +281457,7 @@
    "Tek kovalent"
   ],
   "answer": 4,
-  "explanation": "Cl–Cl. Doğru cevap: Tek kovalent."
+  "explanation": "Cl2 molekülünde atomlar bir elektron çiftini paylaşır; bağ tek kovalenttir."
  },
  {
   "id": "fn4117",
@@ -281472,7 +281472,7 @@
    "4R"
   ],
   "answer": 3,
-  "explanation": "Toplam. Doğru cevap: 2R."
+  "explanation": "Seri bağlamada dirençler toplanır: R + R = 2R."
  },
  {
   "id": "fn4118",
@@ -281487,7 +281487,7 @@
    "R/4"
   ],
   "answer": 1,
-  "explanation": "Ters toplam. Doğru cevap: R/2."
+  "explanation": "Paralel bağlamada 1/Reş = 1/R + 1/R = 2/R olduğundan Reş = R/2'dir."
  },
  {
   "id": "fn4119",
@@ -281532,7 +281532,7 @@
    "Yanmaya devam eder"
   ],
   "answer": 4,
-  "explanation": "Ayrı kollar. Doğru cevap: Yanmaya devam eder."
+  "explanation": "Paralel devrede her kol ayrı çalışır; biri patlarsa diğerleri yanmaya devam eder."
  },
  {
   "id": "fn4122",
@@ -281547,7 +281547,7 @@
    "P = V/I"
   ],
   "answer": 1,
-  "explanation": "Watt. Doğru cevap: P = V·I."
+  "explanation": "Elektrik gücü P = V·I'dır."
  },
  {
   "id": "fn4123",
@@ -281562,7 +281562,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "I=P/V. Doğru cevap: 5."
+  "explanation": "I = P/V = 1100/220 = 5 A."
  },
  {
   "id": "fn4124",
@@ -281577,7 +281577,7 @@
    "Işık verir"
   ],
   "answer": 3,
-  "explanation": "Koruma. Doğru cevap: Aşırı akımda devreyi keser."
+  "explanation": "Sigorta, aşırı akım geçince devreyi keserek cihazları ve kabloları korur."
  },
  {
   "id": "fn4125",
@@ -281592,7 +281592,7 @@
    "Isıtır"
   ],
   "answer": 1,
-  "explanation": "Güvenlik. Doğru cevap: Fazla yükü toprağa aktarır."
+  "explanation": "Topraklama, kaçak veya fazla yükü toprağa aktararak elektrik çarpmasını önler."
  },
  {
   "id": "fn4126",
@@ -281607,7 +281607,7 @@
    "Bakır"
   ],
   "answer": 2,
-  "explanation": "İletmez. Doğru cevap: Plastik."
+  "explanation": "Plastik elektriği iletmeyen bir yalıtkandır; demir, alüminyum, gümüş ve bakır iletkendir."
  },
  {
   "id": "fn4127",
@@ -281622,7 +281622,7 @@
    "+ ve −"
   ],
   "answer": 4,
-  "explanation": "Elektrot. Doğru cevap: + ve −."
+  "explanation": "Pilin iki kutbu vardır: pozitif (+) ve negatif (−)."
  },
  {
   "id": "fn4128",
@@ -281637,7 +281637,7 @@
    "Nükleer"
   ],
   "answer": 0,
-  "explanation": "Şarj. Doğru cevap: Kimyasal."
+  "explanation": "Akü kimyasal enerji depolar."
  },
  {
   "id": "fn4129",
@@ -281652,7 +281652,7 @@
    "Ses → ışık"
   ],
   "answer": 1,
-  "explanation": "Boşalma. Doğru cevap: Kimyasal → elektrik."
+  "explanation": "Piller kimyasal enerjiyi elektrik enerjisine çevirir."
  },
  {
   "id": "fn4130",
@@ -281667,7 +281667,7 @@
    "Sıcaklık"
   ],
   "answer": 4,
-  "explanation": "Abiyotik. Doğru cevap: Sıcaklık."
+  "explanation": "Sıcaklık cansız (abiyotik) bir faktördür; hayvan, mantar, bitki ve bakteri canlıdır."
  },
  {
   "id": "fn4131",
@@ -281727,7 +281727,7 @@
    "Likenler"
   ],
   "answer": 1,
-  "explanation": "Bağırsakta. Doğru cevap: Tenya."
+  "explanation": "Tenya, bağırsakta yaşayarak konağından besin alan bir parazittir."
  },
  {
   "id": "fn4135",
@@ -281742,7 +281742,7 @@
    "Gaz alışverişi"
   ],
   "answer": 2,
-  "explanation": "Mutualizm. Doğru cevap: Azot bağlama."
+  "explanation": "Baklagil köklerindeki bakteriler havadaki azotu bağlar."
  },
  {
   "id": "fn4136",
@@ -281757,7 +281757,7 @@
    "Aslan"
   ],
   "answer": 3,
-  "explanation": "Fotosentez. Doğru cevap: Bitki."
+  "explanation": "Üreticiler fotosentezle besin yapan bitkilerdir."
  },
  {
   "id": "fn4137",
@@ -281772,7 +281772,7 @@
    "Hiçbiri"
   ],
   "answer": 2,
-  "explanation": "Çevre. Doğru cevap: Ormanlar ve sucul canlılar."
+  "explanation": "Asit yağmurları ormanları ve sucul canlıları olumsuz etkiler."
  },
  {
   "id": "fn4138",
@@ -281787,7 +281787,7 @@
    "Öncü türler"
   ],
   "answer": 4,
-  "explanation": "Süksesyon. Doğru cevap: Öncü türler."
+  "explanation": "Yangın gibi bir bozulmadan sonra alana ilk yerleşen canlılara öncü tür denir."
  },
  {
   "id": "fn4139",
@@ -281802,7 +281802,7 @@
    "Yırtıcı"
   ],
   "answer": 0,
-  "explanation": "Yerel. Doğru cevap: Yalnız belirli bölgede yaşayan."
+  "explanation": "Endemik tür, yalnızca belirli bir bölgede yaşayan türdür."
  },
  {
   "id": "fn4140",
@@ -281817,7 +281817,7 @@
    "Tundra"
   ],
   "answer": 1,
-  "explanation": "Çeşitlilik. Doğru cevap: Tropikal yağmur ormanları."
+  "explanation": "Biyolojik çeşitlilik tropikal yağmur ormanlarında en yüksektir."
  },
  {
   "id": "fn4141",
@@ -281832,7 +281832,7 @@
    "Çok böcek"
   ],
   "answer": 1,
-  "explanation": "Fotosentez. Doğru cevap: Çok miktarda oksijen üretmesi."
+  "explanation": "Tropikal ormanlar çok fotosentez yaptığı için çok miktarda oksijen üretir."
  },
  {
   "id": "fn4142",
@@ -281847,7 +281847,7 @@
    "Hiçbiri"
   ],
   "answer": 2,
-  "explanation": "İçgüdü. Doğru cevap: Mevsim ve besin."
+  "explanation": "Kuşlar mevsim değişimi ve besin bulma nedeniyle göç eder."
  },
  {
   "id": "fn4143",
@@ -281862,7 +281862,7 @@
    "Na⁺ ve Cl⁻"
   ],
   "answer": 4,
-  "explanation": "İyonlaşma. Doğru cevap: Na⁺ ve Cl⁻."
+  "explanation": "NaCl suda Na⁺ ve Cl⁻ iyonlarına ayrışır."
  },
  {
   "id": "fn4144",
@@ -281877,7 +281877,7 @@
    "Elektriği iletir"
   ],
   "answer": 4,
-  "explanation": "İyonlar. Doğru cevap: Elektriği iletir."
+  "explanation": "Elektrolit çözeltide serbest iyonlar bulunur; çözelti elektriği iletir."
  },
  {
   "id": "fn4145",
@@ -281892,7 +281892,7 @@
    "Çok iyi"
   ],
   "answer": 3,
-  "explanation": "Moleküler. Doğru cevap: Hayır."
+  "explanation": "Şeker suda moleküller hâlinde çözünür, iyon oluşturmaz; elektriği iletmez."
  },
  {
   "id": "fn4146",
@@ -281922,7 +281922,7 @@
    "Kütle yalnız"
   ],
   "answer": 1,
-  "explanation": "Koligatif. Doğru cevap: Çözünen madde miktarı."
+  "explanation": "Kaynama noktası yükselmesi, çözünen madde miktarına (tanecik sayısına) bağlıdır."
  },
  {
   "id": "fn4148",
@@ -281952,7 +281952,7 @@
    "Süt ekşimesi"
   ],
   "answer": 4,
-  "explanation": "Yeni madde. Doğru cevap: Süt ekşimesi."
+  "explanation": "Sütün ekşimesinde yeni maddeler oluşur; bu kimyasal olaydır."
  },
  {
   "id": "fn4150",
@@ -281967,7 +281967,7 @@
    "Atom sayısı"
   ],
   "answer": 4,
-  "explanation": "Atomlar. Doğru cevap: Atom sayısı."
+  "explanation": "Kimyasal tepkimede atom sayısı ve türü korunur."
  },
  {
   "id": "fn4151",
@@ -281982,7 +281982,7 @@
    "Değişken"
   ],
   "answer": 2,
-  "explanation": "Lavoisier. Doğru cevap: Değişmez (kapalı kapta)."
+  "explanation": "Kapalı kapta tepkimeden önce ve sonra toplam kütle değişmez (kütlenin korunumu)."
  },
  {
   "id": "fn4152",
@@ -282012,7 +282012,7 @@
    "1:1"
   ],
   "answer": 0,
-  "explanation": "2:16. Doğru cevap: 1 : 8."
+  "explanation": "H2O'da kütle oranı 2:16 = 1:8'dir."
  },
  {
   "id": "fn4154",
@@ -282027,7 +282027,7 @@
    "3:16"
   ],
   "answer": 3,
-  "explanation": "12:32. Doğru cevap: 3 : 8."
+  "explanation": "CO2'de kütle oranı 12:32 = 3:8'dir."
  },
  {
   "id": "fn4155",
@@ -282042,7 +282042,7 @@
    "1:1"
   ],
   "answer": 1,
-  "explanation": "24:16. Doğru cevap: 3 : 2."
+  "explanation": "MgO'da kütle oranı 24:16 = 3:2'dir."
  },
  {
   "id": "fn4156",
@@ -282057,7 +282057,7 @@
    "Kimyasal yolla"
   ],
   "answer": 4,
-  "explanation": "Elektroliz. Doğru cevap: Kimyasal yolla."
+  "explanation": "Bileşikler yalnızca kimyasal yollarla bileşenlerine ayrılır."
  },
  {
   "id": "fn4157",
@@ -282072,7 +282072,7 @@
    "Karışım"
   ],
   "answer": 3,
-  "explanation": "Atom. Doğru cevap: Tek cins atomdan oluşan saf madde."
+  "explanation": "Element, tek cins atomdan oluşan saf maddedir."
  },
  {
   "id": "fn4158",
@@ -282087,7 +282087,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "m. Doğru cevap: 2."
+  "explanation": "Ek = ½mv²; Ek kütleyle doğru orantılıdır, kütle 2 katına çıkınca Ek 2 katına çıkar."
  },
  {
   "id": "fn4159",
@@ -282102,7 +282102,7 @@
    "8"
   ],
   "answer": 0,
-  "explanation": "h. Doğru cevap: 2."
+  "explanation": "Ep = mgh; Ep yükseklikle doğru orantılıdır, yükseklik 2 katına çıkınca Ep 2 katına çıkar."
  },
  {
   "id": "fn4160",
@@ -282117,7 +282117,7 @@
    "500"
   ],
   "answer": 4,
-  "explanation": "mgh. Doğru cevap: 500."
+  "explanation": "Ep = mgh = 10·10·5 = 500 J."
  },
  {
   "id": "fn4161",
@@ -282132,7 +282132,7 @@
    "12"
   ],
   "answer": 1,
-  "explanation": "½mv². Doğru cevap: 9."
+  "explanation": "Ek = ½mv² = ½·2·3² = 9 J."
  },
  {
   "id": "fn4162",
@@ -282147,7 +282147,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "Fx. Doğru cevap: 40."
+  "explanation": "W = F·x = 10·4 = 40 J."
  },
  {
   "id": "fn4163",
@@ -282162,7 +282162,7 @@
    "24"
   ],
   "answer": 2,
-  "explanation": "W/t. Doğru cevap: 5."
+  "explanation": "P = W/t = 20/4 = 5 W."
  },
  {
   "id": "fn4164",
@@ -282177,7 +282177,7 @@
    "98"
   ],
   "answer": 0,
-  "explanation": "F·h. Doğru cevap: 200."
+  "explanation": "W = F·h = 100·2 = 200 J."
  },
  {
   "id": "fn4165",
@@ -282192,7 +282192,7 @@
    "Durgun"
   ],
   "answer": 3,
-  "explanation": "Eğim sıfır. Doğru cevap: Sabit hızlı."
+  "explanation": "Hız-zaman grafiğinde yatay doğru, hızın sabit olduğunu gösterir."
  },
  {
   "id": "fn4166",
@@ -282207,13 +282207,13 @@
    "İvme"
   ],
   "answer": 0,
-  "explanation": "Konum sabit. Doğru cevap: Cismin durduğunu."
+  "explanation": "Konum-zaman grafiğinde yatay doğru, konumun değişmediğini, yani cismin durduğunu gösterir."
  },
  {
   "id": "fn4167",
   "subject": "fen",
   "topic": "Fizik",
-  "q": "Bir cisim 4 s'de 20 m/s hıza ivmesiz ise ivmesi nedir (v0=0)?",
+  "q": "Durgun hâlden harekete geçen bir cisim 4 s sonunda 20 m/s hıza ulaşıyorsa ivmesi nedir?",
   "options": [
    "24",
    "80",
@@ -282222,7 +282222,7 @@
    "5 m/s²"
   ],
   "answer": 4,
-  "explanation": "Δv/Δt. Doğru cevap: 5 m/s²."
+  "explanation": "a = Δv/Δt = 20/4 = 5 m/s²."
  },
  {
   "id": "fn4168",
@@ -282237,7 +282237,7 @@
    "24"
   ],
   "answer": 2,
-  "explanation": "Δv/Δt. Doğru cevap: 5 m/s²."
+  "explanation": "a = Δv/Δt = 30/6 = 5 m/s²."
  },
  {
   "id": "fn4169",
