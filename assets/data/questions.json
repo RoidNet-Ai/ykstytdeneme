@@ -33117,7 +33117,7 @@
    "Sıfat"
   ],
   "answer": 2,
-  "explanation": "Durum zarfı. Doğru cevap: Zarf."
+  "explanation": "“Yavaşça”, fiilin nasıl yapıldığını bildirir; zarftır."
  },
  {
   "id": "tr2209",
@@ -33132,7 +33132,7 @@
    "Zamir"
   ],
   "answer": 0,
-  "explanation": "Miktar. Doğru cevap: Zarf."
+  "explanation": "“Hep”, fiilin sıklığını bildirir; zarftır."
  },
  {
   "id": "tr2210",
@@ -33162,7 +33162,7 @@
    "Zamir"
   ],
   "answer": 4,
-  "explanation": "Belgisiz. Doğru cevap: Zamir."
+  "explanation": "“Kimse”, kişi adı yerine kullanılan belgisiz zamirdir."
  },
  {
   "id": "tr2212",
@@ -33177,7 +33177,7 @@
    "Soru"
   ],
   "answer": 0,
-  "explanation": "Kendi. Doğru cevap: Dönüşlülük zamiri."
+  "explanation": "“Kendi”, işi yapanın kendisine döndüğünü anlatır; dönüşlülük zamiridir."
  },
  {
   "id": "tr2213",
@@ -33192,7 +33192,7 @@
    "Sayı sıfatı"
   ],
   "answer": 4,
-  "explanation": "Nicelik. Doğru cevap: Sayı sıfatı."
+  "explanation": "“Beş”, adın sayısını bildirir; sayı sıfatıdır."
  },
  {
   "id": "tr2214",
@@ -33207,7 +33207,7 @@
    "Fiil"
   ],
   "answer": 1,
-  "explanation": "İlgeç. Doğru cevap: Edat."
+  "explanation": "“Gibi”, benzetme ilgisi kuran bir edattır."
  },
  {
   "id": "tr2215",
@@ -33222,7 +33222,7 @@
    "Zamir"
   ],
   "answer": 1,
-  "explanation": "Karşıtlık. Doğru cevap: Bağlaç."
+  "explanation": "“Fakat”, cümleleri karşıtlıkla bağlayan bir bağlaçtır."
  },
  {
   "id": "tr2216",
@@ -33237,7 +33237,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Duygu. Doğru cevap: Ünlem."
+  "explanation": "“Hay Allah!” şaşma, üzülme bildiren ünlem sözüdür."
  },
  {
   "id": "tr2217",
@@ -33252,7 +33252,7 @@
    "Güzel"
   ],
   "answer": 4,
-  "explanation": "İsim yüklem. Doğru cevap: Güzel."
+  "explanation": "Cümlenin yüklemi “güzel” sözcüğüdür (güzeldir). Yargıyı o bildirir."
  },
  {
   "id": "tr2218",
@@ -33282,7 +33282,7 @@
    "Gül kırmızı."
   ],
   "answer": 1,
-  "explanation": "Yüklem fiil. Doğru cevap: Çocuk koşuyor.."
+  "explanation": "“Çocuk koşuyor” cümlesinin yüklemi bir eylemdir; fiil cümlesidir."
  },
  {
   "id": "tr2220",
@@ -33297,7 +33297,7 @@
    "Kuş uçtu."
   ],
   "answer": 3,
-  "explanation": "Yüklem isim. Doğru cevap: Ders çok zor.."
+  "explanation": "“Ders çok zor” cümlesinin yüklemi “zor” sıfatıdır (zordur); isim cümlesidir."
  },
  {
   "id": "tr2221",
@@ -33327,7 +33327,7 @@
    "Çocuk koştu."
   ],
   "answer": 4,
-  "explanation": "Tek yargı. Doğru cevap: Çocuk koştu.."
+  "explanation": "“Çocuk koştu” tek yüklemli, tek yargılı cümledir; basit cümledir."
  },
  {
   "id": "tr2223",
@@ -33342,7 +33342,7 @@
    "Çocuk koştu."
   ],
   "answer": 1,
-  "explanation": "Yan yana. Doğru cevap: Geldi, oturdu, konuştu.."
+  "explanation": "“Geldi, oturdu, konuştu” cümlesinde bağımsız yargılar sırayla gelir; sıralı cümledir."
  },
  {
   "id": "tr2224",
@@ -33357,7 +33357,7 @@
    "Çalışırsan başarırsın."
   ],
   "answer": 4,
-  "explanation": "-sa şartı. Doğru cevap: Çalışırsan başarırsın.."
+  "explanation": "“Çalışırsan başarırsın” cümlesinde -sa/-se koşul eki vardır; şart bileşik cümledir."
  },
  {
   "id": "tr2225",
@@ -33372,7 +33372,7 @@
    "İtalyanca"
   ],
   "answer": 3,
-  "explanation": "Alıntı. Doğru cevap: Farsça."
+  "explanation": "“Pencere” Farsçadan Türkçeye geçmiştir."
  },
  {
   "id": "tr2226",
@@ -33387,7 +33387,7 @@
    "Fransızca"
   ],
   "answer": 4,
-  "explanation": "Alıntı. Doğru cevap: Fransızca."
+  "explanation": "“Pantolon” Fransızcadan Türkçeye geçmiştir."
  },
  {
   "id": "tr2227",
@@ -33402,22 +33402,22 @@
    "Fransızca"
   ],
   "answer": 0,
-  "explanation": "Alıntı. Doğru cevap: Farsça."
+  "explanation": "“Çarşı” Farsçadan Türkçeye geçmiştir."
  },
  {
   "id": "tr2228",
   "subject": "turkce",
   "topic": "Türkçe",
-  "q": "'Masa' sözcüğü hangi dilden Türkçeye geçmiştir?",
+  "q": "Hangisi Fransızcadan Türkçeye geçmiş bir sözcüktür?",
   "options": [
-   "Fransızca",
-   "Latince/Yunanca kaynaklı alıntı",
-   "Rusça yalnız",
-   "Farsça",
-   "Arapça"
+   "Pantolon",
+   "Göz",
+   "Kalem",
+   "Pencere",
+   "Çarşı"
   ],
-  "answer": 1,
-  "explanation": "Alıntı. Doğru cevap: Latince/Yunanca kaynaklı alıntı."
+  "answer": 0,
+  "explanation": "“Pantolon” Fransızcadan geçmiştir. “Kalem” Arapça, “pencere” ve “çarşı” Farsça, “göz” Türkçedir."
  },
  {
   "id": "tr2229",
@@ -33432,7 +33432,7 @@
    "Kitap"
   ],
   "answer": 3,
-  "explanation": "Öz Türkçe. Doğru cevap: Göz."
+  "explanation": "“Göz” öz Türkçe sözcüktür. “Dünya” ve “kitap” Arapça, “pantolon” Fransızca, “pencere” Farsçadır."
  },
  {
   "id": "tr2230",
@@ -33447,7 +33447,7 @@
    "Özel isim"
   ],
   "answer": 4,
-  "explanation": "Tek varlık. Doğru cevap: Özel isim."
+  "explanation": "“Ankara”, tek bir varlığa ait olduğu için özel isimdir."
  },
  {
   "id": "tr2231",
@@ -33477,7 +33477,7 @@
    "Cins ismi"
   ],
   "answer": 4,
-  "explanation": "Tür adı. Doğru cevap: Cins ismi."
+  "explanation": "“Elma”, aynı türün tümüne ad olduğu için cins isimdir."
  },
  {
   "id": "tr2233",
@@ -33552,7 +33552,7 @@
    "Öğesiz"
   ],
   "answer": 0,
-  "explanation": "-in, -i. Doğru cevap: Belirtili isim tamlaması."
+  "explanation": "“Annemin evi”nde ilgi eki (-in) ve iyelik eki (-i) vardır; belirtili isim tamlamasıdır."
  },
  {
   "id": "tr2238",
@@ -33567,7 +33567,7 @@
    "Belirtili"
   ],
   "answer": 3,
-  "explanation": "İç içe. Doğru cevap: Zincirleme isim tamlaması."
+  "explanation": "“Evin kapısının rengi” tamlamasında tamlayan, tamlanan zinciri uzatılmıştır; zincirleme isim tamlamasıdır."
  },
  {
   "id": "tr2239",
@@ -33582,7 +33582,7 @@
    "Edat"
   ],
   "answer": 3,
-  "explanation": "Ankara'da. Doğru cevap: Özel isimlerle çekim eklerinde."
+  "explanation": "Kesme işareti, özel isimlere gelen çekim eklerini ayırmak için kullanılır."
  },
  {
   "id": "tr2240",
@@ -33597,7 +33597,7 @@
    "d"
   ],
   "answer": 0,
-  "explanation": "Sesli harf. Doğru cevap: a."
+  "explanation": "Türkçede ünlüler a, e, ı, i, o, ö, u, ü'dür. Bunlardan biri “a”dır."
  },
  {
   "id": "tr2241",
@@ -33627,7 +33627,7 @@
    "Tatlı"
   ],
   "answer": 0,
-  "explanation": "Bunaltıcı. Doğru cevap: Sıkıntılı, iç karartıcı."
+  "explanation": "“Kasvetli”, sıkıntılı, iç karartıcı demektir."
  },
  {
   "id": "tr2243",
@@ -33642,7 +33642,7 @@
    "Görkemli"
   ],
   "answer": 4,
-  "explanation": "Etkileyici. Doğru cevap: Görkemli."
+  "explanation": "“Muhteşem”, görkemli demektir."
  },
  {
   "id": "tr2244",
@@ -33657,7 +33657,7 @@
    "İntikam"
   ],
   "answer": 1,
-  "explanation": "Tolerans. Doğru cevap: Başkasının davranışını anlayışla karşılama."
+  "explanation": "Hoşgörü, başkasının davranışını anlayışla karşılamaktır."
  },
  {
   "id": "tr2245",
@@ -33672,7 +33672,7 @@
    "Alçak gönüllü"
   ],
   "answer": 3,
-  "explanation": "Karşıt. Doğru cevap: Kibirli."
+  "explanation": "“Mütevazı” alçakgönüllü demektir; zıttı “kibirli”dir."
  },
  {
   "id": "tr2246",
@@ -33702,7 +33702,7 @@
    "Tümleç"
   ],
   "answer": 2,
-  "explanation": "Seslenme. Doğru cevap: Hitap."
+  "explanation": "“Ey gençler”, seslenme için kullanıldığından hitap öğesidir."
  },
  {
   "id": "tr2248",
@@ -33717,7 +33717,7 @@
    "Okula"
   ],
   "answer": 1,
-  "explanation": "İşi yapan. Doğru cevap: Ali."
+  "explanation": "“Kim gitmedi?” sorusunun cevabı “Ali”dir; özne odur."
  },
  {
   "id": "tr2249",
@@ -33732,7 +33732,7 @@
    "Yüklem"
   ],
   "answer": 1,
-  "explanation": "Yönelme. Doğru cevap: Dolaylı tümleç."
+  "explanation": "“Okula” yönelme hali eki taşır; “nereye?” sorusunun cevabıdır. Dolaylı tümleçtir."
  },
  {
   "id": "tr2250",
@@ -33747,7 +33747,7 @@
    "Dolaylı tümleç"
   ],
   "answer": 1,
-  "explanation": "Zaman. Doğru cevap: Zarf tümleci."
+  "explanation": "“Dün” zaman bildirir; “ne zaman?” sorusunun cevabıdır. Zarf tümlecidir."
  },
  {
   "id": "tr2251",
@@ -33762,7 +33762,7 @@
    "Dolaylı tümleç"
   ],
   "answer": 2,
-  "explanation": "-ı. Doğru cevap: Belirtili nesne."
+  "explanation": "“Kitabı” belirtme hali eki taşır; “neyi okudu?” sorusunun cevabıdır. Belirtili nesnedir."
  },
  {
   "id": "tr2252",
@@ -33777,7 +33777,7 @@
    "Özne"
   ],
   "answer": 0,
-  "explanation": "Durum. Doğru cevap: Zarf tümleci."
+  "explanation": "“Hızlı”, fiilin nasıl yapıldığını bildirir; zarf tümlecidir."
  },
  {
   "id": "tr2253",
@@ -33792,7 +33792,7 @@
    "Kim?"
   ],
   "answer": 2,
-  "explanation": "Eylem. Doğru cevap: Ne yaptı? / Nasıldır?."
+  "explanation": "Yüklemi bulmak için cümleye “ne yaptı?” veya “nasıldır?” diye sorulur."
  },
  {
   "id": "tr2254",
@@ -33807,7 +33807,7 @@
    "Neyi?"
   ],
   "answer": 3,
-  "explanation": "Özne. Doğru cevap: Kim? Ne?."
+  "explanation": "Özneyi bulmak için yükleme “kim?” veya “ne?” sorusu sorulur."
  },
  {
   "id": "tr2255",
@@ -33822,7 +33822,7 @@
    "Kim?"
   ],
   "answer": 0,
-  "explanation": "Nesne. Doğru cevap: Neyi? Kimi?."
+  "explanation": "Nesneyi bulmak için yükleme “neyi?” veya “kimi?” sorusu sorulur."
  },
  {
   "id": "tr2256",
@@ -33882,7 +33882,7 @@
    "Geniş"
   ],
   "answer": 0,
-  "explanation": "-yor. Doğru cevap: Şimdiki zaman."
+  "explanation": "“Yağıyor”da -yor eki şimdiki zaman ekidir."
  },
  {
   "id": "tr2260",
@@ -33897,7 +33897,7 @@
    "İstek"
   ],
   "answer": 3,
-  "explanation": "-se. Doğru cevap: Şart."
+  "explanation": "“Gelirse”de -se eki şart kipi ekidir."
  },
  {
   "id": "tr2261",
@@ -33912,7 +33912,7 @@
    "Fiil"
   ],
   "answer": 4,
-  "explanation": "-leş. Doğru cevap: Fiil."
+  "explanation": "“Güzelleşmek”, -mek eki taşıyan bir eylemdir; fiildir."
  },
  {
   "id": "tr2262",
@@ -33942,7 +33942,7 @@
    "Edat"
   ],
   "answer": 2,
-  "explanation": "-ma. Doğru cevap: İsim-fiil."
+  "explanation": "“Okuma” fiilden -ma ekiyle türemiş isim-fiildir."
  },
  {
   "id": "tr2264",
@@ -33957,7 +33957,7 @@
    "-en (sıfat-fiil eki)"
   ],
   "answer": 4,
-  "explanation": "Fiilimsi. Doğru cevap: -en (sıfat-fiil eki)."
+  "explanation": "“Gelen”, fiil köküne -en eki gelerek oluşmuştur; sıfat-fiil ekidir."
  },
  {
   "id": "tr2265",
@@ -33972,7 +33972,7 @@
    "-erek (zarf-fiil eki)"
   ],
   "answer": 4,
-  "explanation": "Fiilimsi. Doğru cevap: -erek (zarf-fiil eki)."
+  "explanation": "“Gülerek”te -erek eki zarf-fiil ekidir."
  },
  {
   "id": "tr2266",
@@ -33987,7 +33987,7 @@
    "-mak (isim-fiil eki)"
   ],
   "answer": 4,
-  "explanation": "Fiilimsi. Doğru cevap: -mak (isim-fiil eki)."
+  "explanation": "“Koşmak”taki -mak eki isim-fiil ekidir."
  },
  {
   "id": "tr2267",
@@ -34002,7 +34002,7 @@
    "Çok uzun"
   ],
   "answer": 0,
-  "explanation": "Başlık. Doğru cevap: Konuyu yansıtmalı."
+  "explanation": "Paragrafın başlığı, paragrafın konusunu yansıtmalıdır."
  },
  {
   "id": "tr2268",
@@ -34017,7 +34017,7 @@
    "Konuyu açar"
   ],
   "answer": 4,
-  "explanation": "Giriş. Doğru cevap: Konuyu açar."
+  "explanation": "Paragrafın ilk cümlesi genellikle konuyu açar."
  },
  {
   "id": "tr2269",
@@ -34032,7 +34032,7 @@
    "'Nedir', 'denir' gibi"
   ],
   "answer": 4,
-  "explanation": "Tanım. Doğru cevap: 'Nedir', 'denir' gibi."
+  "explanation": "Tanımlama cümleleri “nedir”, “denir” gibi ifadelerle kurulur."
  },
  {
   "id": "tr2270",
@@ -34047,7 +34047,7 @@
    "Yani"
   ],
   "answer": 1,
-  "explanation": "Kıyas. Doğru cevap: Daha, kadar, gibi."
+  "explanation": "Karşılaştırma cümlelerinde “daha, kadar, gibi” sık kullanılır."
  },
  {
   "id": "tr2271",
@@ -34062,7 +34062,7 @@
    "Çünkü"
   ],
   "answer": 2,
-  "explanation": "Örnek. Doğru cevap: Örneğin."
+  "explanation": "Örneklendirme “örneğin” sözcüğüyle yapılır."
  },
  {
   "id": "tr2272",
@@ -34077,7 +34077,7 @@
    "Örneğin"
   ],
   "answer": 1,
-  "explanation": "Gerekçe. Doğru cevap: Çünkü."
+  "explanation": "Neden-sonuç ilişkisi “çünkü” bağlacıyla kurulur."
  },
  {
   "id": "tr2273",
@@ -34092,7 +34092,7 @@
    "Ama"
   ],
   "answer": 4,
-  "explanation": "Zıtlık. Doğru cevap: Ama."
+  "explanation": "Karşıtlık “ama” bağlacıyla kurulur."
  },
  {
   "id": "tr2274",
@@ -34107,7 +34107,7 @@
    "Fakat"
   ],
   "answer": 0,
-  "explanation": "Sıra. Doğru cevap: Sonra."
+  "explanation": "Ardışık olaylar “sonra” sözcüğüyle bağlanır."
  },
  {
   "id": "tr2275",
@@ -34122,7 +34122,7 @@
    "Spor"
   ],
   "answer": 3,
-  "explanation": "Deyim. Doğru cevap: Çıldırmak veya takıntılı olmak."
+  "explanation": "“Kafayı yemek”, çıldırmak ya da bir şeye takıntı yapmak demektir."
  },
  {
   "id": "tr2276",
@@ -34152,7 +34152,7 @@
    "Oğuz Atay"
   ],
   "answer": 4,
-  "explanation": "1971. Doğru cevap: Oğuz Atay."
+  "explanation": "“Tutunamayanlar” Oğuz Atay'ın romanıdır."
  },
  {
   "id": "tr2278",
@@ -34167,7 +34167,7 @@
    "Yusuf Atılgan"
   ],
   "answer": 4,
-  "explanation": "Roman. Doğru cevap: Yusuf Atılgan."
+  "explanation": "“Aylak Adam” Yusuf Atılgan'ın romanıdır."
  },
  {
   "id": "tr2279",
@@ -34182,7 +34182,7 @@
    "Sabahattin Ali"
   ],
   "answer": 4,
-  "explanation": "Roman. Doğru cevap: Sabahattin Ali."
+  "explanation": "“Kürk Mantolu Madonna” Sabahattin Ali'nin romanıdır."
  },
  {
   "id": "tr2280",
@@ -34197,7 +34197,7 @@
    "Aziz Nesin"
   ],
   "answer": 2,
-  "explanation": "Roman. Doğru cevap: Ahmet Hamdi Tanpınar."
+  "explanation": "“Saatleri Ayarlama Enstitüsü” Ahmet Hamdi Tanpınar'ın romanıdır."
  },
  {
   "id": "tr2281",
@@ -34212,7 +34212,7 @@
    "Halit Ziya"
   ],
   "answer": 1,
-  "explanation": "Roman. Doğru cevap: Peyami Safa."
+  "explanation": "“Dokuzuncu Hariciye Koğuşu” Peyami Safa'nın romanıdır."
  },
  {
   "id": "tr2282",
@@ -34242,7 +34242,7 @@
    "Tiyatro"
   ],
   "answer": 3,
-  "explanation": "Kaşağı. Doğru cevap: Hikâye."
+  "explanation": "Ömer Seyfettin, hikâye türündeki eserleriyle ün yapmıştır."
  },
  {
   "id": "tr2284",
