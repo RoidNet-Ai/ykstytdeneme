@@ -293292,7 +293292,7 @@
    "100 000"
   ],
   "answer": 4,
-  "explanation": "1 atm. Doğru cevap: 100 000."
+  "explanation": "Deniz seviyesinde açık hava basıncı yaklaşık 76 cm Hg, yani yaklaşık 100 000 Pa'dır (1 atm ≈ 101 325 Pa)."
  },
  {
   "id": "fn4906",
@@ -293307,7 +293307,7 @@
    "Alkol"
   ],
   "answer": 2,
-  "explanation": "76 cm. Doğru cevap: Civa."
+  "explanation": "Torricelli deneyinde yoğun bir sıvı olan cıva kullanılmıştır."
  },
  {
   "id": "fn4907",
@@ -293337,7 +293337,7 @@
    "Osmoz"
   ],
   "answer": 0,
-  "explanation": "ATP gerekir. Doğru cevap: Aktif taşıma."
+  "explanation": "Aktif taşıma, madde taşımayı ATP harcayarak düşük derişimden yüksek derişime yapar."
  },
  {
   "id": "fn4909",
@@ -293382,7 +293382,7 @@
    "Plastit"
   ],
   "answer": 3,
-  "explanation": "Bölünme. Doğru cevap: Sentriyol."
+  "explanation": "Sentriyol yalnızca hayvan hücrelerinde bulunur; hücre duvarı, büyük koful, kloroplast ve plastit bitki hücresine özgüdür."
  },
  {
   "id": "fn4912",
@@ -293397,7 +293397,7 @@
    "Golgi"
   ],
   "answer": 0,
-  "explanation": "DNA. Doğru cevap: Çekirdek."
+  "explanation": "Kalıtsal bilgiyi taşıyan DNA, hücre çekirdeğinde bulunur."
  },
  {
   "id": "fn4913",
@@ -293427,7 +293427,7 @@
    "Mantar"
   ],
   "answer": 2,
-  "explanation": "Çekirdeksiz. Doğru cevap: Bakteri."
+  "explanation": "Bakteriler prokaryottur; zarla çevrili çekirdekleri yoktur."
  },
  {
   "id": "fn4915",
@@ -293442,7 +293442,7 @@
    "Bakteri"
   ],
   "answer": 1,
-  "explanation": "Çekirdekli. Doğru cevap: Mantar."
+  "explanation": "Mantarlar ökaryottur; gerçek çekirdekleri vardır."
  },
  {
   "id": "fn4916",
@@ -293487,7 +293487,7 @@
    "Epitel"
   ],
   "answer": 3,
-  "explanation": "Destek. Doğru cevap: Bağ doku."
+  "explanation": "Kemik, kıkırdak ve kan bağ doku grubundandır."
  },
  {
   "id": "fn4919",
@@ -293502,7 +293502,7 @@
    "Epitel doku"
   ],
   "answer": 4,
-  "explanation": "Örtü. Doğru cevap: Epitel doku."
+  "explanation": "Derinin üst tabakası (epidermis) epitel dokudandır."
  },
  {
   "id": "fn4920",
@@ -293517,7 +293517,7 @@
    "Yalnız akson"
   ],
   "answer": 1,
-  "explanation": "Afferent. Doğru cevap: Duyu nöronu."
+  "explanation": "Duyu nöronları, duyu bilgisini merkezi sinir sistemine taşır."
  },
  {
   "id": "fn4921",
@@ -293532,7 +293532,7 @@
    "Duyu nöronu - omurilik - motor nöron"
   ],
   "answer": 4,
-  "explanation": "Hızlı tepki. Doğru cevap: Duyu nöronu - omurilik - motor nöron."
+  "explanation": "Refleks yayı: duyu nöronu → omurilik → motor nöron."
  },
  {
   "id": "fn4922",
@@ -293607,7 +293607,7 @@
    "Katalizörler"
   ],
   "answer": 3,
-  "explanation": "Sonuç. Doğru cevap: Ürünler."
+  "explanation": "Tepkimede oluşan maddelere ürün denir; girenlere reaktif denir."
  },
  {
   "id": "fn4927",
@@ -293652,7 +293652,7 @@
    "İki katı olur"
   ],
   "answer": 2,
-  "explanation": "Gaz çıkar. Doğru cevap: Azalır."
+  "explanation": "Mum yanarken mumun kütlesi azalır; ürünler gaz olarak havaya karışır."
  },
  {
   "id": "fn4930",
@@ -293667,7 +293667,7 @@
    "Elmas"
   ],
   "answer": 4,
-  "explanation": "Karbon. Doğru cevap: Elmas."
+  "explanation": "Elmas yalnızca karbon atomlarından oluşan basit bir maddedir."
  },
  {
   "id": "fn4931",
@@ -293697,7 +293697,7 @@
    "CH4"
   ],
   "answer": 1,
-  "explanation": "Kristal. Doğru cevap: NaCl."
+  "explanation": "NaCl iyonik bileşiktir; metal ile ametal arasında iyonik bağ vardır."
  },
  {
   "id": "fn4933",
@@ -293712,7 +293712,7 @@
    "Su"
   ],
   "answer": 0,
-  "explanation": "Metalik bağ. Doğru cevap: Bakır."
+  "explanation": "Bakır metaldir; metalik bağ içerir."
  },
  {
   "id": "fn4934",
@@ -293727,7 +293727,7 @@
    "Kükürt"
   ],
   "answer": 0,
-  "explanation": "Allotrop. Doğru cevap: Karbon."
+  "explanation": "Elmas ve grafit karbonun allotroplarıdır."
  },
  {
   "id": "fn4935",
@@ -293772,7 +293772,7 @@
    "Yalnız nötron"
   ],
   "answer": 2,
-  "explanation": "A. Doğru cevap: Proton + nötron."
+  "explanation": "Kütle numarası, proton ve nötron sayılarının toplamıdır."
  },
  {
   "id": "fn4938",
@@ -293787,7 +293787,7 @@
    "Kütle numarasına"
   ],
   "answer": 2,
-  "explanation": "Yük dengesi. Doğru cevap: Elektron sayısına."
+  "explanation": "Nötr atomda proton sayısı elektron sayısına eşittir."
  },
  {
   "id": "fn4939",
@@ -293802,7 +293802,7 @@
    "8"
   ],
   "answer": 0,
-  "explanation": "Z = e. Doğru cevap: 12."
+  "explanation": "Nötr atomda elektron sayısı atom numarasına eşittir: Mg için 12."
  },
  {
   "id": "fn4940",
@@ -293892,7 +293892,7 @@
    "Darwin"
   ],
   "answer": 3,
-  "explanation": "Pangea. Doğru cevap: Wegener."
+  "explanation": "Kıtaların kayması kuramını ilk olarak Alfred Wegener önermiştir."
  },
  {
   "id": "fn4946",
@@ -293967,7 +293967,7 @@
    "Elektrik"
   ],
   "answer": 1,
-  "explanation": "Füzyon. Doğru cevap: Çekirdek tepkimeleri."
+  "explanation": "Yıldızlar çekirdeklerindeki füzyon tepkimeleriyle enerji üretir ve parlar."
  },
  {
   "id": "fn4951",
@@ -293982,7 +293982,7 @@
    "Doğal uydu"
   ],
   "answer": 4,
-  "explanation": "Dünya'nın. Doğru cevap: Doğal uydu."
+  "explanation": "Ay, Dünya'nın doğal uydusudur."
  },
  {
   "id": "fn4952",
@@ -294042,7 +294042,7 @@
    "Kepler"
   ],
   "answer": 1,
-  "explanation": "1610. Doğru cevap: Galileo."
+  "explanation": "Jüpiter'in uydularını teleskopla ilk gözlemleyen Galileo'dur."
  },
  {
   "id": "fn4956",
@@ -294087,7 +294087,7 @@
    "Bohr"
   ],
   "answer": 1,
-  "explanation": "E = mc². Doğru cevap: Einstein."
+  "explanation": "Görelilik kuramını Einstein geliştirmiştir."
  },
  {
   "id": "fn4959",
@@ -294102,7 +294102,7 @@
    "Enerji"
   ],
   "answer": 1,
-  "explanation": "Işık hızı. Doğru cevap: Işık hızı."
+  "explanation": "E = mc² formülünde c ışığın boşluktaki hızıdır."
  },
  {
   "id": "fn4960",
@@ -294117,7 +294117,7 @@
    "Karbondioksit"
   ],
   "answer": 4,
-  "explanation": "Fotosentez. Doğru cevap: Karbondioksit."
+  "explanation": "Bitkiler fotosentez için havadan karbondioksit alır."
  },
  {
   "id": "fn4961",
@@ -294132,7 +294132,7 @@
    "Metan"
   ],
   "answer": 2,
-  "explanation": "Solunum. Doğru cevap: Karbondioksit."
+  "explanation": "İnsan nefes verirken karbondioksit ve su buharı çıkarır."
  },
  {
   "id": "fn4962",
@@ -294162,7 +294162,7 @@
    "Kopar"
   ],
   "answer": 1,
-  "explanation": "Hacim artar. Doğru cevap: Kasılır, düzleşir."
+  "explanation": "Soluk alırken diyafram kasılıp düzleşir."
  },
  {
   "id": "fn4964",
@@ -294177,7 +294177,7 @@
    "Sindirimi"
   ],
   "answer": 2,
-  "explanation": "Titreşir. Doğru cevap: Ses üretimini."
+  "explanation": "Gırtlaktaki ses telleri ses üretimini sağlar."
  },
  {
   "id": "fn4965",
@@ -294252,7 +294252,7 @@
    "Büyüme hormonu"
   ],
   "answer": 4,
-  "explanation": "Hipofiz. Doğru cevap: Büyüme hormonu."
+  "explanation": "Büyüme hormonu, çocukluk döneminde büyümeyi sağlar."
  },
  {
   "id": "fn4970",
@@ -294267,7 +294267,7 @@
    "Tiroksin"
   ],
   "answer": 0,
-  "explanation": "Epifiz. Doğru cevap: Melatonin."
+  "explanation": "Melatonin uyku düzenini etkileyen hormondur."
  },
  {
   "id": "fn4971",
@@ -294282,7 +294282,7 @@
    "Tiroksin"
   ],
   "answer": 3,
-  "explanation": "Over. Doğru cevap: Östrojen."
+  "explanation": "Östrojen dişi eşey hormonudur (kadınlık hormonu)."
  },
  {
   "id": "fn4972",
@@ -294342,7 +294342,7 @@
    "Mutasyon oluşturmak"
   ],
   "answer": 3,
-  "explanation": "Dolly koyun. Doğru cevap: Genetik olarak aynı canlıları elde etmek."
+  "explanation": "Klonlama, genetik olarak birbirinin aynı canlıların elde edilmesidir."
  },
  {
   "id": "fn4976",
@@ -294387,7 +294387,7 @@
    "Çok büyüktür"
   ],
   "answer": 4,
-  "explanation": "Boşluklu. Doğru cevap: Çok büyüktür."
+  "explanation": "Gazlarda moleküller arası uzaklık çok büyüktür."
  },
  {
   "id": "fn4979",
@@ -294402,7 +294402,7 @@
    "Akışkandır"
   ],
   "answer": 2,
-  "explanation": "Belirli. Doğru cevap: Sabittir."
+  "explanation": "Katıların şekli sabittir."
  },
  {
   "id": "fn4980",
@@ -294417,7 +294417,7 @@
    "Katı"
   ],
   "answer": 1,
-  "explanation": "Yıldızlar. Doğru cevap: İyonlaşmış gaz."
+  "explanation": "Plazma, iyonlaşmış gaz hâlidir (Güneş ve yıldızlarda bulunur)."
  },
  {
   "id": "fn4981",
@@ -294477,7 +294477,7 @@
    "Tek bağ"
   ],
   "answer": 3,
-  "explanation": "Sıvı yağ. Doğru cevap: Çift bağ."
+  "explanation": "Doymamış yağların karbon zincirinde çift bağ bulunur."
  },
  {
   "id": "fn4985",
@@ -294492,7 +294492,7 @@
    "Metal"
   ],
   "answer": 1,
-  "explanation": "Polimer. Doğru cevap: Plastik."
+  "explanation": "Polietilen bir plastiktir (polimer)."
  },
  {
   "id": "fn4986",
@@ -294507,7 +294507,7 @@
    "Doğal bitkisel lif"
   ],
   "answer": 4,
-  "explanation": "Selüloz. Doğru cevap: Doğal bitkisel lif."
+  "explanation": "Pamuk bitkisel kaynaklı doğal liftir."
  },
  {
   "id": "fn4987",
@@ -294522,7 +294522,7 @@
    "Sentetik"
   ],
   "answer": 3,
-  "explanation": "Keratin. Doğru cevap: Doğal hayvansal lif."
+  "explanation": "Yün hayvansal kaynaklı doğal liftir."
  },
  {
   "id": "fn4988",
@@ -294537,7 +294537,7 @@
    "Asidik"
   ],
   "answer": 0,
-  "explanation": "pH > 7. Doğru cevap: Bazik."
+  "explanation": "Sabun ve deterjan çözeltileri genellikle baziktir (pH > 7)."
  },
  {
   "id": "fn4989",
@@ -294582,7 +294582,7 @@
    "CO"
   ],
   "answer": 4,
-  "explanation": "Eksik yanma. Doğru cevap: CO."
+  "explanation": "Kömürün eksik yanması karbonmonoksit (CO) oluşturur; soba zehirlenmesine bu gaz yol açar."
  },
  {
   "id": "fn4992",
@@ -294612,7 +294612,7 @@
    "Salınım"
   ],
   "answer": 0,
-  "explanation": "İvme sıfır. Doğru cevap: Düzgün doğrusal hareket."
+  "explanation": "Hızı sabit olan, doğrusal yörüngedeki harekete düzgün doğrusal hareket denir."
  },
  {
   "id": "fn4994",
@@ -294627,7 +294627,7 @@
    "Azalır"
   ],
   "answer": 3,
-  "explanation": "Sabit ivme. Doğru cevap: Eşit zamanlarda eşit artar."
+  "explanation": "Düzgün hızlanan harekette hız, eşit zaman aralıklarında eşit miktarda artar."
  },
  {
   "id": "fn4995",
@@ -294642,7 +294642,7 @@
    "Düşmez"
   ],
   "answer": 0,
-  "explanation": "Aynı ivme. Doğru cevap: Aynı anda yere düşer."
+  "explanation": "Havasız ortamda direnç yoktur; tüy ve taş aynı ivmeyle düşer, aynı anda yere ulaşır."
  },
  {
   "id": "fn4996",
@@ -294687,7 +294687,7 @@
    "Dışarı"
   ],
   "answer": 0,
-  "explanation": "Merkezcil. Doğru cevap: Merkeze."
+  "explanation": "Çembersel harekette cisme etki eden merkezcil kuvvet çemberin merkezine doğrudur."
  },
  {
   "id": "fn4999",
@@ -294702,7 +294702,7 @@
    "Sürtünme"
   ],
   "answer": 1,
-  "explanation": "Eylemsizlik. Doğru cevap: Merkezkaç etkisi."
+  "explanation": "Dönen cisimde dışa doğru hissedilen etkiye merkezkaç etkisi denir."
  },
  {
   "id": "fn5000",
@@ -294732,7 +294732,7 @@
    "Desibel"
   ],
   "answer": 4,
-  "explanation": "dB. Doğru cevap: Desibel."
+  "explanation": "Sesin şiddeti desibel (dB) ile ölçülür."
  },
  {
   "id": "fn5002",
@@ -294762,7 +294762,7 @@
    "Radyo"
   ],
   "answer": 3,
-  "explanation": "Duyulmaz. Doğru cevap: 20 Hz altı ses."
+  "explanation": "İnfrason, frekansı 20 Hz'in altında olan, duyulamayan seslerdir."
  },
  {
   "id": "fn5004",
@@ -294792,7 +294792,7 @@
    "Işıkla"
   ],
   "answer": 0,
-  "explanation": "Yankı. Doğru cevap: Ultrasonla."
+  "explanation": "Yarasa ultrason yayar ve yankısını algılayarak yönünü bulur."
  },
  {
   "id": "fn5006",
@@ -294822,7 +294822,7 @@
    "Aynanın önünde"
   ],
   "answer": 4,
-  "explanation": "Gerçek odak. Doğru cevap: Aynanın önünde."
+  "explanation": "Çukur aynanın odak noktası aynanın önündedir ve gerçektir."
  },
  {
   "id": "fn5008",
@@ -294837,7 +294837,7 @@
    "Önünde"
   ],
   "answer": 3,
-  "explanation": "Sanal odak. Doğru cevap: Aynanın arkasında."
+  "explanation": "Tümsek aynanın odak noktası aynanın arkasındadır ve sanaldır."
  },
  {
   "id": "fn5009",
@@ -294897,7 +294897,7 @@
    "Aynı ortam"
   ],
   "answer": 3,
-  "explanation": "Kritik açı. Doğru cevap: Yoğundan seyreğe."
+  "explanation": "Tam yansıma, ışık yoğun ortamdan seyrek ortama sınır açısından büyük açıyla gelince olur."
  },
  {
   "id": "fn5013",
@@ -294957,7 +294957,7 @@
    "Alkali metaller"
   ],
   "answer": 2,
-  "explanation": "Kararlı. Doğru cevap: Soy gazlar."
+  "explanation": "İyonlaşma enerjisi en yüksek olanlar soygazlardır; son katmanları doludur."
  },
  {
   "id": "fn5017",
@@ -295017,7 +295017,7 @@
    "Fe2O3"
   ],
   "answer": 0,
-  "explanation": "Silis. Doğru cevap: SiO2."
+  "explanation": "Camın temel maddesi silisyum dioksittir (SiO2, kum)."
  },
  {
   "id": "fn5021",
@@ -295032,7 +295032,7 @@
    "Hematit"
   ],
   "answer": 0,
-  "explanation": "Al2O3. Doğru cevap: Boksit."
+  "explanation": "Alüminyum cevheri boksittir."
  },
  {
   "id": "fn5022",
@@ -295047,7 +295047,7 @@
    "Galen"
   ],
   "answer": 3,
-  "explanation": "Fe2O3. Doğru cevap: Hematit."
+  "explanation": "Demirin önemli cevherlerinden biri hematittir (Fe2O3)."
  },
  {
   "id": "fn5023",
@@ -295062,7 +295062,7 @@
    "Boksit"
   ],
   "answer": 3,
-  "explanation": "CuFeS2. Doğru cevap: Kalkopirit."
+  "explanation": "Bakır cevheri kalkopirittir (CuFeS2)."
  },
  {
   "id": "fn5024",
@@ -295077,7 +295077,7 @@
    "Boksit"
   ],
   "answer": 1,
-  "explanation": "PbS. Doğru cevap: Galen."
+  "explanation": "Kurşunun ana cevheri galendir (PbS)."
  },
  {
   "id": "fn5025",
