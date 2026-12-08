@@ -2,10 +2,10 @@ TYT'ye tüm derslerden hazırlan.
 
 Türkçe, Matematik, Fen ve Sosyal bölümleri için soru bankası.
 
-✅ Her soruda açıklamalı çözüm
-✅ Kısa mini deneme sınavları
-✅ İlerleme ve net takibi
-✅ Hesap yok, internetsiz çalışır
+- Her soruda açıklamalı çözüm
+- Kısa mini deneme sınavları
+- İlerleme ve net takibi
+- Hesap yok, internetsiz çalışır
 
 Ücretsiz kullanım mümkündür. Pro: tüm reklamları kaldır ve tüm içeriğin kilidini aç.
 
