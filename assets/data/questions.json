@@ -42342,7 +42342,7 @@
       "Bahçıvanlık"
     ],
     "answer": 3,
-    "explanation": "Yaş. Doğru cevap: Eğitim küçük yaşta verilmeli."
+    "explanation": "'Ağaç yaşken eğilir', eğitimin küçük yaşta verilmesi gerektiğini anlatır."
   },
   {
     "id": "tr2824",
@@ -42357,7 +42357,7 @@
       "Koyun satılır"
     ],
     "answer": 1,
-    "explanation": "Sorumluluk. Doğru cevap: Herkes kendi eyleminden sorumludur."
+    "explanation": "'Her koyun kendi bacağından asılır', herkesin kendi eyleminden sorumlu olduğunu anlatır."
   },
   {
     "id": "tr2825",
@@ -42372,7 +42372,7 @@
       "Dün akşam"
     ],
     "answer": 4,
-    "explanation": "Zaman zarfı. Doğru cevap: Dün akşam."
+    "explanation": "'Dün akşam' zarf tümlecidir; eylemin zamanını bildirir."
   },
   {
     "id": "tr2826",
@@ -42387,7 +42387,7 @@
       "Yer"
     ],
     "answer": 1,
-    "explanation": "Hal zarfı. Doğru cevap: Durum."
+    "explanation": "'Yürüyerek' durum (hâl) bildirir; eylemin nasıl yapıldığını gösterir."
   },
   {
     "id": "tr2827",
@@ -42417,7 +42417,7 @@
       "Yüklem"
     ],
     "answer": 3,
-    "explanation": "-ı hâli. Doğru cevap: Belirtili nesne."
+    "explanation": "'Kapıyı' belirtili nesnedir; -ı belirtme hâli ekini almıştır."
   },
   {
     "id": "tr2829",
@@ -42447,7 +42447,7 @@
       "Çocuk güldü."
     ],
     "answer": 3,
-    "explanation": "-ş eki. Doğru cevap: Kardeşler kucaklaştı.."
+    "explanation": "'Kardeşler kucaklaştı' işteş fiildir; işi birden çok özne karşılıklı ya da birlikte yapar (-ış eki)."
   },
   {
     "id": "tr2831",
@@ -42462,7 +42462,7 @@
       "Ayşe saçını kesti."
     ],
     "answer": 1,
-    "explanation": "-tir eki. Doğru cevap: Ayşe saçını kestirdi.."
+    "explanation": "'Ayşe saçını kestirdi' ettirgendir; iş başkasına yaptırılır (-t eki)."
   },
   {
     "id": "tr2832",
@@ -42477,7 +42477,7 @@
       "Geniş zaman"
     ],
     "answer": 0,
-    "explanation": "Buyruk. Doğru cevap: Emir kipi."
+    "explanation": "'Gel' emir kipindedir; buyruk bildirir ve 2. tekil kişide kişi eki almaz."
   },
   {
     "id": "tr2833",
@@ -42492,7 +42492,7 @@
       "Şimdiki"
     ],
     "answer": 3,
-    "explanation": "-se eki. Doğru cevap: Dilek-şart."
+    "explanation": "'Gelsem' dilek-şart kipindedir; -sa eki koşul ve dilek anlamı verir."
   },
   {
     "id": "tr2834",
@@ -42597,7 +42597,7 @@
       "Lirik şiir"
     ],
     "answer": 4,
-    "explanation": "Duygusal. Doğru cevap: Lirik şiir."
+    "explanation": "Duyguları coşkuyla dile getiren şiir türü lirik şiirdir."
   },
   {
     "id": "tr2841",
@@ -42612,7 +42612,7 @@
       "Epik şiir"
     ],
     "answer": 4,
-    "explanation": "Destan. Doğru cevap: Epik şiir."
+    "explanation": "Kahramanlık ve savaşları anlatan coşkulu şiir türü epik şiirdir."
   },
   {
     "id": "tr2842",
@@ -42627,7 +42627,7 @@
       "Koşma"
     ],
     "answer": 3,
-    "explanation": "Divan şiiri. Doğru cevap: Gazel."
+    "explanation": "Divan edebiyatında beyitlerle yazılan, aşk ve güzellik temalı nazım şekli gazeldir."
   },
   {
     "id": "tr2843",
@@ -42642,7 +42642,7 @@
       "Gazel"
     ],
     "answer": 3,
-    "explanation": "Halk şiiri. Doğru cevap: Mani."
+    "explanation": "Halk edebiyatında dört dizeli, 7 heceli anonim ürün manidir."
   },
   {
     "id": "tr2844",
@@ -42657,7 +42657,7 @@
       "Orhan Veli"
     ],
     "answer": 4,
-    "explanation": "1941. Doğru cevap: Orhan Veli."
+    "explanation": "Garip akımının kurucuları Orhan Veli Kanık, Melih Cevdet Anday ve Oktay Rifat'tır."
   },
   {
     "id": "tr2845",
@@ -42672,7 +42672,7 @@
       "Yakup Kadri"
     ],
     "answer": 3,
-    "explanation": "Rabia. Doğru cevap: Halide Edib Adıvar."
+    "explanation": "'Sinekli Bakkal' romanının yazarı Halide Edib Adıvar'dır."
   },
   {
     "id": "tr2846",
@@ -42717,7 +42717,7 @@
       "Basit"
     ],
     "answer": 2,
-    "explanation": "Kaynaşmış. Doğru cevap: Birleşik sözcük."
+    "explanation": "'Hanımeli' birleşik sözcüktür; 'hanım' ve 'el' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2849",
@@ -42732,7 +42732,7 @@
       "Abartma"
     ],
     "answer": 3,
-    "explanation": "Gibi edatı. Doğru cevap: Benzetme."
+    "explanation": "'Gül gibi' ifadesinde benzetme vardır; 'gibi' edatıyla iki varlık karşılaştırılmıştır."
   },
   {
     "id": "tr2850",
@@ -42762,7 +42762,7 @@
       "Konuşturma"
     ],
     "answer": 3,
-    "explanation": "Mübalağa. Doğru cevap: Abartma."
+    "explanation": "'Dünyayı yıksan kafamda değil' cümlesinde abartma vardır; anlam olduğundan büyük gösterilmiştir."
   },
   {
     "id": "tr2852",
@@ -42822,7 +42822,7 @@
       "Hitap"
     ],
     "answer": 0,
-    "explanation": "Resmî yazı. Doğru cevap: Konu / dilek."
+    "explanation": "Dilekçede yazanın isteğini bildiren bölüm konu/dilek kısmıdır."
   },
   {
     "id": "tr2856",
@@ -42852,7 +42852,7 @@
       "Rusça"
     ],
     "answer": 3,
-    "explanation": "Alıntı. Doğru cevap: Farsça."
+    "explanation": "'Pencere' Farsçadan Türkçeye geçmiş bir sözcüktür."
   },
   {
     "id": "tr2858",
@@ -42912,7 +42912,7 @@
       "Ünsüz benzeşmesi"
     ],
     "answer": 4,
-    "explanation": "c yerine ç. Doğru cevap: Ünsüz benzeşmesi."
+    "explanation": "'Kitap + çı → kitapçı' biçiminde çık ekinin ilk ünsüzü p'den sonra ç'ye dönüşür: ünsüz benzeşmesi (sertleşmesi)."
   },
   {
     "id": "tr2862",
@@ -42927,7 +42927,7 @@
       "Ünlü düşmesi"
     ],
     "answer": 4,
-    "explanation": "Ağız > ağzı. Doğru cevap: Ünlü düşmesi."
+    "explanation": "'Ağız + ı → ağzı' biçiminde ikinci hecedeki ünlü düşer: ünlü düşmesi."
   },
   {
     "id": "tr2863",
@@ -42957,7 +42957,7 @@
       "Geniş zaman"
     ],
     "answer": 1,
-    "explanation": "-miş. Doğru cevap: Duyulan geçmiş zaman."
+    "explanation": "'Gelmemiş' duyulan (belirsiz) geçmiş zamandadır; -mış eki doğrudan görülmeyen geçmişi bildirir."
   },
   {
     "id": "tr2865",
@@ -42987,7 +42987,7 @@
       "Ders çalışır."
     ],
     "answer": 1,
-    "explanation": "-ma ekiyle. Doğru cevap: Ders çalışmadı.."
+    "explanation": "'Ders çalıştı.' cümlesinin olumsuzu 'Ders çalışmadı.'dır; -ma olumsuzluk eki eklenir."
   },
   {
     "id": "tr2867",
@@ -43002,7 +43002,7 @@
       "Eve gittim."
     ],
     "answer": 0,
-    "explanation": "Soru zarfı. Doğru cevap: Ne zaman geldin?."
+    "explanation": "'Ne zaman geldin?' soru cümlesidir; soru eki ve soru sözcüğü içerir."
   },
   {
     "id": "tr2868",
@@ -43047,7 +43047,7 @@
       "yaptı"
     ],
     "answer": 4,
-    "explanation": "Eylem. Doğru cevap: yaptı."
+    "explanation": "'Annem yemek yaptı.' cümlesinde yüklem 'yaptı'dır."
   },
   {
     "id": "tr2871",
@@ -43077,7 +43077,7 @@
       "Güzel"
     ],
     "answer": 0,
-    "explanation": "-lik eki. Doğru cevap: Güzellik."
+    "explanation": "'Güzellik', 'güzel' sıfatına -lık yapım eki eklenerek türetilmiş bir isimdir."
   },
   {
     "id": "tr2873",
@@ -43092,7 +43092,7 @@
       "-ak"
     ],
     "answer": 2,
-    "explanation": "Yaz + -ar. Doğru cevap: -ar."
+    "explanation": "'Yazar', 'yaz-' fiiline -ar yapım eki eklenerek türetilmiştir."
   },
   {
     "id": "tr2874",
@@ -43107,7 +43107,7 @@
       "İkileme"
     ],
     "answer": 0,
-    "explanation": "Baş + kan. Doğru cevap: Birleşik."
+    "explanation": "'Başkan' birleşik sözcüktür; 'baş' ve 'kan' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2875",
@@ -43122,7 +43122,7 @@
       "Araba"
     ],
     "answer": 3,
-    "explanation": "Doğa sesi. Doğru cevap: Hışırtı."
+    "explanation": "'Hışırtı' yansıma sözcüktür; doğadaki sesi taklit eder."
   },
   {
     "id": "tr2876",
@@ -43152,7 +43152,7 @@
       "Hasta"
     ],
     "answer": 0,
-    "explanation": "Dertli. Doğru cevap: Sıkıntılı."
+    "explanation": "'Başı dumanlı', sıkıntılı, derdi olan anlamına gelen deyimdir."
   },
   {
     "id": "tr2878",
@@ -43167,7 +43167,7 @@
       "Yardım etmek"
     ],
     "answer": 0,
-    "explanation": "Önemsememek. Doğru cevap: Hiçe saymak."
+    "explanation": "'Elinin tersiyle itmek', hiçe saymak, geri çevirmek anlamına gelen deyimdir."
   },
   {
     "id": "tr2879",
@@ -43182,7 +43182,7 @@
       "Kızgın"
     ],
     "answer": 1,
-    "explanation": "Dikkatsiz. Doğru cevap: Dalgın."
+    "explanation": "'Aklı havada', dalgın, düşüncesiz anlamına gelen deyimdir."
   },
   {
     "id": "tr2880",
@@ -43197,7 +43197,7 @@
       "Ağırbaşlı olmayı"
     ],
     "answer": 4,
-    "explanation": "Saygınlık. Doğru cevap: Ağırbaşlı olmayı."
+    "explanation": "'Ağır ol batman gelsin', ağırbaşlı davranmanın kişiye değer kazandırdığını anlatır."
   },
   {
     "id": "tr2881",
@@ -43212,7 +43212,7 @@
       "Destan"
     ],
     "answer": 0,
-    "explanation": "Öğüt verir. Doğru cevap: Özdeyiş."
+    "explanation": "'Çalışmak ibadettir', bir düşünceyi kesin yargıyla bildiren özdeyiştir (vecize)."
   },
   {
     "id": "tr2882",
@@ -43272,7 +43272,7 @@
       "Seslenme"
     ],
     "answer": 3,
-    "explanation": "Düz cümle. Doğru cevap: Bildirme."
+    "explanation": "Nokta, bildirme (düz) cümlelerin sonuna konur."
   },
   {
     "id": "tr2886",
@@ -43287,7 +43287,7 @@
       "Soru sonunda"
     ],
     "answer": 3,
-    "explanation": "Eş görevli. Doğru cevap: Sıralı sözcükleri ayırırken."
+    "explanation": "Virgül, sıralı sözcükleri ve eş görevli ögeleri ayırmak için kullanılır."
   },
   {
     "id": "tr2887",
@@ -43302,7 +43302,7 @@
       "Açıklama veya örnek"
     ],
     "answer": 4,
-    "explanation": "Sıralama. Doğru cevap: Açıklama veya örnek."
+    "explanation": "İki nokta üst üste, açıklama veya örnek vermeden önce kullanılır."
   },
   {
     "id": "tr2888",
@@ -43347,7 +43347,7 @@
       "Özel ad olduğu için"
     ],
     "answer": 4,
-    "explanation": "Ek ayrılır. Doğru cevap: Özel ad olduğu için."
+    "explanation": "'Ankara'ya' biçiminde kesme, özel ada gelen çekim ekini ayırmak için kullanılır."
   },
   {
     "id": "tr2891",
@@ -43392,7 +43392,7 @@
       "Ayrılma (çıkma) hâli"
     ],
     "answer": 4,
-    "explanation": "-den. Doğru cevap: Ayrılma (çıkma) hâli."
+    "explanation": "'Okuldan', -dan ayrılma (çıkma) hâl ekini almıştır."
   },
   {
     "id": "tr2894",
@@ -43407,7 +43407,7 @@
       "Ayrılma"
     ],
     "answer": 3,
-    "explanation": "-e. Doğru cevap: Yönelme hâli."
+    "explanation": "'Okula', -a yönelme hâl ekini almıştır."
   },
   {
     "id": "tr2895",
@@ -43422,7 +43422,7 @@
       "Yönelme"
     ],
     "answer": 2,
-    "explanation": "-de. Doğru cevap: Bulunma hâli."
+    "explanation": "'Evde', -de bulunma hâl ekini almıştır."
   },
   {
     "id": "tr2896",
@@ -43437,7 +43437,7 @@
       "Belirtme hâli"
     ],
     "answer": 4,
-    "explanation": "-ı. Doğru cevap: Belirtme hâli."
+    "explanation": "'Kapıyı', -ı belirtme hâl ekini almıştır."
   },
   {
     "id": "tr2897",
@@ -43452,7 +43452,7 @@
       "Belirtme"
     ],
     "answer": 1,
-    "explanation": "-in. Doğru cevap: İlgi (tamlayan) eki."
+    "explanation": "'Ali'nin', -nin ilgi (tamlayan) ekini almıştır."
   },
   {
     "id": "tr2898",
@@ -43467,7 +43467,7 @@
       "2"
     ],
     "answer": 4,
-    "explanation": "-lar ve -ım. Doğru cevap: 2."
+    "explanation": "'Kitaplarım' sözcüğünde 2 ek vardır: -lar (çokluk) ve -ım (iyelik)."
   },
   {
     "id": "tr2899",
@@ -43482,7 +43482,7 @@
       "0"
     ],
     "answer": 2,
-    "explanation": "-lük ve -çü. Doğru cevap: 2."
+    "explanation": "'Gözlükçü' sözcüğünde 2 yapım eki vardır: göz + -lük + -çü."
   },
   {
     "id": "tr2900",
@@ -43512,7 +43512,7 @@
       "Uzun"
     ],
     "answer": 0,
-    "explanation": "Karşıt. Doğru cevap: Güzel."
+    "explanation": "'Çirkin'in zıt anlamlısı 'güzel'dir."
   },
   {
     "id": "tr2902",
@@ -43527,7 +43527,7 @@
       "Öfke"
     ],
     "answer": 1,
-    "explanation": "Yakın anlam. Doğru cevap: Mutluluk."
+    "explanation": "'Sevinç'in eş anlamlısı 'mutluluk'tur."
   },
   {
     "id": "tr2903",
@@ -43542,7 +43542,7 @@
       "Öfke"
     ],
     "answer": 2,
-    "explanation": "Yakın anlam. Doğru cevap: Yüreklilik."
+    "explanation": "'Cesaret'in eş anlamlısı 'yüreklilik'tir."
   },
   {
     "id": "tr2904",
@@ -43572,7 +43572,7 @@
       "Ders bitti."
     ],
     "answer": 0,
-    "explanation": "İçin. Doğru cevap: Sınavı kazanmak için çok çalıştı.."
+    "explanation": "'Sınavı kazanmak için çok çalıştı.' cümlesinde amaç-sonuç ilişkisi vardır; 'için' amacı bildirir."
   },
   {
     "id": "tr2906",
@@ -43587,7 +43587,7 @@
       "Başardı."
     ],
     "answer": 1,
-    "explanation": "-se/-sa eki. Doğru cevap: Çalışırsan başarırsın.."
+    "explanation": "'Çalışırsan başarırsın.' cümlesinde koşul vardır; -sa eki şart bildirir."
   },
   {
     "id": "tr2907",
@@ -43602,7 +43602,7 @@
       "Bu ev ötekinden daha büyük."
     ],
     "answer": 4,
-    "explanation": "Daha. Doğru cevap: Bu ev ötekinden daha büyük.."
+    "explanation": "'Bu ev ötekinden daha büyük.' cümlesinde karşılaştırma vardır; 'daha' ve '-den' ekiyle kurulur."
   },
   {
     "id": "tr2908",
@@ -43632,7 +43632,7 @@
       "Güzel yer"
     ],
     "answer": 3,
-    "explanation": "Issız. Doğru cevap: Ücra yer."
+    "explanation": "'Kuş uçmaz kervan geçmez', ücra, ıssız yer anlamına gelen deyimdir."
   },
   {
     "id": "tr2910",
@@ -43647,7 +43647,7 @@
       "Dişlemek"
     ],
     "answer": 2,
-    "explanation": "Hayret. Doğru cevap: Şaşırmak."
+    "explanation": "'Parmak ısırmak', şaşırmak, hayrette kalmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2911",
@@ -43662,7 +43662,7 @@
       "Ağlamak"
     ],
     "answer": 2,
-    "explanation": "Sevilen. Doğru cevap: Beğenilmek."
+    "explanation": "'Gözde olmak', beğenilmek, sevilmek anlamına gelen deyimdir."
   },
   {
     "id": "tr2912",
@@ -43677,7 +43677,7 @@
       "Yemek yemek"
     ],
     "answer": 1,
-    "explanation": "Uyum. Doğru cevap: Aynı şeyi söylemek üzere anlaşmak."
+    "explanation": "'Ağız birliği etmek', aynı şeyi söylemek üzere anlaşmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2913",
@@ -43722,7 +43722,7 @@
       "Bakmak"
     ],
     "answer": 0,
-    "explanation": "Korumak. Doğru cevap: Gözetmek."
+    "explanation": "'Göz kulak olmak', gözetmek, koruyup kollamak anlamına gelen deyimdir."
   },
   {
     "id": "tr2916",
@@ -43737,7 +43737,7 @@
       "Koşul"
     ],
     "answer": 0,
-    "explanation": "Gerekçe. Doğru cevap: Neden."
+    "explanation": "'Çünkü' neden (sebep) ilişkisi kurar."
   },
   {
     "id": "tr2917",
@@ -43767,7 +43767,7 @@
       "Sınırlama"
     ],
     "answer": 4,
-    "explanation": "Ama gibi. Doğru cevap: Sınırlama."
+    "explanation": "'Ancak' sözcüğü sınırlama ilişkisi kurar; 'yalnız, fakat' anlamı verir."
   },
   {
     "id": "tr2919",
@@ -43797,7 +43797,7 @@
       "Seçenek"
     ],
     "answer": 4,
-    "explanation": "Tercih. Doğru cevap: Seçenek."
+    "explanation": "'Ya ... ya da' seçenek (seçme) ilişkisi kurar."
   },
   {
     "id": "tr2921",
