@@ -29787,7 +29787,7 @@
    "Konuşturma"
   ],
   "answer": 1,
-  "explanation": "gibi. Doğru cevap: Benzetme."
+  "explanation": "Zaman, akan suya “gibi” edatıyla benzetilmiştir; benzetme sanatıdır."
  },
  {
   "id": "tr1987",
@@ -29802,7 +29802,7 @@
    "Karşıtlık"
   ],
   "answer": 3,
-  "explanation": "gibi. Doğru cevap: Benzetme."
+  "explanation": "“Kuş gibi hafif” ifadesinde hafiflik yönüyle kuşa benzetme vardır; “gibi” edatı kullanılmıştır."
  },
  {
   "id": "tr1988",
@@ -29847,7 +29847,7 @@
    "Abartı"
   ],
   "answer": 4,
-  "explanation": "Mübalağa. Doğru cevap: Abartı."
+  "explanation": "“Bin kere” gerçek sayıdan çok daha büyük bir sayıyla anlatılmıştır; abartı (mübalağa) vardır."
  },
  {
   "id": "tr1991",
@@ -29862,7 +29862,7 @@
    "Fiil yapar"
   ],
   "answer": 2,
-  "explanation": "Göz + lük. Doğru cevap: Eşya adı yapar."
+  "explanation": "“Göz” adına gelen -lük eki “gözlük” adlı bir eşya adı yapmıştır."
  },
  {
   "id": "tr1992",
@@ -29877,7 +29877,7 @@
    "Zarf"
   ],
   "answer": 2,
-  "explanation": "-lik. Doğru cevap: Türemiş isim."
+  "explanation": "“Kalem” adına -lik yapım eki gelmiştir; bu yüzden “kalemlik” türemiş isimdir."
  },
  {
   "id": "tr1993",
@@ -29892,7 +29892,7 @@
    "İsim yapar"
   ],
   "answer": 2,
-  "explanation": "Güzelce. Doğru cevap: Zarf yapar."
+  "explanation": "“Güzel” sıfatına gelen -ce eki “güzelce” sözcüğünde zarf yapmıştır."
  },
  {
   "id": "tr1994",
@@ -29907,7 +29907,7 @@
    "Bakınmak"
   ],
   "answer": 3,
-  "explanation": "-dır. Doğru cevap: Baktırmak."
+  "explanation": "Ettirgen fiil “-dır” eki taşır: bakmak → baktırmak."
  },
  {
   "id": "tr1995",
@@ -29922,7 +29922,7 @@
    "Dönüşlü"
   ],
   "answer": 4,
-  "explanation": "-n. Doğru cevap: Dönüşlü."
+  "explanation": "“Yıkanmak”ta özne işi kendi üzerine yapar (kendini yıkar); fiil dönüşlüdür."
  },
  {
   "id": "tr1996",
@@ -29937,7 +29937,7 @@
    "Edilgen"
   ],
   "answer": 0,
-  "explanation": "-ş. Doğru cevap: İşteş."
+  "explanation": "“Görüşmek”te iş, birden fazla kişiyle karşılıklı yapılır; fiil işteştir."
  },
  {
   "id": "tr1997",
@@ -29952,7 +29952,7 @@
    "Ettirgen"
   ],
   "answer": 1,
-  "explanation": "-ul. Doğru cevap: Edilgen."
+  "explanation": "“Bozuldu” fiilinde iş, özneyi yapan belli değilken özneye olur (-l eki); edilgendir."
  },
  {
   "id": "tr1998",
@@ -29967,7 +29967,7 @@
    "İşteş"
   ],
   "answer": 2,
-  "explanation": "Geçişli. Doğru cevap: Geçişli fiil."
+  "explanation": "Nesne alabilen fiiller geçişli fiillerdir."
  },
  {
   "id": "tr1999",
@@ -29982,7 +29982,7 @@
    "Tırnak"
   ],
   "answer": 1,
-  "explanation": "Ankara'da. Doğru cevap: Kesme işareti."
+  "explanation": "Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır: Ankara'ya."
  },
  {
   "id": "tr2000",
@@ -29997,7 +29997,7 @@
    "Parantez"
   ],
   "answer": 4,
-  "explanation": "Açıklama. Doğru cevap: Parantez."
+  "explanation": "Cümle içinde açıklama yapılacak kısım parantez içine alınır."
  },
  {
   "id": "tr2001",
@@ -30012,7 +30012,7 @@
    "Sürdürmek"
   ],
   "answer": 3,
-  "explanation": "Eş. Doğru cevap: Caymak."
+  "explanation": "“Vazgeçmek” ile “caymak” eş anlamlıdır."
  },
  {
   "id": "tr2002",
@@ -30027,7 +30027,7 @@
    "Destek"
   ],
   "answer": 3,
-  "explanation": "Eş. Doğru cevap: Mania."
+  "explanation": "“Engel” ile “mania” eş anlamlıdır."
  },
  {
   "id": "tr2003",
@@ -30042,7 +30042,7 @@
    "Boş"
   ],
   "answer": 3,
-  "explanation": "Eş. Doğru cevap: Mühim."
+  "explanation": "“Önemli” ile “mühim” eş anlamlıdır."
  },
  {
   "id": "tr2004",
@@ -30057,7 +30057,7 @@
    "Yapıt"
   ],
   "answer": 4,
-  "explanation": "Eş. Doğru cevap: Yapıt."
+  "explanation": "“Eser” ile “yapıt” eş anlamlıdır."
  },
  {
   "id": "tr2005",
@@ -30072,7 +30072,7 @@
    "Rüya"
   ],
   "answer": 0,
-  "explanation": "Eş. Doğru cevap: Hakikat."
+  "explanation": "“Gerçek” ile “hakikat” eş anlamlıdır."
  },
  {
   "id": "tr2006",
@@ -30087,7 +30087,7 @@
    "Toplu"
   ],
   "answer": 3,
-  "explanation": "Zıt. Doğru cevap: Özel."
+  "explanation": "“Genel” sözcüğünün zıt anlamlısı “özel”dir."
  },
  {
   "id": "tr2007",
@@ -30102,7 +30102,7 @@
    "Net"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Somut."
+  "explanation": "“Soyut” sözcüğünün zıt anlamlısı “somut”tur."
  },
  {
   "id": "tr2008",
@@ -30117,7 +30117,7 @@
    "Kalıcı"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Kalıcı."
+  "explanation": "“Geçici” sözcüğünün zıt anlamlısı “kalıcı”dır."
  },
  {
   "id": "tr2009",
@@ -30132,7 +30132,7 @@
    "Kayıtsız"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Bağımsız."
+  "explanation": "“Bağımlı” sözcüğünün zıt anlamlısı “bağımsız”dır."
  },
  {
   "id": "tr2010",
@@ -30147,7 +30147,7 @@
    "Açık"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Göreli."
+  "explanation": "“Mutlak” sözcüğünün zıt anlamlısı “göreli”dir."
  },
  {
   "id": "tr2011",
@@ -30162,7 +30162,7 @@
    "Ulusal"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Yabancı."
+  "explanation": "“Yerli” sözcüğünün zıt anlamlısı “yabancı”dır."
  },
  {
   "id": "tr2012",
@@ -30177,7 +30177,7 @@
    "Yardım"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Engelleme."
+  "explanation": "“Teşvik” cesaretlendirmektir; zıttı “engelleme”dir."
  },
  {
   "id": "tr2013",
@@ -30207,7 +30207,7 @@
    "Hepsi"
   ],
   "answer": 3,
-  "explanation": "İsim yüklem. Doğru cevap: üstünde (-dir gizli)."
+  "explanation": "Cümlede yüklem “üstünde”dir; ek eylem (-dir) gizlidir: “üstündedir”."
  },
  {
   "id": "tr2015",
@@ -30222,7 +30222,7 @@
    "çalışıyor"
   ],
   "answer": 0,
-  "explanation": "Özne. Doğru cevap: Öğrenciler."
+  "explanation": "“Kim ders çalışıyor?” sorusunun cevabı “Öğrenciler”dir; özne odur."
  },
  {
   "id": "tr2016",
@@ -30237,7 +30237,7 @@
    "kitap"
   ],
   "answer": 3,
-  "explanation": "-a. Doğru cevap: bana."
+  "explanation": "“Kime aldı?” sorusunun cevabı “bana”dır; yönelme hali ekli sözcük dolaylı tümleçtir."
  },
  {
   "id": "tr2017",
@@ -30252,7 +30252,7 @@
    "Yok"
   ],
   "answer": 1,
-  "explanation": "-dan. Doğru cevap: Okuldan."
+  "explanation": "“Okuldan” sözcüğü ayrılma hali ekiyle yer bildirir; seçenekler arasında yer tamlayıcısıdır. “Yürüyerek” ise durum bildirir."
  },
  {
   "id": "tr2018",
@@ -30282,7 +30282,7 @@
    "Kapı"
   ],
   "answer": 4,
-  "explanation": "Sözde özne. Doğru cevap: Kapı."
+  "explanation": "“Ne açıldı?” sorusunun cevabı “Kapı”dır; özne odur. Fiil edilgen olsa da özne vardır."
  },
  {
   "id": "tr2020",
@@ -30297,7 +30297,7 @@
    "Basit"
   ],
   "answer": 1,
-  "explanation": "Virgülle. Doğru cevap: Sıralı cümle."
+  "explanation": "Üç bağımsız yargı virgülle sıralanmıştır; sıralı cümledir."
  },
  {
   "id": "tr2021",
@@ -30312,7 +30312,7 @@
    "Tire"
   ],
   "answer": 1,
-  "explanation": "Diyalog. Doğru cevap: İki nokta."
+  "explanation": "Karşılıklı konuşmada konuşan kişinin adından sonra iki nokta konur."
  },
  {
   "id": "tr2022",
@@ -30327,7 +30327,7 @@
    "Nokta"
   ],
   "answer": 0,
-  "explanation": "Duygu. Doğru cevap: Ünlem."
+  "explanation": "Ünlem cümlelerinin ve ünlemlerin sonuna ünlem işareti konur."
  },
  {
   "id": "tr2023",
@@ -30342,7 +30342,7 @@
    "Üzgün"
   ],
   "answer": 1,
-  "explanation": "Deyim. Doğru cevap: Çok yakında."
+  "explanation": "“Eli kulağında” bir işin çok yakın olduğunu anlatır."
  },
  {
   "id": "tr2024",
@@ -30357,7 +30357,7 @@
    "Koşmak"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Sıkıntıda olmak."
+  "explanation": "“Başı belada” bir sıkıntı içinde olmak demektir."
  },
  {
   "id": "tr2025",
@@ -30372,7 +30372,7 @@
    "Yemek"
   ],
   "answer": 3,
-  "explanation": "Deyim. Doğru cevap: Söylemek üzere olmak."
+  "explanation": "“Dilinin ucuna gelmek”, bir şeyi söylemek üzere olmak demektir."
  },
  {
   "id": "tr2026",
@@ -30387,7 +30387,7 @@
    "Uyumak"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Karşılaşmak."
+  "explanation": "“Yüz yüze gelmek”, karşılaşmak demektir."
  },
  {
   "id": "tr2027",
@@ -30402,7 +30402,7 @@
    "Uyumak"
   ],
   "answer": 3,
-  "explanation": "Deyim. Doğru cevap: Hızla bakmak."
+  "explanation": "“Göz atmak”, bir şeye hızlıca bakmak demektir."
  },
  {
   "id": "tr2028",
@@ -30417,7 +30417,7 @@
    "Doyurmak"
   ],
   "answer": 2,
-  "explanation": "Deyim. Doğru cevap: Sıkıntı vermek."
+  "explanation": "“Can sıkmak”, sıkıntı vermek demektir."
  },
  {
   "id": "tr2029",
@@ -30432,7 +30432,7 @@
    "Üstesinden gelmek"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Üstesinden gelmek."
+  "explanation": "“Başa çıkmak”, bir zorluğun üstesinden gelmek demektir."
  },
  {
   "id": "tr2030",
@@ -30447,7 +30447,7 @@
    "Konuşmak"
   ],
   "answer": 1,
-  "explanation": "Deyim. Doğru cevap: Dinlemek."
+  "explanation": "“Kulak asmak”, söyleneni dinlemek, önemsemek demektir."
  },
  {
   "id": "tr2031",
@@ -30462,7 +30462,7 @@
    "Korkak"
   ],
   "answer": 2,
-  "explanation": "Deyim. Doğru cevap: Korkusuz."
+  "explanation": "“Gözü kara”, korkusuz, atılgan demektir."
  },
  {
   "id": "tr2032",
@@ -30477,7 +30477,7 @@
    "Sağduyulu"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Sağduyulu."
+  "explanation": "“Aklı başında”, sağduyulu, ölçülü davranan kişi demektir."
  },
  {
   "id": "tr2033",
@@ -30492,7 +30492,7 @@
    "Zengin"
   ],
   "answer": 2,
-  "explanation": "Deyim. Doğru cevap: Çaresiz, mahzun."
+  "explanation": "“Boynu bükük”, çaresiz ve üzgün kişi demektir."
  },
  {
   "id": "tr2034",
@@ -30507,7 +30507,7 @@
    "Kırmak"
   ],
   "answer": 2,
-  "explanation": "Deyim. Doğru cevap: Hatır almak."
+  "explanation": "“Gönlünü yapmak”, hatır almak, gönül almak demektir."
  },
  {
   "id": "tr2035",
@@ -30522,7 +30522,7 @@
    "İyimser bakmayı"
   ],
   "answer": 4,
-  "explanation": "Atasözü. Doğru cevap: İyimser bakmayı."
+  "explanation": "“Her işte bir hayır vardır”, olaylara iyimser bakmayı anlatan atasözüdür."
  },
  {
   "id": "tr2036",
@@ -30537,7 +30537,7 @@
    "Korku"
   ],
   "answer": 1,
-  "explanation": "Atasözü. Doğru cevap: İstenen için zorluğa katlanılır."
+  "explanation": "“Gülü seven dikenine katlanır”, istenen şey için zorluğa katlanılacağını anlatır."
  },
  {
   "id": "tr2037",
@@ -30552,7 +30552,7 @@
    "0"
   ],
   "answer": 3,
-  "explanation": "-lar, -ı. Doğru cevap: 2."
+  "explanation": "Kitap-lar-ı: çokluk eki (-lar) ve belirtme eki (-ı); 2 ek vardır."
  },
  {
   "id": "tr2038",
@@ -30567,7 +30567,7 @@
    "Çokluk + hal"
   ],
   "answer": 2,
-  "explanation": "Ev-imiz-de. Doğru cevap: İyelik + bulunma."
+  "explanation": "Ev-imiz-de: önce iyelik eki (-imiz), sonra bulunma hali eki (-de) gelir."
  },
  {
   "id": "tr2039",
@@ -30582,7 +30582,7 @@
    "-acak"
   ],
   "answer": 4,
-  "explanation": "Gelecek. Doğru cevap: -acak."
+  "explanation": "“Okuyacağım”da -acak gelecek zaman ekidir; -ım şahıs ekidir."
  },
  {
   "id": "tr2040",
@@ -30597,7 +30597,7 @@
    "-ı"
   ],
   "answer": 1,
-  "explanation": "Onlar. Doğru cevap: -lar."
+  "explanation": "“Yazıyorlar”da -yor şimdiki zaman ekidir; -lar üçüncü çokluk şahıs ekidir."
  },
  {
   "id": "tr2041",
@@ -30612,7 +30612,7 @@
    "Dilek"
   ],
   "answer": 3,
-  "explanation": "-malı. Doğru cevap: Gereklilik."
+  "explanation": "-malı/-meli eki gereklilik kipi yapar."
  },
  {
   "id": "tr2042",
@@ -30627,7 +30627,7 @@
    "Emir"
   ],
   "answer": 3,
-  "explanation": "-seydi. Doğru cevap: Dilek-şart hikâye."
+  "explanation": "Gel-se-ydi: şart kipi (-se) üzerine ek fiilin hikâyesi (-ydi) gelmiştir; dilek-şart kipinin hikâyesidir."
  },
  {
   "id": "tr2043",
@@ -30642,7 +30642,7 @@
    "Şimdiki"
   ],
   "answer": 2,
-  "explanation": "-mişti. Doğru cevap: Duyulan geçmişin hikâyesi."
+  "explanation": "Git-miş-ti: duyulan geçmiş zamanın (-miş) hikâyesidir (-ti)."
  },
  {
   "id": "tr2044",
@@ -30657,7 +30657,7 @@
    "Şimdiki"
   ],
   "answer": 3,
-  "explanation": "-irdi. Doğru cevap: Geniş zamanın hikâyesi."
+  "explanation": "Gel-ir-di: geniş zamanın (-ir) hikâyesidir (-di)."
  },
  {
   "id": "tr2045",
@@ -30672,7 +30672,7 @@
    "İsim"
   ],
   "answer": 4,
-  "explanation": "Varlık adı. Doğru cevap: İsim."
+  "explanation": "“Yağmur” bir varlığın adıdır; isimdir."
  },
  {
   "id": "tr2046",
@@ -30687,7 +30687,7 @@
    "Özel isim"
   ],
   "answer": 2,
-  "explanation": "Genel. Doğru cevap: Cins isim."
+  "explanation": "“Ağaç” aynı türün tümüne verilen addır; cins isimdir."
  },
  {
   "id": "tr2047",
@@ -30702,7 +30702,7 @@
    "Topluluk ismi"
   ],
   "answer": 4,
-  "explanation": "Topluluk. Doğru cevap: Topluluk ismi."
+  "explanation": "“Ordu” çok sayıda askerden oluşan topluluğu tek adla anlatır; topluluk ismidir."
  },
  {
   "id": "tr2048",
@@ -30717,7 +30717,7 @@
    "Üç nokta"
   ],
   "answer": 4,
-  "explanation": "Üç nokta. Doğru cevap: Üç nokta."
+  "explanation": "Yarım bırakılan cümlelerin sonuna üç nokta konur."
  },
  {
   "id": "tr2049",
@@ -30732,7 +30732,7 @@
    "Rahat"
   ],
   "answer": 0,
-  "explanation": "Eş. Doğru cevap: Çetin."
+  "explanation": "“Zorlu” ile “çetin” eş anlamlıdır."
  },
  {
   "id": "tr2050",
