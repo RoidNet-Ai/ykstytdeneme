@@ -253827,7 +253827,7 @@
    "Kabın rengi"
   ],
   "answer": 0,
-  "explanation": "P = h.d.g. Doğru cevap: Derinlik ve yoğunluk."
+  "explanation": "Sıvı basıncı P = h · d · g formülüyle bulunur. Kabın şekline değil, derinliğe ve sıvının yoğunluğuna bağlıdır."
  },
  {
   "id": "fn2275",
@@ -253872,7 +253872,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "76 cmHg. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde atmosfer basıncı 76 cm yüksekliğindeki cıva sütununun basıncına eşittir (76 cmHg)."
  },
  {
   "id": "fn2278",
@@ -253992,7 +253992,7 @@
    "A antijeni"
   ],
   "answer": 4,
-  "explanation": "Antijen A. Doğru cevap: A antijeni."
+  "explanation": "A kan grubunda alyuvar yüzeyinde A antijeni bulunur; plazmada ise anti-B antikoru vardır."
  },
  {
   "id": "fn2286",
@@ -254007,7 +254007,7 @@
    "Anti-B"
   ],
   "answer": 3,
-  "explanation": "Antikor yok. Doğru cevap: Hiçbiri (anti-A ve anti-B yok)."
+  "explanation": "AB kan grubunda alyuvarda hem A hem B antijeni bulunur; bu yüzden plazmada anti-A ve anti-B antikoru yoktur."
  },
  {
   "id": "fn2287",
@@ -254037,7 +254037,7 @@
    "Alyuvarlar"
   ],
   "answer": 0,
-  "explanation": "Yutarlar. Doğru cevap: Makrofajlar."
+  "explanation": "Yabancı maddeleri ve mikropları fagositozla yutarak yok eden akyuvar hücrelerine makrofaj denir."
  },
  {
   "id": "fn2289",
@@ -254052,7 +254052,7 @@
    "Trombositler"
   ],
   "answer": 3,
-  "explanation": "HIV. Doğru cevap: T lenfositler."
+  "explanation": "AIDS'e neden olan HIV virüsü bağışıklığı yöneten T lenfositlerini etkiler ve bağışıklık sistemini zayıflatır."
  },
  {
   "id": "fn2290",
@@ -254067,7 +254067,7 @@
    "Kalıtım hatası yalnız"
   ],
   "answer": 1,
-  "explanation": "Alerjen. Doğru cevap: Bağışıklığın aşırı tepkisi."
+  "explanation": "Alerji, bağışıklık sisteminin zararsız bir maddeye (alerjene) karşı aşırı tepki vermesidir."
  },
  {
   "id": "fn2291",
@@ -254082,7 +254082,7 @@
    "Tifo"
   ],
   "answer": 3,
-  "explanation": "Virüs. Doğru cevap: Grip."
+  "explanation": "Grip, virüslerin neden olduğu bir hastalıktır."
  },
  {
   "id": "fn2292",
@@ -254097,7 +254097,7 @@
    "Mantar"
   ],
   "answer": 3,
-  "explanation": "Plasmodium. Doğru cevap: Protozoon."
+  "explanation": "Sıtma, Plasmodium adlı tek hücreli canlının (protozoon) neden olduğu bir hastalıktır."
  },
  {
   "id": "fn2293",
@@ -254112,7 +254112,7 @@
    "Bit"
   ],
   "answer": 2,
-  "explanation": "Vektör. Doğru cevap: Anofel sivrisineği."
+  "explanation": "Sıtma etkeni Plasmodium'u insana dişi Anofel sivrisineği bulaştırır; bu canlı vektör görevi görür."
  },
  {
   "id": "fn2294",
@@ -254127,7 +254127,7 @@
    "Tadı tatlandırmak"
   ],
   "answer": 2,
-  "explanation": "Isıl işlem. Doğru cevap: Mikropları yok etmek."
+  "explanation": "Pastörizasyon, besinlerin belirli sıcaklıkta kısa süre ısıtılıp hızla soğutulmasıdır. Amaç zararlı mikropları yok etmektir."
  },
  {
   "id": "fn2295",
@@ -254142,7 +254142,7 @@
    "Grip virüsü"
   ],
   "answer": 2,
-  "explanation": "Bakteri. Doğru cevap: Salmonella."
+  "explanation": "Salmonella, besin zehirlenmesine neden olan bir bakteridir."
  },
  {
   "id": "fn2296",
@@ -254157,7 +254157,7 @@
    "Al"
   ],
   "answer": 4,
-  "explanation": "Al. Doğru cevap: Al."
+  "explanation": "Alüminyum elementinin sembolü Al'dir."
  },
  {
   "id": "fn2297",
@@ -254172,7 +254172,7 @@
    "Ca"
   ],
   "answer": 0,
-  "explanation": "Cl. Doğru cevap: Cl."
+  "explanation": "Klor elementinin sembolü Cl'dir."
  },
  {
   "id": "fn2298",
@@ -254187,7 +254187,7 @@
    "M"
   ],
   "answer": 1,
-  "explanation": "Mg. Doğru cevap: Mg."
+  "explanation": "Magnezyum elementinin sembolü Mg'dir."
  },
  {
   "id": "fn2299",
@@ -254202,7 +254202,7 @@
    "Se"
   ],
   "answer": 3,
-  "explanation": "Si. Doğru cevap: Si."
+  "explanation": "Silisyum elementinin sembolü Si'dir."
  },
  {
   "id": "fn2300",
@@ -254217,7 +254217,7 @@
    "Hl"
   ],
   "answer": 2,
-  "explanation": "He. Doğru cevap: He."
+  "explanation": "Helyum elementinin sembolü He'dir."
  },
  {
   "id": "fn2301",
@@ -254232,7 +254232,7 @@
    "No"
   ],
   "answer": 1,
-  "explanation": "Ne. Doğru cevap: Ne."
+  "explanation": "Neon elementinin sembolü Ne'dir."
  },
  {
   "id": "fn2302",
@@ -254247,7 +254247,7 @@
    "Li"
   ],
   "answer": 4,
-  "explanation": "Li. Doğru cevap: Li."
+  "explanation": "Lityum elementinin sembolü Li'dir."
  },
  {
   "id": "fn2303",
@@ -254262,7 +254262,7 @@
    "Bi"
   ],
   "answer": 2,
-  "explanation": "Be. Doğru cevap: Be."
+  "explanation": "Berilyum elementinin sembolü Be'dir."
  },
  {
   "id": "fn2304",
@@ -254277,7 +254277,7 @@
    "B"
   ],
   "answer": 4,
-  "explanation": "B. Doğru cevap: B."
+  "explanation": "Bor elementinin sembolü B'dir."
  },
  {
   "id": "fn2305",
@@ -254292,7 +254292,7 @@
    "Ag"
   ],
   "answer": 2,
-  "explanation": "Ar. Doğru cevap: Ar."
+  "explanation": "Argon elementinin sembolü Ar'dir."
  },
  {
   "id": "fn2306",
@@ -254322,7 +254322,7 @@
    "Karbonik asit"
   ],
   "answer": 3,
-  "explanation": "Güçlü asit. Doğru cevap: Hidroklorik asit (tuz ruhu)."
+  "explanation": "HCl'nin su içindeki çözeltisine hidroklorik asit (tuz ruhu) denir. Güçlü bir asittir."
  },
  {
   "id": "fn2308",
@@ -254352,7 +254352,7 @@
    "Fosforik asit"
   ],
   "answer": 1,
-  "explanation": "Kezzap. Doğru cevap: Nitrik asit."
+  "explanation": "HNO₃ nitrik asidin formülüdür. Ticari adı kezzaptır."
  },
  {
   "id": "fn2310",
@@ -254367,7 +254367,7 @@
    "Çamaşır sodası"
   ],
   "answer": 1,
-  "explanation": "Bikarbonat. Doğru cevap: Kabartma tozu (sodyum bikarbonat)."
+  "explanation": "NaHCO₃ sodyum bikarbonatın formülüdür; kabartma tozu olarak kullanılır."
  },
  {
   "id": "fn2311",
@@ -254397,7 +254397,7 @@
    "Kömür"
   ],
   "answer": 2,
-  "explanation": "SiO2. Doğru cevap: Kum (silisyum dioksit)."
+  "explanation": "Cam, ana hammaddesi kum olan silisyum dioksitten (SiO₂) elde edilir."
  },
  {
   "id": "fn2313",
@@ -254412,7 +254412,7 @@
    "Tuz"
   ],
   "answer": 0,
-  "explanation": "Pişirilir. Doğru cevap: Kireç taşı ve kil."
+  "explanation": "Çimento, kireç taşı ve kilin birlikte yüksek sıcaklıkta pişirilip öğütülmesiyle yapılır."
  },
  {
   "id": "fn2314",
@@ -254442,7 +254442,7 @@
    "Coulomb"
   ],
   "answer": 4,
-  "explanation": "C. Doğru cevap: Coulomb."
+  "explanation": "Elektrik yükünün birimi coulomb'dur (C)."
  },
  {
   "id": "fn2316",
@@ -254472,7 +254472,7 @@
    "Yalnız kuzeyde"
   ],
   "answer": 1,
-  "explanation": "N'den S'ye. Doğru cevap: Kuzeyden güneye."
+  "explanation": "Mıknatısın dışında manyetik alan çizgileri kuzey (N) kutbundan güney (S) kutbuna doğru yönelir."
  },
  {
   "id": "fn2318",
@@ -254487,7 +254487,7 @@
    "Manyetik alan"
   ],
   "answer": 4,
-  "explanation": "Oersted. Doğru cevap: Manyetik alan."
+  "explanation": "Akım geçen telin çevresinde manyetik alan oluşur. Bunu ilk kez Oersted göstermiştir."
  },
  {
   "id": "fn2319",
@@ -254502,7 +254502,7 @@
    "Sıcaklıkla yalnız"
   ],
   "answer": 1,
-  "explanation": "Artırılır. Doğru cevap: Sarım sayısı ve akımla."
+  "explanation": "Elektromıknatısın gücü, bobinin sarım sayısı ve içinden geçen akım artırılarak artar."
  },
  {
   "id": "fn2320",
@@ -254517,7 +254517,7 @@
    "Ayna"
   ],
   "answer": 1,
-  "explanation": "Kendi ışığı. Doğru cevap: Güneş."
+  "explanation": "Güneş kendi ışığını üretir; bu yüzden ışık kaynağıdır. Ay ise yalnızca Güneş ışığını yansıtır."
  },
  {
   "id": "fn2321",
@@ -254532,7 +254532,7 @@
    "Satürn"
   ],
   "answer": 0,
-  "explanation": "En büyük. Doğru cevap: Jüpiter."
+  "explanation": "Güneş sisteminin en büyük gezegeni Jüpiter'dir."
  },
  {
   "id": "fn2322",
@@ -254547,7 +254547,7 @@
    "0,001"
   ],
   "answer": 3,
-  "explanation": "Kilo = 1000. Doğru cevap: 1000."
+  "explanation": "Kilo öneki 1000 demektir; 1 km = 1000 m'dir."
  },
  {
   "id": "fn2323",
@@ -254562,7 +254562,7 @@
    "86400"
   ],
   "answer": 2,
-  "explanation": "60 x 60. Doğru cevap: 3600."
+  "explanation": "1 saat 60 dakikadır, 1 dakika 60 saniyedir: 60 · 60 = 3600 saniye."
  },
  {
   "id": "fn2324",
@@ -254577,7 +254577,7 @@
    "10000"
   ],
   "answer": 1,
-  "explanation": "Ton. Doğru cevap: 1000."
+  "explanation": "1 ton = 1000 kilogramdır."
  },
  {
   "id": "fn2325",
@@ -254622,7 +254622,7 @@
    "7,2"
   ],
   "answer": 1,
-  "explanation": "72/3,6. Doğru cevap: 20."
+  "explanation": "km/h değeri m/s'ye çevrilirken 3,6'ya bölünür: 72 / 3,6 = 20 m/s."
  },
  {
   "id": "fn2328",
@@ -254637,7 +254637,7 @@
    "36"
   ],
   "answer": 4,
-  "explanation": "10 x 3,6. Doğru cevap: 36."
+  "explanation": "m/s değeri km/h'ye çevrilirken 3,6 ile çarpılır: 10 · 3,6 = 36 km/h."
  },
  {
   "id": "fn2329",
@@ -254697,7 +254697,7 @@
    "C = m/c"
   ],
   "answer": 0,
-  "explanation": "Isı sığası. Doğru cevap: C = m.c."
+  "explanation": "Isı sığası, cismin kütlesi ile özısısının çarpımıdır: C = m · c."
  },
  {
   "id": "fn2333",
@@ -254712,7 +254712,7 @@
    "Hızı"
   ],
   "answer": 3,
-  "explanation": "Isı miktarı. Doğru cevap: Alınan veya verilen ısıyı."
+  "explanation": "Q = m · c · ΔT bağıntısı, bir cismin aldığı ya da verdiği ısı miktarını verir."
  },
  {
   "id": "fn2334",
@@ -254727,7 +254727,7 @@
    "Azalır"
   ],
   "answer": 3,
-  "explanation": "Gizli ısı. Doğru cevap: Sabit kalır."
+  "explanation": "Hâl değişimi sırasında verilen ya da alınan ısı tanecikler arası bağları değiştirmeye harcanır; bu yüzden sıcaklık sabit kalır."
  },
  {
   "id": "fn2335",
@@ -254757,7 +254757,7 @@
    "50"
   ],
   "answer": 1,
-  "explanation": "100 °C. Doğru cevap: 100."
+  "explanation": "Celsius skalasında suyun kaynama noktası normal basınçta 100 °C'dir."
  },
  {
   "id": "fn2337",
@@ -254802,7 +254802,7 @@
    "Kütleden yalnız"
   ],
   "answer": 0,
-  "explanation": "Çarpışmalar. Doğru cevap: Moleküllerin kap çeperine çarpmasından."
+  "explanation": "Gaz basıncı, gaz moleküllerinin sürekli hareket edip kabın çeperlerine çarpmasından oluşur."
  },
  {
   "id": "fn2340",
@@ -254847,7 +254847,7 @@
    "Bazı maddeleri geçirir, bazılarını geçirmez"
   ],
   "answer": 4,
-  "explanation": "Seçici. Doğru cevap: Bazı maddeleri geçirir, bazılarını geçirmez."
+  "explanation": "Seçici geçirgenlik, hücre zarının bazı maddeleri geçirip bazılarını geçirmemesidir."
  },
  {
   "id": "fn2343",
@@ -254862,7 +254862,7 @@
    "Su alması"
   ],
   "answer": 4,
-  "explanation": "Şişkin hal. Doğru cevap: Su alması."
+  "explanation": "Bitki hücresi su alıp şiştiğinde hücre zarı çeperi iter ve hücre turgor haline gelir."
  },
  {
   "id": "fn2344",
@@ -254877,7 +254877,7 @@
    "Patlar"
   ],
   "answer": 1,
-  "explanation": "Osmoz. Doğru cevap: Su kaybeder ve büzülür."
+  "explanation": "Hipertonik (yoğun) çözeltide su, hücreden dışarı osmozla çıkar; hücre su kaybeder ve büzülür."
  },
  {
   "id": "fn2345",
@@ -254892,7 +254892,7 @@
    "Değişmez"
   ],
   "answer": 2,
-  "explanation": "Su girer. Doğru cevap: Şişer ve patlayabilir."
+  "explanation": "Saf su hücreye göre seyrek olduğundan hücreye su girer. Hayvan hücresinde çeper olmadığı için hücre şişer ve patlayabilir."
  },
  {
   "id": "fn2346",
@@ -254907,7 +254907,7 @@
    "Süzülme"
   ],
   "answer": 1,
-  "explanation": "ATP gerekir. Doğru cevap: Aktif taşıma."
+  "explanation": "Madde alışverişinde enerji (ATP) gerektiren, derişimin az olduğu yerden çok olduğu yere yapılan taşımaya aktif taşıma denir."
  },
  {
   "id": "fn2347",
@@ -254922,7 +254922,7 @@
    "Köprücük"
   ],
   "answer": 0,
-  "explanation": "Uyluk. Doğru cevap: Uyluk kemiği (femur)."
+  "explanation": "İnsan vücudundaki en uzun kemik uyluk kemiğidir (femur)."
  },
  {
   "id": "fn2348",
@@ -254937,7 +254937,7 @@
    "Orta kulakta (üzengi)"
   ],
   "answer": 4,
-  "explanation": "Üzengi. Doğru cevap: Orta kulakta (üzengi)."
+  "explanation": "İnsan vücudundaki en küçük kemik orta kulaktaki üzengi kemiğidir."
  },
  {
   "id": "fn2349",
@@ -254952,7 +254952,7 @@
    "Oynar"
   ],
   "answer": 1,
-  "explanation": "Sütür. Doğru cevap: Oynamaz eklem."
+  "explanation": "Kafatası kemikleri sütür denen, hareket etmeyen eklemlerle birbirine bağlanır."
  },
  {
   "id": "fn2350",
@@ -254967,7 +254967,7 @@
    "Yarı oynar"
   ],
   "answer": 1,
-  "explanation": "Çok yönlü. Doğru cevap: Küre (top) eklem."
+  "explanation": "Omuz eklemi, kolu her yöne hareket ettirebilen küre (top) eklemdir."
  },
  {
   "id": "fn2351",
@@ -254982,7 +254982,7 @@
    "Yarı oynar"
   ],
   "answer": 1,
-  "explanation": "Tek yönlü. Doğru cevap: Menteşe."
+  "explanation": "Diz eklemi, bacağı yalnızca bir yönde hareket ettiren menteşe eklemdir."
  },
  {
   "id": "fn2352",
@@ -254997,7 +254997,7 @@
    "Vitamin"
   ],
   "answer": 3,
-  "explanation": "Enerji. Doğru cevap: ATP."
+  "explanation": "Kasların kasılması için gereken enerji ATP'den sağlanır."
  },
  {
   "id": "fn2353",
@@ -255027,7 +255027,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "Glikoliz. Doğru cevap: 2."
+  "explanation": "Oksijensiz solunumda yalnızca glikoliz gerçekleşir ve bir glikozdan net 2 ATP kazanılır."
  },
  {
   "id": "fn2355",
@@ -255042,7 +255042,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "Toplam. Doğru cevap: 36-38."
+  "explanation": "Oksijenli solunumda bir glikozdan yaklaşık 36-38 ATP kazanılır."
  },
  {
   "id": "fn2356",
@@ -255057,7 +255057,7 @@
    "Işık enerjisini"
   ],
   "answer": 4,
-  "explanation": "Işık. Doğru cevap: Işık enerjisini."
+  "explanation": "Fotosentezde bitki ışık enerjisini kimyasal enerjiye çevirir ve glikozda depolar."
  },
  {
   "id": "fn2357",
@@ -255072,7 +255072,7 @@
    "Işık şiddeti"
   ],
   "answer": 4,
-  "explanation": "Artar. Doğru cevap: Işık şiddeti."
+  "explanation": "Belli bir sınıra kadar ışık şiddeti artınca fotosentez hızı da artar."
  },
  {
   "id": "fn2358",
@@ -255087,7 +255087,7 @@
    "36"
   ],
   "answer": 3,
-  "explanation": "d = m/V. Doğru cevap: 5."
+  "explanation": "Yoğunluk d = m / V = 30 / 6 = 5 g/cm³."
  },
  {
   "id": "fn2359",
@@ -255102,7 +255102,7 @@
    "48"
   ],
   "answer": 3,
-  "explanation": "V = m/d. Doğru cevap: 5."
+  "explanation": "Hacim V = m / d = 40 / 8 = 5 cm³."
  },
  {
   "id": "fn2360",
@@ -255117,7 +255117,7 @@
    "Kabın şeklini alır"
   ],
   "answer": 1,
-  "explanation": "Katı. Doğru cevap: Belirli şekli vardır."
+  "explanation": "Katıların belirli bir şekli ve hacmi vardır."
  },
  {
   "id": "fn2361",
@@ -255132,7 +255132,7 @@
    "Sıkıştırılamaz"
   ],
   "answer": 2,
-  "explanation": "Yayılır. Doğru cevap: Kabın tamamını doldurur."
+  "explanation": "Gazların belirli şekli ve hacmi yoktur; bulundukları kabın tamamını doldurur."
  },
  {
   "id": "fn2362",
@@ -255147,7 +255147,7 @@
    "Her yöne yayılır"
   ],
   "answer": 0,
-  "explanation": "Sıvı. Doğru cevap: Akışkandır ve belirli hacmi vardır."
+  "explanation": "Sıvılar akışkandır; belirli bir hacimleri vardır ama bulundukları kabın şeklini alırlar."
  },
  {
   "id": "fn2363",
@@ -255162,7 +255162,7 @@
    "Sıvıdan gaza"
   ],
   "answer": 3,
-  "explanation": "Isı verir. Doğru cevap: Gazdan sıvıya."
+  "explanation": "Yoğuşma, maddenin gaz halinden sıvı haline geçmesidir. Bu olay sırasında madde ısı verir."
  },
  {
   "id": "fn2364",
@@ -255177,7 +255177,7 @@
    "Sıvıdan katıya"
   ],
   "answer": 4,
-  "explanation": "Isı verir. Doğru cevap: Sıvıdan katıya."
+  "explanation": "Donma, maddenin sıvı halinden katı haline geçmesidir. Bu olay sırasında madde ısı verir."
  },
  {
   "id": "fn2365",
