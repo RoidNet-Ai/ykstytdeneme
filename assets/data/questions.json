@@ -260322,7 +260322,7 @@
    "Vitamin"
   ],
   "answer": 1,
-  "explanation": "Mide. Doğru cevap: Protein."
+  "explanation": "Pepsin, midede proteinleri sindiren enzimdir."
  },
  {
   "id": "fn2708",
@@ -260337,7 +260337,7 @@
    "K"
   ],
   "answer": 3,
-  "explanation": "A vitamini. Doğru cevap: A."
+  "explanation": "A vitamini eksikliğinde gece körlüğü görülür."
  },
  {
   "id": "fn2709",
@@ -260352,7 +260352,7 @@
    "K"
   ],
   "answer": 2,
-  "explanation": "D vitamini. Doğru cevap: D."
+  "explanation": "D vitamini eksikliğinde çocuklarda raşitizm görülür."
  },
  {
   "id": "fn2710",
@@ -260367,7 +260367,7 @@
    "C"
   ],
   "answer": 4,
-  "explanation": "C vitamini. Doğru cevap: C."
+  "explanation": "C vitamini eksikliğinde iskorbüt (skorbüt) görülür."
  },
  {
   "id": "fn2711",
@@ -260382,7 +260382,7 @@
    "C"
   ],
   "answer": 2,
-  "explanation": "K. Doğru cevap: K."
+  "explanation": "K vitamini, kan pıhtılaşması için gereklidir."
  },
  {
   "id": "fn2712",
@@ -260397,7 +260397,7 @@
    "Cıva"
   ],
   "answer": 4,
-  "explanation": "Hg. Doğru cevap: Cıva."
+  "explanation": "Oda koşullarında sıvı olan tek metal cıvadır."
  },
  {
   "id": "fn2713",
@@ -260412,7 +260412,7 @@
    "Helyum"
   ],
   "answer": 2,
-  "explanation": "H. Doğru cevap: Hidrojen."
+  "explanation": "En hafif ve en basit element hidrojendir (atom numarası 1)."
  },
  {
   "id": "fn2714",
@@ -260442,7 +260442,7 @@
    "Ayırma hunisi"
   ],
   "answer": 2,
-  "explanation": "Tuz kalır. Doğru cevap: Buharlaştırma."
+  "explanation": "Tuz suda çözünür; çözelti buharlaştırılırsa su uçar, tuz kalır."
  },
  {
   "id": "fn2716",
@@ -260487,7 +260487,7 @@
    "Mıknatıs"
   ],
   "answer": 2,
-  "explanation": "Elle. Doğru cevap: Seçme."
+  "explanation": "Pirinç içindeki taşlar elle ayıklanarak (seçme) ayrılır."
  },
  {
   "id": "fn2719",
@@ -260517,7 +260517,7 @@
    "p = m/v"
   ],
   "answer": 2,
-  "explanation": "Kütle x hız. Doğru cevap: p = m.v."
+  "explanation": "Momentum, kütle ile hızın çarpımıdır: p = m · v."
  },
  {
   "id": "fn2721",
@@ -260532,7 +260532,7 @@
    "2,5"
   ],
   "answer": 1,
-  "explanation": "2x5. Doğru cevap: 10."
+  "explanation": "p = m · v = 2 · 5 = 10 kg·m/s."
  },
  {
   "id": "fn2722",
@@ -260562,7 +260562,7 @@
    "Teğete"
   ],
   "answer": 3,
-  "explanation": "Merkez. Doğru cevap: Merkeze."
+  "explanation": "Merkezcil kuvvet daima çemberin merkezine yönelir."
  },
  {
   "id": "fn2724",
@@ -260577,7 +260577,7 @@
    "Hıza"
   ],
   "answer": 0,
-  "explanation": "Newton. Doğru cevap: Kütlelere ve uzaklığa."
+  "explanation": "Kütle çekim kuvveti, kütlelerin çarpımıyla doğru, aralarındaki uzaklığın karesiyle ters orantılıdır."
  },
  {
   "id": "fn2725",
@@ -260607,7 +260607,7 @@
    "Hızı"
   ],
   "answer": 1,
-  "explanation": "Eğim. Doğru cevap: İvmeyi."
+  "explanation": "Hız-zaman grafiğinde eğim ivmeyi verir."
  },
  {
   "id": "fn2727",
@@ -260622,7 +260622,7 @@
    "İvmeyi"
   ],
   "answer": 0,
-  "explanation": "Alan. Doğru cevap: Yer değiştirmeyi."
+  "explanation": "Hız-zaman grafiğinde grafik altında kalan alan yer değiştirmeyi verir."
  },
  {
   "id": "fn2728",
@@ -260637,7 +260637,7 @@
    "Çekerler"
   ],
   "answer": 2,
-  "explanation": "Coulomb. Doğru cevap: İterler."
+  "explanation": "Aynı cins yüklü cisimler birbirini iter."
  },
  {
   "id": "fn2729",
@@ -260652,7 +260652,7 @@
    "Isıtır"
   ],
   "answer": 3,
-  "explanation": "Nötrleşme. Doğru cevap: Yükün yere akmasını."
+  "explanation": "Topraklama, fazla yükün yere akmasını sağlar."
  },
  {
   "id": "fn2730",
@@ -260667,7 +260667,7 @@
    "110"
   ],
   "answer": 3,
-  "explanation": "220 V. Doğru cevap: 220."
+  "explanation": "Türkiye'de şebeke gerilimi yaklaşık 220 V'tur."
  },
  {
   "id": "fn2731",
@@ -260682,7 +260682,7 @@
    "Fotosentez"
   ],
   "answer": 3,
-  "explanation": "Hücre. Doğru cevap: Hücresel yapı."
+  "explanation": "Tüm canlıların ortak özelliği hücresel yapıdır."
  },
  {
   "id": "fn2732",
@@ -260697,7 +260697,7 @@
    "Familya"
   ],
   "answer": 0,
-  "explanation": "Tür. Doğru cevap: Tür."
+  "explanation": "Sınıflandırmada en küçük birim türdür."
  },
  {
   "id": "fn2733",
@@ -260712,7 +260712,7 @@
    "Darwin"
   ],
   "answer": 0,
-  "explanation": "Binominal. Doğru cevap: Linne."
+  "explanation": "İki isimli adlandırmayı (binomial) Linne geliştirmiştir."
  },
  {
   "id": "fn2734",
@@ -260757,7 +260757,7 @@
    "Bağışıklık"
   ],
   "answer": 4,
-  "explanation": "Antikor. Doğru cevap: Bağışıklık."
+  "explanation": "Aşı, bağışıklık belleği oluşturarak vücudu hastalığa karşı korur."
  },
  {
   "id": "fn2737",
@@ -260772,7 +260772,7 @@
    "Parazitler"
   ],
   "answer": 1,
-  "explanation": "Bakteri. Doğru cevap: Bakteriler."
+  "explanation": "Antibiyotikler bakterilere karşı etkilidir; virüslere etki etmez."
  },
  {
   "id": "fn2738",
@@ -260787,7 +260787,7 @@
    "Koch"
   ],
   "answer": 2,
-  "explanation": "1928. Doğru cevap: Fleming."
+  "explanation": "Penisilini Alexander Fleming bulmuştur."
  },
  {
   "id": "fn2739",
@@ -260802,7 +260802,7 @@
    "Fleming"
   ],
   "answer": 3,
-  "explanation": "Aşı. Doğru cevap: Jenner."
+  "explanation": "Çiçek aşısını Edward Jenner geliştirmiştir."
  },
  {
   "id": "fn2740",
@@ -260817,7 +260817,7 @@
    "Fleming"
   ],
   "answer": 1,
-  "explanation": "Pasteur. Doğru cevap: Pasteur."
+  "explanation": "Kuduz aşısını Louis Pasteur geliştirmiştir."
  },
  {
   "id": "fn2741",
@@ -260847,7 +260847,7 @@
    "Çevreye uyumlu bireylerin hayatta kalması"
   ],
   "answer": 4,
-  "explanation": "Darwin. Doğru cevap: Çevreye uyumlu bireylerin hayatta kalması."
+  "explanation": "Doğal seçilimde çevreye uyumlu bireyler hayatta kalır ve özelliklerini sonraki nesle aktarır."
  },
  {
   "id": "fn2743",
@@ -260862,7 +260862,7 @@
    "Aynı renk"
   ],
   "answer": 3,
-  "explanation": "Kol, kanat. Doğru cevap: Ortak atayı."
+  "explanation": "Homolog organlar köken olarak aynıdır; ortak bir atadan geldiklerini gösterir."
  },
  {
   "id": "fn2744",
@@ -260877,7 +260877,7 @@
    "Homolog"
   ],
   "answer": 3,
-  "explanation": "Aynı görev. Doğru cevap: Analog."
+  "explanation": "Kuş kanadı ile kelebek kanadı aynı işi yapar ama kökenleri farklıdır; analog organlardır."
  },
  {
   "id": "fn2745",
@@ -260892,7 +260892,7 @@
    "Köreltilmiş"
   ],
   "answer": 4,
-  "explanation": "Körelmiş. Doğru cevap: Köreltilmiş."
+  "explanation": "Apandis, işlevini yitirmiş (köreltilmiş) organdır."
  },
  {
   "id": "fn2746",
@@ -260922,7 +260922,7 @@
    "Mavi"
   ],
   "answer": 4,
-  "explanation": "Baz. Doğru cevap: Mavi."
+  "explanation": "Bazlar kırmızı turnusol kağıdını mavi yapar."
  },
  {
   "id": "fn2748",
@@ -260937,7 +260937,7 @@
    "H2SO4"
   ],
   "answer": 1,
-  "explanation": "Hidroklorik. Doğru cevap: HCl."
+  "explanation": "Mide asidi hidroklorik asittir (HCl)."
  },
  {
   "id": "fn2749",
@@ -260952,7 +260952,7 @@
    "Karbonik asit"
   ],
   "answer": 4,
-  "explanation": "CO2. Doğru cevap: Karbonik asit."
+  "explanation": "Gazlı içeceklerde çözünmüş CO₂'den oluşan karbonik asit bulunur."
  },
  {
   "id": "fn2750",
@@ -260967,7 +260967,7 @@
    "CaSO4"
   ],
   "answer": 3,
-  "explanation": "CaO. Doğru cevap: CaO."
+  "explanation": "Sönmemiş kireç kalsiyum oksittir (CaO)."
  },
  {
   "id": "fn2751",
@@ -260997,7 +260997,7 @@
    "Çözülür"
   ],
   "answer": 0,
-  "explanation": "CaCO3 çöker. Doğru cevap: Bulandırır."
+  "explanation": "CO₂ kireç suyunu (Ca(OH)₂) bulandırır; çünkü CaCO₃ çöker."
  },
  {
   "id": "fn2753",
@@ -261012,7 +261012,7 @@
    "CO ve H2"
   ],
   "answer": 3,
-  "explanation": "Tam yanma. Doğru cevap: CO2 ve H2O."
+  "explanation": "Hidrokarbonun tam yanmasında karbondioksit ve su oluşur."
  },
  {
   "id": "fn2754",
@@ -261072,7 +261072,7 @@
    "Sol kulakçık"
   ],
   "answer": 1,
-  "explanation": "Akciğere. Doğru cevap: Sağ karıncık."
+  "explanation": "Küçük kan dolaşımı sağ karıncıktan başlar ve kanı akciğerlere götürür."
  },
  {
   "id": "fn2758",
@@ -261102,7 +261102,7 @@
    "Kan depolama"
   ],
   "answer": 0,
-  "explanation": "İnce duvar. Doğru cevap: Madde alışverişi."
+  "explanation": "Kılcal damarlar kan ile doku hücreleri arasında madde alışverişini sağlar."
  },
  {
   "id": "fn2760",
@@ -261117,7 +261117,7 @@
    "Boşaltım"
   ],
   "answer": 0,
-  "explanation": "Lenf. Doğru cevap: Savunma ve sıvı dengesi."
+  "explanation": "Lenf sistemi savunmaya katılır ve doku sıvısı dengesini sağlar."
  },
  {
   "id": "fn2761",
@@ -261132,7 +261132,7 @@
    "Kalp"
   ],
   "answer": 2,
-  "explanation": "İlik. Doğru cevap: Kemik iliği."
+  "explanation": "Alyuvarlar kemik iliğinde üretilir."
  },
  {
   "id": "fn2762",
@@ -261147,7 +261147,7 @@
    "Hemoglobin"
   ],
   "answer": 2,
-  "explanation": "Çekirdeksiz. Doğru cevap: Çekirdek."
+  "explanation": "Olgun insan alyuvarında çekirdek yoktur."
  },
  {
   "id": "fn2763",
@@ -261162,7 +261162,7 @@
    "Rh pozitif"
   ],
   "answer": 4,
-  "explanation": "Rh+. Doğru cevap: Rh pozitif."
+  "explanation": "Rh faktörü taşıyan kana Rh pozitif denir."
  },
  {
   "id": "fn2764",
@@ -261177,7 +261177,7 @@
    "Bağışıklık yanıtı başlatan madde"
   ],
   "answer": 4,
-  "explanation": "Yabancı. Doğru cevap: Bağışıklık yanıtı başlatan madde."
+  "explanation": "Antijen, bağışıklık yanıtını başlatan maddedir."
  },
  {
   "id": "fn2765",
@@ -261192,7 +261192,7 @@
    "Mineral"
   ],
   "answer": 0,
-  "explanation": "Savunma. Doğru cevap: Antijene karşı üretilen protein."
+  "explanation": "Antikor, antijene karşı üretilen savunma proteinidir."
  },
  {
   "id": "fn2766",
@@ -261252,7 +261252,7 @@
    "Lens"
   ],
   "answer": 2,
-  "explanation": "Ağ tabaka. Doğru cevap: Retina."
+  "explanation": "Işığı algılayan görme hücreleri retina tabakasındadır."
  },
  {
   "id": "fn2770",
@@ -261282,7 +261282,7 @@
    "Östaki"
   ],
   "answer": 1,
-  "explanation": "İç kulak. Doğru cevap: Koklea (salyangoz)."
+  "explanation": "İşitme duyusunu iç kulaktaki koklea (salyangoz) algılar."
  },
  {
   "id": "fn2772",
@@ -261297,7 +261297,7 @@
    "Yarım daire kanalları"
   ],
   "answer": 4,
-  "explanation": "Denge. Doğru cevap: Yarım daire kanalları."
+  "explanation": "Dengeyi iç kulaktaki yarım daire kanalları sağlar."
  },
  {
   "id": "fn2773",
@@ -261312,7 +261312,7 @@
    "Dilde"
   ],
   "answer": 4,
-  "explanation": "Dil. Doğru cevap: Dilde."
+  "explanation": "Tat alma tomurcukları dilde bulunur."
  },
  {
   "id": "fn2774",
@@ -261327,7 +261327,7 @@
    "Beyinde"
   ],
   "answer": 2,
-  "explanation": "Burun. Doğru cevap: Burun boşluğunda."
+  "explanation": "Koku alma hücreleri burun boşluğundadır."
  },
  {
   "id": "fn2775",
@@ -261342,7 +261342,7 @@
    "Tendon"
   ],
   "answer": 0,
-  "explanation": "Hareket. Doğru cevap: Eklem."
+  "explanation": "Kemiklerin birleştiği ve hareketi sağlayan yapı eklemdir."
  },
  {
   "id": "fn2776",
@@ -261357,7 +261357,7 @@
    "Kıkırdak"
   ],
   "answer": 3,
-  "explanation": "Kiriş. Doğru cevap: Tendon."
+  "explanation": "Kası kemiğe tendon (kiriş) bağlar."
  },
  {
   "id": "fn2777",
@@ -261372,7 +261372,7 @@
    "Kas"
   ],
   "answer": 1,
-  "explanation": "Bağ. Doğru cevap: Bağ (ligament)."
+  "explanation": "Kemikleri birbirine bağlayan yapı bağ (ligament) dokusudur."
  },
  {
   "id": "fn2778",
@@ -261387,7 +261387,7 @@
    "Çizgili, istemsiz"
   ],
   "answer": 4,
-  "explanation": "Kalp. Doğru cevap: Çizgili, istemsiz."
+  "explanation": "Kalp kası çizgili yapıdadır ama istemsiz çalışır."
  },
  {
   "id": "fn2779",
@@ -261402,7 +261402,7 @@
    "İskelet"
   ],
   "answer": 2,
-  "explanation": "Düz. Doğru cevap: Düz, istemsiz."
+  "explanation": "Bağırsak kası düz kastır; istemsiz çalışır."
  },
  {
   "id": "fn2780",
@@ -261417,7 +261417,7 @@
    "14"
   ],
   "answer": 2,
-  "explanation": "24 kaburga. Doğru cevap: 12."
+  "explanation": "İnsanda 12 çift (24 adet) kaburga vardır."
  },
  {
   "id": "fn2781",
@@ -261432,7 +261432,7 @@
    "250"
   ],
   "answer": 0,
-  "explanation": "206. Doğru cevap: 206."
+  "explanation": "Yetişkin insanda 206 kemik bulunur."
  },
  {
   "id": "fn2782",
@@ -261447,7 +261447,7 @@
    "28"
   ],
   "answer": 3,
-  "explanation": "Süt dişi. Doğru cevap: 20."
+  "explanation": "Süt dişleri 20 tanedir."
  },
  {
   "id": "fn2783",
@@ -261462,7 +261462,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "Yetişkin. Doğru cevap: 32."
+  "explanation": "Yetişkin insanda kalıcı diş sayısı 32'dir."
  },
  {
   "id": "fn2784",
@@ -261507,7 +261507,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "O3. Doğru cevap: 3."
+  "explanation": "Ozonun formülü O₃'tür; 3 atomludur."
  },
  {
   "id": "fn2787",
@@ -261522,7 +261522,7 @@
    "Azot"
   ],
   "answer": 3,
-  "explanation": "C. Doğru cevap: Karbon."
+  "explanation": "Elmas ve grafit karbonun allotroplarıdır."
  },
  {
   "id": "fn2788",
