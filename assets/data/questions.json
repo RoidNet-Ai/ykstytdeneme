@@ -271527,7 +271527,7 @@
    "Pinositoz"
   ],
   "answer": 4,
-  "explanation": "Sıvı alımı. Doğru cevap: Pinositoz."
+  "explanation": "Hücrenin sıvı damlacıklarını zarla sarıp içeri almasına pinositoz (hücre içmesi) denir."
  },
  {
   "id": "fn3455",
@@ -271542,7 +271542,7 @@
    "Osmoz"
   ],
   "answer": 3,
-  "explanation": "Salgılama. Doğru cevap: Ekzositoz."
+  "explanation": "Hücreden madde atılması ekzositozdur. Endositoz ise hücreye madde alımıdır."
  },
  {
   "id": "fn3456",
@@ -271557,7 +271557,7 @@
    "Bölünür"
   ],
   "answer": 3,
-  "explanation": "Osmoz. Doğru cevap: Su kaybedip büzülür."
+  "explanation": "Hipertonik ortamda hücre su kaybeder; hayvan hücresi büzülür."
  },
  {
   "id": "fn3457",
@@ -271602,7 +271602,7 @@
    "Hücre duvarı"
   ],
   "answer": 4,
-  "explanation": "Turgor. Doğru cevap: Hücre duvarı."
+  "explanation": "Bitki hücresinin dışındaki sert hücre duvarı, hipotonik ortamda hücrenin patlamasını önler."
  },
  {
   "id": "fn3460",
@@ -271647,7 +271647,7 @@
    "NADH"
   ],
   "answer": 1,
-  "explanation": "Su oluşur. Doğru cevap: Oksijen."
+  "explanation": "Oksijenli solunumda elektron taşıma zincirinin son elektron alıcısı oksijendir; oksijen suya indirgenir."
  },
  {
   "id": "fn3463",
@@ -271662,7 +271662,7 @@
    "36-38"
   ],
   "answer": 4,
-  "explanation": "Yaklaşık. Doğru cevap: 36-38."
+  "explanation": "Oksijenli solunumda bir glikozdan yaklaşık 36-38 ATP elde edilir."
  },
  {
   "id": "fn3464",
@@ -271677,7 +271677,7 @@
    "2"
   ],
   "answer": 4,
-  "explanation": "Glikoliz. Doğru cevap: 2."
+  "explanation": "Oksijensiz solunumda (glikoliz) bir glikozdan net 2 ATP kazanılır."
  },
  {
   "id": "fn3465",
@@ -271707,7 +271707,7 @@
    "Protein"
   ],
   "answer": 0,
-  "explanation": "Işıkla. Doğru cevap: CO2 ve H2O."
+  "explanation": "Fotosentezde girenler karbondioksit (CO2) ve sudur (H2O); ışık enerjisiyle glikoz ve oksijen oluşur."
  },
  {
   "id": "fn3467",
@@ -271767,7 +271767,7 @@
    "Siyanobakteri"
   ],
   "answer": 1,
-  "explanation": "Hazır besin. Doğru cevap: Mantar."
+  "explanation": "Mantarlar besinlerini hazır alır; heterotroftur. Bitki, alg ve siyanobakteri fotosentezle kendi besinini üretir."
  },
  {
   "id": "fn3471",
@@ -271782,7 +271782,7 @@
    "Bitkiler"
   ],
   "answer": 1,
-  "explanation": "Tek hücreli. Doğru cevap: Mantarlar."
+  "explanation": "Mayalar tek hücreli mantarlardır."
  },
  {
   "id": "fn3472",
@@ -271797,7 +271797,7 @@
    "Bakteriler"
   ],
   "answer": 4,
-  "explanation": "Prokaryot. Doğru cevap: Bakteriler."
+  "explanation": "Peptidoglikan, bakteri hücre duvarına özgüdür."
  },
  {
   "id": "fn3473",
@@ -271812,7 +271812,7 @@
    "40"
   ],
   "answer": 0,
-  "explanation": "A=T. Doğru cevap: 20."
+  "explanation": "DNA'da A, T ile eşleşir; A sayısı T sayısına eşittir. A 20 ise T de 20'dir."
  },
  {
   "id": "fn3474",
@@ -271827,7 +271827,7 @@
    "15"
   ],
   "answer": 2,
-  "explanation": "G=C. Doğru cevap: 30."
+  "explanation": "DNA'da G, C ile eşleşir; sayıları eşittir. G 30 ise C de 30'dur."
  },
  {
   "id": "fn3475",
@@ -271857,7 +271857,7 @@
    "Helyum"
   ],
   "answer": 3,
-  "explanation": "H. Doğru cevap: Hidrojen."
+  "explanation": "Hidrojen, bir proton ve bir elektrondan oluşur; en hafif elementtir."
  },
  {
   "id": "fn3477",
@@ -271902,7 +271902,7 @@
    "Gümüş"
   ],
   "answer": 0,
-  "explanation": "Kovalent ağ. Doğru cevap: Elmas."
+  "explanation": "Elmasta serbest elektron yoktur, elektriği iletmez. Grafit ve metaller iletir."
  },
  {
   "id": "fn3480",
@@ -271917,7 +271917,7 @@
    "Serbest elektronları vardır"
   ],
   "answer": 4,
-  "explanation": "Tabaka yapı. Doğru cevap: Serbest elektronları vardır."
+  "explanation": "Grafitte her karbonun bir elektronu serbesttir; bu serbest elektronlar akımı taşır."
  },
  {
   "id": "fn3481",
@@ -271947,7 +271947,7 @@
    "Şeker"
   ],
   "answer": 0,
-  "explanation": "Çok sert. Doğru cevap: Elmas."
+  "explanation": "Elmas, atomların kovalent bağlarla üç boyutlu ağ oluşturduğu kovalent ağ katısıdır."
  },
  {
   "id": "fn3483",
@@ -271992,7 +271992,7 @@
    "Donma"
   ],
   "answer": 2,
-  "explanation": "Kırağı. Doğru cevap: Kırağılaşma."
+  "explanation": "Gazın sıvı hâle geçmeden doğrudan katıya dönüşmesine kırağılaşma denir."
  },
  {
   "id": "fn3486",
@@ -272037,7 +272037,7 @@
    "Amonyak"
   ],
   "answer": 0,
-  "explanation": "44 g/mol. Doğru cevap: Karbondioksit."
+  "explanation": "Karbondioksidin mol kütlesi (44 g/mol) havanın ortalamasından (yaklaşık 29 g/mol) büyüktür; havadan ağırdır."
  },
  {
   "id": "fn3489",
@@ -272052,7 +272052,7 @@
    "SO2"
   ],
   "answer": 2,
-  "explanation": "4 g/mol. Doğru cevap: Helyum."
+  "explanation": "Helyumun mol kütlesi 4 g/mol'dür; havadan hafiftir."
  },
  {
   "id": "fn3490",
@@ -272097,7 +272097,7 @@
    "Hız"
   ],
   "answer": 3,
-  "explanation": "Yönü yoktur. Doğru cevap: Kütle."
+  "explanation": "Kütle yalnızca büyüklükle belirtilir; skalerdir. Kuvvet, ağırlık, yer değiştirme ve hız vektöreldir."
  },
  {
   "id": "fn3493",
@@ -272112,7 +272112,7 @@
    "Kuvvet"
   ],
   "answer": 4,
-  "explanation": "Yönü vardır. Doğru cevap: Kuvvet."
+  "explanation": "Kuvvet büyüklük ve yön gerektirir; vektöreldir. Sıcaklık, zaman, enerji ve kütle skalerdir."
  },
  {
   "id": "fn3494",
@@ -272157,7 +272157,7 @@
    "Süre / yer"
   ],
   "answer": 0,
-  "explanation": "Vektörel. Doğru cevap: Toplam yer değiştirme / toplam süre."
+  "explanation": "Ortalama hız, toplam yer değiştirmenin toplam süreye oranıdır."
  },
  {
   "id": "fn3497",
@@ -272172,7 +272172,7 @@
    "Hız × zaman"
   ],
   "answer": 1,
-  "explanation": "Skaler. Doğru cevap: Toplam yol / toplam süre."
+  "explanation": "Ortalama sürat, toplam yolun toplam süreye oranıdır."
  },
  {
   "id": "fn3498",
@@ -272187,7 +272187,7 @@
    "Önce azalır"
   ],
   "answer": 0,
-  "explanation": "v=gt. Doğru cevap: Düzgün artar."
+  "explanation": "Serbest düşmede ivme sabittir (g); bu yüzden hız her saniye aynı miktarda, düzgün artar."
  },
  {
   "id": "fn3499",
@@ -272202,7 +272202,7 @@
    "Aynı anda düşer"
   ],
   "answer": 4,
-  "explanation": "Aynı ivme. Doğru cevap: Aynı anda düşer."
+  "explanation": "Boşlukta hava direnci yoktur; tüy ve taş aynı ivmeyle düşer ve aynı anda yere ulaşır."
  },
  {
   "id": "fn3500",
@@ -272232,7 +272232,7 @@
    "Sonsuz"
   ],
   "answer": 2,
-  "explanation": "Yerçekimi. Doğru cevap: g (aşağı)."
+  "explanation": "Düşey atışta cisme yalnızca yer çekimi etki eder; en yüksek noktada hız sıfırdır ama ivme g'dir ve aşağı yönlüdür."
  },
  {
   "id": "fn3502",
@@ -272247,7 +272247,7 @@
    "Işık + ısı"
   ],
   "answer": 1,
-  "explanation": "Toplam. Doğru cevap: Kinetik + potansiyel enerji."
+  "explanation": "Mekanik enerji, kinetik ve potansiyel enerjilerin toplamıdır."
  },
  {
   "id": "fn3503",
@@ -272262,7 +272262,7 @@
    "Isıtmak"
   ],
   "answer": 3,
-  "explanation": "Pil. Doğru cevap: Gerilim sağlamak."
+  "explanation": "Üreteç (pil), devreye gerilim sağlar."
  },
  {
   "id": "fn3504",
@@ -272277,7 +272277,7 @@
    "Devreyi açıp kapatmayı"
   ],
   "answer": 4,
-  "explanation": "Kontrol. Doğru cevap: Devreyi açıp kapatmayı."
+  "explanation": "Anahtar devreyi açıp kapatarak akımın geçip geçmemesini belirler."
  },
  {
   "id": "fn3505",
@@ -272292,7 +272292,7 @@
    "Renge"
   ],
   "answer": 1,
-  "explanation": "P=VI. Doğru cevap: Güce."
+  "explanation": "Lambanın parlaklığı harcadığı elektrik gücüne bağlıdır."
  },
  {
   "id": "fn3506",
@@ -272307,7 +272307,7 @@
    "P = V·I"
   ],
   "answer": 4,
-  "explanation": "Watt. Doğru cevap: P = V·I."
+  "explanation": "Elektrik gücü, gerilim ile akımın çarpımıdır: P = V·I."
  },
  {
   "id": "fn3507",
@@ -272382,7 +272382,7 @@
    "Gaz taşımak"
   ],
   "answer": 0,
-  "explanation": "Nöron. Doğru cevap: Uyarıları iletmek."
+  "explanation": "Sinir dokusu, uyarıları algılar ve iletir."
  },
  {
   "id": "fn3512",
@@ -272397,7 +272397,7 @@
    "Odun"
   ],
   "answer": 2,
-  "explanation": "Büyüme. Doğru cevap: Meristem."
+  "explanation": "Bitkilerde bölünebilen doku meristemdir; büyümeyi sağlar."
  },
  {
   "id": "fn3513",
@@ -272412,7 +272412,7 @@
    "Kas"
   ],
   "answer": 0,
-  "explanation": "Bağ doku. Doğru cevap: Destek dokusu."
+  "explanation": "Kemik, hayvanlarda destek dokusunun bir türüdür."
  },
  {
   "id": "fn3514",
@@ -272427,7 +272427,7 @@
    "Ribozom"
   ],
   "answer": 0,
-  "explanation": "Enzim. Doğru cevap: Lizozom."
+  "explanation": "Lizozom, sindirim enzimleri taşır ve hücre içi sindirimi yapar."
  },
  {
   "id": "fn3515",
@@ -272442,7 +272442,7 @@
    "Bölünme"
   ],
   "answer": 1,
-  "explanation": "Depo. Doğru cevap: Madde depolar."
+  "explanation": "Koful, su, besin ve atık maddeleri depolar."
  },
  {
   "id": "fn3516",
@@ -272457,7 +272457,7 @@
    "Mitokondri"
   ],
   "answer": 3,
-  "explanation": "Plastit. Doğru cevap: Kloroplast."
+  "explanation": "Kloroplast bitki hücresine özgüdür; fotosentez burada yapılır."
  },
  {
   "id": "fn3517",
@@ -272487,7 +272487,7 @@
    "Ribozom"
   ],
   "answer": 4,
-  "explanation": "Tek organel. Doğru cevap: Ribozom."
+  "explanation": "Prokaryot hücrede zarlı organel yoktur; yalnızca ribozom bulunur."
  },
  {
   "id": "fn3519",
@@ -272592,7 +272592,7 @@
    "Kütle"
   ],
   "answer": 0,
-  "explanation": "Tür bağlı. Doğru cevap: Yoğunluk."
+  "explanation": "Yoğunluk maddenin ayırt edici özelliğidir. Kütle, hacim ve ağırlık madde miktarına bağlıdır."
  },
  {
   "id": "fn3526",
@@ -272622,7 +272622,7 @@
    "Artar"
   ],
   "answer": 3,
-  "explanation": "Saf madde. Doğru cevap: Sabit kalır."
+  "explanation": "Saf katı erirken sıcaklığı sabit kalır; ısı hâl değişimine harcanır."
  },
  {
   "id": "fn3528",
@@ -272637,7 +272637,7 @@
    "Artar"
   ],
   "answer": 0,
-  "explanation": "Saf madde. Doğru cevap: Sabit kalır."
+  "explanation": "Saf sıvı kaynarken sıcaklığı sabit kalır."
  },
  {
   "id": "fn3529",
@@ -272652,7 +272652,7 @@
    "Hep sabit"
   ],
   "answer": 1,
-  "explanation": "Aralık. Doğru cevap: Sabit kalmaz."
+  "explanation": "Karışımlar kaynarken sıcaklık sabit kalmaz; bileşenler farklı sıcaklıklarda kaynar."
  },
  {
   "id": "fn3530",
@@ -272667,7 +272667,7 @@
    "Sokrates"
   ],
   "answer": 2,
-  "explanation": "Bölünemez. Doğru cevap: Demokritos."
+  "explanation": "Atom fikrini ilk Yunan filozof Demokritos ortaya atmıştır."
  },
  {
   "id": "fn3531",
@@ -272682,7 +272682,7 @@
    "Thomson"
   ],
   "answer": 0,
-  "explanation": "19. yüzyıl. Doğru cevap: Dalton."
+  "explanation": "Modern atom kuramının kurucusu John Dalton'dır."
  },
  {
   "id": "fn3532",
@@ -272697,7 +272697,7 @@
    "Elektron yok"
   ],
   "answer": 2,
-  "explanation": "Katmanlar. Doğru cevap: Elektronlar belirli enerji düzeylerinde döner."
+  "explanation": "Bohr modeline göre elektronlar çekirdek çevresinde belirli enerjili yörüngelerde dolaşır."
  },
  {
   "id": "fn3533",
@@ -272727,7 +272727,7 @@
    "Na²⁻"
   ],
   "answer": 3,
-  "explanation": "Katyon. Doğru cevap: Na⁺."
+  "explanation": "Na bir elektron verir; proton sayısı elektrondan bir fazla olur ve Na⁺ iyonu oluşur."
  },
  {
   "id": "fn3535",
@@ -272742,7 +272742,7 @@
    "Cl²⁺"
   ],
   "answer": 0,
-  "explanation": "Anyon. Doğru cevap: Cl⁻."
+  "explanation": "Cl bir elektron alır; Cl⁻ iyonu oluşur."
  },
  {
   "id": "fn3536",
@@ -272757,7 +272757,7 @@
    "2"
   ],
   "answer": 4,
-  "explanation": "Yükü +2. Doğru cevap: 2."
+  "explanation": "2+ yük, atomun 2 elektron kaybettiğini gösterir."
  },
  {
   "id": "fn3537",
@@ -272772,7 +272772,7 @@
    "32 elektron"
   ],
   "answer": 3,
-  "explanation": "Kararlılık. Doğru cevap: Atomların 8 elektrona ulaşma eğilimini."
+  "explanation": "Oktet kuralına göre atomlar son katmanlarında 8 elektrona ulaşarak kararlı olur."
  },
  {
   "id": "fn3538",
@@ -272787,7 +272787,7 @@
    "Na"
   ],
   "answer": 2,
-  "explanation": "İki element. Doğru cevap: H2O."
+  "explanation": "H2O birden fazla atomdan oluşan bir molekül formülüdür. Diğerleri atom sembolüdür."
  },
  {
   "id": "fn3539",
@@ -272802,7 +272802,7 @@
    "He"
   ],
   "answer": 4,
-  "explanation": "Tek atomlu. Doğru cevap: He."
+  "explanation": "Helyum tek atomlu (atomik) bir gazdır. Diğerleri ikişer atomludur."
  },
  {
   "id": "fn3540",
@@ -272817,7 +272817,7 @@
    "He"
   ],
   "answer": 3,
-  "explanation": "İki atom. Doğru cevap: O2."
+  "explanation": "O2 iki atomdan oluştuğu için diatomik moleküldür. Fe, Ar, Ne ve He tek atomludur."
  },
  {
   "id": "fn3541",
@@ -272832,7 +272832,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "÷3,6. Doğru cevap: 10."
+  "explanation": "36 km/h = 36 · 1000 m / 3600 s = 10 m/s."
  },
  {
   "id": "fn3542",
@@ -272847,7 +272847,7 @@
    "Hız"
   ],
   "answer": 4,
-  "explanation": "Yer/zaman. Doğru cevap: Hız."
+  "explanation": "m/s, hız (ve sürat) biriminin SI karşılığıdır."
  },
  {
   "id": "fn3543",
@@ -272862,7 +272862,7 @@
    "m²"
   ],
   "answer": 1,
-  "explanation": "Uzunluk³. Doğru cevap: m³."
+  "explanation": "Hacmin SI birimi metreküptür (m³). Litre SI dışı birimdir."
  },
  {
   "id": "fn3544",
@@ -272877,7 +272877,7 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "1 dm³. Doğru cevap: 1000."
+  "explanation": "1 litre = 1 dm³ = 1000 cm³."
  },
  {
   "id": "fn3545",
@@ -272892,7 +272892,7 @@
    "kg/m³"
   ],
   "answer": 4,
-  "explanation": "Kütle/hacim. Doğru cevap: kg/m³."
+  "explanation": "Yoğunluk kütle/hacim olduğundan SI birimi kg/m³'tür."
  },
  {
   "id": "fn3546",
@@ -272907,7 +272907,7 @@
    "0,5"
   ],
   "answer": 2,
-  "explanation": "4 °C. Doğru cevap: 1."
+  "explanation": "Suyun yoğunluğu 4 °C'de yaklaşık 1 g/cm³'tür."
  },
  {
   "id": "fn3547",
@@ -272937,7 +272937,7 @@
    "Kasılıp düzleşir"
   ],
   "answer": 4,
-  "explanation": "Hacim artar. Doğru cevap: Kasılıp düzleşir."
+  "explanation": "Nefes alırken diyafram kasılır ve düzleşir; göğüs boşluğu genişler, hava içeri girer."
  },
  {
   "id": "fn3549",
