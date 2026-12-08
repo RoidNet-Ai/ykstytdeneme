@@ -248067,7 +248067,7 @@
    "600"
   ],
   "answer": 4,
-  "explanation": "G = m.g. Doğru cevap: 600."
+  "explanation": "Ağırlık G = m · g = 60 · 10 = 600 N."
  },
  {
   "id": "fn1891",
@@ -248112,7 +248112,7 @@
    "80"
   ],
   "answer": 2,
-  "explanation": "0,2 x 40. Doğru cevap: 8."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 0,2 · 40 = 8 g."
  },
  {
   "id": "fn1894",
@@ -248127,7 +248127,7 @@
    "160"
   ],
   "answer": 3,
-  "explanation": "2,5 x 32. Doğru cevap: 80."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 2,5 · 32 = 80 g."
  },
  {
   "id": "fn1895",
@@ -248142,7 +248142,7 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "88/44. Doğru cevap: 2."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 88 / 44 = 2 mol."
  },
  {
   "id": "fn1896",
@@ -248337,7 +248337,7 @@
    "66,7"
   ],
   "answer": 2,
-  "explanation": "F = P.A. Doğru cevap: 600."
+  "explanation": "Kuvvet F = P · A = 200 · 3 = 600 N."
  },
  {
   "id": "fn1909",
@@ -248352,7 +248352,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "m = G/g. Doğru cevap: 8."
+  "explanation": "Ağırlık G = m · g olduğundan m = G / g = 80 / 10 = 8 kg."
  },
  {
   "id": "fn1910",
@@ -248382,7 +248382,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "0,1 x 40. Doğru cevap: 4."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 0,1 · 40 = 4 g."
  },
  {
   "id": "fn1912",
@@ -248607,7 +248607,7 @@
    "140"
   ],
   "answer": 1,
-  "explanation": "m = G/g. Doğru cevap: 15."
+  "explanation": "Ağırlık G = m · g olduğundan m = G / g = 150 / 10 = 15 kg."
  },
  {
   "id": "fn1927",
@@ -248622,7 +248622,7 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "W = P.t. Doğru cevap: 400."
+  "explanation": "İş W = P · t = 40 · 10 = 400 J."
  },
  {
   "id": "fn1928",
@@ -248637,7 +248637,7 @@
    "0,2"
   ],
   "answer": 3,
-  "explanation": "a = Δv/t. Doğru cevap: 5."
+  "explanation": "İlk hız sıfır olduğundan hız değişimi 20 m/s'dir. İvme a = Δv / t = 20 / 4 = 5 m/s²."
  },
  {
   "id": "fn1929",
@@ -248727,7 +248727,7 @@
    "Şeker çözeltisi"
   ],
   "answer": 3,
-  "explanation": "İyon içerir. Doğru cevap: Tuzlu su."
+  "explanation": "Elektrik akımını iletmek için serbest hareket eden yüklü taneciklere (iyonlara) ihtiyaç vardır. Tuzlu su iyon içerdiği için akımı iyi iletir."
  },
  {
   "id": "fn1935",
@@ -248892,7 +248892,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "W = P.t. Doğru cevap: 300."
+  "explanation": "İş W = P · t = 60 · 5 = 300 J."
  },
  {
   "id": "fn1946",
@@ -249177,7 +249177,7 @@
    "1948"
   ],
   "answer": 0,
-  "explanation": "Ep = m.g.h. Doğru cevap: 1950."
+  "explanation": "Potansiyel enerji Ep = m · g · h = 13 · 10 · 15 = 1950 J."
  },
  {
   "id": "fn1965",
@@ -249192,7 +249192,7 @@
    "1,5"
   ],
   "answer": 0,
-  "explanation": "n = m / MA. Doğru cevap: 3."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 69 / 23 = 3 mol."
  },
  {
   "id": "fn1966",
@@ -249237,7 +249237,7 @@
    "2103"
   ],
   "answer": 0,
-  "explanation": "Ep = m.g.h. Doğru cevap: 2100."
+  "explanation": "Potansiyel enerji Ep = m · g · h = 14 · 10 · 15 = 2100 J."
  },
  {
   "id": "fn1969",
@@ -249252,7 +249252,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "n = m / MA. Doğru cevap: 6."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 264 / 44 = 6 mol."
  },
  {
   "id": "fn1970",
@@ -249342,7 +249342,7 @@
    "Urasil"
   ],
   "answer": 1,
-  "explanation": "A-T eşleşir. Doğru cevap: Timin."
+  "explanation": "DNA'da bazlar belirli çiftler halinde eşleşir: adenin (A) timin (T) ile, guanin (G) sitozin (C) ile."
  },
  {
   "id": "fn1976",
@@ -249567,7 +249567,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "0 °C. Doğru cevap: 0."
+  "explanation": "Suyun donma noktası normal basınçta 0 °C'dir."
  },
  {
   "id": "fn1991",
@@ -249657,7 +249657,7 @@
    "Nefron"
   ],
   "answer": 4,
-  "explanation": "Kanı süzer. Doğru cevap: Nefron."
+  "explanation": "Böbreğin yapısal ve işlevsel birimi nefrondur. Nefronlar kanı süzerek idrarı oluşturur."
  },
  {
   "id": "fn1997",
@@ -249762,7 +249762,7 @@
    "48"
   ],
   "answer": 2,
-  "explanation": "23 çift. Doğru cevap: 46."
+  "explanation": "İnsanın vücut hücrelerinde 46 kromozom, yani 23 çift kromozom bulunur."
  },
  {
   "id": "fn2004",
@@ -250182,7 +250182,7 @@
    "Hidrojen"
   ],
   "answer": 1,
-  "explanation": "CO2 oluşur. Doğru cevap: Karbondioksit."
+  "explanation": "Hücresel solunumda glikoz oksijenle parçalanır ve ürün olarak karbondioksit, su ile enerji açığa çıkar."
  },
  {
   "id": "fn2032",
@@ -250272,7 +250272,7 @@
    "Odun borusu"
   ],
   "answer": 0,
-  "explanation": "Floem. Doğru cevap: Soymuk borusu."
+  "explanation": "Bitkilerde yapraklarda üretilen organik besinleri taşıyan doku soymuk borusudur (floem)."
  },
  {
   "id": "fn2038",
@@ -250287,7 +250287,7 @@
    "Kütikula"
   ],
   "answer": 0,
-  "explanation": "Gözenek. Doğru cevap: Stoma."
+  "explanation": "Bitki yapraklarında gaz giriş çıkışı, alt yüzeyde çok bulunan stoma (gözenek) denilen yapılardan olur."
  },
  {
   "id": "fn2039",
@@ -250377,7 +250377,7 @@
    "KBr"
   ],
   "answer": 1,
-  "explanation": "Ametallerle. Doğru cevap: H2O."
+  "explanation": "Kovalent bağ, ametal atomlar arasında elektron ortaklaşmasıyla oluşur. H₂O'da hidrojen ve oksijen ametaldir; bu yüzden kovalent bağlıdır."
  },
  {
   "id": "fn2045",
@@ -250437,7 +250437,7 @@
    "Buharlaşma"
   ],
   "answer": 4,
-  "explanation": "Isı alır. Doğru cevap: Buharlaşma."
+  "explanation": "Bir maddenin sıvıdan gaza geçmesine buharlaşma denir. Bu olay ısı alarak gerçekleşir."
  },
  {
   "id": "fn2049",
@@ -250542,7 +250542,7 @@
    "Yer çekimi ivmesine"
   ],
   "answer": 4,
-  "explanation": "g. Doğru cevap: Yer çekimi ivmesine."
+  "explanation": "Serbest düşen cismin ivmesi, hava direnci ihmal edildiğinde yer çekimi ivmesine (g) eşittir."
  },
  {
   "id": "fn2056",
@@ -250677,7 +250677,7 @@
    "Dermis"
   ],
   "answer": 3,
-  "explanation": "Üst tabaka. Doğru cevap: Epidermis."
+  "explanation": "Derinin en dış tabakası epidermistir. Altında dermis ve deri altı yağ dokusu bulunur."
  },
  {
   "id": "fn2065",
@@ -250782,7 +250782,7 @@
    "Vajina"
   ],
   "answer": 0,
-  "explanation": "Ovaryum. Doğru cevap: Yumurtalık."
+  "explanation": "Yumurta hücresi (ovum) dişi üreme sisteminde yumurtalıkta (ovaryum) üretilir."
  },
  {
   "id": "fn2072",
@@ -250797,7 +250797,7 @@
    "Yumurtalıkta"
   ],
   "answer": 3,
-  "explanation": "Tüpte olur. Doğru cevap: Yumurta kanalında."
+  "explanation": "İnsanda döllenme, yumurta kanalında (tüpte) sperm ile yumurtanın birleşmesiyle olur."
  },
  {
   "id": "fn2073",
@@ -250902,7 +250902,7 @@
    "Hidrojen"
   ],
   "answer": 2,
-  "explanation": "CH4. Doğru cevap: Metan."
+  "explanation": "Doğal gazın ana bileşeni metandır (CH₄)."
  },
  {
   "id": "fn2080",
@@ -250947,7 +250947,7 @@
    "Tartarik asit"
   ],
   "answer": 0,
-  "explanation": "CH3COOH. Doğru cevap: Asetik asit."
+  "explanation": "Sirkenin ana bileşeni asetik asittir (CH₃COOH)."
  },
  {
   "id": "fn2083",
@@ -250962,7 +250962,7 @@
    "Sitrik asit"
   ],
   "answer": 4,
-  "explanation": "Sitrik asit. Doğru cevap: Sitrik asit."
+  "explanation": "Limonun ekşi tadı, içindeki sitrik asitten gelir."
  },
  {
   "id": "fn2084",
@@ -250977,7 +250977,7 @@
    "Su"
   ],
   "answer": 0,
-  "explanation": "Baziktir. Doğru cevap: Baz."
+  "explanation": "Çamaşır sodası sulu çözeltide pH'ı 7'den büyük bir çözelti oluşturur; bu yüzden bazik özellik gösterir."
  },
  {
   "id": "fn2085",
@@ -251007,7 +251007,7 @@
    "Litre"
   ],
   "answer": 3,
-  "explanation": "SI birimi. Doğru cevap: Mol."
+  "explanation": "Madde miktarının SI birimi moldür."
  },
  {
   "id": "fn2087",
@@ -251097,7 +251097,7 @@
    "Bağımsız"
   ],
   "answer": 2,
-  "explanation": "v = f.λ. Doğru cevap: Ters orantılı."
+  "explanation": "Dalga hızı v = f · λ bağıntısıyla bulunur. Aynı ortamda v sabit olduğundan frekans ile dalga boyu ters orantılıdır."
  },
  {
   "id": "fn2093",
@@ -251127,7 +251127,7 @@
    "Amper"
   ],
   "answer": 3,
-  "explanation": "Ω. Doğru cevap: Ohm."
+  "explanation": "Elektriksel direncin SI birimi ohm'dur (Ω)."
  },
  {
   "id": "fn2095",
@@ -251217,7 +251217,7 @@
    "Linne ve Lamarck"
   ],
   "answer": 0,
-  "explanation": "1953. Doğru cevap: Watson ve Crick."
+  "explanation": "DNA'nın çift sarmal yapısını 1953'te James Watson ve Francis Crick açıklamıştır."
  },
  {
   "id": "fn2101",
@@ -251292,7 +251292,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "Yarısı Aa. Doğru cevap: 1/2."
+  "explanation": "Aa x aa çaprazlamasında Aa bireyi A ve a gametleri verir, aa bireyi yalnızca a verir. Yavruların yarısı Aa, yarısı aa olur; Aa oranı 1/2'dir."
  },
  {
   "id": "fn2106",
@@ -251352,7 +251352,7 @@
    "Gövde"
   ],
   "answer": 2,
-  "explanation": "Simbiyoz. Doğru cevap: Baklagil kökleri."
+  "explanation": "Azotu bağlayan bakteriler baklagil bitkilerinin köklerindeki yumrularda bitkiyle ortak yaşar (simbiyoz)."
  },
  {
   "id": "fn2110",
@@ -251397,7 +251397,7 @@
    "54"
   ],
   "answer": 1,
-  "explanation": "2 x 18. Doğru cevap: 36."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 2 · 18 = 36 g."
  },
  {
   "id": "fn2113",
@@ -251412,7 +251412,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "12 + 32. Doğru cevap: 44."
+  "explanation": "CO₂'nin mol kütlesi 12 + 2 · 16 = 44 g/mol."
  },
  {
   "id": "fn2114",
@@ -251427,7 +251427,7 @@
    "14"
   ],
   "answer": 3,
-  "explanation": "12 + 4. Doğru cevap: 16."
+  "explanation": "CH₄'ün mol kütlesi 12 + 4 · 1 = 16 g/mol."
  },
  {
   "id": "fn2115",
@@ -251442,7 +251442,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "2 x 16. Doğru cevap: 32."
+  "explanation": "O₂'nin mol kütlesi 2 · 16 = 32 g/mol."
  },
  {
   "id": "fn2116",
@@ -251457,7 +251457,7 @@
    "42"
   ],
   "answer": 2,
-  "explanation": "2 x 14. Doğru cevap: 28."
+  "explanation": "N₂'nin mol kütlesi 2 · 14 = 28 g/mol."
  },
  {
   "id": "fn2117",
@@ -251472,7 +251472,7 @@
    "80"
   ],
   "answer": 2,
-  "explanation": "2 + 32 + 64. Doğru cevap: 98."
+  "explanation": "H₂SO₄'ün mol kütlesi 2 · 1 + 32 + 4 · 16 = 98 g/mol."
  },
  {
   "id": "fn2118",
@@ -251577,7 +251577,7 @@
    "Ekzotermik"
   ],
   "answer": 2,
-  "explanation": "Isı alır. Doğru cevap: Endotermik."
+  "explanation": "Çevreden ısı alan tepkimelere endotermik tepkime denir."
  },
  {
   "id": "fn2125",
@@ -251592,7 +251592,7 @@
    "Neon"
   ],
   "answer": 0,
-  "explanation": "O2 gerekir. Doğru cevap: Oksijen."
+  "explanation": "Yanma, bir maddenin oksijenle tepkimeye girmesidir. Bu yüzden yanma için oksijen gerekir."
  },
  {
   "id": "fn2126",
@@ -251667,7 +251667,7 @@
    "İşi"
   ],
   "answer": 2,
-  "explanation": "Eğim = hız. Doğru cevap: Hızı."
+  "explanation": "Konum-zaman grafiğinde doğrunun eğimi hızı verir."
  },
  {
   "id": "fn2131",
@@ -251682,7 +251682,7 @@
    "Sonsuzdur"
   ],
   "answer": 1,
-  "explanation": "Yön değişir. Doğru cevap: Sıfırdır."
+  "explanation": "Eğik atışta cisim yükselirken düşey hız azalır, tepe noktasında sıfır olur ve sonra yön değiştirip düşmeye başlar."
  },
  {
   "id": "fn2132",
@@ -251697,7 +251697,7 @@
    "Kuvvet / süre"
   ],
   "answer": 1,
-  "explanation": "I = F.t. Doğru cevap: Kuvvet x süre."
+  "explanation": "İtme, kuvvet ile kuvvetin etki ettiği sürenin çarpımıdır: I = F · t."
  },
  {
   "id": "fn2133",
@@ -251817,7 +251817,7 @@
    "Eşittir"
   ],
   "answer": 3,
-  "explanation": "Yüzer. Doğru cevap: Küçüktür."
+  "explanation": "Bir cisim sıvıda yüzüyorsa yoğunluğu sıvının yoğunluğundan küçüktür."
  },
  {
   "id": "fn2141",
@@ -251832,7 +251832,7 @@
    "Küçüktür"
   ],
   "answer": 1,
-  "explanation": "Batar. Doğru cevap: Büyüktür."
+  "explanation": "Bir cisim sıvıda batıyorsa yoğunluğu sıvının yoğunluğundan büyüktür."
  },
  {
   "id": "fn2142",
@@ -251847,7 +251847,7 @@
    "Yalnız hacim"
   ],
   "answer": 2,
-  "explanation": "C = m.c. Doğru cevap: Kütle ve öz ısı."
+  "explanation": "Isı sığası C = m · c formülüyle bulunur; cismin kütlesine ve özısısına bağlıdır."
  },
  {
   "id": "fn2143",
@@ -251907,7 +251907,7 @@
    "Lizozom"
   ],
   "answer": 1,
-  "explanation": "Granüllü ER. Doğru cevap: Ribozom."
+  "explanation": "Granüllü (kaba) endoplazmik retikulumun yüzeyinde protein yapan ribozomlar bulunur."
  },
  {
   "id": "fn2147",
@@ -251967,7 +251967,7 @@
    "Alg ve mantar"
   ],
   "answer": 4,
-  "explanation": "Simbiyoz. Doğru cevap: Alg ve mantar."
+  "explanation": "Likenler, alg (ya da siyanobakteri) ile mantarın simbiyoz yaşamasıyla oluşan canlılardır."
  },
  {
   "id": "fn2151",
@@ -251982,7 +251982,7 @@
    "Klorofil taşırlar"
   ],
   "answer": 4,
-  "explanation": "Klorofil. Doğru cevap: Klorofil taşırlar."
+  "explanation": "Algler klorofil taşıdıkları için ışık enerjisini kullanarak fotosentez yapar."
  },
  {
   "id": "fn2152",
@@ -251997,7 +251997,7 @@
    "Mantar"
   ],
   "answer": 1,
-  "explanation": "Odunlaşmaz. Doğru cevap: Otsu bitki."
+  "explanation": "Gövdesi odunlaşmayan, yeşil ve yumuşak kalan bitkilere otsu bitki denir."
  },
  {
   "id": "fn2153",
@@ -252102,7 +252102,7 @@
    "Hidrotropizma"
   ],
   "answer": 1,
-  "explanation": "Yerçekimi. Doğru cevap: Geotropizma."
+  "explanation": "Bitki kökünün yer çekimi yönünde büyümesine geotropizma denir."
  },
  {
   "id": "fn2160",
@@ -252132,7 +252132,7 @@
    "Klor"
   ],
   "answer": 4,
-  "explanation": "7A grubu. Doğru cevap: Klor."
+  "explanation": "Halojenler periyodik tablonun 7A grubundadır. Klor bu gruptadır."
  },
  {
   "id": "fn2162",
@@ -252147,7 +252147,7 @@
    "Alüminyum"
   ],
   "answer": 1,
-  "explanation": "2A grubu. Doğru cevap: Kalsiyum."
+  "explanation": "Toprak alkali metaller periyodik tablonun 2A grubundadır. Kalsiyum bu gruptadır."
  },
  {
   "id": "fn2163",
