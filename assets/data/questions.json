@@ -256467,7 +256467,7 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "Sekiz. Doğru cevap: 8."
+  "explanation": "Örümcekler eklem bacaklıların örümceksiler sınıfındandır ve 8 bacağı vardır."
  },
  {
   "id": "fn2451",
@@ -256482,7 +256482,7 @@
    "Balık"
   ],
   "answer": 0,
-  "explanation": "Kabuklu. Doğru cevap: Karides."
+  "explanation": "Karides, vücudu kitinli kabukla örtülü, bacakları eklemli olan eklem bacaklılardandır."
  },
  {
   "id": "fn2452",
@@ -256497,7 +256497,7 @@
    "Hava keseleri"
   ],
   "answer": 4,
-  "explanation": "Hafiflik. Doğru cevap: Hava keseleri."
+  "explanation": "Kuşlarda akciğerlere bağlı hava keseleri vücudu hafifletir ve solunumu destekler; bu da uçuşu kolaylaştırır."
  },
  {
   "id": "fn2453",
@@ -256512,7 +256512,7 @@
    "Solungaç"
   ],
   "answer": 4,
-  "explanation": "Suda. Doğru cevap: Solungaç."
+  "explanation": "Balıklar suda yaşar ve solunumu solungaçlarla yapar."
  },
  {
   "id": "fn2454",
@@ -256527,7 +256527,7 @@
    "Larva yalnız"
   ],
   "answer": 3,
-  "explanation": "Başkalaşım. Doğru cevap: İribaş."
+  "explanation": "Kurbağa yavrusuna iribaş denir. İribaş başkalaşım geçirerek yetişkin kurbağa olur."
  },
  {
   "id": "fn2455",
@@ -256557,7 +256557,7 @@
    "Virüsler"
   ],
   "answer": 0,
-  "explanation": "Klorofil. Doğru cevap: Algler."
+  "explanation": "Algler klorofil taşıdıkları için fotosentez yapabilir."
  },
  {
   "id": "fn2457",
@@ -256572,7 +256572,7 @@
    "Gen havuzu"
   ],
   "answer": 0,
-  "explanation": "Topluluk. Doğru cevap: Bir bölgedeki tüm popülasyonlar."
+  "explanation": "Komünite (topluluk), bir bölgede birlikte yaşayan tüm popülasyonların oluşturduğu bütündür."
  },
  {
   "id": "fn2458",
@@ -256587,7 +256587,7 @@
    "Bitki"
   ],
   "answer": 2,
-  "explanation": "Cansız. Doğru cevap: Sıcaklık."
+  "explanation": "Sıcaklık cansız bir etkendir; bu yüzden abiyotik faktördür."
  },
  {
   "id": "fn2459",
@@ -256602,7 +256602,7 @@
    "Sıcaklık"
   ],
   "answer": 0,
-  "explanation": "Canlı. Doğru cevap: Bitki."
+  "explanation": "Bitki canlıdır; bu yüzden biyotik faktördür."
  },
  {
   "id": "fn2460",
@@ -256632,7 +256632,7 @@
    "Nötr"
   ],
   "answer": 3,
-  "explanation": "Isı verir. Doğru cevap: Ekzotermik."
+  "explanation": "Yanma tepkimelerinde çevreye ısı verilir; bu yüzden ekzotermiktir."
  },
  {
   "id": "fn2462",
@@ -256647,7 +256647,7 @@
    "Endotermik"
   ],
   "answer": 4,
-  "explanation": "Enerji alır. Doğru cevap: Endotermik."
+  "explanation": "Fotosentezde ışık enerjisi alınır; enerji alan bu tepkime endotermiktir."
  },
  {
   "id": "fn2463",
@@ -256662,7 +256662,7 @@
    "Radyasyon"
   ],
   "answer": 0,
-  "explanation": "Çökelek. Doğru cevap: Çözünmeyen katı."
+  "explanation": "Çökelme tepkimesinde suda çözünmeyen bir katı oluşur ve çözeltinin dibine çöker."
  },
  {
   "id": "fn2464",
@@ -256677,7 +256677,7 @@
    "Tuz + su"
   ],
   "answer": 0,
-  "explanation": "CO2. Doğru cevap: Kabartma tozu + sirke."
+  "explanation": "Kabartma tozu (NaHCO₃) ile sirke karışınca CO₂ gazı çıkar ve köpürme gözlenir."
  },
  {
   "id": "fn2465",
@@ -256692,7 +256692,7 @@
    "Oksijen"
   ],
   "answer": 2,
-  "explanation": "CO2. Doğru cevap: Karbondioksit."
+  "explanation": "Fosil yakıtlar yandığında karbon içeriği oksijenle birleşerek karbondioksit (CO₂) oluşturur."
  },
  {
   "id": "fn2466",
@@ -256707,7 +256707,7 @@
    "Helyum"
   ],
   "answer": 1,
-  "explanation": "CO. Doğru cevap: Karbonmonoksit."
+  "explanation": "Oksijen yetersizse yanma eksik olur ve zehirli karbonmonoksit (CO) gazı oluşabilir."
  },
  {
   "id": "fn2467",
@@ -256737,7 +256737,7 @@
    "Uranyum"
   ],
   "answer": 4,
-  "explanation": "Radyoaktif. Doğru cevap: Uranyum."
+  "explanation": "Uranyum, kararsız çekirdeği nedeniyle ışıma yapan radyoaktif bir elementtir."
  },
  {
   "id": "fn2469",
@@ -256752,7 +256752,7 @@
    "Dalton"
   ],
   "answer": 4,
-  "explanation": "Atom kuramı. Doğru cevap: Dalton."
+  "explanation": "Atom kuramını bilimsel olarak ilk öneren kişi John Dalton'dur."
  },
  {
   "id": "fn2470",
@@ -256767,7 +256767,7 @@
    "Rutherford"
   ],
   "answer": 4,
-  "explanation": "Altın levha. Doğru cevap: Rutherford."
+  "explanation": "Atom çekirdeğini, altın levha deneyiyle Rutherford keşfetmiştir."
  },
  {
   "id": "fn2471",
@@ -256827,7 +256827,7 @@
    "19"
   ],
   "answer": 3,
-  "explanation": "54/3,6. Doğru cevap: 15."
+  "explanation": "km/h değeri m/s'ye çevrilirken 3,6'ya bölünür: 54 / 3,6 = 15 m/s."
  },
  {
   "id": "fn2475",
@@ -256842,7 +256842,7 @@
    "144"
   ],
   "answer": 0,
-  "explanation": "x = v.t. Doğru cevap: 72."
+  "explanation": "Yol x = v · t = 36 · 2 = 72 km."
  },
  {
   "id": "fn2476",
@@ -256857,7 +256857,7 @@
    "78"
   ],
   "answer": 3,
-  "explanation": "x/t. Doğru cevap: 40."
+  "explanation": "Ortalama hız v = x / t = 80 / 2 = 40 km/h."
  },
  {
   "id": "fn2477",
@@ -256872,7 +256872,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "x = v.t. Doğru cevap: 120."
+  "explanation": "Yol x = v · t = 12 · 10 = 120 m."
  },
  {
   "id": "fn2478",
@@ -256887,7 +256887,7 @@
    "25"
   ],
   "answer": 1,
-  "explanation": "v = a.t. Doğru cevap: 20."
+  "explanation": "Durgun halden başlayan cismin hızı v = a · t = 5 · 4 = 20 m/s."
  },
  {
   "id": "fn2479",
@@ -256902,7 +256902,7 @@
    "14"
   ],
   "answer": 2,
-  "explanation": "G = m.g. Doğru cevap: 40."
+  "explanation": "Ağırlık G = m · g = 4 · 10 = 40 N."
  },
  {
   "id": "fn2480",
@@ -256917,7 +256917,7 @@
    "900"
   ],
   "answer": 1,
-  "explanation": "m = G/g. Doğru cevap: 9."
+  "explanation": "Ağırlık G = m · g olduğundan m = G / g = 90 / 10 = 9 kg."
  },
  {
   "id": "fn2481",
@@ -256932,7 +256932,7 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "2πr. Doğru cevap: 12."
+  "explanation": "Çember çevresi 2πr formülüyle bulunur: 2 · 3 · 2 = 12 m."
  },
  {
   "id": "fn2482",
@@ -256947,7 +256947,7 @@
    "12"
   ],
   "answer": 2,
-  "explanation": "Toplam. Doğru cevap: 8."
+  "explanation": "Aynı yönlü kuvvetler toplanır: 6 + 2 = 8 N."
  },
  {
   "id": "fn2483",
@@ -256962,7 +256962,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "Fark. Doğru cevap: 4."
+  "explanation": "Zıt yönlü kuvvetlerde büyükten küçük çıkarılır: 6 − 2 = 4 N."
  },
  {
   "id": "fn2484",
@@ -256977,7 +256977,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "a = F/m. Doğru cevap: 5."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m = 100 / 20 = 5 m/s²."
  },
  {
   "id": "fn2485",
@@ -256992,7 +256992,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "I = V/R. Doğru cevap: 3."
+  "explanation": "Ohm yasasına göre I = V / R = 12 / 4 = 3 A."
  },
  {
   "id": "fn2486",
@@ -257007,7 +257007,7 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "V = I.R. Doğru cevap: 12."
+  "explanation": "Ohm yasasına göre V = I · R = 2 · 6 = 12 V."
  },
  {
   "id": "fn2487",
@@ -257022,7 +257022,7 @@
    "144"
   ],
   "answer": 3,
-  "explanation": "R = V/I. Doğru cevap: 4."
+  "explanation": "Ohm yasasına göre R = V / I = 24 / 6 = 4 Ω."
  },
  {
   "id": "fn2488",
@@ -257037,7 +257037,7 @@
    "110"
   ],
   "answer": 3,
-  "explanation": "P = V.I. Doğru cevap: 440."
+  "explanation": "Elektriksel güç P = V · I = 220 · 2 = 440 W."
  },
  {
   "id": "fn2489",
@@ -257052,7 +257052,7 @@
    "500"
   ],
   "answer": 4,
-  "explanation": "E = P.t. Doğru cevap: 500."
+  "explanation": "Enerji E = P · t = 100 · 5 = 500 Wh."
  },
  {
   "id": "fn2490",
@@ -257067,7 +257067,7 @@
    "800"
   ],
   "answer": 1,
-  "explanation": "Ep = G.h. Doğru cevap: 50."
+  "explanation": "Potansiyel enerji Ep = G · h olduğundan G = Ep / h = 200 / 4 = 50 N."
  },
  {
   "id": "fn2491",
@@ -257082,7 +257082,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "1/2 m v². Doğru cevap: 36."
+  "explanation": "Kinetik enerji Ek = ½ · m · v² = ½ · 2 · 36 = 36 J."
  },
  {
   "id": "fn2492",
@@ -257097,7 +257097,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "P = W/t. Doğru cevap: 20."
+  "explanation": "Güç P = W / t = 300 / 15 = 20 W."
  },
  {
   "id": "fn2493",
@@ -257112,7 +257112,7 @@
    "Plastitler"
   ],
   "answer": 2,
-  "explanation": "Tanıma. Doğru cevap: Glikoprotein ve reseptörler."
+  "explanation": "Hücre zarındaki glikoprotein ve reseptör moleküller, hücrelerin birbirini tanıması ve iletişim kurması için görev alır."
  },
  {
   "id": "fn2494",
@@ -257127,7 +257127,7 @@
    "Protein sentezi"
   ],
   "answer": 2,
-  "explanation": "Destek. Doğru cevap: Şekil ve hareket."
+  "explanation": "Hücre iskeleti, hücreye şekil ve destek verir; hücre içi madde ve organel hareketini sağlar."
  },
  {
   "id": "fn2495",
@@ -257217,7 +257217,7 @@
    "Bitki gövdesi"
   ],
   "answer": 1,
-  "explanation": "Kitin. Doğru cevap: Mantar duvarı ve böcek kabuğu."
+  "explanation": "Kitin, mantar hücre duvarında ve böceklerin dış iskeletinde (kabuğunda) bulunur."
  },
  {
   "id": "fn2501",
@@ -257232,7 +257232,7 @@
    "Gliserol ve yağ asidi"
   ],
   "answer": 4,
-  "explanation": "Yağ. Doğru cevap: Gliserol ve yağ asidi."
+  "explanation": "Yağlar, bir gliserol ve üç yağ asidinden oluşur."
  },
  {
   "id": "fn2502",
@@ -257247,7 +257247,7 @@
    "Gliserol"
   ],
   "answer": 1,
-  "explanation": "DNA/RNA. Doğru cevap: Nükleotid."
+  "explanation": "Nükleik asitlerin (DNA ve RNA) yapı taşı nükleotittir."
  },
  {
   "id": "fn2503",
@@ -257262,7 +257262,7 @@
    "Glikoz"
   ],
   "answer": 4,
-  "explanation": "Basit şeker. Doğru cevap: Glikoz."
+  "explanation": "Glikoz, tek şeker biriminden oluştuğu için monosakkarittir."
  },
  {
   "id": "fn2504",
@@ -257277,7 +257277,7 @@
    "Fruktoz"
   ],
   "answer": 2,
-  "explanation": "Laktoz. Doğru cevap: Laktoz."
+  "explanation": "Süt şekeri laktozdur."
  },
  {
   "id": "fn2505",
@@ -257292,7 +257292,7 @@
    "Maltoz"
   ],
   "answer": 1,
-  "explanation": "Sakkaroz. Doğru cevap: Sakkaroz."
+  "explanation": "Sofra şekeri sakkarozdur."
  },
  {
   "id": "fn2506",
@@ -257307,7 +257307,7 @@
    "Kuyruk yağı"
   ],
   "answer": 1,
-  "explanation": "Bitkisel. Doğru cevap: Zeytinyağı."
+  "explanation": "Zeytinyağı gibi bitkisel yağlar doymamış yağ asitlerince zengindir."
  },
  {
   "id": "fn2507",
@@ -257322,7 +257322,7 @@
    "Yumurta"
   ],
   "answer": 4,
-  "explanation": "Protein. Doğru cevap: Yumurta."
+  "explanation": "Yumurta, vücudun üretemediği temel (esansiyel) amino asitleri içeren bir protein kaynağıdır."
  },
  {
   "id": "fn2508",
@@ -257337,7 +257337,7 @@
    "Sodyum"
   ],
   "answer": 1,
-  "explanation": "Kemik. Doğru cevap: Kalsiyum."
+  "explanation": "Kemik yapısında kalsiyum mineralinin payı büyüktür; kemiklerin sağlamlığını kalsiyum sağlar."
  },
  {
   "id": "fn2509",
@@ -257367,7 +257367,7 @@
    "Demir"
   ],
   "answer": 1,
-  "explanation": "Guatr. Doğru cevap: İyot."
+  "explanation": "Tiroksin hormonunun yapımı için iyot gerekir. İyot eksikliğinde guatr görülür."
  },
  {
   "id": "fn2511",
@@ -257382,7 +257382,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "H2SO4. Doğru cevap: 2."
+  "explanation": "Sülfürik asidin formülü H₂SO₄'tür; 2 hidrojen atomu vardır."
  },
  {
   "id": "fn2512",
@@ -257397,7 +257397,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "2+1+4. Doğru cevap: 7."
+  "explanation": "H₂SO₄ molekülünde 2 H, 1 S ve 4 O vardır: 2 + 1 + 4 = 7 atom."
  },
  {
   "id": "fn2513",
@@ -257412,7 +257412,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "C+2O. Doğru cevap: 3."
+  "explanation": "CO₂ molekülünde 1 C ve 2 O vardır: toplam 3 atom."
  },
  {
   "id": "fn2514",
@@ -257427,7 +257427,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "6+12+6. Doğru cevap: 24."
+  "explanation": "C₆H₁₂O₆ molekülünde 6 C, 12 H ve 6 O vardır: 6 + 12 + 6 = 24 atom."
  },
  {
   "id": "fn2515",
@@ -257442,7 +257442,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "N+3H. Doğru cevap: 4."
+  "explanation": "NH₃ molekülünde 1 N ve 3 H vardır: toplam 4 atom."
  },
  {
   "id": "fn2516",
@@ -257457,7 +257457,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "2H+O. Doğru cevap: 3."
+  "explanation": "H₂O molekülünde 2 H ve 1 O vardır: toplam 3 atom."
  },
  {
   "id": "fn2517",
@@ -257472,7 +257472,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "Ca+2O+2H. Doğru cevap: 5."
+  "explanation": "Ca(OH)₂ formülünde 1 Ca, 2 O ve 2 H vardır: toplam 5 atom."
  },
  {
   "id": "fn2518",
@@ -257487,7 +257487,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "2+3. Doğru cevap: 5."
+  "explanation": "Al₂O₃ formülünde 2 Al ve 3 O vardır: toplam 5 atom."
  },
  {
   "id": "fn2519",
@@ -257502,7 +257502,7 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "2+3. Doğru cevap: 5."
+  "explanation": "Fe₂O₃ formülünde 2 Fe ve 3 O vardır: toplam 5 atom."
  },
  {
   "id": "fn2520",
@@ -257517,7 +257517,7 @@
    "3"
   ],
   "answer": 0,
-  "explanation": "Mg+2O+2H. Doğru cevap: 5."
+  "explanation": "Mg(OH)₂ formülünde 1 Mg, 2 O ve 2 H vardır: toplam 5 atom."
  },
  {
   "id": "fn2521",
@@ -257532,7 +257532,7 @@
    "17"
   ],
   "answer": 0,
-  "explanation": "2+16. Doğru cevap: 18."
+  "explanation": "H₂O'nun mol kütlesi 2 · 1 + 16 = 18 g/mol'dür; 1 mol 18 g gelir."
  },
  {
   "id": "fn2522",
@@ -257547,7 +257547,7 @@
    "9"
   ],
   "answer": 4,
-  "explanation": "0,5 x 18. Doğru cevap: 9."
+  "explanation": "H₂O'nun mol kütlesi 18 g/mol'dür. 0,5 mol için kütle 0,5 · 18 = 9 g."
  },
  {
   "id": "fn2523",
@@ -257562,7 +257562,7 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "4/2. Doğru cevap: 2."
+  "explanation": "H₂'nin mol kütlesi 2 g/mol'dür. Mol sayısı n = 4 / 2 = 2 mol."
  },
  {
   "id": "fn2524",
@@ -257577,7 +257577,7 @@
    "0,5"
   ],
   "answer": 1,
-  "explanation": "88/44. Doğru cevap: 2."
+  "explanation": "CO₂'nin mol kütlesi 44 g/mol'dür. Mol sayısı n = 88 / 44 = 2 mol."
  },
  {
   "id": "fn2525",
@@ -257592,7 +257592,7 @@
    "0,5"
   ],
   "answer": 4,
-  "explanation": "11,2/22,4. Doğru cevap: 0,5."
+  "explanation": "Normal şartlarda 1 mol gaz 22,4 L hacim kaplar. 11,2 L için mol sayısı 11,2 / 22,4 = 0,5 mol."
  },
  {
   "id": "fn2526",
@@ -257607,7 +257607,7 @@
    "Sabit erime noktası vardır"
   ],
   "answer": 2,
-  "explanation": "Karışım. Doğru cevap: Yapısındaki maddeler kendi özelliğini korur."
+  "explanation": "Karışımlarda bileşenler kimyasal olarak birleşmez; her madde kendi özelliğini korur."
  },
  {
   "id": "fn2527",
@@ -257637,7 +257637,7 @@
    "Sıfırlanır"
   ],
   "answer": 1,
-  "explanation": "n olur. Doğru cevap: Yarıya iner."
+  "explanation": "Mayoz bölünmede kromozom sayısı yarıya iner (2n → n). Üreme hücreleri böyle oluşur."
  },
  {
   "id": "fn2529",
@@ -257652,7 +257652,7 @@
    "Yarıya iner"
   ],
   "answer": 0,
-  "explanation": "2n korunur. Doğru cevap: Aynı kalır."
+  "explanation": "Mitoz bölünmede ana hücrenin kromozom sayısı yavru hücrelerde aynı kalır (2n korunur)."
  },
  {
   "id": "fn2530",
@@ -257667,7 +257667,7 @@
    "44"
   ],
   "answer": 1,
-  "explanation": "2n=46. Doğru cevap: 46."
+  "explanation": "İnsanın vücut hücrelerinde 2n = 46 kromozom bulunur."
  },
  {
   "id": "fn2531",
