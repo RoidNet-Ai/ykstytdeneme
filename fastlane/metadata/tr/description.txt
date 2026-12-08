@@ -11,7 +11,7 @@ NELER VAR?
 • Otomatik çalışma planı: sınav tarihine ve zayıf konularına göre bugünün görevleri
 • Günlük hedef ve isteğe bağlı günlük hatırlatıcı
 • Derse göre net analizi: Türkçe, Sosyal, Matematik ve Fen netlerini ayrı ayrı izle
-• Sürpriz yok: ücretsiz sürümde günde 1 deneme, Pro ile sınırsız; iptal iki dokunuş
+• Sürpriz yok: ücretsiz sürümde günde 25 soru ve 1 deneme, Pro ile sınırsız; iptal iki dokunuş
 • Net hesabı: 4 yanlış 1 doğruyu götürür kuralına göre
 • Yanlışlarım: yanlış yaptığın soruları tekrar çöz, doğru çözünce listeden çıksın
 • İstatistik: günlük çözüm sayın, doğru oranın ve konu konu ilerlemen
@@ -35,4 +35,4 @@ Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. Ö
 
 İlk sürümde 22043 soru var (5605 Türkçe, 6106 Sosyal, 2937 Matematik, 7395 Fen); yeni sorular güncellemelerle eklenecek.
 
-PRO (isteğe bağlı): Tüm reklamları kaldırır, sınırsız deneme sunar ve geliştirmeye destek olur. Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Ömür boyu Pro seçeneği tek seferlik satın alımdır. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Geliştirmeye destek paketi tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
+ÜCRETSİZ (reklamlı): her konunun ilk 20 sorusu açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme. PRO (isteğe bağlı): tüm soru bankası, sınırsız soru çözme ve deneme, yanlışları tekrar çözme, tüm reklamların kaldırılması ve geliştirmeye destek. Ömür boyu Pro seçeneği tek seferlik satın alımdır. Haftalık, aylık ve yıllık abonelikler dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir; ücret Apple Kimliği hesabından tahsil edilir ve abonelik App Store hesap ayarlarından iptal edilebilir. Geliştirmeye destek paketi tek seferlik satın alımdır. TYT deneme çözmeye bugün başla, netlerini adım adım yükselt.
