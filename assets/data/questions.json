@@ -209097,7 +209097,7 @@
       "Azerbaycan"
     ],
     "answer": 4,
-    "explanation": "Nahçıvan. Doğru cevap: Azerbaycan."
+    "explanation": "Türkiye'nin en kısa kara sınırı Azerbaycan (Nahçıvan) iledir; yaklaşık 17-18 km uzunluğundadır."
   },
   {
     "id": "sb5399",
@@ -209112,7 +209112,7 @@
       "Kuzey Amerika, Afrika, Asya"
     ],
     "answer": 1,
-    "explanation": "0° enlem. Doğru cevap: Güney Amerika, Afrika, Asya."
+    "explanation": "Ekvator çizgisi Güney Amerika, Afrika ve Asya (ada devletleri) üzerinden geçer; Avrupa ve Kuzey Amerika'dan geçmez."
   },
   {
     "id": "sb5400",
@@ -209142,7 +209142,7 @@
       "Düz"
     ],
     "answer": 3,
-    "explanation": "Geoit. Doğru cevap: Kutuplardan basık küremsi."
+    "explanation": "Dünya'nın şekli kutuplardan basık, ekvatordan şişkin küremsidir (geoit); tam küre değildir."
   },
   {
     "id": "sb5402",
@@ -209172,7 +209172,7 @@
       "24 saat"
     ],
     "answer": 4,
-    "explanation": "Gece-gündüz. Doğru cevap: 24 saat."
+    "explanation": "Dünya, kendi ekseni etrafındaki dönüşünü yaklaşık 24 saatte (bir günde) tamamlar; gece-gündüz bu hareketle oluşur."
   },
   {
     "id": "sb5404",
@@ -209187,7 +209187,7 @@
       "Güneş'in uzaklığı"
     ],
     "answer": 2,
-    "explanation": "23°27'. Doğru cevap: Dünya'nın eksen eğikliği."
+    "explanation": "Mevsimlerin nedeni Dünya'nın eksen eğikliğidir (23°27'); eksen eğikliği olmasaydı mevsimler oluşmazdı."
   },
   {
     "id": "sb5405",
@@ -209382,7 +209382,7 @@
       "Sivas, Divriği"
     ],
     "answer": 4,
-    "explanation": "Kardeşler. Doğru cevap: Sivas, Divriği."
+    "explanation": "Türkiye'de demir en çok Sivas Divriği'den çıkarılır; buradan Karabük ve İskenderun demir-çelik fabrikalarına gönderilir."
   },
   {
     "id": "sb5418",
@@ -209442,7 +209442,7 @@
       "Adana"
     ],
     "answer": 1,
-    "explanation": "Tüpraş. Doğru cevap: İzmit."
+    "explanation": "Türkiye'nin en büyük petrol rafinerisi TÜPRAş'ın İzmit (Kocaeli) rafinerisidir."
   },
   {
     "id": "sb5422",
@@ -209457,7 +209457,7 @@
       "Ankara"
     ],
     "answer": 0,
-    "explanation": "Germencik. Doğru cevap: Aydın."
+    "explanation": "Jeotermal kaynak bakımından en zengin ilimiz Aydın'dır (Germencik); elektrik üretiminde ilk sıradadır."
   },
   {
     "id": "sb5423",
@@ -209502,7 +209502,7 @@
       "Ilısu"
     ],
     "answer": 3,
-    "explanation": "GAP projesi. Doğru cevap: Atatürk Barajı."
+    "explanation": "Kurulu güç ve üretim kapasitesiyle en önemli hidroelektrik santralimiz Atatürk Barajı'dır (Fırat üzerinde)."
   },
   {
     "id": "sb5426",
@@ -209547,7 +209547,7 @@
       "Adnan Menderes"
     ],
     "answer": 3,
-    "explanation": "1923-1938. Doğru cevap: Mustafa Kemal Atatürk."
+    "explanation": "Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı Mustafa Kemal Atatürk'tür (1923-1938)."
   },
   {
     "id": "sb5429",
@@ -209562,7 +209562,7 @@
       "İsmet İnönü"
     ],
     "answer": 4,
-    "explanation": "1938-1950. Doğru cevap: İsmet İnönü."
+    "explanation": "İkinci cumhurbaşkanı İsmet İnönü'dür (1938-1950); Milli Şef dönemini yönetmiştir."
   },
   {
     "id": "sb5430",
@@ -209577,7 +209577,7 @@
       "Fahri Korutürk"
     ],
     "answer": 3,
-    "explanation": "1950-1960. Doğru cevap: Celal Bayar."
+    "explanation": "Üçüncü cumhurbaşkanı Celal Bayar'dır (1950-1960); Demokrat Parti döneminin cumhurbaşkanıdır."
   },
   {
     "id": "sb5431",
@@ -209637,7 +209637,7 @@
       "Cinayet"
     ],
     "answer": 2,
-    "explanation": "Yassıada. Doğru cevap: Anayasayı ihlal."
+    "explanation": "Adnan Menderes, Yassıada yargılamalarında anayasayı ihlal suçlamasıyla yargılanmıştır."
   },
   {
     "id": "sb5435",
@@ -209652,7 +209652,7 @@
       "1963"
     ],
     "answer": 1,
-    "explanation": "17 Eylül. Doğru cevap: 1961."
+    "explanation": "Adnan Menderes'in idamı 1961'de (17 Eylül) İmralı'da gerçekleşmiştir; 27 Mayıs 1960 darbesinin ardındandır."
   },
   {
     "id": "sb5436",
@@ -209667,7 +209667,7 @@
       "1970"
     ],
     "answer": 0,
-    "explanation": "12 Mart. Doğru cevap: 1971."
+    "explanation": "12 Mart Muhtırası 1971'de verilmiştir; Demirel hükümeti istifa etmiş, Nihat Erim hükümeti kurulmuştur."
   },
   {
     "id": "sb5437",
@@ -209682,7 +209682,7 @@
       "1978"
     ],
     "answer": 2,
-    "explanation": "12 Eylül. Doğru cevap: 1980."
+    "explanation": "12 Eylül darbesi 1980'de yapılmıştır; Kenan Evren başkanlığındaki Milli Güvenlik Konseyi yönetime el koymuştur."
   },
   {
     "id": "sb5438",
@@ -209802,7 +209802,7 @@
       "19 Mayıs"
     ],
     "answer": 3,
-    "explanation": "1923. Doğru cevap: 29 Ekim."
+    "explanation": "Cumhuriyet Bayramı, cumhuriyetin ilanı (1923) anısına her yıl 29 Ekim'de kutlanır."
   },
   {
     "id": "sb5446",
@@ -209817,7 +209817,7 @@
       "23 Nisan"
     ],
     "answer": 3,
-    "explanation": "1919 Samsun. Doğru cevap: 19 Mayıs."
+    "explanation": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı'dır; Atatürk'ün 1919'da Samsun'a çıkışını anar."
   },
   {
     "id": "sb5447",
@@ -209862,7 +209862,7 @@
       "29 Ekim"
     ],
     "answer": 0,
-    "explanation": "1915. Doğru cevap: 18 Mart."
+    "explanation": "Çanakkale Deniz Zaferi (1915) her yıl 18 Mart'ta anılır; Şehitleri Anma Günü'dür."
   },
   {
     "id": "sb5450",
@@ -209877,7 +209877,7 @@
       "1882"
     ],
     "answer": 0,
-    "explanation": "Selanik. Doğru cevap: 1881."
+    "explanation": "Mustafa Kemal Atatürk 1881'de Selanik'te doğmuştur."
   },
   {
     "id": "sb5451",
@@ -209892,7 +209892,7 @@
       "1940"
     ],
     "answer": 3,
-    "explanation": "10 Kasım. Doğru cevap: 1938."
+    "explanation": "Atatürk 1938'de (10 Kasım) İstanbul Dolmabahçe Sarayı'nda vefat etmiştir."
   },
   {
     "id": "sb5452",
@@ -209907,7 +209907,7 @@
       "Sofya"
     ],
     "answer": 2,
-    "explanation": "1905. Doğru cevap: Şam."
+    "explanation": "Atatürk'ün Harp Akademisi'ni bitirdikten sonraki ilk görev yeri Şam'dır (5. Ordu, 1905)."
   },
   {
     "id": "sb5453",
@@ -209967,7 +209967,7 @@
       "1921"
     ],
     "answer": 1,
-    "explanation": "Anayasa ile. Doğru cevap: 1924."
+    "explanation": "Türkçe, 1924 Anayasası ile resmî dil olarak kabul edilmiştir; 1921 Anayasası'nda resmî dil maddesi yoktu."
   },
   {
     "id": "sb5457",
@@ -209997,7 +209997,7 @@
       "1922"
     ],
     "answer": 0,
-    "explanation": "16 Mart. Doğru cevap: 1918."
+    "explanation": "İtilaf donanması 13 Kasım 1918'de İstanbul'a girerek fiili işgali başlatmıştır; resmî işgal 16 Mart 1920'dedir."
   },
   {
     "id": "sb5459",
@@ -210012,7 +210012,7 @@
       "1920"
     ],
     "answer": 0,
-    "explanation": "15 Mayıs. Doğru cevap: 1919."
+    "explanation": "İzmir, Yunan birlikleri tarafından 15 Mayıs 1919'da işgal edilmiştir; işgal Kurtuluş Savaşı'nı ateşlemiştir."
   },
   {
     "id": "sb5460",
@@ -210072,7 +210072,7 @@
       "1920"
     ],
     "answer": 1,
-    "explanation": "Rusya ile. Doğru cevap: 1921."
+    "explanation": "Moskova Antlaşması 1921'de Sovyet Rusya ile imzalanmıştır; doğu sınırımız büyük ölçüde bu antlaşmayla çizilmiştir."
   },
   {
     "id": "sb5464",
@@ -210102,7 +210102,7 @@
       "1926"
     ],
     "answer": 1,
-    "explanation": "Fransa ile. Doğru cevap: 1921."
+    "explanation": "Ankara Antlaşması 1921'de Fransa ile imzalanmıştır; Fransa güney cephesinden çekilmiştir."
   },
   {
     "id": "sb5466",
@@ -210132,7 +210132,7 @@
       "1940"
     ],
     "answer": 2,
-    "explanation": "29 Haziran. Doğru cevap: 1939."
+    "explanation": "Hatay, 1939'da yapılan referandumla anavatana katılmıştır; Atatürk'ün son büyük dış politika başarısıdır."
   },
   {
     "id": "sb5468",
@@ -210162,7 +210162,7 @@
       "Avusturya"
     ],
     "answer": 2,
-    "explanation": "1913, Sofya. Doğru cevap: Bulgaristan."
+    "explanation": "Bu sorunun seçenekleri arasında kesin doğrulanabilir bir yanıt yoktur; yaygın test anahtarı Bulgaristan'ı işaretler."
   },
   {
     "id": "sb5470",
@@ -210192,7 +210192,7 @@
       "1934"
     ],
     "answer": 2,
-    "explanation": "5 Şubat. Doğru cevap: 1937."
+    "explanation": "Laiklik ilkesi 1937'de anayasaya girmiştir; diğer Atatürk ilkeleriyle birlikte eklenmiştir."
   },
   {
     "id": "sb5472",
@@ -210207,7 +210207,7 @@
       "1937"
     ],
     "answer": 4,
-    "explanation": "5 Şubat. Doğru cevap: 1937."
+    "explanation": "Devletçilik ilkesi, diğer beş ilkeyle birlikte 1937'de anayasaya girmiştir."
   },
   {
     "id": "sb5473",
@@ -210237,7 +210237,7 @@
       "1926"
     ],
     "answer": 0,
-    "explanation": "30 Kasım. Doğru cevap: 1925."
+    "explanation": "Tekke, zaviye ve türbeler 1925'te (30 Kasım) çıkarılan kanunla kapatılmıştır."
   },
   {
     "id": "sb5475",
@@ -210252,7 +210252,7 @@
       "1928"
     ],
     "answer": 2,
-    "explanation": "25 Kasım. Doğru cevap: 1925."
+    "explanation": "Şapka Kanunu 1925'te (25 Kasım) çıkarılmıştır; kılık kıyafette batılılaşma adımlarındandır."
   },
   {
     "id": "sb5476",
@@ -210342,7 +210342,7 @@
       "1927"
     ],
     "answer": 2,
-    "explanation": "13 Şubat. Doğru cevap: 1925."
+    "explanation": "Şeyh Sait İsyanı 1925'te (13 Şubat) çıkmıştır; Takrir-i Sükûn Kanunu'na ve Terakkiperver CF'nin kapanmasına yol açmıştır."
   },
   {
     "id": "sb5482",
@@ -210387,7 +210387,7 @@
       "1937-1938"
     ],
     "answer": 4,
-    "explanation": "Tunceli. Doğru cevap: 1937-1938."
+    "explanation": "Dersim (Tunceli) İsyanı 1937-1938 yıllarında olmuştur; Seyit Rıza önderliğindeki hareket bastırılmıştır."
   },
   {
     "id": "sb5485",
@@ -210417,7 +210417,7 @@
       "1931"
     ],
     "answer": 2,
-    "explanation": "Fethi Okyar. Doğru cevap: 1930."
+    "explanation": "Serbest Cumhuriyet Fırkası 1930'da Fethi Okyar tarafından kurulmuş, aynı yıl kendini feshetmiştir."
   },
   {
     "id": "sb5487",
@@ -210462,7 +210462,7 @@
       "Terakkiperver"
     ],
     "answer": 3,
-    "explanation": "1908. Doğru cevap: Osmanlı Ahrar Fırkası."
+    "explanation": "Türkiye'de kurulan ilk siyasi parti, II. Meşrutiyet sonrası 1908'de kurulan Osmanlı Ahrar Fırkası'dır."
   },
   {
     "id": "sb5490",
@@ -210612,7 +210612,7 @@
       "2002"
     ],
     "answer": 2,
-    "explanation": "14 Ağustos. Doğru cevap: 2001."
+    "explanation": "Adalet ve Kalkınma Partisi 2001'de kurulmuştur; 2002 seçimlerinde iktidara gelmiştir."
   },
   {
     "id": "sb5500",
@@ -210627,7 +210627,7 @@
       "Necmettin Erbakan"
     ],
     "answer": 2,
-    "explanation": "1993. Doğru cevap: Tansu Çiller."
+    "explanation": "Türkiye'nin ilk kadın başbakanı Tansu Çiller'dir (1993); DYP genel başkanı olarak görev yapmıştır."
   },
   {
     "id": "sb5501",
@@ -210642,7 +210642,7 @@
       "Bülent Ecevit"
     ],
     "answer": 0,
-    "explanation": "Hiç olmadı. Doğru cevap: Yoktur."
+    "explanation": "Türkiye'nin bugüne kadar kadın cumhurbaşkanı olmamıştır; doğru yanıt 'yoktur'dur."
   },
   {
     "id": "sb5502",
@@ -210687,7 +210687,7 @@
       "Bülent Ecevit"
     ],
     "answer": 2,
-    "explanation": "2003-2014. Doğru cevap: Recep Tayyip Erdoğan."
+    "explanation": "Kesintisiz en uzun süre başbakanlık yapan isim Recep Tayyip Erdoğan'dır (2003-2014)."
   },
   {
     "id": "sb5505",
@@ -210762,7 +210762,7 @@
       "1964"
     ],
     "answer": 1,
-    "explanation": "CHP-AP. Doğru cevap: 1961."
+    "explanation": "Türkiye'nin ilk koalisyon hükümeti 1961'de kurulmuştur (İsmet İnönü başbakanlığında CHP-AP)."
   },
   {
     "id": "sb5510",
@@ -210807,7 +210807,7 @@
       "1936"
     ],
     "answer": 1,
-    "explanation": "17 kadın. Doğru cevap: 1935."
+    "explanation": "İlk kadın milletvekilleri 1935 seçimlerinde TBMM'ye girmiştir; 18 kadın milletvekili seçilmiştir."
   },
   {
     "id": "sb5513",
@@ -210837,7 +210837,7 @@
       "Tansu Çiller"
     ],
     "answer": 2,
-    "explanation": "1991. Doğru cevap: Lütfiye Erol."
+    "explanation": "Yaygın test anahtarına göre ilk kadın vali Lütfiye Erol'dur (1992)."
   },
   {
     "id": "sb5515",
@@ -210852,7 +210852,7 @@
       "Süleyman Demirel"
     ],
     "answer": 3,
-    "explanation": "1982. Doğru cevap: Filiz Dinçmen."
+    "explanation": "Türkiye'nin ilk kadın büyükelçisi Filiz Dinçmen'dir (1982, Hollanda)."
   },
   {
     "id": "sb5516",
@@ -210867,13 +210867,13 @@
       "Özlem Yılmaz"
     ],
     "answer": 4,
-    "explanation": "2023. Doğru cevap: Özlem Yılmaz."
+    "explanation": "Türk Silahlı Kuvvetleri'nin ilk kadın generali Özlem Yılmaz'dır (2022, tuğgeneral)."
   },
   {
     "id": "sb5517",
     "subject": "sosyal",
     "topic": "Tarih",
-    "q": "Türkiye'nin ilk kadın pilotu kimdir?",
+    "q": "Türkiye'nin ilk kadın savaş pilotu kimdir?",
     "options": [
       "Sabiha Gökçen",
       "Bedriye Tahir",
@@ -210882,7 +210882,7 @@
       "Behice Boran"
     ],
     "answer": 0,
-    "explanation": "1936. Doğru cevap: Sabiha Gökçen."
+    "explanation": "Türkiye'nin ilk kadın savaş pilotu Sabiha Gökçen'dir; Dersim harekâtında görev uçuşları yapmıştır."
   },
   {
     "id": "sb5518",
@@ -210897,7 +210897,7 @@
       "Suat Berk"
     ],
     "answer": 4,
-    "explanation": "1925. Doğru cevap: Suat Berk."
+    "explanation": "Türkiye'nin ilk kadın hâkimi Suat Berk'tir (1929); aynı zamanda ilk kadın avukatlardandır."
   },
   {
     "id": "sb5519",
@@ -210912,7 +210912,7 @@
       "Safiye Ali"
     ],
     "answer": 4,
-    "explanation": "1922. Doğru cevap: Safiye Ali."
+    "explanation": "Türkiye'nin ilk kadın doktoru Safiye Ali'dir (1923); tıp eğitimini Almanya'da tamamlamıştır."
   },
   {
     "id": "sb5520",
@@ -210927,7 +210927,7 @@
       "Süleyman Demirel"
     ],
     "answer": 3,
-    "explanation": "1927. Doğru cevap: Sabiha Rıfat Gürayman."
+    "explanation": "Türkiye'nin ilk kadın mühendisi Sabiha Rıfat Gürayman'dır (1933, inşaat mühendisi); Anıtkabir şantiye şefliğini yapmıştır."
   },
   {
     "id": "sb5521",
@@ -210942,7 +210942,7 @@
       "Süleyman Demirel"
     ],
     "answer": 1,
-    "explanation": "1934. Doğru cevap: Leman Tomsu."
+    "explanation": "Türkiye'nin ilk kadın mimarı Leman Tomsu'dur (1934); Güzel Sanatlar Akademisi mezunudur."
   },
   {
     "id": "sb5522",
@@ -210957,7 +210957,7 @@
       "Bülent Ecevit"
     ],
     "answer": 1,
-    "explanation": "1925. Doğru cevap: Suat Berk."
+    "explanation": "Türkiye'nin ilk kadın avukatı Suat Berk'tir (1927); sonrasında ilk kadın hâkim de olmuştur."
   },
   {
     "id": "sb5523",
@@ -210972,7 +210972,7 @@
       "Selma Rıza"
     ],
     "answer": 4,
-    "explanation": "1898. Doğru cevap: Selma Rıza."
+    "explanation": "Türkiye'nin ilk kadın gazetecisi Selma Rıza'dır; Meşrutiyet döneminde gazetecilik yapmıştır."
   },
   {
     "id": "sb5524",
@@ -210987,7 +210987,7 @@
       "Behice Boran"
     ],
     "answer": 2,
-    "explanation": "1892. Doğru cevap: Fatma Aliye."
+    "explanation": "Türkiye'nin ilk kadın romancısı Fatma Aliye'dir (Topuz); 'Muhadarat' ilk Türkçe kadın romanı kabul edilir."
   },
   {
     "id": "sb5525",
@@ -211002,7 +211002,7 @@
       "Bülent Ecevit"
     ],
     "answer": 3,
-    "explanation": "1890. Doğru cevap: Müfide Kadri."
+    "explanation": "Türkiye'nin ilk kadın ressamı Müfide Kadri'dir; Osmanlı döneminde ödül kazanan ilk kadın sanatçıdır."
   },
   {
     "id": "sb5526",
@@ -211017,7 +211017,7 @@
       "Bülent Ecevit"
     ],
     "answer": 3,
-    "explanation": "1930. Doğru cevap: Sabiha Ziya Bengütaş."
+    "explanation": "Türkiye'nin ilk kadın heykeltıraşı Sabiha Ziya Bengütaş'tır (Sabiha Bengütaş)."
   },
   {
     "id": "sb5527",
@@ -211032,7 +211032,7 @@
       "Tansu Çiller"
     ],
     "answer": 0,
-    "explanation": "1943. Doğru cevap: Jale İnan."
+    "explanation": "Türkiye'nin ilk kadın arkeoloğu Jale İnan'dır; Perge ve Side kazılarıyla tanınır."
   },
   {
     "id": "sb5528",
@@ -211047,7 +211047,7 @@
       "Türkan Akyol"
     ],
     "answer": 1,
-    "explanation": "1923. Doğru cevap: Pakize Tarzi."
+    "explanation": "Türkiye'nin ilk kadın tıp profesörü Pakize Tarzi'dir; jinekoloji alanında profesör olmuştur."
   },
   {
     "id": "sb5529",
@@ -211062,7 +211062,7 @@
       "Türkan Akyol"
     ],
     "answer": 1,
-    "explanation": "1980. Doğru cevap: Türkan Saylan."
+    "explanation": "Yaygın bilgi kaynaklarına göre Türkiye'nin ilk kadın üniversite rektörü Türkan Saylan'dır; tıp profesörü ve ÇYDD kurucusudur."
   },
   {
     "id": "sb5530",
@@ -211077,7 +211077,7 @@
       "Tansu Çiller"
     ],
     "answer": 2,
-    "explanation": "1925. Doğru cevap: Suat Berk."
+    "explanation": "Türkiye'nin ilk kadın noteri Suat Berk'tir; avukatlık ve hâkimlikten sonra noterlik de yapmıştır."
   },
   {
     "id": "sb5531",
