@@ -262752,7 +262752,7 @@
    "Pascal"
   ],
   "answer": 1,
-  "explanation": "J. Doğru cevap: Joule."
+  "explanation": "Enerjinin SI birimi joule'dür (J)."
  },
  {
   "id": "fn2870",
@@ -262767,7 +262767,7 @@
    "Volt"
   ],
   "answer": 0,
-  "explanation": "Ω. Doğru cevap: Ohm."
+  "explanation": "Elektrik direncinin birimi ohm'dur (Ω)."
  },
  {
   "id": "fn2871",
@@ -262782,7 +262782,7 @@
    "Newton"
   ],
   "answer": 1,
-  "explanation": "kg. Doğru cevap: Kilogram."
+  "explanation": "Kütlenin SI birimi kilogramdır (kg)."
  },
  {
   "id": "fn2872",
@@ -262797,7 +262797,7 @@
    "Yıl"
   ],
   "answer": 0,
-  "explanation": "s. Doğru cevap: Saniye."
+  "explanation": "Zamanın SI birimi saniyedir (s)."
  },
  {
   "id": "fn2873",
@@ -262812,7 +262812,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Kilo = 1000. Doğru cevap: 1000."
+  "explanation": "1 km = 1000 m."
  },
  {
   "id": "fn2874",
@@ -262827,7 +262827,7 @@
    "10000"
   ],
   "answer": 3,
-  "explanation": "Mili. Doğru cevap: 1000."
+  "explanation": "1 L = 1000 mL."
  },
  {
   "id": "fn2875",
@@ -262842,7 +262842,7 @@
    "Kütleyi"
   ],
   "answer": 3,
-  "explanation": "k. Doğru cevap: Yay sabitini."
+  "explanation": "Kuvvet-uzama grafiğinde eğim, yay sabitini (k) verir."
  },
  {
   "id": "fn2876",
@@ -262857,7 +262857,7 @@
    "Kuvvet"
   ],
   "answer": 4,
-  "explanation": "Yaylı. Doğru cevap: Kuvvet."
+  "explanation": "Dinamometre kuvveti ölçer."
  },
  {
   "id": "fn2877",
@@ -262872,7 +262872,7 @@
    "Sıcaklık"
   ],
   "answer": 1,
-  "explanation": "Basınç. Doğru cevap: Açık hava basıncı."
+  "explanation": "Barometre açık hava basıncını ölçer."
  },
  {
   "id": "fn2878",
@@ -262887,7 +262887,7 @@
    "Rüzgar"
   ],
   "answer": 3,
-  "explanation": "Nem. Doğru cevap: Nem."
+  "explanation": "Higrometre havadaki nemi ölçer."
  },
  {
   "id": "fn2879",
@@ -262902,7 +262902,7 @@
    "Sıcaklık"
   ],
   "answer": 0,
-  "explanation": "Rüzgar. Doğru cevap: Rüzgar hızı."
+  "explanation": "Anemometre rüzgar hızını ölçer."
  },
  {
   "id": "fn2880",
@@ -262917,7 +262917,7 @@
    "Sıcaklık"
   ],
   "answer": 0,
-  "explanation": "Deprem. Doğru cevap: Deprem dalgalarını."
+  "explanation": "Sismograf deprem dalgalarını kaydeder."
  },
  {
   "id": "fn2881",
@@ -262932,7 +262932,7 @@
    "Pusula"
   ],
   "answer": 3,
-  "explanation": "Gösterge. Doğru cevap: Hız göstergesi."
+  "explanation": "Araçlarda hızı hız göstergesi (kilometre saati) gösterir."
  },
  {
   "id": "fn2882",
@@ -262947,7 +262947,7 @@
    "Sistem"
   ],
   "answer": 3,
-  "explanation": "Temel birim. Doğru cevap: Hücre."
+  "explanation": "Hücre kuramına göre tüm canlılar hücrelerden oluşur."
  },
  {
   "id": "fn2883",
@@ -263007,7 +263007,7 @@
    "Ribozom"
   ],
   "answer": 0,
-  "explanation": "ATP. Doğru cevap: Mitokondri."
+  "explanation": "Hücrede enerji (ATP) üreten organel mitokondridir."
  },
  {
   "id": "fn2887",
@@ -263022,7 +263022,7 @@
    "Büyük koful"
   ],
   "answer": 0,
-  "explanation": "Bölünme. Doğru cevap: Sentrozom (sentriyol)."
+  "explanation": "Sentrozom (sentriyol) hayvan hücresinde bulunur; bitki hücresinde bulunmaz."
  },
  {
   "id": "fn2888",
@@ -263052,7 +263052,7 @@
    "Mitokondri"
   ],
   "answer": 0,
-  "explanation": "Bitkisel. Doğru cevap: Plastit."
+  "explanation": "Plastitler (kloroplast, lösoplast gibi) yalnızca bitki hücresinde bulunur."
  },
  {
   "id": "fn2890",
@@ -263082,7 +263082,7 @@
    "Nişasta"
   ],
   "answer": 4,
-  "explanation": "Depo. Doğru cevap: Nişasta."
+  "explanation": "Lösoplastlar nişasta depolar."
  },
  {
   "id": "fn2892",
@@ -263097,7 +263097,7 @@
    "Lizozom"
   ],
   "answer": 2,
-  "explanation": "Kontraktil. Doğru cevap: Koful."
+  "explanation": "Koful, hücrenin su dengesini düzenler."
  },
  {
   "id": "fn2893",
@@ -263127,7 +263127,7 @@
    "Nöron"
   ],
   "answer": 3,
-  "explanation": "Örtü. Doğru cevap: Epitel."
+  "explanation": "Epitel, hayvanlarda bir doku türüdür. Alveol, villus ve nefron organ yapılarıdır; nöron hücredir."
  },
  {
   "id": "fn2895",
@@ -263142,7 +263142,7 @@
    "Kan"
   ],
   "answer": 0,
-  "explanation": "Kas. Doğru cevap: Kas dokusu."
+  "explanation": "Hareketi kas dokusu sağlar."
  },
  {
   "id": "fn2896",
@@ -263157,7 +263157,7 @@
    "Bağ dokusu"
   ],
   "answer": 4,
-  "explanation": "Sıvı bağ. Doğru cevap: Bağ dokusu."
+  "explanation": "Kan, sıvı bir bağ dokusudur."
  },
  {
   "id": "fn2897",
@@ -263172,7 +263172,7 @@
    "Destek doku"
   ],
   "answer": 4,
-  "explanation": "Destek. Doğru cevap: Destek doku."
+  "explanation": "Kemik, destek dokuya girer."
  },
  {
   "id": "fn2898",
@@ -263187,7 +263187,7 @@
    "Hücre"
   ],
   "answer": 3,
-  "explanation": "Organ. Doğru cevap: Organ."
+  "explanation": "Birden fazla dokunun birleşmesiyle organ oluşur."
  },
  {
   "id": "fn2899",
@@ -263217,7 +263217,7 @@
    "Gelişme"
   ],
   "answer": 2,
-  "explanation": "Denge. Doğru cevap: İç dengenin korunması."
+  "explanation": "Homeostazi, vücut iç dengesinin korunmasıdır."
  },
  {
   "id": "fn2901",
@@ -263232,7 +263232,7 @@
    "Uyuyarak"
   ],
   "answer": 2,
-  "explanation": "Düzenleme. Doğru cevap: Terleme ve titreme ile."
+  "explanation": "Vücut sıcaklığı terleme ve titreme gibi mekanizmalarla dengelenir."
  },
  {
   "id": "fn2902",
@@ -263247,7 +263247,7 @@
    "gram"
   ],
   "answer": 2,
-  "explanation": "Atom. Doğru cevap: akb."
+  "explanation": "Atom kütle birimi akb'dir (atomik kütle birimi)."
  },
  {
   "id": "fn2903",
@@ -263262,7 +263262,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "Avogadro. Doğru cevap: 6,02 x 10²³."
+  "explanation": "1 mol maddede 6,02 × 10²³ tanecik vardır (Avogadro sayısı)."
  },
  {
   "id": "fn2904",
@@ -263277,7 +263277,7 @@
    "Hidrojen"
   ],
   "answer": 4,
-  "explanation": "Balonlarda. Doğru cevap: Hidrojen."
+  "explanation": "Hidrojen, havadan çok daha hafif bir gazdır."
  },
  {
   "id": "fn2905",
@@ -263292,7 +263292,7 @@
    "Yanıcı"
   ],
   "answer": 0,
-  "explanation": "Güvenli. Doğru cevap: Havadan hafif ve yanmaz."
+  "explanation": "Helyum havadan hafif ve yanmayan bir gazdır; bu yüzden balonlarda kullanılır."
  },
  {
   "id": "fn2906",
@@ -263337,7 +263337,7 @@
    "Teflon"
   ],
   "answer": 3,
-  "explanation": "Bitkisel. Doğru cevap: Pamuk."
+  "explanation": "Pamuk, bitkisel kaynaklı doğal bir liftir."
  },
  {
   "id": "fn2909",
@@ -263352,7 +263352,7 @@
    "Tuz"
   ],
   "answer": 0,
-  "explanation": "SiO2. Doğru cevap: Kum (silis)."
+  "explanation": "Cam, kum (silis) ile soda ve kireç taşının eritilmesiyle yapılır."
  },
  {
   "id": "fn2910",
@@ -263367,7 +263367,7 @@
    "Cam"
   ],
   "answer": 3,
-  "explanation": "İnşaat. Doğru cevap: Kireç taşı ve kil."
+  "explanation": "Çimento, kireç taşı ve kilin pişirilip öğütülmesiyle yapılır."
  },
  {
   "id": "fn2911",
@@ -263382,7 +263382,7 @@
    "Kalkopirit"
   ],
   "answer": 3,
-  "explanation": "Boksit. Doğru cevap: Boksit."
+  "explanation": "Alüminyumun cevheri boksittir."
  },
  {
   "id": "fn2912",
@@ -263397,7 +263397,7 @@
    "Galen"
   ],
   "answer": 1,
-  "explanation": "Fe2O3. Doğru cevap: Hematit."
+  "explanation": "Hematit, demirin cevherlerinden biridir."
  },
  {
   "id": "fn2913",
@@ -263412,7 +263412,7 @@
    "Hematit"
   ],
   "answer": 3,
-  "explanation": "Bakır. Doğru cevap: Kalkopirit."
+  "explanation": "Bakırın cevheri kalkopirittir."
  },
  {
   "id": "fn2914",
@@ -263427,7 +263427,7 @@
    "Altın"
   ],
   "answer": 0,
-  "explanation": "Koruma. Doğru cevap: Çinko."
+  "explanation": "Galvanizlemede demir çinko ile kaplanır."
  },
  {
   "id": "fn2915",
@@ -263442,7 +263442,7 @@
    "Isı"
   ],
   "answer": 3,
-  "explanation": "Koruma. Doğru cevap: Boyama."
+  "explanation": "Boyama, metali oksijen ve nemle temastan koruyarak oksitlenmeyi azaltır."
  },
  {
   "id": "fn2916",
@@ -263457,7 +263457,7 @@
    "Hız"
   ],
   "answer": 2,
-  "explanation": "pH. Doğru cevap: Asitlik/bazlık."
+  "explanation": "pH kağıdı, çözeltinin asitlik veya bazlığını gösterir."
  },
  {
   "id": "fn2917",
@@ -263472,7 +263472,7 @@
    "Dik doğru"
   ],
   "answer": 0,
-  "explanation": "Hız sabit. Doğru cevap: Zaman eksenine paralel doğru."
+  "explanation": "Sabit hızlı harekette hız zamanla değişmez; hız-zaman grafiği zaman eksenine paralel doğrudur."
  },
  {
   "id": "fn2918",
@@ -263487,7 +263487,7 @@
    "Daire"
   ],
   "answer": 1,
-  "explanation": "Eğim ivme. Doğru cevap: Eğimli doğru."
+  "explanation": "Sabit ivmeli harekette hız zamanla düzgün değişir; hız-zaman grafiği eğimli doğrudur."
  },
  {
   "id": "fn2919",
@@ -263502,7 +263502,7 @@
    "-5"
   ],
   "answer": 4,
-  "explanation": "Yavaşlama. Doğru cevap: -5."
+  "explanation": "a = (v − v₀) / t = (0 − 20) / 4 = −5 m/s²."
  },
  {
   "id": "fn2920",
@@ -263517,7 +263517,7 @@
    "30"
   ],
   "answer": 0,
-  "explanation": "10+10. Doğru cevap: 20."
+  "explanation": "v = v₀ + a · t = 10 + 5 · 2 = 20 m/s."
  },
  {
   "id": "fn2921",
@@ -263532,7 +263532,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "1/2·2·25. Doğru cevap: 25."
+  "explanation": "x = ½ · a · t² = ½ · 2 · 25 = 25 m."
  },
  {
   "id": "fn2922",
@@ -263547,7 +263547,7 @@
    "Hızlanır"
   ],
   "answer": 2,
-  "explanation": "Denge. Doğru cevap: Hareket durumunu korur."
+  "explanation": "Bileşke kuvvet sıfırsa cisim hareket durumunu korur (durur ya da sabit hızla gider)."
  },
  {
   "id": "fn2923",
@@ -263562,7 +263562,7 @@
    "Serbest düşme"
   ],
   "answer": 2,
-  "explanation": "Denge. Doğru cevap: Statik denge."
+  "explanation": "Dengelenmiş kuvvetler altında duran cisim statik dengededir."
  },
  {
   "id": "fn2924",
@@ -263577,7 +263577,7 @@
    "Sıfır"
   ],
   "answer": 4,
-  "explanation": "cos90 = 0. Doğru cevap: Sıfır."
+  "explanation": "Kuvvet ile yer değiştirme dik olduğunda W = F · x · cos 90° = 0."
  },
  {
   "id": "fn2925",
@@ -263592,7 +263592,7 @@
    "Hız"
   ],
   "answer": 1,
-  "explanation": "P = W/t. Doğru cevap: Birim zamanda yapılan iş."
+  "explanation": "Güç, birim zamanda yapılan iştir: P = W / t."
  },
  {
   "id": "fn2926",
@@ -263607,7 +263607,7 @@
    "Yararlı enerjinin toplam enerjiye oranı"
   ],
   "answer": 4,
-  "explanation": "Oran. Doğru cevap: Yararlı enerjinin toplam enerjiye oranı."
+  "explanation": "Verim, yararlı enerjinin toplam enerjiye oranıdır."
  },
  {
   "id": "fn2927",
@@ -263637,7 +263637,7 @@
    "Sıcaklığa"
   ],
   "answer": 3,
-  "explanation": "mgh. Doğru cevap: Yüksekliğe ve kütleye."
+  "explanation": "Potansiyel enerji Ep = m · g · h; kütleye ve yüksekliğe bağlıdır."
  },
  {
   "id": "fn2929",
@@ -263652,7 +263652,7 @@
    "100"
   ],
   "answer": 4,
-  "explanation": "2·10·5. Doğru cevap: 100."
+  "explanation": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
  },
  {
   "id": "fn2930",
@@ -263667,7 +263667,7 @@
    "Sıcaklığa"
   ],
   "answer": 1,
-  "explanation": "1/2mv². Doğru cevap: Kütleye ve hızın karesine."
+  "explanation": "Kinetik enerji Ek = ½ · m · v²; kütleye ve hızın karesine bağlıdır."
  },
  {
   "id": "fn2931",
@@ -263682,7 +263682,7 @@
    "Sıfırdır"
   ],
   "answer": 1,
-  "explanation": "Korunum. Doğru cevap: Korunur."
+  "explanation": "Sürtünmesiz ortamda mekanik enerji korunur."
  },
  {
   "id": "fn2932",
@@ -263697,7 +263697,7 @@
    "Akımı artırmak"
   ],
   "answer": 2,
-  "explanation": "Anahtar. Doğru cevap: Devreyi açıp kapatmak."
+  "explanation": "Anahtar devreyi açıp kapatır."
  },
  {
   "id": "fn2933",
@@ -263712,7 +263712,7 @@
    "Daha az akım"
   ],
   "answer": 3,
-  "explanation": "Paralel. Doğru cevap: Biri sönse diğerleri yanar."
+  "explanation": "Paralel bağlı ampullerden biri sönse diğerleri yanmaya devam eder."
  },
  {
   "id": "fn2934",
@@ -263727,7 +263727,7 @@
    "Manyetik"
   ],
   "answer": 3,
-  "explanation": "AC. Doğru cevap: Alternatif akım."
+  "explanation": "Evlerde alternatif akım (AC) kullanılır."
  },
  {
   "id": "fn2935",
@@ -263742,7 +263742,7 @@
    "Manyetik"
   ],
   "answer": 2,
-  "explanation": "DC. Doğru cevap: Doğru akım."
+  "explanation": "Pil doğru akım (DC) verir."
  },
  {
   "id": "fn2936",
@@ -263757,7 +263757,7 @@
    "Akım üretmek"
   ],
   "answer": 3,
-  "explanation": "Dönüştürür. Doğru cevap: Gerilimi değiştirmek."
+  "explanation": "Transformatör alternatif akımda gerilimi değiştirir (yükseltir veya düşürür)."
  },
  {
   "id": "fn2937",
@@ -263787,7 +263787,7 @@
    "Ses → ısı"
   ],
   "answer": 1,
-  "explanation": "Dinamo. Doğru cevap: Hareket → elektrik."
+  "explanation": "Jeneratör hareket enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn2939",
@@ -263802,7 +263802,7 @@
    "Ses → ısı"
   ],
   "answer": 1,
-  "explanation": "Motor. Doğru cevap: Elektrik → hareket."
+  "explanation": "Elektrik motoru elektrik enerjisini hareket enerjisine çevirir."
  },
  {
   "id": "fn2940",
