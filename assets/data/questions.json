@@ -165762,13 +165762,13 @@
    "V"
   ],
   "answer": 4,
-  "explanation": "V vadi. Doğru cevap: V."
+  "explanation": "Akarsu vadisi V şeklindedir; buzul vadisi ise U şeklindedir."
  },
  {
   "id": "sb2510",
   "subject": "sosyal",
   "topic": "Coğrafya",
-  "q": "Dünya'nın katmanlarından en dıştakine ne denir?",
+  "q": "Dünya'nın iç katmanlarından en dıştakine ne denir?",
   "options": [
    "Çekirdek",
    "Atmosfer",
@@ -165777,7 +165777,7 @@
    "Manto"
   ],
   "answer": 3,
-  "explanation": "Kabuk. Doğru cevap: Yer kabuğu."
+  "explanation": "Dünya'nın iç yapısında en dış katman yer kabuğudur; altında manto, en içte çekirdek bulunur."
  },
  {
   "id": "sb2511",
@@ -165792,7 +165792,7 @@
    "Su küre"
   ],
   "answer": 1,
-  "explanation": "İç. Doğru cevap: Çekirdek."
+  "explanation": "Dünya'nın iç yapısı dıştan içe kabuk, manto ve çekirdektir; mantonun altında çekirdek bulunur."
  },
  {
   "id": "sb2512",
@@ -165822,7 +165822,7 @@
    "Stratosfer"
   ],
   "answer": 4,
-  "explanation": "UV tutar. Doğru cevap: Stratosfer."
+  "explanation": "Ozon tabakası stratosferde yer alır."
  },
  {
   "id": "sb2514",
@@ -165837,7 +165837,7 @@
    "Cephesel"
   ],
   "answer": 1,
-  "explanation": "Yamaç. Doğru cevap: Yamaç yağışı."
+  "explanation": "Dağ yamaçlarında nemli havanın yükselmesiyle oluşan yağışa yamaç (orografik) yağışı denir."
  },
  {
   "id": "sb2515",
@@ -165852,7 +165852,7 @@
    "Gece"
   ],
   "answer": 3,
-  "explanation": "Isınma. Doğru cevap: Ekvator ve yaz öğleden sonra."
+  "explanation": "Konveksiyonel yağış, ısınan havanın yükselmesiyle oluşur; Ekvator'da ve yaz öğleden sonralarında görülür."
  },
  {
   "id": "sb2516",
@@ -165867,7 +165867,7 @@
    "Kırağı"
   ],
   "answer": 3,
-  "explanation": "Buz. Doğru cevap: Katı yağış."
+  "explanation": "Dolu, buz tanecikleri halinde düşen katı yağıştır."
  },
  {
   "id": "sb2517",
@@ -165882,7 +165882,7 @@
    "Asur"
   ],
   "answer": 1,
-  "explanation": "Granikos. Doğru cevap: Pers."
+  "explanation": "Büyük İskender, Pers İmparatorluğu'nu yenerek Doğu'ya ilerlemiştir."
  },
  {
   "id": "sb2518",
@@ -165897,13 +165897,13 @@
    "Sokrates"
   ],
   "answer": 3,
-  "explanation": "Filozof. Doğru cevap: Aristoteles."
+  "explanation": "Büyük İskender'in öğretmeni Aristoteles'tir."
  },
  {
   "id": "sb2519",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Atina'da demokrasiyi geliştiren kimdir?",
+  "q": "Atina demokrasisinin kurucusu sayılan kişi kimdir?",
   "options": [
    "Perikles",
    "İskender",
@@ -165912,7 +165912,7 @@
    "Platon"
   ],
   "answer": 3,
-  "explanation": "MÖ 6. yy. Doğru cevap: Kleisthenes."
+  "explanation": "Atina demokrasisinin kurucusu sayılan kişi Kleisthenes'tir."
  },
  {
   "id": "sb2520",
@@ -165927,7 +165927,7 @@
    "Denizcilik"
   ],
   "answer": 3,
-  "explanation": "Askeri. Doğru cevap: Askeri yaşam."
+  "explanation": "Sparta, askerî yaşamı ve sıkı disipliniyle bilinir."
  },
  {
   "id": "sb2521",
@@ -165942,7 +165942,7 @@
    "Yunan ve Pers"
   ],
   "answer": 4,
-  "explanation": "MÖ 490. Doğru cevap: Yunan ve Pers."
+  "explanation": "Marathon Savaşı (MÖ 490) Yunanlılar ile Persler arasında yapılmıştır."
  },
  {
   "id": "sb2522",
@@ -165957,7 +165957,7 @@
    "Pön Savaşları"
   ],
   "answer": 4,
-  "explanation": "Hannibal. Doğru cevap: Pön Savaşları."
+  "explanation": "Roma ile Kartaca arasındaki savaşlara Pön Savaşları denir."
  },
  {
   "id": "sb2523",
@@ -165987,7 +165987,7 @@
    "Mısır"
   ],
   "answer": 4,
-  "explanation": "Firavun. Doğru cevap: Mısır."
+  "explanation": "Piramitler Eski Mısır uygarlığına aittir."
  },
  {
   "id": "sb2525",
@@ -166002,7 +166002,7 @@
    "Hattuşa"
   ],
   "answer": 3,
-  "explanation": "Polatlı. Doğru cevap: Gordion."
+  "explanation": "Friglerin başkenti Gordion'dur."
  },
  {
   "id": "sb2526",
@@ -166017,7 +166017,7 @@
    "Tuşpa (Van)"
   ],
   "answer": 4,
-  "explanation": "Van. Doğru cevap: Tuşpa (Van)."
+  "explanation": "Urartuların başkenti Tuşpa'dır (bugünkü Van)."
  },
  {
   "id": "sb2527",
@@ -166047,7 +166047,7 @@
    "Mezolitik"
   ],
   "answer": 1,
-  "explanation": "Cilalı taş. Doğru cevap: Neolitik."
+  "explanation": "Tarıma ilk kez Neolitik (Cilalı Taş) dönemde geçilmiştir."
  },
  {
   "id": "sb2529",
@@ -166062,7 +166062,7 @@
    "Tunç"
   ],
   "answer": 4,
-  "explanation": "Tunç. Doğru cevap: Tunç."
+  "explanation": "Tekerlek Tunç Çağı'nda bulunmuştur."
  },
  {
   "id": "sb2530",
@@ -166077,7 +166077,7 @@
    "Paleolitik"
   ],
   "answer": 4,
-  "explanation": "Yontma taş. Doğru cevap: Paleolitik."
+  "explanation": "Ateşi kullanmaya Paleolitik (Yontma Taş) dönemde başlanmıştır."
  },
  {
   "id": "sb2531",
@@ -166092,7 +166092,7 @@
    "Hicri takvim"
   ],
   "answer": 4,
-  "explanation": "622. Doğru cevap: Hicri takvim."
+  "explanation": "Hicret ile başlayan takvim Hicri takvimdir."
  },
  {
   "id": "sb2532",
@@ -166107,7 +166107,7 @@
    "Medine"
   ],
   "answer": 2,
-  "explanation": "Şam. Doğru cevap: Şam."
+  "explanation": "Emeviler döneminde başkent Şam'dır."
  },
  {
   "id": "sb2533",
@@ -166122,7 +166122,7 @@
    "Bağdat"
   ],
   "answer": 2,
-  "explanation": "İspanya. Doğru cevap: Kurtuba."
+  "explanation": "Endülüs Emevilerinin başkenti Kurtuba'dır."
  },
  {
   "id": "sb2534",
@@ -166152,7 +166152,7 @@
    "Müzik"
   ],
   "answer": 1,
-  "explanation": "Bilgin. Doğru cevap: Astronomi ve coğrafya."
+  "explanation": "Biruni, astronomi ve coğrafya alanında önemlidir."
  },
  {
   "id": "sb2536",
@@ -166167,7 +166167,7 @@
    "Gelenek"
   ],
   "answer": 2,
-  "explanation": "Akıl. Doğru cevap: Akıl."
+  "explanation": "Aydınlanma çağının ana vurgusu akıldır."
  },
  {
   "id": "sb2537",
@@ -166182,7 +166182,7 @@
    "Kant"
   ],
   "answer": 4,
-  "explanation": "Aydınlanma. Doğru cevap: Kant."
+  "explanation": "“Cesaret et, kendi aklını kullan” sözü Kant'a aittir."
  },
  {
   "id": "sb2538",
@@ -166197,7 +166197,7 @@
    "Sezgi"
   ],
   "answer": 3,
-  "explanation": "Deney. Doğru cevap: Gözlem ve deney."
+  "explanation": "Bilimin temel yöntemi gözlem ve deneydir."
  },
  {
   "id": "sb2539",
@@ -166212,7 +166212,7 @@
    "Dogma"
   ],
   "answer": 0,
-  "explanation": "Varsayım. Doğru cevap: Sınanacak geçici açıklama."
+  "explanation": "Hipotez, sınanması gereken geçici açıklamadır."
  },
  {
   "id": "sb2540",
@@ -166227,7 +166227,7 @@
    "Hipotez"
   ],
   "answer": 1,
-  "explanation": "Yasa. Doğru cevap: Doğa olayları arasındaki sabit ilişki."
+  "explanation": "Bilimsel yasa, doğa olayları arasındaki sabit ilişkiyi anlatır."
  },
  {
   "id": "sb2541",
@@ -166242,7 +166242,7 @@
    "Kerbela"
   ],
   "answer": 4,
-  "explanation": "680. Doğru cevap: Kerbela."
+  "explanation": "Hz. Hüseyin 680'de Kerbela'da şehit olmuştur."
  },
  {
   "id": "sb2542",
@@ -166257,7 +166257,7 @@
    "627"
   ],
   "answer": 2,
-  "explanation": "Hicri 3. Doğru cevap: 625."
+  "explanation": "Uhud Savaşı 625'te yapılmıştır."
  },
  {
   "id": "sb2543",
@@ -166272,7 +166272,7 @@
    "625"
   ],
   "answer": 1,
-  "explanation": "Hicri 5. Doğru cevap: 627."
+  "explanation": "Hendek Savaşı 627'de yapılmıştır."
  },
  {
   "id": "sb2544",
@@ -166287,7 +166287,7 @@
    "Hz. Bilal"
   ],
   "answer": 4,
-  "explanation": "Habeşli. Doğru cevap: Hz. Bilal."
+  "explanation": "İlk müezzin Hz. Bilal'dir."
  },
  {
   "id": "sb2545",
@@ -166302,7 +166302,7 @@
    "Doğu Anadolu"
   ],
   "answer": 2,
-  "explanation": "Kıyı. Doğru cevap: Ege kıyıları."
+  "explanation": "Akdeniz iklimi Ege kıyılarında görülür."
  },
  {
   "id": "sb2546",
@@ -166317,7 +166317,7 @@
    "Marmara kıyısı"
   ],
   "answer": 1,
-  "explanation": "Yüksek. Doğru cevap: Doğu Anadolu yüksekleri."
+  "explanation": "Kar yağışı yılın büyük bölümünde Doğu Anadolu'nun yüksek kesimlerinde görülür."
  },
  {
   "id": "sb2547",
@@ -166332,7 +166332,7 @@
    "Marmara"
   ],
   "answer": 1,
-  "explanation": "Soğuk. Doğru cevap: Doğu Anadolu."
+  "explanation": "Sıcaklık ortalaması en düşük bölge Doğu Anadolu'dur."
  },
  {
   "id": "sb2548",
@@ -166347,7 +166347,7 @@
    "Kuzeybatı"
   ],
   "answer": 2,
-  "explanation": "Kuzeydoğu. Doğru cevap: Kuzeydoğu."
+  "explanation": "Poyraz kuzeydoğudan eser."
  },
  {
   "id": "sb2549",
@@ -166362,7 +166362,7 @@
    "Güneybatı"
   ],
   "answer": 4,
-  "explanation": "Güneybatı. Doğru cevap: Güneybatı."
+  "explanation": "Lodos güneybatıdan eser."
  },
  {
   "id": "sb2550",
@@ -166377,7 +166377,7 @@
    "Güney"
   ],
   "answer": 2,
-  "explanation": "Kuzeybatı. Doğru cevap: Kuzeybatı."
+  "explanation": "Karayel kuzeybatıdan eser."
  },
  {
   "id": "sb2551",
@@ -166392,7 +166392,7 @@
    "Güney"
   ],
   "answer": 0,
-  "explanation": "Kuzey. Doğru cevap: Kuzey."
+  "explanation": "Yıldız rüzgarı kuzeyden eser."
  },
  {
   "id": "sb2552",
@@ -166407,7 +166407,7 @@
    "Azalır"
   ],
   "answer": 1,
-  "explanation": "Dik. Doğru cevap: Artar."
+  "explanation": "Işınların geliş açısı büyüdükçe birim alana düşen enerji artar; sıcaklık artar."
  },
  {
   "id": "sb2553",
@@ -166422,7 +166422,7 @@
    "Artar"
   ],
   "answer": 0,
-  "explanation": "Kutba. Doğru cevap: Azalır."
+  "explanation": "Enlem arttıkça ışınların geliş açısı küçülür; sıcaklık azalır."
  },
  {
   "id": "sb2554",
@@ -166437,7 +166437,7 @@
    "Sıcaklık farkını azaltır"
   ],
   "answer": 4,
-  "explanation": "Ilıman. Doğru cevap: Sıcaklık farkını azaltır."
+  "explanation": "Deniz, yaz ve kış arasındaki sıcaklık farkını azaltır."
  },
  {
   "id": "sb2555",
@@ -166452,7 +166452,7 @@
    "Çölü"
   ],
   "answer": 2,
-  "explanation": "Sıcak. Doğru cevap: Batı Avrupa'yı ısıtır."
+  "explanation": "Golfstrim sıcak su akıntısıdır; Batı Avrupa'yı ısıtır."
  },
  {
   "id": "sb2556",
@@ -166467,7 +166467,7 @@
    "Nehir"
   ],
   "answer": 1,
-  "explanation": "Sıcaklık. Doğru cevap: Sıcaklık."
+  "explanation": "Sıcaklık, bir iklim elemanıdır."
  },
  {
   "id": "sb2557",
@@ -166482,7 +166482,7 @@
    "Sıcaklık"
   ],
   "answer": 0,
-  "explanation": "Enlem. Doğru cevap: Enlem."
+  "explanation": "Enlem, iklimi denetleyen etkenlerden biridir."
  },
  {
   "id": "sb2558",
@@ -166497,7 +166497,7 @@
    "Çöl"
   ],
   "answer": 2,
-  "explanation": "Bol. Doğru cevap: Ekvatoral kuşak."
+  "explanation": "Yağış miktarı en fazla olan kuşak ekvatoral kuşaktır."
  },
  {
   "id": "sb2559",
@@ -166512,7 +166512,7 @@
    "Kuzey Amerika"
   ],
   "answer": 3,
-  "explanation": "Otlak. Doğru cevap: Afrika."
+  "explanation": "Savan iklimi en çok Afrika'da yaygındır."
  },
  {
   "id": "sb2560",
@@ -166527,7 +166527,7 @@
    "Ekvatoral"
   ],
   "answer": 2,
-  "explanation": "Bozkır. Doğru cevap: Karasal."
+  "explanation": "Step bitki örtüsü karasal iklimde görülür."
  },
  {
   "id": "sb2561",
@@ -166557,7 +166557,7 @@
    "Afrika"
   ],
   "answer": 1,
-  "explanation": "Muson. Doğru cevap: Güney ve Doğu Asya."
+  "explanation": "Pirinç en çok sıcak ve nemli Güney ve Doğu Asya'da yetişir."
  },
  {
   "id": "sb2563",
@@ -166587,7 +166587,7 @@
    "Arapça"
   ],
   "answer": 3,
-  "explanation": "Resmi dil. Doğru cevap: Yunanca."
+  "explanation": "Bizans'ın resmî dili Yunancadır."
  },
  {
   "id": "sb2565",
@@ -166602,7 +166602,7 @@
    "II. Urban"
   ],
   "answer": 4,
-  "explanation": "Clermont. Doğru cevap: II. Urban."
+  "explanation": "Haçlı Seferleri'nin başlamasına neden olan çağrıyı II. Urban yapmıştır."
  },
  {
   "id": "sb2566",
@@ -166617,7 +166617,7 @@
    "Melikşah"
   ],
   "answer": 1,
-  "explanation": "1071. Doğru cevap: Alparslan."
+  "explanation": "Malazgirt Savaşı'ndan (1071) sonra Anadolu'ya Türk akını Alparslan döneminde hızlanmıştır."
  },
  {
   "id": "sb2567",
@@ -166677,7 +166677,7 @@
    "İzmir"
   ],
   "answer": 3,
-  "explanation": "Doğu. Doğru cevap: Erzurum."
+  "explanation": "Saltuklular Erzurum'da kurulmuştur."
  },
  {
   "id": "sb2571",
@@ -166692,7 +166692,7 @@
    "Devlet işlerinin görüşüldüğü kurul"
   ],
   "answer": 4,
-  "explanation": "Divan. Doğru cevap: Devlet işlerinin görüşüldüğü kurul."
+  "explanation": "Divan-ı Hümayun, Osmanlı'da devlet işlerinin görüşüldüğü kuruldur."
  },
  {
   "id": "sb2572",
@@ -166707,7 +166707,7 @@
    "Beylerbeyi"
   ],
   "answer": 1,
-  "explanation": "Saray okulu. Doğru cevap: Topkapı."
+  "explanation": "Enderun Mektebi Topkapı Sarayı'ndadır."
  },
  {
   "id": "sb2573",
@@ -166722,7 +166722,7 @@
    "Akıncı"
   ],
   "answer": 2,
-  "explanation": "Merkez. Doğru cevap: Maaşlı sürekli ordu."
+  "explanation": "Kapıkulu askerleri, devletten maaş alan sürekli ordudur."
  },
  {
   "id": "sb2574",
@@ -166737,7 +166737,7 @@
    "Mehmed Reşad"
   ],
   "answer": 1,
-  "explanation": "1839. Doğru cevap: Abdülmecid."
+  "explanation": "Tanzimat dönemi, Abdülmecid'in 1839'daki fermanıyla başlamıştır."
  },
  {
   "id": "sb2575",
@@ -166752,7 +166752,7 @@
    "Kanun-ı Esasi"
   ],
   "answer": 4,
-  "explanation": "1876. Doğru cevap: Kanun-ı Esasi."
+  "explanation": "Osmanlı'nın ilk anayasası Kanun-ı Esasi'dir (1876)."
  },
  {
   "id": "sb2576",
@@ -166767,7 +166767,7 @@
    "Fatih"
   ],
   "answer": 2,
-  "explanation": "1889. Doğru cevap: II. Abdülhamid dönemi."
+  "explanation": "İttihat ve Terakki II. Abdülhamid döneminde kurulmuştur."
  },
  {
   "id": "sb2577",
@@ -166782,7 +166782,7 @@
    "23 Nisan 1920"
   ],
   "answer": 0,
-  "explanation": "Yunan. Doğru cevap: 15 Mayıs 1919."
+  "explanation": "İzmir 15 Mayıs 1919'da Yunanlılar tarafından işgal edilmiştir."
  },
  {
   "id": "sb2578",
