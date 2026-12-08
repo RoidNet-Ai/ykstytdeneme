@@ -252237,7 +252237,7 @@
    "Kükürt dioksit"
   ],
   "answer": 4,
-  "explanation": "SO2. Doğru cevap: Kükürt dioksit."
+  "explanation": "Kükürt dioksit (SO₂) havadaki suyla tepkimeye girerek asit oluşturur ve asit yağmurlarına neden olur."
  },
  {
   "id": "fn2169",
@@ -252267,7 +252267,7 @@
    "Protein"
   ],
   "answer": 3,
-  "explanation": "Sentetik. Doğru cevap: Naylon."
+  "explanation": "Naylon, laboratuvarda sentetik olarak üretilen yapay bir polimerdir."
  },
  {
   "id": "fn2171",
@@ -252327,7 +252327,7 @@
    "Yağ"
   ],
   "answer": 2,
-  "explanation": "Saf su. Doğru cevap: Nötr."
+  "explanation": "pH skalasında 7 değeri nötr çözeltiyi gösterir. Saf su buna örnektir."
  },
  {
   "id": "fn2175",
@@ -252342,7 +252342,7 @@
    "Etan"
   ],
   "answer": 4,
-  "explanation": "C2H6. Doğru cevap: Etan."
+  "explanation": "Doymuş hidrokarbonlarda karbonlar arasında yalnızca tekli bağ bulunur. Etan (C₂H₆) böyle bir bileşiktir."
  },
  {
   "id": "fn2176",
@@ -252402,7 +252402,7 @@
    "Akımı artırır"
   ],
   "answer": 1,
-  "explanation": "Koruma. Doğru cevap: Aşırı akımda devreyi keser."
+  "explanation": "Sigorta, devreden aşırı akım geçince erir ya da devreyi keser; böylece devreyi ve cihazları korur."
  },
  {
   "id": "fn2180",
@@ -252417,7 +252417,7 @@
    "Isı üretmek"
   ],
   "answer": 2,
-  "explanation": "Güvenlik. Doğru cevap: Fazla yükü yere aktarmak."
+  "explanation": "Topraklamanın amacı, cihazlarda biriken fazla yükü yere aktararak elektrik çarpmasını önlemektir."
  },
  {
   "id": "fn2181",
@@ -252477,7 +252477,7 @@
    "Işık"
   ],
   "answer": 4,
-  "explanation": "Fotovoltaik. Doğru cevap: Işık."
+  "explanation": "Güneş panelleri (fotovoltaik hücreler) ışık enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn2185",
@@ -252507,7 +252507,7 @@
    "Yörünge"
   ],
   "answer": 2,
-  "explanation": "Fisyon. Doğru cevap: Atom çekirdeği."
+  "explanation": "Nükleer enerji, atom çekirdeğinin bölünmesiyle (fisyon) açığa çıkan enerjidir."
  },
  {
   "id": "fn2187",
@@ -252522,7 +252522,7 @@
    "Yoğunluk yalnız"
   ],
   "answer": 3,
-  "explanation": "Newton. Doğru cevap: Kütleler ve aralarındaki uzaklık."
+  "explanation": "Newton'un kütle çekim yasasına göre kuvvet, cisimlerin kütlelerine ve aralarındaki uzaklığa bağlıdır."
  },
  {
   "id": "fn2188",
@@ -252537,7 +252537,7 @@
    "Bağırsak"
   ],
   "answer": 0,
-  "explanation": "Çiğneme. Doğru cevap: Ağız."
+  "explanation": "Besinler ağızda dişlerle çiğnenerek mekanik olarak parçalanır."
  },
  {
   "id": "fn2189",
@@ -252612,7 +252612,7 @@
    "Üreter"
   ],
   "answer": 3,
-  "explanation": "Nefronlarda. Doğru cevap: Böbrek."
+  "explanation": "İdrar böbrekte, nefronlarda kanın süzülmesiyle oluşur."
  },
  {
   "id": "fn2194",
@@ -252687,7 +252687,7 @@
    "Beyin"
   ],
   "answer": 3,
-  "explanation": "Serebellum. Doğru cevap: Beyincik."
+  "explanation": "Beynin denge ve koordinasyondan sorumlu bölümü beyincik (serebellum) dir."
  },
  {
   "id": "fn2199",
@@ -252702,7 +252702,7 @@
    "Beyincik"
   ],
   "answer": 2,
-  "explanation": "Medulla. Doğru cevap: Omurilik soğanı."
+  "explanation": "Solunum ve kalp atışı gibi hayati işlevleri omurilik soğanı (medulla) kontrol eder."
  },
  {
   "id": "fn2200",
@@ -252717,7 +252717,7 @@
    "Miyelin"
   ],
   "answer": 1,
-  "explanation": "Giriş. Doğru cevap: Dendrit."
+  "explanation": "Dendrit, sinir hücresinde uyarıyı hücre gövdesine getiren kısa uzantıdır."
  },
  {
   "id": "fn2201",
@@ -252732,7 +252732,7 @@
    "Villus"
   ],
   "answer": 3,
-  "explanation": "Çıkış. Doğru cevap: Akson."
+  "explanation": "Akson, sinir hücresinde uyarıyı gövdeden uzağa taşıyan uzun uzantıdır."
  },
  {
   "id": "fn2202",
@@ -252747,7 +252747,7 @@
    "Sempatik yalnız"
   ],
   "answer": 0,
-  "explanation": "İstemli. Doğru cevap: Somatik sinir sistemi."
+  "explanation": "İskelet kasları istemli çalışır ve somatik sinir sistemi tarafından kontrol edilir."
  },
  {
   "id": "fn2203",
@@ -252762,7 +252762,7 @@
    "Sempatik"
   ],
   "answer": 4,
-  "explanation": "Savaş-kaç. Doğru cevap: Sempatik."
+  "explanation": "Sempatik sinir sistemi, heyecan ve tehlike anında kalp atışını hızlandırır."
  },
  {
   "id": "fn2204",
@@ -252777,7 +252777,7 @@
    "Yalnız kalpte"
   ],
   "answer": 0,
-  "explanation": "İç organlar. Doğru cevap: İstemsiz çalışır."
+  "explanation": "Düz kaslar iç organlarda bulunur ve istemsiz çalışır."
  },
  {
   "id": "fn2205",
@@ -252807,7 +252807,7 @@
    "Hormon salgılar"
   ],
   "answer": 2,
-  "explanation": "Hematopoez. Doğru cevap: Kan hücresi üretir."
+  "explanation": "Kemik iliği kan hücrelerini (alyuvar, akyuvar, kan pulcuğu) üretir."
  },
  {
   "id": "fn2207",
@@ -252822,7 +252822,7 @@
    "Nötron sayısıyla"
   ],
   "answer": 2,
-  "explanation": "1A için 1. Doğru cevap: A grubu numarasıyla."
+  "explanation": "A gruplarındaki elementlerin değerlik elektron sayısı grup numarasına eşittir. Örneğin 1A grubunda 1 değerlik elektronu vardır."
  },
  {
   "id": "fn2208",
@@ -252837,7 +252837,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "7A grubu. Doğru cevap: 7."
+  "explanation": "Klor 7A grubundadır; bu yüzden 7 değerlik elektronu vardır."
  },
  {
   "id": "fn2209",
@@ -252852,7 +252852,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "6A grubu. Doğru cevap: 6."
+  "explanation": "Oksijen 6A grubundadır; bu yüzden 6 değerlik elektronu vardır."
  },
  {
   "id": "fn2210",
@@ -252867,7 +252867,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "Z = 7. Doğru cevap: 7."
+  "explanation": "Azotun atom numarası 7'dir."
  },
  {
   "id": "fn2211",
@@ -252882,7 +252882,7 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "Z = 1. Doğru cevap: 1."
+  "explanation": "Hidrojenin atom numarası 1'dir; bu yüzden atomunda 1 proton bulunur."
  },
  {
   "id": "fn2212",
@@ -252897,7 +252897,7 @@
    "Azot"
   ],
   "answer": 0,
-  "explanation": "7A grubu. Doğru cevap: Flor."
+  "explanation": "Flor periyodik tablonun 7A grubundadır; bu grup halojenlerdir."
  },
  {
   "id": "fn2213",
@@ -252912,7 +252912,7 @@
    "K"
   ],
   "answer": 2,
-  "explanation": "Kalsiyum. Doğru cevap: Ca."
+  "explanation": "Kalsiyum elementinin sembolü Ca'dır."
  },
  {
   "id": "fn2214",
@@ -252927,7 +252927,7 @@
    "Z"
   ],
   "answer": 2,
-  "explanation": "Zn. Doğru cevap: Zn."
+  "explanation": "Çinko elementinin sembolü Zn'dir."
  },
  {
   "id": "fn2215",
@@ -252942,7 +252942,7 @@
    "Pu"
   ],
   "answer": 2,
-  "explanation": "Plumbum. Doğru cevap: Pb."
+  "explanation": "Kurşun elementinin sembolü Pb'dir; adı Latince plumbum'dan gelir."
  },
  {
   "id": "fn2216",
@@ -252987,7 +252987,7 @@
    "Ters"
   ],
   "answer": 2,
-  "explanation": "1/2 m v². Doğru cevap: Karesiyle."
+  "explanation": "Kinetik enerji Ek = ½ · m · v² formülüyle bulunur; hızın karesiyle orantılıdır."
  },
  {
   "id": "fn2219",
@@ -253032,7 +253032,7 @@
    "Isıya"
   ],
   "answer": 4,
-  "explanation": "Sürtünme. Doğru cevap: Isıya."
+  "explanation": "Fren yapılınca sürtünme nedeniyle arabanın kinetik enerjisi ısı enerjisine dönüşür."
  },
  {
   "id": "fn2222",
@@ -253062,7 +253062,7 @@
    "Dalga boyu"
   ],
   "answer": 4,
-  "explanation": "λ. Doğru cevap: Dalga boyu."
+  "explanation": "Dalgada ardışık iki tepe arasındaki uzaklığa dalga boyu denir (λ)."
  },
  {
   "id": "fn2224",
@@ -253077,7 +253077,7 @@
    "Saniye"
   ],
   "answer": 4,
-  "explanation": "T. Doğru cevap: Saniye."
+  "explanation": "Periyot bir tam salınımın süresidir; birimi saniyedir."
  },
  {
   "id": "fn2225",
@@ -253092,7 +253092,7 @@
    "f = 2T"
   ],
   "answer": 1,
-  "explanation": "Ters. Doğru cevap: f = 1/T."
+  "explanation": "Periyot ile frekans birbirinin tersidir: f = 1 / T."
  },
  {
   "id": "fn2226",
@@ -253122,7 +253122,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "Yaklaşık. Doğru cevap: 17."
+  "explanation": "Ses havada yaklaşık 340 m/s hızla yayılır. Yankının duyulması için ses en az 0,1 saniye ara ile dönmelidir; bu da engele en az yaklaşık 17 m uzaklık demektir."
  },
  {
   "id": "fn2228",
@@ -253137,7 +253137,7 @@
    "340"
   ],
   "answer": 4,
-  "explanation": "20 °C'de. Doğru cevap: 340."
+  "explanation": "Ses havada 20 °C'de yaklaşık 340 m/s hızla yayılır."
  },
  {
   "id": "fn2229",
@@ -253167,7 +253167,7 @@
    "YY"
   ],
   "answer": 2,
-  "explanation": "Erkek XY. Doğru cevap: XY."
+  "explanation": "İnsanda erkeklerin eşey kromozomları XY'dir."
  },
  {
   "id": "fn2231",
@@ -253182,7 +253182,7 @@
    "YY"
   ],
   "answer": 3,
-  "explanation": "Kadın XX. Doğru cevap: XX."
+  "explanation": "İnsanda kadınların eşey kromozomları XX'tir."
  },
  {
   "id": "fn2232",
@@ -253197,7 +253197,7 @@
    "Yumurtadaki kromozom"
   ],
   "answer": 1,
-  "explanation": "X veya Y. Doğru cevap: Spermin taşıdığı kromozom."
+  "explanation": "Kadın her zaman X taşıyan yumurta, erkek ise X ya da Y taşıyan sperm üretir. Bebeğin cinsiyetini spermin taşıdığı kromozom belirler."
  },
  {
   "id": "fn2233",
@@ -253242,7 +253242,7 @@
    "Tuz"
   ],
   "answer": 0,
-  "explanation": "Mutajen. Doğru cevap: Radyasyon."
+  "explanation": "Radyasyon, DNA'da kalıcı değişiklik (mutasyon) oluşturabilen mutajen bir etkendir."
  },
  {
   "id": "fn2236",
@@ -253257,7 +253257,7 @@
    "Maltaz"
   ],
   "answer": 3,
-  "explanation": "DNA keser. Doğru cevap: Restriksiyon enzimi."
+  "explanation": "Restriksiyon enzimleri DNA'yı belirli noktalardan keser; genetik mühendisliğinde kullanılır."
  },
  {
   "id": "fn2237",
@@ -253377,7 +253377,7 @@
    "Rüzgar enerjisi"
   ],
   "answer": 0,
-  "explanation": "CO2 artışı. Doğru cevap: Fosil yakıt kullanımı."
+  "explanation": "İklim değişikliğinin en önemli nedeni, fosil yakıt kullanımıyla atmosferdeki CO₂ miktarının artmasıdır."
  },
  {
   "id": "fn2245",
@@ -253407,7 +253407,7 @@
    "Organları"
   ],
   "answer": 2,
-  "explanation": "Besin, alan. Doğru cevap: Sınırlı kaynakları."
+  "explanation": "Rekabette canlılar besin ve yaşam alanı gibi sınırlı kaynakları paylaşmak zorunda kalır."
  },
  {
   "id": "fn2247",
@@ -253452,7 +253452,7 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "Oran 2:1. Doğru cevap: 2."
+  "explanation": "2H₂ + O₂ → 2H₂O tepkimesinde H₂ ile O₂ 2:1 oranında harcanır. 4 mol H₂ için 4 / 2 = 2 mol O₂ gerekir."
  },
  {
   "id": "fn2250",
@@ -253467,7 +253467,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "3:2 oranı. Doğru cevap: 4."
+  "explanation": "N₂ + 3H₂ → 2NH₃ tepkimesinde H₂ ve NH₃ mol oranı 3:2'dir. 6 mol H₂ için 6 · 2 / 3 = 4 mol NH₃ oluşur."
  },
  {
   "id": "fn2251",
@@ -253482,7 +253482,7 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "1:1. Doğru cevap: 3."
+  "explanation": "C + O₂ → CO₂ tepkimesinde C ile CO₂ mol oranı 1:1'dir. 3 mol C 3 mol CO₂ oluşturur."
  },
  {
   "id": "fn2252",
@@ -253497,7 +253497,7 @@
    "0,5"
   ],
   "answer": 3,
-  "explanation": "Katsayı 2. Doğru cevap: 2."
+  "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesinde 1 mol CH₄ 2 mol H₂O oluşturur."
  },
  {
   "id": "fn2253",
@@ -253542,7 +253542,7 @@
    "Proust"
   ],
   "answer": 2,
-  "explanation": "P.V sabit. Doğru cevap: Boyle."
+  "explanation": "Sıcaklık sabitken gazın basıncı ile hacmi ters orantılıdır (P · V sabit). Bu yasa Boyle'a aittir."
  },
  {
   "id": "fn2256",
@@ -253557,7 +253557,7 @@
    "Proust"
   ],
   "answer": 1,
-  "explanation": "V/T sabit. Doğru cevap: Charles."
+  "explanation": "Basınç sabitken gazın hacmi ile mutlak sıcaklığı doğru orantılıdır (V / T sabit). Bu yasa Charles'a aittir."
  },
  {
   "id": "fn2257",
@@ -253572,7 +253572,7 @@
    "373"
   ],
   "answer": 2,
-  "explanation": "273 K. Doğru cevap: 273."
+  "explanation": "Kelvin = °C + 273 olduğundan 0 °C = 273 K'dir."
  },
  {
   "id": "fn2258",
@@ -253587,7 +253587,7 @@
    "373"
   ],
   "answer": 4,
-  "explanation": "273 + 100. Doğru cevap: 373."
+  "explanation": "Kelvin = °C + 273 = 100 + 273 = 373 K."
  },
  {
   "id": "fn2259",
@@ -253602,7 +253602,7 @@
    "Dörde katlanır"
   ],
   "answer": 0,
-  "explanation": "P.V sabit. Doğru cevap: İki katına çıkar."
+  "explanation": "P · V sabit olduğundan hacim yarıya inerse basınç iki katına çıkar."
  },
  {
   "id": "fn2260",
@@ -253632,7 +253632,7 @@
    "Altın"
   ],
   "answer": 3,
-  "explanation": "Bakır-çinko. Doğru cevap: Pirinç."
+  "explanation": "Pirinç, bakır ve çinkonun karışımından oluşan bir alaşımdır."
  },
  {
   "id": "fn2262",
@@ -253647,7 +253647,7 @@
    "Bakır ve çinko"
   ],
   "answer": 2,
-  "explanation": "Bronz. Doğru cevap: Bakır ve kalay."
+  "explanation": "Tunç (bronz), bakır ve kalay alaşımıdır."
  },
  {
   "id": "fn2263",
@@ -253677,7 +253677,7 @@
    "Eğik"
   ],
   "answer": 1,
-  "explanation": "Yüzeye dik. Doğru cevap: Dik."
+  "explanation": "Normal kuvvet, yüzeyin cisme uyguladığı kuvvettir ve yüzeye diktir."
  },
  {
   "id": "fn2265",
@@ -253692,7 +253692,7 @@
    "Fark"
   ],
   "answer": 2,
-  "explanation": "Toplanır. Doğru cevap: Toplam."
+  "explanation": "Aynı yönlü kuvvetlerin bileşkesi, kuvvetlerin toplamına eşittir."
  },
  {
   "id": "fn2266",
@@ -253737,7 +253737,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "a = F/m. Doğru cevap: 3."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m = 30 / 10 = 3 m/s²."
  },
  {
   "id": "fn2269",
@@ -253752,7 +253752,7 @@
    "2,5"
   ],
   "answer": 1,
-  "explanation": "F = m.a. Doğru cevap: 10."
+  "explanation": "Newton'un ikinci yasasına göre F = m · a = 5 · 2 = 10 N."
  },
  {
   "id": "fn2270",
@@ -253767,7 +253767,7 @@
    "25"
   ],
   "answer": 1,
-  "explanation": "v = v0 + at. Doğru cevap: 30."
+  "explanation": "Son hız v = v₀ + a · t = 20 + 2 · 5 = 30 m/s."
  },
  {
   "id": "fn2271",
@@ -253782,7 +253782,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "v = at. Doğru cevap: 12."
+  "explanation": "Durgun halden başlayan cismin hızı v = a · t = 4 · 3 = 12 m/s."
  },
  {
   "id": "fn2272",
@@ -253797,7 +253797,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "v = g.t. Doğru cevap: 20."
+  "explanation": "Serbest bırakılan cismin hızı v = g · t = 10 · 2 = 20 m/s."
  },
  {
   "id": "fn2273",
@@ -255192,7 +255192,7 @@
    "Katıdan sıvıya"
   ],
   "answer": 4,
-  "explanation": "Isı alır. Doğru cevap: Katıdan sıvıya."
+  "explanation": "Erime, maddenin katı halinden sıvı haline geçmesidir. Madde ısı alır."
  },
  {
   "id": "fn2366",
@@ -255207,7 +255207,7 @@
    "Gazdan katıya"
   ],
   "answer": 4,
-  "explanation": "Isı verir. Doğru cevap: Gazdan katıya."
+  "explanation": "Kırağılaşma, maddenin gaz halinden doğrudan katı haline geçmesidir. Madde ısı verir."
  },
  {
   "id": "fn2367",
