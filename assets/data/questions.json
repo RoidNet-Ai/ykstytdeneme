@@ -26577,7 +26577,7 @@
    "Ağır"
   ],
   "answer": 3,
-  "explanation": "Net, temiz. Doğru cevap: Berrak."
+  "explanation": "“Duru” ile “berrak” aynı ya da çok yakın anlamı taşır; bu yüzden eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1773",
@@ -26592,7 +26592,7 @@
    "Çekingen"
   ],
   "answer": 0,
-  "explanation": "Cesur. Doğru cevap: Cesur."
+  "explanation": "“Yiğit” ile “cesur” aynı ya da çok yakın anlamı taşır; bu yüzden eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1774",
@@ -26607,7 +26607,7 @@
    "Çirkin"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Çirkin."
+  "explanation": "“Güzel” ile “çirkin” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1775",
@@ -26622,7 +26622,7 @@
    "Geniş"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Kısa."
+  "explanation": "“Uzun” ile “kısa” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1776",
@@ -26637,7 +26637,7 @@
    "Keder"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Keder."
+  "explanation": "“Sevinç” ile “keder” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1777",
@@ -26652,7 +26652,7 @@
    "Son"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Son."
+  "explanation": "“İlk” ile “son” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1778",
@@ -26682,7 +26682,7 @@
    "Hiçbir işaret konmaz"
   ],
   "answer": 0,
-  "explanation": "Alıntı. Doğru cevap: Sonuna uygun işaret konur."
+  "explanation": "Tırnak içinde verilen alıntı cümlesinin sonuna, cümlenin anlamına uygun noktalama işareti (nokta, soru ya da ünlem işareti) konur."
  },
  {
   "id": "tr1780",
@@ -26697,7 +26697,7 @@
    "Eş görev"
   ],
   "answer": 0,
-  "explanation": "Hitap sözü. Doğru cevap: Hitap."
+  "explanation": "“Ali, sen mi geldin?” cümlesinde Ali'ye seslenilmektedir. Seslenme (hitap) sözcüğünden sonra virgül konur."
  },
  {
   "id": "tr1781",
@@ -26727,7 +26727,7 @@
    "Göz → gözler"
   ],
   "answer": 3,
-  "explanation": "p → b. Doğru cevap: Kitap → kitabı."
+  "explanation": "“Kitap” sözcüğü ünlüyle başlayan bir ek alınca p ünsüzü b'ye dönüşür (kitap → kitabı). Bu ünsüz yumuşamasıdır."
  },
  {
   "id": "tr1783",
@@ -26757,7 +26757,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "Şük-ran. Doğru cevap: 2."
+  "explanation": "“Şükran” sözcüğü şük-ran diye hecelenir. İki ünlü (ü, a) olduğundan 2 hecelidir."
  },
  {
   "id": "tr1785",
@@ -26772,7 +26772,7 @@
    "Pekiştirme"
   ],
   "answer": 4,
-  "explanation": "Pekiştirme. Doğru cevap: Pekiştirme."
+  "explanation": "“Yemyeşil” sözcüğünde “yeşil” sıfatının başına m ünsüzlü bir ses grubu (yem-) getirilerek anlam güçlendirilmiştir. Bu yapıya pekiştirme denir."
  },
  {
   "id": "tr1786",
@@ -26787,7 +26787,7 @@
    "Eş anlam"
   ],
   "answer": 1,
-  "explanation": "Ses taklidi. Doğru cevap: Yansıma tekrar."
+  "explanation": "“Mırıl mırıl” sözü sesin taklidinden oluşmuş bir yansıma sözcüğün tekrarıdır."
  },
  {
   "id": "tr1787",
@@ -26802,7 +26802,7 @@
    "Pekiştirme"
   ],
   "answer": 2,
-  "explanation": "Kısaltma. Doğru cevap: Kısaltma."
+  "explanation": "“TDK” (Türk Dil Kurumu) birden çok sözcüğün baş harflerinden oluştuğu için kısaltmadır."
  },
  {
   "id": "tr1788",
@@ -26817,7 +26817,7 @@
    "Asıl sayı"
   ],
   "answer": 0,
-  "explanation": "-inci. Doğru cevap: Sıra sayısı."
+  "explanation": "“Beşinci” sözcüğündeki -inci eki, sıra bildirir. Bu yüzden sıra sayı sıfatıdır."
  },
  {
   "id": "tr1789",
@@ -26832,7 +26832,7 @@
    "Üleştirme sayısı"
   ],
   "answer": 4,
-  "explanation": "-şer. Doğru cevap: Üleştirme sayısı."
+  "explanation": "“İkişer” sözcüğündeki -şer eki, sayının paylaştırıldığını gösterir. Bu yüzden üleştirme sayı sıfatıdır."
  },
  {
   "id": "tr1790",
@@ -26847,7 +26847,7 @@
    "Asıl"
   ],
   "answer": 2,
-  "explanation": "Bölüm. Doğru cevap: Kesir sayısı."
+  "explanation": "“Yarım” bir bütünün bir parçasını bildirir. Bütünün bölümlerini gösteren sayılar kesir sayısıdır."
  },
  {
   "id": "tr1791",
@@ -26877,7 +26877,7 @@
    "Kitap"
   ],
   "answer": 0,
-  "explanation": "Kitabe. Doğru cevap: Taşa yazılmış yazı."
+  "explanation": "Yazıt (kitabe), taş gibi sert bir yüzeye yazılmış yazıdır."
  },
  {
   "id": "tr1793",
@@ -26892,7 +26892,7 @@
    "Tek"
   ],
   "answer": 3,
-  "explanation": "Başka yol. Doğru cevap: Alternatif."
+  "explanation": "“Seçenek” ile “alternatif” aynı ya da çok yakın anlamı taşır; bu yüzden eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1794",
@@ -26907,7 +26907,7 @@
    "Tedbir"
   ],
   "answer": 4,
-  "explanation": "Tedbir. Doğru cevap: Tedbir."
+  "explanation": "“Önlem” ile “tedbir” aynı ya da çok yakın anlamı taşır; bu yüzden eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1795",
@@ -26922,7 +26922,7 @@
    "Hal"
   ],
   "answer": 4,
-  "explanation": "Çare. Doğru cevap: Hal."
+  "explanation": "“Çözüm” ile “hal” aynı ya da çok yakın anlamı taşır; bu yüzden eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1796",
@@ -26937,7 +26937,7 @@
    "Sıralama"
   ],
   "answer": 1,
-  "explanation": "Açıklama. Doğru cevap: Ek açıklama."
+  "explanation": "Parantez içine alınan bilgi, cümleyi bozmadan ek bir açıklama yapar."
  },
  {
   "id": "tr1797",
@@ -26952,7 +26952,7 @@
    "okula"
   ],
   "answer": 1,
-  "explanation": "Fiil. Doğru cevap: gidiyorum."
+  "explanation": "Cümlenin yargısını bildiren ve kişi eki alan sözcük yüklemdir. Bu cümlede “gidiyorum” yüklemdir."
  },
  {
   "id": "tr1798",
@@ -26967,7 +26967,7 @@
    "Dün"
   ],
   "answer": 4,
-  "explanation": "Zaman. Doğru cevap: Dün."
+  "explanation": "“Dün” sözcüğü “ne zaman yoruldum?” sorusuna cevap verir. Fiili zaman yönünden tamamlayan öğe zarf tümlecidir."
  },
  {
   "id": "tr1799",
@@ -26982,7 +26982,7 @@
    "çocuk"
   ],
   "answer": 2,
-  "explanation": "Ek fiil. Doğru cevap: akıllı."
+  "explanation": "“Akıllı” sözcüğü bir isim soylu sözcüktür ve ek fiille (-dir) yüklem olmuştur. Bu yüzden cümlenin yüklemi “akıllı”dır."
  },
  {
   "id": "tr1800",
@@ -26997,7 +26997,7 @@
    "koydu"
   ],
   "answer": 2,
-  "explanation": "-e hali. Doğru cevap: masaya."
+  "explanation": "“Masaya” sözcüğü -a (yönelme) hali ekini almıştır ve “nereye koydu?” sorusuna cevap verir. Bu yüzden dolaylı tümleçtir."
  },
  {
   "id": "tr1801",
@@ -27072,7 +27072,7 @@
    "Nasıl?"
   ],
   "answer": 0,
-  "explanation": "Hal ekleri. Doğru cevap: Kime? Nereye? Nerede? Nereden?."
+  "explanation": "Dolaylı tümleç yükleme “kime? nereye? nerede? nereden?” gibi sorular sorularak bulunur; çünkü yönelme, bulunma ve çıkma hal ekleri alır."
  },
  {
   "id": "tr1806",
@@ -27102,7 +27102,7 @@
    "Okula git."
   ],
   "answer": 3,
-  "explanation": "mi. Doğru cevap: Okula gittin mi?."
+  "explanation": "“Okula gittin mi?” cümlesinde soru eki “mi” vardır ve bilgi istenir. Bu yüzden soru cümlesidir."
  },
  {
   "id": "tr1808",
@@ -27117,7 +27117,7 @@
    "Soru"
   ],
   "answer": 1,
-  "explanation": "Duygu. Doğru cevap: Ünlem cümlesi."
+  "explanation": "“Ne güzel çiçek!” cümlesi şaşkınlık ve beğeni gibi bir duyguyu anlatır. Duygu bildiren cümleler ünlem cümlesidir."
  },
  {
   "id": "tr1809",
@@ -27132,7 +27132,7 @@
    "Soru"
   ],
   "answer": 2,
-  "explanation": "İsim. Doğru cevap: İsim cümlesi."
+  "explanation": "Yüklemi isim ya da isim soylu bir sözcük olan cümleye isim cümlesi denir."
  },
  {
   "id": "tr1810",
@@ -27147,7 +27147,7 @@
    "Terim"
   ],
   "answer": 3,
-  "explanation": "Karakter. Doğru cevap: Mecaz."
+  "explanation": "“Sert bir adamdı.” cümlesinde “sert” bir nesnenin dokusunu değil kişinin huyunu anlatır. Bu yüzden mecaz anlamdadır."
  },
  {
   "id": "tr1811",
@@ -27162,7 +27162,7 @@
    "Mecaz"
   ],
   "answer": 4,
-  "explanation": "Sevimli. Doğru cevap: Mecaz."
+  "explanation": "“Tatlı bir bebek” ifadesinde “tatlı”, tadı değil sevimliliği anlatır. Bu yüzden mecaz anlamdadır."
  },
  {
   "id": "tr1812",
@@ -27177,7 +27177,7 @@
    "Terim"
   ],
   "answer": 2,
-  "explanation": "Tat. Doğru cevap: Gerçek."
+  "explanation": "“Ekşi limon” ifadesinde “ekşi” limonun gerçek tadını anlatır. Bu yüzden gerçek anlamdadır."
  },
  {
   "id": "tr1813",
@@ -27192,7 +27192,7 @@
    "Yan"
   ],
   "answer": 1,
-  "explanation": "Kütle. Doğru cevap: Gerçek."
+  "explanation": "“Ağır bir çanta” ifadesinde “ağır” çantanın kütlesini anlatır. Bu yüzden gerçek anlamdadır."
  },
  {
   "id": "tr1814",
@@ -27207,7 +27207,7 @@
    "Mecaz"
   ],
   "answer": 4,
-  "explanation": "Ciddi. Doğru cevap: Mecaz."
+  "explanation": "“Ağır bir hastalık” ifadesinde “ağır”, kütleyi değil hastalığın ciddiyetini anlatır. Bu yüzden mecaz anlamdadır."
  },
  {
   "id": "tr1815",
@@ -27222,7 +27222,7 @@
    "Terim"
   ],
   "answer": 2,
-  "explanation": "Karakter. Doğru cevap: Mecaz."
+  "explanation": "“Yumuşak huylu” ifadesinde “yumuşak” bir dokuyu değil kişinin karakterini anlatır. Bu yüzden mecaz anlamdadır."
  },
  {
   "id": "tr1816",
@@ -27237,7 +27237,7 @@
    "Terim"
   ],
   "answer": 2,
-  "explanation": "Dokunma. Doğru cevap: Gerçek anlam."
+  "explanation": "“Yatak yumuşaktı.” cümlesinde “yumuşak”, yatağın dokunulduğunda hissedilen gerçek özelliğini anlatır. Bu yüzden gerçek anlamdadır."
  },
  {
   "id": "tr1817",
@@ -27252,7 +27252,7 @@
    "Çocuk"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Yaşlı."
+  "explanation": "“Genç” ile “yaşlı” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1818",
@@ -27267,7 +27267,7 @@
    "Tatlı"
   ],
   "answer": 3,
-  "explanation": "Zıt. Doğru cevap: Kötü."
+  "explanation": "“İyi” ile “kötü” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1819",
@@ -27282,7 +27282,7 @@
    "Ön"
   ],
   "answer": 3,
-  "explanation": "Zıt. Doğru cevap: Aşağı."
+  "explanation": "“Yukarı” ile “aşağı” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1820",
@@ -27297,7 +27297,7 @@
    "Katı"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Yumuşak."
+  "explanation": "“Sert” ile “yumuşak” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1821",
@@ -27312,7 +27312,7 @@
    "Küçük"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Güçlü."
+  "explanation": "“Zayıf” ile “güçlü” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1822",
@@ -27327,7 +27327,7 @@
    "Virgül"
   ],
   "answer": 3,
-  "explanation": "Konuşma. Doğru cevap: İki nokta."
+  "explanation": "Karşılıklı konuşmalarda (özellikle oyun metinlerinde) konuşan kişinin adından sonra iki nokta konur."
  },
  {
   "id": "tr1823",
@@ -27372,7 +27372,7 @@
    "Yapım eki"
   ],
   "answer": 3,
-  "explanation": "Hal eki. Doğru cevap: Çekim eki."
+  "explanation": "“Okulda” sözcüğündeki -da eki sözcüğün anlamını değiştirmeden onu cümleye bağlar. Bu yüzden hal (çekim) ekidir."
  },
  {
   "id": "tr1826",
@@ -27402,7 +27402,7 @@
    "İsimden isim türetir"
   ],
   "answer": 4,
-  "explanation": "Bilgi + -li. Doğru cevap: İsimden isim türetir."
+  "explanation": "“Bilgili” sözcüğü bilgi (isim) köküne -li ekinin gelmesiyle yeni bir isim (sıfat) türetmiştir. Bu yüzden isimden isim türeten yapım ekidir."
  },
  {
   "id": "tr1828",
@@ -27417,7 +27417,7 @@
    "Meslek bildiren isim türetir"
   ],
   "answer": 4,
-  "explanation": "Meslek. Doğru cevap: Meslek bildiren isim türetir."
+  "explanation": "“Gözcü” sözcüğü göz köküne -cü ekinin gelmesiyle oluşmuştur. Ek, bir işi yapan kişiyi, yani mesleği bildirir."
  },
  {
   "id": "tr1829",
@@ -27432,7 +27432,7 @@
    "Edilgen"
   ],
   "answer": 2,
-  "explanation": "-in. Doğru cevap: Dönüşlü."
+  "explanation": "“Sevinmek” fiilindeki -in eki, işin özne üzerinde kalmasını, yani öznenin kendi kendine sevinmesini bildirir. Bu çatı dönüşlüdür."
  },
  {
   "id": "tr1830",
@@ -27447,7 +27447,7 @@
    "Dönüşlü"
   ],
   "answer": 3,
-  "explanation": "-dır. Doğru cevap: Ettirgen."
+  "explanation": "“Yazdırdı” fiilindeki -dır eki, işin başkasına yaptırıldığını bildirir. Bu çatı ettirgendir."
  },
  {
   "id": "tr1831",
@@ -27462,7 +27462,7 @@
    "Etken"
   ],
   "answer": 3,
-  "explanation": "-üş. Doğru cevap: İşteş."
+  "explanation": "“Dövüştüler” fiilindeki -üş eki, işin birden çok kişi tarafından karşılıklı yapıldığını bildirir. Bu çatı işteştir."
  },
  {
   "id": "tr1832",
@@ -27477,7 +27477,7 @@
    "Edilgen"
   ],
   "answer": 4,
-  "explanation": "-ıl. Doğru cevap: Edilgen."
+  "explanation": "“Açıldı” fiilindeki -ıl eki, işi yapanı belirsiz bırakır. Bu çatı edilgendir."
  },
  {
   "id": "tr1833",
@@ -27492,7 +27492,7 @@
    "Ettirgen"
   ],
   "answer": 3,
-  "explanation": "Özne yapar. Doğru cevap: Etken."
+  "explanation": "“Okudu” fiilinde çatı eki yoktur; işi özne yapmıştır. Bu çatı etkendir."
  },
  {
   "id": "tr1834",
@@ -27507,7 +27507,7 @@
    "Dilek"
   ],
   "answer": 3,
-  "explanation": "-sene. Doğru cevap: Emir."
+  "explanation": "“Gelsene” fiilindeki -sene ekiyle bir işin yapılması istenir. Bu yüzden emir kipindedir."
  },
  {
   "id": "tr1835",
@@ -27522,7 +27522,7 @@
    "Emir"
   ],
   "answer": 2,
-  "explanation": "-ir. Doğru cevap: Geniş zaman."
+  "explanation": "“Gelirim” fiilindeki -ir eki, işin sürekli ya da alışkanlık olarak yapıldığını bildirir. Zaman geniş zamandır."
  },
  {
   "id": "tr1836",
@@ -27537,7 +27537,7 @@
    "-di"
   ],
   "answer": 2,
-  "explanation": "Siz. Doğru cevap: -niz."
+  "explanation": "“Geldiniz” fiilindeki -niz eki, 2. çoğul kişiyi (siz) bildiren kişi ekidir."
  },
  {
   "id": "tr1837",
@@ -27567,7 +27567,7 @@
    "Köhne"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Yeni."
+  "explanation": "“Eski” ile “yeni” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1839",
@@ -27582,7 +27582,7 @@
    "Küçülmek"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Küçülmek."
+  "explanation": "“Büyümek” ile “küçülmek” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1840",
@@ -27597,7 +27597,7 @@
    "Bozmak"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Yapmak."
+  "explanation": "“Yıkmak” ile “yapmak” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1841",
@@ -27612,7 +27612,7 @@
    "Kapatmak"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Kapatmak."
+  "explanation": "“Açmak” ile “kapatmak” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1842",
@@ -27627,7 +27627,7 @@
    "Geniş"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Yüksek."
+  "explanation": "“Alçak” ile “yüksek” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1843",
@@ -27642,7 +27642,7 @@
    "Sırlı"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Açık."
+  "explanation": "“Gizli” ile “açık” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1844",
@@ -27657,7 +27657,7 @@
    "Kaba"
   ],
   "answer": 3,
-  "explanation": "Zıt. Doğru cevap: Islak."
+  "explanation": "“Kuru” ile “ıslak” anlamca birbirinin karşıtıdır; bu yüzden zıt anlamlı sözcüklerdir."
  },
  {
   "id": "tr1845",
@@ -27672,7 +27672,7 @@
    "Nokta"
   ],
   "answer": 0,
-  "explanation": "Duygu. Doğru cevap: Ünlem."
+  "explanation": "Dilek, heyecan, şaşkınlık gibi duygular bildiren cümlelerin sonuna ünlem işareti konur."
  },
  {
   "id": "tr1846",
@@ -27687,7 +27687,7 @@
    "Virgül"
   ],
   "answer": 2,
-  "explanation": "Yine soru. Doğru cevap: Soru işareti."
+  "explanation": "Soru sözcüğü olmasa da anlam olarak soru soran cümlenin sonuna soru işareti konur."
  },
  {
   "id": "tr1847",
@@ -27702,7 +27702,7 @@
    "Üzülmek"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Üzülmek."
+  "explanation": "“Kalbi kırılmak” deyimi, bir söz ya da davranıştan dolayı incinmek, üzülmek anlamına gelir."
  },
  {
   "id": "tr1848",
@@ -27717,7 +27717,7 @@
    "Bakmak"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Aldatmak."
+  "explanation": "“Göz boyamak” deyimi, gerçek olmayan bir durumu gerçekmiş gibi göstererek aldatmak anlamına gelir."
  },
  {
   "id": "tr1849",
