@@ -276072,7 +276072,7 @@
    "Dipol-dipol"
   ],
   "answer": 0,
-  "explanation": "H–F, O, N. Doğru cevap: Hidrojen bağı."
+  "explanation": "Moleküller arası en güçlü etkileşim hidrojen bağıdır (H ile F, O, N arasında)."
  },
  {
   "id": "fn3758",
@@ -276102,7 +276102,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "STP. Doğru cevap: 22,4."
+  "explanation": "Normal koşullarda (0°C, 1 atm) 1 mol ideal gaz 22,4 litre hacim kaplar."
  },
  {
   "id": "fn3760",
@@ -276132,7 +276132,7 @@
    "Tuz"
   ],
   "answer": 2,
-  "explanation": "Asit. Doğru cevap: Asidik."
+  "explanation": "pH 7'den küçükse çözelti asidiktir; pH 7 nötr, 7'den büyük bazdır."
  },
  {
   "id": "fn3762",
@@ -276147,7 +276147,7 @@
    "7"
   ],
   "answer": 4,
-  "explanation": "Saf su. Doğru cevap: 7."
+  "explanation": "25°C'de nötr çözeltinin pH değeri 7'dir."
  },
  {
   "id": "fn3763",
@@ -276177,7 +276177,7 @@
    "1 m/s²"
   ],
   "answer": 2,
-  "explanation": "g. Doğru cevap: 10 m/s² (yaklaşık)."
+  "explanation": "Serbest düşmede ivme yerçekimi ivmesidir, yaklaşık 10 m/s²."
  },
  {
   "id": "fn3765",
@@ -276192,7 +276192,7 @@
    "10 s"
   ],
   "answer": 2,
-  "explanation": "t=v/g. Doğru cevap: 2 s."
+  "explanation": "Çıkış süresi t = v/g = 20/10 = 2 s'dir."
  },
  {
   "id": "fn3766",
@@ -276207,7 +276207,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "Newton 2. Doğru cevap: 6."
+  "explanation": "F = m·a = 2·3 = 6 N."
  },
  {
   "id": "fn3767",
@@ -276237,7 +276237,7 @@
    "W = m·g"
   ],
   "answer": 1,
-  "explanation": "Joule. Doğru cevap: W = F·x."
+  "explanation": "Kuvvet yönünde iş W = F·x'tir."
  },
  {
   "id": "fn3769",
@@ -276252,7 +276252,7 @@
    "P = W+t"
   ],
   "answer": 3,
-  "explanation": "Watt. Doğru cevap: P = W/t."
+  "explanation": "Güç, birim zamanda yapılan iştir: P = W/t."
  },
  {
   "id": "fn3770",
@@ -276282,7 +276282,7 @@
    "mgh"
   ],
   "answer": 4,
-  "explanation": "Yükseklik. Doğru cevap: mgh."
+  "explanation": "Yerçekimi potansiyel enerjisi Ep = m·g·h'tır."
  },
  {
   "id": "fn3772",
@@ -276312,7 +276312,7 @@
    "Hertz"
   ],
   "answer": 4,
-  "explanation": "Hz. Doğru cevap: Hertz."
+  "explanation": "Frekans birimi hertzdir (Hz); saniyedeki titreşim sayısıdır."
  },
  {
   "id": "fn3774",
@@ -276357,7 +276357,7 @@
    "Kirli kan"
   ],
   "answer": 0,
-  "explanation": "Kalbe döner. Doğru cevap: Temiz kan."
+  "explanation": "Akciğer toplardamarı akciğerde oksijenlenen temiz kanı kalbe taşır."
  },
  {
   "id": "fn3777",
@@ -276447,7 +276447,7 @@
    "Ayrılır"
   ],
   "answer": 2,
-  "explanation": "Hacim artar. Doğru cevap: Kasılıp düzleşir."
+  "explanation": "Soluk alırken diyafram kasılıp düzleşir, göğüs boşluğu genişler."
  },
  {
   "id": "fn3783",
@@ -276462,7 +276462,7 @@
    "Bronş"
   ],
   "answer": 1,
-  "explanation": "İnce zar. Doğru cevap: Alveol."
+  "explanation": "Gaz alışverişi akciğerde alveollerde olur."
  },
  {
   "id": "fn3784",
@@ -276477,7 +276477,7 @@
    "Yutak"
   ],
   "answer": 3,
-  "explanation": "Larinks. Doğru cevap: Gırtlak."
+  "explanation": "Ses telleri gırtlakta bulunur."
  },
  {
   "id": "fn3785",
@@ -276507,7 +276507,7 @@
    "Tiroit"
   ],
   "answer": 2,
-  "explanation": "Hızlı tepki. Doğru cevap: Omurilik."
+  "explanation": "Refleks merkezi omurilik soğanıdır; refleksler beyne gitmeden omurilikte oluşur."
  },
  {
   "id": "fn3787",
@@ -276537,7 +276537,7 @@
    "Kas"
   ],
   "answer": 1,
-  "explanation": "Kısa uzantı. Doğru cevap: Dendrit."
+  "explanation": "Dendrit uyarıyı hücre gövdesine taşır."
  },
  {
   "id": "fn3789",
@@ -276552,7 +276552,7 @@
    "Dendrit"
   ],
   "answer": 3,
-  "explanation": "Uzun uzantı. Doğru cevap: Akson."
+  "explanation": "Akson uyarıyı hücre gövdesinden uzaklaştırır."
  },
  {
   "id": "fn3790",
@@ -276597,7 +276597,7 @@
    "Böbrek üstü"
   ],
   "answer": 3,
-  "explanation": "Ön lob. Doğru cevap: Hipofiz."
+  "explanation": "Büyüme hormonu hipofiz bezinden salgılanır."
  },
  {
   "id": "fn3793",
@@ -276612,7 +276612,7 @@
    "Pankreas"
   ],
   "answer": 0,
-  "explanation": "Metabolizma. Doğru cevap: Tiroit."
+  "explanation": "Tiroksin hormonu tiroit bezinden salgılanır."
  },
  {
   "id": "fn3794",
@@ -276627,7 +276627,7 @@
    "Şekerli su"
   ],
   "answer": 3,
-  "explanation": "Katmanlaşır. Doğru cevap: Zeytinyağı-su."
+  "explanation": "Heterojen karışımda bileşenler ayırt edilir; zeytinyağı-su bunun örneğidir."
  },
  {
   "id": "fn3795",
@@ -276642,7 +276642,7 @@
    "Kristallendirme"
   ],
   "answer": 3,
-  "explanation": "Tuz çözünür. Doğru cevap: Suda çözüp süzme."
+  "explanation": "Tuz suda çözünür, kum çözünmez; suda çözüp süzerek ayrılır."
  },
  {
   "id": "fn3796",
@@ -276702,7 +276702,7 @@
    "Buzun erimesi"
   ],
   "answer": 4,
-  "explanation": "Madde aynı. Doğru cevap: Buzun erimesi."
+  "explanation": "Buzun erimesinde maddenin cinsi değişmez, yalnızca hâli değişir; bu fiziksel değişimdir."
  },
  {
   "id": "fn3800",
@@ -276717,7 +276717,7 @@
    "Buzun erimesi"
   ],
   "answer": 0,
-  "explanation": "Yeni madde. Doğru cevap: Demirin paslanması."
+  "explanation": "Demirin paslanmasında yeni bir madde (demir oksit) oluşur; bu kimyasal değişimdir."
  },
  {
   "id": "fn3801",
@@ -276732,7 +276732,7 @@
    "Katıdan gaza geçiş"
   ],
   "answer": 4,
-  "explanation": "Naftalin. Doğru cevap: Katıdan gaza geçiş."
+  "explanation": "Süblimleşme, katının sıvı hâle geçmeden doğrudan gaz hâline geçmesidir."
  },
  {
   "id": "fn3802",
@@ -276747,7 +276747,7 @@
    "120"
   ],
   "answer": 2,
-  "explanation": "1 atm. Doğru cevap: 100."
+  "explanation": "Saf suyun normal basınçta kaynama noktası 100°C'dir."
  },
  {
   "id": "fn3803",
@@ -276777,7 +276777,7 @@
    "340 m/s"
   ],
   "answer": 0,
-  "explanation": "c. Doğru cevap: 3·10⁸ m/s."
+  "explanation": "Işığın boşluktaki hızı yaklaşık 3·10⁸ m/s'dir."
  },
  {
   "id": "fn3805",
@@ -276792,7 +276792,7 @@
    "Gerçek ve küçük"
   ],
   "answer": 2,
-  "explanation": "Simetrik. Doğru cevap: Sanal ve eşit boyda."
+  "explanation": "Düzlem aynada görüntü sanal, düz ve cisimle eşit boydadır."
  },
  {
   "id": "fn3806",
@@ -276807,7 +276807,7 @@
    "Yok"
   ],
   "answer": 0,
-  "explanation": "Yakınsatır. Doğru cevap: Gerçek ve ters."
+  "explanation": "Çukur aynada cisim odağın dışındaysa görüntü gerçek ve ters olur."
  },
  {
   "id": "fn3807",
@@ -276882,7 +276882,7 @@
    "Farkları"
   ],
   "answer": 2,
-  "explanation": "R=R1+R2. Doğru cevap: Toplamları."
+  "explanation": "Seri bağlı dirençlerde eşdeğer direnç dirençlerin toplamıdır."
  },
  {
   "id": "fn3812",
@@ -276897,7 +276897,7 @@
    "Yük"
   ],
   "answer": 1,
-  "explanation": "Aynı uçlar. Doğru cevap: Gerilim."
+  "explanation": "Paralel bağlı kollarda gerilim eşittir; akım kollara bölünür."
  },
  {
   "id": "fn3813",
@@ -276912,7 +276912,7 @@
    "Gerilim"
   ],
   "answer": 1,
-  "explanation": "Tek yol. Doğru cevap: Akım."
+  "explanation": "Seri devrede akım her dirençten aynı geçer."
  },
  {
   "id": "fn3814",
@@ -276927,7 +276927,7 @@
    "kPa"
   ],
   "answer": 3,
-  "explanation": "Sayaç. Doğru cevap: kWh."
+  "explanation": "Evde elektrik enerjisi kilowatt saat (kWh) ile ölçülür."
  },
  {
   "id": "fn3815",
@@ -276987,7 +276987,7 @@
    "Üretici"
   ],
   "answer": 2,
-  "explanation": "Bitki yer. Doğru cevap: Birincil tüketici."
+  "explanation": "Otçullar bitkiyle beslenir; birincil tüketicidir."
  },
  {
   "id": "fn3819",
@@ -277032,7 +277032,7 @@
    "Troposfer"
   ],
   "answer": 3,
-  "explanation": "UV'yi tutar. Doğru cevap: Stratosfer."
+  "explanation": "Ozon tabakası stratosferde bulunur."
  },
  {
   "id": "fn3822",
@@ -277137,7 +277137,7 @@
    "C3H8"
   ],
   "answer": 2,
-  "explanation": "İki karbon. Doğru cevap: C2H6."
+  "explanation": "Etan, iki karbonlu alkandır: C2H6."
  },
  {
   "id": "fn3829",
@@ -277152,7 +277152,7 @@
    "C3H6"
   ],
   "answer": 2,
-  "explanation": "Alken. Doğru cevap: C2H4."
+  "explanation": "Eten, çift bağlı iki karbonlu alkendir: C2H4."
  },
  {
   "id": "fn3830",
@@ -277167,7 +277167,7 @@
    "C2H6"
   ],
   "answer": 0,
-  "explanation": "Alkin. Doğru cevap: C2H2."
+  "explanation": "Etin (asetilen), üçlü bağlı iki karbonlu alkindir: C2H2."
  },
  {
   "id": "fn3831",
@@ -277182,7 +277182,7 @@
    "C2H6"
   ],
   "answer": 3,
-  "explanation": "Üç karbon. Doğru cevap: C3H8."
+  "explanation": "Propan, üç karbonlu alkandır: C3H8 (CnH2n+2)."
  },
  {
   "id": "fn3832",
@@ -277197,7 +277197,7 @@
    "C3H8"
   ],
   "answer": 2,
-  "explanation": "Dört karbon. Doğru cevap: C4H10."
+  "explanation": "Bütan, dört karbonlu alkandır: C4H10 (CnH2n+2)."
  },
  {
   "id": "fn3833",
@@ -277212,7 +277212,7 @@
    "–CO–"
   ],
   "answer": 0,
-  "explanation": "Hidroksil. Doğru cevap: –OH."
+  "explanation": "Alkollerin fonksiyonel grubu hidroksildir (–OH)."
  },
  {
   "id": "fn3834",
@@ -277227,7 +277227,7 @@
    "–CO–"
   ],
   "answer": 1,
-  "explanation": "Karboksil. Doğru cevap: –COOH."
+  "explanation": "Organik asitlerin fonksiyonel grubu karboksildir (–COOH)."
  },
  {
   "id": "fn3835",
@@ -277242,7 +277242,7 @@
    "Gliserol"
   ],
   "answer": 2,
-  "explanation": "Maya. Doğru cevap: Etanol."
+  "explanation": "Şekerin fermantasyonuyla etanol (etil alkol) elde edilir."
  },
  {
   "id": "fn3836",
@@ -277257,7 +277257,7 @@
    "Çözünmesi"
   ],
   "answer": 3,
-  "explanation": "Sabunlaşma. Doğru cevap: Yağın bazla tepkimesi."
+  "explanation": "Sabun, yağın bazla tepkimesinden (sabunlaşma) elde edilir."
  },
  {
   "id": "fn3837",
@@ -277272,7 +277272,7 @@
    "Plastik (polimer)"
   ],
   "answer": 4,
-  "explanation": "Boru. Doğru cevap: Plastik (polimer)."
+  "explanation": "PVC bir plastiktir, yani polimerdir."
  },
  {
   "id": "fn3838",
@@ -277287,7 +277287,7 @@
    "Metal"
   ],
   "answer": 1,
-  "explanation": "Elyaf. Doğru cevap: Sentetik polimer."
+  "explanation": "Naylon, yapay olarak üretilen sentetik bir polimerdir."
  },
  {
   "id": "fn3839",
@@ -277302,7 +277302,7 @@
    "Sentetik"
   ],
   "answer": 1,
-  "explanation": "İpek böceği. Doğru cevap: Doğal hayvansal lif."
+  "explanation": "İpek, ipek böceğinden elde edilen doğal hayvansal liftir."
  },
  {
   "id": "fn3840",
@@ -277317,7 +277317,7 @@
    "Çekme"
   ],
   "answer": 4,
-  "explanation": "N-S çeker. Doğru cevap: Çekme."
+  "explanation": "Mıknatısın zıt kutupları birbirini çeker."
  },
  {
   "id": "fn3841",
@@ -277332,7 +277332,7 @@
    "İtme"
   ],
   "answer": 4,
-  "explanation": "N-N iter. Doğru cevap: İtme."
+  "explanation": "Mıknatısın aynı kutupları birbirini iter."
  },
  {
   "id": "fn3842",
@@ -277347,7 +277347,7 @@
    "Negatif"
   ],
   "answer": 4,
-  "explanation": "−e. Doğru cevap: Negatif."
+  "explanation": "Elektron negatif yüklüdür."
  },
  {
   "id": "fn3843",
@@ -277362,7 +277362,7 @@
    "Çift"
   ],
   "answer": 2,
-  "explanation": "+e. Doğru cevap: Pozitif."
+  "explanation": "Proton pozitif yüklüdür."
  },
  {
   "id": "fn3844",
@@ -277377,7 +277377,7 @@
    "Elektron kaybı"
   ],
   "answer": 2,
-  "explanation": "Güneş. Doğru cevap: Hafif çekirdeklerin birleşmesi."
+  "explanation": "Nükleer füzyon, hafif çekirdeklerin birleşerek daha ağır çekirdek oluşturmasıdır (Güneş'te olur)."
  },
  {
   "id": "fn3845",
@@ -277467,7 +277467,7 @@
    "Kolenkima"
   ],
   "answer": 2,
-  "explanation": "Şeker taşır. Doğru cevap: Soymuk borusu (floem)."
+  "explanation": "Organik maddeleri (yapraktaki şekeri) soymuk borusu (floem) taşır."
  },
  {
   "id": "fn3851",
@@ -277527,7 +277527,7 @@
    "Gaz üretme"
   ],
   "answer": 3,
-  "explanation": "Yüzey artar. Doğru cevap: Su ve mineral emmek."
+  "explanation": "Kök tüyleri toprak yüzeyini artırarak su ve mineral emer."
  },
  {
   "id": "fn3855",
@@ -277542,7 +277542,7 @@
    "Yaprakta"
   ],
   "answer": 3,
-  "explanation": "Erkek gamet. Doğru cevap: Anterde."
+  "explanation": "Polen (çiçek tozu) çiçeğin erkek organı olan anterde oluşur."
  },
  {
   "id": "fn3856",
@@ -277572,7 +277572,7 @@
    "Bitki ve hayvan"
   ],
   "answer": 3,
-  "explanation": "Simbiyoz. Doğru cevap: Mantar ve alg."
+  "explanation": "Likenler mantar ile alg (veya siyanobakteri) arasındaki ortak yaşamdır."
  },
  {
   "id": "fn3858",
@@ -277587,7 +277587,7 @@
    "Balık"
   ],
   "answer": 3,
-  "explanation": "Omurga yok. Doğru cevap: Solucan."
+  "explanation": "Solucan omurgasızdır; kuş, kurbağa, yılan ve balık omurgalıdır."
  },
  {
   "id": "fn3859",
@@ -277602,7 +277602,7 @@
    "Kertenkele"
   ],
   "answer": 4,
-  "explanation": "Soğukkanlı. Doğru cevap: Kertenkele."
+  "explanation": "Kertenkele sürüngendir; kuş, kurbağa, balık ve yarasa sürüngen değildir."
  },
  {
   "id": "fn3860",
@@ -277617,7 +277617,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "Altı ayak. Doğru cevap: 6."
+  "explanation": "Böceklerin 3 çift, yani 6 bacağı vardır."
  },
  {
   "id": "fn3861",
@@ -277632,7 +277632,7 @@
    "6"
   ],
   "answer": 0,
-  "explanation": "Sekiz. Doğru cevap: 8."
+  "explanation": "Örümceklerin 4 çift, yani 8 bacağı vardır."
  },
  {
   "id": "fn3862",
