@@ -263817,7 +263817,7 @@
    "Kök, gövde, tohum"
   ],
   "answer": 4,
-  "explanation": "Depo. Doğru cevap: Kök, gövde, tohum."
+  "explanation": "Bitkiler besinleri kök, gövde ve tohumlarında depolar."
  },
  {
   "id": "fn2941",
@@ -263847,7 +263847,7 @@
    "Meyve"
   ],
   "answer": 3,
-  "explanation": "Depo kök. Doğru cevap: Kök."
+  "explanation": "Havuç, besin depolayan bir köktür."
  },
  {
   "id": "fn2943",
@@ -263862,7 +263862,7 @@
    "Gövde (soğan)"
   ],
   "answer": 4,
-  "explanation": "Soğan. Doğru cevap: Gövde (soğan)."
+  "explanation": "Soğan, değişmiş (yumrulaşmış) bir gövdedir."
  },
  {
   "id": "fn2944",
@@ -263877,7 +263877,7 @@
    "Yaprak"
   ],
   "answer": 2,
-  "explanation": "Meyve. Doğru cevap: Meyve."
+  "explanation": "Domates, çiçeğin yumurtalığından gelişen meyvedir."
  },
  {
   "id": "fn2945",
@@ -263892,7 +263892,7 @@
    "Polenin"
   ],
   "answer": 3,
-  "explanation": "Ovaryum. Doğru cevap: Yumurtalığın."
+  "explanation": "Meyve, çiçekteki yumurtalığın gelişmesiyle oluşur."
  },
  {
   "id": "fn2946",
@@ -263907,7 +263907,7 @@
    "Tohum taslağının (ovül)"
   ],
   "answer": 4,
-  "explanation": "Döllenme. Doğru cevap: Tohum taslağının (ovül)."
+  "explanation": "Tohum, tohum taslağının (ovül) döllenmeden sonra gelişmesiyle oluşur."
  },
  {
   "id": "fn2947",
@@ -263922,7 +263922,7 @@
    "Yalnız toprak"
   ],
   "answer": 3,
-  "explanation": "Şartlar. Doğru cevap: Su, oksijen, uygun sıcaklık."
+  "explanation": "Çimlenme için su, oksijen ve uygun sıcaklık gerekir."
  },
  {
   "id": "fn2948",
@@ -263937,7 +263937,7 @@
    "Açık tohumlu"
   ],
   "answer": 1,
-  "explanation": "Spor. Doğru cevap: Çiçeksiz bitkiler."
+  "explanation": "Yosunlar çiçeksiz bitkiler grubundadır."
  },
  {
   "id": "fn2949",
@@ -263952,7 +263952,7 @@
    "Aşıyla"
   ],
   "answer": 1,
-  "explanation": "Çiçeksiz. Doğru cevap: Sporla."
+  "explanation": "Eğrelti otu sporla çoğalır."
  },
  {
   "id": "fn2950",
@@ -263967,7 +263967,7 @@
    "Mantar"
   ],
   "answer": 2,
-  "explanation": "Üretici. Doğru cevap: Yeşil bitki."
+  "explanation": "Yeşil bitkiler fotosentezle kendi besinini yaptığı için ototroftur."
  },
  {
   "id": "fn2951",
@@ -263997,7 +263997,7 @@
    "Küp"
   ],
   "answer": 1,
-  "explanation": "Şekiller. Doğru cevap: Kok, basil, spiril."
+  "explanation": "Bakteriler şekillerine göre kok (küre), basil (çubuk) ve spiril (sarmal) olabilir."
  },
  {
   "id": "fn2953",
@@ -264012,7 +264012,7 @@
    "Beslenmeyle"
   ],
   "answer": 3,
-  "explanation": "Seçilim. Doğru cevap: Bilinçsiz kullanımla."
+  "explanation": "Antibiyotiklerin bilinçsiz ve gereksiz kullanımı, bakterilerin dirençli hale gelmesine yol açar."
  },
  {
   "id": "fn2954",
@@ -264042,7 +264042,7 @@
    "Yuvarlak"
   ],
   "answer": 1,
-  "explanation": "Parazit. Doğru cevap: Yassı solucan."
+  "explanation": "Tenya, yassı solucanlar grubundadır."
  },
  {
   "id": "fn2956",
@@ -264072,7 +264072,7 @@
    "Soğutma"
   ],
   "answer": 1,
-  "explanation": "Çarpışma. Doğru cevap: Sıcaklık artışı."
+  "explanation": "Sıcaklığın artması, tanecik çarpışma sayısını ve enerjisini artırır; tepkime hızlanır."
  },
  {
   "id": "fn2958",
@@ -264087,7 +264087,7 @@
    "Kütle fazla"
   ],
   "answer": 1,
-  "explanation": "Temas. Doğru cevap: Yüzey alanı büyüktür."
+  "explanation": "Toz haldeki katının yüzey alanı büyüktür; temas arttığı için tepkime daha hızlı olur."
  },
  {
   "id": "fn2959",
@@ -264102,7 +264102,7 @@
    "Isı veren tepkime"
   ],
   "answer": 4,
-  "explanation": "Yanma. Doğru cevap: Isı veren tepkime."
+  "explanation": "Ekzotermik tepkime, ısı veren tepkimedir."
  },
  {
   "id": "fn2960",
@@ -264117,7 +264117,7 @@
    "Isı alan tepkime"
   ],
   "answer": 4,
-  "explanation": "Fotosentez. Doğru cevap: Isı alan tepkime."
+  "explanation": "Endotermik tepkime, ısı alan tepkimedir."
  },
  {
   "id": "fn2961",
@@ -264132,7 +264132,7 @@
    "Süblimleşme"
   ],
   "answer": 0,
-  "explanation": "Isı verir. Doğru cevap: Yanma."
+  "explanation": "Yanma ısı verir; ekzotermiktir. Buharlaşma, erime ve süblimleşme ısı alır."
  },
  {
   "id": "fn2962",
@@ -264147,7 +264147,7 @@
    "Yanma"
   ],
   "answer": 2,
-  "explanation": "Isı alır. Doğru cevap: Buzun erimesi."
+  "explanation": "Buzun erimesi ısı alır; endotermiktir."
  },
  {
   "id": "fn2963",
@@ -264177,7 +264177,7 @@
    "Değişmez"
   ],
   "answer": 1,
-  "explanation": "Genelde. Doğru cevap: Artar."
+  "explanation": "Katıların çözünürlüğü genelde sıcaklıkla artar."
  },
  {
   "id": "fn2965",
@@ -264192,7 +264192,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "%20. Doğru cevap: 20."
+  "explanation": "Çözeltideki tuz kütlesi = 100 · 20 / 100 = 20 g."
  },
  {
   "id": "fn2966",
@@ -264207,7 +264207,7 @@
    "Kütle"
   ],
   "answer": 0,
-  "explanation": "mol/L. Doğru cevap: 1 litre çözeltideki mol sayısı."
+  "explanation": "Molarite, 1 litre çözeltide çözünen maddenin mol sayısıdır."
  },
  {
   "id": "fn2967",
@@ -264222,7 +264222,7 @@
    "0,5"
   ],
   "answer": 4,
-  "explanation": "2/4. Doğru cevap: 0,5."
+  "explanation": "Molarite = mol / hacim = 2 / 4 = 0,5 M."
  },
  {
   "id": "fn2968",
@@ -264237,7 +264237,7 @@
    "Enerji alınır"
   ],
   "answer": 0,
-  "explanation": "Kararlı. Doğru cevap: Enerji açığa çıkar."
+  "explanation": "Kimyasal bağ oluşurken enerji açığa çıkar."
  },
  {
   "id": "fn2969",
@@ -264282,7 +264282,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "g ≈ 9,8. Doğru cevap: 10."
+  "explanation": "Dünya'nın çekim ivmesi yaklaşık 10 m/s²'dir (9,8)."
  },
  {
   "id": "fn2972",
@@ -264312,7 +264312,7 @@
    "Yukarı"
   ],
   "answer": 3,
-  "explanation": "Merkez. Doğru cevap: Yerin merkezine."
+  "explanation": "Yerçekimi kuvveti yerin merkezine doğrudur."
  },
  {
   "id": "fn2974",
@@ -264342,7 +264342,7 @@
    "Yağış"
   ],
   "answer": 2,
-  "explanation": "Çekim. Doğru cevap: Ay'ın çekimi."
+  "explanation": "Gelgit olayının ana nedeni Ay'ın çekim kuvvetidir."
  },
  {
   "id": "fn2976",
@@ -264357,7 +264357,7 @@
    "Işık yılı"
   ],
   "answer": 4,
-  "explanation": "Uzunluk. Doğru cevap: Işık yılı."
+  "explanation": "Işığın bir yılda aldığı yol 1 ışık yılıdır."
  },
  {
   "id": "fn2977",
@@ -264372,7 +264372,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "Sekiz. Doğru cevap: 8."
+  "explanation": "Güneş sisteminde 8 gezegen vardır."
  },
  {
   "id": "fn2978",
@@ -264387,7 +264387,7 @@
    "Kuyruklu yıldız"
   ],
   "answer": 3,
-  "explanation": "Yıldız. Doğru cevap: Yıldız."
+  "explanation": "Güneş, kendi ışığını üreten bir yıldızdır."
  },
  {
   "id": "fn2979",
@@ -264402,7 +264402,7 @@
    "Uydu"
   ],
   "answer": 3,
-  "explanation": "Galaksimiz. Doğru cevap: Galaksi."
+  "explanation": "Samanyolu, içinde Güneş Sistemi'nin bulunduğu galaksidir."
  },
  {
   "id": "fn2980",
@@ -264417,7 +264417,7 @@
    "3400"
   ],
   "answer": 1,
-  "explanation": "Yaklaşık. Doğru cevap: 340."
+  "explanation": "Sesin havadaki hızı yaklaşık 340 m/s'dir."
  },
  {
   "id": "fn2981",
@@ -264432,7 +264432,7 @@
    "Ses ışıktan yavaştır"
   ],
   "answer": 4,
-  "explanation": "Hız farkı. Doğru cevap: Ses ışıktan yavaştır."
+  "explanation": "Işık sesten çok daha hızlıdır; bu yüzden şimşek önce görülür, ses sonra duyulur."
  },
  {
   "id": "fn2982",
@@ -264447,7 +264447,7 @@
    "680"
   ],
   "answer": 1,
-  "explanation": "340x3. Doğru cevap: 1020."
+  "explanation": "x = v · t = 340 · 3 = 1020 m."
  },
  {
   "id": "fn2983",
@@ -264462,7 +264462,7 @@
    "Parazit"
   ],
   "answer": 1,
-  "explanation": "Hipotez. Doğru cevap: Heterotrof."
+  "explanation": "İlk canlıların ortamdaki hazır organik maddeyi kullanan heterotroflar olduğu düşünülür."
  },
  {
   "id": "fn2984",
@@ -264477,7 +264477,7 @@
    "DNA benzerliği"
   ],
   "answer": 4,
-  "explanation": "Moleküler. Doğru cevap: DNA benzerliği."
+  "explanation": "DNA benzerliği, canlıların ortak atadan geldiğini destekleyen kanıtlardandır."
  },
  {
   "id": "fn2985",
@@ -264492,7 +264492,7 @@
    "Maden"
   ],
   "answer": 0,
-  "explanation": "Kanıt. Doğru cevap: Geçmişte yaşamış canlı kalıntısı."
+  "explanation": "Fosil, geçmişte yaşamış canlıların kalıntı ya da izidir."
  },
  {
   "id": "fn2986",
@@ -264507,7 +264507,7 @@
    "Renk"
   ],
   "answer": 0,
-  "explanation": "C-14. Doğru cevap: Radyoaktif tarihleme."
+  "explanation": "Fosillerin yaşı radyoaktif tarihleme ile belirlenir."
  },
  {
   "id": "fn2987",
@@ -264537,7 +264537,7 @@
    "Malta"
   ],
   "answer": 0,
-  "explanation": "Ispinozlar. Doğru cevap: Galapagos."
+  "explanation": "Darwin, Galapagos Adaları'nda gözlem yapmıştır."
  },
  {
   "id": "fn2989",
@@ -264552,7 +264552,7 @@
    "Doğal ayıklanma"
   ],
   "answer": 3,
-  "explanation": "Islah. Doğru cevap: İnsanın istediği özellikteki canlıları seçmesi."
+  "explanation": "Yapay seçilim, insanın istediği özellikteki canlıları seçerek üretmesidir."
  },
  {
   "id": "fn2990",
@@ -264567,7 +264567,7 @@
    "DNA"
   ],
   "answer": 2,
-  "explanation": "Popülasyon. Doğru cevap: Popülasyondaki tüm genlerin toplamı."
+  "explanation": "Gen havuzu, bir popülasyondaki tüm genlerin toplamıdır."
  },
  {
   "id": "fn2991",
@@ -264597,7 +264597,7 @@
    "Yeni tür"
   ],
   "answer": 0,
-  "explanation": "Kısır. Doğru cevap: Kısırdır."
+  "explanation": "Katır, at ile eşeğin kısır melezidir."
  },
  {
   "id": "fn2993",
@@ -264612,7 +264612,7 @@
    "Sinir yalnız"
   ],
   "answer": 2,
-  "explanation": "Böbrek. Doğru cevap: Boşaltım sistemi."
+  "explanation": "Vücut sıvısı dengesini boşaltım sistemi düzenler."
  },
  {
   "id": "fn2994",
@@ -264627,7 +264627,7 @@
    "Mesane, böbrek"
   ],
   "answer": 0,
-  "explanation": "Sıra. Doğru cevap: Böbrek, üreter, mesane, üretra."
+  "explanation": "İdrar yolu: böbrek → üreter → mesane → üretra."
  },
  {
   "id": "fn2995",
@@ -264642,7 +264642,7 @@
    "Karaciğer"
   ],
   "answer": 0,
-  "explanation": "Ter bezleri. Doğru cevap: Deri."
+  "explanation": "Terleme derideki ter bezleriyle yapılır."
  },
  {
   "id": "fn2996",
@@ -264657,7 +264657,7 @@
    "Yaşlı alyuvarları parçalar"
   ],
   "answer": 4,
-  "explanation": "Kan deposu. Doğru cevap: Yaşlı alyuvarları parçalar."
+  "explanation": "Dalak, yaşlı alyuvarları parçalar."
  },
  {
   "id": "fn2997",
@@ -264687,7 +264687,7 @@
    "Ozmoz"
   ],
   "answer": 0,
-  "explanation": "Dalga. Doğru cevap: Peristaltik."
+  "explanation": "Yemek borusunda besin peristaltik hareketlerle ilerler."
  },
  {
   "id": "fn2999",
@@ -264702,7 +264702,7 @@
    "Yağ sindirir"
   ],
   "answer": 1,
-  "explanation": "HCl. Doğru cevap: Pepsin etkisini sağlar, mikrop öldürür."
+  "explanation": "Mide asidi pepsinin çalışmasını sağlar ve mikropları öldürür."
  },
  {
   "id": "fn3000",
@@ -264717,7 +264717,7 @@
    "Mineral"
   ],
   "answer": 1,
-  "explanation": "Amilaz. Doğru cevap: Nişasta."
+  "explanation": "Ağızda tükürükteki amilaz, nişastanın sindirimini başlatır."
  },
  {
   "id": "fn3001",
@@ -264732,7 +264732,7 @@
    "Depolanır hep"
   ],
   "answer": 1,
-  "explanation": "Düzenleyici. Doğru cevap: Enerji vermez, düzenleyicidir."
+  "explanation": "Vitamin ve mineraller enerji vermez; düzenleyici besinlerdir."
  },
  {
   "id": "fn3002",
@@ -264747,7 +264747,7 @@
    "Molekül"
   ],
   "answer": 0,
-  "explanation": "Atom. Doğru cevap: Atom."
+  "explanation": "Maddenin en küçük yapı taşı atomdur."
  },
  {
   "id": "fn3003",
@@ -264762,7 +264762,7 @@
    "Element"
   ],
   "answer": 4,
-  "explanation": "Element. Doğru cevap: Element."
+  "explanation": "Aynı cins atomlardan oluşan saf maddeye element denir."
  },
  {
   "id": "fn3004",
@@ -264777,7 +264777,7 @@
    "Mıknatıs"
   ],
   "answer": 3,
-  "explanation": "Kimyasal. Doğru cevap: Kimyasal yöntemle."
+  "explanation": "Bileşikler yalnızca kimyasal yöntemlerle ayrışır."
  },
  {
   "id": "fn3005",
@@ -264792,7 +264792,7 @@
    "Elektroliz"
   ],
   "answer": 2,
-  "explanation": "Fiziksel. Doğru cevap: Fiziksel yöntemle."
+  "explanation": "Karışımlar fiziksel yöntemlerle ayrılır."
  },
  {
   "id": "fn3006",
@@ -264807,7 +264807,7 @@
    "Hali"
   ],
   "answer": 2,
-  "explanation": "Kimlik. Doğru cevap: Maddenin kimliği."
+  "explanation": "Fiziksel değişimde maddenin kimliği (cinsi) değişmez."
  },
  {
   "id": "fn3007",
@@ -264822,7 +264822,7 @@
    "Kaynama noktası"
   ],
   "answer": 3,
-  "explanation": "Tepkime. Doğru cevap: Yanıcılık."
+  "explanation": "Yanıcılık, kimyasal özelliktir."
  },
  {
   "id": "fn3008",
@@ -264837,7 +264837,7 @@
    "Asitlik"
   ],
   "answer": 3,
-  "explanation": "Fiziksel. Doğru cevap: Erime noktası."
+  "explanation": "Erime noktası fiziksel özelliktir."
  },
  {
   "id": "fn3009",
@@ -264852,7 +264852,7 @@
    "Hacim"
   ],
   "answer": 3,
-  "explanation": "Madde ayırt. Doğru cevap: Ayırt edici."
+  "explanation": "Özkütle (yoğunluk) maddeyi tanıtan, ayırt edici özelliktir."
  },
  {
   "id": "fn3010",
@@ -264867,7 +264867,7 @@
    "Kütle"
   ],
   "answer": 4,
-  "explanation": "Ortak. Doğru cevap: Kütle."
+  "explanation": "Kütle her maddede bulunan ortak özelliktir; ayırt edici değildir."
  },
  {
   "id": "fn3011",
@@ -264882,7 +264882,7 @@
    "Sıfır"
   ],
   "answer": 2,
-  "explanation": "Sabit. Doğru cevap: Sabittir."
+  "explanation": "Saf maddelerin erime noktası sabittir."
  },
  {
   "id": "fn3012",
