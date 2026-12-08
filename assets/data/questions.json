@@ -39267,7 +39267,7 @@
       "Diken zararlıdır"
     ],
     "answer": 3,
-    "explanation": "Fedakârlık. Doğru cevap: Sevilen şey için zorluklara katlanılır."
+    "explanation": "'Gülü seven dikenine katlanır', sevilen bir şeye ulaşmak için zorluklara katlanılması gerektiğini anlatır."
   },
   {
     "id": "tr2619",
@@ -39282,7 +39282,7 @@
       "Meyve olgunlaşır"
     ],
     "answer": 1,
-    "explanation": "Etkilenme. Doğru cevap: İnsanlar çevresinden etkilenir."
+    "explanation": "'Üzüm üzüme baka baka kararır', insanların birlikte olduğu kişilerden etkilendiğini anlatır."
   },
   {
     "id": "tr2620",
@@ -39297,7 +39297,7 @@
       "Yemek ağır yenir"
     ],
     "answer": 3,
-    "explanation": "Temkinlilik. Doğru cevap: Bir kez zarar gören her şeye kuşkuyla yaklaşır."
+    "explanation": "'Sütten ağzı yanan yoğurdu üfleyerek yer', bir kez zarar görenin sonradan her şeye kuşkuyla yaklaştığını anlatır."
   },
   {
     "id": "tr2621",
@@ -39312,7 +39312,7 @@
       "Duman güzeldir"
     ],
     "answer": 0,
-    "explanation": "Neden. Doğru cevap: Her söylentinin bir nedeni vardır."
+    "explanation": "'Ateş olmayan yerden duman çıkmaz', her söylentinin bir dayanağı olduğunu anlatır."
   },
   {
     "id": "tr2622",
@@ -39327,7 +39327,7 @@
       "Yansıma"
     ],
     "answer": 0,
-    "explanation": "Sev-gi. Doğru cevap: Türemiş isim."
+    "explanation": "'Sevgi' türemiş isimdir; 'sev-' köküne -gI yapım eki eklenmiştir."
   },
   {
     "id": "tr2623",
@@ -39342,7 +39342,7 @@
       "Birleşik isim"
     ],
     "answer": 4,
-    "explanation": "Ay + dede. Doğru cevap: Birleşik isim."
+    "explanation": "'Aydede' birleşik isimdir; 'ay' ve 'dede' sözcüklerinin birleşmesiyle oluşmuştur."
   },
   {
     "id": "tr2624",
@@ -39357,7 +39357,7 @@
       "Emir"
     ],
     "answer": 3,
-    "explanation": "-miş eki. Doğru cevap: Öğrenilen geçmiş zaman."
+    "explanation": "'Okumuş' sözcüğünde -miş'li (öğrenilen) geçmiş zaman kipi vardır."
   },
   {
     "id": "tr2625",
@@ -39372,7 +39372,7 @@
       "Şart"
     ],
     "answer": 1,
-    "explanation": "-yor + -du. Doğru cevap: Hikâye birleşik zaman."
+    "explanation": "'Okuyordu', hikâye birleşik zamanlı çekimdir; şimdiki zamanın hikâyesidir."
   },
   {
     "id": "tr2626",
@@ -39387,7 +39387,7 @@
       "Rivayet birleşik zaman"
     ],
     "answer": 4,
-    "explanation": "-r + -miş. Doğru cevap: Rivayet birleşik zaman."
+    "explanation": "'Gelirmiş', rivayet birleşik zamanlı çekimdir; geniş zamanın rivayetidir."
   },
   {
     "id": "tr2627",
@@ -39402,7 +39402,7 @@
       "Kesinlik"
     ],
     "answer": 3,
-    "explanation": "Dilek-şart. Doğru cevap: Pişmanlık / olmayan durum."
+    "explanation": "'Okusaydı', gerçekleşmemiş bir duruma duyulan pişmanlık veya dilek-şart anlamı taşır."
   },
   {
     "id": "tr2628",
@@ -39417,7 +39417,7 @@
       "Gereklilik"
     ],
     "answer": 0,
-    "explanation": "Gelebilir. Doğru cevap: Yeterlik."
+    "explanation": "'-ebilmek' eki fiile yeterlik anlamı katar: 'yapabilmek' = yapma gücüne sahip olmak."
   },
   {
     "id": "tr2629",
@@ -39432,7 +39432,7 @@
       "Sürerlik"
     ],
     "answer": 2,
-    "explanation": "Yapıver. Doğru cevap: Tezlik."
+    "explanation": "'-iver' eki fiile tezlik (çabucak yapma) anlamı katar: 'koşuvermek'."
   },
   {
     "id": "tr2630",
@@ -39447,7 +39447,7 @@
       "Sürerlik"
     ],
     "answer": 4,
-    "explanation": "Dur-. Doğru cevap: Sürerlik."
+    "explanation": "'Koşadurmak', sürerlik (eylemin sürmesi) anlamı taşır; -adurmak ekiyle oluşur."
   },
   {
     "id": "tr2631",
@@ -39462,7 +39462,7 @@
       "Emir"
     ],
     "answer": 3,
-    "explanation": "-eyaz. Doğru cevap: Yaklaşma."
+    "explanation": "'Düşeyazdı', yaklaşma anlamı taşır; eylemin gerçekleşmek üzere olduğunu bildirir (-ayazmak)."
   },
   {
     "id": "tr2632",
@@ -39477,7 +39477,7 @@
       "Basit çekim"
     ],
     "answer": 0,
-    "explanation": "Ek eylem. Doğru cevap: Birleşik çekim."
+    "explanation": "Fiillerin ek-fiille (i- fiiliyle) yapılan çekimine birleşik çekim denir."
   },
   {
     "id": "tr2633",
@@ -39507,7 +39507,7 @@
       "-n"
     ],
     "answer": 2,
-    "explanation": "Görüştü. Doğru cevap: -ış."
+    "explanation": "İşteş çatı eki -ış'tır; eylemin birden çok özneyle karşılıklı ya da birlikte yapıldığını bildirir."
   },
   {
     "id": "tr2635",
@@ -39522,7 +39522,7 @@
       "-ıl"
     ],
     "answer": 3,
-    "explanation": "Yaptırdı. Doğru cevap: -dır / -t."
+    "explanation": "Ettirgen çatı eki -dır / -t'tir; eylemin başkasına yaptırıldığını bildirir."
   },
   {
     "id": "tr2636",
@@ -39537,7 +39537,7 @@
       "-ış"
     ],
     "answer": 2,
-    "explanation": "Çalış-kan. Doğru cevap: -kan."
+    "explanation": "'Çalışkan' sözcüğünde yapım eki -kan'dır; 'çalış-' fiilinden isim türetilmiştir."
   },
   {
     "id": "tr2637",
@@ -39552,7 +39552,7 @@
       "Çekim eki"
     ],
     "answer": 1,
-    "explanation": "Sıfat yapar. Doğru cevap: Yapım eki."
+    "explanation": "'Sulu' sözcüğündeki -lU eki yapım ekidir; isimden sıfat türetir."
   },
   {
     "id": "tr2638",
@@ -39582,7 +39582,7 @@
       "Kısaltma"
     ],
     "answer": 1,
-    "explanation": "Kuş + burun. Doğru cevap: Birleşik isim."
+    "explanation": "'Kuşburnu' birleşik isimdir; 'kuş' ve 'burun' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2640",
@@ -39597,7 +39597,7 @@
       "Türemiş"
     ],
     "answer": 2,
-    "explanation": "Yanar + dağ. Doğru cevap: Birleşik isim."
+    "explanation": "'Yanardağ' birleşik isimdir; 'yanar' ve 'dağ' sözcüklerinden oluşmuştur."
   },
   {
     "id": "tr2641",
@@ -39627,7 +39627,7 @@
       "İsim"
     ],
     "answer": 3,
-    "explanation": "Yer. Doğru cevap: Zarf."
+    "explanation": "'İçeri' sözcüğü burada zarftır; fiilin yönünü belirtir."
   },
   {
     "id": "tr2643",
@@ -39687,7 +39687,7 @@
       "Nesne"
     ],
     "answer": 3,
-    "explanation": "Zaman. Doğru cevap: Zarf tümleci."
+    "explanation": "'Dün akşam', eylemin zamanını belirttiği için zarf tümlecidir."
   },
   {
     "id": "tr2647",
@@ -39717,7 +39717,7 @@
       "Olay çevresinde yazılmış uzun anlatı"
     ],
     "answer": 4,
-    "explanation": "Düz yazı. Doğru cevap: Olay çevresinde yazılmış uzun anlatı."
+    "explanation": "Roman, bir olay çevresinde kişi, yer ve zaman ögeleriyle yazılan uzun anlatı türüdür."
   },
   {
     "id": "tr2649",
@@ -39732,7 +39732,7 @@
       "Destan"
     ],
     "answer": 3,
-    "explanation": "İletişim. Doğru cevap: Bir kişiye yazılan metin."
+    "explanation": "Mektup, bir kişiye ya da kuruma haber, istek ya da duygu iletmek için yazılan metindir."
   },
   {
     "id": "tr2650",
@@ -39747,7 +39747,7 @@
       "Hayvanlar aracılığıyla ders veren öykü"
     ],
     "answer": 4,
-    "explanation": "Ders verir. Doğru cevap: Hayvanlar aracılığıyla ders veren öykü."
+    "explanation": "Fabl, hayvanların kişileştirildiği, sonunda ders verilen öykü türüdür; Beydeba ve La Fontaine ünlüdür."
   },
   {
     "id": "tr2651",
@@ -39762,7 +39762,7 @@
       "Gezi anlatmak"
     ],
     "answer": 2,
-    "explanation": "Fikir. Doğru cevap: Düşünce savunmak."
+    "explanation": "Makale, bir düşünceyi kanıtlarla savunmak amacıyla yazılan öğretici yazı türüdür."
   },
   {
     "id": "tr2652",
@@ -39777,7 +39777,7 @@
       "Savaşları yalnız"
     ],
     "answer": 1,
-    "explanation": "Seyahat. Doğru cevap: Görülen yerleri."
+    "explanation": "Gezi yazısı, gezilip görülen yerlerin izlenimlerle anlatıldığı yazı türüdür."
   },
   {
     "id": "tr2653",
@@ -39807,7 +39807,7 @@
       "Bir yeri"
     ],
     "answer": 1,
-    "explanation": "Kendi yazar. Doğru cevap: Yazarın kendi hayatını."
+    "explanation": "Otobiyografi, yazarın kendi yaşamını anlattığı yazı türüdür; biyografi başkasının yaşamını anlatır."
   },
   {
     "id": "tr2655",
@@ -39837,7 +39837,7 @@
       "Ali, \"Geliyorum.\" dedi."
     ],
     "answer": 3,
-    "explanation": "Aktarma. Doğru cevap: Ali geleceğini söyledi.."
+    "explanation": "'Ali geleceğini söyledi' dolaylı anlatımdır; söz, söyleyenin ağzından değiştirilerek aktarılmıştır."
   },
   {
     "id": "tr2657",
@@ -39852,7 +39852,7 @@
       "Sınıfta yüz öğrenci var."
     ],
     "answer": 4,
-    "explanation": "Sayı adı. Doğru cevap: Sınıfta yüz öğrenci var.."
+    "explanation": "'Sınıfta yüz öğrenci var' cümlesinde 'yüz' sayı anlamındadır."
   },
   {
     "id": "tr2658",
@@ -39867,7 +39867,7 @@
       "Yüz kişi vardı."
     ],
     "answer": 1,
-    "explanation": "Organ. Doğru cevap: Yüzünü yıkadı.."
+    "explanation": "'Yüzünü yıkadı' cümlesinde 'yüz' vücut organı anlamındadır; diğerleri sayı anlamıdır."
   },
   {
     "id": "tr2659",
@@ -39882,7 +39882,7 @@
       "Yağmur yağdığı için gitmedik."
     ],
     "answer": 4,
-    "explanation": "-dığı için. Doğru cevap: Yağmur yağdığı için gitmedik.."
+    "explanation": "'Yağmur yağdığı için gitmedik' cümlesinde neden-sonuç anlamı vardır."
   },
   {
     "id": "tr2660",
@@ -39897,7 +39897,7 @@
       "Hava soğudu."
     ],
     "answer": 0,
-    "explanation": "İçin. Doğru cevap: Sınavı kazanmak için çalıştı.."
+    "explanation": "'Sınavı kazanmak için çalıştı' cümlesinde amaç anlamı vardır (-mAk için)."
   },
   {
     "id": "tr2661",
@@ -39912,7 +39912,7 @@
       "Geldi ve gitti."
     ],
     "answer": 3,
-    "explanation": "-se/-sa. Doğru cevap: Gelirsen birlikte gideriz.."
+    "explanation": "'Gelirsen birlikte gideriz' cümlesinde koşul anlamı vardır (-sA eki)."
   },
   {
     "id": "tr2662",
@@ -39927,7 +39927,7 @@
       "Kitap kalın."
     ],
     "answer": 1,
-    "explanation": "Daha. Doğru cevap: Bu kitap ötekinden daha kalındır.."
+    "explanation": "'Bu kitap ötekinden daha kalındır' cümlesinde karşılaştırma anlamı vardır (daha)."
   },
   {
     "id": "tr2663",
@@ -39942,7 +39942,7 @@
       "Güneş doğdu."
     ],
     "answer": 3,
-    "explanation": "-ince. Doğru cevap: Güneş doğunca uyandı.."
+    "explanation": "'Güneş doğunca uyandı' cümlesinde zaman anlamı vardır (-IncA zarf-fiil eki)."
   },
   {
     "id": "tr2664",
@@ -39957,7 +39957,7 @@
       "Ağız → ağızdan"
     ],
     "answer": 1,
-    "explanation": "ı düştü. Doğru cevap: Ağız → ağzı."
+    "explanation": "'Ağız → ağzı' biçiminde ünlü düşmesi vardır; iki heceli bazı sözcüklerde ikinci hecedeki ünlü düşer."
   },
   {
     "id": "tr2665",
@@ -217377,7 +217377,7 @@
       "Temsilciler aracılığıyla karar alma"
     ],
     "answer": 1,
-    "explanation": "Referandum. Doğru cevap: Halkın doğrudan karar alması."
+    "explanation": "Doğrudan demokrasi, halkın kararları temsilciler olmadan bizzat kendisinin almasıdır; referandum buna örnektir."
   },
   {
     "id": "sb5951",
@@ -217452,7 +217452,7 @@
       "Askerin yönetimi"
     ],
     "answer": 0,
-    "explanation": "Vatikan. Doğru cevap: Din adamlarının yönetimi."
+    "explanation": "Teokrasi, din adamlarının dini kurallara göre yönettiği devlet biçimidir."
   },
   {
     "id": "sb5956",
@@ -217482,7 +217482,7 @@
       "Dini yönetim"
     ],
     "answer": 1,
-    "explanation": "Despotluk. Doğru cevap: Sınırsız tek kişi yönetimi."
+    "explanation": "Otokrasi, tüm yetkilerin sınırsız biçimde tek kişide toplandığı yönetim biçimidir."
   },
   {
     "id": "sb5958",
@@ -217497,7 +217497,7 @@
       "Devlet başkanının verasetle gelmesi"
     ],
     "answer": 1,
-    "explanation": "1923. Doğru cevap: Devlet başkanının seçimle gelmesi."
+    "explanation": "Cumhuriyet, devlet başkanının seçimle göreve geldiği yönetim biçimidir; monarşide veraset esastır."
   },
   {
     "id": "sb5959",
@@ -217557,7 +217557,7 @@
       "Dinin devleti yönettiği devlet"
     ],
     "answer": 0,
-    "explanation": "Tarafsızlık. Doğru cevap: Din ve devlet işlerinin ayrı olduğu devlet."
+    "explanation": "Laik devlet, din ve devlet işlerinin birbirinden ayrıldığı, inanç özgürlüğünü güvenceye alan devlettir."
   },
   {
     "id": "sb5963",
@@ -217572,7 +217572,7 @@
       "Çok merkezli devlet"
     ],
     "answer": 1,
-    "explanation": "Türkiye. Doğru cevap: Tek merkezli devlet."
+    "explanation": "Üniter devlet, tek merkezden yönetilen devlettir; Türkiye üniter yapıdadır. Federal devlette eyaletler vardır."
   },
   {
     "id": "sb5964",
@@ -217662,7 +217662,7 @@
       "İnanç dayatma hakkı"
     ],
     "answer": 3,
-    "explanation": "Laiklik. Doğru cevap: İnanç seçme hakkı."
+    "explanation": "Din ve vicdan özgürlüğü, herkesin inancını serbestçe seçme ve yaşama hakkıdır; anayasal bir haktır."
   },
   {
     "id": "sb5970",
@@ -217737,7 +217737,7 @@
       "Ağrı Dağı"
     ],
     "answer": 4,
-    "explanation": "5137 m. Doğru cevap: Ağrı Dağı."
+    "explanation": "Türkiye'nin en yüksek dağı Ağrı Dağı'dır (5.137 m)."
   },
   {
     "id": "sb5975",
@@ -217752,7 +217752,7 @@
       "Kaçkar"
     ],
     "answer": 1,
-    "explanation": "Hakkari. Doğru cevap: Cilo Dağı."
+    "explanation": "İkinci en yüksek dağ Cilo Dağı'dır (Uludoruk zirvesi, yaklaşık 4.135 m, Hakkari)."
   },
   {
     "id": "sb5976",
@@ -217766,8 +217766,8 @@
       "Süphan",
       "Ağrı"
     ],
-    "answer": 0,
-    "explanation": "Rize. Doğru cevap: Kaçkar Dağı."
+    "answer": 3,
+    "explanation": "Üçüncü en yüksek dağ Süphan Dağı'dır (4.058 m, Bitlis); Kaçkar dördüncüdür."
   },
   {
     "id": "sb5977",
@@ -217812,7 +217812,7 @@
       "Köprülü Kanyon"
     ],
     "answer": 0,
-    "explanation": "Kastamonu. Doğru cevap: Valla Kanyonu."
+    "explanation": "Türkiye'nin en derin vadisi Valla Kanyonu'dur (Kastamonu-Küre Dağları); bazı noktalarda 1 km'yi aşar."
   },
   {
     "id": "sb5980",
@@ -217842,7 +217842,7 @@
       "1955"
     ],
     "answer": 0,
-    "explanation": "Kurucu üye. Doğru cevap: 1949."
+    "explanation": "Türkiye, Avrupa Konseyi'ne 1949'da üye olmuştur; kurucu üyeler arasındadır."
   },
   {
     "id": "sb5982",
@@ -217857,7 +217857,7 @@
       "1961"
     ],
     "answer": 4,
-    "explanation": "OEEC devamı. Doğru cevap: 1961."
+    "explanation": "Türkiye, OECD'ye 1961'de kurucu üye olarak katılmıştır (öncülü OEEC'ye 1948'de katılmıştı)."
   },
   {
     "id": "sb5983",
@@ -217887,7 +217887,7 @@
       "1985"
     ],
     "answer": 2,
-    "explanation": "15 Kasım. Doğru cevap: 1983."
+    "explanation": "Kuzey Kıbrıs Türk Cumhuriyeti, 15 Kasım 1983'te ilan edilmiştir."
   },
   {
     "id": "sb5985",
@@ -217902,7 +217902,7 @@
       "1987"
     ],
     "answer": 3,
-    "explanation": "1 Ocak. Doğru cevap: 1996."
+    "explanation": "Türkiye-AB Gümrük Birliği, 1 Ocak 1996'da yürürlüğe girmiştir."
   },
   {
     "id": "sb5986",
@@ -217917,7 +217917,7 @@
       "2000"
     ],
     "answer": 3,
-    "explanation": "3 Ekim. Doğru cevap: 2005."
+    "explanation": "Türkiye'nin AB ile tam üyelik müzakereleri 3 Ekim 2005'te başlamıştır."
   },
   {
     "id": "sb5987",
@@ -217947,7 +217947,7 @@
       "1970"
     ],
     "answer": 3,
-    "explanation": "Kurucu üye. Doğru cevap: 1969."
+    "explanation": "Türkiye, İslam İşbirliği Teşkilatı'na 1969'da kurucu üye olarak katılmıştır."
   },
   {
     "id": "sb5989",
@@ -217977,7 +217977,7 @@
       "1999"
     ],
     "answer": 4,
-    "explanation": "Kurucu üye. Doğru cevap: 1999."
+    "explanation": "G20, 1999'da kurulmuştur; Türkiye kuruluşundan beri üyedir."
   },
   {
     "id": "sb5991",
@@ -218007,7 +218007,7 @@
       "Fujita ölçeği ile"
     ],
     "answer": 3,
-    "explanation": "Büyüklük. Doğru cevap: Richter ölçeği ile."
+    "explanation": "Depremin büyüklüğü (magnitüd) Richter ölçeği ile ölçülür; aletsel bir ölçüdür."
   },
   {
     "id": "sb5993",
@@ -218022,7 +218022,7 @@
       "Fujita ölçeği ile"
     ],
     "answer": 1,
-    "explanation": "Şiddet. Doğru cevap: Mercalli ölçeği ile."
+    "explanation": "Depremin çevredeki etkisi (şiddet) Mercalli ölçeği ile değerlendirilir; gözleme dayanır."
   },
   {
     "id": "sb5994",
@@ -218082,7 +218082,7 @@
       "Nemrut Dağı"
     ],
     "answer": 4,
-    "explanation": "Bitlis'te. Doğru cevap: Nemrut Dağı."
+    "explanation": "Nemrut Dağı (Bitlis), ülkemizin en genç volkanlarından kabul edilir; krater gölleriyle bilinir."
   },
   {
     "id": "sb5998",
@@ -218172,7 +218172,7 @@
       "Kar erimesi sonrası su taşkını"
     ],
     "answer": 2,
-    "explanation": "Taşkın. Doğru cevap: Aşırı yağış sonrası su taşkını."
+    "explanation": "Sel, aşırı yağış sonrası akarsuların taşmasıyla oluşan su baskınıdır; heyelanla birlikte ülkemizin en sık afetlerindendir."
   },
   {
     "id": "sb6004",
