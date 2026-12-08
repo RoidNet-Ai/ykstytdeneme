@@ -259032,7 +259032,7 @@
    "Yemek borusu"
   ],
   "answer": 2,
-  "explanation": "Pepsin. Doğru cevap: Mide."
+  "explanation": "Proteinlerin sindirimi midede, pepsin enzimiyle başlar."
  },
  {
   "id": "fn2622",
@@ -259062,7 +259062,7 @@
    "Ağız"
   ],
   "answer": 2,
-  "explanation": "Villus. Doğru cevap: İnce bağırsak."
+  "explanation": "Besinlerin büyük kısmı, villuslarla yüzeyi çok artan ince bağırsakta emilir."
  },
  {
   "id": "fn2624",
@@ -259077,7 +259077,7 @@
    "Mide"
   ],
   "answer": 2,
-  "explanation": "Su emilimi. Doğru cevap: Kalın bağırsak."
+  "explanation": "Su ve mineraller kalın bağırsakta geri emilir."
  },
  {
   "id": "fn2625",
@@ -259107,7 +259107,7 @@
    "Vitamin"
   ],
   "answer": 2,
-  "explanation": "Emülsiyon. Doğru cevap: Yağ."
+  "explanation": "Karaciğerde yapılan safra, yağları küçük damlacıklara ayırır; yağların sindirimine yardım eder."
  },
  {
   "id": "fn2627",
@@ -259122,7 +259122,7 @@
    "Bronş"
   ],
   "answer": 1,
-  "explanation": "Kılcal. Doğru cevap: Alveol."
+  "explanation": "Akciğerde gaz alışverişi, kılcal damarlarla sarılı alveollerde (hava keseleri) olur."
  },
  {
   "id": "fn2628",
@@ -259137,7 +259137,7 @@
    "Deri"
   ],
   "answer": 4,
-  "explanation": "Deri. Doğru cevap: Deri."
+  "explanation": "Vücudun en büyük organı derdir."
  },
  {
   "id": "fn2629",
@@ -259167,7 +259167,7 @@
    "52"
   ],
   "answer": 3,
-  "explanation": "35-17. Doğru cevap: 18."
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası = 35 − 17 = 18."
  },
  {
   "id": "fn2631",
@@ -259182,7 +259182,7 @@
    "11"
   ],
   "answer": 1,
-  "explanation": "11-1. Doğru cevap: 10."
+  "explanation": "Na atomunda 11 elektron var; Na⁺ bir elektron verir: 11 − 1 = 10."
  },
  {
   "id": "fn2632",
@@ -259197,7 +259197,7 @@
    "35"
   ],
   "answer": 2,
-  "explanation": "17+1. Doğru cevap: 18."
+  "explanation": "Cl atomunda 17 elektron var; Cl⁻ bir elektron alır: 17 + 1 = 18."
  },
  {
   "id": "fn2633",
@@ -259212,7 +259212,7 @@
    "İyon"
   ],
   "answer": 3,
-  "explanation": "İzotop. Doğru cevap: İzotop."
+  "explanation": "Proton sayısı (atom numarası) aynı, nötron sayısı farklı atomlara izotop denir."
  },
  {
   "id": "fn2634",
@@ -259242,7 +259242,7 @@
    "K"
   ],
   "answer": 2,
-  "explanation": "11 elektron. Doğru cevap: Na."
+  "explanation": "Elektron sayısı 2 + 8 + 1 = 11; atom numarası 11 olan element sodyumdur (Na)."
  },
  {
   "id": "fn2636",
@@ -259257,7 +259257,7 @@
    "Sc"
   ],
   "answer": 2,
-  "explanation": "20 elektron. Doğru cevap: Ca."
+  "explanation": "Elektron sayısı 2 + 8 + 8 + 2 = 20; atom numarası 20 olan element kalsiyumdur (Ca)."
  },
  {
   "id": "fn2637",
@@ -259272,7 +259272,7 @@
    "Orantısız"
   ],
   "answer": 1,
-  "explanation": "Boyle. Doğru cevap: Ters orantılı."
+  "explanation": "Boyle yasası: sabit sıcaklıkta P · V sabittir; basınç ile hacim ters orantılıdır."
  },
  {
   "id": "fn2638",
@@ -259287,7 +259287,7 @@
    "Sabit"
   ],
   "answer": 2,
-  "explanation": "Charles. Doğru cevap: Doğru orantılı."
+  "explanation": "Charles yasası: sabit basınçta hacim, mutlak sıcaklıkla doğru orantılıdır."
  },
  {
   "id": "fn2639",
@@ -259347,7 +259347,7 @@
    "Kaynama"
   ],
   "answer": 3,
-  "explanation": "Naftalin. Doğru cevap: Süblimleşme."
+  "explanation": "Katının sıvı hale geçmeden doğrudan gaza dönüşmesine süblimleşme denir."
  },
  {
   "id": "fn2643",
@@ -259362,7 +259362,7 @@
    "Süblimleşme"
   ],
   "answer": 0,
-  "explanation": "Gaz->katı. Doğru cevap: Kırağılaşma."
+  "explanation": "Gazın sıvı hale geçmeden doğrudan katıya dönüşmesine kırağılaşma (ters süblimleşme) denir."
  },
  {
   "id": "fn2644",
@@ -259377,7 +259377,7 @@
    "CO2"
   ],
   "answer": 3,
-  "explanation": "Metan. Doğru cevap: CH4."
+  "explanation": "Alkanların genel formülü CₙH₂ₙ₊₂'dir; n = 1 için CH₄ (metan)."
  },
  {
   "id": "fn2645",
@@ -259392,7 +259392,7 @@
    "C2H4"
   ],
   "answer": 4,
-  "explanation": "Eten. Doğru cevap: C2H4."
+  "explanation": "Alkenlerin genel formülü CₙH₂ₙ'dir; n = 2 için C₂H₄ (eten)."
  },
  {
   "id": "fn2646",
@@ -259407,7 +259407,7 @@
    "Bütan"
   ],
   "answer": 2,
-  "explanation": "CH4. Doğru cevap: Metan."
+  "explanation": "Doğal gazın ana bileşeni metandır (CH₄)."
  },
  {
   "id": "fn2647",
@@ -259422,7 +259422,7 @@
    "Propan ve bütan"
   ],
   "answer": 4,
-  "explanation": "LPG. Doğru cevap: Propan ve bütan."
+  "explanation": "Tüplü gaz (LPG), ağırlıklı olarak propan ve bütan karışımıdır."
  },
  {
   "id": "fn2648",
@@ -259437,7 +259437,7 @@
    "-CHO"
   ],
   "answer": 2,
-  "explanation": "Hidroksil. Doğru cevap: -OH."
+  "explanation": "Alkollerin fonksiyonel grubu hidroksil (-OH) grubudur."
  },
  {
   "id": "fn2649",
@@ -259452,7 +259452,7 @@
    "-COOH"
   ],
   "answer": 4,
-  "explanation": "Karboksil. Doğru cevap: -COOH."
+  "explanation": "Organik asitlerin fonksiyonel grubu karboksil (-COOH) grubudur."
  },
  {
   "id": "fn2650",
@@ -259467,7 +259467,7 @@
    "P = F.A"
   ],
   "answer": 0,
-  "explanation": "Kuvvet/Alan. Doğru cevap: P = F/A."
+  "explanation": "Basınç, birim yüzeye dik etki eden kuvvettir: P = F / A."
  },
  {
   "id": "fn2651",
@@ -259482,7 +259482,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "50/5. Doğru cevap: 10."
+  "explanation": "P = F / A = 50 / 5 = 10 Pa."
  },
  {
   "id": "fn2652",
@@ -259497,7 +259497,7 @@
    "Hacim"
   ],
   "answer": 3,
-  "explanation": "Arşimet. Doğru cevap: Taşan sıvının ağırlığı."
+  "explanation": "Arşimet ilkesine göre kaldırma kuvveti, cismin yerini değiştirdiği sıvının ağırlığına eşittir."
  },
  {
   "id": "fn2653",
@@ -259512,7 +259512,7 @@
    "d = m+V"
   ],
   "answer": 3,
-  "explanation": "Kütle/hacim. Doğru cevap: d = m/V."
+  "explanation": "Yoğunluk birim hacmin kütlesidir: d = m / V."
  },
  {
   "id": "fn2654",
@@ -259527,7 +259527,7 @@
    "1"
   ],
   "answer": 4,
-  "explanation": "Yaklaşık 1. Doğru cevap: 1."
+  "explanation": "Suyun yoğunluğu (4 °C'de) 1 g/cm³'tür."
  },
  {
   "id": "fn2655",
@@ -259542,7 +259542,7 @@
    "Çözünür"
   ],
   "answer": 0,
-  "explanation": "Yüzme. Doğru cevap: Yüzer."
+  "explanation": "Yoğunluğu sudan küçük cisim suda yüzer."
  },
  {
   "id": "fn2656",
@@ -259557,7 +259557,7 @@
    "Hacim"
   ],
   "answer": 3,
-  "explanation": "Sıcaklık. Doğru cevap: Tanecik ortalama kinetik enerjisinin ölçüsü."
+  "explanation": "Sıcaklık, maddeyi oluşturan taneciklerin ortalama kinetik enerjisinin ölçüsüdür."
  },
  {
   "id": "fn2657",
@@ -259572,7 +259572,7 @@
    "Pascal"
   ],
   "answer": 2,
-  "explanation": "J. Doğru cevap: Joule."
+  "explanation": "Isı bir enerji türüdür; birimi joule'dür (kalori de kullanılır)."
  },
  {
   "id": "fn2658",
@@ -259587,7 +259587,7 @@
    "Toplam ısı"
   ],
   "answer": 0,
-  "explanation": "c. Doğru cevap: 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı."
+  "explanation": "Öz ısı, 1 g maddenin sıcaklığını 1 °C değiştirmek için gereken ısıdır."
  },
  {
   "id": "fn2659",
@@ -259602,7 +259602,7 @@
    "Düşeyde"
   ],
   "answer": 2,
-  "explanation": "Denge. Doğru cevap: Sıcaktan soğuğa."
+  "explanation": "Isı, kendiliğinden sıcak cisimden soğuk cisme akar."
  },
  {
   "id": "fn2660",
@@ -259617,7 +259617,7 @@
    "Tahta"
   ],
   "answer": 1,
-  "explanation": "İletken. Doğru cevap: Metaller."
+  "explanation": "Metaller ısıyı iyi ileten maddelerdir."
  },
  {
   "id": "fn2661",
@@ -259632,7 +259632,7 @@
    "Erime"
   ],
   "answer": 2,
-  "explanation": "Akım. Doğru cevap: Konveksiyon."
+  "explanation": "Sıvılarda ısı, ısınan sıvının yükselip soğuğun inmesiyle yayılır; buna konveksiyon (taşınım) denir."
  },
  {
   "id": "fn2662",
@@ -259647,7 +259647,7 @@
    "Sıfırdır"
   ],
   "answer": 1,
-  "explanation": "Seri. Doğru cevap: Her yerde aynıdır."
+  "explanation": "Seri bağlı elemanlarda akımın gidebileceği tek yol vardır; akım her yerde aynıdır."
  },
  {
   "id": "fn2663",
@@ -259662,7 +259662,7 @@
    "Azalır"
   ],
   "answer": 0,
-  "explanation": "Paralel. Doğru cevap: Her kolda aynıdır."
+  "explanation": "Paralel bağlı kolların uçları aynı iki noktaya bağlıdır; her kolun gerilimi aynıdır."
  },
  {
   "id": "fn2664",
@@ -259677,7 +259677,7 @@
    "Yerçekimi"
   ],
   "answer": 1,
-  "explanation": "Manyetik. Doğru cevap: Dünya'nın manyetik alanı."
+  "explanation": "Pusula ibresi, Dünya'nın manyetik alanıyla hizalandığı için kuzeyi gösterir."
  },
  {
   "id": "fn2665",
@@ -259692,7 +259692,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "v = g.t. Doğru cevap: 30."
+  "explanation": "Serbest düşmede v = g · t = 10 · 3 = 30 m/s."
  },
  {
   "id": "fn2666",
@@ -259752,7 +259752,7 @@
    "Titreşim"
   ],
   "answer": 2,
-  "explanation": "Yerçekimi. Doğru cevap: Düzgün hızlanan/yavaşlayan."
+  "explanation": "Düşey atışta yerçekimi nedeniyle ivme sabittir; hareket düzgün hızlanan/yavaşlayan harekettir."
  },
  {
   "id": "fn2670",
@@ -259782,7 +259782,7 @@
    "Eylemsizlik"
   ],
   "answer": 1,
-  "explanation": "Eşit ve zıt. Doğru cevap: Etki-tepki."
+  "explanation": "Newton'un üçüncü yasası etki-tepki yasasıdır."
  },
  {
   "id": "fn2672",
@@ -259797,7 +259797,7 @@
    "Harekete zıt"
   ],
   "answer": 4,
-  "explanation": "Dirençtir. Doğru cevap: Harekete zıt."
+  "explanation": "Sürtünme kuvveti, hareketin tersi yönünde etki eder."
  },
  {
   "id": "fn2673",
@@ -259812,7 +259812,7 @@
    "Renk"
   ],
   "answer": 2,
-  "explanation": "f = k.N. Doğru cevap: Yüzeyin cinsi ve normal kuvvet."
+  "explanation": "Sürtünme kuvveti, yüzeyin cinsine (pürüzlülüğe) ve normal kuvvete bağlıdır; yüzey alanına bağlı değildir."
  },
  {
   "id": "fn2674",
@@ -259827,7 +259827,7 @@
    "Cismin dengelendiği noktadır"
   ],
   "answer": 4,
-  "explanation": "Denge. Doğru cevap: Cismin dengelendiği noktadır."
+  "explanation": "Kütle merkezi, cismin dengelendiği noktadır."
  },
  {
   "id": "fn2675",
@@ -259887,7 +259887,7 @@
    "0,5"
   ],
   "answer": 3,
-  "explanation": "10x5. Doğru cevap: 50."
+  "explanation": "İş = F · x = 10 · 5 = 50 J."
  },
  {
   "id": "fn2679",
@@ -259902,7 +259902,7 @@
    "Kareli"
   ],
   "answer": 3,
-  "explanation": "v = f.λ. Doğru cevap: Ters orantılı."
+  "explanation": "v = λ · f formülünde hız sabitken dalga boyu ile frekans ters orantılıdır."
  },
  {
   "id": "fn2680",
@@ -259917,7 +259917,7 @@
    "Watt"
   ],
   "answer": 0,
-  "explanation": "Hz. Doğru cevap: Hertz."
+  "explanation": "Frekansın birimi hertz'tir (Hz)."
  },
  {
   "id": "fn2681",
@@ -259932,7 +259932,7 @@
    "15"
   ],
   "answer": 2,
-  "explanation": "v/f. Doğru cevap: 4."
+  "explanation": "λ = v / f = 20 / 5 = 4 m."
  },
  {
   "id": "fn2682",
@@ -260007,7 +260007,7 @@
    "Radyo"
   ],
   "answer": 2,
-  "explanation": "Çekirdek. Doğru cevap: Alfa, beta, gama."
+  "explanation": "Radyoaktif bozunumda alfa, beta ve gama ışınları yayılabilir."
  },
  {
   "id": "fn2687",
@@ -260067,7 +260067,7 @@
    "ATP"
   ],
   "answer": 4,
-  "explanation": "Enerji. Doğru cevap: ATP."
+  "explanation": "Aktif taşıma, düşük derişimden yükseğe doğru olur ve ATP (enerji) gerektirir."
  },
  {
   "id": "fn2691",
@@ -260097,7 +260097,7 @@
    "Patlayabilir"
   ],
   "answer": 4,
-  "explanation": "Duvar yok. Doğru cevap: Patlayabilir."
+  "explanation": "Saf suda hücreye su girer; hayvan hücresinin hücre duvarı olmadığından hücre şişip patlayabilir."
  },
  {
   "id": "fn2693",
@@ -260112,7 +260112,7 @@
    "Kuş"
   ],
   "answer": 0,
-  "explanation": "Duvar. Doğru cevap: Bitki, mantar, bakteri."
+  "explanation": "Hücre duvarı bitki, mantar ve bakteri hücrelerinde bulunur; hayvan hücresinde yoktur."
  },
  {
   "id": "fn2694",
@@ -260127,7 +260127,7 @@
    "Yağ depolama"
   ],
   "answer": 0,
-  "explanation": "Translasyon. Doğru cevap: Protein sentezi."
+  "explanation": "Ribozomlar protein sentezi yapar."
  },
  {
   "id": "fn2695",
@@ -260157,7 +260157,7 @@
    "ATP"
   ],
   "answer": 4,
-  "explanation": "Enerji. Doğru cevap: ATP."
+  "explanation": "Mitokondri, hücresel solunumla ATP üretir."
  },
  {
   "id": "fn2697",
@@ -260172,7 +260172,7 @@
    "Hepsi"
   ],
   "answer": 0,
-  "explanation": "Tek zar. Doğru cevap: Golgi."
+  "explanation": "Golgi tek zarlıdır. Kloroplast ve mitokondri çift zarlıdır."
  },
  {
   "id": "fn2698",
@@ -260187,7 +260187,7 @@
    "Golgi"
   ],
   "answer": 3,
-  "explanation": "Çift zar. Doğru cevap: Mitokondri."
+  "explanation": "Mitokondri çift zarlı bir organeldir."
  },
  {
   "id": "fn2699",
@@ -260202,7 +260202,7 @@
    "Sitozin"
   ],
   "answer": 3,
-  "explanation": "U. Doğru cevap: Urasil."
+  "explanation": "RNA'da DNA'daki timin yerine urasil bulunur."
  },
  {
   "id": "fn2700",
@@ -260217,7 +260217,7 @@
    "Enerji vermek"
   ],
   "answer": 2,
-  "explanation": "Haberci. Doğru cevap: Kalıtsal bilgiyi ribozoma taşımak."
+  "explanation": "mRNA, DNA'daki kalıtsal bilgiyi ribozoma taşır."
  },
  {
   "id": "fn2701",
@@ -260232,7 +260232,7 @@
    "Depo"
   ],
   "answer": 3,
-  "explanation": "Taşıyıcı. Doğru cevap: Amino asit taşımak."
+  "explanation": "tRNA, amino asitleri ribozoma taşır."
  },
  {
   "id": "fn2702",
@@ -260292,7 +260292,7 @@
    "Vitamin"
   ],
   "answer": 2,
-  "explanation": "Nişasta. Doğru cevap: Karbonhidrat."
+  "explanation": "Amilaz enzimi karbonhidratları (nişasta) sindirir."
  },
  {
   "id": "fn2706",
@@ -260307,7 +260307,7 @@
    "Yağ"
   ],
   "answer": 4,
-  "explanation": "Yağ. Doğru cevap: Yağ."
+  "explanation": "Lipaz enzimi yağları sindirir."
  },
  {
   "id": "fn2707",
