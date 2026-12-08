@@ -225192,7 +225192,7 @@
    "Kinetik enerji"
   ],
   "answer": 3,
-  "explanation": "Ep = m·g·h. Doğru cevap: Çekim potansiyel enerjisi."
+  "explanation": "Yüksekten duran bir cismin yüksekliği nedeniyle sahip olduğu enerji çekim potansiyel enerjisidir. Ep = m · g · h formülüyle hesaplanır."
  },
  {
   "id": "fn366",
@@ -225207,7 +225207,7 @@
    "Kuvvet / alan"
   ],
   "answer": 2,
-  "explanation": "d = m / V. Doğru cevap: Kütle / hacim."
+  "explanation": "Yoğunluk, birim hacmin kütlesidir. Formülü d = m / V, yani kütle bölü hacimdir."
  },
  {
   "id": "fn367",
@@ -226707,7 +226707,7 @@
    "XY"
   ],
   "answer": 1,
-  "explanation": "Dişi XX'tir. Doğru cevap: XX."
+  "explanation": "Dişilerde cinsiyet kromozomları XX, erkeklerde XY'dir."
  },
  {
   "id": "fn467",
@@ -227007,7 +227007,7 @@
    "Kabın rengine"
   ],
   "answer": 0,
-  "explanation": "P = h·d·g. Doğru cevap: Derinliğe ve sıvı yoğunluğuna."
+  "explanation": "Sıvı basıncı P = h · d · g formülüyle bulunur. Basınç derinliğe (h) ve sıvının yoğunluğuna (d) bağlıdır."
  },
  {
   "id": "fn487",
@@ -228447,7 +228447,7 @@
    "Artar"
   ],
   "answer": 4,
-  "explanation": "P = h·d·g. Doğru cevap: Artar."
+  "explanation": "P = h · d · g formülünde basınç derinlikle (h) doğru orantılıdır. Derinlik arttıkça sıvı basıncı artar."
  },
  {
   "id": "fn583",
@@ -229077,7 +229077,7 @@
    "Lavoisier"
   ],
   "answer": 4,
-  "explanation": "Lavoisier. Doğru cevap: Lavoisier."
+  "explanation": "Kütlenin korunumu yasasını, kimyasal tepkimede toplam kütlenin değişmediğini göstererek Lavoisier ortaya koymuştur."
  },
  {
   "id": "fn625",
@@ -229197,7 +229197,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "m = G / g. Doğru cevap: 8."
+  "explanation": "Ağırlık G = m · g olduğundan m = G / g = 80 / 10 = 8 kg."
  },
  {
   "id": "fn633",
@@ -229212,7 +229212,7 @@
    "Yoğunlukla"
   ],
   "answer": 3,
-  "explanation": "Ep = m g h. Doğru cevap: Yükseklikle."
+  "explanation": "Ep = m · g · h formülünde potansiyel enerji yükseklikle (h) doğru orantılıdır. Yükseklik arttıkça enerji de artar."
  },
  {
   "id": "fn634",
@@ -229452,7 +229452,7 @@
    "Sirke"
   ],
   "answer": 0,
-  "explanation": "pH 7. Doğru cevap: Saf su."
+  "explanation": "Saf suyun pH değeri 7'dir. pH 7 olan maddeler ne asidik ne bazik, yani nötrdür."
  },
  {
   "id": "fn650",
@@ -229692,7 +229692,7 @@
    "Osmoz"
   ],
   "answer": 3,
-  "explanation": "Hücre yutar. Doğru cevap: Fagositoz."
+  "explanation": "Akyuvarların bakteri gibi yabancı maddeleri hücre zarıyla sarıp içine alarak yok etmesine fagositoz denir."
  },
  {
   "id": "fn666",
@@ -229947,7 +229947,7 @@
    "Ters orantılı"
   ],
   "answer": 1,
-  "explanation": "R = ρ·L/A. Doğru cevap: Uzunlukla artar."
+  "explanation": "Direnç R = ρ · L / A formülüyle bulunur. Uzunluk (L) ile doğru orantılıdır; iletken uzadıkça direnci artar."
  },
  {
   "id": "fn683",
@@ -229962,7 +229962,7 @@
    "Sıfır olur"
   ],
   "answer": 2,
-  "explanation": "R ∝ 1/A. Doğru cevap: Alan arttıkça azalır."
+  "explanation": "Direnç R = ρ · L / A formülüyle bulunur. Kesit alanı (A) ile ters orantılıdır; alan arttıkça direnç azalır."
  },
  {
   "id": "fn684",
@@ -230637,7 +230637,7 @@
    "500"
   ],
   "answer": 2,
-  "explanation": "G = m·g. Doğru cevap: 50."
+  "explanation": "Ağırlık G = m · g = 5 · 10 = 50 N."
  },
  {
   "id": "fn729",
@@ -231297,7 +231297,7 @@
    "17"
   ],
   "answer": 1,
-  "explanation": "W = 20 · 3. Doğru cevap: 60."
+  "explanation": "İş W = F · x formülüyle bulunur: 20 · 3 = 60 J."
  },
  {
   "id": "fn773",
@@ -231357,7 +231357,7 @@
    "400"
   ],
   "answer": 2,
-  "explanation": "P = 100 / 4. Doğru cevap: 25."
+  "explanation": "Basınç P = F / A formülüyle bulunur: 100 / 4 = 25 Pa."
  },
  {
   "id": "fn777",
@@ -232302,7 +232302,7 @@
    "80"
   ],
   "answer": 2,
-  "explanation": "a = F / m. Doğru cevap: 5."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m = 20 / 4 = 5 m/s²."
  },
  {
   "id": "fn840",
@@ -232332,7 +232332,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "I = V / R. Doğru cevap: 3."
+  "explanation": "Ohm yasasına göre I = V / R = 9 / 3 = 3 A."
  },
  {
   "id": "fn842",
@@ -232497,7 +232497,7 @@
    "Cl"
   ],
   "answer": 4,
-  "explanation": "Klor Cl'dir. Doğru cevap: Cl."
+  "explanation": "Klor elementinin sembolü Cl'dir."
  },
  {
   "id": "fn853",
@@ -232677,7 +232677,7 @@
    "800"
   ],
   "answer": 0,
-  "explanation": "m = G / g. Doğru cevap: 8."
+  "explanation": "Ağırlık G = m · g olduğundan m = G / g = 80 / 10 = 8 kg."
  },
  {
   "id": "fn865",
@@ -232692,7 +232692,7 @@
    "Enerjiyi"
   ],
   "answer": 1,
-  "explanation": "I = q / t. Doğru cevap: Akım şiddetini."
+  "explanation": "Akım şiddeti, birim zamanda devreden geçen yük miktarıdır: I = q / t."
  },
  {
   "id": "fn866",
@@ -232812,7 +232812,7 @@
    "Elektron sayısı"
   ],
   "answer": 1,
-  "explanation": "A = p + n. Doğru cevap: Proton + nötron sayısı."
+  "explanation": "Kütle numarası (A), atom çekirdeğindeki proton ve nötron sayılarının toplamıdır: A = p + n."
  },
  {
   "id": "fn874",
@@ -233052,7 +233052,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "G = m · g. Doğru cevap: 60."
+  "explanation": "Ağırlık G = m · g = 6 · 10 = 60 N."
  },
  {
   "id": "fn890",
@@ -233112,7 +233112,7 @@
    "Kütle ve yükseklik"
   ],
   "answer": 3,
-  "explanation": "Ek = ½ m v². Doğru cevap: Kütle ve hız."
+  "explanation": "Kinetik enerji Ek = ½ · m · v² formülüyle bulunur. Kütleye ve hıza bağlıdır."
  },
  {
   "id": "fn894",
@@ -233127,7 +233127,7 @@
    "Yalnız hız"
   ],
   "answer": 2,
-  "explanation": "Ep = m g h. Doğru cevap: Kütle ve yükseklik."
+  "explanation": "Potansiyel enerji Ep = m · g · h formülüyle bulunur. Kütleye ve yüksekliğe bağlıdır."
  },
  {
   "id": "fn895",
@@ -233367,7 +233367,7 @@
    "70"
   ],
   "answer": 4,
-  "explanation": "G = m · g. Doğru cevap: 70."
+  "explanation": "Ağırlık G = m · g = 7 · 10 = 70 N."
  },
  {
   "id": "fn911",
@@ -233757,7 +233757,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "a = F / m. Doğru cevap: 5."
+  "explanation": "Newton'un ikinci yasasına göre a = F / m = 50 / 10 = 5 m/s²."
  },
  {
   "id": "fn937",
@@ -234207,7 +234207,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "Neon 10'dur. Doğru cevap: 10."
+  "explanation": "Neon elementinin atom numarası 10'dur, yani çekirdeğinde 10 proton bulunur."
  },
  {
   "id": "fn967",
@@ -234237,7 +234237,7 @@
    "1A"
   ],
   "answer": 2,
-  "explanation": "7A grubudur. Doğru cevap: 7A."
+  "explanation": "Halojenler periyodik tablonun 7A grubunda yer alır (flor, klor, brom, iyot gibi)."
  },
  {
   "id": "fn969",
@@ -234342,7 +234342,7 @@
    "1200"
   ],
   "answer": 1,
-  "explanation": "G = m · g. Doğru cevap: 120."
+  "explanation": "Ağırlık G = m · g = 12 · 10 = 120 N."
  },
  {
   "id": "fn976",
@@ -234492,7 +234492,7 @@
    "Hg"
   ],
   "answer": 4,
-  "explanation": "Hg cıvadır. Doğru cevap: Hg."
+  "explanation": "Cıva elementinin sembolü Hg'dir."
  },
  {
   "id": "fn986",
@@ -234507,7 +234507,7 @@
    "Cu"
   ],
   "answer": 4,
-  "explanation": "Cu bakırdır. Doğru cevap: Cu."
+  "explanation": "Bakır elementinin sembolü Cu'dur."
  },
  {
   "id": "fn987",
@@ -234522,7 +234522,7 @@
    "Sk"
   ],
   "answer": 3,
-  "explanation": "S kükürttür. Doğru cevap: S."
+  "explanation": "Kükürt elementinin sembolü S'dir."
  },
  {
   "id": "fn988",
@@ -234537,7 +234537,7 @@
    "Ph"
   ],
   "answer": 1,
-  "explanation": "P fosfordur. Doğru cevap: P."
+  "explanation": "Fosfor elementinin sembolü P'dir."
  },
  {
   "id": "fn989",
@@ -235407,7 +235407,7 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "12 + 4 = 16. Doğru cevap: 16."
+  "explanation": "CH₄'ün mol kütlesi bir C ve dört H atomunun kütleleri toplamıdır: 12 + 4 · 1 = 16 g/mol."
  },
  {
   "id": "fn1047",
@@ -235422,7 +235422,7 @@
    "16"
   ],
   "answer": 3,
-  "explanation": "2·16 = 32. Doğru cevap: 32."
+  "explanation": "O₂ molekülünde iki O atomu vardır: 2 · 16 = 32 g/mol."
  },
  {
   "id": "fn1048",
@@ -235467,7 +235467,7 @@
    "1"
   ],
   "answer": 4,
-  "explanation": "n = 44 / 44. Doğru cevap: 1."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 44 / 44 = 1 mol."
  },
  {
   "id": "fn1051",
@@ -235482,7 +235482,7 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "n = 36 / 18. Doğru cevap: 2."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 36 / 18 = 2 mol."
  },
  {
   "id": "fn1052",
@@ -235572,7 +235572,7 @@
    "Q = ΔT / m"
   ],
   "answer": 2,
-  "explanation": "Q = m c ΔT. Doğru cevap: Q = m · c · ΔT."
+  "explanation": "Bir maddenin aldığı ya da verdiği ısı Q = m · c · ΔT bağıntısıyla bulunur (kütle · özısı · sıcaklık değişimi)."
  },
  {
   "id": "fn1058",
@@ -237252,7 +237252,7 @@
    "1,2"
   ],
   "answer": 2,
-  "explanation": "2 + 3 = 5. Doğru cevap: 5."
+  "explanation": "Seri bağlı dirençlerin eşdeğeri toplamdır: 2 + 3 = 5 Ω."
  },
  {
   "id": "fn1170",
@@ -238722,7 +238722,7 @@
    "7"
   ],
   "answer": 2,
-  "explanation": "√(9+16) = 5. Doğru cevap: 5."
+  "explanation": "Birbirine dik iki kuvvetin bileşkesi Pisagor teoremiyle bulunur: √(3² + 4²) = √(9 + 16) = √25 = 5 N."
  },
  {
   "id": "fn1268",
@@ -238752,7 +238752,7 @@
    "Kütle ve yükseklik"
   ],
   "answer": 4,
-  "explanation": "Ep = m·g·h. Doğru cevap: Kütle ve yükseklik."
+  "explanation": "Çekim potansiyel enerjisi Ep = m · g · h formülüyle bulunur. Kütleye ve yüksekliğe bağlıdır."
  },
  {
   "id": "fn1270",
@@ -238767,7 +238767,7 @@
    "Yalnızca sıcaklık"
   ],
   "answer": 3,
-  "explanation": "Ek = ½·m·v². Doğru cevap: Kütle ve hızın karesi."
+  "explanation": "Kinetik enerji Ek = ½ · m · v² formülüyle bulunur. Kütleye ve hızın karesine bağlıdır."
  },
  {
   "id": "fn1271",
@@ -238812,7 +238812,7 @@
    "21"
   ],
   "answer": 0,
-  "explanation": "3·18 = 54. Doğru cevap: 54."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 3 · 18 = 54 g."
  },
  {
   "id": "fn1274",
@@ -238827,7 +238827,7 @@
    "42"
   ],
   "answer": 0,
-  "explanation": "2·44 = 88. Doğru cevap: 88."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 2 · 44 = 88 g."
  },
  {
   "id": "fn1275",
@@ -238842,7 +238842,7 @@
    "32"
   ],
   "answer": 1,
-  "explanation": "0,5·32 = 16. Doğru cevap: 16."
+  "explanation": "Kütle = mol sayısı · mol kütlesi = 0,5 · 32 = 16 g."
  },
  {
   "id": "fn1276",
@@ -239937,7 +239937,7 @@
    "Derinliğe ve yoğunluğa"
   ],
   "answer": 4,
-  "explanation": "P = h·d·g. Doğru cevap: Derinliğe ve yoğunluğa."
+  "explanation": "Sıvı basıncı P = h · d · g formülüyle bulunur. Derinliğe (h) ve sıvının yoğunluğuna (d) bağlıdır."
  },
  {
   "id": "fn1349",
@@ -240282,7 +240282,7 @@
    "Cismin şekli"
   ],
   "answer": 2,
-  "explanation": "F = V·d·g. Doğru cevap: Sıvı yoğunluğu ve batan hacim."
+  "explanation": "Kaldırma kuvveti F = V · d · g formülüyle bulunur. Sıvının yoğunluğuna ve sıvıya batan hacme bağlıdır."
  },
  {
   "id": "fn1372",
@@ -240657,7 +240657,7 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "2+8+1 = 11. Doğru cevap: 11."
+  "explanation": "Nötr atomda elektron sayısı proton sayısına, yani atom numarasına eşittir. 2 + 8 + 1 = 11 elektron olduğundan atom numarası 11'dir."
  },
  {
   "id": "fn1397",
@@ -240837,7 +240837,7 @@
    "3"
   ],
   "answer": 0,
-  "explanation": "p = 2·5. Doğru cevap: 10."
+  "explanation": "Momentum p = m · v = 2 · 5 = 10 kg·m/s."
  },
  {
   "id": "fn1409",
@@ -241032,7 +241032,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "20 − 2 = 18. Doğru cevap: 18."
+  "explanation": "Ca atomunun 20 elektronu vardır. Ca²⁺ iyonu 2 elektron vermiştir: 20 − 2 = 18 elektron."
  },
  {
   "id": "fn1422",
