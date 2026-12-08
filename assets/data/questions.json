@@ -44712,7 +44712,7 @@
    "Şimdiki"
   ],
   "answer": 2,
-  "explanation": "-miş. Doğru cevap: Duyulan geçmiş zaman."
+  "explanation": "'Gelmiş', eylemin sonradan öğrenildiğini bildiren duyulan geçmiş zamandır."
  },
  {
   "id": "tr2982",
@@ -44727,7 +44727,7 @@
    "Sabah"
   ],
   "answer": 1,
-  "explanation": "Eylemi yapan."
+  "explanation": "Eylemi yapan 'ben'dir; özne 'Ben'dir."
  },
  {
   "id": "tr2983",
@@ -44742,7 +44742,7 @@
    "Kitap"
   ],
   "answer": 2,
-  "explanation": "Yönelme hâli."
+  "explanation": "'Bana' yönelme hâl eki almış dolaylı tümleçtir."
  },
  {
   "id": "tr2984",
@@ -44757,7 +44757,7 @@
    "Kedi"
   ],
   "answer": 1,
-  "explanation": "-ü hâli. Doğru cevap: Sütü."
+  "explanation": "'Sütü' belirtme hâl eki (-ı) aldığı için belirtili nesnedir."
  },
  {
   "id": "tr2985",
@@ -44772,7 +44772,7 @@
    "Hiçbiri"
   ],
   "answer": 3,
-  "explanation": "Dolaylı tümleç."
+  "explanation": "'Ağaçta' bulunma hâliyle yer bildiren dolaylı tümleçtir (yer tamlayıcısı)."
  },
  {
   "id": "tr2986",
@@ -44787,7 +44787,7 @@
    "Belirtili özne"
   ],
   "answer": 2,
-  "explanation": "Yüklemden anlaşılır."
+  "explanation": "Özne söylenmemiş, yüklemin kişi ekinden anlaşılır; gizli öznedir."
  },
  {
   "id": "tr2987",
@@ -44802,7 +44802,7 @@
    "Çoğul özne"
   ],
   "answer": 3,
-  "explanation": "Edilgen. Doğru cevap: Sözde özne."
+  "explanation": "Edilgen cümlede işi yapan belli değildir; 'kitap' sözde öznedir."
  },
  {
   "id": "tr2988",
@@ -44817,7 +44817,7 @@
    "Yalnız emirde"
   ],
   "answer": 3,
-  "explanation": "Güzel çiçek. Doğru cevap: Evet, sıfat isimden önce gelir."
+  "explanation": "Türkçede sıfat her zaman ismin önünde gelir: güzel çiçek."
  },
  {
   "id": "tr2989",
@@ -44832,7 +44832,7 @@
    "Ortasında"
   ],
   "answer": 1,
-  "explanation": "Kuralı. Doğru cevap: Sonunda."
+  "explanation": "Türkçe kurallı cümlede yüklem cümlenin sonunda bulunur."
  },
  {
   "id": "tr2990",
@@ -44847,7 +44847,7 @@
    "Geldi."
   ],
   "answer": 2,
-  "explanation": "Yüklem başta."
+  "explanation": "'Geldi bahçeye çocuk'ta yüklem sonda değil baştadır; devrik cümledir."
  },
  {
   "id": "tr2991",
@@ -44862,7 +44862,7 @@
    "Sen eve gidiyorsun."
   ],
   "answer": 2,
-  "explanation": "Yüklem düşmüş."
+  "explanation": "'Ben okula, sen eve.' cümlesinde yüklem düşmüştür; eksiltili cümledir."
  },
  {
   "id": "tr2992",
@@ -44877,7 +44877,7 @@
    "Eksiltili cümle"
   ],
   "answer": 3,
-  "explanation": "Yan cümle. Doğru cevap: Birleşik cümle."
+  "explanation": "Birden çok yargı taşıyan cümleler birleşik cümledir."
  },
  {
   "id": "tr2993",
@@ -44892,7 +44892,7 @@
    "Birleşik cümle"
   ],
   "answer": 1,
-  "explanation": "Bir yüklem. Doğru cevap: Basit cümle."
+  "explanation": "Tek yargı bildiren cümleler basit cümledir."
  },
  {
   "id": "tr2994",
@@ -44907,7 +44907,7 @@
    "Bağlı cümle"
   ],
   "answer": 3,
-  "explanation": "Bağımsız yargılar."
+  "explanation": "İki bağımsız yargının bağlaçla sıralandığı cümle sıralı cümledir."
  },
  {
   "id": "tr2995",
@@ -44922,7 +44922,7 @@
    "Şartlı birleşik cümle"
   ],
   "answer": 4,
-  "explanation": "-se eki. Doğru cevap: Şartlı birleşik cümle."
+  "explanation": "'-se' şart ekiyle kurulduğu için şartlı birleşik cümledir."
  },
  {
   "id": "tr2996",
@@ -44937,7 +44937,7 @@
    "Soru yapmak"
   ],
   "answer": 1,
-  "explanation": "-m, -n, -k..."
+  "explanation": "Kişi ekleri fiilde eylemi kimin yaptığını gösterir."
  },
  {
   "id": "tr2997",
@@ -44952,7 +44952,7 @@
    "-sun"
   ],
   "answer": 4,
-  "explanation": "İkinci tekil."
+  "explanation": "'Okuyorsun'daki kişi eki ikinci tekil kişiyi bildiren '-sun'dur."
  },
  {
   "id": "tr2998",
@@ -44967,7 +44967,7 @@
    "-k"
   ],
   "answer": 4,
-  "explanation": "Birinci çoğul."
+  "explanation": "'Okuduk'taki kişi eki birinci çoğul kişiyi bildiren '-k'tır."
  },
  {
   "id": "tr2999",
@@ -44982,7 +44982,7 @@
    "-i"
   ],
   "answer": 2,
-  "explanation": "Birinci tekil iyelik."
+  "explanation": "'Kalemim'deki '-im' birinci tekil kişi iyelik ekidir."
  },
  {
   "id": "tr3000",
@@ -44997,7 +44997,7 @@
    "Yansıma fiil"
   ],
   "answer": 4,
-  "explanation": "Ses taklidi. Doğru cevap: Yansıma fiil."
+  "explanation": "'Gıcırdamak' sesten türemiş yansıma fiildir."
  },
  {
   "id": "tr3001",
@@ -45012,7 +45012,7 @@
    "Zıt anlamlı"
   ],
   "answer": 0,
-  "explanation": "Ses. Doğru cevap: Yansıma ikileme."
+  "explanation": "'Hırıl hırıl' ses yansımalı sözcüklerle kurulan yansıma ikilemedir."
  },
  {
   "id": "tr3002",
@@ -45027,7 +45027,7 @@
    "Pekiştirme"
   ],
   "answer": 2,
-  "explanation": "Karşıt. Doğru cevap: Zıt anlamlı ikileme."
+  "explanation": "'Gece gündüz' karşıt anlamlı sözcüklerle kurulan zıt anlamlı ikilemedir."
  },
  {
   "id": "tr3003",
@@ -45042,7 +45042,7 @@
    "Yansıma"
   ],
   "answer": 0,
-  "explanation": "Aynı sözcük. Doğru cevap: Tekrar ikilemesi."
+  "explanation": "'Yavaş yavaş' aynı sözcüğün tekrarıyla kurulan tekrar ikilemesidir."
  },
  {
   "id": "tr3004",
@@ -45057,7 +45057,7 @@
    "Deyim"
   ],
   "answer": 0,
-  "explanation": "Karşıt. Doğru cevap: Zıt anlamlı ikileme."
+  "explanation": "'Dost düşman' karşıt anlamlı sözcüklerle kurulan zıt anlamlı ikilemedir."
  },
  {
   "id": "tr3005",
@@ -45072,7 +45072,7 @@
    "Soru yapar"
   ],
   "answer": 3,
-  "explanation": "Pekiştirme. Doğru cevap: Pekiştirir."
+  "explanation": "'Bembeyaz'da 'bem' anlamı güçlendiren pekiştirme öğesidir."
  },
  {
   "id": "tr3006",
@@ -45087,7 +45087,7 @@
    "Soru yapar"
   ],
   "answer": 0,
-  "explanation": "Pekiştirme. Doğru cevap: Pekiştirir."
+  "explanation": "'Kıpkırmızı'da 'kıp' anlamı güçlendiren pekiştirme öğesidir."
  },
  {
   "id": "tr3007",
@@ -45102,7 +45102,7 @@
    "Birleşik"
   ],
   "answer": 0,
-  "explanation": "Düz + düm. Doğru cevap: Pekiştirmeli sıfat."
+  "explanation": "'Dümdüz', 'düz' sözcüğünün pekiştirmeli sıfat hâlidir."
  },
  {
   "id": "tr3008",
@@ -45117,7 +45117,7 @@
    "Türemiş"
   ],
   "answer": 1,
-  "explanation": "Kaynaşmış. Doğru cevap: Birleşik sözcük."
+  "explanation": "'Yenibahar' iki sözcüğün kaynaşmasıyla oluşmuş birleşik sözcüktür."
  },
  {
   "id": "tr3009",
@@ -45132,7 +45132,7 @@
    "Türemiş"
   ],
   "answer": 2,
-  "explanation": "Kuş + burnu. Doğru cevap: Birleşik sözcük."
+  "explanation": "'Kuşburnu' iki sözcüğün kaynaşmasıyla oluşmuş birleşik sözcüktür."
  },
  {
   "id": "tr3010",
@@ -45147,7 +45147,7 @@
    "Basit"
   ],
   "answer": 0,
-  "explanation": "Akşam + üstü."
+  "explanation": "'Akşamüstü' iki sözcüğün kaynaşmasıyla oluşmuş birleşik sözcüktür."
  },
  {
   "id": "tr3011",
@@ -45162,7 +45162,7 @@
    "Basit"
   ],
   "answer": 3,
-  "explanation": "Baş + öğretmen."
+  "explanation": "'Başöğretmen' iki sözcüğün kaynaşmasıyla oluşmuş birleşik sözcüktür."
  },
  {
   "id": "tr3012",
@@ -45177,7 +45177,7 @@
    "Yapım eki"
   ],
   "answer": 4,
-  "explanation": "Yeni sözcük. Doğru cevap: Yapım eki."
+  "explanation": "'-lık' eki 'göz'den yeni bir sözcük türettiği için yapım ekidir."
  },
  {
   "id": "tr3013",
@@ -45192,7 +45192,7 @@
    "Hâl eki"
   ],
   "answer": 2,
-  "explanation": "Meslek bildirir."
+  "explanation": "'-ci' eki meslek bildiren yeni sözcük türetir; yapım ekidir."
  },
  {
   "id": "tr3014",
@@ -45207,7 +45207,7 @@
    "Sıfat eki"
   ],
   "answer": 0,
-  "explanation": "Birinci çoğul."
+  "explanation": "'-imiz' sözcüğün anlamını değiştirmez, sahiplik bildirir; çekim ekidir (iyelik)."
  },
  {
   "id": "tr3015",
@@ -45222,7 +45222,7 @@
    "İyelik"
   ],
   "answer": 3,
-  "explanation": "Sevgi + li. Doğru cevap: Sıfat yapar."
+  "explanation": "'Sevgi + li': -li eki ismi sıfata dönüştürür."
  },
  {
   "id": "tr3016",
@@ -45237,7 +45237,7 @@
    "Çoğul yapar"
   ],
   "answer": 0,
-  "explanation": "Akıl + lı. Doğru cevap: Sıfat yapar."
+  "explanation": "'Akıl + lı': -lı eki ismi sıfata dönüştürür."
  },
  {
   "id": "tr3017",
@@ -45252,7 +45252,7 @@
    "İsimden isim yapar"
   ],
   "answer": 4,
-  "explanation": "Yer bildirir."
+  "explanation": "'Ağaç + lık': -lık eki isimden yeni isim türetir (yer bildirir)."
  },
  {
   "id": "tr3018",
@@ -45267,7 +45267,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Dön + üş. Doğru cevap: Fiilden türemiş isim."
+  "explanation": "'Dönüş', 'dönmek' fiilinden -üş ekiyle türemiş isimdir."
  },
  {
   "id": "tr3019",
@@ -45282,7 +45282,7 @@
    "Basit isim"
   ],
   "answer": 2,
-  "explanation": "Başla + ngıç."
+  "explanation": "'Başlangıç', 'başlamak' fiilinden türemiş isimdir."
  },
  {
   "id": "tr3020",
@@ -45297,7 +45297,7 @@
    "Türemiş isim"
   ],
   "answer": 4,
-  "explanation": "Oku + yucu. Doğru cevap: Türemiş isim."
+  "explanation": "'Okuyucu', 'okumak' fiilinden -yucu ekiyle türemiş isimdir."
  },
  {
   "id": "tr3021",
@@ -45312,7 +45312,7 @@
    "Eklerdir"
   ],
   "answer": 3,
-  "explanation": "Çekirdek. Doğru cevap: Ek almamış hâlidir."
+  "explanation": "Kök, sözcüğün ek almamış en yalın hâlidir."
  },
  {
   "id": "tr3022",
@@ -45327,7 +45327,7 @@
    "Sahiplik"
   ],
   "answer": 3,
-  "explanation": "Dil + siz. Doğru cevap: Yokluk."
+  "explanation": "'Dil + siz': -siz eki yokluk anlamı katar."
  },
  {
   "id": "tr3023",
@@ -45342,7 +45342,7 @@
    "Çokluk"
   ],
   "answer": 1,
-  "explanation": "Kitap konan yer."
+  "explanation": "'Kitap + lık': -lık eki burada kitap konulan yeri bildirir."
  },
  {
   "id": "tr3024",
@@ -45357,7 +45357,7 @@
    "Benzerlik bildirir"
   ],
   "answer": 4,
-  "explanation": "Çocuk gibi. Doğru cevap: Benzerlik bildirir."
+  "explanation": "'Çocukça': -ça eki 'çocuk gibi' benzerlik anlamı katar."
  },
  {
   "id": "tr3025",
@@ -45372,7 +45372,7 @@
    "Elini çabuk tut."
   ],
   "answer": 0,
-  "explanation": "Gerçek anlam."
+  "explanation": "'Elini yıkadı' gerçek anlamdadır; öteki cümlelerde mecaz vardır."
  },
  {
   "id": "tr3026",
@@ -45387,7 +45387,7 @@
    "Ağlama"
   ],
   "answer": 0,
-  "explanation": "Susmak. Doğru cevap: Konuşma."
+  "explanation": "'Ağzını açma' mecaz olarak 'konuşma, sus' anlamına gelir."
  },
  {
   "id": "tr3027",
@@ -45402,7 +45402,7 @@
    "Yan"
   ],
   "answer": 2,
-  "explanation": "Samimi. Doğru cevap: Mecaz."
+  "explanation": "Karşılamayı niteleyen 'sıcak', samimi anlamında mecazdır."
  },
  {
   "id": "tr3028",
@@ -45417,7 +45417,7 @@
    "Mecaz"
   ],
   "answer": 4,
-  "explanation": "Mesafeli. Doğru cevap: Mecaz."
+  "explanation": "Sesi niteleyen 'soğuk', mesafeli anlamında mecazdır."
  },
  {
   "id": "tr3029",
@@ -45432,7 +45432,7 @@
    "Zıt"
   ],
   "answer": 3,
-  "explanation": "Şiddetli. Doğru cevap: Mecaz."
+  "explanation": "Hastalığı niteleyen 'ağır', şiddetli anlamında mecazdır."
  },
  {
   "id": "tr3030",
@@ -45447,7 +45447,7 @@
    "Terim"
   ],
   "answer": 1,
-  "explanation": "Hoş. Doğru cevap: Mecaz."
+  "explanation": "Sözü niteleyen 'tatlı', hoş anlamında mecazdır."
  },
  {
   "id": "tr3031",
@@ -45462,7 +45462,7 @@
    "Zıt"
   ],
   "answer": 2,
-  "explanation": "Kesen. Doğru cevap: Gerçek."
+  "explanation": "Bıçağı niteleyen 'keskin', kesme özelliğiyle gerçek anlamındadır."
  },
  {
   "id": "tr3032",
@@ -45477,7 +45477,7 @@
    "Eş"
   ],
   "answer": 3,
-  "explanation": "Çok iyi. Doğru cevap: Mecaz."
+  "explanation": "Zekâyı niteleyen 'keskin', güçlü anlamında mecazdır."
  },
  {
   "id": "tr3033",
@@ -45492,7 +45492,7 @@
    "Özne"
   ],
   "answer": 3,
-  "explanation": "Yönelme hâli."
+  "explanation": "'Ona' yönelme hâl eki almış dolaylı tümleçtir."
  },
  {
   "id": "tr3034",
@@ -45507,7 +45507,7 @@
    "Çantaya"
   ],
   "answer": 4,
-  "explanation": "Yönelme. Doğru cevap: Çantaya."
+  "explanation": "'Çantaya' yönelme hâl eki almış dolaylı tümleçtir."
  },
  {
   "id": "tr3035",
@@ -45522,7 +45522,7 @@
    "Havlamak"
   ],
   "answer": 2,
-  "explanation": "Yapan. Doğru cevap: Köpek."
+  "explanation": "Eylemi yapan 'köpek'tir; özne 'Köpek'tir."
  },
  {
   "id": "tr3036",
@@ -45537,7 +45537,7 @@
    "Hiçbiri"
   ],
   "answer": 1,
-  "explanation": "Belirtisiz nesne."
+  "explanation": "'Bir şey' belirtme hâl eki almamış belirtisiz nesnedir."
  },
  {
   "id": "tr3037",
@@ -45552,7 +45552,7 @@
    "Park"
   ],
   "answer": 0,
-  "explanation": "Bulunma hâli."
+  "explanation": "'Parkta' bulunma hâliyle yer bildiren zarf tümlecidir."
  },
  {
   "id": "tr3038",
@@ -45567,7 +45567,7 @@
    "Yazar romanını"
   ],
   "answer": 0,
-  "explanation": "İyelik + -ı. Doğru cevap: Romanını."
+  "explanation": "'Romanını' iyelik ve belirtme hâl ekleriyle belirtili nesnedir."
  },
  {
   "id": "tr3039",
@@ -45582,7 +45582,7 @@
    "Soğuk hava"
   ],
   "answer": 0,
-  "explanation": "İsim yüklem. Doğru cevap: soğuk (ek eylemle)."
+  "explanation": "'Soğuk' isim, ek eylemle yüklem olmuştur; isim cümlesidir."
  },
  {
   "id": "tr3040",
@@ -45597,7 +45597,7 @@
    "İsim"
   ],
   "answer": 4,
-  "explanation": "Ek eylem. Doğru cevap: İsim."
+  "explanation": "İsim cümlesinin yüklemi ek eylemle çekimlenen isim türündendir."
  },
  {
   "id": "tr3041",
