@@ -310752,7 +310752,7 @@
    "Isısı"
   ],
   "answer": 3,
-  "explanation": "Aerodinamik. Doğru cevap: Cismin şekli ve hızı."
+  "explanation": "Hava direnci cismin şekline, kesit alanına ve hızına bağlıdır."
  },
  {
   "id": "fn6070",
@@ -310767,7 +310767,7 @@
    "Hava direncini artırmak"
   ],
   "answer": 4,
-  "explanation": "Yavaş düşer. Doğru cevap: Hava direncini artırmak."
+  "explanation": "Paraşüt, hava direncini artırarak düşme hızını azaltır."
  },
  {
   "id": "fn6071",
@@ -310782,7 +310782,7 @@
    "Hava direnci"
   ],
   "answer": 3,
-  "explanation": "Arşimet. Doğru cevap: Kaldırma kuvveti."
+  "explanation": "Gemiler, suyun kaldırma kuvveti sayesinde batmaz."
  },
  {
   "id": "fn6072",
@@ -310827,7 +310827,7 @@
    "Cismin kütlesine"
   ],
   "answer": 1,
-  "explanation": "F = V.d.g. Doğru cevap: Batan hacme ve sıvı yoğunluğuna."
+  "explanation": "Kaldırma kuvveti F = ρsıvı·g·Vbatan; batan hacme ve sıvı yoğunluğuna bağlıdır."
  },
  {
   "id": "fn6075",
@@ -310887,7 +310887,7 @@
    "Kısa devre veya aşırı yük"
   ],
   "answer": 4,
-  "explanation": "Aşırı akım. Doğru cevap: Kısa devre veya aşırı yük."
+  "explanation": "Sigorta, kısa devre veya aşırı yük durumunda atar."
  },
  {
   "id": "fn6079",
@@ -310902,7 +310902,7 @@
    "Doğru"
   ],
   "answer": 3,
-  "explanation": "50 Hz. Doğru cevap: Alternatif."
+  "explanation": "Ev prizlerinde alternatif akım (AA) kullanılır."
  },
  {
   "id": "fn6080",
@@ -311622,7 +311622,7 @@
    "Kolloid"
   ],
   "answer": 2,
-  "explanation": "Çözeltidir. Doğru cevap: Homojen."
+  "explanation": "Tuzlu su, her yerinde aynı özellikte homojen bir karışımdır."
  },
  {
   "id": "fn6128",
@@ -311637,7 +311637,7 @@
    "Skaler"
   ],
   "answer": 1,
-  "explanation": "Yönü vardır. Doğru cevap: Vektörel."
+  "explanation": "Yer değiştirme yönlü, yani vektörel bir büyüklüktür."
  },
  {
   "id": "fn6129",
@@ -311652,7 +311652,7 @@
    "Vektörel"
   ],
   "answer": 2,
-  "explanation": "Yönü yoktur. Doğru cevap: Skaler."
+  "explanation": "Alınan yolun yönü yoktur; skaler bir büyüklüktür."
  },
  {
   "id": "fn6130",
@@ -311667,7 +311667,7 @@
    "Yol/zaman"
   ],
   "answer": 4,
-  "explanation": "m/s birimi. Doğru cevap: Yol/zaman."
+  "explanation": "Sürat = alınan yol / geçen zaman."
  },
  {
   "id": "fn6131",
@@ -311682,7 +311682,7 @@
    "Enerjinin zamana göre"
   ],
   "answer": 0,
-  "explanation": "a=Δv/Δt. Doğru cevap: Hızın zamana göre."
+  "explanation": "İvme, hızın zamana göre değişimidir (a = Δv/Δt)."
  },
  {
   "id": "fn6132",
@@ -312507,7 +312507,7 @@
    "Asetik asit"
   ],
   "answer": 2,
-  "explanation": "HCl içerir. Doğru cevap: Hidroklorik asit."
+  "explanation": "Mide sıvısında hidroklorik asit (HCl) bulunur."
  },
  {
   "id": "fn6187",
@@ -312717,7 +312717,7 @@
    "Donma"
   ],
   "answer": 0,
-  "explanation": "Isı alır. Doğru cevap: Erime."
+  "explanation": "Katının sıvıya dönüşmesine erime denir."
  },
  {
   "id": "fn6201",
@@ -312732,7 +312732,7 @@
    "Erime"
   ],
   "answer": 1,
-  "explanation": "Isı verir. Doğru cevap: Donma."
+  "explanation": "Sıvının katıya dönüşmesine donma denir."
  },
  {
   "id": "fn6202",
@@ -313422,7 +313422,7 @@
    "Au"
   ],
   "answer": 0,
-  "explanation": "Hafif metal. Doğru cevap: Al."
+  "explanation": "Alüminyumun sembolü Al'dir."
  },
  {
   "id": "fn6248",
@@ -313527,7 +313527,7 @@
    "Asetik asit"
   ],
   "answer": 2,
-  "explanation": "Limon tuzu. Doğru cevap: Sitrik asit."
+  "explanation": "Limonda sitrik asit (limon asidi) bulunur."
  },
  {
   "id": "fn6255",
@@ -313542,7 +313542,7 @@
    "Formik asit"
   ],
   "answer": 0,
-  "explanation": "Süt asidi. Doğru cevap: Laktik asit."
+  "explanation": "Sütte laktik asit bulunur; sütün ekşimesi bu asit yüzündendir."
  },
  {
   "id": "fn6256",
@@ -314082,7 +314082,7 @@
    "Ampermetre"
   ],
   "answer": 1,
-  "explanation": "Kütle ölçer. Doğru cevap: Eşit kollu terazi."
+  "explanation": "Kütle eşit kollu teraziyle ölçülür."
  },
  {
   "id": "fn6292",
@@ -314097,7 +314097,7 @@
    "Sadece kütle"
   ],
   "answer": 2,
-  "explanation": "W=F.x. Doğru cevap: Kuvvet yönünde yol alınması."
+  "explanation": "İş için kuvvet uygulanmalı ve cisim kuvvet yönünde yol almalıdır."
  },
  {
   "id": "fn6293",
@@ -314547,7 +314547,7 @@
    "Hidrojen ve oksijen"
   ],
   "answer": 4,
-  "explanation": "H2 ve O2. Doğru cevap: Hidrojen ve oksijen."
+  "explanation": "Suyun elektrolizinde hidrojen ve oksijen gazları açığa çıkar."
  },
  {
   "id": "fn6323",
@@ -314742,7 +314742,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "760 mm Hg. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde açık hava basıncı 76 cm cıva (1 atm) olarak ölçülür."
  },
  {
   "id": "fn6336",
@@ -314772,7 +314772,7 @@
    "Hacmine"
   ],
   "answer": 3,
-  "explanation": "Fk = G. Doğru cevap: Ağırlığına."
+  "explanation": "Yüzen cisimde kaldırma kuvveti, cismin ağırlığına eşittir."
  },
  {
   "id": "fn6338",
@@ -314847,7 +314847,7 @@
    "Ağırlığı artar"
   ],
   "answer": 1,
-  "explanation": "Limit hız. Doğru cevap: Hava direnci ağırlığı dengeler."
+  "explanation": "Hava direnci ağırlığı dengeleyince net kuvvet sıfır olur; paraşütçü sabit hızla (limit hız) düşer."
  },
  {
   "id": "fn6343",
@@ -314892,7 +314892,7 @@
    "Alınan / faydalı"
   ],
   "answer": 1,
-  "explanation": "%100 olamaz. Doğru cevap: Faydalı iş / alınan enerji."
+  "explanation": "Verim = faydalı iş / alınan enerji."
  },
  {
   "id": "fn6346",
@@ -315027,7 +315027,7 @@
    "Islak bez"
   ],
   "answer": 1,
-  "explanation": "Akımı keser. Doğru cevap: Yalıtkan eldiven."
+  "explanation": "Elektrik çarpmasına karşı yalıtkan eldiven kullanılır."
  },
  {
   "id": "fn6355",
@@ -315417,7 +315417,7 @@
    "Omurilik soğanı"
   ],
   "answer": 3,
-  "explanation": "Büyük beyin. Doğru cevap: Beyin."
+  "explanation": "Düşünme ve öğrenme merkezi beyindir."
  },
  {
   "id": "fn6381",
@@ -315432,7 +315432,7 @@
    "Obezite"
   ],
   "answer": 1,
-  "explanation": "Gigantizm. Doğru cevap: Devlik."
+  "explanation": "Büyüme hormonunun çocuklukta fazla salgılanması devliğe, az salgılanması cüceliğe yol açar."
  },
  {
   "id": "fn6382",
@@ -315522,7 +315522,7 @@
    "Embriyo"
   ],
   "answer": 3,
-  "explanation": "İlk hücre. Doğru cevap: Zigot."
+  "explanation": "Döllenmiş yumurtaya zigot denir."
  },
  {
   "id": "fn6388",
@@ -315597,7 +315597,7 @@
    "Burnun üst kısmında"
   ],
   "answer": 4,
-  "explanation": "Sarı bölge. Doğru cevap: Burnun üst kısmında."
+  "explanation": "Koku alma hücreleri burnun üst kısmındaki sarı bölgede bulunur."
  },
  {
   "id": "fn6393",
@@ -315702,7 +315702,7 @@
    "Organik atıkların gübreye dönüşümü"
   ],
   "answer": 4,
-  "explanation": "Doğal gübre. Doğru cevap: Organik atıkların gübreye dönüşümü."
+  "explanation": "Kompost, organik atıkların gübreye dönüştürülmesidir."
  },
  {
   "id": "fn6400",
@@ -315837,7 +315837,7 @@
    "44"
   ],
   "answer": 2,
-  "explanation": "H2O = 2+16. Doğru cevap: 18."
+  "explanation": "H2O'nun mol kütlesi 2·1 + 16 = 18 g/mol; 1 mol su 18 g'dir."
  },
  {
   "id": "fn6409",
@@ -315912,7 +315912,7 @@
    "İletkendir"
   ],
   "answer": 3,
-  "explanation": "Soy metal. Doğru cevap: Kararlı ve tepkimeye girmeyen metaldir."
+  "explanation": "Altın kararlıdır; hava ve suyla tepkimeye girmediği için paslanmaz."
  },
  {
   "id": "fn6414",
@@ -315957,7 +315957,7 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "Nötrdür. Doğru cevap: 7."
+  "explanation": "Saf su nötrdür; pH değeri 7'dir."
  },
  {
   "id": "fn6417",
@@ -315972,7 +315972,7 @@
    "12"
   ],
   "answer": 3,
-  "explanation": "Asidiktir. Doğru cevap: 2-3."
+  "explanation": "Limon suyu asidiktir; pH'ı yaklaşık 2-3'tür."
  },
  {
   "id": "fn6418",
@@ -316002,7 +316002,7 @@
    "R1/R2"
   ],
   "answer": 1,
-  "explanation": "Toplanır. Doğru cevap: R1 + R2."
+  "explanation": "Seri bağlı dirençlerde eş değer direnç R = R1 + R2'dir."
  },
  {
   "id": "fn6420",
@@ -316272,7 +316272,7 @@
    "Ultrasonik ses yansımalarıyla"
   ],
   "answer": 4,
-  "explanation": "Ekolokasyon. Doğru cevap: Ultrasonik ses yansımalarıyla."
+  "explanation": "Yarasalar, gönderdikleri ultrasonik seslerin yansımasıyla yön bulur (ekolokasyon)."
  },
  {
   "id": "fn6438",
@@ -316362,7 +316362,7 @@
    "v = t x f"
   ],
   "answer": 1,
-  "explanation": "v = λ.f. Doğru cevap: v = dalga boyu x frekans."
+  "explanation": "Dalga hızı v = dalga boyu × frekans (v = λ·f)."
  },
  {
   "id": "fn6444",
@@ -316422,7 +316422,7 @@
    "Elektrik"
   ],
   "answer": 0,
-  "explanation": "Telli çalgı. Doğru cevap: Yayın telleri titreştirmesiyle."
+  "explanation": "Kemanın sesi, yayın telleri titreştirmesiyle oluşur."
  },
  {
   "id": "fn6448",
@@ -316437,7 +316437,7 @@
    "F = m·a"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Newton'un ikinci yasası F = m·a'dır."
  },
  {
   "id": "fn6449",
@@ -316452,7 +316452,7 @@
    "Kütleye eşit"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Dengedeki cisme etki eden net kuvvet sıfırdır."
  },
  {
   "id": "fn6450",
@@ -316467,7 +316467,7 @@
    "Sıfır"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Hava direnci ihmal edildiğinde serbest düşen cisimler yer çekimi ivmesiyle (yaklaşık 10 m/s²) hızlanır."
  },
  {
   "id": "fn6451",
@@ -316482,7 +316482,7 @@
    "Kuvvet ÷ kol"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Moment = kuvvet × kuvvet kolu."
  },
  {
   "id": "fn6452",
@@ -316497,7 +316497,7 @@
    "Kararsız çekirdeklerin ışıma yayarak parçalanması"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Sabit süratle giden araç dengelenmiş kuvvetler etkisindedir; net kuvvet sıfırdır."
  },
  {
   "id": "fn6453",
@@ -316512,7 +316512,7 @@
    "Azalır"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Kutuplara gidildikçe yer çekimi ivmesi artar; ekvatorda en küçüktür."
  },
  {
   "id": "fn6454",
@@ -316527,7 +316527,7 @@
    "Kenarlarda"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Sıvı basıncı derinlik arttıkça artar; daha derinde daha büyüktür."
  },
  {
   "id": "fn6455",
@@ -316542,7 +316542,7 @@
    "Pascal"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Açık hava basıncını ilk kez Toriçelli ölçmüştür."
  },
  {
   "id": "fn6456",
@@ -316557,7 +316557,7 @@
    "Arşimet ilkesi"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Kaldırma kuvveti Arşimet ilkesiyle açıklanır."
  },
  {
   "id": "fn6457",
@@ -316572,7 +316572,7 @@
    "Büyüktür"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Yüzen cismin yoğunluğu suyun yoğunluğundan küçüktür."
  },
  {
   "id": "fn6458",
@@ -316587,7 +316587,7 @@
    "Volt"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Isının birimi kalori veya joule'dür."
  },
  {
   "id": "fn6459",
@@ -316602,7 +316602,7 @@
    "Genliğe"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Sıcaklık farkı, ısı akışının yönünü belirler; ısı sıcaktan soğuğa akar."
  },
  {
   "id": "fn6460",
@@ -316617,7 +316617,7 @@
    "Dengelenmiş kuvvet etkisinde"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Metal kaşıkta ısı, iletim yoluyla yayılır."
  },
  {
   "id": "fn6461",
@@ -316632,7 +316632,7 @@
    "Sürtünme"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Güneş'in Dünya'yı ısıtması ışıma yoluyla olur; boşlukta madde gerekmez."
  },
  {
   "id": "fn6462",
@@ -316647,7 +316647,7 @@
    "Isı akış yönünü"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Buzun erimesi, katıdan sıvıya geçiş olan erimedir."
  },
  {
   "id": "fn6463",
@@ -316662,7 +316662,7 @@
    "Evet, her sıcaklıkta"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Buharlaşma her sıcaklıkta, sıvının yüzeyinde gerçekleşir."
  },
  {
   "id": "fn6464",
@@ -316677,7 +316677,7 @@
    "İter"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Yoğuşma, buharlaşmanın tersidir; gaz sıvıya dönüşür."
  },
  {
   "id": "fn6465",
@@ -316692,7 +316692,7 @@
    "Amper"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Elektrik akımının birimi amperdir (A)."
  },
  {
   "id": "fn6466",
@@ -316707,7 +316707,7 @@
    "Boyuna mekanik dalga"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Ohm yasası: V = I·R."
  },
  {
   "id": "fn6467",
@@ -316722,7 +316722,7 @@
    "Dirençler çarpılır"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Seri bağlı dirençlerde toplam direnç, dirençlerin toplamıdır."
  },
  {
   "id": "fn6468",
@@ -316737,7 +316737,7 @@
    "Parlaklığı artar"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Paralel bağlı lambalardan biri sönerse diğerleri yanmaya devam eder."
  },
  {
   "id": "fn6469",
@@ -316752,7 +316752,7 @@
    "Kararsız çekirdeklerin ışıma yayarak parçalanması"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Sigorta, devreye seri bağlanır."
  },
  {
   "id": "fn6470",
