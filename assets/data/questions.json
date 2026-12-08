@@ -268077,7 +268077,7 @@
    "Hidroksil"
   ],
   "answer": 4,
-  "explanation": "-OH. Doğru cevap: Hidroksil."
+  "explanation": "Etanolde (C2H5OH) karbon zincirine bağlı -OH grubu vardır; bu grup hidroksil, yani alkol grubudur."
  },
  {
   "id": "fn3225",
@@ -268092,7 +268092,7 @@
    "Silisyum dioksit"
   ],
   "answer": 4,
-  "explanation": "Kum. Doğru cevap: Silisyum dioksit."
+  "explanation": "Cam başlıca kum olan silisyum dioksitten (SiO2) yapılır; soda ve kireç taşı katkı olarak eklenir."
  },
  {
   "id": "fn3226",
@@ -268122,7 +268122,7 @@
    "F = a/m"
   ],
   "answer": 2,
-  "explanation": "Kuvvet. Doğru cevap: F = m·a."
+  "explanation": "Newton'un ikinci yasasına göre net kuvvet, kütle ile ivmenin çarpımına eşittir: F = m·a."
  },
  {
   "id": "fn3228",
@@ -268137,7 +268137,7 @@
    "2."
   ],
   "answer": 1,
-  "explanation": "Eşit ve zıt. Doğru cevap: 3.."
+  "explanation": "Her etkiye eşit ve zıt yönlü bir tepki vardır; buna Newton'un 3. yasası (etki-tepki) denir."
  },
  {
   "id": "fn3229",
@@ -268182,7 +268182,7 @@
    "m·a"
   ],
   "answer": 0,
-  "explanation": "Yükseklikle. Doğru cevap: m·g·h."
+  "explanation": "Yer çekimi potansiyel enerjisi kütle, yer çekimi ivmesi ve yükseklikle orantılıdır: Ep = m·g·h."
  },
  {
   "id": "fn3232",
@@ -268197,7 +268197,7 @@
    "P = W/t"
   ],
   "answer": 4,
-  "explanation": "İş/zaman. Doğru cevap: P = W/t."
+  "explanation": "Güç, birim zamanda yapılan iştir: P = W/t. Birimi watt'tır."
  },
  {
   "id": "fn3233",
@@ -268212,7 +268212,7 @@
    "Yerçekimi ivmesi"
   ],
   "answer": 2,
-  "explanation": "P=h·d·g. Doğru cevap: Kabın şekli."
+  "explanation": "Sıvı basıncı P = h·d·g bağıntısıyla bulunur; derinliğe, yoğunluğa ve g'ye bağlıdır. Kabın şekline bağlı değildir."
  },
  {
   "id": "fn3234",
@@ -268257,7 +268257,7 @@
    "Düz ayna"
   ],
   "answer": 1,
-  "explanation": "Dispersiyon. Doğru cevap: Prizma."
+  "explanation": "Prizma, beyaz ışığı kırarak bileşen renklerine ayırır; buna ışığın dağılması denir."
  },
  {
   "id": "fn3237",
@@ -268452,7 +268452,7 @@
    "Simbiyoz yalnız"
   ],
   "answer": 3,
-  "explanation": "Asalaklık. Doğru cevap: Parazitlik."
+  "explanation": "Bir canlının yararlanıp diğerinin zarar gördüğü ilişki parazitliktir. Mutualizmde iki taraf da yarar görür."
  },
  {
   "id": "fn3250",
@@ -268467,7 +268467,7 @@
    "Mantar ve alg"
   ],
   "answer": 4,
-  "explanation": "Mutualizm. Doğru cevap: Mantar ve alg."
+  "explanation": "Likenler, mantar ile alg (veya siyanobakteri) arasındaki ortak yaşamdır; ikisi de yarar sağlar."
  },
  {
   "id": "fn3251",
@@ -268497,7 +268497,7 @@
    "Niş"
   ],
   "answer": 1,
-  "explanation": "Yaşam alanı. Doğru cevap: Habitat."
+  "explanation": "Bir canlı türünün yaşadığı ve ihtiyaçlarını karşıladığı ortama habitat denir."
  },
  {
   "id": "fn3253",
@@ -268512,7 +268512,7 @@
    "Çok sayıda stoma"
   ],
   "answer": 1,
-  "explanation": "Kaktüs. Doğru cevap: Su depolayan gövde."
+  "explanation": "Çöl bitkileri, kıt suyu gövdelerinde depolar. Kaktüsler buna örnektir."
  },
  {
   "id": "fn3254",
@@ -268557,7 +268557,7 @@
    "Mendel"
   ],
   "answer": 1,
-  "explanation": "1796. Doğru cevap: Edward Jenner."
+  "explanation": "İlk aşıyı Edward Jenner, çiçek hastalığına karşı geliştirmiştir."
  },
  {
   "id": "fn3257",
@@ -268572,7 +268572,7 @@
    "Hooke"
   ],
   "answer": 1,
-  "explanation": "1885. Doğru cevap: Pasteur."
+  "explanation": "Kuduz aşısı Louis Pasteur tarafından geliştirilmiştir."
  },
  {
   "id": "fn3258",
@@ -268602,7 +268602,7 @@
    "AIDS"
   ],
   "answer": 2,
-  "explanation": "Tüberküloz. Doğru cevap: Verem."
+  "explanation": "Verem (tüberküloz) Mycobacterium tuberculosis bakterisinin yol açtığı hastalıktır. Diğerleri virüs kaynaklıdır."
  },
  {
   "id": "fn3260",
@@ -268662,7 +268662,7 @@
    "Katalizör"
   ],
   "answer": 1,
-  "explanation": "Etkisiz. Doğru cevap: Kabın rengi."
+  "explanation": "Tepkime hızı sıcaklığa, derişime, temas yüzeyine ve katalizöre bağlıdır. Kabın rengi etkilemez."
  },
  {
   "id": "fn3264",
@@ -268752,7 +268752,7 @@
    "Değişmez"
   ],
   "answer": 3,
-  "explanation": "Gaz kaçar. Doğru cevap: Azalır."
+  "explanation": "Gazların sıvılarda çözünürlüğü sıcaklık arttıkça azalır. Katıların çözünürlüğü ise çoğunlukla artar."
  },
  {
   "id": "fn3270",
@@ -268782,7 +268782,7 @@
    "Çinko"
   ],
   "answer": 0,
-  "explanation": "S. Doğru cevap: Kükürt."
+  "explanation": "Kükürt (S) ametaldir. Bakır, alüminyum, demir ve çinko metaldir."
  },
  {
   "id": "fn3272",
@@ -268797,7 +268797,7 @@
    "Azot"
   ],
   "answer": 2,
-  "explanation": "Al. Doğru cevap: Alüminyum."
+  "explanation": "Alüminyum metaldir. Karbon, oksijen, kükürt ve azot ametaldir."
  },
  {
   "id": "fn3273",
@@ -268812,7 +268812,7 @@
    "Klor"
   ],
   "answer": 0,
-  "explanation": "Ne. Doğru cevap: Neon."
+  "explanation": "Neon, periyodik cetvelin 8A grubundaki soygazlardandır; kararlı yapısı nedeniyle tepkimeye girmez."
  },
  {
   "id": "fn3274",
@@ -268827,7 +268827,7 @@
    "Cıva"
   ],
   "answer": 3,
-  "explanation": "Ag. Doğru cevap: Gümüş."
+  "explanation": "Elektriği en iyi ileten metal gümüştür; ardından bakır gelir."
  },
  {
   "id": "fn3275",
@@ -268842,7 +268842,7 @@
    "Flor"
   ],
   "answer": 1,
-  "explanation": "Ferrum. Doğru cevap: Demir."
+  "explanation": "Fe, demirin simgesidir (Latince ferrum)."
  },
  {
   "id": "fn3276",
@@ -268857,7 +268857,7 @@
    "Ar"
   ],
   "answer": 2,
-  "explanation": "Aurum. Doğru cevap: Au."
+  "explanation": "Altının simgesi Au'dur (Latince aurum). Ag gümüştür."
  },
  {
   "id": "fn3277",
@@ -268872,7 +268872,7 @@
    "Sd"
   ],
   "answer": 2,
-  "explanation": "Natrium. Doğru cevap: Na."
+  "explanation": "Sodyumun simgesi Na'dır (Latince natrium)."
  },
  {
   "id": "fn3278",
@@ -268887,7 +268887,7 @@
    "P"
   ],
   "answer": 1,
-  "explanation": "Kalium. Doğru cevap: K."
+  "explanation": "Potasyumun simgesi K'dır (Latince kalium)."
  },
  {
   "id": "fn3279",
@@ -268902,7 +268902,7 @@
    "Enerjiyi"
   ],
   "answer": 2,
-  "explanation": "v=λf. Doğru cevap: Dalga hızını."
+  "explanation": "Dalga hızı, dalga boyu ile frekansın çarpımına eşittir: v = λ·f."
  },
  {
   "id": "fn3280",
@@ -268977,7 +268977,7 @@
    "Mıknatıslama"
   ],
   "answer": 3,
-  "explanation": "Sonografi. Doğru cevap: Görüntüleme."
+  "explanation": "Ultrason, yüksek frekanslı ses dalgalarının yansımasından görüntü elde edildiği için tıpta görüntülemede kullanılır."
  },
  {
   "id": "fn3285",
@@ -269022,7 +269022,7 @@
    "Önce azalır"
   ],
   "answer": 0,
-  "explanation": "R=ρl/A. Doğru cevap: Artar."
+  "explanation": "R = ρ·L/A bağıntısına göre telin boyu arttıkça direnci artar."
  },
  {
   "id": "fn3288",
@@ -269052,7 +269052,7 @@
    "Aşırı akımda devreyi açmak"
   ],
   "answer": 4,
-  "explanation": "Koruma. Doğru cevap: Aşırı akımda devreyi açmak."
+  "explanation": "Sigorta, aşırı akım geçince erir ya da devreyi açar; böylece devre ve cihaz zarar görmez."
  },
  {
   "id": "fn3290",
@@ -269097,7 +269097,7 @@
    "Ribozom"
   ],
   "answer": 0,
-  "explanation": "Salgı. Doğru cevap: Golgi aygıtı."
+  "explanation": "Golgi aygıtı, maddeleri paketler ve hücre dışına salgılar."
  },
  {
   "id": "fn3293",
@@ -269127,7 +269127,7 @@
    "Koful"
   ],
   "answer": 1,
-  "explanation": "Selüloz. Doğru cevap: Hücre duvarı."
+  "explanation": "Bitki hücresinin zarın dışındaki cansız yapısı hücre duvarıdır; selülozdan oluşur."
  },
  {
   "id": "fn3295",
@@ -269142,7 +269142,7 @@
    "Protein"
   ],
   "answer": 4,
-  "explanation": "Granüllü ER. Doğru cevap: Protein."
+  "explanation": "Üzerinde ribozom bulunan granüllü endoplazmik retikulum, protein sentezler."
  },
  {
   "id": "fn3296",
@@ -269172,7 +269172,7 @@
    "Tilakoit"
   ],
   "answer": 3,
-  "explanation": "Yüzey artar. Doğru cevap: Krista."
+  "explanation": "Mitokondrinin iç zarının kıvrımlarına krista denir; yüzeyi artırarak ATP üretimine yardım eder."
  },
  {
   "id": "fn3298",
@@ -269187,7 +269187,7 @@
    "Çekirdek"
   ],
   "answer": 2,
-  "explanation": "Granumlar. Doğru cevap: Tilakoit zar."
+  "explanation": "Klorofil, kloroplastta tilakoit zarlarda bulunur ve ışık tepkimelerinde görev alır."
  },
  {
   "id": "fn3299",
@@ -269202,7 +269202,7 @@
    "S evresi"
   ],
   "answer": 4,
-  "explanation": "İnterfaz. Doğru cevap: S evresi."
+  "explanation": "DNA eşlenmesi interfazın S evresinde gerçekleşir."
  },
  {
   "id": "fn3300",
@@ -269217,7 +269217,7 @@
    "İnterfaz"
   ],
   "answer": 1,
-  "explanation": "Hizalanma. Doğru cevap: Metafaz."
+  "explanation": "Metafazda kromozomlar hücrenin ekvator düzleminde sıralanır."
  },
  {
   "id": "fn3301",
@@ -269247,7 +269247,7 @@
    "tRNA"
   ],
   "answer": 3,
-  "explanation": "Haberci RNA. Doğru cevap: mRNA."
+  "explanation": "mRNA, DNA'daki genetik bilgiyi çekirdekten ribozoma taşır."
  },
  {
   "id": "fn3303",
@@ -269262,7 +269262,7 @@
    "Translasyon"
   ],
   "answer": 2,
-  "explanation": "Çekirdekte. Doğru cevap: Transkripsiyon."
+  "explanation": "DNA'dan mRNA sentezlenmesine transkripsiyon (yazılım) denir."
  },
  {
   "id": "fn3304",
@@ -269277,7 +269277,7 @@
    "Crossing over"
   ],
   "answer": 3,
-  "explanation": "Ribozomda. Doğru cevap: Translasyon."
+  "explanation": "mRNA'daki bilgiye göre protein sentezlenmesine translasyon (çeviri) denir."
  },
  {
   "id": "fn3305",
@@ -269307,7 +269307,7 @@
    "Alel"
   ],
   "answer": 4,
-  "explanation": "Aynı lokus. Doğru cevap: Alel."
+  "explanation": "Bir genin farklı biçimlerine alel denir."
  },
  {
   "id": "fn3307",
@@ -269382,7 +269382,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "A, B, 0. Doğru cevap: 3."
+  "explanation": "ABO kan grubu geni üç alellidir: IA, IB ve i."
  },
  {
   "id": "fn3312",
@@ -269442,7 +269442,7 @@
    "Nötron"
   ],
   "answer": 0,
-  "explanation": "Bağ yapar. Doğru cevap: Son katmandaki elektron."
+  "explanation": "Değerlik elektronu, atomun son katmanındaki elektrondur; kimyasal bağa bu elektronlar katılır."
  },
  {
   "id": "fn3316",
@@ -269487,7 +269487,7 @@
    "Karbon"
   ],
   "answer": 0,
-  "explanation": "F. Doğru cevap: Flor."
+  "explanation": "Elektronegatiflik periyotta sağa, grupta yukarı doğru artar. En elektronegatif element flordur."
  },
  {
   "id": "fn3319",
@@ -269517,7 +269517,7 @@
    "18"
   ],
   "answer": 1,
-  "explanation": "A grupları. Doğru cevap: 8."
+  "explanation": "Periyodik cetvelde 8 ana grup (A grubu) vardır."
  },
  {
   "id": "fn3321",
@@ -269592,7 +269592,7 @@
    "Kükürt"
   ],
   "answer": 3,
-  "explanation": "O2 ile. Doğru cevap: Oksijen."
+  "explanation": "Ozon (O3) ve oksijen (O2) aynı elementin farklı yapıdaki biçimleridir; bu duruma allotropi denir."
  },
  {
   "id": "fn3326",
@@ -269622,7 +269622,7 @@
    "Mıknatıs"
   ],
   "answer": 2,
-  "explanation": "Rafineri. Doğru cevap: Parçalı damıtma."
+  "explanation": "Ham petrol, bileşenlerinin kaynama noktaları farklı olduğu için parçalı damıtma ile ayrılır."
  },
  {
   "id": "fn3328",
@@ -269652,7 +269652,7 @@
    "Ölçülemez"
   ],
   "answer": 0,
-  "explanation": "Meyve asidi. Doğru cevap: Asidik."
+  "explanation": "Kayısı reçeli meyve asitleri içerir; pH değeri 7'den küçüktür, yani asidiktir."
  },
  {
   "id": "fn3330",
@@ -269667,7 +269667,7 @@
    "Nötr"
   ],
   "answer": 0,
-  "explanation": "7'den büyük. Doğru cevap: Bazik."
+  "explanation": "Sabun çözeltisi bazik özellik gösterir; pH değeri 7'den büyüktür."
  },
  {
   "id": "fn3331",
@@ -269727,7 +269727,7 @@
    "Daha büyüktür"
   ],
   "answer": 4,
-  "explanation": "Su için. Doğru cevap: Daha büyüktür."
+  "explanation": "Suyun buharlaşma ısısı (yaklaşık 2260 J/g), erime ısısından (yaklaşık 334 J/g) çok daha büyüktür."
  },
  {
   "id": "fn3335",
@@ -269772,7 +269772,7 @@
    "Basıncı"
   ],
   "answer": 1,
-  "explanation": "Isı miktarı. Doğru cevap: Alınan veya verilen ısıyı."
+  "explanation": "Q = m·c·ΔT, bir maddenin aldığı veya verdiği ısı miktarını verir."
  },
  {
   "id": "fn3338",
@@ -269787,7 +269787,7 @@
    "Su"
   ],
   "answer": 0,
-  "explanation": "Genleşir. Doğru cevap: Cıva veya alkol."
+  "explanation": "Termometrelerde genleşmesi düzenli olan cıva veya renklendirilmiş alkol kullanılır."
  },
  {
   "id": "fn3339",
@@ -269802,7 +269802,7 @@
    "Buz erimesi"
   ],
   "answer": 1,
-  "explanation": "Isıyla uzar. Doğru cevap: Tren rayları arası boşluk."
+  "explanation": "Tren rayları arasındaki boşluk, katıların sıcaklıkla genleşmesi nedeniyle bırakılır."
  },
  {
   "id": "fn3340",
@@ -269847,7 +269847,7 @@
    "Artar"
   ],
   "answer": 4,
-  "explanation": "Yerçekimi. Doğru cevap: Artar."
+  "explanation": "Yatay atışta düşey doğrultuda serbest düşme olur; düşey hız g kadar ivmeyle artar."
  },
  {
   "id": "fn3343",
@@ -269877,7 +269877,7 @@
    "Renge"
   ],
   "answer": 1,
-  "explanation": "f=μN. Doğru cevap: Yüzey cinsi ve normal kuvvete."
+  "explanation": "Sürtünme kuvveti, yüzeyin cinsine ve yüzeye dik kuvvete (normal kuvvet) bağlıdır; temas alanına bağlı değildir."
  },
  {
   "id": "fn3345",
@@ -269907,7 +269907,7 @@
    "F+k = Y+k"
   ],
   "answer": 3,
-  "explanation": "Moment. Doğru cevap: Kuvvet·kol = yük·kol."
+  "explanation": "Kaldıraç dengede iken kuvvet ile kuvvet kolunun çarpımı, yük ile yük kolunun çarpımına eşittir."
  },
  {
   "id": "fn3347",
@@ -269967,7 +269967,7 @@
    "Etilen"
   ],
   "answer": 4,
-  "explanation": "Gaz hormon. Doğru cevap: Etilen."
+  "explanation": "Meyvelerin olgunlaşmasını gaz hâlindeki bitki hormonu etilen sağlar."
  },
  {
   "id": "fn3351",
@@ -270027,7 +270027,7 @@
    "Meyveyle"
   ],
   "answer": 3,
-  "explanation": "Damarsız. Doğru cevap: Sporlarla."
+  "explanation": "Yosunlar çiçeksiz bitkilerdir; sporlarla ürerler."
  },
  {
   "id": "fn3355",
@@ -270042,7 +270042,7 @@
    "Amfibiler"
   ],
   "answer": 0,
-  "explanation": "Kuş. Doğru cevap: Kuşlar."
+  "explanation": "Kanatlı ve tüylü omurgalılar kuşlardır."
  },
  {
   "id": "fn3356",
@@ -270057,7 +270057,7 @@
    "Sürüngenler"
   ],
   "answer": 1,
-  "explanation": "Kurbağa. Doğru cevap: Amfibiler."
+  "explanation": "Hayatlarının bir bölümünü suda, bir bölümünü karada geçiren omurgalılar amfibilerdir (kurbağa, semender)."
  },
  {
   "id": "fn3357",
@@ -270102,7 +270102,7 @@
    "2"
   ],
   "answer": 2,
-  "explanation": "Üç çift. Doğru cevap: 6."
+  "explanation": "Böcekler altı bacaklıdır; vücutları baş, toraks ve karın olmak üzere üç bölümdür."
  },
  {
   "id": "fn3360",
