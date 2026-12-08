@@ -291867,7 +291867,7 @@
    "Üreme"
   ],
   "answer": 0,
-  "explanation": "Tutunma. Doğru cevap: Su ve mineral alımı."
+  "explanation": "Kök, toprakta su ve mineral maddeleri alır ve bitkiyi yere tutturur."
  },
  {
   "id": "fn4811",
@@ -291912,7 +291912,7 @@
    "Z"
   ],
   "answer": 2,
-  "explanation": "Zn. Doğru cevap: Zn."
+  "explanation": "Çinkonun sembolü Zn'dir."
  },
  {
   "id": "fn4814",
@@ -291972,7 +291972,7 @@
    "NaOH"
   ],
   "answer": 4,
-  "explanation": "Kostik. Doğru cevap: NaOH."
+  "explanation": "Sodyum hidroksitin formülü NaOH'tır (kostik, güçlü baz)."
  },
  {
   "id": "fn4818",
@@ -291987,7 +291987,7 @@
    "CO2"
   ],
   "answer": 3,
-  "explanation": "Zehirli gaz. Doğru cevap: CO."
+  "explanation": "Karbonmonoksitte bir C ve bir O atomu vardır: CO. CO2 karbondioksittir."
  },
  {
   "id": "fn4819",
@@ -292002,7 +292002,7 @@
    "İvmeyi"
   ],
   "answer": 1,
-  "explanation": "Alınan yol. Doğru cevap: Yolu."
+  "explanation": "Hız-zaman grafiğinde eğri altındaki alan alınan yolu (yer değiştirmeyi) verir."
  },
  {
   "id": "fn4820",
@@ -292032,7 +292032,7 @@
    "2 m/s²"
   ],
   "answer": 4,
-  "explanation": "10/5. Doğru cevap: 2 m/s²."
+  "explanation": "a = Δv/Δt = 10/5 = 2 m/s²."
  },
  {
   "id": "fn4822",
@@ -292047,7 +292047,7 @@
    "1 m/s²"
   ],
   "answer": 3,
-  "explanation": "a = F/m. Doğru cevap: 2 m/s²."
+  "explanation": "a = F/m = 20/10 = 2 m/s²."
  },
  {
   "id": "fn4823",
@@ -292062,7 +292062,7 @@
    "50"
   ],
   "answer": 4,
-  "explanation": "G = m.g. Doğru cevap: 50."
+  "explanation": "G = m·g = 5·10 = 50 N."
  },
  {
   "id": "fn4824",
@@ -292092,7 +292092,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "E = P.t. Doğru cevap: 1000."
+  "explanation": "E = P·t = 100·10 = 1000 J."
  },
  {
   "id": "fn4826",
@@ -292107,7 +292107,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "V = I.R. Doğru cevap: 20."
+  "explanation": "V = I·R = 2·10 = 20 V."
  },
  {
   "id": "fn4827",
@@ -292122,7 +292122,7 @@
    "3"
   ],
   "answer": 4,
-  "explanation": "I = V/R. Doğru cevap: 3."
+  "explanation": "I = V/R = 12/4 = 3 A."
  },
  {
   "id": "fn4828",
@@ -292137,7 +292137,7 @@
    "15"
   ],
   "answer": 2,
-  "explanation": "Toplanır. Doğru cevap: 8."
+  "explanation": "Seri bağlamada dirençler toplanır: 3 + 5 = 8 ohm."
  },
  {
   "id": "fn4829",
@@ -292152,7 +292152,7 @@
    "2R"
   ],
   "answer": 3,
-  "explanation": "Yarısı. Doğru cevap: R/2."
+  "explanation": "Paralel bağlı iki eş R direncin eşdeğeri R/2'dir."
  },
  {
   "id": "fn4830",
@@ -292167,7 +292167,7 @@
    "18"
   ],
   "answer": 3,
-  "explanation": "2 x 18. Doğru cevap: 36."
+  "explanation": "1 mol H2O 18 g'dır; 2 mol 36 g eder."
  },
  {
   "id": "fn4831",
@@ -292182,7 +292182,7 @@
    "46"
   ],
   "answer": 3,
-  "explanation": "23 + 35,5. Doğru cevap: 58,5."
+  "explanation": "NaCl: 23 + 35,5 = 58,5 g/mol."
  },
  {
   "id": "fn4832",
@@ -292197,7 +292197,7 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "12 + 4. Doğru cevap: 16."
+  "explanation": "CH4: 12 + 4 = 16 g/mol."
  },
  {
   "id": "fn4833",
@@ -292212,7 +292212,7 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "14 + 3. Doğru cevap: 17."
+  "explanation": "NH3: 14 + 3 = 17 g/mol."
  },
  {
   "id": "fn4834",
@@ -292227,7 +292227,7 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "36/18. Doğru cevap: 2."
+  "explanation": "Mol = kütle / mol kütlesi = 36/18 = 2 mol."
  },
  {
   "id": "fn4835",
@@ -292242,7 +292242,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "11/44. Doğru cevap: 0,25."
+  "explanation": "Mol = 11/44 = 0,25 mol."
  },
  {
   "id": "fn4836",
@@ -292287,7 +292287,7 @@
    "Fotosentez"
   ],
   "answer": 0,
-  "explanation": "Isı verir. Doğru cevap: Yanma."
+  "explanation": "Yanma ısı verir, yani ekzotermiktir. Erime, süblimleşme ve buharlaşma ısı alır."
  },
  {
   "id": "fn4839",
@@ -292302,7 +292302,7 @@
    "Yanma"
   ],
   "answer": 0,
-  "explanation": "Isı alır. Doğru cevap: Buzun erimesi."
+  "explanation": "Buzun erimesi ısı alır; endotermiktir. Paslanma, donma, yoğuşma ve yanma ısı verir."
  },
  {
   "id": "fn4840",
@@ -292347,7 +292347,7 @@
    "1 litrede 1 kg"
   ],
   "answer": 0,
-  "explanation": "Molarite. Doğru cevap: 1 litrede 1 mol çözünen."
+  "explanation": "1 M derişim, 1 litre çözeltide 1 mol çözünen madde demektir."
  },
  {
   "id": "fn4843",
@@ -292362,7 +292362,7 @@
    "Hiçbir zaman"
   ],
   "answer": 0,
-  "explanation": "Elektrolit. Doğru cevap: Evet, iyonlar sayesinde."
+  "explanation": "Tuz suda iyonlarına ayrışır; serbest iyonlar çözeltinin elektriği iletmesini sağlar."
  },
  {
   "id": "fn4844",
@@ -292437,7 +292437,7 @@
    "Yalnız su"
   ],
   "answer": 0,
-  "explanation": "Asit + baz. Doğru cevap: Tuz ve su."
+  "explanation": "Asit ile baz tepkimesi nötrleşmedir; ürünler tuz ve sudur."
  },
  {
   "id": "fn4849",
@@ -292467,7 +292467,7 @@
    "Kum"
   ],
   "answer": 0,
-  "explanation": "Damıtma. Doğru cevap: Ham petrol."
+  "explanation": "Benzin ham petrolün damıtılmasıyla elde edilir."
  },
  {
   "id": "fn4851",
@@ -292542,7 +292542,7 @@
    "Frekans artar"
   ],
   "answer": 1,
-  "explanation": "Kırılma. Doğru cevap: Ortamın yoğunluğu değişir."
+  "explanation": "Işığın hızı ortamın optik yoğunluğuna bağlıdır; ortam değişince hız değişir ve ışık kırılır."
  },
  {
   "id": "fn4856",
@@ -292602,7 +292602,7 @@
    "Yalnız kırmızı yansıtır"
   ],
   "answer": 1,
-  "explanation": "Beyaz. Doğru cevap: Hepsini yansıtır."
+  "explanation": "Beyaz cisim, üzerine düşen ışığın hepsini yansıtır."
  },
  {
   "id": "fn4860",
@@ -292617,7 +292617,7 @@
    "Saçar"
   ],
   "answer": 1,
-  "explanation": "Isınır. Doğru cevap: Hemen hepsini soğurur."
+  "explanation": "Siyah cisim ışığın hemen hepsini soğurur."
  },
  {
   "id": "fn4861",
@@ -292632,7 +292632,7 @@
    "Işığı durdurur"
   ],
   "answer": 3,
-  "explanation": "Cam. Doğru cevap: Işığı geçirir."
+  "explanation": "Saydam cisim ışığı geçirir."
  },
  {
   "id": "fn4862",
@@ -292647,7 +292647,7 @@
    "Birleşirler"
   ],
   "answer": 0,
-  "explanation": "Aynı işaret. Doğru cevap: İtişirler."
+  "explanation": "Aynı cins yükler birbirini iter."
  },
  {
   "id": "fn4863",
@@ -292737,7 +292737,7 @@
    "Her yön"
   ],
   "answer": 3,
-  "explanation": "Negatif yük. Doğru cevap: Eksiden artıya."
+  "explanation": "Elektronlar eksi (−) kutuptan artı (+) kutba doğru akar. Akım yönü ise artıdan eksiye kabul edilir."
  },
  {
   "id": "fn4869",
@@ -292752,7 +292752,7 @@
    "Isı etkisi"
   ],
   "answer": 3,
-  "explanation": "Oersted. Doğru cevap: Akımın manyetik etkisi."
+  "explanation": "Elektromıknatıs, akımın manyetik etkisine dayanır."
  },
  {
   "id": "fn4870",
@@ -292767,7 +292767,7 @@
    "Tesla"
   ],
   "answer": 4,
-  "explanation": "B. Doğru cevap: Tesla."
+  "explanation": "Manyetik alanın SI birimi teslâdır (T)."
  },
  {
   "id": "fn4871",
@@ -292797,7 +292797,7 @@
    "Fototropizma"
   ],
   "answer": 4,
-  "explanation": "Işık yönlü. Doğru cevap: Fototropizma."
+  "explanation": "Bitkilerin ışığa doğru büyümesine fototropizma denir."
  },
  {
   "id": "fn4873",
@@ -292812,7 +292812,7 @@
    "Hidrotropizma"
   ],
   "answer": 1,
-  "explanation": "Yer yönlü. Doğru cevap: Geotropizma."
+  "explanation": "Köklerin yerçekimi yönünde uzamasına (pozitif) geotropizma denir."
  },
  {
   "id": "fn4874",
@@ -292827,7 +292827,7 @@
    "Adrenalin"
   ],
   "answer": 0,
-  "explanation": "Uç bölgede. Doğru cevap: Oksin."
+  "explanation": "Oksin bitkilerde büyümeyi (boyca uzamayı) sağlayan bir hormondur."
  },
  {
   "id": "fn4875",
@@ -292842,7 +292842,7 @@
    "Sitokinin"
   ],
   "answer": 2,
-  "explanation": "Gaz hormon. Doğru cevap: Etilen."
+  "explanation": "Etilen meyve olgunlaşmasını hızlandıran bitki hormonudur."
  },
  {
   "id": "fn4876",
@@ -292857,7 +292857,7 @@
    "Üretra"
   ],
   "answer": 0,
-  "explanation": "Erkek üreme. Doğru cevap: Testis."
+  "explanation": "Sperm hücreleri testislerde üretilir."
  },
  {
   "id": "fn4877",
@@ -292872,7 +292872,7 @@
    "Vajina"
   ],
   "answer": 3,
-  "explanation": "Kadın üreme. Doğru cevap: Over (yumurtalık)."
+  "explanation": "Yumurta hücresi yumurtalıkta (over) üretilir."
  },
  {
   "id": "fn4878",
@@ -292887,7 +292887,7 @@
    "Mesane"
   ],
   "answer": 0,
-  "explanation": "Uterus. Doğru cevap: Rahim."
+  "explanation": "Embriyo, rahimde gelişir ve beslenir."
  },
  {
   "id": "fn4879",
@@ -292902,7 +292902,7 @@
    "Over"
   ],
   "answer": 1,
-  "explanation": "Eş. Doğru cevap: Plasenta."
+  "explanation": "Anne ile bebek arasındaki besin ve gaz alışverişi plasentayla olur."
  },
  {
   "id": "fn4880",
@@ -292917,7 +292917,7 @@
    "Replikasyon"
   ],
   "answer": 1,
-  "explanation": "Kalıtsal. Doğru cevap: Mutasyon."
+  "explanation": "Genlerde meydana gelen kalıcı değişikliğe mutasyon denir."
  },
  {
   "id": "fn4881",
@@ -292977,7 +292977,7 @@
    "Soy tükenmesi"
   ],
   "answer": 4,
-  "explanation": "Nesil kaybı. Doğru cevap: Soy tükenmesi."
+  "explanation": "Bir türün tamamen yok olmasına soy tükenmesi denir."
  },
  {
   "id": "fn4885",
@@ -292992,7 +292992,7 @@
    "Modifikasyon yalnız"
   ],
   "answer": 0,
-  "explanation": "Uyum. Doğru cevap: Adaptasyon."
+  "explanation": "Canlıların çevreye uyum sağlamasına adaptasyon denir."
  },
  {
   "id": "fn4886",
@@ -293022,7 +293022,7 @@
    "Nüfusu"
   ],
   "answer": 1,
-  "explanation": "Çevre. Doğru cevap: Atık ve kaynak tüketimini."
+  "explanation": "Geri dönüşüm atık miktarını ve doğal kaynak tüketimini azaltır."
  },
  {
   "id": "fn4888",
@@ -293037,7 +293037,7 @@
    "10"
   ],
   "answer": 3,
-  "explanation": "Kilo = bin. Doğru cevap: 1000."
+  "explanation": "1 kg = 1000 g."
  },
  {
   "id": "fn4889",
@@ -293067,7 +293067,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "Eşittir. Doğru cevap: 1."
+  "explanation": "1 cm³ = 1 mL'dir (1 L = 1000 cm³)."
  },
  {
   "id": "fn4891",
@@ -293082,7 +293082,7 @@
    "Kilogram"
   ],
   "answer": 2,
-  "explanation": "m. Doğru cevap: Metre."
+  "explanation": "Uzunluğun SI birimi metredir."
  },
  {
   "id": "fn4892",
@@ -293097,7 +293097,7 @@
    "Kilogram"
   ],
   "answer": 4,
-  "explanation": "kg. Doğru cevap: Kilogram."
+  "explanation": "Kütlenin SI birimi kilogramdır."
  },
  {
   "id": "fn4893",
@@ -293112,7 +293112,7 @@
    "Bazen"
   ],
   "answer": 1,
-  "explanation": "Yönlü. Doğru cevap: Evet."
+  "explanation": "Yer değiştirme büyüklüğü ve yönü olan vektörel bir niceliktir."
  },
  {
   "id": "fn4894",
@@ -293127,7 +293127,7 @@
    "60"
   ],
   "answer": 4,
-  "explanation": "v = x/t. Doğru cevap: 60."
+  "explanation": "Ortalama hız = 120/2 = 60 km/h."
  },
  {
   "id": "fn4895",
@@ -293142,7 +293142,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "x/t. Doğru cevap: 10."
+  "explanation": "v = x/t = 100/10 = 10 m/s."
  },
  {
   "id": "fn4896",
@@ -293157,7 +293157,7 @@
    "Değiştirmez (kuvvet yoksa)"
   ],
   "answer": 4,
-  "explanation": "Eylemsizlik. Doğru cevap: Değiştirmez (kuvvet yoksa)."
+  "explanation": "Sürtünmesiz ortamda net kuvvet yoksa cismin hızı değişmez (eylemsizlik)."
  },
  {
   "id": "fn4897",
@@ -293172,7 +293172,7 @@
    "Hızlanır"
   ],
   "answer": 2,
-  "explanation": "Newton 1. Doğru cevap: Dengededir."
+  "explanation": "Bileşke kuvvet sıfırsa cisim dengededir; durur veya sabit hızla gider."
  },
  {
   "id": "fn4898",
@@ -293187,7 +293187,7 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "Çıkarılır. Doğru cevap: 6."
+  "explanation": "Zıt yönlü kuvvetlerde bileşke farktır: 10 − 4 = 6 N."
  },
  {
   "id": "fn4899",
@@ -293202,7 +293202,7 @@
    "14"
   ],
   "answer": 4,
-  "explanation": "Toplanır. Doğru cevap: 14."
+  "explanation": "Aynı yönlü kuvvetlerde bileşke toplamdır: 6 + 8 = 14 N."
  },
  {
   "id": "fn4900",
@@ -293217,7 +293217,7 @@
    "5"
   ],
   "answer": 4,
-  "explanation": "Pisagor. Doğru cevap: 5."
+  "explanation": "Dik kuvvetlerde R = √(3²+4²) = 5 N."
  },
  {
   "id": "fn4901",
@@ -293232,7 +293232,7 @@
    "Yüzeyde"
   ],
   "answer": 0,
-  "explanation": "Homojen. Doğru cevap: Geometrik merkezde."
+  "explanation": "Simetrik ve homojen cisimde kütle merkezi geometrik merkezdedir."
  },
  {
   "id": "fn4902",
@@ -293247,7 +293247,7 @@
    "Daha büyük"
   ],
   "answer": 4,
-  "explanation": "A azalır. Doğru cevap: Daha büyük."
+  "explanation": "Basınç P = F/A'dır; aynı kuvvet daha küçük yüzeye uygulanırsa basınç büyür."
  },
  {
   "id": "fn4903",
@@ -293262,7 +293262,7 @@
    "Sürtünmeyi azaltır"
   ],
   "answer": 1,
-  "explanation": "Yüzey küçük. Doğru cevap: Basıncı artırır."
+  "explanation": "Keskin bıçakta temas yüzeyi küçüktür; aynı kuvvetle basınç artar."
  },
  {
   "id": "fn4904",
