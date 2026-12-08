@@ -31782,7 +31782,7 @@
    "Şeytandan korkmayı"
   ],
   "answer": 3,
-  "explanation": "Dikkat. Doğru cevap: Telaşsız davranmayı."
+  "explanation": "“Acele işe şeytan karışır”, işleri telaşsız ve düşünerek yapmayı öğütler."
  },
  {
   "id": "tr2120",
@@ -31827,7 +31827,7 @@
    "Hepsi"
   ],
   "answer": 2,
-  "explanation": "Sorar. Doğru cevap: Kim."
+  "explanation": "“Kim”, kişiyi sormak için kullanılan soru zamiridir."
  },
  {
   "id": "tr2123",
@@ -31842,7 +31842,7 @@
    "Kim"
   ],
   "answer": 1,
-  "explanation": "İşaret eder. Doğru cevap: Bu."
+  "explanation": "“Bu”, bir varlığı işaret ederek gösterdiği için işaret zamiridir."
  },
  {
   "id": "tr2124",
@@ -31872,7 +31872,7 @@
    "Koşmak"
   ],
   "answer": 2,
-  "explanation": "İlgeç. Doğru cevap: İçin."
+  "explanation": "“İçin”, sözcükler arasında ilgi kuran bir edattır."
  },
  {
   "id": "tr2126",
@@ -31932,7 +31932,7 @@
    "Hece"
   ],
   "answer": 2,
-  "explanation": "Eş anlamlı. Doğru cevap: Mana."
+  "explanation": "“Anlam” ile “mana” eş anlamlıdır."
  },
  {
   "id": "tr2130",
@@ -31947,7 +31947,7 @@
    "Tembel"
   ],
   "answer": 0,
-  "explanation": "Eş anlam. Doğru cevap: Yürekli."
+  "explanation": "“Cesur” ile “yürekli” eş anlamlıdır."
  },
  {
   "id": "tr2131",
@@ -31962,7 +31962,7 @@
    "Zayıf"
   ],
   "answer": 3,
-  "explanation": "Karşıt. Doğru cevap: Genç."
+  "explanation": "“Yaşlı” sözcüğünün zıt anlamlısı “genç”tir."
  },
  {
   "id": "tr2132",
@@ -32007,7 +32007,7 @@
    "Edat"
   ],
   "answer": 3,
-  "explanation": "Karşıtlık. Doğru cevap: Bağlaç."
+  "explanation": "“Ancak”, cümleleri “ama, fakat” anlamıyla bağlayan bir bağlaçtır."
  },
  {
   "id": "tr2135",
@@ -32022,7 +32022,7 @@
    "Ben"
   ],
   "answer": 3,
-  "explanation": "Zaman zarfı. Doğru cevap: Bugün."
+  "explanation": "“Bugün”, fiilin zamanını bildirir; zarftır."
  },
  {
   "id": "tr2136",
@@ -32052,7 +32052,7 @@
    "Ne güzel kitap!"
   ],
   "answer": 2,
-  "explanation": "Soru zamiri. Doğru cevap: Bu kitabı kim yazdı?."
+  "explanation": "“Kim” soru sözcüğüyle bilgi istenen cümle soru cümlesidir."
  },
  {
   "id": "tr2138",
@@ -32067,7 +32067,7 @@
    "Kapı açık mı?"
   ],
   "answer": 2,
-  "explanation": "Emir kipi. Doğru cevap: Kapıyı kapat.."
+  "explanation": "“Kapıyı kapat” bir iş yapılmasını ister; emir cümlesidir."
  },
  {
   "id": "tr2139",
@@ -32097,7 +32097,7 @@
    "Masada"
   ],
   "answer": 1,
-  "explanation": "İş yapan. Doğru cevap: Kitaplar."
+  "explanation": "“Ne duruyor?” sorusunun cevabı “Kitaplar”dır; özne odur."
  },
  {
   "id": "tr2141",
@@ -32157,7 +32157,7 @@
    "Ünlem için"
   ],
   "answer": 0,
-  "explanation": "Açıklama. Doğru cevap: Açıklama ve örnekten önce."
+  "explanation": "İki nokta, açıklama ve örneklerden önce kullanılır."
  },
  {
   "id": "tr2145",
@@ -32172,7 +32172,7 @@
    "Sendeki özellik"
   ],
   "answer": 1,
-  "explanation": "Bağlaç ki. Doğru cevap: Biliyorum ki sen haklısın.."
+  "explanation": "“Biliyorum ki sen haklısın” cümlesinde “ki”, iki cümleyi bağlayan bağlaçtır; ayrı yazılır. Diğerlerinde “-ki” ilgi ekidir, bitişik yazılır."
  },
  {
   "id": "tr2146",
@@ -32187,7 +32187,7 @@
    "Üzülmek"
   ],
   "answer": 0,
-  "explanation": "Sabırsızlık. Doğru cevap: Çok heyecanlanmak."
+  "explanation": "“İçi içine sığmamak”, çok heyecanlanmak, yerinde duramamak demektir."
  },
  {
   "id": "tr2147",
@@ -32202,7 +32202,7 @@
    "Yorgan almayı"
   ],
   "answer": 1,
-  "explanation": "Tutumluluk. Doğru cevap: Gelire göre harcamayı."
+  "explanation": "“Ayağını yorganına göre uzat”, gelire göre harcama yapmayı öğütler."
  },
  {
   "id": "tr2148",
@@ -32217,7 +32217,7 @@
    "Çiçek satmayı"
   ],
   "answer": 1,
-  "explanation": "Zorluk. Doğru cevap: İstenen şey için zorluğa katlanmayı."
+  "explanation": "“Gülü seven dikenine katlanır”, istenen şey için zorluğa katlanılacağını anlatır."
  },
  {
   "id": "tr2149",
@@ -32232,7 +32232,7 @@
    "Gerçek dost doğruyu söyler"
   ],
   "answer": 4,
-  "explanation": "Samimiyet. Doğru cevap: Gerçek dost doğruyu söyler."
+  "explanation": "“Dost acı söyler”, gerçek dostun doğruyu açıkça söylediğini anlatır."
  },
  {
   "id": "tr2150",
@@ -32247,7 +32247,7 @@
    "Güzel konuşmanın etkisini"
   ],
   "answer": 4,
-  "explanation": "İkna. Doğru cevap: Güzel konuşmanın etkisini."
+  "explanation": "“Tatlı dil yılanı deliğinden çıkarır”, güzel konuşmanın etkili olduğunu anlatır."
  },
  {
   "id": "tr2151",
@@ -32262,7 +32262,7 @@
    "Hediye vermeyi"
   ],
   "answer": 3,
-  "explanation": "Tasarruf. Doğru cevap: Biriktirmeyi."
+  "explanation": "“Ak akçe kara gün içindir”, kötü günler için para biriktirmeyi öğütler."
  },
  {
   "id": "tr2152",
@@ -32292,7 +32292,7 @@
    "Tarla işi"
   ],
   "answer": 1,
-  "explanation": "Sonuç. Doğru cevap: Yaptığının karşılığını görürsün."
+  "explanation": "“Ne ekersen onu biçersin”, yaptığının karşılığını göreceğini anlatır."
  },
  {
   "id": "tr2154",
@@ -32307,7 +32307,7 @@
    "Gelecek zaman"
   ],
   "answer": 4,
-  "explanation": "-ecek eki. Doğru cevap: Gelecek zaman."
+  "explanation": "“Gelecek” sözcüğü gelecek zaman bildirir."
  },
  {
   "id": "tr2155",
@@ -32322,7 +32322,7 @@
    "Gelecek"
   ],
   "answer": 3,
-  "explanation": "-yor eki. Doğru cevap: Şimdiki zaman."
+  "explanation": "“Geliyorum”da -yor eki şimdiki zaman ekidir."
  },
  {
   "id": "tr2156",
@@ -32337,7 +32337,7 @@
    "Şimdiki"
   ],
   "answer": 1,
-  "explanation": "-r eki. Doğru cevap: Geniş zaman."
+  "explanation": "“Gelir”de -ir eki geniş zaman ekidir."
  },
  {
   "id": "tr2157",
@@ -32367,7 +32367,7 @@
    "Geniş zaman"
   ],
   "answer": 1,
-  "explanation": "-se eki. Doğru cevap: Dilek-şart kipi."
+  "explanation": "“Gelse”de -se eki şart kipi eki; dilek-şart kipidir."
  },
  {
   "id": "tr2159",
@@ -32382,7 +32382,7 @@
    "Geniş zaman"
   ],
   "answer": 1,
-  "explanation": "-meli. Doğru cevap: Gereklilik kipi."
+  "explanation": "“Gelmeli”de -meli eki gereklilik kipi ekidir."
  },
  {
   "id": "tr2160",
@@ -32412,7 +32412,7 @@
    "Edilgen"
   ],
   "answer": 0,
-  "explanation": "-dır eki. Doğru cevap: Ettirgen."
+  "explanation": "“Yazdırdı”daki -dır eki ettirgen çatı ekidir."
  },
  {
   "id": "tr2162",
@@ -32427,7 +32427,7 @@
    "Edilgen"
   ],
   "answer": 1,
-  "explanation": "-ış eki. Doğru cevap: İşteş."
+  "explanation": "“Gülüştüler”deki -ış eki karşılıklı yapılan iş bildirir; fiil işteştir."
  },
  {
   "id": "tr2163",
@@ -32442,7 +32442,7 @@
    "Yazarın yaşı"
   ],
   "answer": 2,
-  "explanation": "Temel mesaj. Doğru cevap: Yazarın okuyucuya vermek istediği temel fikir."
+  "explanation": "Paragrafta ana düşünce, yazarın okuyucuya vermek istediği temel fikirdir."
  },
  {
   "id": "tr2164",
@@ -32472,7 +32472,7 @@
    "Abartmak"
   ],
   "answer": 0,
-  "explanation": "Teşhis. Doğru cevap: İnsan dışı varlıklara insan özelliği vermek."
+  "explanation": "Kişileştirme (teşhis), insan dışı varlıklara insan özelliği vermektir."
  },
  {
   "id": "tr2166",
@@ -32487,7 +32487,7 @@
    "Tenasüp"
   ],
   "answer": 3,
-  "explanation": "Abartı. Doğru cevap: Mübalağa."
+  "explanation": "Abartma sanatının adı mübalağadır."
  },
  {
   "id": "tr2167",
@@ -32517,7 +32517,7 @@
    "Düşmek"
   ],
   "answer": 3,
-  "explanation": "Saygınlık. Doğru cevap: Değerini kaybetmek."
+  "explanation": "“Gözden düşmek”, değerini ve itibarını kaybetmek demektir."
  },
  {
   "id": "tr2169",
@@ -32547,7 +32547,7 @@
    "Yürümek"
   ],
   "answer": 1,
-  "explanation": "Gücenmek. Doğru cevap: Küsmek."
+  "explanation": "“Gönül koymak”, küsmek demektir."
  },
  {
   "id": "tr2171",
@@ -32562,7 +32562,7 @@
    "Üzülmek"
   ],
   "answer": 0,
-  "explanation": "Sevinç. Doğru cevap: Çok sevinmek."
+  "explanation": "“Etekleri zil çalmak”, çok sevinmek demektir."
  },
  {
   "id": "tr2172",
@@ -32577,7 +32577,7 @@
    "Düşmek"
   ],
   "answer": 2,
-  "explanation": "Gaf. Doğru cevap: Yanlış söz söylemek."
+  "explanation": "“Pot kırmak”, yersiz veya yanlış söz söylemek demektir."
  },
  {
   "id": "tr2173",
@@ -32592,7 +32592,7 @@
    "Şanslı"
   ],
   "answer": 2,
-  "explanation": "Şanssız. Doğru cevap: Talihsiz."
+  "explanation": "“Bahtı kara”, talihsiz kişi demektir."
  },
  {
   "id": "tr2174",
@@ -32607,7 +32607,7 @@
    "Yer, durum veya araç"
   ],
   "answer": 4,
-  "explanation": "Yapım eki. Doğru cevap: Yer, durum veya araç."
+  "explanation": "-lık eki yer (kitaplık), durum (çocukluk) ve araç (gözlük) anlamı katabilir."
  },
  {
   "id": "tr2175",
@@ -32622,7 +32622,7 @@
    "Kip eki"
   ],
   "answer": 3,
-  "explanation": "Çekim eki. Doğru cevap: Çokluk eki."
+  "explanation": "“Çocuklar”daki -lar eki çokluk ekidir."
  },
  {
   "id": "tr2176",
@@ -32652,7 +32652,7 @@
    "Bulunma hâli"
   ],
   "answer": 4,
-  "explanation": "Yer. Doğru cevap: Bulunma hâli."
+  "explanation": "“Evde”deki -de eki bulunma hali ekidir."
  },
  {
   "id": "tr2178",
@@ -32667,7 +32667,7 @@
    "Yönelme"
   ],
   "answer": 4,
-  "explanation": "-e. Doğru cevap: Yönelme."
+  "explanation": "“Eve”deki -e eki yönelme hali ekidir."
  },
  {
   "id": "tr2179",
@@ -32682,7 +32682,7 @@
    "Çıkma"
   ],
   "answer": 4,
-  "explanation": "-den. Doğru cevap: Çıkma."
+  "explanation": "“Evden”deki -den eki ayrılma (çıkma) hali ekidir."
  },
  {
   "id": "tr2180",
@@ -32712,7 +32712,7 @@
    "4"
   ],
   "answer": 4,
-  "explanation": "o-ku-yu-cu. Doğru cevap: 4."
+  "explanation": "O-ku-yu-cu: 4 hece."
  },
  {
   "id": "tr2182",
@@ -32742,7 +32742,7 @@
    "Çok sevinmek"
   ],
   "answer": 4,
-  "explanation": "Sevinç. Doğru cevap: Çok sevinmek."
+  "explanation": "“Başı göğe ermek”, çok sevinmek demektir."
  },
  {
   "id": "tr2184",
@@ -32757,7 +32757,7 @@
    "Kavga etmek"
   ],
   "answer": 1,
-  "explanation": "Titizlik. Doğru cevap: Çok ince eleyip sık dokumak."
+  "explanation": "“Kılı kırk yarmak”, bir işi aşırı ince eleyip sık dokumak demektir."
  },
  {
   "id": "tr2185",
@@ -32772,7 +32772,7 @@
    "Cesurca atılmak"
   ],
   "answer": 4,
-  "explanation": "Çekinmeden. Doğru cevap: Cesurca atılmak."
+  "explanation": "“Gözünü budaktan esirgememek”, bir işe çekinmeden cesurca atılmak demektir."
  },
  {
   "id": "tr2186",
@@ -32787,7 +32787,7 @@
    "Fırsatın kaçmasını"
   ],
   "answer": 4,
-  "explanation": "Geç kalmak. Doğru cevap: Fırsatın kaçmasını."
+  "explanation": "“İş işten geçmek”, fırsatın kaçması ve artık yapılacak bir şey kalmaması demektir."
  },
  {
   "id": "tr2187",
@@ -32817,7 +32817,7 @@
    "Çocuk"
   ],
   "answer": 0,
-  "explanation": "Zengin. Doğru cevap: Çok zengin kimse."
+  "explanation": "“Para babası”, çok zengin kimse demektir."
  },
  {
   "id": "tr2189",
@@ -32847,7 +32847,7 @@
    "Betimleme"
   ],
   "answer": 1,
-  "explanation": "Hikâye etme. Doğru cevap: Öyküleme."
+  "explanation": "Olayları sırayla anlatmaya öyküleme denir."
  },
  {
   "id": "tr2191",
@@ -32862,7 +32862,7 @@
    "Betimleme"
   ],
   "answer": 4,
-  "explanation": "Resmetmek. Doğru cevap: Betimleme."
+  "explanation": "Bir varlığı gözlemle ayrıntılı anlatmaya betimleme denir."
  },
  {
   "id": "tr2192",
@@ -32877,7 +32877,7 @@
    "Fıkra"
   ],
   "answer": 2,
-  "explanation": "Savunma. Doğru cevap: Tartışmacı anlatım."
+  "explanation": "Tartışmacı anlatımda görüş kanıtlarla savunulur; kanıtlama amaçlanır."
  },
  {
   "id": "tr2193",
@@ -32892,7 +32892,7 @@
    "Redif"
   ],
   "answer": 1,
-  "explanation": "Satır. Doğru cevap: Mısra."
+  "explanation": "Şiirde dize, mısra demektir."
  },
  {
   "id": "tr2194",
@@ -32937,7 +32937,7 @@
    "Tanzimat"
   ],
   "answer": 2,
-  "explanation": "Hece vezni. Doğru cevap: Halk edebiyatı."
+  "explanation": "Hece ölçüsü halk edebiyatının ölçüsüdür."
  },
  {
   "id": "tr2197",
@@ -32952,7 +32952,7 @@
    "Sözlü edebiyat"
   ],
   "answer": 0,
-  "explanation": "Hece değil. Doğru cevap: Divan edebiyatı."
+  "explanation": "Aruz ölçüsü divan edebiyatında kullanılmıştır."
  },
  {
   "id": "tr2198",
@@ -32982,7 +32982,7 @@
    "Divan"
   ],
   "answer": 1,
-  "explanation": "Âşık. Doğru cevap: Halk (âşık) edebiyatı."
+  "explanation": "Karacaoğlan, halk (âşık) edebiyatı geleneğinin şairidir."
  },
  {
   "id": "tr2200",
@@ -33042,7 +33042,7 @@
    "Ömer Seyfettin"
   ],
   "answer": 2,
-  "explanation": "Feride. Doğru cevap: Reşat Nuri Güntekin."
+  "explanation": "“Çalıkuşu”, Reşat Nuri Güntekin'in romanıdır."
  },
  {
   "id": "tr2204",
@@ -33057,7 +33057,7 @@
    "Halide Edib Adıvar"
   ],
   "answer": 4,
-  "explanation": "Roman. Doğru cevap: Halide Edib Adıvar."
+  "explanation": "“Sinekli Bakkal”, Halide Edib Adıvar'ın romanıdır."
  },
  {
   "id": "tr2205",
@@ -33072,7 +33072,7 @@
    "Peyami Safa"
   ],
   "answer": 3,
-  "explanation": "Roman. Doğru cevap: Sabahattin Ali."
+  "explanation": "“Kuyucaklı Yusuf”, Sabahattin Ali'nin romanıdır."
  },
  {
   "id": "tr2206",
@@ -33087,7 +33087,7 @@
    "Kemal Tahir"
   ],
   "answer": 3,
-  "explanation": "Çukurova. Doğru cevap: Yaşar Kemal."
+  "explanation": "“İnce Memed”, Yaşar Kemal'in romanıdır."
  },
  {
   "id": "tr2207",
@@ -33102,7 +33102,7 @@
    "Edat"
   ],
   "answer": 1,
-  "explanation": "Niteleme. Doğru cevap: Sıfat."
+  "explanation": "“Çalışkan”, bir kişiyi niteler; sıfattır."
  },
  {
   "id": "tr2208",
