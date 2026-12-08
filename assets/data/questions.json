@@ -326742,7 +326742,7 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "F = m · a. Doğru cevap: 12."
+  "explanation": "F = m·a = 2·6 = 12 N."
  },
  {
   "id": "fn7136",
@@ -326757,7 +326757,7 @@
    "12"
   ],
   "answer": 1,
-  "explanation": "F = m · a. Doğru cevap: 24."
+  "explanation": "F = m·a = 3·8 = 24 N."
  },
  {
   "id": "fn7137",
@@ -326772,7 +326772,7 @@
    "200"
   ],
   "answer": 1,
-  "explanation": "F = m · a. Doğru cevap: 20."
+  "explanation": "F = m·a = 5·4 = 20 N."
  },
  {
   "id": "fn7138",
@@ -326787,7 +326787,7 @@
    "32"
   ],
   "answer": 2,
-  "explanation": "F = m · a. Doğru cevap: 42."
+  "explanation": "F = m·a = 6·7 = 42 N."
  },
  {
   "id": "fn7139",
@@ -326802,7 +326802,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "F = m · a. Doğru cevap: 40."
+  "explanation": "F = m·a = 8·5 = 40 N."
  },
  {
   "id": "fn7140",
@@ -326817,7 +326817,7 @@
    "26"
   ],
   "answer": 3,
-  "explanation": "F = m · a. Doğru cevap: 36."
+  "explanation": "F = m·a = 4·9 = 36 N."
  },
  {
   "id": "fn7141",
@@ -326832,7 +326832,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "F = m · a. Doğru cevap: 30."
+  "explanation": "F = m·a = 10·3 = 30 N."
  },
  {
   "id": "fn7142",
@@ -326847,7 +326847,7 @@
    "24"
   ],
   "answer": 4,
-  "explanation": "F = m · a. Doğru cevap: 24."
+  "explanation": "F = m·a = 12·2 = 24 N."
  },
  {
   "id": "fn7143",
@@ -327102,7 +327102,7 @@
    "40"
   ],
   "answer": 2,
-  "explanation": "m = d · V. Doğru cevap: 30."
+  "explanation": "m = d·V = 2·15 = 30 g."
  },
  {
   "id": "fn7160",
@@ -327117,7 +327117,7 @@
    "36"
   ],
   "answer": 4,
-  "explanation": "m = d · V. Doğru cevap: 36."
+  "explanation": "m = d·V = 3·12 = 36 g."
  },
  {
   "id": "fn7161",
@@ -327132,7 +327132,7 @@
    "72"
   ],
   "answer": 4,
-  "explanation": "m = d · V. Doğru cevap: 72."
+  "explanation": "m = d·V = 4·18 = 72 g."
  },
  {
   "id": "fn7162",
@@ -327147,7 +327147,7 @@
    "55"
   ],
   "answer": 1,
-  "explanation": "m = d · V. Doğru cevap: 45."
+  "explanation": "m = d·V = 5·9 = 45 g."
  },
  {
   "id": "fn7163",
@@ -327162,7 +327162,7 @@
    "126"
   ],
   "answer": 4,
-  "explanation": "m = d · V. Doğru cevap: 126."
+  "explanation": "m = d·V = 6·21 = 126 g."
  },
  {
   "id": "fn7164",
@@ -327177,7 +327177,7 @@
    "48"
   ],
   "answer": 4,
-  "explanation": "m = d · V. Doğru cevap: 48."
+  "explanation": "m = d·V = 8·6 = 48 g."
  },
  {
   "id": "fn7165",
@@ -327192,7 +327192,7 @@
    "37"
   ],
   "answer": 0,
-  "explanation": "m = d · V. Doğru cevap: 27."
+  "explanation": "m = d·V = 1·27 = 27 g."
  },
  {
   "id": "fn7166",
@@ -327207,7 +327207,7 @@
    "94"
   ],
   "answer": 1,
-  "explanation": "m = d · V. Doğru cevap: 84."
+  "explanation": "m = d·V = 7·12 = 84 g."
  },
  {
   "id": "fn7167",
@@ -327222,7 +327222,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "I = V / R. Doğru cevap: 3."
+  "explanation": "I = V/R = 12/4 = 3 A."
  },
  {
   "id": "fn7168",
@@ -327237,7 +327237,7 @@
    "4"
   ],
   "answer": 4,
-  "explanation": "I = V / R. Doğru cevap: 4."
+  "explanation": "I = V/R = 24/6 = 4 A."
  },
  {
   "id": "fn7169",
@@ -327252,7 +327252,7 @@
    "12"
   ],
   "answer": 1,
-  "explanation": "I = V / R. Doğru cevap: 6."
+  "explanation": "I = V/R = 30/5 = 6 A."
  },
  {
   "id": "fn7170",
@@ -327267,7 +327267,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "I = V / R. Doğru cevap: 6."
+  "explanation": "I = V/R = 18/3 = 6 A."
  },
  {
   "id": "fn7171",
@@ -327282,7 +327282,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "I = V / R. Doğru cevap: 2."
+  "explanation": "I = V/R = 20/10 = 2 A."
  },
  {
   "id": "fn7172",
@@ -327297,7 +327297,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "I = V / R. Doğru cevap: 4."
+  "explanation": "I = V/R = 36/9 = 4 A."
  },
  {
   "id": "fn7173",
@@ -327312,7 +327312,7 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "I = V / R. Doğru cevap: 2."
+  "explanation": "I = V/R = 16/8 = 2 A."
  },
  {
   "id": "fn7174",
@@ -327327,7 +327327,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "I = V / R. Doğru cevap: 3."
+  "explanation": "I = V/R = 45/15 = 3 A."
  },
  {
   "id": "fn7175",
@@ -327342,7 +327342,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "P = V · I. Doğru cevap: 12."
+  "explanation": "P = V·I = 6·2 = 12 W."
  },
  {
   "id": "fn7176",
@@ -327357,7 +327357,7 @@
    "72"
   ],
   "answer": 2,
-  "explanation": "P = V · I. Doğru cevap: 36."
+  "explanation": "P = V·I = 12·3 = 36 W."
  },
  {
   "id": "fn7177",
@@ -327372,7 +327372,7 @@
    "26"
   ],
   "answer": 0,
-  "explanation": "P = V · I. Doğru cevap: 36."
+  "explanation": "P = V·I = 9·4 = 36 W."
  },
  {
   "id": "fn7178",
@@ -327387,7 +327387,7 @@
    "100"
   ],
   "answer": 4,
-  "explanation": "P = V · I. Doğru cevap: 100."
+  "explanation": "P = V·I = 20·5 = 100 W."
  },
  {
   "id": "fn7179",
@@ -327402,7 +327402,7 @@
    "30"
   ],
   "answer": 4,
-  "explanation": "P = V · I. Doğru cevap: 30."
+  "explanation": "P = V·I = 15·2 = 30 W."
  },
  {
   "id": "fn7180",
@@ -327417,7 +327417,7 @@
    "100"
   ],
   "answer": 0,
-  "explanation": "P = V · I. Doğru cevap: 90."
+  "explanation": "P = V·I = 30·3 = 90 W."
  },
  {
   "id": "fn7181",
@@ -327432,7 +327432,7 @@
    "110"
   ],
   "answer": 0,
-  "explanation": "P = V · I. Doğru cevap: 120."
+  "explanation": "P = V·I = 24·5 = 120 W."
  },
  {
   "id": "fn7182",
@@ -327447,7 +327447,7 @@
    "58"
   ],
   "answer": 2,
-  "explanation": "P = V · I. Doğru cevap: 48."
+  "explanation": "P = V·I = 8·6 = 48 W."
  },
  {
   "id": "fn7183",
@@ -327462,7 +327462,7 @@
    "50"
   ],
   "answer": 3,
-  "explanation": "P = F / A. Doğru cevap: 25."
+  "explanation": "P = F/A = 100/4 = 25 Pa."
  },
  {
   "id": "fn7184",
@@ -327477,7 +327477,7 @@
    "80"
   ],
   "answer": 3,
-  "explanation": "P = F / A. Doğru cevap: 40."
+  "explanation": "P = F/A = 200/5 = 40 Pa."
  },
  {
   "id": "fn7185",
@@ -327492,7 +327492,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "P = F / A. Doğru cevap: 50."
+  "explanation": "P = F/A = 300/6 = 50 Pa."
  },
  {
   "id": "fn7186",
@@ -327507,7 +327507,7 @@
    "100"
   ],
   "answer": 2,
-  "explanation": "P = F / A. Doğru cevap: 50."
+  "explanation": "P = F/A = 500/10 = 50 Pa."
  },
  {
   "id": "fn7187",
@@ -327522,7 +327522,7 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "P = F / A. Doğru cevap: 30."
+  "explanation": "P = F/A = 240/8 = 30 Pa."
  },
  {
   "id": "fn7188",
@@ -327537,7 +327537,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "P = F / A. Doğru cevap: 30."
+  "explanation": "P = F/A = 90/3 = 30 Pa."
  },
  {
   "id": "fn7189",
@@ -327552,7 +327552,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "P = F / A. Doğru cevap: 30."
+  "explanation": "P = F/A = 150/5 = 30 Pa."
  },
  {
   "id": "fn7190",
@@ -327567,7 +327567,7 @@
    "80"
   ],
   "answer": 1,
-  "explanation": "P = F / A. Doğru cevap: 40."
+  "explanation": "P = F/A = 360/9 = 40 Pa."
  },
  {
   "id": "fn7191",
@@ -329157,7 +329157,7 @@
    "21"
   ],
   "answer": 1,
-  "explanation": "G = m · g. Doğru cevap: 20."
+  "explanation": "G = m·g = 2·10 = 20 N."
  },
  {
   "id": "fn7297",
@@ -329172,7 +329172,7 @@
    "29"
   ],
   "answer": 3,
-  "explanation": "G = m · g. Doğru cevap: 30."
+  "explanation": "G = m·g = 3·10 = 30 N."
  },
  {
   "id": "fn7298",
@@ -329187,7 +329187,7 @@
    "49"
   ],
   "answer": 1,
-  "explanation": "G = m · g. Doğru cevap: 50."
+  "explanation": "G = m·g = 5·10 = 50 N."
  },
  {
   "id": "fn7299",
@@ -329202,7 +329202,7 @@
    "70"
   ],
   "answer": 4,
-  "explanation": "G = m · g. Doğru cevap: 70."
+  "explanation": "G = m·g = 7·10 = 70 N."
  },
  {
   "id": "fn7300",
@@ -329217,7 +329217,7 @@
    "92"
   ],
   "answer": 2,
-  "explanation": "G = m · g. Doğru cevap: 90."
+  "explanation": "G = m·g = 9·10 = 90 N."
  },
  {
   "id": "fn7301",
@@ -329232,7 +329232,7 @@
    "122"
   ],
   "answer": 2,
-  "explanation": "G = m · g. Doğru cevap: 120."
+  "explanation": "G = m·g = 12·10 = 120 N."
  },
  {
   "id": "fn7302",
@@ -329247,7 +329247,7 @@
    "149"
   ],
   "answer": 3,
-  "explanation": "G = m · g. Doğru cevap: 150."
+  "explanation": "G = m·g = 15·10 = 150 N."
  },
  {
   "id": "fn7303",
@@ -329262,7 +329262,7 @@
    "199"
   ],
   "answer": 1,
-  "explanation": "G = m · g. Doğru cevap: 200."
+  "explanation": "G = m·g = 20·10 = 200 N."
  },
  {
   "id": "fn7304",
