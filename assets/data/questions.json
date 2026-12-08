@@ -264897,7 +264897,7 @@
    "Aynı"
   ],
   "answer": 0,
-  "explanation": "Değişir. Doğru cevap: Sabit değildir."
+  "explanation": "Karışımların kaynama noktası sabit değildir; bileşimine göre değişir."
  },
  {
   "id": "fn3013",
@@ -264912,7 +264912,7 @@
    "Yoğunluğu büyük olan"
   ],
   "answer": 3,
-  "explanation": "V = m/d. Doğru cevap: Yoğunluğu küçük olan."
+  "explanation": "Hacim = kütle / özkütle. Kütle eşitse özkütlesi küçük olanın hacmi büyüktür."
  },
  {
   "id": "fn3014",
@@ -264927,7 +264927,7 @@
    "Nötron"
   ],
   "answer": 1,
-  "explanation": "Negatif. Doğru cevap: Anyon."
+  "explanation": "Elektron alan atom negatif yüklü iyon, yani anyon olur."
  },
  {
   "id": "fn3015",
@@ -264942,7 +264942,7 @@
    "Proton"
   ],
   "answer": 1,
-  "explanation": "Pozitif. Doğru cevap: Katyon."
+  "explanation": "Elektron veren atom pozitif yüklü iyon, yani katyon olur."
  },
  {
   "id": "fn3016",
@@ -264972,7 +264972,7 @@
    "Gerilim"
   ],
   "answer": 2,
-  "explanation": "Tüketim. Doğru cevap: Enerji (kWh)."
+  "explanation": "Elektrik faturası, harcanan enerjiye (kWh) göre hesaplanır."
  },
  {
   "id": "fn3018",
@@ -264987,7 +264987,7 @@
    "Renk"
   ],
   "answer": 3,
-  "explanation": "Verim. Doğru cevap: Aynı ışığı daha az enerjiyle verir."
+  "explanation": "Enerji tasarruflu lamba, aynı ışığı daha az elektrik enerjisiyle verir."
  },
  {
   "id": "fn3019",
@@ -265002,7 +265002,7 @@
    "Değişmez"
   ],
   "answer": 0,
-  "explanation": "R = ρ l/A. Doğru cevap: Doğru orantılı."
+  "explanation": "Telin direnci uzunluğuyla doğru orantılıdır; tel uzadıkça direnç artar."
  },
  {
   "id": "fn3020",
@@ -265032,7 +265032,7 @@
    "Dalgalanır"
   ],
   "answer": 3,
-  "explanation": "I = V/R. Doğru cevap: Artar."
+  "explanation": "Ohm yasası: I = V / R. R sabitken V artarsa I artar."
  },
  {
   "id": "fn3022",
@@ -265047,7 +265047,7 @@
    "Sıfır"
   ],
   "answer": 2,
-  "explanation": "I = V/R. Doğru cevap: Azalır."
+  "explanation": "I = V / R. V sabitken R artarsa I azalır."
  },
  {
   "id": "fn3023",
@@ -265092,7 +265092,7 @@
    "Cam"
   ],
   "answer": 1,
-  "explanation": "İletken. Doğru cevap: Bakır."
+  "explanation": "Bakır iyi bir elektrik iletkenidir."
  },
  {
   "id": "fn3026",
@@ -265107,7 +265107,7 @@
    "Kauçuk"
   ],
   "answer": 4,
-  "explanation": "Yalıtkan. Doğru cevap: Kauçuk."
+  "explanation": "Kauçuk elektriği iletmeyen bir yalıtkandır."
  },
  {
   "id": "fn3027",
@@ -265122,7 +265122,7 @@
    "Atom"
   ],
   "answer": 0,
-  "explanation": "Elektron. Doğru cevap: Elektron."
+  "explanation": "Sürtünmeyle elektriklenmede cisimler arasında elektron aktarılır."
  },
  {
   "id": "fn3028",
@@ -265152,7 +265152,7 @@
    "Sis"
   ],
   "answer": 2,
-  "explanation": "Statik. Doğru cevap: Bulutlarda elektrik boşalması."
+  "explanation": "Yıldırım, bulutlarda biriken yüklerin boşalmasıdır."
  },
  {
   "id": "fn3030",
@@ -265167,7 +265167,7 @@
    "Kenar yok"
   ],
   "answer": 2,
-  "explanation": "Uçlar. Doğru cevap: Kutuplar."
+  "explanation": "Mıknatısın çekim kuvveti kutuplarda en yoğundur."
  },
  {
   "id": "fn3031",
@@ -265182,7 +265182,7 @@
    "Kuzeyden güneye"
   ],
   "answer": 4,
-  "explanation": "N-S. Doğru cevap: Kuzeyden güneye."
+  "explanation": "Manyetik alan çizgileri mıknatısın dışında kuzeyden güneye doğrudur."
  },
  {
   "id": "fn3032",
@@ -265197,7 +265197,7 @@
    "Işık"
   ],
   "answer": 0,
-  "explanation": "Oersted. Doğru cevap: Manyetik alan."
+  "explanation": "Akım taşıyan telin çevresinde manyetik alan oluşur."
  },
  {
   "id": "fn3033",
@@ -265227,7 +265227,7 @@
    "Elektromanyetik indüksiyonu"
   ],
   "answer": 4,
-  "explanation": "İndüksiyon. Doğru cevap: Elektromanyetik indüksiyonu."
+  "explanation": "Faraday, elektromanyetik indüksiyonu bulmuştur."
  },
  {
   "id": "fn3035",
@@ -265242,7 +265242,7 @@
    "Çekirdek"
   ],
   "answer": 1,
-  "explanation": "Uyarı taşır. Doğru cevap: Akson."
+  "explanation": "Sinir hücresinin uzun uzantısı aksondur."
  },
  {
   "id": "fn3036",
@@ -265257,7 +265257,7 @@
    "Hormon üretir"
   ],
   "answer": 0,
-  "explanation": "Alıcı. Doğru cevap: Uyarıyı hücre gövdesine taşır."
+  "explanation": "Dendritler uyarıyı hücre gövdesine taşır."
  },
  {
   "id": "fn3037",
@@ -265272,7 +265272,7 @@
    "Antikor"
   ],
   "answer": 3,
-  "explanation": "Aktarıcı. Doğru cevap: Nörotransmitter."
+  "explanation": "Sinapsta uyarı, nörotransmitter denen kimyasallarla iletilir."
  },
  {
   "id": "fn3038",
@@ -265287,7 +265287,7 @@
    "Sempatik"
   ],
   "answer": 1,
-  "explanation": "İstemli. Doğru cevap: Somatik."
+  "explanation": "İstemli hareketleri somatik sinir sistemi kontrol eder."
  },
  {
   "id": "fn3039",
@@ -265302,7 +265302,7 @@
    "Çevresel"
   ],
   "answer": 1,
-  "explanation": "Heyecan. Doğru cevap: Sempatik."
+  "explanation": "Sempatik sinir sistemi kalp atışını hızlandırır."
  },
  {
   "id": "fn3040",
@@ -265317,7 +265317,7 @@
    "Beyincik"
   ],
   "answer": 0,
-  "explanation": "Korteks. Doğru cevap: Beyin kabuğu."
+  "explanation": "Bilinçli düşünme beyin kabuğunda (korteks) gerçekleşir."
  },
  {
   "id": "fn3041",
@@ -265332,7 +265332,7 @@
    "Omurilik"
   ],
   "answer": 2,
-  "explanation": "İç denge. Doğru cevap: Hipotalamus."
+  "explanation": "Vücut sıcaklığını hipotalamus düzenler."
  },
  {
   "id": "fn3042",
@@ -265362,7 +265362,7 @@
    "Hipofiz"
   ],
   "answer": 1,
-  "explanation": "Kanalla. Doğru cevap: Ekzokrin."
+  "explanation": "Tükürük bezi salgısını kanala verdiği için ekzokrin bezdir."
  },
  {
   "id": "fn3044",
@@ -265377,7 +265377,7 @@
    "Hem endokrin hem ekzokrin"
   ],
   "answer": 4,
-  "explanation": "Karma. Doğru cevap: Hem endokrin hem ekzokrin."
+  "explanation": "Pankreas hem sindirim enzimleri (ekzokrin) hem insülin ve glukagon (endokrin) salgılar."
  },
  {
   "id": "fn3045",
@@ -265392,7 +265392,7 @@
    "İnsülin"
   ],
   "answer": 1,
-  "explanation": "Tiroit. Doğru cevap: Tiroksin."
+  "explanation": "Metabolizma hızını tiroksin hormonu düzenler."
  },
  {
   "id": "fn3046",
@@ -265407,7 +265407,7 @@
    "Sitokinin"
   ],
   "answer": 3,
-  "explanation": "Gaz. Doğru cevap: Etilen."
+  "explanation": "Meyve olgunlaşmasını etilen hormonu sağlar."
  },
  {
   "id": "fn3047",
@@ -265422,7 +265422,7 @@
    "YY"
   ],
   "answer": 1,
-  "explanation": "Dişi. Doğru cevap: XX."
+  "explanation": "Kadında cinsiyet kromozomları XX'tir."
  },
  {
   "id": "fn3048",
@@ -265458,7 +265458,7 @@
   "id": "fn3050",
   "subject": "fen",
   "topic": "Kimya",
-  "q": "Elementlerin atom numarasına göre dizildiği tabloyu kim geliştirmiştir?",
+  "q": "Periyodik tablonun ilk düzenleyicisi olarak bilinen, elementleri özelliklerine göre dizen bilim insanı kimdir? (Atom numarasına göre sıralamayı Moseley tamamlamıştır.)",
   "options": [
    "Dalton",
    "Mendeleyev (ve Moseley)",
@@ -265467,7 +265467,7 @@
    "Lavoisier"
   ],
   "answer": 1,
-  "explanation": "Periyodik. Doğru cevap: Mendeleyev (ve Moseley)."
+  "explanation": "Periyodik tabloyu ilk düzenleyen Mendeleyev'dir; atom numarasına göre sıralamayı Moseley tamamlamıştır."
  },
  {
   "id": "fn3051",
@@ -265482,7 +265482,7 @@
    "9"
   ],
   "answer": 1,
-  "explanation": "Yedi. Doğru cevap: 7."
+  "explanation": "Periyodik tabloda 7 periyot (yatay sıra) vardır."
  },
  {
   "id": "fn3052",
@@ -265497,7 +265497,7 @@
    "8"
   ],
   "answer": 2,
-  "explanation": "18. Doğru cevap: 18."
+  "explanation": "Periyodik tabloda 18 grup (sütun) vardır."
  },
  {
   "id": "fn3053",
@@ -265512,7 +265512,7 @@
    "A grupları"
   ],
   "answer": 2,
-  "explanation": "B. Doğru cevap: B grupları."
+  "explanation": "Geçiş metalleri B gruplarındadır."
  },
  {
   "id": "fn3054",
@@ -265527,7 +265527,7 @@
    "Sodyum"
   ],
   "answer": 1,
-  "explanation": "d bloku. Doğru cevap: Demir."
+  "explanation": "Demir bir geçiş metalidir."
  },
  {
   "id": "fn3055",
@@ -265542,7 +265542,7 @@
    "Demir"
   ],
   "answer": 0,
-  "explanation": "Si. Doğru cevap: Silisyum."
+  "explanation": "Silisyum yarı metaldir."
  },
  {
   "id": "fn3056",
@@ -265557,7 +265557,7 @@
    "Gümüş"
   ],
   "answer": 4,
-  "explanation": "En iyi. Doğru cevap: Gümüş."
+  "explanation": "Elektriği en iyi ileten metal gümüştür."
  },
  {
   "id": "fn3057",
@@ -265572,7 +265572,7 @@
    "Paslanmaz ve işlenebilir"
   ],
   "answer": 4,
-  "explanation": "Soy metal. Doğru cevap: Paslanmaz ve işlenebilir."
+  "explanation": "Altın paslanmaz ve kolay işlenebilir olduğu için mücevherde kullanılır."
  },
  {
   "id": "fn3058",
@@ -265602,7 +265602,7 @@
    "NaOH"
   ],
   "answer": 3,
-  "explanation": "Nitrik. Doğru cevap: HNO3."
+  "explanation": "Kezzap, HNO3 (nitrik asit) için kullanılan halk adıdır."
  },
  {
   "id": "fn3060",
@@ -265617,7 +265617,7 @@
    "NH3"
   ],
   "answer": 1,
-  "explanation": "Sülfürik. Doğru cevap: H2SO4."
+  "explanation": "Zaç yağı, H2SO4 (sülfürik asit) için kullanılan halk adıdır."
  },
  {
   "id": "fn3061",
@@ -265632,7 +265632,7 @@
    "Hidrojen"
   ],
   "answer": 0,
-  "explanation": "NaOCl. Doğru cevap: Sodyum hipoklorit."
+  "explanation": "Çamaşır suyunun etken maddesi sodyum hipokloritdir."
  },
  {
   "id": "fn3062",
@@ -265647,7 +265647,7 @@
    "N2O"
   ],
   "answer": 0,
-  "explanation": "Gaz. Doğru cevap: NH3."
+  "explanation": "Amonyağın formülü NH3'tür."
  },
  {
   "id": "fn3063",
@@ -265662,7 +265662,7 @@
    "Neon"
   ],
   "answer": 0,
-  "explanation": "N, P, K. Doğru cevap: Azot."
+  "explanation": "Gübrelerde azot elementi bulunur."
  },
  {
   "id": "fn3064",
@@ -265707,7 +265707,7 @@
    "Ses → ısı"
   ],
   "answer": 3,
-  "explanation": "Hız azalır. Doğru cevap: Kinetik → potansiyel."
+  "explanation": "Yükselirken hız azalır, yükseklik artar; kinetik enerji potansiyel enerjiye dönüşür."
  },
  {
   "id": "fn3067",
@@ -265722,7 +265722,7 @@
    "Kütle"
   ],
   "answer": 1,
-  "explanation": "Isınma. Doğru cevap: Isı."
+  "explanation": "Sürtünmeyle kaybolan mekanik enerji ısıya dönüşür."
  },
  {
   "id": "fn3068",
@@ -265737,7 +265737,7 @@
    "Petrol"
   ],
   "answer": 4,
-  "explanation": "Tükenir. Doğru cevap: Petrol."
+  "explanation": "Petrol tükenebilir, yenilenemez bir kaynaktır."
  },
  {
   "id": "fn3069",
@@ -265752,7 +265752,7 @@
    "Kömür"
   ],
   "answer": 2,
-  "explanation": "Tükenmez. Doğru cevap: Rüzgar."
+  "explanation": "Rüzgar doğada sürekli yenilenen bir kaynaktır."
  },
  {
   "id": "fn3070",
@@ -265767,7 +265767,7 @@
    "Kimyasal"
   ],
   "answer": 0,
-  "explanation": "Baraj. Doğru cevap: Suyun potansiyel/kinetik enerjisi."
+  "explanation": "Hidroelektrik santralde suyun potansiyel ve kinetik enerjisi elektrik enerjisine dönüşür."
  },
  {
   "id": "fn3071",
@@ -265782,7 +265782,7 @@
    "Güneş"
   ],
   "answer": 3,
-  "explanation": "Yakıt. Doğru cevap: Kömür."
+  "explanation": "Termik santralde kömür yakılarak elektrik üretilir."
  },
  {
   "id": "fn3072",
@@ -265812,7 +265812,7 @@
    "Boşluk ve yansıtıcı yüzey"
   ],
   "answer": 4,
-  "explanation": "Yalıtım. Doğru cevap: Boşluk ve yansıtıcı yüzey."
+  "explanation": "Termosta çift cidar arasındaki boşluk ve yansıtıcı yüzey ısı kaybını azaltır."
  },
  {
   "id": "fn3074",
@@ -265827,7 +265827,7 @@
    "Daha çok soğurur"
   ],
   "answer": 4,
-  "explanation": "Isınır. Doğru cevap: Daha çok soğurur."
+  "explanation": "Koyu renkli cisimler ışığı daha çok soğurur."
  },
  {
   "id": "fn3075",
@@ -265842,7 +265842,7 @@
    "Işık geçirir"
   ],
   "answer": 1,
-  "explanation": "Serin. Doğru cevap: Işığı daha çok yansıtır."
+  "explanation": "Açık renkler ışığı daha çok yansıtır; bu yüzden yazın tercih edilir."
  },
  {
   "id": "fn3076",
@@ -265857,7 +265857,7 @@
    "Sıcaklık"
   ],
   "answer": 1,
-  "explanation": "Yansıma. Doğru cevap: Farklı dalga boylarını yansıtır."
+  "explanation": "Cisimler, yansıttıkları dalga boylarına göre farklı renklerde görünür."
  },
  {
   "id": "fn3077",
@@ -265872,7 +265872,7 @@
    "Siyah"
   ],
   "answer": 4,
-  "explanation": "Yansıtamaz. Doğru cevap: Siyah."
+  "explanation": "Yeşil yaprak kırmızıyı soğurur; yansıtacak ışık olmadığı için siyah görünür."
  },
  {
   "id": "fn3078",
@@ -265902,7 +265902,7 @@
    "Prizma"
   ],
   "answer": 0,
-  "explanation": "Odaklar. Doğru cevap: Yakınsak."
+  "explanation": "Göz merceği yakınsak (ince kenarlı) bir mercektir."
  },
  {
   "id": "fn3080",
@@ -265917,7 +265917,7 @@
    "Çukur ayna"
   ],
   "answer": 1,
-  "explanation": "Yansıma. Doğru cevap: Düz aynalar."
+  "explanation": "Periskopta birbirine paralel iki düz ayna kullanılır."
  },
  {
   "id": "fn3081",
@@ -265947,7 +265947,7 @@
    "Prizma"
   ],
   "answer": 2,
-  "explanation": "Geniş görüş. Doğru cevap: Tümsek."
+  "explanation": "Dikiz aynası tümsek aynadır; geniş görüş alanı sağlar."
  },
  {
   "id": "fn3083",
@@ -265977,7 +265977,7 @@
    "44"
   ],
   "answer": 1,
-  "explanation": "n. Doğru cevap: 23."
+  "explanation": "Yumurta hücresi eşey hücresidir; 23 kromozom taşır."
  },
  {
   "id": "fn3085",
@@ -265992,7 +265992,7 @@
    "44"
   ],
   "answer": 2,
-  "explanation": "2n. Doğru cevap: 46."
+  "explanation": "Zigot, 23 + 23 = 46 kromozom taşır."
  },
  {
   "id": "fn3086",
@@ -266007,7 +266007,7 @@
    "Gamet"
   ],
   "answer": 1,
-  "explanation": "Zigot. Doğru cevap: Zigot."
+  "explanation": "Döllenmeden sonra oluşan ilk hücre zigottur."
  },
  {
   "id": "fn3087",
@@ -266022,7 +266022,7 @@
    "İki zigot"
   ],
   "answer": 0,
-  "explanation": "Aynı DNA. Doğru cevap: Bir zigotun ikiye ayrılmasıyla."
+  "explanation": "Tek yumurta ikizleri, tek zigotun ikiye ayrılmasıyla oluşur."
  },
  {
   "id": "fn3088",
