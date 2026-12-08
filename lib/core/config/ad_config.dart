@@ -39,8 +39,23 @@ class AdConfig {
           ? 'ca-app-pub-3940256099942544/5575463023'
           : 'ca-app-pub-3940256099942544/9257395921');
 
-  /// No rewarded placement in this app.
-  static String get rewardedAdUnitId => '';
+  /// Rewarded placement (opt-in daily practice bonus): real ids from CI
+  /// secrets via dart-define; debug builds use Google's test units.
+  static const String _rewardedA =
+      String.fromEnvironment('ADMOB_REWARDED_ANDROID');
+  static const String _rewardedI =
+      String.fromEnvironment('ADMOB_REWARDED_IOS');
+
+  static String get rewardedAdUnitId {
+    if (_ios) {
+      return _rewardedI.isNotEmpty
+          ? _rewardedI
+          : 'ca-app-pub-3940256099942544/1712485313';
+    }
+    return _rewardedA.isNotEmpty
+        ? _rewardedA
+        : 'ca-app-pub-3940256099942544/5224354917';
+  }
 
   static bool get anyUnitConfigured =>
       bannerAdUnitId.isNotEmpty ||
@@ -49,4 +64,22 @@ class AdConfig {
 
   static const bool tagForChildDirectedTreatment = false;
   static const String maxAdContentRating = 'PG';
+
+  // Native (quiz page, below the options): real ids from CI secrets via
+  // dart-define; debug builds use Google's test units; empty = format off.
+  static const String _nativeA = String.fromEnvironment('ADMOB_NATIVE_ANDROID');
+  static const String _nativeI = String.fromEnvironment('ADMOB_NATIVE_IOS');
+
+  static String get nativeAdUnitId {
+    if (_ios) {
+      return _nativeI.isNotEmpty
+          ? _nativeI
+          : 'ca-app-pub-3940256099942544/3986624511';
+    }
+    return _nativeA.isNotEmpty
+        ? _nativeA
+        : 'ca-app-pub-3940256099942544/2247696110';
+  }
+
+  static bool get hasNative => nativeAdUnitId.isNotEmpty;
 }

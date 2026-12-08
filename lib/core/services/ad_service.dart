@@ -26,6 +26,50 @@ class AdService {
 
   /// Minimum gap between interstitial shows (placement policy).
   static const Duration interstitialMinInterval = Duration(minutes: 3);
+
+  /// Placement-policy daily caps (Play/AdMob frequency guidance).
+  static const int interstitialDailyCap = 4;
+  static const int appOpenDailyCap = 3;
+
+  /// Minimum gap between app open shows.
+  static const Duration appOpenMinInterval = Duration(hours: 4);
+
+  static const _dayKey = 'yk_ad_day';
+  static const _interCountKey = 'yk_ad_inter_count';
+  static const _appopenCountKey = 'yk_ad_appopen_count';
+  static const _lastAppOpenKey = 'yk_ad_last_appopen_ms';
+  static const _launchSeenKey = 'yk_ad_launch_seen';
+
+  static String _today() {
+    final n = DateTime.now();
+    return '${n.year}-${n.month}-${n.day}';
+  }
+
+  static Future<bool> _underDailyCap(String countKey, int cap) async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getString(_dayKey) != _today()) return true;
+    return (prefs.getInt(countKey) ?? 0) < cap;
+  }
+
+  static Future<void> _bumpDailyCount(String countKey) async {
+    final prefs = await SharedPreferences.getInstance();
+    final sameDay = prefs.getString(_dayKey) == _today();
+    final n = sameDay ? (prefs.getInt(countKey) ?? 0) : 0;
+    await prefs.setString(_dayKey, _today());
+    await prefs.setInt(countKey, n + 1);
+  }
+
+  /// Marks that the very first app launch happened. App open ads are never
+  /// shown on the first launch (cold-start policy).
+  static Future<void> markFirstLaunchSeen() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_launchSeenKey, true);
+  }
+
+  static Future<bool> _launchSeen() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool(_launchSeenKey) ?? false;
+  }
   static bool _isPremiumCached = false;
   static bool _isPremiumCacheLoaded = false;
   static bool _observerAdded = false;
@@ -183,8 +227,7 @@ class AdService {
     await MobileAds.instance.initialize();
     _loadAppOpen();
     _loadInterstitial();
-    // Rewarded is intentionally not preloaded: the app has no rewarded
-    // placements. The loader and show API stay ready for future use.
+    _loadRewarded();
 
     if (!_observerAdded) {
       WidgetsBinding.instance.addObserver(_AdLifecycleObserver());
@@ -294,6 +337,14 @@ class AdService {
   static Future<void> showAppOpenAd() async {
     if (isTestEnv) return;
     if (await isPremiumUser() || _isAdShowing) return;
+    if (!await _launchSeen()) return;
+    if (!await _underDailyCap(_appopenCountKey, appOpenDailyCap)) return;
+    final prefs = await SharedPreferences.getInstance();
+    final lastMs = prefs.getInt(_lastAppOpenKey) ?? 0;
+    if (DateTime.now().millisecondsSinceEpoch - lastMs <
+        appOpenMinInterval.inMilliseconds) {
+      return;
+    }
     if (_lastFullScreenAdDismissedTime != null &&
         DateTime.now().difference(_lastFullScreenAdDismissedTime!) <
             const Duration(seconds: 30)) {
@@ -319,6 +370,8 @@ class AdService {
           _loadAppOpen();
         },
       );
+      _bumpDailyCount(_appopenCountKey);
+      prefs.setInt(_lastAppOpenKey, DateTime.now().millisecondsSinceEpoch);
       _appOpen!.show();
     } else {
       _loadAppOpen();
@@ -353,10 +406,15 @@ class AdService {
       onClosed?.call();
       return;
     }
+    if (!await _underDailyCap(_interCountKey, interstitialDailyCap)) {
+      onClosed?.call();
+      return;
+    }
     if (_interstitial != null) {
       _isAdShowing = true;
       final adToShow = _interstitial!;
       _lastInterstitialShownTime = DateTime.now();
+      _bumpDailyCount(_interCountKey);
       adToShow.fullScreenContentCallback = FullScreenContentCallback(
         onAdDismissedFullScreenContent: (ad) {
           ad.dispose();
