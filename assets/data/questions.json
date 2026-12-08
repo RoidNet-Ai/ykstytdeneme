@@ -28767,7 +28767,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Zaman. Doğru cevap: Zarf."
+  "explanation": "“Şimdi”, fiilin zamanını bildirdiği için zamandır; yani zarftır."
  },
  {
   "id": "tr1919",
@@ -28782,7 +28782,7 @@
    "Virgül"
   ],
   "answer": 4,
-  "explanation": "Hitap. Doğru cevap: Virgül."
+  "explanation": "Seslenme sözcüğünden sonra virgül konur: “Ahmet, buraya gel.”"
  },
  {
   "id": "tr1920",
@@ -28797,7 +28797,7 @@
    "Sağlıklı"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Sağlıklı."
+  "explanation": "“Hasta” sözcüğünün zıt anlamlısı “sağlıklı”dır."
  },
  {
   "id": "tr1921",
@@ -28812,7 +28812,7 @@
    "Dost"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Dost."
+  "explanation": "“Düşman” sözcüğünün zıt anlamlısı “dost”tur."
  },
  {
   "id": "tr1922",
@@ -28827,7 +28827,7 @@
    "Savurgan"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Savurgan."
+  "explanation": "“Tutumlu”, harcamasını ölçülü yapan demektir; zıttı “savurgan”dır."
  },
  {
   "id": "tr1923",
@@ -28842,7 +28842,7 @@
    "Uzun"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Hızlı."
+  "explanation": "“Yavaş” sözcüğünün zıt anlamlısı “hızlı”dır."
  },
  {
   "id": "tr1924",
@@ -28857,7 +28857,7 @@
    "Kısa"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Sığ."
+  "explanation": "“Derin” sözcüğünün zıt anlamlısı “sığ”dır."
  },
  {
   "id": "tr1925",
@@ -28872,7 +28872,7 @@
    "Sıcak"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Sıcak."
+  "explanation": "“Soğuk” sözcüğünün zıt anlamlısı “sıcak”tır."
  },
  {
   "id": "tr1926",
@@ -28887,7 +28887,7 @@
    "Üzülmek"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Gülmek."
+  "explanation": "“Ağlamak” sözcüğünün zıt anlamlısı “gülmek”tir."
  },
  {
   "id": "tr1927",
@@ -28902,7 +28902,7 @@
    "Bakmak"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Nefret etmek."
+  "explanation": "“Sevmek” sözcüğünün zıt anlamlısı “nefret etmek”tir."
  },
  {
   "id": "tr1928",
@@ -28917,7 +28917,7 @@
    "Az"
   ],
   "answer": 1,
-  "explanation": "Zıt. Doğru cevap: Uzun."
+  "explanation": "“Kısa” sözcüğünün zıt anlamlısı “uzun”dur."
  },
  {
   "id": "tr1929",
@@ -28932,7 +28932,7 @@
    "Yaşlı"
   ],
   "answer": 2,
-  "explanation": "Eş. Doğru cevap: Güçlü."
+  "explanation": "“Kuvvetli” ile “güçlü” aynı anlamdadır; eş anlamlıdır."
  },
  {
   "id": "tr1930",
@@ -28947,7 +28947,7 @@
    "Cahil"
   ],
   "answer": 0,
-  "explanation": "Eş. Doğru cevap: Malumat."
+  "explanation": "“Bilgi” ile “malumat” eş anlamlı sözcüklerdir."
  },
  {
   "id": "tr1931",
@@ -28977,7 +28977,7 @@
    "Ünlem"
   ],
   "answer": 1,
-  "explanation": "Güzel(dir). Doğru cevap: İsim cümlesi."
+  "explanation": "Yüklem “güzel” sözcüğüdür; bu bir ad soylu sözcüktür. Yüklemi isim olan cümle isim cümlesidir."
  },
  {
   "id": "tr1933",
@@ -28992,7 +28992,7 @@
    "Emir"
   ],
   "answer": 3,
-  "explanation": "Soru. Doğru cevap: Soru cümlesi."
+  "explanation": "Cümle “kim” soru sözcüğüyle bilgi sorduğundan soru cümlesidir."
  },
  {
   "id": "tr1934",
@@ -29007,7 +29007,7 @@
    "Soru"
   ],
   "answer": 0,
-  "explanation": "Duygu. Doğru cevap: Ünlem cümlesi."
+  "explanation": "Cümle şaşma ve beğenme bildirdiği için ünlem cümlesidir."
  },
  {
   "id": "tr1935",
@@ -29022,7 +29022,7 @@
    "Okula gidiyor."
   ],
   "answer": 0,
-  "explanation": "-me. Doğru cevap: Okula gitmedi.."
+  "explanation": "“Gitmedi” fiilindeki “-me” olumsuzluk ekidir; bu yüzden cümle olumsuzdur."
  },
  {
   "id": "tr1936",
@@ -29052,7 +29052,7 @@
    "Tireli"
   ],
   "answer": 2,
-  "explanation": "Ayrı. Doğru cevap: Ayrı."
+  "explanation": "Soru eki “mı/mi/mu/mü” kendinden önceki sözcükten ayrı yazılır."
  },
  {
   "id": "tr1938",
@@ -29067,7 +29067,7 @@
    "İki nokta"
   ],
   "answer": 0,
-  "explanation": "Duygu. Doğru cevap: Ünlem."
+  "explanation": "Emir, seslenme ve duygu bildiren cümlelerin sonunda ünlem işareti kullanılabilir."
  },
  {
   "id": "tr1939",
@@ -29097,7 +29097,7 @@
    "Abartı"
   ],
   "answer": 1,
-  "explanation": "Gibi. Doğru cevap: Benzetme."
+  "explanation": "“Aslan gibi” ifadesinde çocuk, güçlü olma yönüyle aslana benzetilmiştir. Benzetme edatı “gibi”dir."
  },
  {
   "id": "tr1941",
@@ -29112,7 +29112,7 @@
    "Mübalağa"
   ],
   "answer": 4,
-  "explanation": "Abartı. Doğru cevap: Mübalağa."
+  "explanation": "Bir durumu gerçekte olduğundan çok büyük göstermeye mübalağa (abartma) denir."
  },
  {
   "id": "tr1942",
@@ -29142,7 +29142,7 @@
    "Karşıtlık"
   ],
   "answer": 4,
-  "explanation": "Zıt. Doğru cevap: Karşıtlık."
+  "explanation": "“Ak gün” ile “kara gün” birbirine zıt kavramlardır; karşıtlık (tezat) sanatı vardır."
  },
  {
   "id": "tr1944",
@@ -29157,7 +29157,7 @@
    "Dal kırıldı."
   ],
   "answer": 2,
-  "explanation": "Mecaz. Doğru cevap: Kalbi kırıldı.."
+  "explanation": "“Kalbi kırıldı” ifadesi üzüldü anlamındadır; sözcük gerçek anlamından uzaklaşmıştır, yani mecazdır."
  },
  {
   "id": "tr1945",
@@ -29172,7 +29172,7 @@
    "Yüzü güldü."
   ],
   "answer": 3,
-  "explanation": "Gerçek. Doğru cevap: Su kaynadı.."
+  "explanation": "“Su kaynadı” ifadesi sözcükleri gerçek anlamlarıyla kullanır; diğerleri mecazdır."
  },
  {
   "id": "tr1946",
@@ -29187,7 +29187,7 @@
    "Sıcak çay içti."
   ],
   "answer": 2,
-  "explanation": "Samimi. Doğru cevap: Sıcak bir karşılama yaptılar.."
+  "explanation": "“Sıcak bir karşılama”da sıcak, ısıyı değil içtenliği anlatır; mecaz anlamdadır."
  },
  {
   "id": "tr1947",
@@ -29202,7 +29202,7 @@
    "Meyve tatlı."
   ],
   "answer": 1,
-  "explanation": "Hoş. Doğru cevap: Tatlı bir sesi var.."
+  "explanation": "“Tatlı bir ses” ifadesinde tatlı, tat değil hoşluk anlatır; mecaz anlamdadır."
  },
  {
   "id": "tr1948",
@@ -29217,7 +29217,7 @@
    "Sıfat tamlaması"
   ],
   "answer": 2,
-  "explanation": "Ek: -ı. Doğru cevap: Belirtisiz isim tamlaması."
+  "explanation": "“Okul çantası”nda ilk söz ilgi ekiyle, ikincisi belirtme eki olmadan gelir: “çantası” ek taşır. Belirtisiz isim tamlamasıdır; “okul” ilgi eki almamıştır."
  },
  {
   "id": "tr1949",
@@ -29232,7 +29232,7 @@
    "Belirtili isim tamlaması"
   ],
   "answer": 4,
-  "explanation": "-un ... -si. Doğru cevap: Belirtili isim tamlaması."
+  "explanation": "“Okulun bahçesi”nde birinci sözcük ilgi eki (-un), ikincisi iyelik eki (-si) almıştır. Belirtili isim tamlamasıdır."
  },
  {
   "id": "tr1950",
@@ -29277,7 +29277,7 @@
    "Ünsüz yumuşaması"
   ],
   "answer": 3,
-  "explanation": "Düşme. Doğru cevap: Ünlü düşmesi."
+  "explanation": "“Burun” sözcüğüne ek gelince ikinci hecedeki “u” düşer: burun → burnu. Bu ünlü düşmesidir."
  },
  {
   "id": "tr1953",
@@ -29292,7 +29292,7 @@
    "Kaynaşma"
   ],
   "answer": 1,
-  "explanation": "p→b. Doğru cevap: Ünsüz yumuşaması."
+  "explanation": "“Kitap” sözcüğünün sonundaki “p”, ünlüyle başlayan ek gelince “b” olur: kitap → kitabı. Bu ünsüz yumuşamasıdır."
  },
  {
   "id": "tr1954",
@@ -29307,7 +29307,7 @@
    "Benzeşme"
   ],
   "answer": 0,
-  "explanation": "k→ğ. Doğru cevap: Ünsüz yumuşaması."
+  "explanation": "“Sokak” sözcüğünün sonundaki “k”, ünlüyle başlayan ek gelince “ğ” olur: sokak → sokağa. Bu ünsüz yumuşamasıdır."
  },
  {
   "id": "tr1955",
@@ -29352,7 +29352,7 @@
    "Örnek"
   ],
   "answer": 3,
-  "explanation": "Ana fikir. Doğru cevap: Yazarın vermek istediği temel mesaj."
+  "explanation": "Ana düşünce, yazarın metinle okuyucuya vermek istediği temel mesajdır."
  },
  {
   "id": "tr1958",
@@ -29367,7 +29367,7 @@
    "Ne zaman yazıldığına"
   ],
   "answer": 0,
-  "explanation": "Konu. Doğru cevap: Ne hakkında yazıldığına."
+  "explanation": "Paragrafın konusu, metnin “ne hakkında” yazıldığını gösterir."
  },
  {
   "id": "tr1959",
@@ -29382,7 +29382,7 @@
    "Konu"
   ],
   "answer": 3,
-  "explanation": "Destek. Doğru cevap: Ana düşünceyi destekleyen ifade."
+  "explanation": "Yardımcı düşünce, ana düşünceyi destekleyen ve açıklayan ifadelerdir."
  },
  {
   "id": "tr1960",
@@ -29397,7 +29397,7 @@
    "Tasvir"
   ],
   "answer": 1,
-  "explanation": "Olay. Doğru cevap: Olay anlatımı."
+  "explanation": "Öyküleme, olayların oluş sırasına göre anlatıldığı olay anlatımıdır."
  },
  {
   "id": "tr1961",
@@ -29412,7 +29412,7 @@
    "Bilgi vermek"
   ],
   "answer": 4,
-  "explanation": "Öğretici. Doğru cevap: Bilgi vermek."
+  "explanation": "Açıklayıcı anlatımın amacı okuyucuyu bilgilendirmektir."
  },
  {
   "id": "tr1962",
@@ -29427,7 +29427,7 @@
    "Şaşırtmak"
   ],
   "answer": 1,
-  "explanation": "Savunma. Doğru cevap: Karşı görüşü çürütmek."
+  "explanation": "Tartışmacı anlatımda yazar bir görüşü savunur ve karşı görüşü çürütmeye çalışır."
  },
  {
   "id": "tr1963",
@@ -29442,7 +29442,7 @@
    "Sayısal"
   ],
   "answer": 3,
-  "explanation": "Duygu. Doğru cevap: Kişisel görüş içerir."
+  "explanation": "Öznel anlatım kişisel yorum ve duygu içerir; kişiden kişiye değişir."
  },
  {
   "id": "tr1964",
@@ -29457,7 +29457,7 @@
    "Yoruma dayalı"
   ],
   "answer": 0,
-  "explanation": "Gerçek. Doğru cevap: Kişiden bağımsız, kanıtlanabilir."
+  "explanation": "Nesnel anlatım kişisel yorumdan bağımsızdır ve kanıtlanabilir."
  },
  {
   "id": "tr1965",
@@ -29472,7 +29472,7 @@
    "Öznel"
   ],
   "answer": 4,
-  "explanation": "Bence. Doğru cevap: Öznel."
+  "explanation": "“Bence” sözcüğü kişisel görüşü gösterir; yargı kanıtlanamaz, bu yüzden öznel yargıdır."
  },
  {
   "id": "tr1966",
@@ -29487,7 +29487,7 @@
    "Öznel"
   ],
   "answer": 1,
-  "explanation": "Bilimsel. Doğru cevap: Nesnel."
+  "explanation": "Suyun kaynama noktası deneyle kanıtlanabilir; yargı nesneldir."
  },
  {
   "id": "tr1967",
@@ -29502,7 +29502,7 @@
    "Oysa"
   ],
   "answer": 3,
-  "explanation": "Neden. Doğru cevap: Çünkü."
+  "explanation": "“Çünkü” bağlacı neden bildirir: sonuçtan sonra gelen nedeni anlatır."
  },
  {
   "id": "tr1968",
@@ -29517,7 +29517,7 @@
    "Karşılaştırma"
   ],
   "answer": 0,
-  "explanation": "Bu yüzden. Doğru cevap: Neden-sonuç."
+  "explanation": "“Ders çalıştı” neden, “başardı” sonuçtur; “bu yüzden” bunları bağlar. İlişki neden-sonuç ilişkisidir."
  },
  {
   "id": "tr1969",
@@ -29532,7 +29532,7 @@
    "Koşul"
   ],
   "answer": 1,
-  "explanation": "için. Doğru cevap: Amaç-sonuç."
+  "explanation": "“-mek için” kalıbı amaç bildirir. Çalışmak amaca ulaşmak içindir; ilişki amaç-sonuçtur."
  },
  {
   "id": "tr1970",
@@ -29547,7 +29547,7 @@
    "Örnekleme"
   ],
   "answer": 0,
-  "explanation": "-se. Doğru cevap: Koşul."
+  "explanation": "“-sa/-se” (yağarsa) koşul eki taşır. İkinci eylem birinci şarta bağlıdır; koşul-sonuç ilişkisidir."
  },
  {
   "id": "tr1971",
@@ -29562,7 +29562,7 @@
    "Karşılaştırma"
   ],
   "answer": 4,
-  "explanation": "-den daha. Doğru cevap: Karşılaştırma."
+  "explanation": "İki kişi “daha uzun” ifadesiyle kıyaslanmıştır; karşılaştırma vardır."
  },
  {
   "id": "tr1972",
@@ -29577,7 +29577,7 @@
    "Benden"
   ],
   "answer": 3,
-  "explanation": "-in. Doğru cevap: Benim."
+  "explanation": "“Ben” zamirinin ilgi hali “benim”dir."
  },
  {
   "id": "tr1973",
@@ -29592,7 +29592,7 @@
    "Senden"
   ],
   "answer": 0,
-  "explanation": "-e. Doğru cevap: Sana."
+  "explanation": "“Sen” zamirinin yönelme hali (-e) “sana”dır."
  },
  {
   "id": "tr1974",
@@ -29607,7 +29607,7 @@
    "Onu"
   ],
   "answer": 4,
-  "explanation": "-i. Doğru cevap: Onu."
+  "explanation": "“O” zamirinin belirtme hali (-i) “onu”dur."
  },
  {
   "id": "tr1975",
@@ -29622,7 +29622,7 @@
    "Onlarda"
   ],
   "answer": 4,
-  "explanation": "-de. Doğru cevap: Onlarda."
+  "explanation": "Bulunma hali -de/-da ekidir: “onlarda”."
  },
  {
   "id": "tr1976",
@@ -29637,7 +29637,7 @@
    "Nokta"
   ],
   "answer": 1,
-  "explanation": "Sıralama. Doğru cevap: Virgül."
+  "explanation": "Eş görevli sözcükleri ayırmak için virgül kullanılır."
  },
  {
   "id": "tr1977",
@@ -29652,7 +29652,7 @@
    "İki nokta"
   ],
   "answer": 4,
-  "explanation": "Açıklama. Doğru cevap: İki nokta."
+  "explanation": "Açıklama yapılacak cümlenin sonuna iki nokta konur."
  },
  {
   "id": "tr1978",
@@ -29667,7 +29667,7 @@
    "Uyumak"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Çok korkmak."
+  "explanation": "“Yüreği ağzına gelmek”, ani ve şiddetli korkmak demektir."
  },
  {
   "id": "tr1979",
@@ -29682,7 +29682,7 @@
    "Şüphelenmek"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Şüphelenmek."
+  "explanation": "“İçine kurt düşmek”, bir durumdan şüphelenmek demektir."
  },
  {
   "id": "tr1980",
@@ -29697,7 +29697,7 @@
    "Değerini yitirmek"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Değerini yitirmek."
+  "explanation": "“Pabucu dama atılmak”, değerini veya itibarını yitirmek demektir."
  },
  {
   "id": "tr1981",
@@ -29712,7 +29712,7 @@
    "Kavga etmek"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Birlikte çalışmak."
+  "explanation": "“Baş başa vermek”, bir iş için birlikte çalışmak, düşünmek demektir."
  },
  {
   "id": "tr1982",
@@ -29727,7 +29727,7 @@
    "Yanmak"
   ],
   "answer": 1,
-  "explanation": "Deyim. Doğru cevap: Kolay ilerlemek."
+  "explanation": "“Yağ gibi akmak”, işin kolay ve sorunsuz ilerlemesi demektir."
  },
  {
   "id": "tr1983",
@@ -29742,7 +29742,7 @@
    "Çok pahalı"
   ],
   "answer": 4,
-  "explanation": "Deyim. Doğru cevap: Çok pahalı."
+  "explanation": "“Ateş pahası”, aşırı pahalı demektir."
  },
  {
   "id": "tr1984",
@@ -29757,7 +29757,7 @@
    "Isınmak"
   ],
   "answer": 2,
-  "explanation": "Deyim. Doğru cevap: Küçük bir şey için büyük zarar vermek."
+  "explanation": "“Pire için yorgan yakmak”, küçük bir sorun yüzünden büyük zarara yol açmak demektir."
  },
  {
   "id": "tr1985",
@@ -29772,7 +29772,7 @@
    "Mahalle"
   ],
   "answer": 0,
-  "explanation": "Deyim. Doğru cevap: Çözümsüz durum."
+  "explanation": "“Çıkmaz sokak”, çözümü olmayan durumu anlatan deyimdir."
  },
  {
   "id": "tr1986",
