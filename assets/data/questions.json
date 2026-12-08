@@ -266112,7 +266112,7 @@
    "Süt bezleri, yavruyu emzirme"
   ],
   "answer": 4,
-  "explanation": "Memeli. Doğru cevap: Süt bezleri, yavruyu emzirme."
+  "explanation": "Memeliler süt bezleriyle yavrularını emzirir."
  },
  {
   "id": "fn3094",
@@ -266127,7 +266127,7 @@
    "Memeli"
   ],
   "answer": 4,
-  "explanation": "Uçan memeli. Doğru cevap: Memeli."
+  "explanation": "Yarasa yavrusunu emziren, uçabilen bir memelidir."
  },
  {
   "id": "fn3095",
@@ -266142,7 +266142,7 @@
    "Sürüngen"
   ],
   "answer": 0,
-  "explanation": "Memeli. Doğru cevap: Memeli."
+  "explanation": "Balina suda yaşasa da akciğerle solur ve yavrusunu emzirir; memelidir."
  },
  {
   "id": "fn3096",
@@ -266157,7 +266157,7 @@
    "Amfibi"
   ],
   "answer": 1,
-  "explanation": "Pullu. Doğru cevap: Sürüngen."
+  "explanation": "Yılan pullu derili, soğukkanlı bir sürüngendir."
  },
  {
   "id": "fn3097",
@@ -266172,7 +266172,7 @@
    "Balık"
   ],
   "answer": 2,
-  "explanation": "Sürüngen. Doğru cevap: Sürüngen."
+  "explanation": "Timsah sürüngenler grubundadır."
  },
  {
   "id": "fn3098",
@@ -266187,7 +266187,7 @@
    "Memeli"
   ],
   "answer": 2,
-  "explanation": "Uçamaz. Doğru cevap: Kuş."
+  "explanation": "Penguen uçamasa da tüyleri ve yumurtayla üremesiyle kuştur."
  },
  {
   "id": "fn3099",
@@ -266202,7 +266202,7 @@
    "Balık"
   ],
   "answer": 1,
-  "explanation": "Yumuşakça. Doğru cevap: Yumuşakça."
+  "explanation": "Ahtapot yumuşak vücutlu bir yumuşakçadır."
  },
  {
   "id": "fn3100",
@@ -266217,7 +266217,7 @@
    "Halka"
   ],
   "answer": 2,
-  "explanation": "Kabuklu. Doğru cevap: Eklem bacaklı (kabuklu)."
+  "explanation": "Yengeç, eklem bacaklıların kabuklular sınıfındadır."
  },
  {
   "id": "fn3101",
@@ -266232,7 +266232,7 @@
    "Yuvarlak"
   ],
   "answer": 1,
-  "explanation": "Halka. Doğru cevap: Halkalı solucan."
+  "explanation": "Yer solucanının vücudu halkalardan oluşur; halkalı solucandır."
  },
  {
   "id": "fn3102",
@@ -266277,7 +266277,7 @@
    "Basınç"
   ],
   "answer": 3,
-  "explanation": "Denklik. Doğru cevap: Atom sayısı."
+  "explanation": "Kütlenin korunumu gereği denklemde atom sayısı iki tarafta eşit olmalıdır."
  },
  {
   "id": "fn3105",
@@ -266337,7 +266337,7 @@
    "MgO"
   ],
   "answer": 4,
-  "explanation": "Mg + O. Doğru cevap: MgO."
+  "explanation": "Mg +2, O -2 yük taşır; bileşik MgO olur."
  },
  {
   "id": "fn3109",
@@ -266367,7 +266367,7 @@
    "Çözelti"
   ],
   "answer": 4,
-  "explanation": "Homojen. Doğru cevap: Çözelti."
+  "explanation": "Çözücü ile çözünenin homojen karışımı çözeltidir."
  },
  {
   "id": "fn3111",
@@ -266382,7 +266382,7 @@
    "Alaşım"
   ],
   "answer": 2,
-  "explanation": "Sıvı-sıvı. Doğru cevap: Emülsiyon."
+  "explanation": "Birbiri içinde çözünmeyen iki sıvının karışımı emülsiyondur."
  },
  {
   "id": "fn3112",
@@ -266397,7 +266397,7 @@
    "Bileşik"
   ],
   "answer": 1,
-  "explanation": "Katı-sıvı. Doğru cevap: Süspansiyon."
+  "explanation": "Katının sıvı içinde çözünmeden dağıldığı karışım süspansiyondur."
  },
  {
   "id": "fn3113",
@@ -266427,7 +266427,7 @@
    "Hava"
   ],
   "answer": 2,
-  "explanation": "Alaşım. Doğru cevap: Pirinç alaşımı."
+  "explanation": "Pirinç, bakır ile çinkonun katı-katı çözeltisi olan bir alaşımdır."
  },
  {
   "id": "fn3115",
@@ -266457,7 +266457,7 @@
    "Tuz"
   ],
   "answer": 0,
-  "explanation": "Çözücü. Doğru cevap: Su."
+  "explanation": "Tuzlu suda miktarca çok olan su çözücü, tuz çözünendir."
  },
  {
   "id": "fn3117",
@@ -266472,7 +266472,7 @@
    "Karıştırarak yalnız"
   ],
   "answer": 2,
-  "explanation": "Daha yoğun. Doğru cevap: Çözünen eklenerek."
+  "explanation": "Çözünen madde eklendikçe derişim artar; su eklemek derişimi azaltır."
  },
  {
   "id": "fn3118",
@@ -266502,7 +266502,7 @@
    "Mitokondri"
   ],
   "answer": 4,
-  "explanation": "ATP üretimi. Doğru cevap: Mitokondri."
+  "explanation": "Hücre solunumunun büyük kısmı mitokondride gerçekleşir."
  },
  {
   "id": "fn3120",
@@ -266592,7 +266592,7 @@
    "Amino asit"
   ],
   "answer": 3,
-  "explanation": "Geri emilim. Doğru cevap: Su."
+  "explanation": "Kalın bağırsakta en çok su emilir."
  },
  {
   "id": "fn3126",
@@ -266637,7 +266637,7 @@
    "XX"
   ],
   "answer": 2,
-  "explanation": "Dişide XX. Doğru cevap: XY."
+  "explanation": "Erkekte cinsiyet kromozomları XY'dir."
  },
  {
   "id": "fn3129",
@@ -266712,7 +266712,7 @@
    "Epidermis"
   ],
   "answer": 2,
-  "explanation": "Floem. Doğru cevap: Soymuk borusu."
+  "explanation": "Bitkilerde organik besinleri soymuk borusu taşır."
  },
  {
   "id": "fn3134",
@@ -266727,7 +266727,7 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "Oktet. Doğru cevap: 8."
+  "explanation": "Soygazların (He hariç) son katmanında 8 elektron bulunur (oktet)."
  },
  {
   "id": "fn3135",
@@ -266757,7 +266757,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "Nötr. Doğru cevap: 7."
+  "explanation": "Saf suyun 25 °C'deki pH değeri 7'dir (nötr)."
  },
  {
   "id": "fn3137",
@@ -266772,7 +266772,7 @@
    "Renksiz yapar"
   ],
   "answer": 0,
-  "explanation": "Bazik ortam. Doğru cevap: Maviye çevirir."
+  "explanation": "Bazlar kırmızı turnusol kâğıdını maviye çevirir."
  },
  {
   "id": "fn3138",
@@ -266847,7 +266847,7 @@
    "Emülsiyon"
   ],
   "answer": 2,
-  "explanation": "Tek faz. Doğru cevap: Çözelti."
+  "explanation": "Kolonya, tek faz görünümünde homojen bir karışım, yani çözeltidir."
  },
  {
   "id": "fn3143",
@@ -266877,7 +266877,7 @@
    "Hertz"
   ],
   "answer": 1,
-  "explanation": "dB. Doğru cevap: Desibel."
+  "explanation": "Ses şiddeti desibel (dB) ile ölçülür."
  },
  {
   "id": "fn3145",
@@ -266892,7 +266892,7 @@
    "Volt"
   ],
   "answer": 3,
-  "explanation": "A. Doğru cevap: Amper."
+  "explanation": "Akım şiddetinin birimi amperdir (A)."
  },
  {
   "id": "fn3146",
@@ -266907,7 +266907,7 @@
    "V = R/I"
   ],
   "answer": 3,
-  "explanation": "Gerilim. Doğru cevap: V = I·R."
+  "explanation": "Ohm yasası: V = I · R."
  },
  {
   "id": "fn3147",
@@ -266922,7 +266922,7 @@
    "Joule"
   ],
   "answer": 4,
-  "explanation": "N·m. Doğru cevap: Joule."
+  "explanation": "İş ve enerjinin SI birimi jouledür."
  },
  {
   "id": "fn3148",
@@ -266937,7 +266937,7 @@
    "20 m/s²"
   ],
   "answer": 2,
-  "explanation": "g ≈ 10. Doğru cevap: 10 m/s²."
+  "explanation": "Serbest düşmede ivme yaklaşık g = 10 m/s²'dir."
  },
  {
   "id": "fn3149",
@@ -267042,7 +267042,7 @@
    "Kütleyi değiştirir"
   ],
   "answer": 1,
-  "explanation": "Hız artar. Doğru cevap: Aktivasyon enerjisini düşürür."
+  "explanation": "Enzimler aktivasyon enerjisini düşürerek tepkimeyi hızlandırır."
  },
  {
   "id": "fn3156",
@@ -267117,7 +267117,7 @@
    "Çekirdek"
   ],
   "answer": 0,
-  "explanation": "Oksijensiz. Doğru cevap: Sitoplazma."
+  "explanation": "Glikoliz sitoplazmada gerçekleşir."
  },
  {
   "id": "fn3161",
@@ -267132,7 +267132,7 @@
    "Su ve CO2"
   ],
   "answer": 0,
-  "explanation": "Mayalarda. Doğru cevap: Etil alkol ve CO2."
+  "explanation": "Alkol fermantasyonunda glikozdan etil alkol ve CO2 oluşur."
  },
  {
   "id": "fn3162",
@@ -267162,7 +267162,7 @@
    "Alel"
   ],
   "answer": 0,
-  "explanation": "Gen yapısı. Doğru cevap: Genotip."
+  "explanation": "Fenotipi belirleyen gen çiftlerinin bir arada bulunuşu genotiptir."
  },
  {
   "id": "fn3164",
@@ -267177,7 +267177,7 @@
    "Aa"
   ],
   "answer": 4,
-  "explanation": "Farklı alel. Doğru cevap: Aa."
+  "explanation": "Heterozigot bireyde aynı karakter için iki farklı alel bulunur: Aa."
  },
  {
   "id": "fn3165",
@@ -267207,7 +267207,7 @@
    "Watson ve Crick"
   ],
   "answer": 4,
-  "explanation": "1953. Doğru cevap: Watson ve Crick."
+  "explanation": "DNA'nın çift sarmal modelini Watson ve Crick ortaya koymuştur."
  },
  {
   "id": "fn3167",
@@ -267267,7 +267267,7 @@
    "Bakteriler"
   ],
   "answer": 4,
-  "explanation": "Prokaryot. Doğru cevap: Bakteriler."
+  "explanation": "Çekirdek zarı olmayan (prokaryot) canlılar bakterilerdir."
  },
  {
   "id": "fn3171",
@@ -267297,7 +267297,7 @@
    "Katman sayısını"
   ],
   "answer": 3,
-  "explanation": "Z. Doğru cevap: Proton sayısını."
+  "explanation": "Atom numarası, çekirdekteki proton sayısını gösterir."
  },
  {
   "id": "fn3173",
@@ -267327,7 +267327,7 @@
    "8A"
   ],
   "answer": 0,
-  "explanation": "Li, Na, K. Doğru cevap: 1A."
+  "explanation": "Alkali metaller 1A grubundadır."
  },
  {
   "id": "fn3175",
@@ -267357,7 +267357,7 @@
    "Çinko"
   ],
   "answer": 0,
-  "explanation": "Hg. Doğru cevap: Civa."
+  "explanation": "Oda koşullarında sıvı olan metal civadır."
  },
  {
   "id": "fn3177",
@@ -267372,7 +267372,7 @@
    "H2CO3"
   ],
   "answer": 0,
-  "explanation": "Güçlü asit. Doğru cevap: H2SO4."
+  "explanation": "Sülfürik asidin formülü H2SO4'tür."
  },
  {
   "id": "fn3178",
@@ -267387,7 +267387,7 @@
    "HBr"
   ],
   "answer": 3,
-  "explanation": "Mide asidi. Doğru cevap: HCl."
+  "explanation": "Hidroklorik asidin formülü HCl'dir."
  },
  {
   "id": "fn3179",
@@ -267402,7 +267402,7 @@
    "%1"
   ],
   "answer": 0,
-  "explanation": "Hacimce. Doğru cevap: %21."
+  "explanation": "Havanın yaklaşık %21'i oksijendir (%78'i azot)."
  },
  {
   "id": "fn3180",
@@ -267417,7 +267417,7 @@
    "Karbondioksit"
   ],
   "answer": 3,
-  "explanation": "Yakıcı. Doğru cevap: Oksijen."
+  "explanation": "Yanma için gerekli gaz oksijendir."
  },
  {
   "id": "fn3181",
@@ -267477,7 +267477,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "Yaklaşık. Doğru cevap: 273."
+  "explanation": "K = °C + 273 olduğundan 0 °C = 273 K."
  },
  {
   "id": "fn3185",
@@ -267537,7 +267537,7 @@
    "Sıfırdır"
   ],
   "answer": 3,
-  "explanation": "Tek yol. Doğru cevap: Her koldan aynıdır."
+  "explanation": "Seri bağlı devrede akım her noktada aynıdır."
  },
  {
   "id": "fn3189",
@@ -267567,7 +267567,7 @@
    "Döndürmez"
   ],
   "answer": 1,
-  "explanation": "N-S çekim. Doğru cevap: Çeker."
+  "explanation": "Mıknatısın zıt kutupları birbirini çeker."
  },
  {
   "id": "fn3191",
@@ -267702,7 +267702,7 @@
    "Böbrek üstü"
   ],
   "answer": 3,
-  "explanation": "Ön lobdan. Doğru cevap: Hipofiz."
+  "explanation": "Büyüme hormonunu hipofiz bezi salgılar."
  },
  {
   "id": "fn3200",
@@ -267732,7 +267732,7 @@
    "C"
   ],
   "answer": 1,
-  "explanation": "Retina. Doğru cevap: A vitamini."
+  "explanation": "A vitamini eksikliğinde gece körlüğü görülür."
  },
  {
   "id": "fn3202",
@@ -267807,7 +267807,7 @@
    "Anemi"
   ],
   "answer": 0,
-  "explanation": "Tümör. Doğru cevap: Kanser."
+  "explanation": "Kanser, hücre bölünmesinin kontrolsüz olmasıyla ortaya çıkar."
  },
  {
   "id": "fn3207",
@@ -267822,7 +267822,7 @@
    "Kök tüyü"
   ],
   "answer": 2,
-  "explanation": "Gözenek. Doğru cevap: Stoma."
+  "explanation": "Bitkilerde terleme stomalardan olur."
  },
  {
   "id": "fn3208",
@@ -267867,7 +267867,7 @@
    "Lizozom"
   ],
   "answer": 2,
-  "explanation": "DNA taşır. Doğru cevap: Kromozom."
+  "explanation": "Kalıtsal özellikler (genler) kromozomlar üzerinde taşınır."
  },
  {
   "id": "fn3211",
@@ -267882,7 +267882,7 @@
    "23"
   ],
   "answer": 2,
-  "explanation": "2n=46. Doğru cevap: 46."
+  "explanation": "İnsanın vücut (somatik) hücresinde 46 kromozom bulunur."
  },
  {
   "id": "fn3212",
@@ -267897,7 +267897,7 @@
    "22"
   ],
   "answer": 0,
-  "explanation": "n=23. Doğru cevap: 23."
+  "explanation": "Gamet hücresi yarı sayıda, yani 23 kromozom taşır."
  },
  {
   "id": "fn3213",
@@ -267927,7 +267927,7 @@
    "18"
   ],
   "answer": 4,
-  "explanation": "2+16. Doğru cevap: 18."
+  "explanation": "H2O = 2·1 + 16 = 18 g/mol."
  },
  {
   "id": "fn3215",
@@ -267942,7 +267942,7 @@
    "44"
   ],
   "answer": 4,
-  "explanation": "12+32. Doğru cevap: 44."
+  "explanation": "CO2 = 12 + 2·16 = 44 g/mol."
  },
  {
   "id": "fn3216",
@@ -267957,7 +267957,7 @@
    "9"
   ],
   "answer": 1,
-  "explanation": "n=m/M. Doğru cevap: 1."
+  "explanation": "n = m / M = 18 / 18 = 1 mol."
  },
  {
   "id": "fn3217",
@@ -267972,7 +267972,7 @@
    "Litredeki mol sayısını"
   ],
   "answer": 4,
-  "explanation": "mol/L. Doğru cevap: Litredeki mol sayısını."
+  "explanation": "Molarite, 1 litre çözeltideki çözünen mol sayısıdır."
  },
  {
   "id": "fn3218",
@@ -268002,7 +268002,7 @@
    "CH4"
   ],
   "answer": 1,
-  "explanation": "Çift bağlı. Doğru cevap: C2H4."
+  "explanation": "Eten (etilen) formülü C2H4'tür; çift bağ içerir."
  },
  {
   "id": "fn3220",
@@ -268017,7 +268017,7 @@
    "CH4"
   ],
   "answer": 1,
-  "explanation": "Üçlü bağlı. Doğru cevap: C2H2."
+  "explanation": "Etin (asetilen) formülü C2H2'dir; üçlü bağ içerir."
  },
  {
   "id": "fn3221",
