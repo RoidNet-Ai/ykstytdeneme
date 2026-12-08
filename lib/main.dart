@@ -4,7 +4,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 
 import 'app.dart';
-import 'core/services/ad_service.dart';
 import 'core/services/pro_service.dart';
 import 'core/models/question.dart';
 import 'core/store/progress_store.dart';
@@ -15,7 +14,6 @@ Future<void> main() async {
   final prefsFuture = SharedPreferences.getInstance();
   final bankFuture = QuestionBank.load();
   await ProService.init();
-  await AdService.markFirstLaunchSeen();
   final prefs = await prefsFuture;
   final bank = await bankFuture;
   final store = ProgressStore(prefs);

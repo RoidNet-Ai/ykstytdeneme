@@ -38,7 +38,6 @@ class AdService {
   static const _interCountKey = 'yk_ad_inter_count';
   static const _appopenCountKey = 'yk_ad_appopen_count';
   static const _lastAppOpenKey = 'yk_ad_last_appopen_ms';
-  static const _launchSeenKey = 'yk_ad_launch_seen';
 
   static String _today() {
     final n = DateTime.now();
@@ -59,17 +58,6 @@ class AdService {
     await prefs.setInt(countKey, n + 1);
   }
 
-  /// Marks that the very first app launch happened. App open ads are never
-  /// shown on the first launch (cold-start policy).
-  static Future<void> markFirstLaunchSeen() async {
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(_launchSeenKey, true);
-  }
-
-  static Future<bool> _launchSeen() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getBool(_launchSeenKey) ?? false;
-  }
   static bool _isPremiumCached = false;
   static bool _isPremiumCacheLoaded = false;
   static bool _observerAdded = false;
@@ -337,7 +325,6 @@ class AdService {
   static Future<void> showAppOpenAd() async {
     if (isTestEnv) return;
     if (await isPremiumUser() || _isAdShowing) return;
-    if (!await _launchSeen()) return;
     if (!await _underDailyCap(_appopenCountKey, appOpenDailyCap)) return;
     final prefs = await SharedPreferences.getInstance();
     final lastMs = prefs.getInt(_lastAppOpenKey) ?? 0;
