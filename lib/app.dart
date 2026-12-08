@@ -8,6 +8,7 @@ import 'core/theme/app_theme.dart';
 import 'core/widgets/banner_ad_widget.dart';
 import 'features/deneme/deneme_page.dart';
 import 'features/home/home_page.dart';
+import 'features/paywall/paywall_page.dart';
 import 'features/settings/settings_page.dart';
 import 'features/stats/stats_page.dart';
 import 'features/topics/topics_page.dart';
@@ -51,6 +52,17 @@ class AppShell extends StatefulWidget {
 class _AppShellState extends State<AppShell> {
   late int _tab = widget.initialTab;
   DateTime? _lastBack;
+
+  @override
+  void initState() {
+    super.initState();
+    // First open: show what Pro includes once, after the home screen is up.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      PaywallPage.showOnce(context, 'pw_shown_first', PaywallSource.firstOpen,
+          delay: const Duration(milliseconds: 1500));
+    });
+  }
 
   void _goTo(int i) => setState(() => _tab = i);
 

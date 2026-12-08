@@ -2,6 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
 import '../../core/store/progress_store.dart';
+import '../../core/services/pro_service.dart';
+import '../paywall/paywall_page.dart';
 import '../quiz/quiz_page.dart';
 
 class MistakesPage extends StatelessWidget {
@@ -50,16 +52,28 @@ class MistakesPage extends StatelessWidget {
                       style: Theme.of(context).textTheme.titleMedium),
                   const SizedBox(height: 12),
                   FilledButton.icon(
-                    onPressed: () => Navigator.of(context).pushReplacement(
-                      MaterialPageRoute<void>(
-                        builder: (_) => QuizPage(
-                          title: 'Yanlışlarım',
-                          questions: qs,
+                    onPressed: () async {
+                      if (!ProService.isPro &&
+                          !await PaywallPage.show(context,
+                              source: PaywallSource.locked)) {
+                        return;
+                      }
+                      if (!context.mounted) return;
+                      Navigator.of(context).pushReplacement(
+                        MaterialPageRoute<void>(
+                          builder: (_) => QuizPage(
+                            title: 'Yanlışlarım',
+                            questions: qs,
+                          ),
                         ),
-                      ),
-                    ),
-                    icon: const Icon(Icons.replay_rounded),
-                    label: const Text('Tekrar çöz'),
+                      );
+                    },
+                    icon: Icon(ProService.isPro
+                        ? Icons.replay_rounded
+                        : Icons.lock_rounded),
+                    label: Text(ProService.isPro
+                        ? 'Tekrar çöz'
+                        : 'Tekrar çöz (Pro)'),
                   ),
                   const SizedBox(height: 16),
                   for (final q in qs)

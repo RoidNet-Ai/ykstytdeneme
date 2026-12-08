@@ -4,6 +4,7 @@ import '../../core/models/question.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 import '../../core/services/ad_service.dart';
+import '../paywall/paywall_page.dart';
 
 class ResultsPage extends StatelessWidget {
   const ResultsPage({
@@ -43,6 +44,7 @@ class ResultsPage extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
+            const _ResultPaywallTrigger(),
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(20),
@@ -179,4 +181,26 @@ class _ReviewTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Opens the paywall once, right after the user's first result.
+class _ResultPaywallTrigger extends StatefulWidget {
+  const _ResultPaywallTrigger();
+  @override
+  State<_ResultPaywallTrigger> createState() => _ResultPaywallTriggerState();
+}
+
+class _ResultPaywallTriggerState extends State<_ResultPaywallTrigger> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      PaywallPage.showOnce(context, 'pw_shown_result', PaywallSource.result,
+          delay: const Duration(milliseconds: 1800));
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
 }

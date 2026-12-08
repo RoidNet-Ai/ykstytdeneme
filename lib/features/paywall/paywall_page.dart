@@ -1,27 +1,56 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/config/iap_config.dart';
+import '../../core/services/ad_service.dart';
 import '../../core/services/pro_service.dart';
+
+/// Where the paywall was opened from. Only picks the headline.
+enum PaywallSource { firstOpen, result, limit, locked, settings }
 
 /// Pro paywall: weekly / monthly / yearly subscriptions plus a one-time
 /// one-time support purchase. Prices always come from the store offering;
 /// when the store is unreachable (or keys are absent) the plans are hidden
 /// instead of showing invented prices.
 class PaywallPage extends StatefulWidget {
-  const PaywallPage({super.key});
+  const PaywallPage({super.key, this.source = PaywallSource.settings});
+
+  final PaywallSource source;
 
   /// Opens the paywall. Resolves to true when the user ends up with Pro.
-  static Future<bool> show(BuildContext context) async {
+  static Future<bool> show(BuildContext context,
+      {PaywallSource source = PaywallSource.settings}) async {
     await Navigator.of(context, rootNavigator: true).push<void>(
       MaterialPageRoute(
         fullscreenDialog: true,
-        builder: (_) => const PaywallPage(),
+        builder: (_) => PaywallPage(source: source),
       ),
     );
     return ProService.isPro;
+  }
+
+  /// Shows the paywall once per [flag] at a good moment (first open, first
+  /// result). Skips Pro users, and waits until the store plans can load so
+  /// nobody sees an empty paywall.
+  static Future<void> showOnce(
+    BuildContext context,
+    String flag,
+    PaywallSource source, {
+    Duration delay = Duration.zero,
+  }) async {
+    if (ProService.isPro || AdService.isTestEnv) return;
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getBool(flag) ?? false) return;
+    if (delay > Duration.zero) await Future<void>.delayed(delay);
+    if (!context.mounted || ProService.isPro) return;
+    final plans = await ProService.offering(IAPConfig.offeringDefault);
+    if (!context.mounted || plans == null) return;
+    await prefs.setBool(flag, true);
+    if (!context.mounted) return;
+    await PaywallPage.show(context, source: source);
   }
 
   @override
@@ -127,39 +156,30 @@ class _PaywallPageState extends State<PaywallPage> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           children: [
-            Icon(Icons.workspace_premium_rounded, size: 56, color: scheme.primary),
-            const SizedBox(height: 8),
-            Text(
-              'YKS TYT Deneme Pro',
-              textAlign: TextAlign.center,
-              style: Theme.of(context)
-                  .textTheme
-                  .headlineSmall
-                  ?.copyWith(fontWeight: FontWeight.w900),
-            ),
+            _Hero(source: widget.source),
             const SizedBox(height: 16),
-            for (final t in const [
-              'Sınırsız mini deneme (ücretsizde günde 1)',
-              'Geliştirmeye destek',
-              'Tüm derslerde tüm sorular ve açıklamalar',
-            ])
-              Padding(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                child: Row(children: [
-                  Icon(Icons.check_circle_rounded, color: scheme.primary, size: 20),
-                  const SizedBox(width: 10),
-                  Expanded(child: Text(t)),
-                ]),
-              ),
+            const _CompareCard(),
             const SizedBox(height: 16),
             if (_loading)
               const Center(child: CircularProgressIndicator())
             else if (plans.isEmpty)
-              const Card(
+              Card(
                 child: Padding(
-                  padding: EdgeInsets.all(16),
-                  child: Text(
-                    'Planlar şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.',
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    children: [
+                      const Text(
+                        'Planlar şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.',
+                      ),
+                      const SizedBox(height: 8),
+                      OutlinedButton(
+                        onPressed: () {
+                          setState(() => _loading = true);
+                          _load();
+                        },
+                        child: const Text('Tekrar dene'),
+                      ),
+                    ],
                   ),
                 ),
               )
@@ -243,6 +263,172 @@ class _PaywallPageState extends State<PaywallPage> {
                 ),
               ],
             ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+
+class _Hero extends StatelessWidget {
+  const _Hero({required this.source});
+  final PaywallSource source;
+
+  (String, String) get _copy {
+    switch (source) {
+      case PaywallSource.limit:
+        return (
+          'Bugünkü ücretsiz denemeni kullandın',
+          'Pro ile istediğin kadar mini deneme çöz, netlerini her gün yükselt.'
+        );
+      case PaywallSource.result:
+        return (
+          'Bir sonraki denemeye hazır mısın?',
+          'Pro ile sınırsız deneme çöz, yanlışlarından antrenman yap.'
+        );
+      case PaywallSource.locked:
+        return (
+          'Yanlışlarını Pro ile temizle',
+          'Yanlış yaptığın soruları tekrar çöz, zayıf noktalarını kapat.'
+        );
+      case PaywallSource.firstOpen:
+        return (
+          'YKS TYT için her şeyin kilidini aç',
+          'Ücretsiz sürümde tüm sorular açık. Pro, sınırları ve reklamları kaldırır.'
+        );
+      case PaywallSource.settings:
+        return (
+          'YKS TYT Deneme Pro',
+          'Sınırsız deneme, yanlışlarından antrenman ve tüm reklamları kaldırma.'
+        );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final (title, sub) = _copy;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(20, 24, 20, 24),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(24),
+        gradient: const LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [Color(0xFF2962FF), Color(0xFF1A237E)],
+        ),
+      ),
+      child: Column(
+        children: [
+          Container(
+            width: 64,
+            height: 64,
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.18),
+              shape: BoxShape.circle,
+            ),
+            child: const Icon(Icons.workspace_premium_rounded,
+                size: 36, color: Color(0xFFFFC857)),
+          ),
+          const SizedBox(height: 14),
+          Text(
+            title,
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+                color: Colors.white, fontSize: 22, fontWeight: FontWeight.w900),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            sub,
+            textAlign: TextAlign.center,
+            style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.88), fontSize: 14),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Free vs Pro, so the user sees exactly what the paid plan changes.
+class _CompareCard extends StatelessWidget {
+  const _CompareCard();
+
+  static const _rows = <(IconData, String, String, String)>[
+    (Icons.quiz_rounded, 'Soru çözümü ve açıklamalar', 'Tümü açık', 'Tümü açık'),
+    (Icons.timer_rounded, 'Mini deneme', 'Günde 1', 'Sınırsız'),
+    (Icons.replay_rounded, 'Yanlışlarımdan tekrar', 'Kilitli', 'Açık'),
+    (Icons.block_rounded, 'Reklamlar', 'Var', 'Tüm reklamlar kalkar'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final small = Theme.of(context)
+        .textTheme
+        .labelMedium
+        ?.copyWith(fontWeight: FontWeight.w800);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(14, 14, 14, 6),
+        child: Column(
+          children: [
+            Row(children: [
+              const Expanded(flex: 5, child: SizedBox()),
+              Expanded(flex: 3, child: Center(child: Text('Ücretsiz', style: small))),
+              Expanded(
+                flex: 3,
+                child: Center(
+                  child: Text('Pro',
+                      style: small?.copyWith(color: scheme.primary)),
+                ),
+              ),
+            ]),
+            const Divider(height: 16),
+            for (final r in _rows)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Row(children: [
+                  Expanded(
+                    flex: 5,
+                    child: Row(children: [
+                      Container(
+                        width: 32,
+                        height: 32,
+                        decoration: BoxDecoration(
+                          color: scheme.primaryContainer,
+                          borderRadius: BorderRadius.circular(10),
+                        ),
+                        child: Icon(r.$1, size: 18, color: scheme.primary),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(r.$2,
+                            style: const TextStyle(fontWeight: FontWeight.w700)),
+                      ),
+                    ]),
+                  ),
+                  Expanded(
+                    flex: 3,
+                    child: Center(
+                      child: Text(r.$3,
+                          textAlign: TextAlign.center,
+                          style: Theme.of(context).textTheme.bodySmall),
+                    ),
+                  ),
+                  Expanded(
+                    flex: 3,
+                    child: Center(
+                      child: Text(r.$4,
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w800,
+                              color: scheme.primary)),
+                    ),
+                  ),
+                ]),
+              ),
           ],
         ),
       ),

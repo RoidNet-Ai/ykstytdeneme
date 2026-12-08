@@ -71,26 +71,10 @@ class DenemePage extends StatelessWidget {
                           r.date.month == n.month &&
                           r.date.day == n.day).length;
                       if (today >= 1 && !ProService.isPro) {
-                        final go = await showDialog<bool>(
-                          context: context,
-                          builder: (c) => AlertDialog(
-                            title: const Text('Günlük ücretsiz deneme doldu'),
-                            content: const Text(
-                                'Ücretsiz sürümde günde 1 mini deneme çözebilirsin. Yarın yeniden çözebilir ya da Pro ile sınırsız deneme yapabilirsin.'),
-                            actions: [
-                              TextButton(
-                                onPressed: () => Navigator.pop(c, false),
-                                child: const Text('Yarın devam ederim'),
-                              ),
-                              FilledButton(
-                                onPressed: () => Navigator.pop(c, true),
-                                child: const Text('Planları gör'),
-                              ),
-                            ],
-                          ),
-                        );
-                        if (go != true || !context.mounted) return;
-                        if (!await PaywallPage.show(context)) return;
+                        if (!await PaywallPage.show(context,
+                            source: PaywallSource.limit)) {
+                          return;
+                        }
                       }
                       if (!context.mounted) return;
                       Navigator.of(context).push(
