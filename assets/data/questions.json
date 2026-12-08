@@ -270117,7 +270117,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "Dört çift. Doğru cevap: 8."
+  "explanation": "Örümcekler sekiz bacaklıdır; böceklerden (6 bacak) bu yönüyle ayrılırlar."
  },
  {
   "id": "fn3361",
@@ -270147,7 +270147,7 @@
    "Yengeç"
   ],
   "answer": 3,
-  "explanation": "Kabuklu. Doğru cevap: Salyangoz."
+  "explanation": "Salyangoz, vücudu yumuşak ve çoğunlukla kabuklu olan yumuşakçalara örnektir."
  },
  {
   "id": "fn3363",
@@ -270162,7 +270162,7 @@
    "Kelebek"
   ],
   "answer": 0,
-  "explanation": "Halkalı. Doğru cevap: Toprak solucanı."
+  "explanation": "Toprak solucanı, vücudu halkalara bölünmüş halkalı solucanlardandır."
  },
  {
   "id": "fn3364",
@@ -270177,7 +270177,7 @@
    "Denizanası"
   ],
   "answer": 4,
-  "explanation": "Sölenterat. Doğru cevap: Denizanası."
+  "explanation": "Denizanası omurgasız bir canlıdır. Kartal, kedi, balık ve kurbağa omurgalıdır."
  },
  {
   "id": "fn3365",
@@ -270222,7 +270222,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "Ortalama. Doğru cevap: 37."
+  "explanation": "Sağlıklı bir insanın vücut sıcaklığı yaklaşık 37 °C'dir."
  },
  {
   "id": "fn3368",
@@ -270237,7 +270237,7 @@
    "Köprücük"
   ],
   "answer": 1,
-  "explanation": "Femur. Doğru cevap: Uyluk kemiği."
+  "explanation": "İnsanda en uzun kemik uyluk kemiğidir."
  },
  {
   "id": "fn3369",
@@ -270252,7 +270252,7 @@
    "306"
   ],
   "answer": 1,
-  "explanation": "Yetişkin. Doğru cevap: 206."
+  "explanation": "Yetişkin bir insan iskeleti yaklaşık 206 kemikten oluşur."
  },
  {
   "id": "fn3370",
@@ -270267,7 +270267,7 @@
    "Yüzeyinde oksit tabakası oluşur"
   ],
   "answer": 4,
-  "explanation": "Al2O3. Doğru cevap: Yüzeyinde oksit tabakası oluşur."
+  "explanation": "Alüminyum yüzeyinde ince ve sıkı bir oksit (Al2O3) tabakası oluşturur; bu tabaka içerideki metali korur."
  },
  {
   "id": "fn3371",
@@ -270282,7 +270282,7 @@
    "Kuruluk"
   ],
   "answer": 1,
-  "explanation": "Korozyon. Doğru cevap: Nem ve oksijen."
+  "explanation": "Demir, nem ve oksijen birlikte bulunduğunda hızla paslanır."
  },
  {
   "id": "fn3372",
@@ -270297,7 +270297,7 @@
    "Plastik"
   ],
   "answer": 3,
-  "explanation": "Pas önler. Doğru cevap: Çinko kaplama."
+  "explanation": "Galvanizleme, demirin yüzeyinin çinko ile kaplanmasıdır; paslanmayı önler."
  },
  {
   "id": "fn3373",
@@ -270312,7 +270312,7 @@
    "Hareket ışığa"
   ],
   "answer": 3,
-  "explanation": "Redoks. Doğru cevap: Kimyasal enerji elektrik enerjisine."
+  "explanation": "Pil ve akülerde kimyasal enerji elektrik enerjisine dönüşür."
  },
  {
   "id": "fn3374",
@@ -270327,7 +270327,7 @@
    "Bakır yalnız"
   ],
   "answer": 0,
-  "explanation": "Kurşun-asit. Doğru cevap: Kurşun."
+  "explanation": "Kurşun-asit akülerinde elektrot olarak kurşun kullanılır."
  },
  {
   "id": "fn3375",
@@ -270342,7 +270342,7 @@
    "Odun"
   ],
   "answer": 1,
-  "explanation": "Polimer. Doğru cevap: Petrol."
+  "explanation": "Plastiklerin ana hammaddesi petrol ürünleridir."
  },
  {
   "id": "fn3376",
@@ -270357,7 +270357,7 @@
    "Metal"
   ],
   "answer": 3,
-  "explanation": "Zincir. Doğru cevap: Çok sayıda monomerin birleşmesiyle oluşan büyük molekül."
+  "explanation": "Polimer, çok sayıda küçük birimin (monomerin) birleşmesiyle oluşan büyük moleküldür."
  },
  {
   "id": "fn3377",
@@ -270372,7 +270372,7 @@
    "Nişasta"
   ],
   "answer": 2,
-  "explanation": "Yapay. Doğru cevap: PVC."
+  "explanation": "PVC (polivinil klorür) insan yapımı, yani sentetik bir polimerdir. Selüloz, protein ve nişasta doğaldır."
  },
  {
   "id": "fn3378",
@@ -270402,7 +270402,7 @@
    "Gliserol"
   ],
   "answer": 1,
-  "explanation": "Peptit bağı. Doğru cevap: Amino asit."
+  "explanation": "Proteinlerin yapı birimi amino asitlerdir."
  },
  {
   "id": "fn3380",
@@ -270417,7 +270417,7 @@
    "Vitamin"
   ],
   "answer": 0,
-  "explanation": "Trigliserit. Doğru cevap: Gliserol ve yağ asidi."
+  "explanation": "Yağlar, bir gliserol ve yağ asitlerinin birleşmesiyle oluşur."
  },
  {
   "id": "fn3381",
@@ -270432,7 +270432,7 @@
    "Amino asit"
   ],
   "answer": 2,
-  "explanation": "DNA, RNA. Doğru cevap: Nükleotit."
+  "explanation": "DNA ve RNA gibi nükleik asitlerin yapı birimi nükleotittir."
  },
  {
   "id": "fn3382",
@@ -270447,7 +270447,7 @@
    "Çözelti ısıtır"
   ],
   "answer": 1,
-  "explanation": "Yüzey aktif. Doğru cevap: Yüzey gerilimini düşürür."
+  "explanation": "Deterjanlar suyun yüzey gerilimini düşürür; böylece su yağlı kire daha iyi nüfuz eder."
  },
  {
   "id": "fn3383",
@@ -270492,7 +270492,7 @@
    "Kaybolur"
   ],
   "answer": 0,
-  "explanation": "Hız azalır. Doğru cevap: Normale yaklaşır."
+  "explanation": "Işık az yoğun ortamdan çok yoğun ortama geçerken yavaşlar ve normale yaklaşacak şekilde kırılır."
  },
  {
   "id": "fn3386",
@@ -270552,7 +270552,7 @@
    "Retina"
   ],
   "answer": 4,
-  "explanation": "Ağ tabaka. Doğru cevap: Retina."
+  "explanation": "Gözde görüntü, ışığa duyarlı hücreler taşıyan retina (ağ tabaka) üzerinde oluşur."
  },
  {
   "id": "fn3390",
@@ -270582,7 +270582,7 @@
    "Isı yalnız"
   ],
   "answer": 3,
-  "explanation": "Faraday. Doğru cevap: İndüksiyon akımı."
+  "explanation": "Manyetik alan içinde hareket eden iletkende indüksiyon akımı oluşur (Faraday yasası)."
  },
  {
   "id": "fn3392",
@@ -270612,7 +270612,7 @@
    "Alternatif akım"
   ],
   "answer": 4,
-  "explanation": "AC. Doğru cevap: Alternatif akım."
+  "explanation": "Transformatörler yalnızca alternatif akımla çalışır; çünkü değişen manyetik alan gerekir."
  },
  {
   "id": "fn3394",
@@ -270657,7 +270657,7 @@
    "Çekirdek"
   ],
   "answer": 3,
-  "explanation": "Kütle küçük. Doğru cevap: Elektron."
+  "explanation": "Elektronun kütlesi proton ve nötronun yaklaşık 1/1836'sı kadardır; en hafif parçacık elektrondur."
  },
  {
   "id": "fn3397",
@@ -270732,7 +270732,7 @@
    "Mide"
   ],
   "answer": 4,
-  "explanation": "Pepsin. Doğru cevap: Mide."
+  "explanation": "Proteinlerin kimyasal sindirimi midede pepsin enzimiyle başlar."
  },
  {
   "id": "fn3402",
@@ -270762,7 +270762,7 @@
    "Kolon"
   ],
   "answer": 0,
-  "explanation": "Duodenum. Doğru cevap: Oniki parmak bağırsağı."
+  "explanation": "İnce bağırsağın ilk bölümü oniki parmak bağırsağıdır."
  },
  {
   "id": "fn3404",
@@ -270777,7 +270777,7 @@
    "Hormon üretmek"
   ],
   "answer": 3,
-  "explanation": "Terleme. Doğru cevap: Vücut ısısını düzenlemek ve atık atmak."
+  "explanation": "Ter bezleri ter salgılar; terin buharlaşması vücut ısısını düzenler ve bir miktar atık atar."
  },
  {
   "id": "fn3405",
@@ -270792,7 +270792,7 @@
    "Rüzgar"
   ],
   "answer": 1,
-  "explanation": "UV. Doğru cevap: Güneş ışığı."
+  "explanation": "Deride D vitamini, güneş ışığındaki morötesi ışınların etkisiyle sentezlenir."
  },
  {
   "id": "fn3406",
@@ -270807,7 +270807,7 @@
    "Işığı retinaya odaklamak"
   ],
   "answer": 4,
-  "explanation": "Odaklama. Doğru cevap: Işığı retinaya odaklamak."
+  "explanation": "Göz merceği, gelen ışığı retina üzerinde odaklar."
  },
  {
   "id": "fn3407",
@@ -270822,7 +270822,7 @@
    "Kaburga, omur"
   ],
   "answer": 2,
-  "explanation": "Ses iletimi. Doğru cevap: Çekiç, örs, üzengi."
+  "explanation": "Orta kulakta çekiç, örs ve üzengi kemikçikleri bulunur; sesi iç kulağa iletirler."
  },
  {
   "id": "fn3408",
@@ -270867,7 +270867,7 @@
    "Sinir"
   ],
   "answer": 1,
-  "explanation": "Eklem bağı. Doğru cevap: Bağ."
+  "explanation": "İki kemiği birbirine bağlayan yapı bağdır."
  },
  {
   "id": "fn3411",
@@ -270882,7 +270882,7 @@
    "Bağ"
   ],
   "answer": 0,
-  "explanation": "Tendon. Doğru cevap: Kiriş."
+  "explanation": "Kası kemiğe bağlayan yapı kiriştir (tendon)."
  },
  {
   "id": "fn3412",
@@ -270897,7 +270897,7 @@
    "Biceps"
   ],
   "answer": 0,
-  "explanation": "İstemsiz. Doğru cevap: Mide ve bağırsak."
+  "explanation": "Düz kas mide, bağırsak ve damar gibi iç organların çeperinde bulunur."
  },
  {
   "id": "fn3413",
@@ -270912,7 +270912,7 @@
    "Bağırsak kası"
   ],
   "answer": 3,
-  "explanation": "İstemli. Doğru cevap: İskelet kası."
+  "explanation": "İskelet kasları çizgili kaslardır."
  },
  {
   "id": "fn3414",
@@ -270927,7 +270927,7 @@
    "Düz ve istemli"
   ],
   "answer": 1,
-  "explanation": "Özel yapı. Doğru cevap: Çizgili ve istemsiz."
+  "explanation": "Kalp kası çizgilidir, ancak istemsiz çalışır."
  },
  {
   "id": "fn3415",
@@ -270942,7 +270942,7 @@
    "Fetüs"
   ],
   "answer": 0,
-  "explanation": "Testis. Doğru cevap: Sperm."
+  "explanation": "Erkeğin üreme hücresi (gameti) spermdir."
  },
  {
   "id": "fn3416",
@@ -270957,7 +270957,7 @@
    "Yumurtalık"
   ],
   "answer": 4,
-  "explanation": "Over. Doğru cevap: Yumurtalık."
+  "explanation": "Yumurta hücresi kadında yumurtalıkta üretilir."
  },
  {
   "id": "fn3417",
@@ -270972,7 +270972,7 @@
    "Embriyo"
   ],
   "answer": 1,
-  "explanation": "2n. Doğru cevap: Zigot."
+  "explanation": "Sperm ile yumurtanın birleşmesiyle (döllenme) oluşan hücreye zigot denir."
  },
  {
   "id": "fn3418",
@@ -270987,7 +270987,7 @@
    "Anne ve bebek arasında madde alışverişi"
   ],
   "answer": 4,
-  "explanation": "Beslenme. Doğru cevap: Anne ve bebek arasında madde alışverişi."
+  "explanation": "Plasenta, anne ile bebek arasında besin, oksijen ve atık madde alışverişini sağlar."
  },
  {
   "id": "fn3419",
@@ -271002,7 +271002,7 @@
    "Östrojen"
   ],
   "answer": 1,
-  "explanation": "Testis. Doğru cevap: Testosteron."
+  "explanation": "Ergenlikte erkeğe özgü özellikleri testosteron hormonu geliştirir."
  },
  {
   "id": "fn3420",
@@ -271017,7 +271017,7 @@
    "Birleşme"
   ],
   "answer": 4,
-  "explanation": "Su oluşumu. Doğru cevap: Birleşme."
+  "explanation": "İki ya da daha fazla maddenin birleşip tek madde (su) oluşturduğu tepkimeye birleşme (sentez) denir."
  },
  {
   "id": "fn3421",
@@ -271032,7 +271032,7 @@
    "Nötrleşme"
   ],
   "answer": 1,
-  "explanation": "Elektroliz. Doğru cevap: Ayrışma."
+  "explanation": "Tek bir bileşiğin birden fazla maddeye ayrıldığı tepkime ayrışma (analiz) tepkimesidir."
  },
  {
   "id": "fn3422",
@@ -271062,7 +271062,7 @@
    "Azot"
   ],
   "answer": 2,
-  "explanation": "Yanıcı gaz. Doğru cevap: Hidrojen."
+  "explanation": "Aktif metaller asitle tepkimeye girip hidrojen gazı çıkarır."
  },
  {
   "id": "fn3424",
@@ -271077,7 +271077,7 @@
    "Metan"
   ],
   "answer": 2,
-  "explanation": "Kabarcık. Doğru cevap: Karbondioksit."
+  "explanation": "Karbonatlı bileşikler asitle tepkimeye girince karbondioksit gazı açığa çıkar."
  },
  {
   "id": "fn3425",
@@ -271107,7 +271107,7 @@
    "Oksijen"
   ],
   "answer": 2,
-  "explanation": "En hafif. Doğru cevap: Hidrojen."
+  "explanation": "Hidrojen yanıcıdır ve havadan hafiftir."
  },
  {
   "id": "fn3427",
@@ -271122,7 +271122,7 @@
    "Oksijen"
   ],
   "answer": 2,
-  "explanation": "Yanmaz. Doğru cevap: Helyum."
+  "explanation": "Helyum havadan hafiftir ve yanmaz; balonlar için güvenlidir. Hidrojen yanıcıdır."
  },
  {
   "id": "fn3428",
@@ -271152,7 +271152,7 @@
    "Argon"
   ],
   "answer": 2,
-  "explanation": "CO. Doğru cevap: Karbonmonoksit."
+  "explanation": "Karbonmonoksit (CO) renksiz, kokusuz ve zehirli bir gazdır; kanda oksijen taşınmasını engeller."
  },
  {
   "id": "fn3430",
@@ -271167,7 +271167,7 @@
    "HNO3"
   ],
   "answer": 1,
-  "explanation": "H2SO4. Doğru cevap: Sülfürik asit."
+  "explanation": "Kurşun-asit akülerinde elektrolit olarak sülfürik asit (H2SO4) kullanılır."
  },
  {
   "id": "fn3431",
@@ -271182,7 +271182,7 @@
    "Gliserin"
   ],
   "answer": 1,
-  "explanation": "Alkol. Doğru cevap: Etanol."
+  "explanation": "Kolonyanın ana maddesi etanoldür (etil alkol)."
  },
  {
   "id": "fn3432",
@@ -271197,7 +271197,7 @@
    "Benzin"
   ],
   "answer": 1,
-  "explanation": "Çözücü. Doğru cevap: Aseton."
+  "explanation": "Oje çıkarıcıların ana maddesi çözücü olan asetondur."
  },
  {
   "id": "fn3433",
@@ -271242,7 +271242,7 @@
    "Su kaynatmak"
   ],
   "answer": 1,
-  "explanation": "Tuz atılır. Doğru cevap: Buzlanmayı önlemek."
+  "explanation": "Karışımlarda donma noktası alçalır; bu özellikten yollardaki buzlanmayı önlemek için yararlanılır (tuzlama, antifriz)."
  },
  {
   "id": "fn3436",
@@ -271257,7 +271257,7 @@
    "Yoğunluğunu"
   ],
   "answer": 1,
-  "explanation": "Eylemsizlik. Doğru cevap: Hareket değişimine direnci."
+  "explanation": "Atalet kütlesi, bir cismin hareket durumundaki değişime gösterdiği direnci ölçer."
  },
  {
   "id": "fn3437",
@@ -271272,7 +271272,7 @@
    "Değişmez"
   ],
   "answer": 0,
-  "explanation": "a=F/m. Doğru cevap: Yarıya iner."
+  "explanation": "a = F/m olduğundan kütle iki katına çıkınca ivme yarıya iner."
  },
  {
   "id": "fn3438",
@@ -271287,7 +271287,7 @@
    "−2 m/s²"
   ],
   "answer": 0,
-  "explanation": "Δv/Δt. Doğru cevap: −4 m/s²."
+  "explanation": "a = (0 − 20) / 5 = −4 m/s². Eksi işareti yavaşlamayı gösterir."
  },
  {
   "id": "fn3439",
@@ -271302,7 +271302,7 @@
    "25 m/s"
   ],
   "answer": 3,
-  "explanation": "v=at. Doğru cevap: 10 m/s."
+  "explanation": "Durgun halden v = a·t = 2·5 = 10 m/s."
  },
  {
   "id": "fn3440",
@@ -271317,7 +271317,7 @@
    "10 m"
   ],
   "answer": 2,
-  "explanation": "x=vt. Doğru cevap: 60 m."
+  "explanation": "Sabit hızda yol x = v·t = 10·6 = 60 m."
  },
  {
   "id": "fn3441",
@@ -271332,7 +271332,7 @@
    "Dışarı"
   ],
   "answer": 3,
-  "explanation": "Çembere dik. Doğru cevap: Merkeze."
+  "explanation": "Merkezcil kuvvet, dairesel yörüngenin merkezine doğru yönelir."
  },
  {
   "id": "fn3442",
@@ -271347,7 +271347,7 @@
    "Kütle çekim"
   ],
   "answer": 4,
-  "explanation": "Merkezcil. Doğru cevap: Kütle çekim."
+  "explanation": "Uydu, Dünya ile arasındaki kütle çekim kuvvetinin etkisiyle yörüngede döner."
  },
  {
   "id": "fn3443",
@@ -271392,7 +271392,7 @@
    "F = x/k"
   ],
   "answer": 0,
-  "explanation": "Yay sabiti. Doğru cevap: F = k·x."
+  "explanation": "Hooke yasasına göre yayın uyguladığı kuvvet uzama miktarıyla orantılıdır: F = k·x."
  },
  {
   "id": "fn3446",
@@ -271422,7 +271422,7 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "Torricelli. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde açık hava basıncı 76 cm Hg'dir (1 atm)."
  },
  {
   "id": "fn3448",
