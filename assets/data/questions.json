@@ -26223,16 +26223,16 @@
   "id": "tr1749",
   "subject": "turkce",
   "topic": "Dil Bilgisi",
-  "q": "\"Başkan\" sözcüğü nasıl oluşmuştur?",
+  "q": "“Başkent” sözcüğü nasıl oluşmuştur?",
   "options": [
-   "Birleşme (baş + kan)",
+   "Birleşme (baş + kent)",
    "Türeme",
    "Kalıp",
    "Kısaltma",
    "Yansıma"
   ],
   "answer": 0,
-  "explanation": "İki kök. Doğru cevap: Birleşme (baş + kan)."
+  "explanation": "“Başkent”, iki ayrı kök sözcüğün (baş + kent) birleşmesiyle oluşmuştur; birleşik sözcüktür."
  },
  {
   "id": "tr1750",
@@ -32720,14 +32720,14 @@
   "topic": "Türkçe",
   "q": "Büyük ünlü uyumuna uymayan sözcük hangisidir?",
   "options": [
-   "Kalem",
+   "Kapı",
    "Okul",
    "Dağ",
    "Kitap",
    "Güneş"
   ],
   "answer": 3,
-  "explanation": "i-a. Doğru cevap: Kitap."
+  "explanation": "Kitap (i-a): ince ünlüden sonra kalın ünlü geldiği için büyük ünlü uyumuna uymaz. Diğerlerinde ünlüler aynı kalınlıktadır."
  },
  {
   "id": "tr2183",
@@ -157473,7 +157473,7 @@
   "id": "sb1957",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Türkiye Cumhuriyeti'nin ilk Millî Eğitim Bakanı kimdir?",
+  "q": "Köy Enstitüleri'nin kurulduğu dönemde (1940) Millî Eğitim Bakanı kimdir?",
   "options": [
    "Ziya Gökalp",
    "Hasan Ali Yücel",
@@ -157481,8 +157481,8 @@
    "Mustafa Necati",
    "Reşit Galip"
   ],
-  "answer": 2,
-  "explanation": "Eğitim. Doğru cevap: Hamdullah Suphi Tanrıöver."
+  "answer": 1,
+  "explanation": "Köy Enstitüleri 1940'ta Millî Eğitim Bakanı Hasan Ali Yücel döneminde kurulmuştur."
  },
  {
   "id": "sb1958",
@@ -159153,7 +159153,7 @@
   "id": "sb2069",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "Rus devletinin kurucusu sayılan topluluk hangisidir?",
+  "q": "Rus, Polonyalı ve Sırp halklarının ortak ata kökeni hangi topluluğa dayanır?",
   "options": [
    "Keltler",
    "Hunlar",
@@ -159162,7 +159162,7 @@
    "Cermenler"
   ],
   "answer": 2,
-  "explanation": "Slav. Doğru cevap: Slavlar."
+  "explanation": "Rus, Polonyalı ve Sırp halkları, Slav dil ailesinden gelen Slavlardandır."
  },
  {
   "id": "sb2070",
@@ -164643,7 +164643,7 @@
   "id": "sb2435",
   "subject": "sosyal",
   "topic": "Tarih",
-  "q": "İlk Türk-İslam devletlerinden Gazneliler'in kurucusu kimdir?",
+  "q": "Gazneli Devleti'nin en parlak dönemi hangi hükümdar zamanındadır?",
   "options": [
    "Sebüktekin",
    "Mahmud",
@@ -164651,8 +164651,8 @@
    "Mesud",
    "Alptekin"
   ],
-  "answer": 4,
-  "explanation": "Alptigin. Doğru cevap: Alptekin."
+  "answer": 1,
+  "explanation": "Gazneli Devleti en parlak dönemini Sultan Mahmud zamanında yaşamıştır; Hindistan seferleri bu dönemdedir."
  },
  {
   "id": "sb2436",
