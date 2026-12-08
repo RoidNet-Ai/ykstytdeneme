@@ -161352,7 +161352,7 @@
    "Moğollar"
   ],
   "answer": 4,
-  "explanation": "1243. Doğru cevap: Moğollar."
+  "explanation": "Kösedağ Savaşı (1243), Anadolu Selçuklu Devleti ile Moğollar arasında yapılmıştır."
  },
  {
   "id": "sb2216",
@@ -161367,7 +161367,7 @@
    "Yavuz"
   ],
   "answer": 3,
-  "explanation": "1526. Doğru cevap: Kanuni."
+  "explanation": "Mohaç Savaşı (1526) Kanuni Sultan Süleyman döneminde yapıldı; Macaristan'ın fethinin yolu açıldı."
  },
  {
   "id": "sb2217",
@@ -161382,7 +161382,7 @@
    "Turgut Reis"
   ],
   "answer": 3,
-  "explanation": "1538. Doğru cevap: Barbaros Hayreddin."
+  "explanation": "Preveze Deniz Savaşı'nı (1538) Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması kazandı."
  },
  {
   "id": "sb2218",
@@ -161397,7 +161397,7 @@
    "Divanü Lügat"
   ],
   "answer": 2,
-  "explanation": "Harita. Doğru cevap: Kitab-ı Bahriye."
+  "explanation": "Piri Reis, denizcilik bilgilerini ve haritaları içeren Kitab-ı Bahriye ile ünlüdür."
  },
  {
   "id": "sb2219",
@@ -161412,7 +161412,7 @@
    "Naima"
   ],
   "answer": 1,
-  "explanation": "Gezi. Doğru cevap: Evliya Çelebi."
+  "explanation": "Seyahatname, on yıllarca süren gezilerini anlatan Evliya Çelebi'nin eseridir."
  },
  {
   "id": "sb2220",
@@ -161427,7 +161427,7 @@
    "Yunus Emre"
   ],
   "answer": 1,
-  "explanation": "11. yy. Doğru cevap: Kaşgarlı Mahmud."
+  "explanation": "Divanü Lügati't-Türk, Türkçenin ilk sözlüğüdür ve Kaşgarlı Mahmud tarafından yazılmıştır."
  },
  {
   "id": "sb2221",
@@ -161442,7 +161442,7 @@
    "1920-1923"
   ],
   "answer": 1,
-  "explanation": "Balkan. Doğru cevap: 1912-1913."
+  "explanation": "Balkan Savaşları 1912-1913 yılları arasında yaşanmıştır."
  },
  {
   "id": "sb2222",
@@ -161472,7 +161472,7 @@
    "1919"
   ],
   "answer": 0,
-  "explanation": "30 Ekim. Doğru cevap: 1918."
+  "explanation": "Mondros Ateşkesi 30 Ekim 1918'de imzalanmıştır."
  },
  {
   "id": "sb2224",
@@ -161517,7 +161517,7 @@
    "Kant"
   ],
   "answer": 2,
-  "explanation": "Organon. Doğru cevap: Aristoteles."
+  "explanation": "Mantığın kurucusu Aristoteles kabul edilir; usavurma kurallarını ilk sistemli işleyen odur."
  },
  {
   "id": "sb2227",
@@ -161532,7 +161532,7 @@
    "Estetik"
   ],
   "answer": 2,
-  "explanation": "Etik. Doğru cevap: Etik."
+  "explanation": "Ahlak felsefesinin diğer adı etiktir."
  },
  {
   "id": "sb2228",
@@ -161547,7 +161547,7 @@
    "Ontoloji"
   ],
   "answer": 2,
-  "explanation": "Sanat. Doğru cevap: Estetik."
+  "explanation": "Güzellik ve sanatı inceleyen felsefe dalı estetiktir."
  },
  {
   "id": "sb2229",
@@ -161562,7 +161562,7 @@
    "Mantık"
   ],
   "answer": 1,
-  "explanation": "Bilgi. Doğru cevap: Epistemoloji."
+  "explanation": "Bilginin kaynağını, sınırlarını ve doğruluğunu inceleyen dal epistemolojidir (bilgi felsefesi)."
  },
  {
   "id": "sb2230",
@@ -161592,7 +161592,7 @@
    "Oruç"
   ],
   "answer": 2,
-  "explanation": "Arefe. Doğru cevap: Hac."
+  "explanation": "Kurban Bayramı, hac ibadetiyle ilgilidir; kurban kesme hac mevsiminde gerçekleşir."
  },
  {
   "id": "sb2232",
@@ -161607,7 +161607,7 @@
    "Taif"
   ],
   "answer": 3,
-  "explanation": "622. Doğru cevap: Medine."
+  "explanation": "Hz. Muhammed, Mekke'den Medine'ye hicret etmiştir."
  },
  {
   "id": "sb2233",
@@ -161622,7 +161622,7 @@
    "Marmara"
   ],
   "answer": 0,
-  "explanation": "Sert iklim. Doğru cevap: Doğu Anadolu."
+  "explanation": "Doğu Anadolu, Türkiye'de nüfus yoğunluğunun en düşük olduğu bölgedir."
  },
  {
   "id": "sb2234",
@@ -161637,7 +161637,7 @@
    "İzmir"
   ],
   "answer": 0,
-  "explanation": "1923. Doğru cevap: Ankara."
+  "explanation": "Türkiye'nin başkenti Ankara'dır; 13 Ekim 1923'te başkent ilan edilmiştir."
  },
  {
   "id": "sb2235",
@@ -161667,7 +161667,7 @@
    "Nil"
   ],
   "answer": 4,
-  "explanation": "Afrika. Doğru cevap: Nil."
+  "explanation": "Dünya'nın en uzun nehri genellikle Nil kabul edilir."
  },
  {
   "id": "sb2237",
@@ -161682,7 +161682,7 @@
    "Soğuk"
   ],
   "answer": 1,
-  "explanation": "Ekvatoral. Doğru cevap: Sıcak ve nemli."
+  "explanation": "Ekvator çevresinde yıl boyu yüksek sıcaklık ve bol yağış vardır; iklim sıcak ve nemlidir."
  },
  {
   "id": "sb2238",
@@ -161697,7 +161697,7 @@
    "1 hafta"
   ],
   "answer": 2,
-  "explanation": "365 gün. Doğru cevap: 1 yıl."
+  "explanation": "Dünya'nın Güneş çevresindeki bir turu yaklaşık 365 gün 6 saat, yani 1 yıl sürer."
  },
  {
   "id": "sb2239",
@@ -161712,7 +161712,7 @@
    "Yaklaşık 24 saat"
   ],
   "answer": 4,
-  "explanation": "Gece gündüz. Doğru cevap: Yaklaşık 24 saat."
+  "explanation": "Dünya'nın kendi ekseni etrafındaki dönüşü yaklaşık 24 saat sürer; gece ve gündüz bu yüzden oluşur."
  },
  {
   "id": "sb2240",
@@ -161727,7 +161727,7 @@
    "Ay'ın çekimi"
   ],
   "answer": 0,
-  "explanation": "23°27'. Doğru cevap: Eksen eğikliği ve Güneş çevresinde dönüş."
+  "explanation": "Mevsimler, Dünya'nın ekseninin eğik olması ve aynı eğiklikle Güneş çevresinde dolanması sonucu oluşur."
  },
  {
   "id": "sb2241",
@@ -161742,7 +161742,7 @@
    "Taş Devri"
   ],
   "answer": 3,
-  "explanation": "1453. Doğru cevap: Orta Çağ."
+  "explanation": "İstanbul'un fethiyle (1453) Orta Çağ kapanmıştır."
  },
  {
   "id": "sb2242",
@@ -161757,7 +161757,7 @@
    "Haçlı"
   ],
   "answer": 3,
-  "explanation": "1453. Doğru cevap: İstanbul'un fethi."
+  "explanation": "Yeni Çağ, İstanbul'un fethiyle (1453) başlatılır."
  },
  {
   "id": "sb2243",
@@ -161772,7 +161772,7 @@
    "1789"
   ],
   "answer": 4,
-  "explanation": "Yakın Çağ. Doğru cevap: 1789."
+  "explanation": "Fransız İhtilali 1789'da gerçekleşmiştir."
  },
  {
   "id": "sb2244",
@@ -161787,7 +161787,7 @@
    "İstanbul'un fethi"
   ],
   "answer": 2,
-  "explanation": "1789. Doğru cevap: Fransız İhtilali."
+  "explanation": "Yakın Çağ, Fransız İhtilali (1789) ile başlatılır."
  },
  {
   "id": "sb2245",
@@ -161802,7 +161802,7 @@
    "Barbaros"
   ],
   "answer": 1,
-  "explanation": "1492. Doğru cevap: Kristof Kolomb."
+  "explanation": "Amerika kıtasına 1492'de ulaşan denizci Kristof Kolomb'dur."
  },
  {
   "id": "sb2246",
@@ -161817,7 +161817,7 @@
    "Marco Polo"
   ],
   "answer": 3,
-  "explanation": "1498. Doğru cevap: Vasco da Gama."
+  "explanation": "Vasco da Gama, Ümit Burnu'nu dolaşarak Hindistan'a deniz yoluyla ulaşmıştır."
  },
  {
   "id": "sb2247",
@@ -161847,7 +161847,7 @@
    "1960"
   ],
   "answer": 0,
-  "explanation": "BM kararı. Doğru cevap: 1950."
+  "explanation": "Türkiye, Kore Savaşı'na 1950'de asker göndermiştir."
  },
  {
   "id": "sb2249",
@@ -161862,7 +161862,7 @@
    "1960"
   ],
   "answer": 2,
-  "explanation": "DP kuruldu. Doğru cevap: 1945-1946."
+  "explanation": "Çok partili hayata geçiş 1945-1946 yıllarında başlamıştır."
  },
  {
   "id": "sb2250",
@@ -161877,7 +161877,7 @@
    "İnönü"
   ],
   "answer": 1,
-  "explanation": "1946. Doğru cevap: Celal Bayar ve arkadaşları."
+  "explanation": "Demokrat Parti 1946'da Celal Bayar ve arkadaşları (Menderes, Koraltan, Köprülü) tarafından kuruldu."
  },
  {
   "id": "sb2251",
@@ -161892,7 +161892,7 @@
    "Hür"
   ],
   "answer": 3,
-  "explanation": "Menderes. Doğru cevap: Demokrat Parti."
+  "explanation": "1950 seçimini Demokrat Parti kazanmıştır."
  },
  {
   "id": "sb2252",
@@ -161922,7 +161922,7 @@
    "Aristo"
   ],
   "answer": 1,
-  "explanation": "Su. Doğru cevap: Thales."
+  "explanation": "İlk filozof olarak Miletli Thales kabul edilir."
  },
  {
   "id": "sb2254",
@@ -161937,7 +161937,7 @@
    "Ateş"
   ],
   "answer": 4,
-  "explanation": "Değişim. Doğru cevap: Ateş."
+  "explanation": "Herakleitos'a göre ilk madde (arkhe) ateştir."
  },
  {
   "id": "sb2255",
@@ -161952,7 +161952,7 @@
    "Ateş"
   ],
   "answer": 1,
-  "explanation": "Hava. Doğru cevap: Hava."
+  "explanation": "Anaksimenes'e göre ilk madde havadır."
  },
  {
   "id": "sb2256",
@@ -161967,7 +161967,7 @@
    "120"
   ],
   "answer": 2,
-  "explanation": "114. Doğru cevap: 114."
+  "explanation": "Kur'an-ı Kerim 114 sureden oluşur."
  },
  {
   "id": "sb2257",
@@ -161982,7 +161982,7 @@
    "99"
   ],
   "answer": 3,
-  "explanation": "30. Doğru cevap: 30."
+  "explanation": "Kur'an-ı Kerim 30 cüzdür."
  },
  {
   "id": "sb2258",
@@ -161997,7 +161997,7 @@
    "Bakara"
   ],
   "answer": 1,
-  "explanation": "Fatiha. Doğru cevap: Fatiha."
+  "explanation": "Kur'an'ın mushaftaki ilk suresi Fatiha'dır."
  },
  {
   "id": "sb2259",
@@ -162012,7 +162012,7 @@
    "Fatiha"
   ],
   "answer": 1,
-  "explanation": "Nas. Doğru cevap: Nas."
+  "explanation": "Kur'an'ın mushaftaki son suresi Nas'tır."
  },
  {
   "id": "sb2260",
@@ -162027,7 +162027,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "Beş. Doğru cevap: 5."
+  "explanation": "Farz olan namaz günde 5 vakittir: sabah, öğle, ikindi, akşam, yatsı."
  },
  {
   "id": "sb2261",
@@ -162042,7 +162042,7 @@
    "Emin"
   ],
   "answer": 2,
-  "explanation": "Doğrulayan. Doğru cevap: Sıddık."
+  "explanation": "Hz. Ebu Bekir'in lakabı Sıddık'tır."
  },
  {
   "id": "sb2262",
@@ -162057,7 +162057,7 @@
    "Sıddık"
   ],
   "answer": 1,
-  "explanation": "Ayıran. Doğru cevap: Faruk."
+  "explanation": "Hz. Ömer'in lakabı Faruk'tur."
  },
  {
   "id": "sb2263",
@@ -162087,7 +162087,7 @@
    "Yalnız kış"
   ],
   "answer": 3,
-  "explanation": "Bol. Doğru cevap: Her mevsim yağışlı."
+  "explanation": "Karadeniz ikliminde her mevsim yağış görülür."
  },
  {
   "id": "sb2265",
@@ -162102,7 +162102,7 @@
    "Soğuk ve kar yağışlı"
   ],
   "answer": 4,
-  "explanation": "İç bölgeler. Doğru cevap: Soğuk ve kar yağışlı."
+  "explanation": "Karasal iklimde kışlar soğuk ve kar yağışlıdır."
  },
  {
   "id": "sb2266",
@@ -162117,7 +162117,7 @@
    "Rize"
   ],
   "answer": 4,
-  "explanation": "Karadeniz. Doğru cevap: Rize."
+  "explanation": "Türkiye'de en fazla yağış alan il Rize'dir."
  },
  {
   "id": "sb2267",
@@ -162162,7 +162162,7 @@
    "Menteşe"
   ],
   "answer": 1,
-  "explanation": "Doğu-batı. Doğru cevap: Kuzey Anadolu Dağları."
+  "explanation": "Karadeniz kıyısı boyunca Kuzey Anadolu Dağları uzanır."
  },
  {
   "id": "sb2270",
@@ -162177,7 +162177,7 @@
    "Ağrı"
   ],
   "answer": 1,
-  "explanation": "Toros. Doğru cevap: Toroslar."
+  "explanation": "Akdeniz kıyısı boyunca Toros Dağları uzanır."
  },
  {
   "id": "sb2271",
@@ -162192,7 +162192,7 @@
    "Yok"
   ],
   "answer": 0,
-  "explanation": "Graben. Doğru cevap: Doğu-batı doğrultusunda."
+  "explanation": "Ege Bölgesi'nde dağlar kıyıya dik uzandığı için ovalar da doğu-batı doğrultusundadır."
  },
  {
   "id": "sb2272",
@@ -162207,7 +162207,7 @@
    "Karadeniz"
   ],
   "answer": 2,
-  "explanation": "Ege. Doğru cevap: Ege."
+  "explanation": "Gediz ve Büyük Menderes nehirleri Ege Denizi'ne dökülür."
  },
  {
   "id": "sb2273",
@@ -162222,7 +162222,7 @@
    "Hazar"
   ],
   "answer": 3,
-  "explanation": "Çukurova. Doğru cevap: Akdeniz."
+  "explanation": "Seyhan ve Ceyhan nehirleri Akdeniz'e dökülür."
  },
  {
   "id": "sb2274",
@@ -162237,7 +162237,7 @@
    "Hazar"
   ],
   "answer": 2,
-  "explanation": "Karadeniz. Doğru cevap: Karadeniz."
+  "explanation": "Kızılırmak Karadeniz'e dökülür."
  },
  {
   "id": "sb2275",
@@ -162252,7 +162252,7 @@
    "Basra Körfezi"
   ],
   "answer": 4,
-  "explanation": "Şattülarap. Doğru cevap: Basra Körfezi."
+  "explanation": "Fırat ve Dicle birleşerek Şattülarap adıyla Basra Körfezi'ne ulaşır."
  },
  {
   "id": "sb2276",
@@ -162282,7 +162282,7 @@
    "Fırat"
   ],
   "answer": 4,
-  "explanation": "Şanlıurfa. Doğru cevap: Fırat."
+  "explanation": "Atatürk Barajı Fırat Nehri üzerindedir."
  },
  {
   "id": "sb2278",
@@ -162297,7 +162297,7 @@
    "Dicle"
   ],
   "answer": 2,
-  "explanation": "Kırşehir. Doğru cevap: Kızılırmak."
+  "explanation": "Hirfanlı Barajı Kızılırmak üzerindedir."
  },
  {
   "id": "sb2279",
@@ -162342,7 +162342,7 @@
    "Alparslan ve Melikşah"
   ],
   "answer": 4,
-  "explanation": "Vezir. Doğru cevap: Alparslan ve Melikşah."
+  "explanation": "Nizamülmülk, Alparslan ve Melikşah'ın veziridir."
  },
  {
   "id": "sb2282",
@@ -162357,7 +162357,7 @@
    "Alparslan"
   ],
   "answer": 2,
-  "explanation": "Vezir. Doğru cevap: Nizamülmülk."
+  "explanation": "Nizamiye Medreselerini Vezir Nizamülmülk yaptırmıştır."
  },
  {
   "id": "sb2283",
@@ -162372,7 +162372,7 @@
    "Gıyaseddin"
   ],
   "answer": 1,
-  "explanation": "Konya. Doğru cevap: I. Alaeddin Keykubad."
+  "explanation": "Anadolu Selçuklu Devleti en parlak dönemini I. Alaeddin Keykubad zamanında yaşamıştır."
  },
  {
   "id": "sb2284",
@@ -162387,7 +162387,7 @@
    "Orhan"
   ],
   "answer": 1,
-  "explanation": "1299. Doğru cevap: Osman Bey."
+  "explanation": "Osmanlı Devleti'ni Osman Bey kurmuştur."
  },
  {
   "id": "sb2285",
@@ -162402,7 +162402,7 @@
    "Preveze"
   ],
   "answer": 2,
-  "explanation": "1516. Doğru cevap: Mercidabık."
+  "explanation": "Yavuz Sultan Selim, Memlükleri 1516'da Mercidabık Savaşı'nda yenmiştir."
  },
  {
   "id": "sb2286",
@@ -162432,7 +162432,7 @@
    "IV. Murad"
   ],
   "answer": 1,
-  "explanation": "Yeni ordu. Doğru cevap: III. Selim."
+  "explanation": "Nizam-ı Cedid ordusu III. Selim döneminde kurulmuştur."
  },
  {
   "id": "sb2288",
@@ -162447,7 +162447,7 @@
    "Tımar"
   ],
   "answer": 1,
-  "explanation": "1826. Doğru cevap: Yeniçeri Ocağı."
+  "explanation": "Vaka-i Hayriye (1826) ile Yeniçeri Ocağı kaldırılmıştır."
  },
  {
   "id": "sb2289",
