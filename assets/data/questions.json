@@ -287637,7 +287637,7 @@
    "Akım şiddeti"
   ],
   "answer": 4,
-  "explanation": "I=q/t. Doğru cevap: Akım şiddeti."
+  "explanation": "Birim zamanda iletkenin kesitinden geçen yük miktarına akım şiddeti denir (I = q/t)."
  },
  {
   "id": "fn4529",
@@ -287652,7 +287652,7 @@
    "Direnç"
   ],
   "answer": 1,
-  "explanation": "Volt. Doğru cevap: Gerilim."
+  "explanation": "İki nokta arasındaki potansiyel farkına gerilim denir."
  },
  {
   "id": "fn4530",
@@ -287667,7 +287667,7 @@
    "P = V−I"
   ],
   "answer": 1,
-  "explanation": "Watt. Doğru cevap: P = V·I."
+  "explanation": "Elektriksel güç P = V·I'dır."
  },
  {
   "id": "fn4531",
@@ -287682,7 +287682,7 @@
    "3"
   ],
   "answer": 3,
-  "explanation": "Toplam. Doğru cevap: 9."
+  "explanation": "Seri bağlamada dirençler toplanır: 3 + 6 = 9 Ω."
  },
  {
   "id": "fn4532",
@@ -287697,7 +287697,7 @@
    "48"
   ],
   "answer": 0,
-  "explanation": "I=V/R. Doğru cevap: 3."
+  "explanation": "I = V/R = 12/4 = 3 A."
  },
  {
   "id": "fn4533",
@@ -287712,7 +287712,7 @@
    "Direnç azaltır"
   ],
   "answer": 3,
-  "explanation": "Koruma. Doğru cevap: Aşırı akımda devreyi keser."
+  "explanation": "Sigorta, aşırı akım geçince devreyi keser."
  },
  {
   "id": "fn4534",
@@ -287727,7 +287727,7 @@
    "Gerilimi yükseltmek için"
   ],
   "answer": 1,
-  "explanation": "Güvenlik. Doğru cevap: Fazla yükü yere aktarmak için."
+  "explanation": "Topraklama, fazla yükü yere aktararak elektrik çarpmasını önler."
  },
  {
   "id": "fn4535",
@@ -287802,7 +287802,7 @@
    "İris"
   ],
   "answer": 3,
-  "explanation": "Retinada. Doğru cevap: Koni ve çubuk hücreleri."
+  "explanation": "Retinadaki koni ve çubuk hücreleri ışığa duyarlıdır."
  },
  {
   "id": "fn4540",
@@ -287847,7 +287847,7 @@
    "Karbon"
   ],
   "answer": 2,
-  "explanation": "Fe. Doğru cevap: Demir."
+  "explanation": "Demir geçiş metalidir (B grubu). Sodyum ve kalsiyum A grubu metali, alüminyum 3A, karbon ametaldir."
  },
  {
   "id": "fn4543",
@@ -287862,7 +287862,7 @@
    "Petrol"
   ],
   "answer": 1,
-  "explanation": "Fisyon. Doğru cevap: Uranyum."
+  "explanation": "Nükleer santrallerde yakıt olarak uranyum kullanılır."
  },
  {
   "id": "fn4544",
@@ -287892,7 +287892,7 @@
    "Yalnız elektron"
   ],
   "answer": 1,
-  "explanation": "A=Z+N. Doğru cevap: Proton + nötron sayısı."
+  "explanation": "Kütle numarası, proton ve nötron sayılarının toplamıdır."
  },
  {
   "id": "fn4546",
@@ -287907,7 +287907,7 @@
    "Kütle"
   ],
   "answer": 2,
-  "explanation": "Z. Doğru cevap: Proton sayısı."
+  "explanation": "Atom numarası, çekirdekteki proton sayısıdır."
  },
  {
   "id": "fn4547",
@@ -287922,7 +287922,7 @@
    "Proton ve nötron"
   ],
   "answer": 1,
-  "explanation": "Yük dengesi. Doğru cevap: Proton ve elektron."
+  "explanation": "Nötr atomda proton sayısı elektron sayısına eşittir."
  },
  {
   "id": "fn4548",
@@ -287937,7 +287937,7 @@
    "12"
   ],
   "answer": 2,
-  "explanation": "12−6. Doğru cevap: 6."
+  "explanation": "¹²C için Z = 6, A = 12; nötron sayısı 12 − 6 = 6'dır."
  },
  {
   "id": "fn4549",
@@ -287952,7 +287952,7 @@
    "40"
   ],
   "answer": 0,
-  "explanation": "20−2. Doğru cevap: 18."
+  "explanation": "Ca atomunda 20 elektron vardır; Ca²⁺ iyonu 2 elektron vermiştir: 18 elektron."
  },
  {
   "id": "fn4550",
@@ -287967,7 +287967,7 @@
    "35"
   ],
   "answer": 0,
-  "explanation": "17+1. Doğru cevap: 18."
+  "explanation": "Cl atomunda 17 elektron vardır; Cl⁻ bir elektron almıştır: 18 elektron."
  },
  {
   "id": "fn4551",
@@ -287982,7 +287982,7 @@
    "Van der Waals yalnız"
   ],
   "answer": 1,
-  "explanation": "Çift bağ. Doğru cevap: Kovalent bağ."
+  "explanation": "O2 molekülünde iki ametal atomu elektron ortaklaşır; bağ kovalenttir."
  },
  {
   "id": "fn4552",
@@ -288012,7 +288012,7 @@
    "–CHO"
   ],
   "answer": 2,
-  "explanation": "Hidroksil. Doğru cevap: –OH."
+  "explanation": "Alkoller hidroksil (–OH) grubu içerir."
  },
  {
   "id": "fn4554",
@@ -288027,7 +288027,7 @@
    "–OH"
   ],
   "answer": 0,
-  "explanation": "Asetik asit. Doğru cevap: –COOH."
+  "explanation": "Karboksilik asitler karboksil (–COOH) grubu içerir."
  },
  {
   "id": "fn4555",
@@ -288042,7 +288042,7 @@
    "92"
   ],
   "answer": 3,
-  "explanation": "Haploit. Doğru cevap: 23."
+  "explanation": "Eşey hücreleri mayozla oluşur ve 23 kromozom taşır (n)."
  },
  {
   "id": "fn4556",
@@ -288087,7 +288087,7 @@
    "Değişmez"
   ],
   "answer": 4,
-  "explanation": "2n → 2n. Doğru cevap: Değişmez."
+  "explanation": "Mitozda kromozom sayısı değişmez; ana hücre ile yavru hücreler aynı sayıdadır."
  },
  {
   "id": "fn4559",
@@ -288132,7 +288132,7 @@
    "Meme"
   ],
   "answer": 2,
-  "explanation": "Dişi gonad. Doğru cevap: Yumurtalık (ovaryum)."
+  "explanation": "Yumurta hücresi yumurtalıkta (ovaryum) üretilir."
  },
  {
   "id": "fn4562",
@@ -288207,7 +288207,7 @@
    "İnsülin"
   ],
   "answer": 1,
-  "explanation": "Pankreas. Doğru cevap: Glukagon."
+  "explanation": "Glukagon, kandaki şekeri yükseltir; insülin düşürür."
  },
  {
   "id": "fn4567",
@@ -288222,7 +288222,7 @@
    "Akson→gövde→dendrit"
   ],
   "answer": 0,
-  "explanation": "Tek yönlü. Doğru cevap: Dendrit→gövde→akson."
+  "explanation": "Uyarı dendrit → hücre gövdesi → akson yönünde iletilir."
  },
  {
   "id": "fn4568",
@@ -288237,7 +288237,7 @@
    "Antikorlar"
   ],
   "answer": 1,
-  "explanation": "Asetilkolin. Doğru cevap: Nörotransmitterler."
+  "explanation": "Sinapslarda nörotransmitter denen kimyasal taşıyıcılar uyarıyı iletir."
  },
  {
   "id": "fn4569",
@@ -288252,7 +288252,7 @@
    "Volt"
   ],
   "answer": 1,
-  "explanation": "Hz. Doğru cevap: Hertz."
+  "explanation": "Frekansın birimi hertzdir (Hz)."
  },
  {
   "id": "fn4570",
@@ -288297,7 +288297,7 @@
    "Aydınlatma"
   ],
   "answer": 3,
-  "explanation": "Röntgen. Doğru cevap: Kemik görüntüleme."
+  "explanation": "X ışınları kemik gibi yapıların görüntülenmesinde kullanılır."
  },
  {
   "id": "fn4573",
@@ -288327,7 +288327,7 @@
    "Kızıl ötesi"
   ],
   "answer": 1,
-  "explanation": "UV. Doğru cevap: Mor ötesi (UV)."
+  "explanation": "Cildi bronzlaştıran ve yakabilen ışın mor ötesidir (UV)."
  },
  {
   "id": "fn4575",
@@ -288447,7 +288447,7 @@
    "Hubble"
   ],
   "answer": 1,
-  "explanation": "1610. Doğru cevap: Galileo."
+  "explanation": "Teleskopla Jüpiter'in uydularını gözleyen bilim insanı Galileo'dur."
  },
  {
   "id": "fn4583",
@@ -288462,7 +288462,7 @@
    "Einstein"
   ],
   "answer": 4,
-  "explanation": "E=mc². Doğru cevap: Einstein."
+  "explanation": "Görelilik kuramını Einstein ortaya atmıştır."
  },
  {
   "id": "fn4584",
@@ -288477,7 +288477,7 @@
    "Basınç"
   ],
   "answer": 2,
-  "explanation": "Einstein. Doğru cevap: Kütle-enerji eşdeğerliği."
+  "explanation": "E = mc² kütle ile enerjinin eşdeğer olduğunu gösterir."
  },
  {
   "id": "fn4585",
@@ -288522,7 +288522,7 @@
    "Metan"
   ],
   "answer": 3,
-  "explanation": "Yanmaz. Doğru cevap: Helyum."
+  "explanation": "Helyum yanmaz ve havadan hafiftir; bu yüzden balonlarda güvenle kullanılır. Hidrojen yanıcıdır."
  },
  {
   "id": "fn4588",
@@ -288537,7 +288537,7 @@
    "Hidrojen"
   ],
   "answer": 2,
-  "explanation": "2:1. Doğru cevap: Oksijen."
+  "explanation": "Suyun elektrolizinde anotta (+) oksijen, katotta (−) hidrojen toplanır."
  },
  {
   "id": "fn4589",
@@ -288567,7 +288567,7 @@
    "Azalır yalnız"
   ],
   "answer": 2,
-  "explanation": "Ekzotermik. Doğru cevap: Enerji açığa çıkar."
+  "explanation": "Kimyasal bağlar oluşurken enerji açığa çıkar."
  },
  {
   "id": "fn4591",
@@ -288582,7 +288582,7 @@
    "Boyutuyla"
   ],
   "answer": 1,
-  "explanation": "Sabit değer. Doğru cevap: Erime ve kaynama noktasıyla."
+  "explanation": "Saf maddelerin erime ve kaynama noktaları sabittir; saflık bununla anlaşılır."
  },
  {
   "id": "fn4592",
@@ -288597,7 +288597,7 @@
    "HNO3"
   ],
   "answer": 1,
-  "explanation": "H2SO4. Doğru cevap: Sülfürik asit."
+  "explanation": "Akülerde seyreltik sülfürik asit (H2SO4) kullanılır."
  },
  {
   "id": "fn4593",
@@ -288612,7 +288612,7 @@
    "7'den küçük"
   ],
   "answer": 0,
-  "explanation": "Bazik. Doğru cevap: 7'den büyük."
+  "explanation": "Sabunlu su baziktir; pH değeri 7'den büyüktür."
  },
  {
   "id": "fn4594",
@@ -288627,7 +288627,7 @@
    "7'den küçük"
   ],
   "answer": 4,
-  "explanation": "Asidik. Doğru cevap: 7'den küçük."
+  "explanation": "Limon suyu asidiktir; pH değeri 7'den küçüktür."
  },
  {
   "id": "fn4595",
@@ -288642,7 +288642,7 @@
    "0"
   ],
   "answer": 0,
-  "explanation": "Nötr. Doğru cevap: 7."
+  "explanation": "25°C'de saf suyun pH değeri 7'dir."
  },
  {
   "id": "fn4596",
@@ -288657,7 +288657,7 @@
    "CO2"
   ],
   "answer": 0,
-  "explanation": "H2. Doğru cevap: Hidrojen."
+  "explanation": "Aktif metaller asitlerle tepkimeye girince hidrojen gazı açığa çıkar."
  },
  {
   "id": "fn4597",
@@ -288672,7 +288672,7 @@
    "Hidrojen"
   ],
   "answer": 3,
-  "explanation": "Köpürme. Doğru cevap: Karbondioksit."
+  "explanation": "CaCO3 + 2HCl → CaCl2 + H2O + CO2. Karbondioksit çıkar."
  },
  {
   "id": "fn4598",
@@ -288687,7 +288687,7 @@
    "Oksijen"
   ],
   "answer": 3,
-  "explanation": "CaCO3. Doğru cevap: Karbondioksit."
+  "explanation": "CO2, kireç suyunu CaCO3 çökeleği oluşturarak bulandırır."
  },
  {
   "id": "fn4599",
@@ -288702,7 +288702,7 @@
    "Amonyak"
   ],
   "answer": 1,
-  "explanation": "H2 + O2. Doğru cevap: Su."
+  "explanation": "2H2 + O2 → 2H2O. Hidrojen yanınca su oluşur."
  },
  {
   "id": "fn4600",
@@ -288762,7 +288762,7 @@
    "Kış uykusu"
   ],
   "answer": 4,
-  "explanation": "Ayı, yarasa. Doğru cevap: Kış uykusu."
+  "explanation": "Kışın uyuyan hayvanlar kış uykusuna yatar."
  },
  {
   "id": "fn4604",
@@ -288777,7 +288777,7 @@
    "Hareket"
   ],
   "answer": 0,
-  "explanation": "Uyum. Doğru cevap: Canlının çevreye uyumu."
+  "explanation": "Adaptasyon, canlının yaşadığı çevreye uyum sağlamasıdır."
  },
  {
   "id": "fn4605",
@@ -288807,7 +288807,7 @@
    "Hızlı koşma"
   ],
   "answer": 2,
-  "explanation": "Yalıtım. Doğru cevap: Soğuktan korunma."
+  "explanation": "Kalın yağ tabakası kutup ayısını soğuktan korur."
  },
  {
   "id": "fn4607",
@@ -288822,7 +288822,7 @@
    "Şeker"
   ],
   "answer": 3,
-  "explanation": "Enerji. Doğru cevap: Yağ."
+  "explanation": "Devenin hörgücünde yağ depolanır."
  },
  {
   "id": "fn4608",
@@ -288912,7 +288912,7 @@
    "Glikoz ve galaktoz"
   ],
   "answer": 0,
-  "explanation": "Çay şekeri. Doğru cevap: Glikoz ve fruktoz."
+  "explanation": "Sakkaroz bir glikoz ve bir fruktozdan oluşur."
  },
  {
   "id": "fn4614",
@@ -288927,7 +288927,7 @@
    "Glikoz ve galaktoz"
   ],
   "answer": 4,
-  "explanation": "Süt şekeri. Doğru cevap: Glikoz ve galaktoz."
+  "explanation": "Laktoz bir glikoz ve bir galaktozdan oluşur."
  },
  {
   "id": "fn4615",
@@ -288942,7 +288942,7 @@
    "Voltmetre"
   ],
   "answer": 1,
-  "explanation": "km/h. Doğru cevap: Hız göstergesi."
+  "explanation": "Hız ölçer araç, hız göstergesidir (spidometre)."
  },
  {
   "id": "fn4616",
@@ -288957,7 +288957,7 @@
    "152"
   ],
   "answer": 1,
-  "explanation": "1 atm. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde hava basıncı yaklaşık 76 cm Hg'dir."
  },
  {
   "id": "fn4617",
@@ -289002,7 +289002,7 @@
    "Basınç artar, kaynama noktası yükselir"
   ],
   "answer": 4,
-  "explanation": "Daha sıcak. Doğru cevap: Basınç artar, kaynama noktası yükselir."
+  "explanation": "Düdüklü tencerede basınç artar, suyun kaynama noktası yükselir; yemek daha sıcakta, daha çabuk pişer."
  },
  {
   "id": "fn4620",
@@ -289047,7 +289047,7 @@
    "Yarısı"
   ],
   "answer": 1,
-  "explanation": "Düzlem ayna. Doğru cevap: Cisim ayna uzaklığına eşit."
+  "explanation": "Düzlem aynada görüntü, aynanın arkasında cismin aynaya uzaklığı kadar uzaktadır."
  },
  {
   "id": "fn4623",
@@ -289062,7 +289062,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "360/90−1. Doğru cevap: 3."
+  "explanation": "n = 360/α − 1 = 360/90 − 1 = 3 görüntü."
  },
  {
   "id": "fn4624",
@@ -289077,7 +289077,7 @@
    "7"
   ],
   "answer": 0,
-  "explanation": "360/60−1. Doğru cevap: 5."
+  "explanation": "n = 360/60 − 1 = 5 görüntü."
  },
  {
   "id": "fn4625",
@@ -289122,7 +289122,7 @@
    "Etil alkol"
   ],
   "answer": 4,
-  "explanation": "Alkol. Doğru cevap: Etil alkol."
+  "explanation": "Alkol lambasında etil alkol yanar."
  },
  {
   "id": "fn4628",
@@ -289137,7 +289137,7 @@
    "Azot"
   ],
   "answer": 1,
-  "explanation": "CO. Doğru cevap: Karbonmonoksit."
+  "explanation": "Eksik yanmada zehirli karbonmonoksit (CO) oluşabilir."
  },
  {
   "id": "fn4629",
@@ -289152,7 +289152,7 @@
    "Hidrojen"
   ],
   "answer": 0,
-  "explanation": "CO. Doğru cevap: Karbonmonoksit."
+  "explanation": "Soba zehirlenmesine karbonmonoksit neden olur; kanda oksijenin yerini tutar."
  },
  {
   "id": "fn4630",
@@ -289167,7 +289167,7 @@
    "Neon"
   ],
   "answer": 0,
-  "explanation": "CH4. Doğru cevap: Metan."
+  "explanation": "Metan (CH4) bir sera gazıdır; azot, argon, helyum ve neon değildir."
  },
  {
   "id": "fn4631",
@@ -289182,7 +289182,7 @@
    "Biyokütle"
   ],
   "answer": 2,
-  "explanation": "Tükenir. Doğru cevap: Kömür."
+  "explanation": "Kömür bir fosil yakıttır; rüzgâr, güneş, jeotermal ve biyokütle yenilenebilirdir."
  },
  {
   "id": "fn4632",
