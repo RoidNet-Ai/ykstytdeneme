@@ -241047,7 +241047,7 @@
    "16"
   ],
   "answer": 0,
-  "explanation": "17 + 1 = 18. Doğru cevap: 18."
+  "explanation": "Cl atomunun 17 elektronu vardır. Cl⁻ iyonu 1 elektron almıştır: 17 + 1 = 18 elektron."
  },
  {
   "id": "fn1423",
@@ -241062,7 +241062,7 @@
    "9"
   ],
   "answer": 1,
-  "explanation": "11 − 1 = 10. Doğru cevap: 10."
+  "explanation": "Na atomunun 11 elektronu vardır. Na⁺ iyonu 1 elektron vermiştir: 11 − 1 = 10 elektron."
  },
  {
   "id": "fn1424",
@@ -241077,7 +241077,7 @@
    "9"
   ],
   "answer": 3,
-  "explanation": "8 + 2 = 10. Doğru cevap: 10."
+  "explanation": "O atomunun 8 elektronu vardır. O²⁻ iyonu 2 elektron almıştır: 8 + 2 = 10 elektron."
  },
  {
   "id": "fn1425",
@@ -241347,7 +241347,7 @@
    "Artar"
   ],
   "answer": 4,
-  "explanation": "R = ρ·L/A. Doğru cevap: Artar."
+  "explanation": "Direnç R = ρ · L / A formülüyle bulunur. Uzunluk (L) ile doğru orantılı olduğundan iletken uzadıkça direnç artar."
  },
  {
   "id": "fn1443",
@@ -241392,7 +241392,7 @@
    "12"
   ],
   "answer": 4,
-  "explanation": "3+4+5 = 12. Doğru cevap: 12."
+  "explanation": "Seri bağlı dirençlerin eşdeğeri toplamdır: 3 + 4 + 5 = 12 Ω."
  },
  {
   "id": "fn1446",
@@ -241407,7 +241407,7 @@
    "72"
   ],
   "answer": 2,
-  "explanation": "I = 12/6. Doğru cevap: 2."
+  "explanation": "Ohm yasasına göre I = V / R = 12 / 6 = 2 A."
  },
  {
   "id": "fn1447",
@@ -241662,7 +241662,7 @@
    "17"
   ],
   "answer": 3,
-  "explanation": "23+16+1=40. Doğru cevap: 40."
+  "explanation": "NaOH'nin mol kütlesi atom kütlelerinin toplamıdır: 23 + 16 + 1 = 40 g/mol."
  },
  {
   "id": "fn1464",
@@ -241677,7 +241677,7 @@
    "64"
   ],
   "answer": 1,
-  "explanation": "2+32+64=98. Doğru cevap: 98."
+  "explanation": "H₂SO₄'te 2 H, 1 S ve 4 O vardır: 2 · 1 + 32 + 4 · 16 = 2 + 32 + 64 = 98 g/mol."
  },
  {
   "id": "fn1465",
@@ -241692,7 +241692,7 @@
    "36"
   ],
   "answer": 3,
-  "explanation": "1+35,5=36,5. Doğru cevap: 36,5."
+  "explanation": "HCl'nin mol kütlesi 1 + 35,5 = 36,5 g/mol."
  },
  {
   "id": "fn1466",
@@ -241707,7 +241707,7 @@
    "17"
   ],
   "answer": 4,
-  "explanation": "14+3=17. Doğru cevap: 17."
+  "explanation": "NH₃'te 1 N ve 3 H vardır: 14 + 3 · 1 = 17 g/mol."
  },
  {
   "id": "fn1467",
@@ -241722,7 +241722,7 @@
    "40"
   ],
   "answer": 4,
-  "explanation": "24+16=40. Doğru cevap: 40."
+  "explanation": "MgO'nun mol kütlesi 24 + 16 = 40 g/mol."
  },
  {
   "id": "fn1468",
@@ -241752,7 +241752,7 @@
    "0,5"
   ],
   "answer": 4,
-  "explanation": "M = 2/4. Doğru cevap: 0,5."
+  "explanation": "Molarite M = mol sayısı / çözelti hacmi = 2 / 4 = 0,5 M."
  },
  {
   "id": "fn1470",
@@ -241767,7 +241767,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "M = 0,5/1. Doğru cevap: 0,5."
+  "explanation": "Molarite M = mol sayısı / çözelti hacmi = 0,5 / 1 = 0,5 M."
  },
  {
   "id": "fn1471",
@@ -242157,7 +242157,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "T = 1/4. Doğru cevap: 0,25."
+  "explanation": "Periyot frekansın tersidir: T = 1 / f = 1 / 4 = 0,25 saniye."
  },
  {
   "id": "fn1497",
@@ -242397,7 +242397,7 @@
    "Nitrik asit"
   ],
   "answer": 3,
-  "explanation": "HCl'dir. Doğru cevap: Hidroklorik asit."
+  "explanation": "Tuz ruhu, hidroklorik asidin (HCl) ticari adıdır."
  },
  {
   "id": "fn1513",
@@ -242412,7 +242412,7 @@
    "Asetik asit"
   ],
   "answer": 0,
-  "explanation": "HNO₃'tür. Doğru cevap: Nitrik asit."
+  "explanation": "Kezzap, nitrik asidin (HNO₃) ticari adıdır."
  },
  {
   "id": "fn1514",
@@ -242427,7 +242427,7 @@
    "Karbonik asit"
   ],
   "answer": 3,
-  "explanation": "H₂SO₄'tür. Doğru cevap: Sülfürik asit."
+  "explanation": "Zaçyağı, sülfürik asidin (H₂SO₄) ticari adıdır."
  },
  {
   "id": "fn1515",
@@ -242877,7 +242877,7 @@
    "Şekerli"
   ],
   "answer": 1,
-  "explanation": "HCl içerir. Doğru cevap: Asidik."
+  "explanation": "Mide özsuyu hidroklorik asit (HCl) içerir. Asit içeren çözeltilerin pH değeri 7'den küçüktür, yani asidiktir."
  },
  {
   "id": "fn1545",
@@ -243222,7 +243222,7 @@
    "Hızı"
   ],
   "answer": 2,
-  "explanation": "P = W/t. Doğru cevap: Gücü."
+  "explanation": "Güç, birim zamanda yapılan iştir: P = W / t."
  },
  {
   "id": "fn1568",
@@ -243252,7 +243252,7 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "kilo = 1000. Doğru cevap: 1000."
+  "explanation": "Kilo öneki 1000 demektir; 1 kilowatt = 1000 watt'tır."
  },
  {
   "id": "fn1570",
@@ -243267,7 +243267,7 @@
    "100"
   ],
   "answer": 3,
-  "explanation": "mega = 10⁶. Doğru cevap: 1 000 000."
+  "explanation": "Mega öneki 10⁶ (bir milyon) demektir; 1 megawatt = 1 000 000 watt'tır."
  },
  {
   "id": "fn1571",
@@ -243972,7 +243972,7 @@
    "Kütle x hız"
   ],
   "answer": 0,
-  "explanation": "W = F x d. Doğru cevap: Kuvvet x yol."
+  "explanation": "Kuvvet yönünde yapılan iş, kuvvet ile yolun çarpımıdır: W = F · x."
  },
  {
   "id": "fn1618",
@@ -244287,7 +244287,7 @@
    "Kütle / ivme"
   ],
   "answer": 3,
-  "explanation": "F = m.a. Doğru cevap: Kütle x ivme."
+  "explanation": "Newton'un ikinci yasasına göre net kuvvet, kütle ile ivmenin çarpımına eşittir: F = m · a."
  },
  {
   "id": "fn1639",
@@ -244722,7 +244722,7 @@
    "I + R"
   ],
   "answer": 3,
-  "explanation": "V = I.R. Doğru cevap: I x R."
+  "explanation": "Ohm yasasına göre gerilim, akım ile direncin çarpımına eşittir: V = I · R."
  },
  {
   "id": "fn1668",
@@ -245142,7 +245142,7 @@
    "Kuvveti"
   ],
   "answer": 1,
-  "explanation": "Eğim hızdır. Doğru cevap: Hızı."
+  "explanation": "Konum-zaman grafiğinde doğrunun eğimi (Δx / Δt) hızı verir."
  },
  {
   "id": "fn1696",
@@ -245337,7 +245337,7 @@
    "Kalsiyum karbonat"
   ],
   "answer": 4,
-  "explanation": "CaCO3. Doğru cevap: Kalsiyum karbonat."
+  "explanation": "Kireç taşının ana bileşeni kalsiyum karbonattır (CaCO₃)."
  },
  {
   "id": "fn1709",
@@ -245817,7 +245817,7 @@
    "8A"
   ],
   "answer": 1,
-  "explanation": "Mg, Ca gibi. Doğru cevap: 2A."
+  "explanation": "Toprak alkali metaller (Be, Mg, Ca, Sr, Ba, Ra) periyodik tablonun 2A grubunda yer alır."
  },
  {
   "id": "fn1741",
@@ -246522,7 +246522,7 @@
    "11"
   ],
   "answer": 0,
-  "explanation": "W = F.x. Doğru cevap: 30."
+  "explanation": "İş W = F · x = 6 · 5 = 30 J."
  },
  {
   "id": "fn1788",
@@ -246537,7 +246537,7 @@
    "720"
   ],
   "answer": 3,
-  "explanation": "P = W/t. Doğru cevap: 5."
+  "explanation": "Güç P = W / t = 60 / 12 = 5 W."
  },
  {
   "id": "fn1789",
@@ -246567,7 +246567,7 @@
    "40"
   ],
   "answer": 1,
-  "explanation": "Ep = m.g.h. Doğru cevap: 120."
+  "explanation": "Potansiyel enerji Ep = m · g · h = 4 · 10 · 3 = 120 J."
  },
  {
   "id": "fn1791",
@@ -246582,7 +246582,7 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "m = d.V. Doğru cevap: 15."
+  "explanation": "Kütle m = d · V = 3 · 5 = 15 g."
  },
  {
   "id": "fn1792",
@@ -246597,7 +246597,7 @@
    "4"
   ],
   "answer": 4,
-  "explanation": "I = V/R. Doğru cevap: 4."
+  "explanation": "Ohm yasasına göre I = V / R = 20 / 5 = 4 A."
  },
  {
   "id": "fn1793",
@@ -246642,7 +246642,7 @@
    "0,02"
   ],
   "answer": 1,
-  "explanation": "F = P.A. Doğru cevap: 200."
+  "explanation": "Kuvvet F = P · A = 100 · 2 = 200 N."
  },
  {
   "id": "fn1796",
@@ -246657,7 +246657,7 @@
    "45"
   ],
   "answer": 2,
-  "explanation": "P = F/A. Doğru cevap: 10."
+  "explanation": "Basınç P = F / A = 50 / 5 = 10 Pa."
  },
  {
   "id": "fn1797",
@@ -246687,7 +246687,7 @@
    "54"
   ],
   "answer": 4,
-  "explanation": "3 x 18 = 54. Doğru cevap: 54."
+  "explanation": "H₂O'nun mol kütlesi 2 · 1 + 16 = 18 g/mol'dür. 3 mol için kütle 3 · 18 = 54 g."
  },
  {
   "id": "fn1799",
@@ -246987,7 +246987,7 @@
    "8000"
   ],
   "answer": 3,
-  "explanation": "P = W/t. Doğru cevap: 5."
+  "explanation": "Güç P = W / t = 200 / 40 = 5 W."
  },
  {
   "id": "fn1819",
@@ -247002,7 +247002,7 @@
    "9"
   ],
   "answer": 2,
-  "explanation": "Ep = m.g.h. Doğru cevap: 200."
+  "explanation": "Potansiyel enerji Ep = m · g · h = 5 · 10 · 4 = 200 J."
  },
  {
   "id": "fn1820",
@@ -247017,7 +247017,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "I = V/R. Doğru cevap: 3."
+  "explanation": "Ohm yasasına göre I = V / R = 30 / 10 = 3 A."
  },
  {
   "id": "fn1821",
@@ -247062,7 +247062,7 @@
    "0,05"
   ],
   "answer": 3,
-  "explanation": "P = F/A. Doğru cevap: 20."
+  "explanation": "Basınç P = F / A = 80 / 4 = 20 Pa."
  },
  {
   "id": "fn1824",
@@ -247077,7 +247077,7 @@
    "8,3"
   ],
   "answer": 2,
-  "explanation": "F = P.A. Doğru cevap: 300."
+  "explanation": "Kuvvet F = P · A = 50 · 6 = 300 N."
  },
  {
   "id": "fn1825",
@@ -247092,7 +247092,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "v = a.t. Doğru cevap: 20."
+  "explanation": "İlk hız sıfır olduğundan v = a · t = 4 · 5 = 20 m/s."
  },
  {
   "id": "fn1826",
@@ -247107,7 +247107,7 @@
    "3,3"
   ],
   "answer": 0,
-  "explanation": "v = g.t. Doğru cevap: 30."
+  "explanation": "Serbest düşmede ilk hız sıfırdır; v = g · t = 10 · 3 = 30 m/s."
  },
  {
   "id": "fn1827",
@@ -247122,7 +247122,7 @@
    "20"
   ],
   "answer": 3,
-  "explanation": "2 x 40 = 80. Doğru cevap: 80."
+  "explanation": "NaOH'nin mol kütlesi 23 + 16 + 1 = 40 g/mol'dür. 2 mol için kütle 2 · 40 = 80 g."
  },
  {
   "id": "fn1828",
@@ -247137,7 +247137,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "36 / 18 = 2. Doğru cevap: 2."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 36 / 18 = 2 mol."
  },
  {
   "id": "fn1829",
@@ -247377,7 +247377,7 @@
    "1,25"
   ],
   "answer": 0,
-  "explanation": "v = a.t. Doğru cevap: 20."
+  "explanation": "İlk hız sıfır olduğundan v = a · t = 5 · 4 = 20 m/s."
  },
  {
   "id": "fn1845",
@@ -247392,7 +247392,7 @@
    "113"
   ],
   "answer": 0,
-  "explanation": "x = 340 x 3. Doğru cevap: 1020."
+  "explanation": "Sabit hızlı harekette yol x = v · t = 340 · 3 = 1020 m."
  },
  {
   "id": "fn1846",
@@ -247422,7 +247422,7 @@
    "87,75"
   ],
   "answer": 2,
-  "explanation": "3 x 58,5. Doğru cevap: 175,5."
+  "explanation": "NaCl'nin mol kütlesi 23 + 35,5 = 58,5 g/mol'dür. 3 mol için kütle 3 · 58,5 = 175,5 g."
  },
  {
   "id": "fn1848",
@@ -247437,7 +247437,7 @@
    "6"
   ],
   "answer": 0,
-  "explanation": "90/18. Doğru cevap: 5."
+  "explanation": "Mol sayısı n = kütle / mol kütlesi = 90 / 18 = 5 mol."
  },
  {
   "id": "fn1849",
@@ -247482,7 +247482,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "N = A - Z. Doğru cevap: 8."
+  "explanation": "Nötron sayısı kütle numarası ile atom numarasının farkıdır: N = A − Z = 16 − 8 = 8."
  },
  {
   "id": "fn1852",
@@ -247497,7 +247497,7 @@
    "14"
   ],
   "answer": 2,
-  "explanation": "14 - 6 = 8. Doğru cevap: 8."
+  "explanation": "Nötron sayısı N = A − Z = 14 − 6 = 8."
  },
  {
   "id": "fn1853",
@@ -247722,7 +247722,7 @@
    "0,2"
   ],
   "answer": 1,
-  "explanation": "q = I.t. Doğru cevap: 20."
+  "explanation": "Yük q = I · t = 2 · 10 = 20 C."
  },
  {
   "id": "fn1868",
@@ -247767,7 +247767,7 @@
    "16"
   ],
   "answer": 1,
-  "explanation": "1,5 x 32. Doğru cevap: 48."
+  "explanation": "O₂'nin mol kütlesi 2 · 16 = 32 g/mol'dür. 1,5 mol için kütle 1,5 · 32 = 48 g."
  },
  {
   "id": "fn1871",
@@ -247782,7 +247782,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "64/32. Doğru cevap: 2."
+  "explanation": "O₂'nin mol kütlesi 32 g/mol'dür. Mol sayısı n = 64 / 32 = 2 mol."
  },
  {
   "id": "fn1872",
@@ -247797,7 +247797,7 @@
    "44,8"
   ],
   "answer": 0,
-  "explanation": "0,5 x 22,4. Doğru cevap: 11,2."
+  "explanation": "Normal şartlarda (NŞA) 1 mol gaz 22,4 L hacim kaplar. 0,5 mol için hacim 0,5 · 22,4 = 11,2 L."
  },
  {
   "id": "fn1873",
@@ -248052,7 +248052,7 @@
    "0,2"
   ],
   "answer": 1,
-  "explanation": "I = q/t. Doğru cevap: 5."
+  "explanation": "Akım şiddeti I = q / t = 30 / 6 = 5 A."
  },
  {
   "id": "fn1890",
