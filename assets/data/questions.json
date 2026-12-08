@@ -280167,7 +280167,7 @@
    "Hız"
   ],
   "answer": 3,
-  "explanation": "Newton. Doğru cevap: Momentum."
+  "explanation": "İtme (impuls) momentumdaki değişime eşittir: I = F·Δt = Δp."
  },
  {
   "id": "fn4031",
@@ -280182,7 +280182,7 @@
    "Sabit"
   ],
   "answer": 0,
-  "explanation": "İvmeli. Doğru cevap: Artar."
+  "explanation": "Serbest bırakılan cismin hızı, ivme (g) nedeniyle zamanla artar."
  },
  {
   "id": "fn4032",
@@ -280212,7 +280212,7 @@
    "İnterfaz"
   ],
   "answer": 0,
-  "explanation": "Son evre. Doğru cevap: Telofaz."
+  "explanation": "Telofazda çekirdek zarı yeniden oluşur ve kromozomlar açılır."
  },
  {
   "id": "fn4034",
@@ -280227,7 +280227,7 @@
    "Anafaz"
   ],
   "answer": 1,
-  "explanation": "İlk evre. Doğru cevap: Profaz."
+  "explanation": "Profazda kromozomlar kısalıp kalınlaşarak belirginleşir."
  },
  {
   "id": "fn4035",
@@ -280257,7 +280257,7 @@
    "Patlama"
   ],
   "answer": 1,
-  "explanation": "Zar çöker. Doğru cevap: Boğumlanma ile."
+  "explanation": "Hayvan hücresinde sitoplazma boğumlanarak bölünür; bitkide hücre plağı oluşur."
  },
  {
   "id": "fn4037",
@@ -280272,7 +280272,7 @@
    "Protein yapısı"
   ],
   "answer": 3,
-  "explanation": "2003. Doğru cevap: DNA baz dizisini."
+  "explanation": "İnsan Genom Projesi, insan DNA'sındaki baz dizisini çıkarmıştır."
  },
  {
   "id": "fn4038",
@@ -280302,7 +280302,7 @@
    "Zar"
   ],
   "answer": 0,
-  "explanation": "Çekirdekte. Doğru cevap: DNA ve protein içeren yapı."
+  "explanation": "Kromozom, DNA ve proteinlerden oluşan, kalıtım bilgisini taşıyan yapıdır."
  },
  {
   "id": "fn4040",
@@ -280317,7 +280317,7 @@
    "44"
   ],
   "answer": 3,
-  "explanation": "23 çift. Doğru cevap: 46."
+  "explanation": "İnsanın vücut hücrelerinde 46 kromozom (23 çift) bulunur."
  },
  {
   "id": "fn4041",
@@ -280332,7 +280332,7 @@
    "Amitoz"
   ],
   "answer": 3,
-  "explanation": "n. Doğru cevap: Mayoz."
+  "explanation": "Gametler (eşey hücreleri) mayoz bölünmeyle oluşur."
  },
  {
   "id": "fn4042",
@@ -280347,7 +280347,7 @@
    "Çiçekli bitkide döllenme"
   ],
   "answer": 3,
-  "explanation": "Klon. Doğru cevap: Bakterinin ikiye bölünmesi."
+  "explanation": "Bakterinin ikiye bölünmesi eşeysiz üremedir; döllenme yoktur."
  },
  {
   "id": "fn4043",
@@ -280362,7 +280362,7 @@
    "Memeli"
   ],
   "answer": 0,
-  "explanation": "Eşeysiz. Doğru cevap: Hidra, maya."
+  "explanation": "Tomurcuklanma hidra ve mayada görülür."
  },
  {
   "id": "fn4044",
@@ -280377,7 +280377,7 @@
    "Beslenme"
   ],
   "answer": 3,
-  "explanation": "Planarya. Doğru cevap: Kaybedilen parçanın yenilenmesi."
+  "explanation": "Rejenerasyon, kaybedilen vücut parçasının yenilenmesidir."
  },
  {
   "id": "fn4045",
@@ -280407,7 +280407,7 @@
    "Pupa"
   ],
   "answer": 1,
-  "explanation": "Solungaçlı. Doğru cevap: İribaş."
+  "explanation": "Kurbağanın larvasına iribaş denir."
  },
  {
   "id": "fn4047",
@@ -280422,7 +280422,7 @@
    "Kök"
   ],
   "answer": 0,
-  "explanation": "Gametler. Doğru cevap: Çiçek."
+  "explanation": "Bitkilerde eşeyli üreme organı çiçektir."
  },
  {
   "id": "fn4048",
@@ -280437,7 +280437,7 @@
    "Polonyum"
   ],
   "answer": 0,
-  "explanation": "Plumbum. Doğru cevap: Kurşun."
+  "explanation": "Pb kurşunun sembolüdür (Latince plumbum)."
  },
  {
   "id": "fn4049",
@@ -280452,7 +280452,7 @@
    "Fransiyum"
   ],
   "answer": 3,
-  "explanation": "Ferrum. Doğru cevap: Demir."
+  "explanation": "Fe demirin sembolüdür (Latince ferrum)."
  },
  {
   "id": "fn4050",
@@ -280467,7 +280467,7 @@
    "Argon"
   ],
   "answer": 2,
-  "explanation": "Aurum. Doğru cevap: Altın."
+  "explanation": "Au altının sembolüdür (Latince aurum)."
  },
  {
   "id": "fn4051",
@@ -280482,7 +280482,7 @@
    "Gümüş"
   ],
   "answer": 4,
-  "explanation": "Argentum. Doğru cevap: Gümüş."
+  "explanation": "Ag gümüşün sembolüdür (Latince argentum)."
  },
  {
   "id": "fn4052",
@@ -280497,7 +280497,7 @@
    "Azot"
   ],
   "answer": 2,
-  "explanation": "Natrium. Doğru cevap: Sodyum."
+  "explanation": "Na sodyumun sembolüdür (Latince natrium)."
  },
  {
   "id": "fn4053",
@@ -280512,7 +280512,7 @@
    "Kalsiyum"
   ],
   "answer": 3,
-  "explanation": "Kalium. Doğru cevap: Potasyum."
+  "explanation": "K potasyumun sembolüdür (Latince kalium)."
  },
  {
   "id": "fn4054",
@@ -280527,7 +280527,7 @@
    "Kobalt"
   ],
   "answer": 1,
-  "explanation": "Cuprum. Doğru cevap: Bakır."
+  "explanation": "Cu bakırın sembolüdür (Latince cuprum)."
  },
  {
   "id": "fn4055",
@@ -280542,7 +280542,7 @@
    "Helyum"
   ],
   "answer": 1,
-  "explanation": "Hydrargyrum. Doğru cevap: Cıva."
+  "explanation": "Hg cıvanın sembolüdür (Latince hydrargyrum)."
  },
  {
   "id": "fn4056",
@@ -280557,7 +280557,7 @@
    "Silisyum"
   ],
   "answer": 3,
-  "explanation": "Stannum. Doğru cevap: Kalay."
+  "explanation": "Sn kalayın sembolüdür (Latince stannum)."
  },
  {
   "id": "fn4057",
@@ -280572,7 +280572,7 @@
    "Zirkonyum"
   ],
   "answer": 0,
-  "explanation": "Galvaniz. Doğru cevap: Çinko."
+  "explanation": "Zn çinkonun sembolüdür."
  },
  {
   "id": "fn4058",
@@ -280587,7 +280587,7 @@
    "Nikel"
   ],
   "answer": 4,
-  "explanation": "Madeni para. Doğru cevap: Nikel."
+  "explanation": "Ni nikelin sembolüdür."
  },
  {
   "id": "fn4059",
@@ -280602,7 +280602,7 @@
    "Kalsiyum"
   ],
   "answer": 4,
-  "explanation": "Kemik. Doğru cevap: Kalsiyum."
+  "explanation": "Ca kalsiyumun sembolüdür."
  },
  {
   "id": "fn4060",
@@ -280617,7 +280617,7 @@
    "Karbon"
   ],
   "answer": 0,
-  "explanation": "Cl. Doğru cevap: Klor."
+  "explanation": "Cl klorun sembolüdür."
  },
  {
   "id": "fn4061",
@@ -280632,7 +280632,7 @@
    "Potasyum"
   ],
   "answer": 1,
-  "explanation": "P. Doğru cevap: Fosfor."
+  "explanation": "P fosforun sembolüdür."
  },
  {
   "id": "fn4062",
@@ -280647,7 +280647,7 @@
    "Kükürt"
   ],
   "answer": 4,
-  "explanation": "S. Doğru cevap: Kükürt."
+  "explanation": "S kükürdün sembolüdür."
  },
  {
   "id": "fn4063",
@@ -280662,7 +280662,7 @@
    "Helyum"
   ],
   "answer": 4,
-  "explanation": "He. Doğru cevap: Helyum."
+  "explanation": "He helyumun sembolüdür."
  },
  {
   "id": "fn4064",
@@ -280677,7 +280677,7 @@
    "Arsenik"
   ],
   "answer": 3,
-  "explanation": "Soygaz. Doğru cevap: Argon."
+  "explanation": "Ar argonun sembolüdür."
  },
  {
   "id": "fn4065",
@@ -280692,7 +280692,7 @@
    "Lawrensiyum"
   ],
   "answer": 0,
-  "explanation": "Pil. Doğru cevap: Lityum."
+  "explanation": "Li lityumun sembolüdür."
  },
  {
   "id": "fn4066",
@@ -280707,7 +280707,7 @@
    "Zayıf"
   ],
   "answer": 0,
-  "explanation": "Koherent. Doğru cevap: Tek renkli ve eş fazlı."
+  "explanation": "Lazer ışığı tek renkli, eş fazlı ve dar bir demet hâlindedir."
  },
  {
   "id": "fn4067",
@@ -280722,7 +280722,7 @@
    "Boyama"
   ],
   "answer": 0,
-  "explanation": "Kemik. Doğru cevap: Tıbbi görüntüleme."
+  "explanation": "X ışınları vücudun içini görüntülemek için tıpta kullanılır."
  },
  {
   "id": "fn4068",
@@ -280737,7 +280737,7 @@
    "Isıtır"
   ],
   "answer": 0,
-  "explanation": "Bronzlaşma. Doğru cevap: Cildi yakabilir."
+  "explanation": "Ultraviyole ışın fazla maruz kalındığında cildi yakabilir."
  },
  {
   "id": "fn4069",
@@ -280752,7 +280752,7 @@
    "Ses"
   ],
   "answer": 3,
-  "explanation": "Termal. Doğru cevap: Isı yayılımı."
+  "explanation": "Kızılötesi ışınlar ısı yayılımıyla ilişkilidir."
  },
  {
   "id": "fn4070",
@@ -280767,7 +280767,7 @@
    "Gama"
   ],
   "answer": 3,
-  "explanation": "Su molekülü. Doğru cevap: Mikrodalga."
+  "explanation": "Mikrodalga fırın, adından anlaşılacağı gibi mikrodalga kullanır."
  },
  {
   "id": "fn4071",
@@ -280782,7 +280782,7 @@
    "Değişken"
   ],
   "answer": 3,
-  "explanation": "c. Doğru cevap: Işık hızıyla."
+  "explanation": "Elektromanyetik dalgalar boşlukta ışık hızıyla (yaklaşık 3·10⁸ m/s) yayılır."
  },
  {
   "id": "fn4072",
@@ -280842,7 +280842,7 @@
    "Artar"
   ],
   "answer": 0,
-  "explanation": "Ters kare. Doğru cevap: Azalır."
+  "explanation": "Işığın şiddeti kaynaktan uzaklaştıkça azalır (uzaklığın karesiyle ters orantılıdır)."
  },
  {
   "id": "fn4076",
@@ -280857,7 +280857,7 @@
    "Düz ve sanal"
   ],
   "answer": 2,
-  "explanation": "Küçük delik. Doğru cevap: Ters ve gerçek."
+  "explanation": "İğne deliği kamerasında oluşan görüntü ters ve gerçektir."
  },
  {
   "id": "fn4077",
@@ -280902,7 +280902,7 @@
    "2:2"
   ],
   "answer": 1,
-  "explanation": "Mendel. Doğru cevap: 1 AA : 2 Aa : 1 aa."
+  "explanation": "Aa × Aa çaprazında 1 AA : 2 Aa : 1 aa elde edilir."
  },
  {
   "id": "fn4080",
@@ -280947,7 +280947,7 @@
    "Ölüm"
   ],
   "answer": 2,
-  "explanation": "Mendel 2. Doğru cevap: Farklı genler bağımsız ayrılır."
+  "explanation": "Bağımsız dağılım ilkesine göre farklı kromozomlardaki genler birbirinden bağımsız ayrılır."
  },
  {
   "id": "fn4083",
@@ -280962,7 +280962,7 @@
    "AB"
   ],
   "answer": 3,
-  "explanation": "ii×ii. Doğru cevap: 0."
+  "explanation": "Kan grubu 0 olanlar ii genotipindedir; ikisinin çocuğu da ii, yani 0 olur."
  },
  {
   "id": "fn4084",
@@ -280977,7 +280977,7 @@
    "Guatr"
   ],
   "answer": 3,
-  "explanation": "Antikor. Doğru cevap: Eritroblastozis fetalis."
+  "explanation": "Rh− annenin Rh+ bebeği, ikinci gebelikte eritroblastozis fetalis (yenidoğan kansızlığı) riskini doğurur."
  },
  {
   "id": "fn4085",
@@ -280992,7 +280992,7 @@
    "Sıcaklığa"
   ],
   "answer": 3,
-  "explanation": "Çiçeklenme. Doğru cevap: Gün uzunluğuna."
+  "explanation": "Fotoperiyodizm, bitkinin gün uzunluğuna (ışıklı ve karanlık süre) verdiği tepkidir."
  },
  {
   "id": "fn4086",
@@ -281007,7 +281007,7 @@
    "Çiçek rengi"
   ],
   "answer": 3,
-  "explanation": "Uç tomurcuk. Doğru cevap: Bitki büyümesi (boy uzaması)."
+  "explanation": "Oksin bitkinin boyca uzamasını sağlar."
  },
  {
   "id": "fn4087",
@@ -281022,7 +281022,7 @@
    "Bitkinin ışığa yönelmesi"
   ],
   "answer": 4,
-  "explanation": "Işık. Doğru cevap: Bitkinin ışığa yönelmesi."
+  "explanation": "Fototropizma, bitkinin ışığa yönelmesidir."
  },
  {
   "id": "fn4088",
@@ -281037,7 +281037,7 @@
    "Bitkinin yer çekimine tepkisi"
   ],
   "answer": 4,
-  "explanation": "Kök aşağı. Doğru cevap: Bitkinin yer çekimine tepkisi."
+  "explanation": "Jeotropizma, bitkinin yer çekimine tepkisidir; kök aşağı, gövde yukarı büyür."
  },
  {
   "id": "fn4089",
@@ -281052,7 +281052,7 @@
    "Dokunma"
   ],
   "answer": 0,
-  "explanation": "Kök. Doğru cevap: Bitkinin suya yönelmesi."
+  "explanation": "Hidrotropizma, bitkinin (özellikle kökün) suya yönelmesidir."
  },
  {
   "id": "fn4090",
@@ -281067,7 +281067,7 @@
    "Fototropizma"
   ],
   "answer": 0,
-  "explanation": "Polen tüpü. Doğru cevap: Kemotropizma."
+  "explanation": "Kimyasal uyaranlara yönelmeye kemotropizma denir."
  },
  {
   "id": "fn4091",
@@ -281082,7 +281082,7 @@
    "Hidrotropizma"
   ],
   "answer": 2,
-  "explanation": "Sarmaşık. Doğru cevap: Tigmotropizma."
+  "explanation": "Dokunmaya yönelmeye tigmotropizma denir (sarmaşıkların tutunması)."
  },
  {
   "id": "fn4092",
@@ -281097,7 +281097,7 @@
    "Adrenalin"
   ],
   "answer": 0,
-  "explanation": "Bitki. Doğru cevap: Etilen ve absisik asit."
+  "explanation": "Yaprak dökümü etilen ve absisik asit hormonlarıyla ilişkilidir."
  },
  {
   "id": "fn4093",
@@ -281112,7 +281112,7 @@
    "Absisik asit"
   ],
   "answer": 0,
-  "explanation": "Gaz. Doğru cevap: Etilen."
+  "explanation": "Meyvelerin olgunlaşmasını etilen hızlandırır."
  },
  {
   "id": "fn4094",
@@ -281127,7 +281127,7 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "Z=1. Doğru cevap: 1."
+  "explanation": "Hidrojen atomunun 1 protonu ve 1 elektronu vardır."
  },
  {
   "id": "fn4095",
@@ -281142,7 +281142,7 @@
    "3"
   ],
   "answer": 3,
-  "explanation": "Z=2. Doğru cevap: 2."
+  "explanation": "Helyumun atom numarası 2'dir; 2 protonu vardır."
  },
  {
   "id": "fn4096",
@@ -281157,7 +281157,7 @@
    "1,2"
   ],
   "answer": 3,
-  "explanation": "Z=3. Doğru cevap: 2,1."
+  "explanation": "Lityum (Z=3) için elektron dizilimi 2, 1'dir."
  },
  {
   "id": "fn4097",
@@ -281172,7 +281172,7 @@
    "2,2"
   ],
   "answer": 4,
-  "explanation": "Z=4. Doğru cevap: 2,2."
+  "explanation": "Berilyum (Z=4) için elektron dizilimi 2, 2'dir."
  },
  {
   "id": "fn4098",
@@ -281187,7 +281187,7 @@
    "2,6"
   ],
   "answer": 3,
-  "explanation": "Z=10. Doğru cevap: 2,8."
+  "explanation": "Neon (Z=10) için elektron dizilimi 2, 8'dir."
  },
  {
   "id": "fn4099",
@@ -281202,7 +281202,7 @@
    "2,8,6"
   ],
   "answer": 0,
-  "explanation": "Z=18. Doğru cevap: 2,8,8."
+  "explanation": "Argon (Z=18) için elektron dizilimi 2, 8, 8'dir."
  },
  {
   "id": "fn4100",
@@ -281217,7 +281217,7 @@
    "2,6"
   ],
   "answer": 3,
-  "explanation": "Z=9. Doğru cevap: 2,7."
+  "explanation": "Flor (Z=9) için elektron dizilimi 2, 7'dir."
  },
  {
   "id": "fn4101",
