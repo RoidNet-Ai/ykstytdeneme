@@ -319437,7 +319437,7 @@
    "100"
   ],
   "answer": 1,
-  "explanation": "4°C'de. Doğru cevap: 1."
+  "explanation": "Suyun yoğunluğu 1 g/cm³'tür."
  },
  {
   "id": "fn6649",
@@ -319452,7 +319452,7 @@
    "Sıfırdır"
   ],
   "answer": 0,
-  "explanation": "Yüzer. Doğru cevap: Küçüktür."
+  "explanation": "Buzun yoğunluğu sudan küçüktür; bu yüzden buz suyun üstünde yüzer."
  },
  {
   "id": "fn6650",
@@ -319677,7 +319677,7 @@
    "Guanin"
   ],
   "answer": 1,
-  "explanation": "RNA'ya özgü. Doğru cevap: Urasil."
+  "explanation": "DNA'da adenin, timin, guanin ve sitozin bulunur; urasil RNA'ya özgüdür."
  },
  {
   "id": "fn6665",
@@ -319692,7 +319692,7 @@
    "Sitozin"
   ],
   "answer": 3,
-  "explanation": "DNA'ya özgü. Doğru cevap: Timin."
+  "explanation": "RNA'da timin yerine urasil bulunur."
  },
  {
   "id": "fn6666",
@@ -319707,7 +319707,7 @@
    "44"
   ],
   "answer": 2,
-  "explanation": "23 çift. Doğru cevap: 46."
+  "explanation": "İnsan vücut hücrelerinde 46 (23 çift) kromozom vardır."
  },
  {
   "id": "fn6667",
@@ -319722,7 +319722,7 @@
    "48"
   ],
   "answer": 0,
-  "explanation": "Yarıya iner. Doğru cevap: 23."
+  "explanation": "Üreme hücreleri (gametler) yarıya indirgenmiş 23 kromozom taşır."
  },
  {
   "id": "fn6668",
@@ -319812,7 +319812,7 @@
    "Farklı alellere sahip olma"
   ],
   "answer": 1,
-  "explanation": "AA veya aa. Doğru cevap: Aynı alel çiftine sahip olma."
+  "explanation": "Homozigot, bir özellik için aynı alel çiftine (AA veya aa) sahip olmaktır."
  },
  {
   "id": "fn6674",
@@ -319827,7 +319827,7 @@
    "Tek alele sahip olma"
   ],
   "answer": 1,
-  "explanation": "Aa. Doğru cevap: Farklı alel çiftine sahip olma."
+  "explanation": "Heterozigot, bir özellik için farklı alellere (Aa) sahip olmaktır."
  },
  {
   "id": "fn6675",
@@ -319857,7 +319857,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "A, B, AB, 0. Doğru cevap: 4."
+  "explanation": "ABO sisteminde A, B, AB ve 0 olmak üzere 4 kan grubu vardır."
  },
  {
   "id": "fn6677",
@@ -319887,7 +319887,7 @@
    "Anti-A"
   ],
   "answer": 0,
-  "explanation": "Genel alıcı. Doğru cevap: Hiçbirini."
+  "explanation": "AB grubu kan, anti-A ve anti-B antikorlarının hiçbirini içermez; bu yüzden genel alıcıdır."
  },
  {
   "id": "fn6679",
@@ -320277,7 +320277,7 @@
    "Dişi organın şişkin kısmında"
   ],
   "answer": 4,
-  "explanation": "Ovaryum. Doğru cevap: Dişi organın şişkin kısmında."
+  "explanation": "Yumurtalık, dişi organın şişkin kısmında bulunur."
  },
  {
   "id": "fn6705",
@@ -320322,7 +320322,7 @@
    "Klonlama değil"
   ],
   "answer": 1,
-  "explanation": "Amip gibi. Doğru cevap: Bölünerek üreme."
+  "explanation": "Bölünerek üreme, tek hücreli canlılarda görülen eşeysiz üreme şeklidir."
  },
  {
   "id": "fn6708",
@@ -320367,7 +320367,7 @@
    "Denizyıldızı"
   ],
   "answer": 0,
-  "explanation": "Mitoz ile. Doğru cevap: Amip."
+  "explanation": "Amip, bölünerek (ikiye bölünerek) ürer."
  },
  {
   "id": "fn6711",
@@ -320577,7 +320577,7 @@
    "İdrar kesesinde"
   ],
   "answer": 0,
-  "explanation": "Fallop tüpü. Doğru cevap: Yumurta kanalında."
+  "explanation": "Döllenme yumurta kanalında (fallop tüpünde) gerçekleşir."
  },
  {
   "id": "fn6725",
@@ -320727,7 +320727,7 @@
    "Yaklaşık 40 hafta"
   ],
   "answer": 4,
-  "explanation": "9 ay. Doğru cevap: Yaklaşık 40 hafta."
+  "explanation": "Gebelik yaklaşık 40 hafta (9 ay 10 gün) sürer."
  },
  {
   "id": "fn6735",
@@ -320862,7 +320862,7 @@
    "18. ve 24. ay"
   ],
   "answer": 4,
-  "explanation": "İki doz. Doğru cevap: 18. ve 24. ay."
+  "explanation": "Ulusal aşı takviminde Hepatit A aşısı 18. ve 24. aylarda yapılır."
  },
  {
   "id": "fn6744",
@@ -320877,7 +320877,7 @@
    "Doğumda"
   ],
   "answer": 1,
-  "explanation": "Tek doz. Doğru cevap: 12. ay."
+  "explanation": "Suçiçeği aşısı 12. ayda yapılır."
  },
  {
   "id": "fn6745",
@@ -320892,7 +320892,7 @@
    "Doğumda"
   ],
   "answer": 0,
-  "explanation": "PPD sonrası. Doğru cevap: İlkokul 1. sınıfta."
+  "explanation": "Verem (BCG) aşısı 2. ayda yapılır; tekrarı ilkokul 1. sınıftadır."
  },
  {
   "id": "fn6746",
@@ -320937,7 +320937,7 @@
    "Riskli gruplara"
   ],
   "answer": 4,
-  "explanation": "Menenjit. Doğru cevap: Riskli gruplara."
+  "explanation": "Meningokok aşısı ulusal takvimde rutin değildir; riskli gruplara önerilir."
  },
  {
   "id": "fn6749",
@@ -320952,7 +320952,7 @@
    "12. ayda"
   ],
   "answer": 0,
-  "explanation": "Ağızdan. Doğru cevap: 2. ve 4. ay."
+  "explanation": "Rotavirüs aşısı 2. ve 4. aylarda uygulanır."
  },
  {
   "id": "fn6750",
@@ -320967,7 +320967,7 @@
    "Sadece ergenlere"
   ],
   "answer": 0,
-  "explanation": "Her yıl. Doğru cevap: 65 yaş üstü ve riskli gruplar."
+  "explanation": "Grip aşısı özellikle 65 yaş üstü ve riskli gruplara önerilir."
  },
  {
   "id": "fn6751",
@@ -321042,7 +321042,7 @@
    "12. ayda"
   ],
   "answer": 1,
-  "explanation": "Ağızdan. Doğru cevap: 6. ve 18. ay."
+  "explanation": "Oral polio (OPV) aşısı 6. ve 18. aylarda yapılır."
  },
  {
   "id": "fn6756",
@@ -321072,7 +321072,7 @@
    "2. ay"
   ],
   "answer": 3,
-  "explanation": "DaBT-İPA. Doğru cevap: 18. ay."
+  "explanation": "Dörtlü karma (DaBT-IPA) aşısı 18. ayda yapılır."
  },
  {
   "id": "fn6758",
@@ -321117,7 +321117,7 @@
    "m/s"
   ],
   "answer": 4,
-  "explanation": "Yol/zaman. Doğru cevap: m/s."
+  "explanation": "Hızın SI birimi m/s'dir."
  },
  {
   "id": "fn6761",
@@ -321132,7 +321132,7 @@
    "Amper"
   ],
   "answer": 4,
-  "explanation": "Yük/zaman. Doğru cevap: Amper."
+  "explanation": "Elektrik akımının SI birimi amperdir (A)."
  },
  {
   "id": "fn6762",
@@ -321162,7 +321162,7 @@
    "Volt"
   ],
   "answer": 0,
-  "explanation": "R=V/I. Doğru cevap: Ohm."
+  "explanation": "Direncin SI birimi ohmdur (Ω)."
  },
  {
   "id": "fn6764",
@@ -321237,7 +321237,7 @@
    "0,3"
   ],
   "answer": 2,
-  "explanation": "W=F.x. Doğru cevap: 30."
+  "explanation": "W = F·x = 10·3 = 30 J."
  },
  {
   "id": "fn6769",
@@ -321297,7 +321297,7 @@
    "Argon"
   ],
   "answer": 0,
-  "explanation": "1A grubu. Doğru cevap: Sodyum."
+  "explanation": "Sodyum (Na), 1A grubunda yer alan bir alkali metaldir."
  },
  {
   "id": "fn6773",
@@ -321372,7 +321372,7 @@
    "Golgi"
   ],
   "answer": 2,
-  "explanation": "mRNA okunur. Doğru cevap: Ribozom."
+  "explanation": "Protein sentezi ribozomda gerçekleşir."
  },
  {
   "id": "fn6778",
@@ -321387,7 +321387,7 @@
    "450.000"
   ],
   "answer": 0,
-  "explanation": "c sabitidir. Doğru cevap: 300.000."
+  "explanation": "Işığın boşluktaki hızı yaklaşık 300 000 km/s'dir."
  },
  {
   "id": "fn6779",
@@ -321522,7 +321522,7 @@
    "Fosforik asit"
   ],
   "answer": 1,
-  "explanation": "CH3COOH. Doğru cevap: Asetik asit."
+  "explanation": "Sirke, asetik asit içerir."
  },
  {
   "id": "fn6788",
@@ -321657,7 +321657,7 @@
    "44"
   ],
   "answer": 3,
-  "explanation": "23 çift. Doğru cevap: 46."
+  "explanation": "İnsan vücudunda 46 kromozom vardır."
  },
  {
   "id": "fn6797",
@@ -321672,7 +321672,7 @@
    "XY"
   ],
   "answer": 0,
-  "explanation": "Homogametik. Doğru cevap: XX."
+  "explanation": "Kadınlarda cinsiyet kromozomları XX, erkeklerde XY'dir."
  },
  {
   "id": "fn6798",
@@ -321837,7 +321837,7 @@
    "Sadece belirli şekil"
   ],
   "answer": 1,
-  "explanation": "Tanımlanmış. Doğru cevap: Belirli şekil ve hacim."
+  "explanation": "Katıların belirli bir şekli ve hacmi vardır."
  },
  {
   "id": "fn6809",
@@ -321882,7 +321882,7 @@
    "Sıvının katıya dönüşmesi"
   ],
   "answer": 3,
-  "explanation": "Isı alarak. Doğru cevap: Katının sıvıya dönüşmesi."
+  "explanation": "Erime, katının sıvıya dönüşmesidir."
  },
  {
   "id": "fn6812",
@@ -321897,7 +321897,7 @@
    "Sıvının katıya dönüşmesi"
   ],
   "answer": 4,
-  "explanation": "Isı vererek. Doğru cevap: Sıvının katıya dönüşmesi."
+  "explanation": "Donma, sıvının katıya dönüşmesidir."
  },
  {
   "id": "fn6813",
@@ -321927,7 +321927,7 @@
    "Sıvının gaza dönüşmesi"
   ],
   "answer": 2,
-  "explanation": "Isı vererek. Doğru cevap: Gazın sıvıya dönüşmesi."
+  "explanation": "Yoğuşma, gazın sıvıya dönüşmesidir."
  },
  {
   "id": "fn6815",
@@ -322137,7 +322137,7 @@
    "266"
   ],
   "answer": 2,
-  "explanation": "Yetişkinde. Doğru cevap: 206."
+  "explanation": "Yetişkin insan vücudunda 206 kemik vardır."
  },
  {
   "id": "fn6829",
@@ -322182,7 +322182,7 @@
    "Bacak kası"
   ],
   "answer": 1,
-  "explanation": "Masseter. Doğru cevap: Çene kası."
+  "explanation": "Birim kesit alanına göre vücuttaki en güçlü kas çene (masseter) kasıdır."
  },
  {
   "id": "fn6832",
@@ -322227,7 +322227,7 @@
    "Trombosit"
   ],
   "answer": 4,
-  "explanation": "Kan pulcuğu. Doğru cevap: Trombosit."
+  "explanation": "Kanın pıhtılaşmasını trombositler (kan pulcukları) sağlar."
  },
  {
   "id": "fn6835",
@@ -322302,7 +322302,7 @@
    "Demir"
   ],
   "answer": 4,
-  "explanation": "Ferrum. Doğru cevap: Demir."
+  "explanation": "Fe, demirin (ferrum) sembolüdür."
  },
  {
   "id": "fn6840",
@@ -322317,7 +322317,7 @@
    "Gümüş"
   ],
   "answer": 0,
-  "explanation": "Aurum. Doğru cevap: Altın."
+  "explanation": "Au, altının (aurum) sembolüdür."
  },
  {
   "id": "fn6841",
@@ -322332,7 +322332,7 @@
    "Alüminyum"
   ],
   "answer": 3,
-  "explanation": "Argentum. Doğru cevap: Gümüş."
+  "explanation": "Ag, gümüşün (argentum) sembolüdür."
  },
  {
   "id": "fn6842",
@@ -322347,7 +322347,7 @@
    "Karbon"
   ],
   "answer": 2,
-  "explanation": "Cuprum. Doğru cevap: Bakır."
+  "explanation": "Cu, bakırın (cuprum) sembolüdür."
  },
  {
   "id": "fn6843",
@@ -322362,7 +322362,7 @@
    "Neon"
   ],
   "answer": 3,
-  "explanation": "Natrium. Doğru cevap: Sodyum."
+  "explanation": "Na, sodyumun (natrium) sembolüdür."
  },
  {
   "id": "fn6844",
@@ -322377,7 +322377,7 @@
    "Karbon"
   ],
   "answer": 0,
-  "explanation": "Kalium. Doğru cevap: Potasyum."
+  "explanation": "K, potasyumun (kalium) sembolüdür."
  },
  {
   "id": "fn6845",
@@ -322392,7 +322392,7 @@
    "Potasyum"
   ],
   "answer": 3,
-  "explanation": "Plumbum. Doğru cevap: Kurşun."
+  "explanation": "Pb, kurşunun (plumbum) sembolüdür."
  },
  {
   "id": "fn6846",
@@ -322407,7 +322407,7 @@
    "Holo"
   ],
   "answer": 1,
-  "explanation": "Hidrargyrum. Doğru cevap: Cıva."
+  "explanation": "Hg, cıvanın (hydrargyrum) sembolüdür."
  },
  {
   "id": "fn6847",
@@ -322422,7 +322422,7 @@
    "Silisyum"
   ],
   "answer": 3,
-  "explanation": "Stannum. Doğru cevap: Kalay."
+  "explanation": "Sn, kalayın (stannum) sembolüdür."
  },
  {
   "id": "fn6848",
@@ -322437,7 +322437,7 @@
    "Zirkon"
   ],
   "answer": 2,
-  "explanation": "Zinc. Doğru cevap: Çinko."
+  "explanation": "Zn, çinkonun sembolüdür."
  },
  {
   "id": "fn6849",
@@ -322497,7 +322497,7 @@
    "Voltmetre"
   ],
   "answer": 2,
-  "explanation": "P=V.I. Doğru cevap: Wattmetre."
+  "explanation": "Elektriksel güç wattmetre ile ölçülür."
  },
  {
   "id": "fn6853",
@@ -322587,7 +322587,7 @@
    "Dalganın sönümlenmesi"
   ],
   "answer": 3,
-  "explanation": "Açı eşittir. Doğru cevap: Dalganın yüzeye çarpıp geri dönmesi."
+  "explanation": "Yansıma, dalganın bir yüzeye çarpıp geldiği ortama geri dönmesidir."
  },
  {
   "id": "fn6859",
@@ -322602,7 +322602,7 @@
    "Dalganın yansıması"
   ],
   "answer": 3,
-  "explanation": "Hız değişir. Doğru cevap: Dalganın ortam değiştirmesi."
+  "explanation": "Kırılma, dalganın ortam değiştirirken hızının ve doğrultusunun değişmesidir."
  },
  {
   "id": "fn6860",
@@ -322662,7 +322662,7 @@
    "1 taneciğin kütlesi"
   ],
   "answer": 2,
-  "explanation": "g/mol. Doğru cevap: 1 mol maddenin gram cinsinden kütlesi."
+  "explanation": "Mol kütlesi, 1 mol maddenin gram cinsinden kütlesidir (g/mol)."
  },
  {
   "id": "fn6864",
@@ -322677,7 +322677,7 @@
    "18"
   ],
   "answer": 4,
-  "explanation": "H2O: 2+16. Doğru cevap: 18."
+  "explanation": "H2O: 2·1 + 16 = 18 g/mol."
  },
  {
   "id": "fn6865",
@@ -322692,7 +322692,7 @@
    "32"
   ],
   "answer": 3,
-  "explanation": "CO2: 12+32. Doğru cevap: 44."
+  "explanation": "CO2: 12 + 2·16 = 44 g/mol."
  },
  {
   "id": "fn6866",
@@ -322722,7 +322722,7 @@
    "Bazla tepkime"
   ],
   "answer": 1,
-  "explanation": "Ekzotermik. Doğru cevap: Oksijenle tepkime."
+  "explanation": "Yanma, bir maddenin oksijenle tepkimesidir."
  },
  {
   "id": "fn6868",
@@ -322737,7 +322737,7 @@
    "Asit + baz = tuz + su"
   ],
   "answer": 4,
-  "explanation": "pH 7 olur. Doğru cevap: Asit + baz = tuz + su."
+  "explanation": "Nötralleşme: asit + baz → tuz + su."
  },
  {
   "id": "fn6869",
@@ -322767,7 +322767,7 @@
    "Katı-katı karışım"
   ],
   "answer": 0,
-  "explanation": "Çamurlu su. Doğru cevap: Katı-sıvı heterojen karışım."
+  "explanation": "Süspansiyon, katı taneciklerin sıvıda dağıldığı heterojen karışımdır."
  },
  {
   "id": "fn6871",
@@ -322782,7 +322782,7 @@
    "Gaz-gaz karışım"
   ],
   "answer": 3,
-  "explanation": "Süt. Doğru cevap: Sıvı-sıvı heterojen karışım."
+  "explanation": "Emülsiyon, birbirinde çözünmeyen sıvıların oluşturduğu heterojen karışımdır."
  },
  {
   "id": "fn6872",
