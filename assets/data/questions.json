@@ -261537,7 +261537,7 @@
    "Kırılgan yumuşak"
   ],
   "answer": 0,
-  "explanation": "Kovalent ağ. Doğru cevap: Çok sert."
+  "explanation": "Elmas, doğadaki en sert maddedir; elektriği iletmez."
  },
  {
   "id": "fn2789",
@@ -261567,7 +261567,7 @@
    "Oksijen"
   ],
   "answer": 0,
-  "explanation": "8A. Doğru cevap: Neon."
+  "explanation": "Neon, 8A grubunda yer alan bir soy gazdır."
  },
  {
   "id": "fn2791",
@@ -261582,7 +261582,7 @@
    "Brom"
   ],
   "answer": 4,
-  "explanation": "7A. Doğru cevap: Brom."
+  "explanation": "Halojenler 7A grubundadır: flor, klor, brom, iyot. Brom bunlardan biridir."
  },
  {
   "id": "fn2792",
@@ -261597,7 +261597,7 @@
    "Nötron"
   ],
   "answer": 0,
-  "explanation": "Katman. Doğru cevap: Elektron katman sayısına."
+  "explanation": "Periyot numarası, elementin elektron katman sayısına eşittir."
  },
  {
   "id": "fn2793",
@@ -261612,7 +261612,7 @@
    "Kütle"
   ],
   "answer": 1,
-  "explanation": "Değerlik. Doğru cevap: Son katmandaki elektron sayısına."
+  "explanation": "A gruplarında grup numarası, son katmandaki (değerlik) elektron sayısına eşittir."
  },
  {
   "id": "fn2794",
@@ -261627,7 +261627,7 @@
    "Mg"
   ],
   "answer": 4,
-  "explanation": "12. Doğru cevap: Mg."
+  "explanation": "3. periyot, 2A grubu: 3 katman ve son katmanda 2 elektron (2,8,2). Bu element magnezyumdur (Mg)."
  },
  {
   "id": "fn2795",
@@ -261642,7 +261642,7 @@
    "C"
   ],
   "answer": 2,
-  "explanation": "8. Doğru cevap: O."
+  "explanation": "2. periyot, 6A grubu: 2 katman ve son katmanda 6 elektron (2,6). Bu element oksijendir (O)."
  },
  {
   "id": "fn2796",
@@ -261657,7 +261657,7 @@
    "F"
   ],
   "answer": 4,
-  "explanation": "Flor. Doğru cevap: F."
+  "explanation": "Elektronegatifliği en yüksek element flordur (F)."
  },
  {
   "id": "fn2797",
@@ -261672,7 +261672,7 @@
    "Hiçbiri"
   ],
   "answer": 3,
-  "explanation": "Katyon. Doğru cevap: Elektron verir."
+  "explanation": "Metaller tepkimelerde genelde elektron vererek pozitif iyon olur."
  },
  {
   "id": "fn2798",
@@ -261687,7 +261687,7 @@
    "Nötron"
   ],
   "answer": 2,
-  "explanation": "Anyon. Doğru cevap: Elektron alır."
+  "explanation": "Ametaller tepkimelerde genelde elektron alarak negatif iyon olur."
  },
  {
   "id": "fn2799",
@@ -261717,7 +261717,7 @@
    "Proust"
   ],
   "answer": 4,
-  "explanation": "Proust. Doğru cevap: Proust."
+  "explanation": "Sabit oranlar yasasını Proust bulmuştur."
  },
  {
   "id": "fn2801",
@@ -261732,7 +261732,7 @@
    "Dalton"
   ],
   "answer": 4,
-  "explanation": "Dalton. Doğru cevap: Dalton."
+  "explanation": "Katlı oranlar yasasını Dalton bulmuştur."
  },
  {
   "id": "fn2802",
@@ -261747,7 +261747,7 @@
    "Dalton"
   ],
   "answer": 0,
-  "explanation": "Bohr. Doğru cevap: Bohr."
+  "explanation": "Bohr modelinde elektronlar çekirdek etrafında belirli yörüngelerde döner."
  },
  {
   "id": "fn2803",
@@ -261762,7 +261762,7 @@
    "Bohr"
   ],
   "answer": 3,
-  "explanation": "Altın levha. Doğru cevap: Rutherford."
+  "explanation": "Atom çekirdeğini Rutherford keşfetmiştir."
  },
  {
   "id": "fn2804",
@@ -261777,7 +261777,7 @@
    "500"
   ],
   "answer": 1,
-  "explanation": "100x0,2. Doğru cevap: 20."
+  "explanation": "Yay kuvveti F = k · x = 100 · 0,2 = 20 N."
  },
  {
   "id": "fn2805",
@@ -261792,7 +261792,7 @@
    "5"
   ],
   "answer": 2,
-  "explanation": "1/0,5. Doğru cevap: 2."
+  "explanation": "Frekans f = 1 / T = 1 / 0,5 = 2 Hz."
  },
  {
   "id": "fn2806",
@@ -261807,7 +261807,7 @@
    "Frekansa"
   ],
   "answer": 4,
-  "explanation": "Frekans. Doğru cevap: Frekansa."
+  "explanation": "Sesin yüksekliği (tizliği) frekansa bağlıdır; şiddeti genliğe bağlıdır."
  },
  {
   "id": "fn2807",
@@ -261822,7 +261822,7 @@
    "50000 Hz"
   ],
   "answer": 2,
-  "explanation": "İşitme. Doğru cevap: 20-20000 Hz."
+  "explanation": "İnsan kulağı yaklaşık 20 Hz ile 20.000 Hz arasındaki sesleri duyar."
  },
  {
   "id": "fn2808",
@@ -261837,7 +261837,7 @@
    "Infrases"
   ],
   "answer": 3,
-  "explanation": "20000 üstü. Doğru cevap: Ultrases."
+  "explanation": "İnsanın duyamadığı yüksek frekanslı (20.000 Hz üstü) sese ultrases denir."
  },
  {
   "id": "fn2809",
@@ -261852,7 +261852,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "Simetri. Doğru cevap: 2."
+  "explanation": "Düz aynada görüntü, cisim kadar aynanın gerisindedir: 2 m."
  },
  {
   "id": "fn2810",
@@ -261867,7 +261867,7 @@
    "6"
   ],
   "answer": 0,
-  "explanation": "Yarısı. Doğru cevap: 3."
+  "explanation": "Cisim ile görüntü aynadan eşit uzaklıktadır. Aradaki 6 m ise cisim 6 / 2 = 3 m uzaktadır."
  },
  {
   "id": "fn2811",
@@ -261897,7 +261897,7 @@
    "Kırılma"
   ],
   "answer": 0,
-  "explanation": "Doğrusal. Doğru cevap: Doğrusal yayılma."
+  "explanation": "Gölge, ışığın doğrusal yayılması nedeniyle oluşur."
  },
  {
   "id": "fn2813",
@@ -261972,7 +261972,7 @@
    "Sıvı ısınır"
   ],
   "answer": 3,
-  "explanation": "Hidrolik. Doğru cevap: Kapalı sıvıda basınç her yöne aynen iletilir."
+  "explanation": "Pascal prensibine göre kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir."
  },
  {
   "id": "fn2818",
@@ -262017,7 +262017,7 @@
    "100"
   ],
   "answer": 2,
-  "explanation": "76 cm civa. Doğru cevap: 76."
+  "explanation": "Deniz seviyesinde açık hava basıncı 76 cm-Hg'dir (760 mm-Hg)."
  },
  {
   "id": "fn2821",
@@ -262077,7 +262077,7 @@
    "Sıfırlanır"
   ],
   "answer": 0,
-  "explanation": "Genleşme. Doğru cevap: Uzar."
+  "explanation": "Katılar ısınınca genleşir; boyları uzar."
  },
  {
   "id": "fn2825",
@@ -262092,7 +262092,7 @@
    "Daha ağır"
   ],
   "answer": 1,
-  "explanation": "Hacim artar. Doğru cevap: Yoğunluğu sudan küçüktür."
+  "explanation": "Buzun yoğunluğu suyunkinden küçük olduğu için buz suda yüzer."
  },
  {
   "id": "fn2826",
@@ -262107,7 +262107,7 @@
    "Sıfırlanır"
   ],
   "answer": 2,
-  "explanation": "Isı gizli. Doğru cevap: Sabit kalır."
+  "explanation": "Saf maddede hal değişimi sırasında sıcaklık sabit kalır."
  },
  {
   "id": "fn2827",
@@ -262122,7 +262122,7 @@
    "Sıvıyı katıya"
   ],
   "answer": 1,
-  "explanation": "Erime. Doğru cevap: Katıyı sıvıya çevirmek için gereken ısı."
+  "explanation": "Erime ısısı, katının erime sıcaklığında tamamen sıvıya dönüşmesi için gereken ısıdır."
  },
  {
   "id": "fn2828",
@@ -262152,7 +262152,7 @@
    "Zil"
   ],
   "answer": 1,
-  "explanation": "Isıtıcı. Doğru cevap: Ütü."
+  "explanation": "Ütü, elektrik enerjisini ısı enerjisine çevirir."
  },
  {
   "id": "fn2830",
@@ -262167,7 +262167,7 @@
    "Lamba"
   ],
   "answer": 1,
-  "explanation": "Motor. Doğru cevap: Elektrik motoru."
+  "explanation": "Elektrik motoru, elektrik enerjisini hareket enerjisine çevirir."
  },
  {
   "id": "fn2831",
@@ -262182,7 +262182,7 @@
    "Nükleer"
   ],
   "answer": 3,
-  "explanation": "Dönüşüm. Doğru cevap: Işık ve ısı."
+  "explanation": "Lambada elektrik enerjisi ışık ve ısı enerjisine dönüşür."
  },
  {
   "id": "fn2832",
@@ -262212,7 +262212,7 @@
    "Çekirdek oluşturmak"
   ],
   "answer": 2,
-  "explanation": "Çekim. Doğru cevap: Kromozomları ayırmak."
+  "explanation": "İğ iplikleri kromozomları hücrenin zıt kutuplarına çeker; kromozomları ayırır."
  },
  {
   "id": "fn2834",
@@ -262227,7 +262227,7 @@
    "Anafaz"
   ],
   "answer": 0,
-  "explanation": "Hazırlık. Doğru cevap: İnterfaz."
+  "explanation": "Hücre döngüsünün en uzun evresi interfazdır."
  },
  {
   "id": "fn2835",
@@ -262242,7 +262242,7 @@
    "Enerji üretimi yok"
   ],
   "answer": 2,
-  "explanation": "Tümör. Doğru cevap: Kontrolsüz bölünme."
+  "explanation": "Kanser hücreleri kontrolsüz bölünür."
  },
  {
   "id": "fn2836",
@@ -262257,7 +262257,7 @@
    "Farklılaşabilen hücre"
   ],
   "answer": 4,
-  "explanation": "Çeşitlenir. Doğru cevap: Farklılaşabilen hücre."
+  "explanation": "Kök hücreler farklı hücre türlerine dönüşebilen (farklılaşabilen) hücrelerdir."
  },
  {
   "id": "fn2837",
@@ -262272,7 +262272,7 @@
    "Memelide gebelik"
   ],
   "answer": 3,
-  "explanation": "Eşeysiz. Doğru cevap: Bakterilerde ikiye bölünme."
+  "explanation": "Bakterilerde ikiye bölünme, eşeysiz üremedir."
  },
  {
   "id": "fn2838",
@@ -262287,7 +262287,7 @@
    "Balık"
   ],
   "answer": 2,
-  "explanation": "Eşeysiz. Doğru cevap: Maya mantarı, hidra."
+  "explanation": "Tomurcuklanma maya mantarı ve hidrada görülür."
  },
  {
   "id": "fn2839",
@@ -262302,7 +262302,7 @@
    "Kuş"
   ],
   "answer": 2,
-  "explanation": "Yenilenme. Doğru cevap: Planarya."
+  "explanation": "Planaryada vücut parçasından yeni birey oluşabilir; rejenerasyon belirgindir."
  },
  {
   "id": "fn2840",
@@ -262332,7 +262332,7 @@
    "Vajina"
   ],
   "answer": 2,
-  "explanation": "Gebelik. Doğru cevap: Rahim."
+  "explanation": "Embriyo rahimde gelişir."
  },
  {
   "id": "fn2842",
@@ -262347,7 +262347,7 @@
    "Mesane"
   ],
   "answer": 3,
-  "explanation": "Testis. Doğru cevap: Testis."
+  "explanation": "Sperm erkekte testiste üretilir."
  },
  {
   "id": "fn2843",
@@ -262362,7 +262362,7 @@
    "Testis"
   ],
   "answer": 4,
-  "explanation": "Hormon. Doğru cevap: Testis."
+  "explanation": "Testosteron testiste salgılanır."
  },
  {
   "id": "fn2844",
@@ -262377,7 +262377,7 @@
    "Rahim"
   ],
   "answer": 3,
-  "explanation": "Dişi. Doğru cevap: Yumurtalık."
+  "explanation": "Östrojen yumurtalıkta salgılanır."
  },
  {
   "id": "fn2845",
@@ -262392,7 +262392,7 @@
    "Yumurtalık"
   ],
   "answer": 0,
-  "explanation": "Eş. Doğru cevap: Plasenta."
+  "explanation": "Embriyoyu plasenta besler; anne ile bebek arasında madde alışverişi sağlar."
  },
  {
   "id": "fn2846",
@@ -262407,7 +262407,7 @@
    "Oksin"
   ],
   "answer": 4,
-  "explanation": "Büyüme. Doğru cevap: Oksin."
+  "explanation": "Oksin, bitkilerde büyümeyi sağlayan hormondur."
  },
  {
   "id": "fn2847",
@@ -262422,7 +262422,7 @@
    "Nasti"
   ],
   "answer": 0,
-  "explanation": "Işık. Doğru cevap: Fototropizma."
+  "explanation": "Bitkinin ışığa doğru yönelmesine fototropizma denir."
  },
  {
   "id": "fn2848",
@@ -262437,7 +262437,7 @@
    "Hidrotropizma"
   ],
   "answer": 0,
-  "explanation": "Yerçekimi. Doğru cevap: Geotropizma."
+  "explanation": "Kökün yerçekimi yönünde büyümesi geotropizmadır."
  },
  {
   "id": "fn2849",
@@ -262452,7 +262452,7 @@
    "Nasti"
   ],
   "answer": 4,
-  "explanation": "Yönsüz. Doğru cevap: Nasti."
+  "explanation": "Dokunma gibi yönden bağımsız uyarılara verilen hareket nastidir."
  },
  {
   "id": "fn2850",
@@ -262467,7 +262467,7 @@
    "Toprak"
   ],
   "answer": 1,
-  "explanation": "Tür sayısı. Doğru cevap: Canlı türü çeşitliliği."
+  "explanation": "Biyoçeşitlilik, canlı türlerinin çeşitliliğidir."
  },
  {
   "id": "fn2851",
@@ -262482,7 +262482,7 @@
    "Orman yakılır"
   ],
   "answer": 2,
-  "explanation": "Koruma. Doğru cevap: Milli parklar kurulur."
+  "explanation": "Nesli tükenen türleri korumak için milli parklar ve koruma alanları kurulur."
  },
  {
   "id": "fn2852",
@@ -262512,7 +262512,7 @@
    "Kokulu"
   ],
   "answer": 2,
-  "explanation": "Zehirli. Doğru cevap: Hemoglobine bağlanır."
+  "explanation": "Karbonmonoksit hemoglobine oksijenden daha güçlü bağlanır; oksijen taşınmasını engeller."
  },
  {
   "id": "fn2854",
@@ -262542,7 +262542,7 @@
    "Proton"
   ],
   "answer": 1,
-  "explanation": "Monomer. Doğru cevap: Monomer."
+  "explanation": "Polimerlerin yapı birimi monomerdir."
  },
  {
   "id": "fn2856",
@@ -262557,7 +262557,7 @@
    "Naylon"
   ],
   "answer": 0,
-  "explanation": "Bitkisel. Doğru cevap: Nişasta."
+  "explanation": "Nişasta doğal bir polimerdir."
  },
  {
   "id": "fn2857",
@@ -262572,7 +262572,7 @@
    "Elektroliz"
   ],
   "answer": 2,
-  "explanation": "Sabunlaşma. Doğru cevap: Yağın bazla tepkimesi."
+  "explanation": "Sabun, yağların bazla tepkimesiyle (sabunlaşma) elde edilir."
  },
  {
   "id": "fn2858",
@@ -262587,7 +262587,7 @@
    "H+"
   ],
   "answer": 2,
-  "explanation": "Sertlik. Doğru cevap: Ca2+ ve Mg2+."
+  "explanation": "Sert suda Ca²⁺ ve Mg²⁺ iyonları bulunur."
  },
  {
   "id": "fn2859",
@@ -262602,7 +262602,7 @@
    "Sert su"
   ],
   "answer": 4,
-  "explanation": "Kireç. Doğru cevap: Sert su."
+  "explanation": "Sert su, kazanlarda kireç taşı bırakır."
  },
  {
   "id": "fn2860",
@@ -262617,7 +262617,7 @@
    "Nötronlar"
   ],
   "answer": 0,
-  "explanation": "Elektrolit. Doğru cevap: İyonlar."
+  "explanation": "Sulu çözeltilerde elektriği iyonlar iletir."
  },
  {
   "id": "fn2861",
@@ -262632,7 +262632,7 @@
    "Yağ"
   ],
   "answer": 0,
-  "explanation": "İyon içerir. Doğru cevap: Tuzlu su."
+  "explanation": "Tuzlu su iyon içerir; elektrolittir."
  },
  {
   "id": "fn2862",
@@ -262707,7 +262707,7 @@
    "Newton"
   ],
   "answer": 4,
-  "explanation": "N. Doğru cevap: Newton."
+  "explanation": "Kuvvetin SI birimi newton'dur (N)."
  },
  {
   "id": "fn2867",
@@ -262722,7 +262722,7 @@
    "Hertz"
   ],
   "answer": 2,
-  "explanation": "Pa. Doğru cevap: Pascal."
+  "explanation": "Basıncın SI birimi pascal'dır (Pa)."
  },
  {
   "id": "fn2868",
@@ -262737,7 +262737,7 @@
    "Joule"
   ],
   "answer": 0,
-  "explanation": "W. Doğru cevap: Watt."
+  "explanation": "Gücün SI birimi watt'tır (W)."
  },
  {
   "id": "fn2869",
