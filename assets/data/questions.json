@@ -316767,7 +316767,7 @@
    "Etkilemez"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Dünya'nın manyetik alanı, pusula ibresini kuzey-güney doğrultusuna döndürür."
  },
  {
   "id": "fn6471",
@@ -316782,7 +316782,7 @@
    "Arşimet ilkesi"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Işık boşlukta en hızlı yayılır (yaklaşık 300 000 km/s)."
  },
  {
   "id": "fn6472",
@@ -316797,7 +316797,7 @@
    "Toplamları 180° dir"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Yansıma kanununa göre gelme açısı, yansıma açısına eşittir."
  },
  {
   "id": "fn6473",
@@ -316812,7 +316812,7 @@
    "Yoktan var edilemez, vardan yok edilemez"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Çukur ayna, iç yüzeyi parlak olan küresel aynadır."
  },
  {
   "id": "fn6474",
@@ -316827,7 +316827,7 @@
    "Her zaman gerçek ve büyük"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Tümsek aynada görüntü her zaman sanal, düz ve küçüktür."
  },
  {
   "id": "fn6475",
@@ -316842,7 +316842,7 @@
    "Soğurulduğunda"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Işık, saydam bir ortamdan başka bir ortama geçerken kırılır."
  },
  {
   "id": "fn6476",
@@ -316857,7 +316857,7 @@
    "Işığın kırılması ve yansıması"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Gökkuşağı, ışığın yağmur damlalarında kırılması ve yansıması sonucu oluşur."
  },
  {
   "id": "fn6477",
@@ -316872,7 +316872,7 @@
    "Frekans farkı"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Sesin inceliği-kalınlığı frekansa bağlıdır; ince sesin frekansı yüksektir."
  },
  {
   "id": "fn6478",
@@ -316887,7 +316887,7 @@
    "Sesin soğurulması"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Yankı, sesin bir engelden yansıyarak tekrar duyulmasıdır."
  },
  {
   "id": "fn6479",
@@ -316902,7 +316902,7 @@
    "Yanmaya devam eder"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Elektronun yükü negatiftir."
  },
  {
   "id": "fn6480",
@@ -316917,7 +316917,7 @@
    "Elektron sayısı"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "İzotop atomlar proton sayısı aynı, nötron sayısı farklı olan atomlardır."
  },
  {
   "id": "fn6481",
@@ -316932,7 +316932,7 @@
    "Kararsız çekirdeklerin ışıma yayarak parçalanması"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Radyoaktiflik, kararsız çekirdeklerin ışıma yayarak parçalanmasıdır."
  },
  {
   "id": "fn6482",
@@ -316947,7 +316947,7 @@
    "Kütle çekimi"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Fotosel, fotoelektrik olaya dayanır; ışık elektron söker."
  },
  {
   "id": "fn6483",
@@ -316962,7 +316962,7 @@
    "İç yüzeyi parlak olan küresel ayna"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Enerji korunumu ilkesine göre enerji yoktan var edilemez, vardan yok edilemez; yalnızca biçim değiştirir."
  },
  {
   "id": "fn6484",
@@ -316977,7 +316977,7 @@
    "Kayıp enerji"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Verim, alınan (faydalı) enerjinin verilen (toplam) enerjiye oranıdır."
  },
  {
   "id": "fn6485",
@@ -316992,7 +316992,7 @@
    "İlişkisizdir"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Basit makinelerde kuvvetten kazanç, yoldan kayıp demektir; ters orantılıdır."
  },
  {
   "id": "fn6486",
@@ -317007,7 +317007,7 @@
    "Değişmez"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Destek yüke yaklaştırılırsa kuvvet kolu uzar; kuvvet kazancı artar."
  },
  {
   "id": "fn6487",
@@ -317022,7 +317022,7 @@
    "2 kat"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Hareketli makarada yük iki ipe paylaşılır; kuvvet kazancı 2 kattır."
  },
  {
   "id": "fn6488",
@@ -317037,7 +317037,7 @@
    "Enerjiden kazanç"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Eğik düzlemde kuvvetten kazanç sağlanır, yoldan kayıp olur."
  },
  {
   "id": "fn6489",
@@ -317052,7 +317052,7 @@
    "Dönme hareketini iletmek ve hızı değiştirmek"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Dişli çarklar dönme hareketini iletmek ve hızı/yönü değiştirmek için kullanılır."
  },
  {
   "id": "fn6490",
@@ -317067,7 +317067,7 @@
    "Dişlinin hali"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Vida, eğik düzlemin bir silindire sarılmış halidir."
  },
  {
   "id": "fn6491",
@@ -317082,7 +317082,7 @@
    "Dalgaların frekansı"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Dalga boyu, iki ardışık tepe (ya da çukur) noktası arasındaki uzaklıktır."
  },
  {
   "id": "fn6492",
@@ -317097,7 +317097,7 @@
    "Kaynağa"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Dalganın hızı ortamın özelliklerine bağlıdır."
  },
  {
   "id": "fn6493",
@@ -317112,7 +317112,7 @@
    "Dalgaların kırılmasında"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Girişim, iki dalganın üst üste gelmesiyle (bileşkesi) gözlenir."
  },
  {
   "id": "fn6494",
@@ -317127,7 +317127,7 @@
    "Işık → elektrik"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Elektrik motoru, elektrik enerjisini hareket enerjisine çevirir."
  },
  {
   "id": "fn6495",
@@ -317142,7 +317142,7 @@
    "Hareket enerjisi → elektrik enerjisi"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Jeneratör, hareket enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn6496",
@@ -317157,7 +317157,7 @@
    "Elektrik enerjisi → ısı enerjisi"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Elektrikli ısıtıcı, elektrik enerjisini ısı enerjisine çevirir."
  },
  {
   "id": "fn6497",
@@ -317172,7 +317172,7 @@
    "Az enerjiyle çok ışık verir"
   ],
   "answer": 4,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "LED lambalar az enerjiyle çok ışık verdiği için tasarrufludur."
  },
  {
   "id": "fn6498",
@@ -317187,7 +317187,7 @@
    "Gerilimi düşürür"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Kondansatör elektrik yükü (enerji) depolar."
  },
  {
   "id": "fn6499",
@@ -317202,7 +317202,7 @@
    "AA daha hızlıdır"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Alternatif akımda akımın yönü sürekli değişir; doğru akımda sabittir."
  },
  {
   "id": "fn6500",
@@ -317217,7 +317217,7 @@
    "Yoktan var edilemez, vardan yok edilemez"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Transformatör, alternatif gerilimi artırır veya azaltır."
  },
  {
   "id": "fn6501",
@@ -317232,7 +317232,7 @@
    "m/s²"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Süper iletkenler, belirli sıcaklıklarda sıfır elektrik direnci gösterir."
  },
  {
   "id": "fn6502",
@@ -317247,7 +317247,7 @@
    "Nötron sayısı"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Güneş pili, ışık enerjisini elektrik enerjisine çevirir."
  },
  {
   "id": "fn6503",
@@ -317262,7 +317262,7 @@
    "Daha derinde"
   ],
   "answer": 2,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Radyo dalgaları, elektromanyetik spektrumun uzun dalga boylu bölgesindedir."
  },
  {
   "id": "fn6504",
@@ -317277,7 +317277,7 @@
    "Çok renkli"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Lazer ışığı tek renkli (tek dalga boylu) ve paraleldir."
  },
  {
   "id": "fn6505",
@@ -317292,7 +317292,7 @@
    "Işık"
   ],
   "answer": 1,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Gama ışınları atom çekirdeğinden kaynaklanır."
  },
  {
   "id": "fn6506",
@@ -317307,7 +317307,7 @@
    "Soğuk"
   ],
   "answer": 0,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Kızılötesi ışınlar ısı etkisi yapar."
  },
  {
   "id": "fn6507",
@@ -317322,7 +317322,7 @@
    "Tat alma"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Mor ötesi ışınlar ciltte yanığa yol açabilir ve D vitamini sentezini sağlar."
  },
  {
   "id": "fn6508",
@@ -317337,7 +317337,7 @@
    "Isı"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Fiber optik kablolar ışığı (veriyi ışık sinyali olarak) iletir."
  },
  {
   "id": "fn6509",
@@ -317352,7 +317352,7 @@
    "Basınç"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Nükleer enerji, atom çekirdeğinin parçalanması (fisyon) veya birleşmesi (füzyon) ile elde edilir."
  },
  {
   "id": "fn6510",
@@ -317367,7 +317367,7 @@
    "Elektronların kaybı"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Fisyon, ağır bir çekirdeğin parçalanmasıdır."
  },
  {
   "id": "fn6511",
@@ -317382,7 +317382,7 @@
    "Dünya'da"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Füzyon, hafif çekirdeklerin birleşmesidir; Güneş'te gerçekleşir."
  },
  {
   "id": "fn6512",
@@ -317397,7 +317397,7 @@
    "Ampul"
   ],
   "answer": 3,
-  "explanation": "Doğru cevap işaretlenen seçenektir."
+  "explanation": "Yarı iletkenler diyot ve transistör gibi devre elemanlarında kullanılır."
  },
  {
   "id": "fn6513",
@@ -317517,7 +317517,7 @@
    "Tatsız"
   ],
   "answer": 0,
-  "explanation": "Limon gibi. Doğru cevap: Ekşi."
+  "explanation": "Asitlerin tadı ekşidir; bazlarınki acıdır."
  },
  {
   "id": "fn6521",
@@ -318162,7 +318162,7 @@
    "Etoburlar"
   ],
   "answer": 2,
-  "explanation": "Bitkiler. Doğru cevap: Üreticiler."
+  "explanation": "Besin zincirinin ilk halkası üreticiler (yeşil bitkiler) dir."
  },
  {
   "id": "fn6564",
@@ -318462,7 +318462,7 @@
    "Sürati"
   ],
   "answer": 3,
-  "explanation": "Eğim = ivme. Doğru cevap: İvmeyi."
+  "explanation": "Sürat-zaman grafiğinin eğimi ivmeyi verir."
  },
  {
   "id": "fn6584",
@@ -318522,7 +318522,7 @@
    "Sıfırlanır"
   ],
   "answer": 1,
-  "explanation": "F = m·a. Doğru cevap: Artar."
+  "explanation": "F = m·a olduğundan net kuvvet artarsa ivme de artar."
  },
  {
   "id": "fn6588",
@@ -318552,7 +318552,7 @@
    "Hareketsiz kalır"
   ],
   "answer": 4,
-  "explanation": "Eylemsizlik. Doğru cevap: Hareketsiz kalır."
+  "explanation": "Net kuvvet sıfırsa cisim eylemsizlik gereği durumunu korur; duran cisim durmaya devam eder."
  },
  {
   "id": "fn6590",
@@ -318822,7 +318822,7 @@
    "Kırar"
   ],
   "answer": 3,
-  "explanation": "Isınır. Doğru cevap: Soğurur."
+  "explanation": "Siyah cisimler üzerine düşen ışığın büyük kısmını soğurur."
  },
  {
   "id": "fn6608",
@@ -318882,7 +318882,7 @@
    "Eşit paylaşılır"
   ],
   "answer": 2,
-  "explanation": "Kürelerde. Doğru cevap: Yüzey alanına göre paylaşılır."
+  "explanation": "Dokunmayla elektriklenmede yük, iletken cisimlerin yüzey alanına göre paylaşılır."
  },
  {
   "id": "fn6612",
@@ -318957,7 +318957,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "Güç × zaman. Doğru cevap: 2."
+  "explanation": "E = P·t = 1 kW · 2 h = 2 kWh."
  },
  {
   "id": "fn6617",
@@ -319047,7 +319047,7 @@
    "Opak cisim"
   ],
   "answer": 0,
-  "explanation": "Ay gibi. Doğru cevap: Aydınlatılmış cisim."
+  "explanation": "Kendi ışığı olmayıp ışığı yansıtarak görünen cisimlere aydınlatılmış cisim denir."
  },
  {
   "id": "fn6623",
@@ -319167,7 +319167,7 @@
    "Gürültü"
   ],
   "answer": 2,
-  "explanation": "20 Hz altı. Doğru cevap: İnsan kulağının duyamayacağı düşük frekanslı ses."
+  "explanation": "İnfrasonik ses, insan kulağının duyamayacağı kadar düşük frekanslı (20 Hz altı) sestir."
  },
  {
   "id": "fn6631",
@@ -319212,7 +319212,7 @@
    "Taş malzeme"
   ],
   "answer": 0,
-  "explanation": "Stüdyolarda. Doğru cevap: Yumuşak ve gözenekli malzeme kullanılır."
+  "explanation": "Ses yalıtımında sesi soğuran yumuşak ve gözenekli malzemeler kullanılır."
  },
  {
   "id": "fn6634",
@@ -319257,7 +319257,7 @@
    "Yağmur"
   ],
   "answer": 0,
-  "explanation": "Yıkıcıdır. Doğru cevap: Deniz tabanındaki deprem sonucu oluşan dev dalgalar."
+  "explanation": "Tsunami, deniz tabanındaki deprem sonucu oluşan dev dalgalardır."
  },
  {
   "id": "fn6637",
@@ -319272,7 +319272,7 @@
    "Mesafesini"
   ],
   "answer": 1,
-  "explanation": "0-10 arası. Doğru cevap: Depremin büyüklüğünü."
+  "explanation": "Richter ölçeği depremin büyüklüğünü (şiddetini) ölçer."
  },
  {
   "id": "fn6638",
@@ -319287,7 +319287,7 @@
    "Çelik konstrüksiyon"
   ],
   "answer": 2,
-  "explanation": "Mühendislik. Doğru cevap: Sağlam zemin ve esnek yapı ile."
+  "explanation": "Depreme dayanıklı bina, sağlam zemin üzerine esnek yapı ile inşa edilir."
  },
  {
   "id": "fn6639",
@@ -319347,7 +319347,7 @@
    "Hacmi"
   ],
   "answer": 1,
-  "explanation": "Eşit kollu. Doğru cevap: Kütleyi."
+  "explanation": "Terazi kütleyi ölçer; ağırlık dinamometreyle ölçülür."
  },
  {
   "id": "fn6643",
@@ -319362,7 +319362,7 @@
    "10 N"
   ],
   "answer": 3,
-  "explanation": "G = m × g. Doğru cevap: 50 N."
+  "explanation": "G = m·g = 5·10 = 50 N."
  },
  {
   "id": "fn6644",
@@ -319422,7 +319422,7 @@
    "50"
   ],
   "answer": 3,
-  "explanation": "d = m/V. Doğru cevap: 5."
+  "explanation": "d = m/V = 100/20 = 5 g/cm³."
  },
  {
   "id": "fn6648",
