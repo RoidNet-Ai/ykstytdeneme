@@ -284352,7 +284352,7 @@
    "Formik asit"
   ],
   "answer": 3,
-  "explanation": "Mayalanma. Doğru cevap: Laktik asit."
+  "explanation": "Yoğurtta laktik (süt) asidi bulunur; süt şekeri bakterilerce laktik asite çevrilir."
  },
  {
   "id": "fn4310",
@@ -284367,7 +284367,7 @@
    "Kükürt"
   ],
   "answer": 1,
-  "explanation": "C. Doğru cevap: Karbon."
+  "explanation": "Kömürün başlıca elementi karbondur."
  },
  {
   "id": "fn4311",
@@ -284397,7 +284397,7 @@
    "Golgi aygıtı"
   ],
   "answer": 4,
-  "explanation": "Paketleme. Doğru cevap: Golgi aygıtı."
+  "explanation": "Golgi aygıtı madde paketler, değiştirir ve salgılar."
  },
  {
   "id": "fn4313",
@@ -284412,7 +284412,7 @@
    "Golgi"
   ],
   "answer": 0,
-  "explanation": "ER. Doğru cevap: Endoplazmik retikulum."
+  "explanation": "Endoplazmik retikulum hücre içinde madde taşıyan zar ağıdır."
  },
  {
   "id": "fn4314",
@@ -284502,7 +284502,7 @@
    "Raşitizm"
   ],
   "answer": 1,
-  "explanation": "Kansızlık. Doğru cevap: Anemi."
+  "explanation": "Demir eksikliğinde kansızlık (anemi) görülür."
  },
  {
   "id": "fn4320",
@@ -284532,7 +284532,7 @@
    "Adrenalin"
   ],
   "answer": 2,
-  "explanation": "Pankreas. Doğru cevap: İnsülin."
+  "explanation": "Şeker hastalığı (diyabet) insülin hormonuyla ilgilidir."
  },
  {
   "id": "fn4322",
@@ -284592,7 +284592,7 @@
    "Kürek kemiği"
   ],
   "answer": 2,
-  "explanation": "Femur. Doğru cevap: Uyluk kemiği."
+  "explanation": "İnsan iskeletinin en uzun kemiği uyluk kemiğidir."
  },
  {
   "id": "fn4326",
@@ -284607,7 +284607,7 @@
    "Hormonla yalnız"
   ],
   "answer": 3,
-  "explanation": "Çizgili kas. Doğru cevap: İstemli."
+  "explanation": "İskelet kasları çizgilidir ve istemli çalışır."
  },
  {
   "id": "fn4327",
@@ -284622,7 +284622,7 @@
    "Enzim"
   ],
   "answer": 1,
-  "explanation": "DNA parçası. Doğru cevap: Gen."
+  "explanation": "Kalıtsal özellikleri taşıyan DNA parçalarına gen denir."
  },
  {
   "id": "fn4328",
@@ -284637,7 +284637,7 @@
    "Heterozigot"
   ],
   "answer": 2,
-  "explanation": "AA veya aa. Doğru cevap: Homozigot."
+  "explanation": "Aynı geni oluşturan iki alel aynıysa durum homozigottur (AA veya aa)."
  },
  {
   "id": "fn4329",
@@ -284652,7 +284652,7 @@
    "Heterozigot"
   ],
   "answer": 4,
-  "explanation": "Aa. Doğru cevap: Heterozigot."
+  "explanation": "İki alel farklıysa durum heterozigottur (Aa)."
  },
  {
   "id": "fn4330",
@@ -284682,7 +284682,7 @@
    "Aa"
   ],
   "answer": 4,
-  "explanation": "F1 döl. Doğru cevap: Aa."
+  "explanation": "AA × aa çaprazında her yavru bir A ve bir a alır; hepsi Aa olur."
  },
  {
   "id": "fn4332",
@@ -284697,7 +284697,7 @@
    "X"
   ],
   "answer": 0,
-  "explanation": "Homogametik. Doğru cevap: XX."
+  "explanation": "Dişide cinsiyet kromozomları XX'tir."
  },
  {
   "id": "fn4333",
@@ -284712,7 +284712,7 @@
    "Yarı baskınlık yalnız"
   ],
   "answer": 0,
-  "explanation": "A, B, O. Doğru cevap: Çok alelli kalıtım."
+  "explanation": "Kan grupları (A, B, 0) üç alelle belirlenir; bu çok alelli kalıtımdır."
  },
  {
   "id": "fn4334",
@@ -284727,7 +284727,7 @@
    "Yalnız Rh"
   ],
   "answer": 3,
-  "explanation": "Eş baskın. Doğru cevap: A ve B."
+  "explanation": "AB kan grubunda eritrosit yüzeyinde hem A hem B antijeni bulunur."
  },
  {
   "id": "fn4335",
@@ -284757,7 +284757,7 @@
    "A Rh−"
   ],
   "answer": 1,
-  "explanation": "Antikor yok. Doğru cevap: AB Rh+."
+  "explanation": "AB Rh+ bireyin plazmasında anti-A, anti-B ve anti-Rh yoktur; herkesten kan alabilir."
  },
  {
   "id": "fn4337",
@@ -284847,7 +284847,7 @@
    "İnsan DNA dizisini belirlemeyi"
   ],
   "answer": 4,
-  "explanation": "Dizileme. Doğru cevap: İnsan DNA dizisini belirlemeyi."
+  "explanation": "İnsan Genom Projesi, insan DNA'sındaki baz dizisini belirlemeyi amaçlamıştır."
  },
  {
   "id": "fn4343",
@@ -284922,7 +284922,7 @@
    "Koch"
   ],
   "answer": 2,
-  "explanation": "1928. Doğru cevap: Fleming."
+  "explanation": "Penisilini Fleming keşfetmiştir."
  },
  {
   "id": "fn4348",
@@ -284952,7 +284952,7 @@
    "Elektron sayısıyla"
   ],
   "answer": 1,
-  "explanation": "Gram/mol. Doğru cevap: Atom kütleleri toplamıyla."
+  "explanation": "Mol kütlesi, molekülü oluşturan atomların atom kütleleri toplamıdır."
  },
  {
   "id": "fn4350",
@@ -284967,7 +284967,7 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "2·1+16. Doğru cevap: 18."
+  "explanation": "H2O: 2·1 + 16 = 18 g/mol."
  },
  {
   "id": "fn4351",
@@ -284982,7 +284982,7 @@
    "44,8"
   ],
   "answer": 0,
-  "explanation": "NK. Doğru cevap: 22,4."
+  "explanation": "Normal koşullarda (0°C, 1 atm) 1 mol gaz 22,4 L hacim kaplar."
  },
  {
   "id": "fn4352",
@@ -285012,7 +285012,7 @@
    "0,5"
   ],
   "answer": 0,
-  "explanation": "Katsayılar. Doğru cevap: 2."
+  "explanation": "Denklemde 2 mol H2, 1 mol O2 ile tepkimeye girer."
  },
  {
   "id": "fn4354",
@@ -285102,7 +285102,7 @@
    "Kimyasal olay"
   ],
   "answer": 4,
-  "explanation": "Yeni madde. Doğru cevap: Kimyasal olay."
+  "explanation": "Sütün ekşimesinde yeni maddeler oluşur; bu kimyasal olaydır."
  },
  {
   "id": "fn4360",
@@ -285117,7 +285117,7 @@
    "Karbondioksit"
   ],
   "answer": 0,
-  "explanation": "C2H5OH. Doğru cevap: Etanol."
+  "explanation": "Etanol (C2H5OH) karbon içeren organik bir bileşiktir. Su, tuz, amonyak ve CO2 inorganiktir."
  },
  {
   "id": "fn4361",
@@ -285177,7 +285177,7 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "x=v·t. Doğru cevap: 100."
+  "explanation": "x = v·t = 20·5 = 100 m."
  },
  {
   "id": "fn4365",
@@ -285207,7 +285207,7 @@
    "Hızların toplamı"
   ],
   "answer": 1,
-  "explanation": "Tanım. Doğru cevap: Toplam yol / toplam zaman."
+  "explanation": "Ortalama hız = toplam yol / toplam zamandır."
  },
  {
   "id": "fn4367",
@@ -285222,7 +285222,7 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "Δv/t = 20/5. Doğru cevap: 4."
+  "explanation": "a = Δv/Δt = (30−10)/5 = 4 m/s²."
  },
  {
   "id": "fn4368",
@@ -285237,7 +285237,7 @@
    "6"
   ],
   "answer": 4,
-  "explanation": "v=a·t. Doğru cevap: 6."
+  "explanation": "v = a·t = 2·3 = 6 m/s."
  },
  {
   "id": "fn4369",
@@ -285252,7 +285252,7 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "v=g·t. Doğru cevap: 20."
+  "explanation": "v = g·t = 10·2 = 20 m/s."
  },
  {
   "id": "fn4370",
@@ -285267,7 +285267,7 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "½gt². Doğru cevap: 5."
+  "explanation": "h = ½gt² = ½·10·1 = 5 m."
  },
  {
   "id": "fn4371",
@@ -285312,7 +285312,7 @@
    "İvme"
   ],
   "answer": 0,
-  "explanation": "Yönü yoktur. Doğru cevap: Kütle."
+  "explanation": "Kütle yalnızca büyüklüğü olan skaler bir niceliktir."
  },
  {
   "id": "fn4374",
@@ -285327,7 +285327,7 @@
    "Kuvvet"
   ],
   "answer": 4,
-  "explanation": "Yönlüdür. Doğru cevap: Kuvvet."
+  "explanation": "Kuvvet büyüklüğü ve yönü olan vektörel bir niceliktir."
  },
  {
   "id": "fn4375",
@@ -285342,7 +285342,7 @@
    "13"
   ],
   "answer": 0,
-  "explanation": "Fark. Doğru cevap: 3."
+  "explanation": "Zıt yönlü kuvvetlerde bileşke farktır: 8 − 5 = 3 N."
  },
  {
   "id": "fn4376",
@@ -285357,7 +285357,7 @@
    "1,6"
   ],
   "answer": 0,
-  "explanation": "Toplam. Doğru cevap: 13."
+  "explanation": "Aynı yönlü kuvvetlerde bileşke toplamdır: 8 + 5 = 13 N."
  },
  {
   "id": "fn4377",
@@ -285372,7 +285372,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "Pisagor. Doğru cevap: 5."
+  "explanation": "Dik kuvvetlerde bileşke R = √(3²+4²) = 5 N."
  },
  {
   "id": "fn4378",
@@ -285387,7 +285387,7 @@
    "Yarım"
   ],
   "answer": 3,
-  "explanation": "−e. Doğru cevap: Negatif."
+  "explanation": "Elektron negatif yüklüdür."
  },
  {
   "id": "fn4379",
@@ -285462,7 +285462,7 @@
    "L/mol"
   ],
   "answer": 3,
-  "explanation": "Molarite. Doğru cevap: mol/L."
+  "explanation": "Çözelti derişimi mol/L (molarite) ile ifade edilir."
  },
  {
   "id": "fn4384",
@@ -285477,7 +285477,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "n/V. Doğru cevap: 0,5."
+  "explanation": "Derişim = mol/hacim = 2/4 = 0,5 mol/L."
  },
  {
   "id": "fn4385",
@@ -285522,7 +285522,7 @@
    "Polimer"
   ],
   "answer": 4,
-  "explanation": "Uzun zincir. Doğru cevap: Polimer."
+  "explanation": "Plastikler büyük moleküllü maddelerdir, yani polimerdir."
  },
  {
   "id": "fn4388",
@@ -285537,7 +285537,7 @@
    "Yağın bazla tepkimesiyle"
   ],
   "answer": 4,
-  "explanation": "Sabunlaşma. Doğru cevap: Yağın bazla tepkimesiyle."
+  "explanation": "Sabun, yağın bazla tepkimesiyle (sabunlaşma) elde edilir."
  },
  {
   "id": "fn4389",
@@ -285552,7 +285552,7 @@
    "Şeker"
   ],
   "answer": 1,
-  "explanation": "Pişirilir. Doğru cevap: Kireç taşı ve kil."
+  "explanation": "Çimento kireç taşı ve kilin pişirilip öğütülmesiyle yapılır."
  },
  {
   "id": "fn4390",
@@ -285567,7 +285567,7 @@
    "Kalın bağırsak"
   ],
   "answer": 1,
-  "explanation": "Amilaz. Doğru cevap: Ağız."
+  "explanation": "Kimyasal sindirim ağızda tükürük amilaziyle başlar."
  },
  {
   "id": "fn4391",
@@ -285582,7 +285582,7 @@
    "Safra"
   ],
   "answer": 0,
-  "explanation": "HCl. Doğru cevap: Hidroklorik asit."
+  "explanation": "Mide özsuyundaki hidroklorik asit (HCl) midenin asidik ortamını sağlar."
  },
  {
   "id": "fn4392",
@@ -285597,7 +285597,7 @@
    "Ağıza"
   ],
   "answer": 2,
-  "explanation": "Onikiparmak. Doğru cevap: İnce bağırsağa."
+  "explanation": "Pankreas özsuyu kanalla ince bağırsağa (onikiparmak bağırsağına) salgılanır."
  },
  {
   "id": "fn4393",
@@ -285627,7 +285627,7 @@
    "Organlardan kalbe"
   ],
   "answer": 4,
-  "explanation": "Kalbe doğru. Doğru cevap: Organlardan kalbe."
+  "explanation": "Toplardamarlar kanı organlardan kalbe taşır."
  },
  {
   "id": "fn4395",
@@ -285657,7 +285657,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "Sağ ve sol. Doğru cevap: 2."
+  "explanation": "İnsanda iki akciğer vardır."
  },
  {
   "id": "fn4397",
@@ -285672,7 +285672,7 @@
    "Mide"
   ],
   "answer": 1,
-  "explanation": "Trake. Doğru cevap: Soluk borusu."
+  "explanation": "Soluk borusu solunum sistemi organıdır."
  },
  {
   "id": "fn4398",
@@ -285732,7 +285732,7 @@
    "Omurilik ve kas"
   ],
   "answer": 0,
-  "explanation": "MSS. Doğru cevap: Beyin ve omurilik."
+  "explanation": "Merkezi sinir sistemi beyin ve omurilikten oluşur."
  },
  {
   "id": "fn4402",
@@ -285747,7 +285747,7 @@
    "Kalp"
   ],
   "answer": 1,
-  "explanation": "Hızlı tepki. Doğru cevap: Omurilik."
+  "explanation": "Refleksler omurilikte gerçekleşir (omurilik soğanı)."
  },
  {
   "id": "fn4403",
@@ -285807,7 +285807,7 @@
    "Embriyo"
   ],
   "answer": 3,
-  "explanation": "Diploit. Doğru cevap: Zigot."
+  "explanation": "Döllenmeden sonra oluşan ilk hücreye zigot denir."
  },
  {
   "id": "fn4407",
@@ -285822,7 +285822,7 @@
    "Taç"
   ],
   "answer": 3,
-  "explanation": "Erkek organ. Doğru cevap: Anter."
+  "explanation": "Polen tanelerini anter taşır; anter erkek organın (stamen) ucundaki yapıdır."
  },
  {
   "id": "fn4408",
@@ -285867,7 +285867,7 @@
    "Önce azalır"
   ],
   "answer": 0,
-  "explanation": "n=360/α−1. Doğru cevap: Artar."
+  "explanation": "İki düzlem ayna arasındaki açı küçüldükçe görüntü sayısı artar (n = 360/α − 1)."
  },
  {
   "id": "fn4411",
@@ -285927,7 +285927,7 @@
    "Ay büyür"
   ],
   "answer": 2,
-  "explanation": "Ay gölgesi. Doğru cevap: Ay Güneş ile Dünya arasına girer."
+  "explanation": "Ay, Güneş ile Dünya arasına girince Güneş tutulması olur."
  },
  {
   "id": "fn4415",
@@ -285957,7 +285957,7 @@
    "Sesin soğurulması"
   ],
   "answer": 2,
-  "explanation": "Yansıma. Doğru cevap: Sesin engelden yansıması."
+  "explanation": "Yankı, sesin bir engelden yansıyıp geri dönmesidir."
  },
  {
   "id": "fn4417",
@@ -286032,7 +286032,7 @@
    "Akımın artmasıyla"
   ],
   "answer": 3,
-  "explanation": "R=ρL/A. Doğru cevap: Telin uzunluğunun artmasıyla."
+  "explanation": "Telin direnci uzunluğuyla doğru orantılıdır; tel uzadıkça direnç artar."
  },
  {
   "id": "fn4422",
@@ -286047,7 +286047,7 @@
    "Sonsuz"
   ],
   "answer": 0,
-  "explanation": "Kesit büyür. Doğru cevap: Daha küçük."
+  "explanation": "Direnç kesit alanıyla ters orantılıdır; kalın telin direnci daha küçüktür."
  },
  {
   "id": "fn4423",
@@ -286062,7 +286062,7 @@
    "Vantilatör"
   ],
   "answer": 0,
-  "explanation": "Joule. Doğru cevap: Ütü."
+  "explanation": "Ütü elektrik enerjisini ısı enerjisine çevirir."
  },
  {
   "id": "fn4424",
@@ -286077,7 +286077,7 @@
    "Lityum"
   ],
   "answer": 0,
-  "explanation": "11 elektron. Doğru cevap: Sodyum."
+  "explanation": "2, 8, 1 dizilimi sodyumdur (Z=11)."
  },
  {
   "id": "fn4425",
@@ -286092,7 +286092,7 @@
    "Klor"
   ],
   "answer": 2,
-  "explanation": "18 elektron. Doğru cevap: Argon."
+  "explanation": "2, 8, 8 dizilimi argondur (Z=18)."
  },
  {
   "id": "fn4426",
@@ -286107,7 +286107,7 @@
    "Yarıçapı yalnız"
   ],
   "answer": 0,
-  "explanation": "Son katman. Doğru cevap: Kimyasal özelliklerini."
+  "explanation": "Değerlik elektron sayısı atomun kimyasal özelliklerini belirler."
  },
  {
   "id": "fn4427",
