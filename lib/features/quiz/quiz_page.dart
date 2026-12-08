@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/config/app_config.dart';
+import '../../core/services/pro_service.dart';
+import '../paywall/paywall_page.dart';
 import '../../core/models/question.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -96,11 +99,17 @@ class _QuizPageState extends State<QuizPage> {
       return;
     }
     if (_revealed) return;
+    final store = AppScope.of(context);
+    if (!ProService.isPro &&
+        store.practiceToday >= AppConfig.freePracticePerDay) {
+      PaywallPage.show(context, source: PaywallSource.limit);
+      return;
+    }
     setState(() {
       _chosen[_index] = option;
       _revealed = true;
     });
-    AppScope.of(context).record(_q.id, option == _q.answer);
+    store.record(_q.id, option == _q.answer);
     _persist();
   }
 
@@ -158,7 +167,7 @@ class _QuizPageState extends State<QuizPage> {
         final right = c == widget.questions[i].answer;
         right ? d++ : y++;
         right ? bucket[0]++ : bucket[1]++;
-        await store.record(widget.questions[i].id, right);
+        await store.record(widget.questions[i].id, right, exam: true);
       }
       await store.addDeneme(DenemeResult(
         date: DateTime.now(),

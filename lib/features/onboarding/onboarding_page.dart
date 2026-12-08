@@ -40,7 +40,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
     _IntroPage(
       Icons.menu_book_rounded,
       'Konu konu çalış',
-      'Türkçe, Sosyal, Matematik ve Fen: her soru adım adım açıklamalı.',
+      'Türkçe, Sosyal, Matematik ve Fen: her soru adım adım açıklamalı. Ücretsiz başla, Pro ile tüm bankayı aç.',
     ),
     _IntroPage(
       Icons.timer_rounded,

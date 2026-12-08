@@ -41,7 +41,15 @@ void main() {
     await tester.pump();
     await tester.tap(find.byType(NavigationDestination).at(1));
     await tester.pump(const Duration(milliseconds: 400));
+    // Free tier: the shuffle-all card is locked, so practice starts from a
+    // topic row (first 20 questions free).
     await tester.tap(find.textContaining('Tüm Türkçe soruları'));
+    await tester.pumpAndSettle();
+    expect(find.text('YKS TYT Deneme Pro'), findsNothing);
+    expect(find.text('Tekrar dene'), findsOneWidget); // paywall, no store keys
+    await tester.tap(find.byIcon(Icons.close_rounded));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.play_circle_outline_rounded).first);
     await tester.pumpAndSettle();
     // Tap option A; it may be right or wrong, both are recorded.
     await tester.tap(find.text('A').first);

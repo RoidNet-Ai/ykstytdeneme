@@ -11,6 +11,11 @@ class AppConfig {
   static String get packageSuffix =>
       packageName.replaceFirst('com.roidnet.', '');
 
+  /// Free tier: a taste of every topic plus a daily practice cap. Pro opens
+  /// the full bank with no daily limit.
+  static const int freeQuestionsPerTopic = 20;
+  static const int freePracticePerDay = 25;
+
   // Feature flags. Ads and purchases are configured by the owner later.
   // Ads need real units (release) or test units (debug); purchases need
   // RC keys; All guarded at runtime.
