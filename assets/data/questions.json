@@ -278967,7 +278967,7 @@
    "Kütle"
   ],
   "answer": 0,
-  "explanation": "Hız değişir. Doğru cevap: Ortam değişmesi."
+  "explanation": "Işık bir ortamdan başka bir ortama geçerken hızı değişir; bu yüzden yön değiştirir. Buna kırılma denir."
  },
  {
   "id": "fn3951",
@@ -279012,7 +279012,7 @@
    "Müzik"
   ],
   "answer": 1,
-  "explanation": ">20000 Hz. Doğru cevap: İşitilemeyen yüksek frekans."
+  "explanation": "Ultrason, insan kulağının duyamadığı yüksek frekanslı (20 000 Hz üstü) seslerdir."
  },
  {
   "id": "fn3954",
@@ -279042,7 +279042,7 @@
    "Yüklerin büyüklüğüne ve uzaklığa"
   ],
   "answer": 4,
-  "explanation": "Coulomb. Doğru cevap: Yüklerin büyüklüğüne ve uzaklığa."
+  "explanation": "Coulomb yasasına göre yükler arasındaki kuvvet, yüklerin büyüklüğüne ve aralarındaki uzaklığa bağlıdır."
  },
  {
   "id": "fn3956",
@@ -279087,7 +279087,7 @@
    "Jenner"
   ],
   "answer": 0,
-  "explanation": "1928. Doğru cevap: Alexander Fleming."
+  "explanation": "Penisilini Alexander Fleming keşfetmiştir (1928)."
  },
  {
   "id": "fn3959",
@@ -279132,7 +279132,7 @@
    "Akciğer"
   ],
   "answer": 4,
-  "explanation": "Verem. Doğru cevap: Akciğer."
+  "explanation": "Tüberküloz (verem) esas olarak akciğerleri etkiler."
  },
  {
   "id": "fn3962",
@@ -279147,7 +279147,7 @@
    "Nişasta yalnız"
   ],
   "answer": 2,
-  "explanation": "Işıkla. Doğru cevap: Glikoz ve oksijen."
+  "explanation": "Fotosentezde CO2 ve sudan glikoz ve oksijen oluşur."
  },
  {
   "id": "fn3963",
@@ -279162,7 +279162,7 @@
    "Helyum"
   ],
   "answer": 0,
-  "explanation": "Stomadan. Doğru cevap: Karbondioksit."
+  "explanation": "Fotosentezde bitki havadan karbondioksit alır, oksijen verir."
  },
  {
   "id": "fn3964",
@@ -279177,7 +279177,7 @@
    "Kırmızıyı yansıttığı için"
   ],
   "answer": 2,
-  "explanation": "Klorofil. Doğru cevap: Yeşil ışığı yansıttıkları için."
+  "explanation": "Bitkiler yeşil ışığı yansıttığı için yeşil görünür."
  },
  {
   "id": "fn3965",
@@ -279192,7 +279192,7 @@
    "Madde yapan"
   ],
   "answer": 3,
-  "explanation": "Hayvanlar. Doğru cevap: Hazır besin alan canlı."
+  "explanation": "Heterotrof canlılar kendi besinini yapamaz; hazır besin alır."
  },
  {
   "id": "fn3966",
@@ -279207,7 +279207,7 @@
    "Parazit"
   ],
   "answer": 2,
-  "explanation": "Bitkiler. Doğru cevap: Kendi besinini yapan canlı."
+  "explanation": "Ototrof canlılar inorganik maddelerden kendi besinini üretir."
  },
  {
   "id": "fn3967",
@@ -279222,7 +279222,7 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "Aerobik. Doğru cevap: 36-38."
+  "explanation": "Oksijenli solunumda bir glikozdan toplam yaklaşık 36-38 ATP elde edilir."
  },
  {
   "id": "fn3968",
@@ -279237,7 +279237,7 @@
    "36"
   ],
   "answer": 2,
-  "explanation": "Glikoliz. Doğru cevap: 2."
+  "explanation": "Oksijensiz solunumda (glikoliz ve fermantasyon) bir glikozdan 2 ATP elde edilir."
  },
  {
   "id": "fn3969",
@@ -279252,7 +279252,7 @@
    "Çekirdek"
   ],
   "answer": 3,
-  "explanation": "Aerobik. Doğru cevap: Mitokondri matriksinde."
+  "explanation": "Krebs döngüsü mitokondri matriksinde gerçekleşir."
  },
  {
   "id": "fn3970",
@@ -279297,7 +279297,7 @@
    "2"
   ],
   "answer": 4,
-  "explanation": "Katsayı. Doğru cevap: 2."
+  "explanation": "Denklemde 2 mol H2'den 2 mol H2O oluşur (katsayılar eşit)."
  },
  {
   "id": "fn3973",
@@ -279312,7 +279312,7 @@
    "20"
   ],
   "answer": 0,
-  "explanation": "2+16. Doğru cevap: 18."
+  "explanation": "H2O: 2·1 + 16 = 18 g/mol."
  },
  {
   "id": "fn3974",
@@ -279327,7 +279327,7 @@
    "44"
   ],
   "answer": 4,
-  "explanation": "12+32. Doğru cevap: 44."
+  "explanation": "CO2: 12 + 2·16 = 44 g/mol."
  },
  {
   "id": "fn3975",
@@ -279342,7 +279342,7 @@
    "58"
   ],
   "answer": 1,
-  "explanation": "23+35,5. Doğru cevap: 58,5."
+  "explanation": "NaCl: 23 + 35,5 = 58,5 g/mol."
  },
  {
   "id": "fn3976",
@@ -279357,7 +279357,7 @@
    "16"
   ],
   "answer": 4,
-  "explanation": "12+4. Doğru cevap: 16."
+  "explanation": "CH4: 12 + 4·1 = 16 g/mol."
  },
  {
   "id": "fn3977",
@@ -279372,7 +279372,7 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "8/32. Doğru cevap: 0,25."
+  "explanation": "O2'nin mol kütlesi 32 g'dır; 8/32 = 0,25 mol."
  },
  {
   "id": "fn3978",
@@ -279387,7 +279387,7 @@
    "0,5"
   ],
   "answer": 3,
-  "explanation": "36/18. Doğru cevap: 2."
+  "explanation": "Suyun mol kütlesi 18 g'dır; 36/18 = 2 mol."
  },
  {
   "id": "fn3979",
@@ -279402,7 +279402,7 @@
    "0,25"
   ],
   "answer": 3,
-  "explanation": "11,2/22,4. Doğru cevap: 0,5."
+  "explanation": "NK'da 1 mol gaz 22,4 L'dir; 11,2/22,4 = 0,5 mol."
  },
  {
   "id": "fn3980",
@@ -279417,7 +279417,7 @@
    "89,6"
   ],
   "answer": 1,
-  "explanation": "2×22,4. Doğru cevap: 44,8."
+  "explanation": "2 mol · 22,4 L = 44,8 L."
  },
  {
   "id": "fn3981",
@@ -279432,7 +279432,7 @@
    "0,5"
   ],
   "answer": 1,
-  "explanation": "M×V. Doğru cevap: 1."
+  "explanation": "Mol = M·V = 2·0,5 = 1 mol."
  },
  {
   "id": "fn3982",
@@ -279447,7 +279447,7 @@
    "11"
   ],
   "answer": 2,
-  "explanation": "10/100. Doğru cevap: 10."
+  "explanation": "Çözelti 10 + 90 = 100 g'dır; yüzde = 10/100·100 = %10."
  },
  {
   "id": "fn3983",
@@ -279462,7 +279462,7 @@
    "3 M"
   ],
   "answer": 2,
-  "explanation": "pH=−log. Doğru cevap: 10⁻³ M."
+  "explanation": "[H⁺] = 10^(−pH) = 10⁻³ M."
  },
  {
   "id": "fn3984",
@@ -279477,7 +279477,7 @@
    "pH = 3"
   ],
   "answer": 3,
-  "explanation": "Düşük pH. Doğru cevap: pH = 1."
+  "explanation": "pH küçüldükçe asitlik artar; pH 1 olan çözelti daha asidiktir."
  },
  {
   "id": "fn3985",
@@ -279492,7 +279492,7 @@
    "Çözünmeyen katı oluşması"
   ],
   "answer": 4,
-  "explanation": "Katı ürün. Doğru cevap: Çözünmeyen katı oluşması."
+  "explanation": "Çökelme tepkimesinde çözünmeyen bir katı (çökelek) oluşur."
  },
  {
   "id": "fn3986",
@@ -279507,7 +279507,7 @@
    "O2"
   ],
   "answer": 0,
-  "explanation": "Ca(OH)2. Doğru cevap: CO2."
+  "explanation": "CO2 kireç suyunu (kalsiyum hidroksit) bulandırır; CaCO3 çöker."
  },
  {
   "id": "fn3987",
@@ -279522,7 +279522,7 @@
    "Argon"
   ],
   "answer": 1,
-  "explanation": "Patlayıcı. Doğru cevap: Hidrojen."
+  "explanation": "Hidrojen yanıcı bir gazdır. Helyum, neon ve argon soygazdır; yanmaz."
  },
  {
   "id": "fn3988",
@@ -279552,7 +279552,7 @@
    "%5"
   ],
   "answer": 1,
-  "explanation": "İkinci. Doğru cevap: %21."
+  "explanation": "Havanın hacimce yaklaşık %21'i oksijendir (%78'i azottur)."
  },
  {
   "id": "fn3990",
@@ -279567,7 +279567,7 @@
    "2 g/cm³"
   ],
   "answer": 4,
-  "explanation": "m/V. Doğru cevap: 2 g/cm³."
+  "explanation": "Yoğunluk = kütle/hacim = 200/100 = 2 g/cm³."
  },
  {
   "id": "fn3991",
@@ -279582,7 +279582,7 @@
    "Kelvin"
   ],
   "answer": 4,
-  "explanation": "K. Doğru cevap: Kelvin."
+  "explanation": "Mutlak sıcaklık birimi Kelvin'dir (K)."
  },
  {
   "id": "fn3992",
@@ -279597,7 +279597,7 @@
    "Sabit kalır"
   ],
   "answer": 4,
-  "explanation": "Gizli ısı. Doğru cevap: Sabit kalır."
+  "explanation": "Hâl değişimi sırasında sıcaklık sabit kalır; kaynayan su 100°C'de kalır."
  },
  {
   "id": "fn3993",
@@ -279612,7 +279612,7 @@
    "Sıcaklık artışına"
   ],
   "answer": 3,
-  "explanation": "Gizli ısı. Doğru cevap: Hâl değiştirmeye."
+  "explanation": "Hâl değişimi sırasında verilen ısı sıcaklığı değil, bağları koparıp hâl değiştirmeyi sağlar."
  },
  {
   "id": "fn3994",
@@ -279627,7 +279627,7 @@
    "Sıvı → katı"
   ],
   "answer": 3,
-  "explanation": "Erime. Doğru cevap: Katı → sıvı."
+  "explanation": "Erime ısısı katının sıvıya geçişiyle ilgilidir."
  },
  {
   "id": "fn3995",
@@ -279687,7 +279687,7 @@
    "Perikard"
   ],
   "answer": 3,
-  "explanation": "Çift zar. Doğru cevap: Plevra."
+  "explanation": "Akciğerleri saran zara plevra denir."
  },
  {
   "id": "fn3999",
@@ -279702,7 +279702,7 @@
    "Plevra"
   ],
   "answer": 3,
-  "explanation": "Kalp zarı. Doğru cevap: Perikard."
+  "explanation": "Kalbi saran zara perikard denir."
  },
  {
   "id": "fn4000",
@@ -279717,7 +279717,7 @@
    "Epitel"
   ],
   "answer": 3,
-  "explanation": "Beyin zarı. Doğru cevap: Menenks."
+  "explanation": "Beyni ve omuriliği saran zarlara menenks denir."
  },
  {
   "id": "fn4001",
@@ -279732,7 +279732,7 @@
    "Anemi"
   ],
   "answer": 3,
-  "explanation": "Zararlı. Doğru cevap: Kanser ve bronşit."
+  "explanation": "Sigara akciğer kanserine ve bronşite yol açabilir."
  },
  {
   "id": "fn4002",
@@ -279777,7 +279777,7 @@
    "Glomerulus"
   ],
   "answer": 0,
-  "explanation": "Süzme. Doğru cevap: Nefron."
+  "explanation": "Böbreğin işlevsel birimi nefrondur."
  },
  {
   "id": "fn4005",
@@ -279792,7 +279792,7 @@
    "Üretra"
   ],
   "answer": 1,
-  "explanation": "İki tane. Doğru cevap: Üreter."
+  "explanation": "İdrar böbrekten mesaneye üreter ile iner; mesaneden üretra ile atılır."
  },
  {
   "id": "fn4006",
@@ -279822,7 +279822,7 @@
    "Yağ"
   ],
   "answer": 0,
-  "explanation": "Boşaltım. Doğru cevap: Su, tuz, üre."
+  "explanation": "Ter su, tuz ve az miktarda üre içerir."
  },
  {
   "id": "fn4008",
@@ -279837,7 +279837,7 @@
    "Tuz"
   ],
   "answer": 2,
-  "explanation": "Solunum. Doğru cevap: CO2 ve su buharı."
+  "explanation": "Akciğerler CO2 ve su buharını dışarı atar."
  },
  {
   "id": "fn4009",
@@ -279852,7 +279852,7 @@
    "Böbrekte su geri emiliminde"
   ],
   "answer": 4,
-  "explanation": "Su tutar. Doğru cevap: Böbrekte su geri emiliminde."
+  "explanation": "ADH, böbrekte suyun geri emilimini artırır."
  },
  {
   "id": "fn4010",
@@ -279867,7 +279867,7 @@
    "Östrojen"
   ],
   "answer": 0,
-  "explanation": "Kan şekeri. Doğru cevap: İnsülin."
+  "explanation": "Diyabet, insülin hormonunun yetersizliği veya etkisizliğiyle ilgilidir."
  },
  {
   "id": "fn4011",
@@ -279882,7 +279882,7 @@
    "Mideye"
   ],
   "answer": 2,
-  "explanation": "Kanalsız. Doğru cevap: Doğrudan kana."
+  "explanation": "Endokrin bezler salgılarını (hormonları) doğrudan kana verir."
  },
  {
   "id": "fn4012",
@@ -279897,7 +279897,7 @@
    "Ter bezi"
   ],
   "answer": 4,
-  "explanation": "Kanallı. Doğru cevap: Ter bezi."
+  "explanation": "Ter bezi kanal aracılığıyla salgı yapan ekzokrin bezdir."
  },
  {
   "id": "fn4013",
@@ -279912,7 +279912,7 @@
    "10⁻¹⁰ m"
   ],
   "answer": 4,
-  "explanation": "Angstrom. Doğru cevap: 10⁻¹⁰ m."
+  "explanation": "Atomun çapı yaklaşık 10⁻¹⁰ m mertebesindedir."
  },
  {
   "id": "fn4014",
@@ -279927,7 +279927,7 @@
    "Elektron"
   ],
   "answer": 4,
-  "explanation": "Üzümlü kek. Doğru cevap: Elektron."
+  "explanation": "Thomson elektronu keşfetmiştir."
  },
  {
   "id": "fn4015",
@@ -279942,7 +279942,7 @@
    "Nötron"
   ],
   "answer": 2,
-  "explanation": "Altın levha. Doğru cevap: Atom çekirdeği."
+  "explanation": "Rutherford atom çekirdeğini keşfetmiştir."
  },
  {
   "id": "fn4016",
@@ -279957,7 +279957,7 @@
    "Thomson"
   ],
   "answer": 2,
-  "explanation": "1932. Doğru cevap: Chadwick."
+  "explanation": "Nötronu Chadwick keşfetmiştir (1932)."
  },
  {
   "id": "fn4017",
@@ -279972,7 +279972,7 @@
    "Bölünemez küre"
   ],
   "answer": 4,
-  "explanation": "İlk model. Doğru cevap: Bölünemez küre."
+  "explanation": "Dalton modelinde atom bölünemeyen, içi dolu bir küredir."
  },
  {
   "id": "fn4018",
@@ -279987,7 +279987,7 @@
    "Kaynama noktası"
   ],
   "answer": 1,
-  "explanation": "Moseley. Doğru cevap: Atom numarası."
+  "explanation": "Modern periyodik tablo artan atom numarasına göre sıralanır."
  },
  {
   "id": "fn4019",
@@ -280002,7 +280002,7 @@
    "İyot"
   ],
   "answer": 2,
-  "explanation": "Br₂. Doğru cevap: Brom."
+  "explanation": "Oda koşullarında sıvı olan tek ametal bromdur (metal olarak cıva sıvıdır)."
  },
  {
   "id": "fn4020",
@@ -280017,7 +280017,7 @@
    "Demir"
   ],
   "answer": 2,
-  "explanation": "Si. Doğru cevap: Silisyum."
+  "explanation": "Silisyum yarı iletken bir elementtir."
  },
  {
   "id": "fn4021",
@@ -280032,7 +280032,7 @@
    "Altın"
   ],
   "answer": 1,
-  "explanation": "Cu+Sn. Doğru cevap: Bakır ve kalay."
+  "explanation": "Tunç, bakır ve kalay alaşımıdır. Bakır ve çinko alaşımı pirinçtir."
  },
  {
   "id": "fn4022",
@@ -280107,7 +280107,7 @@
    "SO2 ve NO2"
   ],
   "answer": 4,
-  "explanation": "Fosil yakıt. Doğru cevap: SO2 ve NO2."
+  "explanation": "Asit yağmurları SO2 ve NO2 gibi gazların suyla tepkimesinden oluşur."
  },
  {
   "id": "fn4027",
@@ -280122,7 +280122,7 @@
    "Sıfır"
   ],
   "answer": 4,
-  "explanation": "Dönmeme. Doğru cevap: Sıfır."
+  "explanation": "Denge için net moment sıfır olmalıdır."
  },
  {
   "id": "fn4028",
@@ -280137,7 +280137,7 @@
    "Kimyasal"
   ],
   "answer": 1,
-  "explanation": "Toplam. Doğru cevap: Kinetik ve potansiyel."
+  "explanation": "Mekanik enerji, kinetik ve potansiyel enerjinin toplamıdır."
  },
  {
   "id": "fn4029",
@@ -280152,7 +280152,7 @@
    "Hiçbiri"
   ],
   "answer": 3,
-  "explanation": "Kuvvet. Doğru cevap: Vektörel."
+  "explanation": "Ağırlık bir kuvvettir; yönü olduğundan vektörel büyüklüktür."
  },
  {
   "id": "fn4030",
