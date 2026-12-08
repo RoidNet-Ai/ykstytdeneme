@@ -171447,7 +171447,7 @@
    "Herkese"
   ],
   "answer": 1,
-  "explanation": "Bir kez. Doğru cevap: Gücü yetenlere."
+  "explanation": "Hac, sağlığı ve malî gücü yeten Müslümanlara farzdır."
  },
  {
   "id": "sb2889",
@@ -171462,7 +171462,7 @@
    "Bey"
   ],
   "answer": 0,
-  "explanation": "Yargı. Doğru cevap: Kadı."
+  "explanation": "Osmanlı'da şehirlerde adaleti kadılar sağlardı."
  },
  {
   "id": "sb2890",
@@ -171477,7 +171477,7 @@
    "Sipahi"
   ],
   "answer": 3,
-  "explanation": "Eyalet. Doğru cevap: Beylerbeyi."
+  "explanation": "Osmanlı'da eyaletin başında beylerbeyi bulunurdu."
  },
  {
   "id": "sb2891",
@@ -171492,7 +171492,7 @@
    "Devşirme"
   ],
   "answer": 2,
-  "explanation": "Hoşgörü. Doğru cevap: İstimalet."
+  "explanation": "Osmanlı, fethettiği yerlerde halkın can, mal ve inancına dokunmayan istimalet (gönül alma) ilkesini uygulamıştır."
  },
  {
   "id": "sb2892",
@@ -171522,7 +171522,7 @@
    "Ticaret"
   ],
   "answer": 3,
-  "explanation": "Sipahi. Doğru cevap: Askerî ve idari gücü beslemek."
+  "explanation": "Tımar sistemi, atlı askeri (sipahi) beslemek ve taşrayı yönetmek için kurulmuştur."
  },
  {
   "id": "sb2894",
@@ -171537,7 +171537,7 @@
    "Donanma"
   ],
   "answer": 4,
-  "explanation": "Gemi yapımı. Doğru cevap: Donanma."
+  "explanation": "Tersane-i Âmire, Osmanlı donanmasının gemi yapım merkezidir."
  },
  {
   "id": "sb2895",
@@ -171552,7 +171552,7 @@
    "Çiftçi"
   ],
   "answer": 2,
-  "explanation": "Saray okulu. Doğru cevap: Devlet adamlarını."
+  "explanation": "Enderun, saray içinde devlet adamı ve yönetici yetiştiren okuldur."
  },
  {
   "id": "sb2896",
@@ -171567,7 +171567,7 @@
    "Abdülaziz"
   ],
   "answer": 3,
-  "explanation": "1924. Doğru cevap: II. Abdülmecit."
+  "explanation": "Halifelik 1924'te kaldırıldığında son halife II. Abdülmecit'tir."
  },
  {
   "id": "sb2897",
@@ -171582,7 +171582,7 @@
    "20. yüzyıl"
   ],
   "answer": 1,
-  "explanation": "Kaime. Doğru cevap: 19. yüzyıl."
+  "explanation": "İlk Osmanlı kâğıt parası (kaime) 1840'ta, yani 19. yüzyılda çıkarılmıştır."
  },
  {
   "id": "sb2898",
@@ -171597,7 +171597,7 @@
    "Balkan"
   ],
   "answer": 0,
-  "explanation": "1856. Doğru cevap: Kırım Savaşı."
+  "explanation": "Paris Antlaşması (1856) Kırım Savaşı'nı bitirmiştir."
  },
  {
   "id": "sb2899",
@@ -171612,7 +171612,7 @@
    "93 Harbi"
   ],
   "answer": 4,
-  "explanation": "1878. Doğru cevap: 93 Harbi."
+  "explanation": "Berlin Antlaşması (1878) 93 Harbi'nden sonra imzalanmıştır."
  },
  {
   "id": "sb2900",
@@ -171627,7 +171627,7 @@
    "Karlofça"
   ],
   "answer": 0,
-  "explanation": "1878. Doğru cevap: Berlin Antlaşması."
+  "explanation": "Bulgar Prensliği 1878 Berlin Antlaşması ile özerk olmuştur."
  },
  {
   "id": "sb2901",
@@ -171657,7 +171657,7 @@
    "Tuzluluğu çok yüksektir"
   ],
   "answer": 4,
-  "explanation": "Yoğun tuzlu. Doğru cevap: Tuzluluğu çok yüksektir."
+  "explanation": "Ölü Deniz'in tuzluluğu çok yüksektir."
  },
  {
   "id": "sb2903",
@@ -171672,7 +171672,7 @@
    "Karadeniz"
   ],
   "answer": 2,
-  "explanation": "Çıkışı yok. Doğru cevap: Ölü Deniz."
+  "explanation": "Ölü Deniz, dünyanın en tuzlu su kütlelerinden biridir."
  },
  {
   "id": "sb2904",
@@ -171687,7 +171687,7 @@
    "Büyük Okyanus"
   ],
   "answer": 4,
-  "explanation": "Pasifik. Doğru cevap: Büyük Okyanus."
+  "explanation": "Dünyada en çok balık avı Büyük Okyanus'ta yapılır."
  },
  {
   "id": "sb2905",
@@ -171702,7 +171702,7 @@
    "Akdeniz"
   ],
   "answer": 1,
-  "explanation": "Ekvatoral. Doğru cevap: Sıcak ve yağışlı."
+  "explanation": "Laterit topraklar sıcak ve yağışlı iklimde oluşur."
  },
  {
   "id": "sb2906",
@@ -171732,7 +171732,7 @@
    "Step (bozkır)"
   ],
   "answer": 4,
-  "explanation": "İç Anadolu. Doğru cevap: Step (bozkır)."
+  "explanation": "Türkiye'de en yaygın doğal bitki örtüsü steptir (bozkır)."
  },
  {
   "id": "sb2908",
@@ -171762,7 +171762,7 @@
    "Akdeniz"
   ],
   "answer": 0,
-  "explanation": "Nemli. Doğru cevap: Karadeniz."
+  "explanation": "Kestane ve kayın gibi geniş yapraklı ağaçlar Karadeniz ikliminin nemli ormanlarında yaygındır."
  },
  {
   "id": "sb2910",
@@ -171792,7 +171792,7 @@
    "İnek"
   ],
   "answer": 4,
-  "explanation": "Sığır. Doğru cevap: İnek."
+  "explanation": "İnek büyükbaş bir hayvandır."
  },
  {
   "id": "sb2912",
@@ -171807,7 +171807,7 @@
    "Ipek"
   ],
   "answer": 0,
-  "explanation": "Moher. Doğru cevap: Tiftik."
+  "explanation": "Ankara keçisi tiftik ürünüyle ünlüdür."
  },
  {
   "id": "sb2913",
@@ -171852,7 +171852,7 @@
    "Hiçbir şey yok"
   ],
   "answer": 1,
-  "explanation": "Düşünce. Doğru cevap: Gerçekliğin düşünceye dayandığı."
+  "explanation": "İdealizm, gerçekliğin düşünceye dayandığını savunur."
  },
  {
   "id": "sb2916",
@@ -171897,7 +171897,7 @@
    "Kurultay"
   ],
   "answer": 2,
-  "explanation": "Roma. Doğru cevap: Senato."
+  "explanation": "Roma Cumhuriyeti'nde yönetim Senato ile yürütülürdü."
  },
  {
   "id": "sb2919",
@@ -171927,7 +171927,7 @@
    "Kral"
   ],
   "answer": 0,
-  "explanation": "Tanrı kral. Doğru cevap: Firavun."
+  "explanation": "Eski Mısır'da hükümdara firavun denirdi."
  },
  {
   "id": "sb2921",
@@ -171942,7 +171942,7 @@
    "Çivi"
   ],
   "answer": 0,
-  "explanation": "Resim yazı. Doğru cevap: Hiyeroglif."
+  "explanation": "Eski Mısır'da hiyeroglif yazısı kullanılmıştır."
  },
  {
   "id": "sb2922",
@@ -171972,7 +171972,7 @@
    "Pers"
   ],
   "answer": 0,
-  "explanation": "Olympia. Doğru cevap: Antik Yunan."
+  "explanation": "Olimpiyat Oyunları ilk kez Antik Yunan'da yapılmıştır."
  },
  {
   "id": "sb2924",
@@ -171987,7 +171987,7 @@
    "Anadolu"
   ],
   "answer": 1,
-  "explanation": "Babil. Doğru cevap: Mezopotamya."
+  "explanation": "Hammurabi Kanunları Mezopotamya'da (Babil) yazılmıştır."
  },
  {
   "id": "sb2925",
@@ -172002,7 +172002,7 @@
    "Van Gölü"
   ],
   "answer": 4,
-  "explanation": "Tuşpa. Doğru cevap: Van Gölü."
+  "explanation": "Urartular Van Gölü çevresinde kurulmuştur."
  },
  {
   "id": "sb2926",
@@ -172017,7 +172017,7 @@
    "Gordion"
   ],
   "answer": 4,
-  "explanation": "Midas. Doğru cevap: Gordion."
+  "explanation": "Frigya'nın başkenti Gordion'dur."
  },
  {
   "id": "sb2927",
@@ -172032,7 +172032,7 @@
    "Hattuşa"
   ],
   "answer": 0,
-  "explanation": "Kral yolu. Doğru cevap: Sart."
+  "explanation": "Lidya'nın başkenti Sart'tır."
  },
  {
   "id": "sb2928",
@@ -172047,7 +172047,7 @@
    "Efes"
   ],
   "answer": 2,
-  "explanation": "Boğazkale. Doğru cevap: Hattuşa."
+  "explanation": "Hitit başkenti Hattuşa'dır."
  },
  {
   "id": "sb2929",
@@ -172062,7 +172062,7 @@
    "Akdeniz iç"
   ],
   "answer": 2,
-  "explanation": "Efes, Milet. Doğru cevap: Ege kıyıları."
+  "explanation": "İyonya, Anadolu'nun Ege kıyılarında gelişmiştir."
  },
  {
   "id": "sb2930",
@@ -172077,7 +172077,7 @@
    "Roma"
   ],
   "answer": 2,
-  "explanation": "Thales. Doğru cevap: İyonya."
+  "explanation": "Bilim ve felsefe ilk kez İyonya'da (Milet) doğmuştur."
  },
  {
   "id": "sb2931",
@@ -172092,7 +172092,7 @@
    "Doğa filozofu"
   ],
   "answer": 4,
-  "explanation": "İlk filozof. Doğru cevap: Doğa filozofu."
+  "explanation": "Miletli Thales, ilk doğa filozofu olarak bilinir."
  },
  {
   "id": "sb2932",
@@ -172137,7 +172137,7 @@
    "Roma-Pers"
   ],
   "answer": 1,
-  "explanation": "628. Doğru cevap: Müslümanlar ve Mekkeliler."
+  "explanation": "Hudeybiye Antlaşması (628) Müslümanlar ile Mekkeliler arasında yapılmıştır."
  },
  {
   "id": "sb2935",
@@ -172167,7 +172167,7 @@
    "Japonya"
   ],
   "answer": 3,
-  "explanation": "Geniş step. Doğru cevap: Moğolistan."
+  "explanation": "Moğolistan, dünyanın nüfus yoğunluğu en düşük ülkelerindendir."
  },
  {
   "id": "sb2937",
@@ -172182,7 +172182,7 @@
    "Hint"
   ],
   "answer": 2,
-  "explanation": "Pasifik. Doğru cevap: Büyük Okyanus."
+  "explanation": "Japonya Büyük (Pasifik) Okyanusu kıyısındadır."
  },
  {
   "id": "sb2938",
@@ -172197,7 +172197,7 @@
    "Güney"
   ],
   "answer": 0,
-  "explanation": "Güney Asya. Doğru cevap: Hint Okyanusu."
+  "explanation": "Hindistan Hint Okyanusu kıyısındadır."
  },
  {
   "id": "sb2939",
@@ -172227,7 +172227,7 @@
    "Okyanusya"
   ],
   "answer": 4,
-  "explanation": "Ada kıta. Doğru cevap: Okyanusya."
+  "explanation": "Avustralya, Okyanusya kıtasındadır."
  },
  {
   "id": "sb2941",
@@ -172242,7 +172242,7 @@
    "Lima"
   ],
   "answer": 0,
-  "explanation": "Başkent. Doğru cevap: Buenos Aires."
+  "explanation": "Arjantin'in başkenti Buenos Aires'tir."
  },
  {
   "id": "sb2942",
@@ -172257,7 +172257,7 @@
    "Kalküta"
   ],
   "answer": 2,
-  "explanation": "Başkent. Doğru cevap: Yeni Delhi."
+  "explanation": "Hindistan'ın başkenti Yeni Delhi'dir."
  },
  {
   "id": "sb2943",
@@ -172272,7 +172272,7 @@
    "Ünlem"
   ],
   "answer": 3,
-  "explanation": "Yargı. Doğru cevap: Doğru veya yanlış olabilen ifade."
+  "explanation": "Önerme, doğru ya da yanlış olabilen ifadedir."
  },
  {
   "id": "sb2944",
@@ -172287,7 +172287,7 @@
    "Tikel olumsuz"
   ],
   "answer": 0,
-  "explanation": "Hepsi. Doğru cevap: Tümel olumlu."
+  "explanation": "'Her' tüm bireyleri kapsar; olumlu olduğundan tümel olumlu önermedir."
  },
  {
   "id": "sb2945",
@@ -172302,7 +172302,7 @@
    "Tümel olumlu"
   ],
   "answer": 2,
-  "explanation": "Bazı. Doğru cevap: Tikel olumlu."
+  "explanation": "'Bazı' bir kısmı kapsar; olumlu olduğundan tikel olumlu önermedir."
  },
  {
   "id": "sb2946",
@@ -172317,7 +172317,7 @@
    "Duyu organlarıyla"
   ],
   "answer": 4,
-  "explanation": "Deneyim. Doğru cevap: Duyu organlarıyla."
+  "explanation": "Duyu bilgisi duyu organlarıyla edinilir."
  },
  {
   "id": "sb2947",
@@ -172332,7 +172332,7 @@
    "30"
   ],
   "answer": 1,
-  "explanation": "Hira. Doğru cevap: 40."
+  "explanation": "Hz. Muhammed'e ilk vahiy 40 yaşında gelmiştir."
  },
  {
   "id": "sb2948",
@@ -172353,16 +172353,16 @@
   "id": "sb2949",
   "subject": "sosyal",
   "topic": "Din",
-  "q": "İslam'da ilk Müslüman erkek kimdir?",
+  "q": "İslam kaynaklarında yetişkin erkeklerden ilk Müslüman olan kişi olarak en yaygın anılan sahabi kimdir?",
   "options": [
    "Hz. Bilal",
    "Hz. Hamza",
    "Hz. Osman",
-   "Hz. Ebubekir (genel kabul farklıdır)",
+   "Hz. Ebubekir",
    "Hz. Ömer"
   ],
   "answer": 3,
-  "explanation": "Tartışmalı. Doğru cevap: Hz. Ebubekir (genel kabul farklıdır)."
+  "explanation": "Yetişkin erkeklerden ilk Müslüman olan sahabi olarak en yaygın Hz. Ebubekir anılır."
  },
  {
   "id": "sb2950",
@@ -172392,7 +172392,7 @@
    "Ağalık"
   ],
   "answer": 1,
-  "explanation": "Eşitlik. Doğru cevap: Hukuk önünde eşitliği."
+  "explanation": "Halkçılık, hukuk önünde eşitliği ve sınıf ayrımının olmamasını amaçlar."
  },
  {
   "id": "sb2952",
@@ -172407,7 +172407,7 @@
    "Din devletini"
   ],
   "answer": 1,
-  "explanation": "Ayrım. Doğru cevap: Din ve devlet işlerinin ayrılmasını."
+  "explanation": "Laiklik, din ve devlet işlerinin ayrılmasıdır."
  },
  {
   "id": "sb2953",
@@ -172437,7 +172437,7 @@
    "Geriyi savunmayı"
   ],
   "answer": 1,
-  "explanation": "İlerleme. Doğru cevap: Sürekli yenilik ve gelişmeyi."
+  "explanation": "İnkılapçılık, sürekli yenilik ve gelişmeyi ifade eder."
  },
  {
   "id": "sb2955",
@@ -172467,7 +172467,7 @@
    "28 Şubat 1997"
   ],
   "answer": 0,
-  "explanation": "Darbe. Doğru cevap: 12 Eylül 1980."
+  "explanation": "1982 Anayasası, 12 Eylül 1980 askeri müdahalesinin ardından kabul edilmiştir."
  },
  {
   "id": "sb2957",
@@ -172482,7 +172482,7 @@
    "1980"
   ],
   "answer": 2,
-  "explanation": "Temmuz 1974. Doğru cevap: 1974."
+  "explanation": "Kıbrıs Barış Harekâtı 1974'te yapılmıştır."
  },
  {
   "id": "sb2958",
@@ -172512,7 +172512,7 @@
    "2013"
   ],
   "answer": 3,
-  "explanation": "Helsinki. Doğru cevap: 1999."
+  "explanation": "Türkiye'nin AB adaylığı 1999 Helsinki Zirvesi'nde ilan edilmiştir."
  },
  {
   "id": "sb2960",
@@ -172527,7 +172527,7 @@
    "1987"
   ],
   "answer": 3,
-  "explanation": "Kurucu. Doğru cevap: 1949."
+  "explanation": "Türkiye 1949'da Avrupa Konseyi'ne üye olmuştur."
  },
  {
   "id": "sb2961",
@@ -172542,7 +172542,7 @@
    "Doğu Anadolu"
   ],
   "answer": 2,
-  "explanation": "İstanbul. Doğru cevap: Marmara."
+  "explanation": "Sanayi ve iş imkânları nedeniyle en çok göç alan bölge Marmara'dır."
  },
  {
   "id": "sb2962",
@@ -172557,7 +172557,7 @@
    "TÜİK"
   ],
   "answer": 4,
-  "explanation": "İstatistik. Doğru cevap: TÜİK."
+  "explanation": "Nüfus sayımını TÜİK yapar."
  },
  {
   "id": "sb2963",
@@ -172572,7 +172572,7 @@
    "AFAD"
   ],
   "answer": 2,
-  "explanation": "MGM. Doğru cevap: Meteoroloji Genel Müdürlüğü."
+  "explanation": "Hava tahminini Meteoroloji Genel Müdürlüğü yapar."
  },
  {
   "id": "sb2964",
@@ -172587,7 +172587,7 @@
    "Çök-kapan-tutun"
   ],
   "answer": 4,
-  "explanation": "Güvenlik. Doğru cevap: Çök-kapan-tutun."
+  "explanation": "Deprem anında çök-kapan-tutun hareketi uygulanır."
  },
  {
   "id": "sb2965",
@@ -172617,7 +172617,7 @@
    "Güneş"
   ],
   "answer": 4,
-  "explanation": "Temiz. Doğru cevap: Güneş."
+  "explanation": "Güneş enerjisi sera gazı salımı yapmayan temiz bir kaynaktır."
  },
  {
   "id": "sb2967",
@@ -172647,7 +172647,7 @@
    "Kar"
   ],
   "answer": 1,
-  "explanation": "Baraj. Doğru cevap: Su ve eğim."
+  "explanation": "Hidroelektrik enerji için akan su ve eğim gerekir."
  },
  {
   "id": "sb2969",
@@ -172692,7 +172692,7 @@
    "Şöhret"
   ],
   "answer": 3,
-  "explanation": "Zenon. Doğru cevap: Erdem ve akla uygun yaşam."
+  "explanation": "Stoacılar erdemi ve akla uygun yaşamı ahlakın temeli sayar."
  },
  {
   "id": "sb2972",
