@@ -8,6 +8,7 @@ import 'core/theme/app_theme.dart';
 import 'core/widgets/banner_ad_widget.dart';
 import 'features/deneme/deneme_page.dart';
 import 'features/home/home_page.dart';
+import 'features/onboarding/onboarding_page.dart';
 import 'features/paywall/paywall_page.dart';
 import 'features/settings/settings_page.dart';
 import 'features/stats/stats_page.dart';
@@ -68,6 +69,10 @@ class _AppShellState extends State<AppShell> {
 
   @override
   Widget build(BuildContext context) {
+    final store = AppScope.of(context);
+    if (!store.onboarded) {
+      return OnboardingPage(onDone: store.completeOnboarding);
+    }
     final pages = [
       HomePage(onOpenTab: _goTo),
       const TopicsPage(),

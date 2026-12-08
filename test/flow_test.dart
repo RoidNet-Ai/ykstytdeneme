@@ -10,7 +10,7 @@ import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 import 'package:yks_tyt_deneme/features/plan/plan_page.dart';
 
 Future<(ProgressStore, QuestionBank)> boot() async {
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues({'onboarded': true});
   final prefs = await SharedPreferences.getInstance();
   final bank = await QuestionBank.load(_FileBundle());
   return (ProgressStore(prefs), bank);

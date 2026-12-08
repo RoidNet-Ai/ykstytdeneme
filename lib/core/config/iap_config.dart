@@ -19,6 +19,11 @@ class IAPConfig {
   static const String offeringDefault = 'default';
   static const String offeringAdRemoval = 'ad_removal';
 
+  /// One-time welcome discount shown when the first-open paywall is closed.
+  /// Empty until configured in the RevenueCat dashboard; the app hides the
+  /// offer instead of showing a fake price.
+  static const String offeringWelcome = 'welcome';
+
   /// Product ids (prefix is the applicationId).
   static const String productPrefix = 'com.roidnet.ykstytdeneme';
   static const String proWeekly = '$productPrefix.pro_weekly';

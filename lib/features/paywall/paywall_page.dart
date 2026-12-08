@@ -9,7 +9,7 @@ import '../../core/services/ad_service.dart';
 import '../../core/services/pro_service.dart';
 
 /// Where the paywall was opened from. Only picks the headline.
-enum PaywallSource { firstOpen, result, limit, locked, settings }
+enum PaywallSource { firstOpen, result, limit, locked, settings, welcome }
 
 /// Pro paywall: weekly / monthly / yearly subscriptions plus a one-time
 /// one-time support purchase. Prices always come from the store offering;
@@ -60,6 +60,7 @@ class PaywallPage extends StatefulWidget {
 class _PaywallPageState extends State<PaywallPage> {
   Offering? _plans;
   Offering? _adRemoval;
+  Offering? _welcome;
   bool _loading = true;
   bool _busy = false;
   Package? _selected;
@@ -73,13 +74,60 @@ class _PaywallPageState extends State<PaywallPage> {
   Future<void> _load() async {
     final plans = await ProService.offering(IAPConfig.offeringDefault);
     final ads = await ProService.offering(IAPConfig.offeringAdRemoval);
+    final welcome = await ProService.offering(IAPConfig.offeringWelcome);
     if (!mounted) return;
+    final shown = widget.source == PaywallSource.welcome ? welcome : plans;
     setState(() {
       _plans = plans;
       _adRemoval = ads;
-      _selected = plans?.annual ?? plans?.monthly ?? plans?.weekly;
+      _welcome = welcome;
+      _selected = shown?.annual ?? shown?.monthly ?? shown?.weekly;
       _loading = false;
     });
+  }
+
+  /// Full price of the matching regular plan, only when the welcome price
+  /// is really lower. Both numbers come from the store.
+  String? _compareAt(Package p) {
+    if (widget.source != PaywallSource.welcome) return null;
+    final orig = switch (p.packageType) {
+      PackageType.weekly => _plans?.weekly,
+      PackageType.monthly => _plans?.monthly,
+      PackageType.annual => _plans?.annual,
+      PackageType.lifetime => _plans?.lifetime,
+      _ => null,
+    };
+    if (orig != null && orig.storeProduct.price > p.storeProduct.price) {
+      return orig.storeProduct.priceString;
+    }
+    return null;
+  }
+
+  /// Closing a paywall opens the one-time welcome offer once, only when the
+  /// store actually has a welcome offering with packages.
+  Future<void> _close() async {
+    if (widget.source != PaywallSource.welcome && !ProService.isPro) {
+      final prefs = await SharedPreferences.getInstance();
+      final already = prefs.getBool('pw_welcome_shown') ?? false;
+      if (!already) {
+        final welcome =
+            await ProService.offering(IAPConfig.offeringWelcome);
+        if (!mounted) return;
+        if (welcome != null && welcome.availablePackages.isNotEmpty) {
+          await prefs.setBool('pw_welcome_shown', true);
+          if (!mounted) return;
+          Navigator.of(context, rootNavigator: true)
+              .pushReplacement<void, void>(
+            MaterialPageRoute(
+              fullscreenDialog: true,
+              builder: (_) => const PaywallPage(source: PaywallSource.welcome),
+            ),
+          );
+          return;
+        }
+      }
+    }
+    if (mounted) Navigator.of(context).pop();
   }
 
   Future<void> _buy(Package? p) async {
@@ -135,27 +183,42 @@ class _PaywallPageState extends State<PaywallPage> {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final src =
+        widget.source == PaywallSource.welcome ? _welcome : _plans;
     final plans = [
-      if (_plans?.weekly != null) _plans!.weekly!,
-      if (_plans?.monthly != null) _plans!.monthly!,
-      if (_plans?.annual != null) _plans!.annual!,
-      if (_plans?.lifetime != null) _plans!.lifetime!,
+      if (src?.weekly != null) src!.weekly!,
+      if (src?.monthly != null) src!.monthly!,
+      if (src?.annual != null) src!.annual!,
+      if (src?.lifetime != null) src!.lifetime!,
     ];
     final adPack = _adRemoval?.lifetime ??
         (_adRemoval?.availablePackages.isNotEmpty == true
             ? _adRemoval!.availablePackages.first
             : null);
-    return Scaffold(
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _close();
+      },
+      child: Scaffold(
       appBar: AppBar(
         leading: IconButton(
           icon: const Icon(Icons.close_rounded),
-          onPressed: () => Navigator.of(context).pop(),
+          onPressed: _close,
         ),
       ),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           children: [
+            if (widget.source == PaywallSource.welcome)
+              const Padding(
+                padding: EdgeInsets.only(bottom: 10),
+                child: Chip(
+                  avatar: Icon(Icons.local_offer_rounded, size: 18),
+                  label: Text('Tek seferlik hoş geldin teklifi'),
+                ),
+              ),
             _Hero(source: widget.source),
             const SizedBox(height: 16),
             const _CompareCard(),
@@ -204,8 +267,22 @@ class _PaywallPageState extends State<PaywallPage> {
                     title: Text(_title(p),
                         style: const TextStyle(fontWeight: FontWeight.w800)),
                     subtitle: Text(_periodNote(p)),
-                    trailing: Text(p.storeProduct.priceString,
-                        style: const TextStyle(fontWeight: FontWeight.w800)),
+                    trailing: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.end,
+                      children: [
+                        if (_compareAt(p) != null)
+                          Text(_compareAt(p)!,
+                              style: TextStyle(
+                                fontSize: 12,
+                                decoration: TextDecoration.lineThrough,
+                                color: scheme.onSurfaceVariant,
+                              )),
+                        Text(p.storeProduct.priceString,
+                            style:
+                                const TextStyle(fontWeight: FontWeight.w800)),
+                      ],
+                    ),
                   ),
                 ),
               const SizedBox(height: 8),
@@ -229,7 +306,7 @@ class _PaywallPageState extends State<PaywallPage> {
             ],
             const SizedBox(height: 12),
             TextButton(
-              onPressed: () => Navigator.of(context).pop(),
+              onPressed: _close,
               child: const Text('Şimdi değil, ücretsiz devam et'),
             ),
             TextButton(
@@ -266,6 +343,7 @@ class _PaywallPageState extends State<PaywallPage> {
           ],
         ),
       ),
+      ),
     );
   }
 }
@@ -301,6 +379,11 @@ class _Hero extends StatelessWidget {
         return (
           'YKS TYT Deneme Pro',
           'Sınırsız deneme, yanlışlarından antrenman ve tüm reklamları kaldırma.'
+        );
+      case PaywallSource.welcome:
+        return (
+          'Sana özel tek seferlik fiyat',
+          'Hoş geldin indirimi yalnızca bir kez sunulur. Fiyatlar mağazadan alınır.'
         );
     }
   }

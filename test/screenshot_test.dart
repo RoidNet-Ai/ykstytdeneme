@@ -61,6 +61,7 @@ Map<String, Object> _seed(QuestionBank bank) {
     if (counts[d] > 0) daily[ProgressStore.dayKey(day)] = counts[d];
   }
   return {
+    'onboarded': true,
     'progress_v1': jsonEncode({
       'last': last,
       'answered': 99,

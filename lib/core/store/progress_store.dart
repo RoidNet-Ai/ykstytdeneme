@@ -55,6 +55,15 @@ class ProgressStore extends ChangeNotifier {
   }
 
   static const _key = 'progress_v1';
+  static const _onboardedKey = 'onboarded';
+
+  /// First-launch intro pages and the paywall step are done.
+  bool get onboarded => _prefs.getBool(_onboardedKey) ?? false;
+
+  Future<void> completeOnboarding() async {
+    await _prefs.setBool(_onboardedKey, true);
+    notifyListeners();
+  }
   static const _themeKey = 'theme_mode';
   static const _goalKey = 'daily_goal';
   static const _remOnKey = 'reminder_on';
