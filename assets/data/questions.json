@@ -322842,7 +322842,7 @@
    "Hepçil"
   ],
   "answer": 1,
-  "explanation": "Bitkiler. Doğru cevap: Fotosentez yapan canlı."
+  "explanation": "Üretici (ototrof), fotosentezle kendi besinini yapan canlıdır; yeşil bitkiler üreticidir."
  },
  {
   "id": "fn6876",
@@ -322902,7 +322902,7 @@
    "Besinini dışarıdan alan"
   ],
   "answer": 4,
-  "explanation": "Tüketiciler. Doğru cevap: Besinini dışarıdan alan."
+  "explanation": "Heterotrof, besinini dışarıdan hazır alan canlıdır."
  },
  {
   "id": "fn6880",
@@ -322992,7 +322992,7 @@
    "Isı geçişini hızlandırma"
   ],
   "answer": 3,
-  "explanation": "Binalarda. Doğru cevap: Isı geçişini engelleme."
+  "explanation": "Isı yalıtımı, ısı geçişini engellemektir."
  },
  {
   "id": "fn6886",
@@ -323007,7 +323007,7 @@
    "Gümüş"
   ],
   "answer": 4,
-  "explanation": "Metaldir. Doğru cevap: Gümüş."
+  "explanation": "Gümüş en iyi ısı iletkenlerindendir; metaller iyi iletir."
  },
  {
   "id": "fn6887",
@@ -323022,7 +323022,7 @@
    "Cam"
   ],
   "answer": 1,
-  "explanation": "Yalıtkandır. Doğru cevap: Hava."
+  "explanation": "Hava en kötü ısı iletkenlerindendir; bu yüzden yalıtımda kullanılır."
  },
  {
   "id": "fn6888",
@@ -323052,7 +323052,7 @@
    "Akışkanlarda olur"
   ],
   "answer": 4,
-  "explanation": "Hava akımı. Doğru cevap: Akışkanlarda olur."
+  "explanation": "Konveksiyon (taşınım), ısının akışkanlarda (sıvı ve gaz) yer değiştirme yoluyla yayılmasıdır."
  },
  {
   "id": "fn6890",
@@ -323067,7 +323067,7 @@
    "Temasla olur"
   ],
   "answer": 4,
-  "explanation": "Metal kaşık. Doğru cevap: Temasla olur."
+  "explanation": "İletim, ısının temas yoluyla (tanecikten taneciğe) yayılmasıdır; katılarda görülür."
  },
  {
   "id": "fn6891",
@@ -323112,7 +323112,7 @@
    "Basınç sabitken hacim x sıcaklık = sabit"
   ],
   "answer": 1,
-  "explanation": "P.V = k. Doğru cevap: Sıcaklık sabitken basınç x hacim = sabit."
+  "explanation": "Boyle-Mariotte: sıcaklık sabitken basınç × hacim sabittir (P·V = sabit)."
  },
  {
   "id": "fn6894",
@@ -323127,7 +323127,7 @@
    "Sıcaklık sabitken basınç / hacim = sabit"
   ],
   "answer": 0,
-  "explanation": "V/T = k. Doğru cevap: Basınç sabitken hacim / sıcaklık = sabit."
+  "explanation": "Charles: basınç sabitken hacim / sıcaklık sabittir (V/T = sabit)."
  },
  {
   "id": "fn6895",
@@ -323142,7 +323142,7 @@
    "Hacim sabitken basınç / sıcaklık = sabit"
   ],
   "answer": 4,
-  "explanation": "P/T = k. Doğru cevap: Hacim sabitken basınç / sıcaklık = sabit."
+  "explanation": "Gay-Lussac: hacim sabitken basınç / sıcaklık sabittir (P/T = sabit)."
  },
  {
   "id": "fn6896",
@@ -323172,7 +323172,7 @@
    "0°C ve 0,5 atm"
   ],
   "answer": 3,
-  "explanation": "273 K. Doğru cevap: 0°C ve 1 atm."
+  "explanation": "Standart koşullar (STP): 0°C ve 1 atm."
  },
  {
   "id": "fn6898",
@@ -323187,7 +323187,7 @@
    "25°C ve 1 atm"
   ],
   "answer": 0,
-  "explanation": "22,4 L. Doğru cevap: 0°C ve 1 atm."
+  "explanation": "Normal koşullar (NŞA): 0°C ve 1 atm."
  },
  {
   "id": "fn6899",
@@ -323217,7 +323217,7 @@
    "Özelliklerin kazanılması"
   ],
   "answer": 2,
-  "explanation": "Genlerle. Doğru cevap: Özelliklerin nesilden nesile aktarılması."
+  "explanation": "Kalıtım, özelliklerin nesilden nesile aktarılmasıdır."
  },
  {
   "id": "fn6901",
@@ -323277,7 +323277,7 @@
    "Üç alel"
   ],
   "answer": 2,
-  "explanation": "AA veya aa. Doğru cevap: İki aynı alel."
+  "explanation": "Homozigot, iki aynı alele (AA veya aa) sahip olmaktır."
  },
  {
   "id": "fn6905",
@@ -323292,7 +323292,7 @@
    "Dört alel"
   ],
   "answer": 0,
-  "explanation": "Aa. Doğru cevap: İki farklı alel."
+  "explanation": "Heterozigot, iki farklı alele (Aa) sahip olmaktır."
  },
  {
   "id": "fn6906",
@@ -323322,7 +323322,7 @@
    "Dirençler toplanır"
   ],
   "answer": 4,
-  "explanation": "R = R1 + R2. Doğru cevap: Dirençler toplanır."
+  "explanation": "Seri devrede toplam direnç, dirençlerin toplamıdır."
  },
  {
   "id": "fn6908",
@@ -323352,7 +323352,7 @@
    "6Ω"
   ],
   "answer": 4,
-  "explanation": "2+4=6. Doğru cevap: 6Ω."
+  "explanation": "Seri bağlamada R = 2 + 4 = 6Ω."
  },
  {
   "id": "fn6910",
@@ -323382,7 +323382,7 @@
    "Güç x akım"
   ],
   "answer": 0,
-  "explanation": "E = P.t. Doğru cevap: Güç x zaman."
+  "explanation": "Elektrik enerjisi E = güç × zaman (E = P·t)."
  },
  {
   "id": "fn6912",
@@ -323457,7 +323457,7 @@
    "Toprak alkali metaller"
   ],
   "answer": 1,
-  "explanation": "Li, Na, K. Doğru cevap: Alkali metaller."
+  "explanation": "1A grubu elementlerine alkali metaller denir."
  },
  {
   "id": "fn6917",
@@ -323472,7 +323472,7 @@
    "Elektron vermeyen element"
   ],
   "answer": 1,
-  "explanation": "Sol tarafta. Doğru cevap: Elektron veren element."
+  "explanation": "Metaller elektron vererek katyon oluşturur."
  },
  {
   "id": "fn6918",
@@ -323487,7 +323487,7 @@
    "Elektron vermeyen element"
   ],
   "answer": 3,
-  "explanation": "Sağ tarafta. Doğru cevap: Elektron alan element."
+  "explanation": "Ametaller elektron alarak anyon oluşturur."
  },
  {
   "id": "fn6919",
@@ -323502,7 +323502,7 @@
    "Sadece metal özelliği"
   ],
   "answer": 3,
-  "explanation": "Si, Ge. Doğru cevap: Metal ve ametal özellikleri gösteren."
+  "explanation": "Yarı metaller hem metal hem ametal özellikleri gösterir."
  },
  {
   "id": "fn6920",
@@ -323517,7 +323517,7 @@
    "Metal ve ametal arasında elektron alışverişi"
   ],
   "answer": 4,
-  "explanation": "NaCl. Doğru cevap: Metal ve ametal arasında elektron alışverişi."
+  "explanation": "İyonik bağ, metal ile ametal arasında elektron alışverişiyle oluşur."
  },
  {
   "id": "fn6921",
@@ -323532,7 +323532,7 @@
    "İki metal arasında elektron denizi"
   ],
   "answer": 0,
-  "explanation": "H2O. Doğru cevap: İki ametal arasında elektron paylaşımı."
+  "explanation": "Kovalent bağ, iki ametal arasında elektron paylaşımıyla oluşur."
  },
  {
   "id": "fn6922",
@@ -323547,7 +323547,7 @@
    "İki ametal arasında elektron alışverişi"
   ],
   "answer": 1,
-  "explanation": "Bakır tel. Doğru cevap: İki metal arasında elektron denizi."
+  "explanation": "Metalik bağ, metal atomları arasında elektron deniziyle oluşur."
  },
  {
   "id": "fn6923",
@@ -323592,7 +323592,7 @@
    "Üç katına çıkar"
   ],
   "answer": 1,
-  "explanation": "2n > 2n. Doğru cevap: Değişmez."
+  "explanation": "Mitozda kromozom sayısı değişmez; 2n → 2n."
  },
  {
   "id": "fn6926",
@@ -323607,7 +323607,7 @@
    "Üç katına çıkar"
   ],
   "answer": 3,
-  "explanation": "2n > n. Doğru cevap: Yarıya iner."
+  "explanation": "Mayozda kromozom sayısı yarıya iner; 2n → n."
  },
  {
   "id": "fn6927",
@@ -323697,7 +323697,7 @@
    "İmpulsu nörona getirir"
   ],
   "answer": 4,
-  "explanation": "Alıcı uçlar. Doğru cevap: İmpulsu nörona getirir."
+  "explanation": "Dendrit, impulsu nöronun hücre gövdesine getirir."
  },
  {
   "id": "fn6933",
@@ -323787,7 +323787,7 @@
    "Talamus"
   ],
   "answer": 2,
-  "explanation": "Korteks. Doğru cevap: Beyin yarım küresi."
+  "explanation": "Düşünme merkezi beyin yarım küreleridir."
  },
  {
   "id": "fn6939",
@@ -323802,7 +323802,7 @@
    "Göz bebeği"
   ],
   "answer": 2,
-  "explanation": "Ağ tabaka. Doğru cevap: Retina."
+  "explanation": "Işık retina üzerine düşer; görme hücreleri retinadadır."
  },
  {
   "id": "fn6940",
@@ -323817,7 +323817,7 @@
    "Kulak kepçesi"
   ],
   "answer": 0,
-  "explanation": "Titreşim. Doğru cevap: Kulak zarı."
+  "explanation": "Kulak zarı ses titreşimlerini alır."
  },
  {
   "id": "fn6941",
@@ -323832,7 +323832,7 @@
    "Kırmızı bölge"
   ],
   "answer": 3,
-  "explanation": "Üst kısımda. Doğru cevap: Sarı bölge."
+  "explanation": "Koku alma hücreleri burnun üst kısmındaki sarı bölgededir."
  },
  {
   "id": "fn6942",
@@ -323847,7 +323847,7 @@
    "Hipodermis"
   ],
   "answer": 2,
-  "explanation": "Alt tabaka. Doğru cevap: Derma."
+  "explanation": "Dokunma almaçları derinin dermis (alt deri) tabakasındadır."
  },
  {
   "id": "fn6943",
@@ -323862,7 +323862,7 @@
    "Kuzey ve doğu"
   ],
   "answer": 2,
-  "explanation": "N ve S. Doğru cevap: Kuzey ve güney."
+  "explanation": "Mıknatısın kutupları kuzey (N) ve güney (S)'dir."
  },
  {
   "id": "fn6944",
@@ -323892,7 +323892,7 @@
    "Bozar"
   ],
   "answer": 1,
-  "explanation": "N-S. Doğru cevap: Çeker."
+  "explanation": "Zıt kutuplar birbirini çeker; aynı kutuplar iter."
  },
  {
   "id": "fn6946",
@@ -323967,7 +323967,7 @@
    "Manyetik ve coğrafi kuzey farkı"
   ],
   "answer": 4,
-  "explanation": "Deklinasyon. Doğru cevap: Manyetik ve coğrafi kuzey farkı."
+  "explanation": "Manyetik sapma, manyetik kuzey ile coğrafi kuzey arasındaki açı farkıdır."
  },
  {
   "id": "fn6951",
@@ -324012,7 +324012,7 @@
    "Asit + baz tepkimesiyle"
   ],
   "answer": 4,
-  "explanation": "Nötralleşme. Doğru cevap: Asit + baz tepkimesiyle."
+  "explanation": "Tuzlar, asit + baz tepkimesiyle (nötralleşme) oluşur."
  },
  {
   "id": "fn6954",
@@ -324027,7 +324027,7 @@
    "Evet, su çıkar"
   ],
   "answer": 0,
-  "explanation": "Zn + HCl. Doğru cevap: Evet, hidrojen çıkar."
+  "explanation": "Asitler aktif metallerle tepkimeye girer ve hidrojen gazı çıkar."
  },
  {
   "id": "fn6955",
@@ -324102,7 +324102,7 @@
    "Sürtünme, temas, etki"
   ],
   "answer": 4,
-  "explanation": "Üç yolla. Doğru cevap: Sürtünme, temas, etki."
+  "explanation": "Cisimler sürtünme, temas ve etki (indüksiyon) yoluyla elektriklenir."
  },
  {
   "id": "fn6960",
@@ -324207,7 +324207,7 @@
    "(Çözünen kütle / Çözelti kütle) x 100"
   ],
   "answer": 4,
-  "explanation": "% kütle. Doğru cevap: (Çözünen kütle / Çözelti kütle) x 100."
+  "explanation": "Kütlece yüzde = (çözünen kütle / çözelti kütle) × 100."
  },
  {
   "id": "fn6967",
@@ -324222,7 +324222,7 @@
    "(Çözelti kütle / Çözünen kütle) x 100"
   ],
   "answer": 3,
-  "explanation": "% hacim. Doğru cevap: (Çözünen hacim / Çözelti hacim) x 100."
+  "explanation": "Hacimce yüzde = (çözünen hacim / çözelti hacim) × 100."
  },
  {
   "id": "fn6968",
@@ -324237,7 +324237,7 @@
    "Mol / Litre çözelti"
   ],
   "answer": 4,
-  "explanation": "M = n/V. Doğru cevap: Mol / Litre çözelti."
+  "explanation": "Molarite = çözünen mol sayısı / çözelti hacmi (L)."
  },
  {
   "id": "fn6969",
@@ -324252,7 +324252,7 @@
    "Mol / Litre çözücü"
   ],
   "answer": 2,
-  "explanation": "m = n/kg. Doğru cevap: Mol / kg çözücü."
+  "explanation": "Molalite = çözünen mol sayısı / çözücü kütlesi (kg)."
  },
  {
   "id": "fn6970",
@@ -324297,7 +324297,7 @@
    "Emülsiyon"
   ],
   "answer": 3,
-  "explanation": "Denge hali. Doğru cevap: Daha fazla çözemeyen."
+  "explanation": "Doygun çözelti, daha fazla madde çözemeyen çözeltidir."
  },
  {
   "id": "fn6973",
@@ -324342,7 +324342,7 @@
    "Belirli basınçta çözünen miktar"
   ],
   "answer": 0,
-  "explanation": "g/100 g su. Doğru cevap: Belirli sıcaklıkta çözünen miktar."
+  "explanation": "Çözünürlük, belirli bir sıcaklıkta çözücünün çözebildiği en fazla madde miktarıdır."
  },
  {
   "id": "fn6976",
@@ -324372,7 +324372,7 @@
    "7,0"
   ],
   "answer": 2,
-  "explanation": "Hafif bazik. Doğru cevap: 7,4."
+  "explanation": "Kanın pH değeri yaklaşık 7,4'tür."
  },
  {
   "id": "fn6978",
@@ -324417,7 +324417,7 @@
    "15"
   ],
   "answer": 2,
-  "explanation": "Kan pulcuğu. Doğru cevap: 7-10."
+  "explanation": "Trombositlerin ömrü 7-10 gündür; alyuvarlarınki 120 gündür."
  },
  {
   "id": "fn6981",
@@ -324462,7 +324462,7 @@
    "Üreter"
   ],
   "answer": 3,
-  "explanation": "Mesane. Doğru cevap: İdrar kesesi."
+  "explanation": "İdrar, mesanede (idrar kesesinde) toplanır."
  },
  {
   "id": "fn6984",
@@ -324507,7 +324507,7 @@
    "500"
   ],
   "answer": 3,
-  "explanation": "P = E/t. Doğru cevap: 20."
+  "explanation": "P = W/t = 100/5 = 20 W."
  },
  {
   "id": "fn6987",
@@ -324522,7 +324522,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "W = F.x. Doğru cevap: 500."
+  "explanation": "W = F·x = 50·10 = 500 J."
  },
  {
   "id": "fn6988",
@@ -324537,7 +324537,7 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "E = P.t. Doğru cevap: 200."
+  "explanation": "E = P·t = 20·10 = 200 J."
  },
  {
   "id": "fn6989",
@@ -324552,7 +324552,7 @@
    "5000"
   ],
   "answer": 2,
-  "explanation": "E = mgh. Doğru cevap: 500."
+  "explanation": "Ep = m·g·h = 5·10·10 = 500 J."
  },
  {
   "id": "fn6990",
@@ -324567,7 +324567,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "E = 1/2 mv². Doğru cevap: 25."
+  "explanation": "Ek = ½m·v² = ½·2·25 = 25 J."
  },
  {
   "id": "fn6991",
@@ -324582,7 +324582,7 @@
    "6"
   ],
   "answer": 0,
-  "explanation": "E = 1/2 mv². Doğru cevap: 18."
+  "explanation": "Ek = ½m·v² = ½·4·9 = 18 J."
  },
  {
   "id": "fn6992",
@@ -324612,7 +324612,7 @@
    "Sıfırlanır"
   ],
   "answer": 1,
-  "explanation": "Hız sabit. Doğru cevap: Değişmez."
+  "explanation": "Ek = ½m·v²; kütle ve hız sabitse kinetik enerji değişmez."
  },
  {
   "id": "fn6994",
@@ -324627,7 +324627,7 @@
    "Artar"
   ],
   "answer": 0,
-  "explanation": "mgh azalır. Doğru cevap: Azalır."
+  "explanation": "Ep = m·g·h; yükseklik azalırsa potansiyel enerji azalır."
  },
  {
   "id": "fn6995",
@@ -324642,7 +324642,7 @@
    "Negatif olur"
   ],
   "answer": 1,
-  "explanation": "Hız azalır. Doğru cevap: Azalır."
+  "explanation": "Cisim yükselirken hızı azalır; kinetik enerjisi azalır, potansiyele dönüşür."
  },
  {
   "id": "fn6996",
@@ -324657,7 +324657,7 @@
    "Altın"
   ],
   "answer": 1,
-  "explanation": "13. grup. Doğru cevap: Alüminyum."
+  "explanation": "Al, alüminyumun sembolüdür."
  },
  {
   "id": "fn6997",
@@ -324672,7 +324672,7 @@
    "Silisyum"
   ],
   "answer": 4,
-  "explanation": "14. grup. Doğru cevap: Silisyum."
+  "explanation": "Si, silisyumun sembolüdür."
  },
  {
   "id": "fn6998",
@@ -324687,7 +324687,7 @@
    "Praseodim"
   ],
   "answer": 0,
-  "explanation": "15. grup. Doğru cevap: Fosfor."
+  "explanation": "P, fosforun sembolüdür."
  },
  {
   "id": "fn6999",
