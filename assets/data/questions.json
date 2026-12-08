@@ -302382,7 +302382,7 @@
    "Dışarı"
   ],
   "answer": 3,
-  "explanation": "a = v²/r. Doğru cevap: Çember merkezine."
+  "explanation": "Merkezcil ivme, çembersel harekette çemberin merkezine doğrudur."
  },
  {
   "id": "fn5512",
@@ -302502,7 +302502,7 @@
    "Hacim"
   ],
   "answer": 0,
-  "explanation": "C = m.c. Doğru cevap: Maddeyi 1°C ısıtmak için gereken ısı."
+  "explanation": "Isı kapasitesi, maddenin sıcaklığını 1°C artırmak için gereken ısıdır (C = m·c)."
  },
  {
   "id": "fn5520",
@@ -302742,7 +302742,7 @@
    "Boşaltım"
   ],
   "answer": 1,
-  "explanation": "Büyük beyin. Doğru cevap: Düşünme ve bilinç."
+  "explanation": "Beyin kabuğunda düşünme, bilinç, bellek ve istemli hareketlerin denetimi gerçekleşir."
  },
  {
   "id": "fn5536",
@@ -302952,7 +302952,7 @@
    "Nötr"
   ],
   "answer": 0,
-  "explanation": "7'den büyük. Doğru cevap: Kuvvetli bazik."
+  "explanation": "pH 12, 7'den çok büyüktür; çözelti kuvvetli baziktir."
  },
  {
   "id": "fn5550",
@@ -303147,7 +303147,7 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "2 + 1 + 2. Doğru cevap: 5."
+  "explanation": "2 + 1 + 2 = 5."
  },
  {
   "id": "fn5563",
@@ -303252,7 +303252,7 @@
    "Renk"
   ],
   "answer": 3,
-  "explanation": "E = mgh. Doğru cevap: Kütle ve yükseklik."
+  "explanation": "Ep = m·g·h olduğundan kütle ve yüksekliğe bağlıdır."
  },
  {
   "id": "fn5570",
@@ -303327,7 +303327,7 @@
    "Işığa"
   ],
   "answer": 1,
-  "explanation": "W = ΔK. Doğru cevap: Kinetik enerji değişimine."
+  "explanation": "İş-enerji teoremine göre net iş, kinetik enerji değişimine eşittir."
  },
  {
   "id": "fn5575",
@@ -303387,7 +303387,7 @@
    "Frekansa"
   ],
   "answer": 2,
-  "explanation": "Güç x zaman. Doğru cevap: Tüketilen enerjiye (kWh)."
+  "explanation": "Elektrik faturası tüketilen enerjiye (kWh) göre hesaplanır."
  },
  {
   "id": "fn5579",
@@ -303402,7 +303402,7 @@
    "Değişir"
   ],
   "answer": 1,
-  "explanation": "E = P.t. Doğru cevap: Eşit."
+  "explanation": "E = P·t; güç ve süre aynıysa tüketilen enerji eşittir."
  },
  {
   "id": "fn5580",
@@ -303477,7 +303477,7 @@
    "Kömür"
   ],
   "answer": 3,
-  "explanation": "Baraj gölü. Doğru cevap: Suyun potansiyel enerjisi."
+  "explanation": "Hidroelektrik santralde suyun potansiyel enerjisi kullanılır."
  },
  {
   "id": "fn5585",
@@ -303507,7 +303507,7 @@
    "Rüzgar"
   ],
   "answer": 0,
-  "explanation": "Biyogaz. Doğru cevap: Organik atıkları."
+  "explanation": "Biyokütle enerjisi organik atıkları ve bitkisel maddeleri kullanır."
  },
  {
   "id": "fn5587",
@@ -304182,7 +304182,7 @@
    "Watt"
   ],
   "answer": 1,
-  "explanation": "F = m.a. Doğru cevap: Newton."
+  "explanation": "Kuvvetin birimi newtondur (N)."
  },
  {
   "id": "fn5632",
@@ -304407,7 +304407,7 @@
    "Küçük harfle"
   ],
   "answer": 3,
-  "explanation": "A gibi. Doğru cevap: Büyük harfle."
+  "explanation": "Baskın özellik büyük harfle (A), çekinik özellik küçük harfle (a) gösterilir."
  },
  {
   "id": "fn5647",
@@ -304647,7 +304647,7 @@
    "Yerçekimi potansiyel enerjisi"
   ],
   "answer": 4,
-  "explanation": "Ep = m g h. Doğru cevap: Yerçekimi potansiyel enerjisi."
+  "explanation": "Yükseklikteki cismin enerjisi yerçekimi potansiyel enerjisidir."
  },
  {
   "id": "fn5663",
@@ -305082,7 +305082,7 @@
    "Geçiş metali"
   ],
   "answer": 0,
-  "explanation": "7A grubudur. Doğru cevap: Halojen."
+  "explanation": "Klor 7A grubundadır; bu gruba halojen denir."
  },
  {
   "id": "fn5692",
@@ -305187,7 +305187,7 @@
    "Kireç suyunu bulandırır"
   ],
   "answer": 0,
-  "explanation": "Yakıcıdır. Doğru cevap: Közü alevlendirir."
+  "explanation": "Oksijen yanmayı sağlar; közü alevlendirir."
  },
  {
   "id": "fn5699",
@@ -305217,7 +305217,7 @@
    "Basınç sabittir"
   ],
   "answer": 3,
-  "explanation": "Etki-tepki. Doğru cevap: Her etkiye eşit ve zıt tepki vardır."
+  "explanation": "Newton'un 3. yasası: her etkiye eşit büyüklükte ve zıt yönde bir tepki vardır."
  },
  {
   "id": "fn5701",
@@ -305517,7 +305517,7 @@
    "Değerlik elektronu"
   ],
   "answer": 2,
-  "explanation": "Yatay sıra. Doğru cevap: Katman sayısını."
+  "explanation": "Periyot numarası elektron katman sayısını gösterir."
  },
  {
   "id": "fn5721",
@@ -305532,7 +305532,7 @@
    "Kütleyi"
   ],
   "answer": 2,
-  "explanation": "Dikey sütun. Doğru cevap: Değerlik elektronu sayısını."
+  "explanation": "A grubu numarası değerlik elektron sayısını gösterir."
  },
  {
   "id": "fn5722",
@@ -305562,7 +305562,7 @@
    "Kalsiyum"
   ],
   "answer": 0,
-  "explanation": "Soygazdır. Doğru cevap: Argon."
+  "explanation": "2, 8, 8 dizilimi argonundur (Z=18)."
  },
  {
   "id": "fn5724",
@@ -305772,7 +305772,7 @@
    "Sesten ısıya"
   ],
   "answer": 0,
-  "explanation": "Akım üretir. Doğru cevap: Kimyasal enerjiden elektrik enerjisine."
+  "explanation": "Pil kimyasal enerjiyi elektrik enerjisine çevirir."
  },
  {
   "id": "fn5738",
@@ -305952,7 +305952,7 @@
    "Üreter"
   ],
   "answer": 4,
-  "explanation": "İki tanedir. Doğru cevap: Üreter."
+  "explanation": "İdrarı böbrekten mesaneye üreter taşır."
  },
  {
   "id": "fn5750",
@@ -306417,7 +306417,7 @@
    "Kuvvet / alan"
   ],
   "answer": 4,
-  "explanation": "P = F / A. Doğru cevap: Kuvvet / alan."
+  "explanation": "Basınç P = kuvvet / yüzey alanı."
  },
  {
   "id": "fn5781",
@@ -307227,7 +307227,7 @@
    "Değişmez"
   ],
   "answer": 1,
-  "explanation": "360/açı - 1. Doğru cevap: Artar."
+  "explanation": "İki ayna arasındaki açı küçüldükçe görüntü sayısı artar."
  },
  {
   "id": "fn5835",
@@ -307302,7 +307302,7 @@
    "IB ve i"
   ],
   "answer": 2,
-  "explanation": "Kodominant. Doğru cevap: IA ve IB."
+  "explanation": "AB kan grubunun genotipi IAIB'dir; IA ve IB alellerini taşır."
  },
  {
   "id": "fn5840",
@@ -307407,7 +307407,7 @@
    "Kedigiller"
   ],
   "answer": 4,
-  "explanation": "Felidae. Doğru cevap: Kedigiller."
+  "explanation": "Kedi ve aslan kedigiller (Felidae) familyasındandır."
  },
  {
   "id": "fn5847",
@@ -307572,7 +307572,7 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "14 - 6 = 8. Doğru cevap: 8."
+  "explanation": "Nötron sayısı = kütle numarası − atom numarası = 14 − 6 = 8."
  },
  {
   "id": "fn5858",
@@ -307647,7 +307647,7 @@
    "Sülfürik asit"
   ],
   "answer": 2,
-  "explanation": "Kezzap. Doğru cevap: Nitrik asit."
+  "explanation": "HNO3 nitrik asittir."
  },
  {
   "id": "fn5863",
@@ -307662,7 +307662,7 @@
    "Potasyum hidroksit"
   ],
   "answer": 1,
-  "explanation": "Kostik. Doğru cevap: Sodyum hidroksit."
+  "explanation": "NaOH sodyum hidroksittir."
  },
  {
   "id": "fn5864",
@@ -308262,7 +308262,7 @@
    "Yoğunluğu azdır"
   ],
   "answer": 2,
-  "explanation": "Temas artar. Doğru cevap: Yüzey alanı büyüktür."
+  "explanation": "Toz hâlindeki katının yüzey alanı büyüktür; temas arttığından tepkime hızlanır."
  },
  {
   "id": "fn5904",
@@ -308337,7 +308337,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "100 x 0,20. Doğru cevap: 20."
+  "explanation": "%20'lik 100 g çözeltide 100·20/100 = 20 g tuz vardır."
  },
  {
   "id": "fn5909",
@@ -308427,7 +308427,7 @@
    "Sıfır"
   ],
   "answer": 4,
-  "explanation": "Denge hâli. Doğru cevap: Sıfır."
+  "explanation": "Eşit büyüklükte ve zıt yönlü iki kuvvetin bileşkesi sıfırdır."
  },
  {
   "id": "fn5915",
@@ -308457,7 +308457,7 @@
    "Kuvvet hızdır"
   ],
   "answer": 2,
-  "explanation": "F = k.x. Doğru cevap: Yayın uzaması kuvvetle orantılıdır."
+  "explanation": "Hooke yasası: yayın uzaması, uygulanan kuvvetle doğru orantılıdır (F = k·x)."
  },
  {
   "id": "fn5917",
@@ -308532,7 +308532,7 @@
    "Hız değişimi / zaman"
   ],
   "answer": 4,
-  "explanation": "a = Δv/t. Doğru cevap: Hız değişimi / zaman."
+  "explanation": "İvme = hız değişimi / zaman (a = Δv/Δt)."
  },
  {
   "id": "fn5922",
@@ -308547,7 +308547,7 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "a = F/m. Doğru cevap: 5."
+  "explanation": "a = F/m = 10/2 = 5 m/s²."
  },
  {
   "id": "fn5923",
@@ -308562,7 +308562,7 @@
    "15"
   ],
   "answer": 3,
-  "explanation": "x = v.t. Doğru cevap: 50."
+  "explanation": "x = v·t = 10·5 = 50 m."
  },
  {
   "id": "fn5924",
@@ -308727,7 +308727,7 @@
    "Protozoa"
   ],
   "answer": 1,
-  "explanation": "Mikobakteri. Doğru cevap: Bakteri."
+  "explanation": "Tüberküloz (verem) Mycobacterium adlı bir bakteriden kaynaklanır."
  },
  {
   "id": "fn5935",
@@ -308772,7 +308772,7 @@
    "Kuduz"
   ],
   "answer": 2,
-  "explanation": "Candida. Doğru cevap: Pamukçuk."
+  "explanation": "Pamukçuk bir mantar (Candida) enfeksiyonudur."
  },
  {
   "id": "fn5938",
@@ -308967,7 +308967,7 @@
    "Ametaller"
   ],
   "answer": 1,
-  "explanation": "d bloğu. Doğru cevap: B grupları."
+  "explanation": "Geçiş metalleri periyodik tabloda B gruplarında yer alır."
  },
  {
   "id": "fn5951",
@@ -309042,7 +309042,7 @@
    "Magnezyum"
   ],
   "answer": 1,
-  "explanation": "Hemoglobin. Doğru cevap: Demir."
+  "explanation": "Hemoglobin, oksijen taşıyan demir içeren bir proteindir."
  },
  {
   "id": "fn5956",
@@ -309072,7 +309072,7 @@
    "Molekül kalır"
   ],
   "answer": 3,
-  "explanation": "Na+ ve Cl-. Doğru cevap: İyonlarına ayrışır."
+  "explanation": "Tuz suda Na⁺ ve Cl⁻ iyonlarına ayrışır."
  },
  {
   "id": "fn5958",
@@ -309297,7 +309297,7 @@
    "Kağıt"
   ],
   "answer": 3,
-  "explanation": "Ayna gibi. Doğru cevap: Düzgün parlak yüzey."
+  "explanation": "Düzgün yansıma, düzgün ve parlak yüzeylerde olur."
  },
  {
   "id": "fn5973",
@@ -309327,7 +309327,7 @@
    "Havadan havaya"
   ],
   "answer": 2,
-  "explanation": "Kırılma. Doğru cevap: Seyrekten yoğuna."
+  "explanation": "Işık seyrek ortamdan yoğun ortama geçerken normale yaklaşır."
  },
  {
   "id": "fn5975",
@@ -309762,7 +309762,7 @@
    "3"
   ],
   "answer": 3,
-  "explanation": "Çift bağ. Doğru cevap: 2."
+  "explanation": "O2 molekülünde atomlar iki elektron çiftini paylaşır; çift bağ vardır."
  },
  {
   "id": "fn6004",
@@ -309777,7 +309777,7 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "Üçlü bağ. Doğru cevap: 3."
+  "explanation": "N2 molekülünde atomlar üç elektron çiftini paylaşır; üçlü bağ vardır."
  },
  {
   "id": "fn6005",
@@ -309807,7 +309807,7 @@
    "N2"
   ],
   "answer": 3,
-  "explanation": "Açılı yapı. Doğru cevap: H2O."
+  "explanation": "H2O bükülmüş yapısı nedeniyle polar bir moleküldür. CO2, O2, CH4 ve N2 apolardır."
  },
  {
   "id": "fn6007",
@@ -309882,7 +309882,7 @@
    "Alkol"
   ],
   "answer": 3,
-  "explanation": "İyon çoktur. Doğru cevap: Derişik tuzlu su."
+  "explanation": "Derişik tuzlu suda çok sayıda serbest iyon bulunur; iletkenliği en yüksektir."
  },
  {
   "id": "fn6012",
@@ -309912,7 +309912,7 @@
    "Sadece enerji"
   ],
   "answer": 1,
-  "explanation": "W = F.x. Doğru cevap: Kuvvet yönünde yer değiştirme."
+  "explanation": "Fizikte iş yapılması için cisme kuvvet uygulanmalı ve cisim kuvvet yönünde yer değiştirmelidir."
  },
  {
   "id": "fn6014",
@@ -309987,7 +309987,7 @@
    "Güneş"
   ],
   "answer": 2,
-  "explanation": "Fisyon. Doğru cevap: Çekirdek enerjisi."
+  "explanation": "Nükleer santral çekirdek (fisyon) enerjisiyle çalışır."
  },
  {
   "id": "fn6019",
@@ -310032,7 +310032,7 @@
    "Kömür"
   ],
   "answer": 4,
-  "explanation": "Tükenir. Doğru cevap: Kömür."
+  "explanation": "Kömür yenilenemeyen bir enerji kaynağıdır."
  },
  {
   "id": "fn6022",
@@ -310062,7 +310062,7 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "v = g.t. Doğru cevap: 20 m/s."
+  "explanation": "v = g·t = 10·2 = 20 m/s."
  },
  {
   "id": "fn6024",
@@ -310077,7 +310077,7 @@
    "20"
   ],
   "answer": 1,
-  "explanation": "h = ½ g t². Doğru cevap: 5 m."
+  "explanation": "h = ½gt² = ½·10·1 = 5 m."
  },
  {
   "id": "fn6025",
@@ -310092,7 +310092,7 @@
    "Atış hızı"
   ],
   "answer": 3,
-  "explanation": "Anlık durur. Doğru cevap: Sıfır."
+  "explanation": "Yukarı atılan cismin hızı tepe noktasında anlık olarak sıfırdır."
  },
  {
   "id": "fn6026",
@@ -310257,7 +310257,7 @@
    "Aşı"
   ],
   "answer": 0,
-  "explanation": "Vejetatif. Doğru cevap: Yumru ile."
+  "explanation": "Patates yumrusuyla (vejetatif) çoğalır."
  },
  {
   "id": "fn6037",
@@ -310332,7 +310332,7 @@
    "Dışarıda"
   ],
   "answer": 2,
-  "explanation": "İç döllenme. Doğru cevap: Vücut içinde."
+  "explanation": "Kuşlarda döllenme iç döllenmedir; vücut içinde olur."
  },
  {
   "id": "fn6042",
@@ -310407,7 +310407,7 @@
    "Solucanlar"
   ],
   "answer": 3,
-  "explanation": "Omurgalıdır. Doğru cevap: Kuşlar."
+  "explanation": "Kuşlar omurgalı bir sınıftır; kabuklular, böcekler, yumuşakçalar ve solucanlar omurgasızdır."
  },
  {
   "id": "fn6047",
@@ -310527,7 +310527,7 @@
    "0-7"
   ],
   "answer": 3,
-  "explanation": "7 nötr. Doğru cevap: 0-14."
+  "explanation": "Sulu çözeltilerde pH skalası 0'dan 14'e kadardır."
  },
  {
   "id": "fn6055",
@@ -310542,7 +310542,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "Logaritmik. Doğru cevap: 10."
+  "explanation": "pH'ta her birim, hidrojen iyonu derişimini 10 kat değiştirir."
  },
  {
   "id": "fn6056",
@@ -310677,7 +310677,7 @@
    "Yalnız sıcaklık"
   ],
   "answer": 1,
-  "explanation": "G = m.g. Doğru cevap: Kütle ve yerçekimi ivmesi."
+  "explanation": "Ağırlık G = m·g olduğundan kütleye ve yerçekimi ivmesine bağlıdır."
  },
  {
   "id": "fn6065",
@@ -310692,7 +310692,7 @@
    "6000"
   ],
   "answer": 1,
-  "explanation": "G = m.g. Doğru cevap: 600."
+  "explanation": "G = m·g = 60·10 = 600 N."
  },
  {
   "id": "fn6066",
