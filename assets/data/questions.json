@@ -257682,7 +257682,7 @@
    "22"
   ],
   "answer": 1,
-  "explanation": "n=23. Doğru cevap: 23."
+  "explanation": "İnsanın vücut hücresinde 46 kromozom vardır. Mayozla oluşan gamette sayı yarıya iner: 46 / 2 = 23."
  },
  {
   "id": "fn2532",
@@ -257697,7 +257697,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "n. Doğru cevap: 10."
+  "explanation": "Gamet, mayozla oluştuğu için kromozom sayısı yarıdır: 2n = 20 ise n = 10."
  },
  {
   "id": "fn2533",
@@ -257757,7 +257757,7 @@
    "Anafaz"
   ],
   "answer": 3,
-  "explanation": "Ekvator. Doğru cevap: Metafaz."
+  "explanation": "Metafazda kromozomlar hücrenin ekvatoral düzleminde dizilir."
  },
  {
   "id": "fn2537",
@@ -257772,7 +257772,7 @@
    "Anafaz"
   ],
   "answer": 0,
-  "explanation": "Profaz sonu. Doğru cevap: Profaz."
+  "explanation": "Çekirdek zarı profazda erir ve kaybolur."
  },
  {
   "id": "fn2538",
@@ -257787,7 +257787,7 @@
    "Lamarck"
   ],
   "answer": 3,
-  "explanation": "Bezelye. Doğru cevap: Mendel."
+  "explanation": "Kalıtımın temel yasalarını bezelye deneyleriyle Mendel ortaya koymuştur."
  },
  {
   "id": "fn2539",
@@ -257832,7 +257832,7 @@
    "IAIB"
   ],
   "answer": 0,
-  "explanation": "Resesif. Doğru cevap: ii."
+  "explanation": "O kan grubunda iki çekinik alel bulunur: genotip ii'dir."
  },
  {
   "id": "fn2542",
@@ -257847,7 +257847,7 @@
    "AB Rh+"
   ],
   "answer": 3,
-  "explanation": "Antijen yok. Doğru cevap: 0 Rh-."
+  "explanation": "0 Rh- kanda A, B ve Rh antijeni yoktur; bu yüzden herkese verilebilir. Evrensel vericidir."
  },
  {
   "id": "fn2543",
@@ -257862,7 +257862,7 @@
    "0"
   ],
   "answer": 2,
-  "explanation": "Antikor yok. Doğru cevap: AB Rh+."
+  "explanation": "AB Rh+ kanda anti-A, anti-B ve anti-Rh antikoru yoktur; herkesten kan alabilir. Evrensel alıcıdır."
  },
  {
   "id": "fn2544",
@@ -257892,7 +257892,7 @@
    "X'e bağlı çekinik"
   ],
   "answer": 4,
-  "explanation": "Erkekte sık. Doğru cevap: X'e bağlı çekinik."
+  "explanation": "Renk körlüğü X kromozomu üzerindeki çekinik bir gen ile taşınır: X'e bağlı çekinik kalıtımdır."
  },
  {
   "id": "fn2546",
@@ -257907,7 +257907,7 @@
    "Kan grubu"
   ],
   "answer": 2,
-  "explanation": "X veya Y. Doğru cevap: Babanın gameti."
+  "explanation": "Anne gametleri hep X taşır; baba gameti X veya Y taşır. Cinsiyeti babanın gameti belirler."
  },
  {
   "id": "fn2547",
@@ -257922,7 +257922,7 @@
    "46"
   ],
   "answer": 3,
-  "explanation": "XO. Doğru cevap: 45."
+  "explanation": "Turner sendromunda cinsiyet kromozomlarından biri eksiktir (XO): 44 + 1 = 45 kromozom."
  },
  {
   "id": "fn2548",
@@ -257937,7 +257937,7 @@
    "XX"
   ],
   "answer": 1,
-  "explanation": "47 kromozom. Doğru cevap: XXY."
+  "explanation": "Klinefelter sendromunda erkekte fazladan bir X vardır: XXY."
  },
  {
   "id": "fn2549",
@@ -257952,7 +257952,7 @@
    "Tuz"
   ],
   "answer": 0,
-  "explanation": "Radyasyon. Doğru cevap: X ışınları."
+  "explanation": "X ışınları DNA'da mutasyona yol açar; mutajen etkendir."
  },
  {
   "id": "fn2550",
@@ -257967,7 +257967,7 @@
    "Restriksiyon enzimi"
   ],
   "answer": 4,
-  "explanation": "Kesim. Doğru cevap: Restriksiyon enzimi."
+  "explanation": "Restriksiyon enzimleri DNA'yı belirli noktalardan keser."
  },
  {
   "id": "fn2551",
@@ -257982,7 +257982,7 @@
    "Pepsin"
   ],
   "answer": 0,
-  "explanation": "Birleştirir. Doğru cevap: Ligaz."
+  "explanation": "DNA parçalarını birleştiren enzim DNA ligazdır."
  },
  {
   "id": "fn2552",
@@ -257997,7 +257997,7 @@
    "Bitkiye"
   ],
   "answer": 3,
-  "explanation": "Aynı DNA. Doğru cevap: Verici canlıya."
+  "explanation": "Klonlama, verici canlının hücre çekirdeğiyle yapılır; yavru verici canlıyla genetik olarak aynıdır."
  },
  {
   "id": "fn2553",
@@ -258027,7 +258027,7 @@
    "Şeker hastalığı"
   ],
   "answer": 4,
-  "explanation": "Diyabet. Doğru cevap: Şeker hastalığı."
+  "explanation": "Pankreasta yeterli insülin salgılanmazsa kan şekeri düşmez; şeker hastalığı (diyabet) görülür."
  },
  {
   "id": "fn2555",
@@ -258087,7 +258087,7 @@
    "Beyin"
   ],
   "answer": 0,
-  "explanation": "Omurilik. Doğru cevap: Omurilik."
+  "explanation": "Refleksler beyne gitmeden omurilikte işlenir; refleks merkezi omuriliktir."
  },
  {
   "id": "fn2559",
@@ -258117,7 +258117,7 @@
    "Hipofiz"
   ],
   "answer": 2,
-  "explanation": "Bulbus. Doğru cevap: Omurilik soğanı."
+  "explanation": "Solunum, kalp atışı gibi hayati işlevlerin merkezi omurilik soğanıdır."
  },
  {
   "id": "fn2561",
@@ -258132,7 +258132,7 @@
    "Akciğer toplardamarı"
   ],
   "answer": 0,
-  "explanation": "Kirli kan. Doğru cevap: Akciğer atardamarı."
+  "explanation": "Akciğer atardamarı, kirli kanı kalpten akciğerlere taşır."
  },
  {
   "id": "fn2562",
@@ -258162,7 +258162,7 @@
    "Plazma"
   ],
   "answer": 1,
-  "explanation": "Hemoglobin. Doğru cevap: Alyuvarlar."
+  "explanation": "Alyuvarlar, içindeki hemoglobin ile oksijen taşır."
  },
  {
   "id": "fn2564",
@@ -258192,7 +258192,7 @@
    "Kıl"
   ],
   "answer": 2,
-  "explanation": "Savunma. Doğru cevap: Akyuvarlar."
+  "explanation": "Akyuvarlar (lökositler), vücuda giren mikroplarla savaşır."
  },
  {
   "id": "fn2566",
@@ -258237,7 +258237,7 @@
    "8"
   ],
   "answer": 4,
-  "explanation": "Oktet. Doğru cevap: 8."
+  "explanation": "Soy gazların son katmanında 8 elektron bulunur (helyumda 2); bu yüzden kararlıdırlar."
  },
  {
   "id": "fn2569",
@@ -258252,7 +258252,7 @@
    "3A"
   ],
   "answer": 3,
-  "explanation": "Li, Na, K. Doğru cevap: 1A."
+  "explanation": "Alkali metaller periyodik tabloda 1A grubundadır."
  },
  {
   "id": "fn2570",
@@ -258282,7 +258282,7 @@
    "3A"
   ],
   "answer": 1,
-  "explanation": "Be, Mg, Ca. Doğru cevap: 2A."
+  "explanation": "Toprak alkali metaller 2A grubundadır."
  },
  {
   "id": "fn2572",
@@ -258312,7 +258312,7 @@
    "Metalik"
   ],
   "answer": 3,
-  "explanation": "Aynı atom. Doğru cevap: Apolar kovalent."
+  "explanation": "Cl₂, aynı cins iki ametal atomundan oluşur; elektronlar eşit paylaşılır. Bağ apolar kovalenttir."
  },
  {
   "id": "fn2574",
@@ -258342,7 +258342,7 @@
    "Tuz"
   ],
   "answer": 2,
-  "explanation": "Metal. Doğru cevap: Bakır."
+  "explanation": "Bakır bir metaldir; metal atomları arasında metalik bağ vardır."
  },
  {
   "id": "fn2576",
@@ -258357,7 +258357,7 @@
    "Tuzlu"
   ],
   "answer": 0,
-  "explanation": "Sitrik asit. Doğru cevap: Asidik."
+  "explanation": "Limon suyu sitrik asit içerir; asidiktir."
  },
  {
   "id": "fn2577",
@@ -258372,7 +258372,7 @@
    "Nötr"
   ],
   "answer": 3,
-  "explanation": "Bazik. Doğru cevap: Bazik."
+  "explanation": "Sabun çözeltisi bazik özellik gösterir."
  },
  {
   "id": "fn2578",
@@ -258387,7 +258387,7 @@
    "Çökelme"
   ],
   "answer": 2,
-  "explanation": "Tuz ve su. Doğru cevap: Nötrleşme."
+  "explanation": "Asit ile bazın tepkimesine nötrleşme denir; tuz ve su oluşur."
  },
  {
   "id": "fn2579",
@@ -258402,7 +258402,7 @@
    "Na ve H2O"
   ],
   "answer": 1,
-  "explanation": "Nötrleşme. Doğru cevap: NaCl ve H2O."
+  "explanation": "HCl + NaOH → NaCl + H₂O. Ürünler tuz ve sudur."
  },
  {
   "id": "fn2580",
@@ -258417,7 +258417,7 @@
    "Çözünme"
   ],
   "answer": 3,
-  "explanation": "Yeni madde. Doğru cevap: Kimyasal."
+  "explanation": "Paslanmada demir oksijenle birleşip yeni bir madde oluşturur; kimyasal olaydır."
  },
  {
   "id": "fn2581",
@@ -258432,7 +258432,7 @@
    "Süzülme"
   ],
   "answer": 3,
-  "explanation": "Yeni madde. Doğru cevap: Kimyasal."
+  "explanation": "Süt ekşirken bakteriler laktozdan laktik asit yapar; yeni madde oluşur, kimyasal olaydır."
  },
  {
   "id": "fn2582",
@@ -258462,7 +258462,7 @@
    "Plazma"
   ],
   "answer": 1,
-  "explanation": "Katı. Doğru cevap: Katı."
+  "explanation": "Ses katılarda sıvılara ve gazlara göre daha hızlı yayılır; boşlukta yayılmaz."
  },
  {
   "id": "fn2584",
@@ -258477,7 +258477,7 @@
    "150000"
   ],
   "answer": 0,
-  "explanation": "3x10^8 m/s. Doğru cevap: 300000."
+  "explanation": "Işığın boşluktaki hızı yaklaşık 300.000 km/s'dir."
  },
  {
   "id": "fn2585",
@@ -258492,7 +258492,7 @@
    "Gerçek ve ters"
   ],
   "answer": 2,
-  "explanation": "Düzlem ayna. Doğru cevap: Sanal ve düz."
+  "explanation": "Düz aynada görüntü sanal, düz ve cisimle aynı büyüklüktedir."
  },
  {
   "id": "fn2586",
@@ -258522,7 +258522,7 @@
    "Sanal, düz ve küçük"
   ],
   "answer": 4,
-  "explanation": "Hep sanal. Doğru cevap: Sanal, düz ve küçük."
+  "explanation": "Tümsek ayna her zaman sanal, düz ve küçük görüntü verir."
  },
  {
   "id": "fn2588",
@@ -258537,7 +258537,7 @@
    "Kalın kenarlı mercek"
   ],
   "answer": 0,
-  "explanation": "Mercek. Doğru cevap: İnce kenarlı mercek."
+  "explanation": "Kenarları ince olan mercek ışınları toplar; yakınsak mercektir."
  },
  {
   "id": "fn2589",
@@ -258597,7 +258597,7 @@
    "Sitoplazma"
   ],
   "answer": 2,
-  "explanation": "Grana. Doğru cevap: Tilakoit zar."
+  "explanation": "Fotosentezin ışığa bağımlı tepkimeleri kloroplastın tilakoit zarlarında gerçekleşir."
  },
  {
   "id": "fn2593",
@@ -258627,7 +258627,7 @@
    "Su"
   ],
   "answer": 1,
-  "explanation": "Glikoz. Doğru cevap: Glikoz."
+  "explanation": "Fotosentezde CO₂ ve sudan glikoz (organik madde) ve oksijen oluşur."
  },
  {
   "id": "fn2595",
@@ -258657,7 +258657,7 @@
    "Çekirdek"
   ],
   "answer": 2,
-  "explanation": "Oksijensiz. Doğru cevap: Sitoplazma."
+  "explanation": "Glikoliz sitoplazmada gerçekleşir."
  },
  {
   "id": "fn2597",
@@ -258672,7 +258672,7 @@
    "Çekirdek"
   ],
   "answer": 3,
-  "explanation": "Matriks. Doğru cevap: Mitokondri matriksi."
+  "explanation": "Krebs döngüsü mitokondri matriksinde gerçekleşir."
  },
  {
   "id": "fn2598",
@@ -258687,7 +258687,7 @@
    "Kas hücreleri"
   ],
   "answer": 4,
-  "explanation": "Oksijensiz. Doğru cevap: Kas hücreleri."
+  "explanation": "Oksijensiz kalan kas hücrelerinde laktik asit fermantasyonu görülür."
  },
  {
   "id": "fn2599",
@@ -258702,7 +258702,7 @@
    "Karbondioksit"
   ],
   "answer": 4,
-  "explanation": "Maya. Doğru cevap: Karbondioksit."
+  "explanation": "Alkol fermantasyonunda etil alkolle birlikte karbondioksit gazı açığa çıkar."
  },
  {
   "id": "fn2600",
@@ -258717,7 +258717,7 @@
    "Bakteri"
   ],
   "answer": 0,
-  "explanation": "CO2. Doğru cevap: Maya mantarı."
+  "explanation": "Ekmek mayası, alkol fermantasyonuyla CO₂ üretir; hamur kabarır. Maya bir mantardır."
  },
  {
   "id": "fn2601",
@@ -258747,7 +258747,7 @@
    "Bakteri"
   ],
   "answer": 3,
-  "explanation": "Fotosentez. Doğru cevap: Yeşil bitkiler."
+  "explanation": "Üreticiler, fotosentezle kendi besinini yapan yeşil bitkilerdir."
  },
  {
   "id": "fn2603",
@@ -258762,7 +258762,7 @@
    "Bakteri ve mantarlar"
   ],
   "answer": 4,
-  "explanation": "Çürütür. Doğru cevap: Bakteri ve mantarlar."
+  "explanation": "Ayrıştırıcılar, ölü canlıları ayrıştıran bakteri ve mantarlardır."
  },
  {
   "id": "fn2604",
@@ -258792,7 +258792,7 @@
    "Yağmur"
   ],
   "answer": 2,
-  "explanation": "Solunum. Doğru cevap: Solunum."
+  "explanation": "Solunum sırasında canlılar atmosfere CO₂ verir."
  },
  {
   "id": "fn2606",
@@ -258807,7 +258807,7 @@
    "Yosun"
   ],
   "answer": 3,
-  "explanation": "Nodül. Doğru cevap: Baklagiller."
+  "explanation": "Azot bağlayan bakteriler baklagillerin (fasulye, nohut) köklerindeki yumrularda yaşar."
  },
  {
   "id": "fn2607",
@@ -258822,7 +258822,7 @@
    "Oksijen"
   ],
   "answer": 1,
-  "explanation": "CO2. Doğru cevap: Karbondioksit."
+  "explanation": "Karbondioksit, ısıyı tutarak sera etkisi yapan bir gazdır."
  },
  {
   "id": "fn2608",
@@ -258837,7 +258837,7 @@
    "Mor ötesi"
   ],
   "answer": 4,
-  "explanation": "UV. Doğru cevap: Mor ötesi."
+  "explanation": "Ozon tabakası zararlı mor ötesi (UV) ışınları tutar."
  },
  {
   "id": "fn2609",
@@ -258867,7 +258867,7 @@
    "İkisi de zarar görür"
   ],
   "answer": 0,
-  "explanation": "Asalak. Doğru cevap: Biri yarar, diğeri zarar görür."
+  "explanation": "Parazitlikte parazit canlı yarar sağlar, konak zarar görür."
  },
  {
   "id": "fn2611",
@@ -258882,7 +258882,7 @@
    "Kütikula"
   ],
   "answer": 2,
-  "explanation": "Gözenek. Doğru cevap: Stoma."
+  "explanation": "Yaprakta gaz alışverişi stomalardan olur."
  },
  {
   "id": "fn2612",
@@ -258897,7 +258897,7 @@
    "Su taşımasını"
   ],
   "answer": 4,
-  "explanation": "Çekim. Doğru cevap: Su taşımasını."
+  "explanation": "Terleme, kökten alınan suyun yaprağa yükselmesini sağlar; su taşınması terleme çekimiyle olur."
  },
  {
   "id": "fn2613",
@@ -258912,7 +258912,7 @@
    "Eğrelti"
   ],
   "answer": 0,
-  "explanation": "Endosperm. Doğru cevap: Kapalı tohumlular."
+  "explanation": "Çifte döllenme kapalı tohumlu bitkilere özgüdür."
  },
  {
   "id": "fn2614",
@@ -258927,7 +258927,7 @@
    "Eğrelti"
   ],
   "answer": 3,
-  "explanation": "Kozalak. Doğru cevap: Açık tohumlular."
+  "explanation": "Çam, çıplak tohumlu olduğu için açık tohumlular grubundadır."
  },
  {
   "id": "fn2615",
@@ -258957,7 +258957,7 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "Tek dolaşım. Doğru cevap: 2."
+  "explanation": "Balıkların kalbi tek kulakçık ve tek karıncıktan oluşur; 2 odacıklıdır."
  },
  {
   "id": "fn2617",
@@ -258972,7 +258972,7 @@
    "Yalnız kitap"
   ],
   "answer": 0,
-  "explanation": "Kurbağa. Doğru cevap: Deri ve akciğer."
+  "explanation": "Amfibiler hem deri hem akciğer ile solunum yapabilir; larva döneminde solungaç kullanır."
  },
  {
   "id": "fn2618",
@@ -259002,7 +259002,7 @@
    "Salyangoz"
   ],
   "answer": 4,
-  "explanation": "Yumuşakça. Doğru cevap: Salyangoz."
+  "explanation": "Salyangoz omurgasız yumuşakçadır; diğerlerinin omurgası vardır."
  },
  {
   "id": "fn2620",
@@ -259017,7 +259017,7 @@
    "Araknit"
   ],
   "answer": 4,
-  "explanation": "8 bacak. Doğru cevap: Araknit."
+  "explanation": "Örümcekler eklem bacaklıların araknit (örümceksi) sınıfındandır."
  },
  {
   "id": "fn2621",
