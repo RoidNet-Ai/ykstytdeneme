@@ -25287,7 +25287,7 @@
    "Gelecekmiş"
   ],
   "answer": 0,
-  "explanation": "Tek ek. Doğru cevap: Gelir."
+  "explanation": "Basit zamanlı fiil, tek zaman ekiyle çekimlenen fiildir. “Gelir” fiilinde yalnızca geniş zaman eki (-ir) vardır."
  },
  {
   "id": "tr1687",
@@ -25302,7 +25302,7 @@
    "İsim-fiil"
   ],
   "answer": 3,
-  "explanation": "-arak eki. Doğru cevap: Zarf-fiil."
+  "explanation": "“Koşarak” sözcüğündeki -arak eki fiilden zarf-fiil yapar; işin nasıl yapıldığını anlatır."
  },
  {
   "id": "tr1688",
@@ -25317,7 +25317,7 @@
    "Edat"
   ],
   "answer": 3,
-  "explanation": "-mak eki. Doğru cevap: İsim-fiil."
+  "explanation": "“Okumak” sözcüğündeki -mak eki fiili isim yapar. Bu türe isim-fiil denir."
  },
  {
   "id": "tr1689",
@@ -25332,7 +25332,7 @@
    "Sıfat-fiil"
   ],
   "answer": 1,
-  "explanation": "-ince. Doğru cevap: Zarf-fiil."
+  "explanation": "“Gelince” sözcüğündeki -ince eki, işin zamanını bildiren bir zarf-fiil ekidir."
  },
  {
   "id": "tr1690",
@@ -25347,7 +25347,7 @@
    "Edat"
   ],
   "answer": 1,
-  "explanation": "-acak. Doğru cevap: Sıfat-fiil."
+  "explanation": "“Yapılacak” sözcüğü yap- fiilinden -acak ekiyle türemiştir ve “iş” ismini niteler. İsmi niteleyen fiilimsi sıfat-fiildir."
  },
  {
   "id": "tr1691",
@@ -25362,7 +25362,7 @@
    "Edat"
   ],
   "answer": 0,
-  "explanation": "-ma. Doğru cevap: İsim-fiil."
+  "explanation": "“Okumayı” sözcüğündeki -ma eki fiili isim yapar ve cümlede nesne olmuştur. Bu türe isim-fiil denir."
  },
  {
   "id": "tr1692",
@@ -25392,7 +25392,7 @@
    "Yan anlam"
   ],
   "answer": 2,
-  "explanation": "İlk anlam. Doğru cevap: Temel anlam."
+  "explanation": "Bir sözcüğün kök anlamı, onun akla ilk gelen temel anlamıdır."
  },
  {
   "id": "tr1694",
@@ -25407,7 +25407,7 @@
    "Varlığı özellikleriyle anlatma"
   ],
   "answer": 4,
-  "explanation": "Tasvir. Doğru cevap: Varlığı özellikleriyle anlatma."
+  "explanation": "Betimleme (tasvir), bir varlığı özellikleriyle okurun gözünde canlandıracak biçimde anlatmaktır."
  },
  {
   "id": "tr1695",
@@ -25437,7 +25437,7 @@
    "Korkutmak"
   ],
   "answer": 2,
-  "explanation": "Öğretici. Doğru cevap: Bilgi vermek."
+  "explanation": "Açıklayıcı anlatım, okuru bilgilendirmek ve öğretmek amacıyla yapılır."
  },
  {
   "id": "tr1697",
@@ -25527,7 +25527,7 @@
    "İsim"
   ],
   "answer": 1,
-  "explanation": "Zaman zarfı. Doğru cevap: Zarf."
+  "explanation": "“Yarın” sözcüğü “ne zaman gelecek?” sorusuna cevap verir. Fiilin zamanını bildirdiği için zaman zarfıdır."
  },
  {
   "id": "tr1703",
@@ -25542,7 +25542,7 @@
    "Zamir"
   ],
   "answer": 3,
-  "explanation": "Yer zarfı. Doğru cevap: Zarf."
+  "explanation": "“Burada” sözcüğü “nerede oturdu?” sorusuna cevap verir. Fiilin yerini bildirdiği için yer-yön zarfıdır."
  },
  {
   "id": "tr1704",
@@ -25587,7 +25587,7 @@
    "Zarf"
   ],
   "answer": 3,
-  "explanation": "Karşıtlık. Doğru cevap: Bağlaç."
+  "explanation": "“Ancak” sözcüğü “ama” anlamında iki cümleyi karşıtlık ilişkisiyle bağlar. Bu yüzden bağlaçtır."
  },
  {
   "id": "tr1707",
@@ -25662,7 +25662,7 @@
    "Zarf"
   ],
   "answer": 0,
-  "explanation": "Seslenme. Doğru cevap: Ünlem."
+  "explanation": "“Hey!” sözcüğü seslenme bildiren, duygu ya da çağrı anlatan bir sözcüktür. Bu tür sözcüklere ünlem denir."
  },
  {
   "id": "tr1712",
@@ -25677,7 +25677,7 @@
    "Soru"
   ],
   "answer": 3,
-  "explanation": "Kendi. Doğru cevap: Dönüşlülük zamiri."
+  "explanation": "“Kendisi” sözcüğü kişinin kendisini bildirir. Bu tür sözcükler dönüşlülük zamiridir."
  },
  {
   "id": "tr1713",
@@ -25692,7 +25692,7 @@
    "Belgisiz"
   ],
   "answer": 1,
-  "explanation": "Soru. Doğru cevap: Soru zamiri."
+  "explanation": "“Kim” sözcüğü isim yerine geçer ve soru sorar. Bu yüzden soru zamiridir."
  },
  {
   "id": "tr1714",
@@ -25737,7 +25737,7 @@
    "Renk"
   ],
   "answer": 4,
-  "explanation": "Bir renk. Doğru cevap: Renk."
+  "explanation": "Mavi bir renktir. “Renk” kavramı, mavi gibi birçok sözcüğü kapsadığı için üst kavramdır."
  },
  {
   "id": "tr1717",
@@ -25767,7 +25767,7 @@
    "Kesinlik"
   ],
   "answer": 4,
-  "explanation": "Emin. Doğru cevap: Kesinlik."
+  "explanation": "“Elbette” sözcüğü söylenenin kesin olduğunu belirtir. Cümleye kesinlik anlamı katar."
  },
  {
   "id": "tr1719",
@@ -25782,7 +25782,7 @@
    "Zaman"
   ],
   "answer": 2,
-  "explanation": "Belirsizlik. Doğru cevap: Olasılık."
+  "explanation": "“Belki” sözcüğü işin olup olmayacağının belli olmadığını gösterir. Cümleye olasılık anlamı katar."
  },
  {
   "id": "tr1720",
@@ -25797,7 +25797,7 @@
    "Kesinlik"
   ],
   "answer": 4,
-  "explanation": "Zorunlu. Doğru cevap: Kesinlik."
+  "explanation": "“Mutlaka” sözcüğü işin kesin olarak yapılması gerektiğini bildirir. Cümleye kesinlik anlamı katar."
  },
  {
   "id": "tr1721",
@@ -25812,7 +25812,7 @@
    "Zaman"
   ],
   "answer": 2,
-  "explanation": "Dilek. Doğru cevap: Pişmanlık/dilek."
+  "explanation": "“Keşke” sözcüğü olmamış bir şeye üzülmeyi ya da olmasını istemeyi anlatır. Pişmanlık ve dilek anlamı katar."
  },
  {
   "id": "tr1722",
@@ -25827,7 +25827,7 @@
    "Sıfat"
   ],
   "answer": 1,
-  "explanation": "Edat. Doğru cevap: Edat."
+  "explanation": "“Göre” sözcüğü tek başına anlamı olmayan, başka sözcüklerle ilişki kuran bir sözcüktür. Bu yüzden edattır."
  },
  {
   "id": "tr1723",
@@ -25857,7 +25857,7 @@
    "Fiil"
   ],
   "answer": 0,
-  "explanation": "Yön zarfı. Doğru cevap: Zarf."
+  "explanation": "“Aşağı indi” cümlesinde “aşağı” fiilin yönünü bildirir. Bu yüzden yön zarfıdır."
  },
  {
   "id": "tr1725",
@@ -25902,7 +25902,7 @@
    "Yer zarfı"
   ],
   "answer": 0,
-  "explanation": "Soru. Doğru cevap: Soru zarfı."
+  "explanation": "“Nasıl” sözcüğü fiilin nasıl yapıldığını sormak için kullanılır. Bu yüzden soru zarfıdır."
  },
  {
   "id": "tr1728",
@@ -25932,7 +25932,7 @@
    "Zaman"
   ],
   "answer": 3,
-  "explanation": "Ne kadar. Doğru cevap: Miktar zarfı."
+  "explanation": "“Biraz” sözcüğü yorulmanın ne kadar olduğunu bildirir. Fiilin miktarını anlatan zarf, miktar (azlık-çokluk) zarfıdır."
  },
  {
   "id": "tr1730",
@@ -25947,7 +25947,7 @@
    "Zarf tümleci"
   ],
   "answer": 4,
-  "explanation": "Zaman. Doğru cevap: Zarf tümleci."
+  "explanation": "“Dün akşam” sözcük grubu, fiilin ne zaman yapıldığını bildirir. Fiili zaman yönünden tamamlayan öğe zarf tümlecidir."
  },
  {
   "id": "tr1731",
@@ -25962,7 +25962,7 @@
    "Ali"
   ],
   "answer": 0,
-  "explanation": "-e hali. Doğru cevap: Ali'ye."
+  "explanation": "“Ali'ye” sözcüğü -e (yönelme) hali ekini almıştır ve “kime verdim?” sorusuna cevap verir. Bu yüzden dolaylı tümleçtir."
  },
  {
   "id": "tr1732",
@@ -25977,7 +25977,7 @@
    "Ben"
   ],
   "answer": 0,
-  "explanation": "-i hali. Doğru cevap: Kitabı."
+  "explanation": "“Kitabı” sözcüğü -i (belirtme) hali ekini almıştır ve “neyi verdim?” sorusuna cevap verir. Bu yüzden nesnedir."
  },
  {
   "id": "tr1733",
@@ -26007,7 +26007,7 @@
    "Özdeyiş"
   ],
   "answer": 3,
-  "explanation": "Genel yargı. Doğru cevap: Atasözü."
+  "explanation": "“Hiç yoktan iyidir” söylenişi, uzun deneyimlere dayanan, genel bir yargı bildiren kalıplaşmış bir sözdür. Bu yüzden atasözüdür."
  },
  {
   "id": "tr1735",
@@ -26022,7 +26022,7 @@
    "Soğuk"
   ],
   "answer": 2,
-  "explanation": "Tutumluluk. Doğru cevap: Gelire göre harcama."
+  "explanation": "“Ayağını yorgan göre uzat” atasözü, geliri neyse ona göre harcama yapılmasını öğütler. Tutumlu olmayı anlatır."
  },
  {
   "id": "tr1736",
@@ -26037,7 +26037,7 @@
    "Küçük birikimler büyür"
   ],
   "answer": 4,
-  "explanation": "Biriktirme. Doğru cevap: Küçük birikimler büyür."
+  "explanation": "“Damlaya damlaya göl olur” atasözü, küçük birikimlerin zamanla büyük bir miktara ulaştığını anlatır."
  },
  {
   "id": "tr1737",
@@ -26052,7 +26052,7 @@
    "Acele"
   ],
   "answer": 0,
-  "explanation": "Sabır. Doğru cevap: Sabrın değeri."
+  "explanation": "“Sabreden derviş muradına ermiş” atasözü, sabırla beklemenin sonunda istenene ulaşılacağını anlatır."
  },
  {
   "id": "tr1738",
@@ -26067,7 +26067,7 @@
    "Tarım"
   ],
   "answer": 1,
-  "explanation": "Sonuç. Doğru cevap: Yaptığının karşılığını görürsün."
+  "explanation": "“Ne ekersen onu biçersin” atasözü, kişinin yaptığının karşılığını göreceğini anlatır."
  },
  {
   "id": "tr1739",
@@ -26082,7 +26082,7 @@
    "Alkış"
   ],
   "answer": 1,
-  "explanation": "Dayanışma. Doğru cevap: Birlikte iş yapmanın gücü."
+  "explanation": "“Bir elin nesi var, iki elin sesi var” atasözü, işlerin birlikte yapılınca daha kolay ve güçlü olacağını anlatır."
  },
  {
   "id": "tr1740",
@@ -26097,7 +26097,7 @@
    "Nokta"
   ],
   "answer": 2,
-  "explanation": "Sıralama. Doğru cevap: Virgül."
+  "explanation": "Cümle içinde sıralı, eş görevli sözcükler arasına virgül konur."
  },
  {
   "id": "tr1741",
@@ -26112,7 +26112,7 @@
    "Virgül"
   ],
   "answer": 4,
-  "explanation": "Hitap. Doğru cevap: Virgül."
+  "explanation": "Hitap (seslenme) sözcüğünden sonra virgül konur."
  },
  {
   "id": "tr1742",
@@ -26127,7 +26127,7 @@
    "-lar"
   ],
   "answer": 4,
-  "explanation": "Çokluk. Doğru cevap: -lar."
+  "explanation": "“Kitaplar” sözcüğündeki -lar eki, birden çok varlığı bildiren çokluk (çoğul) ekidir."
  },
  {
   "id": "tr1743",
@@ -26142,7 +26142,7 @@
    "1. çoğul kişi"
   ],
   "answer": 4,
-  "explanation": "Biz. Doğru cevap: 1. çoğul kişi."
+  "explanation": "“Evimiz” sözcüğündeki -imiz eki, sahibin biz (1. çoğul kişi) olduğunu bildirir."
  },
  {
   "id": "tr1744",
@@ -26157,7 +26157,7 @@
    "2. tekil kişi"
   ],
   "answer": 4,
-  "explanation": "Senin. Doğru cevap: 2. tekil kişi."
+  "explanation": "“Senin kitabın” örneğinde olduğu gibi -ın eki iyelik olarak sahibin sen (2. tekil kişi) olduğunu gösterir."
  },
  {
   "id": "tr1745",
@@ -26172,7 +26172,7 @@
    "2. tekil"
   ],
   "answer": 3,
-  "explanation": "Onun. Doğru cevap: 3. tekil kişi."
+  "explanation": "“Onun evi” örneğinde olduğu gibi -i eki iyelik olarak sahibin o (3. tekil kişi) olduğunu gösterir."
  },
  {
   "id": "tr1746",
@@ -26187,7 +26187,7 @@
    "Yönelme"
   ],
   "answer": 1,
-  "explanation": "-de. Doğru cevap: Bulunma hali eki."
+  "explanation": "“Evde” sözcüğündeki -de eki, işin yapıldığı yeri gösterir. Bu ek bulunma (-de) hali ekidir."
  },
  {
   "id": "tr1747",
@@ -26217,7 +26217,7 @@
    "Hal bildirir"
   ],
   "answer": 2,
-  "explanation": "Türetme. Doğru cevap: Yeni sözcük türetir."
+  "explanation": "Yapım ekleri köke gelip yeni bir sözcük türetir."
  },
  {
   "id": "tr1749",
@@ -26247,7 +26247,7 @@
    "Birleşiktir"
   ],
   "answer": 2,
-  "explanation": "Göz + -lük. Doğru cevap: Evet."
+  "explanation": "“Gözlük” sözcüğü göz köküne -lük yapım ekinin gelmesiyle oluşmuştur. Yapım eki aldığı için türemiş bir sözcüktür."
  },
  {
   "id": "tr1751",
@@ -26262,7 +26262,7 @@
    "-yaş"
   ],
   "answer": 1,
-  "explanation": "Yaş + -lı. Doğru cevap: -lı."
+  "explanation": "“Yaşlı” sözcüğü yaş + -lı biçimindedir. Köke gelen ek -lı'dır."
  },
  {
   "id": "tr1752",
@@ -26292,7 +26292,7 @@
    "Genel yargı"
   ],
   "answer": 4,
-  "explanation": "Genel. Doğru cevap: Genel yargı."
+  "explanation": "“Her şeyin başı sağlık” söylenişi belirli bir kişiyi ya da olayı değil, herkes için geçerli olan bir durumu anlatır. Bu yüzden genel yargıdır."
  },
  {
   "id": "tr1754",
@@ -26307,7 +26307,7 @@
    "Emir"
   ],
   "answer": 1,
-  "explanation": "Doğrulanır. Doğru cevap: Nesnel (olgu)."
+  "explanation": "“Ali sınavı kazandı.” cümlesi kanıtlanabilir bir olguyu bildirir. Kişiden kişiye değişmediği için nesnel yargıdır."
  },
  {
   "id": "tr1755",
@@ -26322,7 +26322,7 @@
    "Haber"
   ],
   "answer": 0,
-  "explanation": "Keşke. Doğru cevap: Dilek."
+  "explanation": "“Keşke yağmur yağsa.” cümlesi bir şeyin olmasını istemeyi anlatır. Bu yüzden dilek bildirir."
  },
  {
   "id": "tr1756",
@@ -26337,7 +26337,7 @@
    "Şart"
   ],
   "answer": 1,
-  "explanation": "Emir. Doğru cevap: Emir."
+  "explanation": "“Çabuk gel!” cümlesi bir işin yapılmasını ister. Bu yüzden emir bildirir."
  },
  {
   "id": "tr1757",
@@ -26352,7 +26352,7 @@
    "Emir"
   ],
   "answer": 3,
-  "explanation": "Soru. Doğru cevap: Soru."
+  "explanation": "“Yarın okula gider misin?” cümlesiyle bir bilgi istenir. Bu yüzden anlamca soru cümlesidir."
  },
  {
   "id": "tr1758",
@@ -26367,7 +26367,7 @@
    "Karşıtlık"
   ],
   "answer": 4,
-  "explanation": "Karşıt. Doğru cevap: Karşıtlık."
+  "explanation": "“Ama” bağlacı, iki yargı arasında karşıtlık kurar. Zor olmasına karşın işin yapılabileceği söylenir."
  },
  {
   "id": "tr1759",
@@ -26382,7 +26382,7 @@
    "Amaç"
   ],
   "answer": 2,
-  "explanation": "Sebep. Doğru cevap: Neden."
+  "explanation": "“Çünkü” sözcüğü bir yargının nedenini bildirir. Cümleye neden (sebep) anlamı katar."
  },
  {
   "id": "tr1760",
@@ -26397,7 +26397,7 @@
    "Amaç"
   ],
   "answer": 0,
-  "explanation": "Örnek. Doğru cevap: Örnek vermek."
+  "explanation": "“Örneğin” sözcüğü, söylenen düşünceyi bir örnekle açıklamak için kullanılır."
  },
  {
   "id": "tr1761",
@@ -26427,7 +26427,7 @@
    "Eğik çizgi"
   ],
   "answer": 0,
-  "explanation": "Eksiltili. Doğru cevap: Üç nokta."
+  "explanation": "Söz öbeğinin eksik bırakıldığı yerde (eksiltili anlatımda) üç nokta konur."
  },
  {
   "id": "tr1763",
@@ -26472,7 +26472,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Özel. Doğru cevap: Özel isim."
+  "explanation": "“Türkiye”, tek bir varlığı (bir ülkeyi) adlandırdığı için özel isimdir."
  },
  {
   "id": "tr1766",
@@ -26487,7 +26487,7 @@
    "Zamir"
   ],
   "answer": 0,
-  "explanation": "Sıfat. Doğru cevap: Sayı sıfatı (belirsizlik de katar)."
+  "explanation": "“Bir kitap” öbeğinde “bir”, kitabın sayısını ya da belirsizliğini bildirerek ismi niteler. Bu yüzden sayı sıfatıdır."
  },
  {
   "id": "tr1767",
@@ -26502,7 +26502,7 @@
    "Fiil"
   ],
   "answer": 2,
-  "explanation": "İsim yerine. Doğru cevap: Adlaşmış sıfat."
+  "explanation": "“Yaşlılar geldi.” cümlesinde “yaşlı” sıfatı, nitelediği ismin düşmesiyle isim yerine kullanılmıştır. Bu yüzden adlaşmış sıfattır."
  },
  {
   "id": "tr1768",
@@ -26517,7 +26517,7 @@
    "Edat"
   ],
   "answer": 0,
-  "explanation": "-en eki. Doğru cevap: Sıfat-fiil."
+  "explanation": "“Gelen” sözcüğü gel- fiilinden -en ekiyle türemiştir ve bir ismi niteler. Bu yüzden sıfat-fiildir."
  },
  {
   "id": "tr1769",
@@ -26532,7 +26532,7 @@
    "Sıfat-fiil"
   ],
   "answer": 4,
-  "explanation": "İş niteler. Doğru cevap: Sıfat-fiil."
+  "explanation": "“Yapılan” sözcüğü yap- fiilinden türemiştir ve “iş” ismini niteler. İsmi niteleyen fiilimsi sıfat-fiildir."
  },
  {
   "id": "tr1770",
@@ -26547,7 +26547,7 @@
    "İsim-fiil"
   ],
   "answer": 1,
-  "explanation": "-arak. Doğru cevap: Zarf-fiil."
+  "explanation": "“Koşarak” sözcüğü -arak ekiyle işin nasıl yapıldığını bildirir ve fiili (geldi) niteler. Bu yüzden zarf-fiildir."
  },
  {
   "id": "tr1771",
@@ -26562,7 +26562,7 @@
    "Zamir"
   ],
   "answer": 1,
-  "explanation": "-ınca. Doğru cevap: Zarf-fiil."
+  "explanation": "“Okuyunca” sözcüğü -ınca ekiyle işin zamanını bildirir ve fiili (anladı) niteler. Bu yüzden zarf-fiildir."
  },
  {
   "id": "tr1772",
