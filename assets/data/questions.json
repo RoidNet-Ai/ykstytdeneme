@@ -35337,7 +35337,7 @@
    "Gitmek"
   ],
   "answer": 0,
-  "explanation": "Dinlemek. Doğru cevap: Dikkatle dinlemek."
+  "explanation": "'Kulak vermek', dikkatle dinlemek demektir."
  },
  {
   "id": "tr2357",
@@ -35352,7 +35352,7 @@
    "Buğdayı"
   ],
   "answer": 3,
-  "explanation": "Sonuç. Doğru cevap: Yaptığının karşılığını görürsün."
+  "explanation": "Yapılan iyi ya da kötü işin karşılığı görülür; atasözünün anlamı budur."
  },
  {
   "id": "tr2358",
@@ -35367,7 +35367,7 @@
    "Fiil yapar"
   ],
   "answer": 1,
-  "explanation": "Durum zarfı. Doğru cevap: Zarf yapar."
+  "explanation": "'Güzel' sıfatına gelen '-ce' eki, 'güzelce' sözcüğünü zarf yapar."
  },
  {
   "id": "tr2359",
@@ -35397,7 +35397,7 @@
    "Zaman"
   ],
   "answer": 3,
-  "explanation": "Fiil adı. Doğru cevap: Mastar eki."
+  "explanation": "'Gelmek' sözcüğündeki '-mek', fiilin mastar ekidir."
  },
  {
   "id": "tr2361",
@@ -35412,7 +35412,7 @@
    "Bağlaç"
   ],
   "answer": 2,
-  "explanation": "Cins ad. Doğru cevap: İsim."
+  "explanation": "'Dağ' bir varlığı karşıladığı için isimdir."
  },
  {
   "id": "tr2362",
@@ -35427,7 +35427,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Tek varlık. Doğru cevap: Özel isim."
+  "explanation": "'Ankara' tek bir varlığa verilen ad olduğundan özel isimdir."
  },
  {
   "id": "tr2363",
@@ -35442,7 +35442,7 @@
    "Özel"
   ],
   "answer": 3,
-  "explanation": "Birden çok. Doğru cevap: Topluluk ismi."
+  "explanation": "'Sürü', aynı cins varlıkların topluluğunu bildirir; topluluk ismidir."
  },
  {
   "id": "tr2364",
@@ -35487,7 +35487,7 @@
    "İşaret"
   ],
   "answer": 3,
-  "explanation": "Zamir. Doğru cevap: Kişi zamiri."
+  "explanation": "'Ben', kişi adının yerini tutan kişi zamiridir."
  },
  {
   "id": "tr2367",
@@ -35502,7 +35502,7 @@
    "Kişi"
   ],
   "answer": 1,
-  "explanation": "Zamir. Doğru cevap: İşaret zamiri."
+  "explanation": "'Bu geldi' cümlesinde 'bu', varlığı işaret ederek onun yerini tuttuğu için işaret zamiridir."
  },
  {
   "id": "tr2368",
@@ -35517,7 +35517,7 @@
    "Kişi"
   ],
   "answer": 0,
-  "explanation": "Zamir. Doğru cevap: Dönüşlülük zamiri."
+  "explanation": "'Kendi', kişinin kendisine dönen dönüşlülük zamiridir."
  },
  {
   "id": "tr2369",
@@ -35532,7 +35532,7 @@
    "Soru zamiri"
   ],
   "answer": 4,
-  "explanation": "Zamir. Doğru cevap: Soru zamiri."
+  "explanation": "'Kim', soru yoluyla isim yerine geçtiği için soru zamiridir."
  },
  {
   "id": "tr2370",
@@ -35547,7 +35547,7 @@
    "Soru sıfatı"
   ],
   "answer": 4,
-  "explanation": "Niteler. Doğru cevap: Soru sıfatı."
+  "explanation": "'Hangi', ismin önünde onu soru yoluyla belirttiği için soru sıfatıdır."
  },
  {
   "id": "tr2371",
@@ -35562,7 +35562,7 @@
    "Sıfat"
   ],
   "answer": 2,
-  "explanation": "Zaman. Doğru cevap: Zarf."
+  "explanation": "'Yarın', fiilin zamanını bildirdiği için zarftır."
  },
  {
   "id": "tr2372",
@@ -35577,7 +35577,7 @@
    "Bağlaç"
   ],
   "answer": 0,
-  "explanation": "İlgeç. Doğru cevap: Edat."
+  "explanation": "'Kadar', ilgeç görevindedir; edattır."
  },
  {
   "id": "tr2373",
@@ -35607,7 +35607,7 @@
    "Sıfat"
   ],
   "answer": 3,
-  "explanation": "Duygu. Doğru cevap: Ünlem."
+  "explanation": "'Yaşasın!' duygu bildiren bir ünlemdir."
  },
  {
   "id": "tr2375",
@@ -35622,7 +35622,7 @@
    "a, e"
   ],
   "answer": 3,
-  "explanation": "Ön ünlü. Doğru cevap: e, i, ö, ü."
+  "explanation": "İnce ünlüler e, i, ö, ü'dür."
  },
  {
   "id": "tr2376",
@@ -35667,7 +35667,7 @@
    "Kitap"
   ],
   "answer": 3,
-  "explanation": "p→b. Doğru cevap: Kitabı."
+  "explanation": "'Kitabı' sözcüğünde 'p', ünlüyle başlayan ek gelince 'b'ye dönmüştür."
  },
  {
   "id": "tr2379",
@@ -35697,7 +35697,7 @@
    "Yazı birimi"
   ],
   "answer": 0,
-  "explanation": "Ses birimi. Doğru cevap: Tek solukta çıkan ses."
+  "explanation": "Hece, tek soluk ya da vuruşta çıkan ses ya da ses topluluğudur."
  },
  {
   "id": "tr2381",
@@ -35712,7 +35712,7 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "Sı-nıf. Doğru cevap: 2."
+  "explanation": "Sınıf: sı-nıf, 2 hece."
  },
  {
   "id": "tr2382",
@@ -35727,7 +35727,7 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "Dün-ya. Doğru cevap: 2."
+  "explanation": "Dünya: dün-ya, 2 hece."
  },
  {
   "id": "tr2383",
@@ -35742,7 +35742,7 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "Öğ-ren-ci. Doğru cevap: 3."
+  "explanation": "Öğrenci: öğ-ren-ci, 3 hece."
  },
  {
   "id": "tr2384",
@@ -35787,7 +35787,7 @@
    "2"
   ],
   "answer": 2,
-  "explanation": "Has-ta-ne. Doğru cevap: 3."
+  "explanation": "Hastane: has-ta-ne, 3 hece."
  },
  {
   "id": "tr2387",
@@ -35802,7 +35802,7 @@
    "soğuktu"
   ],
   "answer": 4,
-  "explanation": "Ek eylem. Doğru cevap: soğuktu."
+  "explanation": "Cümlenin yüklemi, işi bildiren 'soğuktu'dur."
  },
  {
   "id": "tr2388",
@@ -35892,7 +35892,7 @@
    "Zaman"
   ],
   "answer": 2,
-  "explanation": "Yapım eki. Doğru cevap: Yokluk."
+  "explanation": "'-süz' eki yokluk anlamı katar."
  },
  {
   "id": "tr2394",
@@ -35907,7 +35907,7 @@
    "Meslek veya sanat"
   ],
   "answer": 4,
-  "explanation": "-lık. Doğru cevap: Meslek veya sanat."
+  "explanation": "'-lık' eki 'yazarlık' sözcüğünde meslek ya da sanat bildirir."
  },
  {
   "id": "tr2395",
@@ -35922,7 +35922,7 @@
    "Yokluk"
   ],
   "answer": 0,
-  "explanation": "Çekim eki. Doğru cevap: Çokluk."
+  "explanation": "'-lar' eki çokluk anlamı katar."
  },
  {
   "id": "tr2396",
@@ -35937,7 +35937,7 @@
    "yeşilli"
   ],
   "answer": 1,
-  "explanation": "Kök. Doğru cevap: yeşil."
+  "explanation": "'Yeşillik' sözcüğünde '-lik' yapım ekini ayırınca kök 'yeşil' kalır."
  },
  {
   "id": "tr2397",
@@ -35952,7 +35952,7 @@
    "dağ"
   ],
   "answer": 4,
-  "explanation": "Kök. Doğru cevap: dağ."
+  "explanation": "'Dağlar' sözcüğünde '-lar' çokluk ekini ayırınca kök 'dağ' kalır."
  },
  {
   "id": "tr2398",
@@ -35967,7 +35967,7 @@
    "Gitmek"
   ],
   "answer": 2,
-  "explanation": "Neşe. Doğru cevap: Çok sevinmek."
+  "explanation": "'Zil takıp oynamak', çok sevinmek anlamındadır."
  },
  {
   "id": "tr2399",
@@ -35982,7 +35982,7 @@
    "Sabırsızlıkla beklemek"
   ],
   "answer": 4,
-  "explanation": "Merak. Doğru cevap: Sabırsızlıkla beklemek."
+  "explanation": "'Dört gözle beklemek', sabırsızlıkla beklemek demektir."
  },
  {
   "id": "tr2400",
@@ -35997,7 +35997,7 @@
    "Koşul"
   ],
   "answer": 1,
-  "explanation": "Kararmadan. Doğru cevap: Zaman."
+  "explanation": "'Hava kararmadan' ifadesi zaman bildirir."
  },
  {
   "id": "tr2401",
@@ -36012,7 +36012,7 @@
    "Neden-sonuç"
   ],
   "answer": 4,
-  "explanation": "İçin. Doğru cevap: Neden-sonuç."
+  "explanation": "'Yağmur yağdığı için' neden, 'maç ertelendi' sonuçtur."
  },
  {
   "id": "tr2402",
@@ -36027,7 +36027,7 @@
    "Zaman"
   ],
   "answer": 2,
-  "explanation": "Amaç. Doğru cevap: Amaç-sonuç."
+  "explanation": "'Başarılı olmak için' amaç, 'çok çalıştı' sonuçtur."
  },
  {
   "id": "tr2403",
@@ -36042,7 +36042,7 @@
    "Neden"
   ],
   "answer": 2,
-  "explanation": "-sa. Doğru cevap: Koşul-sonuç."
+  "explanation": "'Erken yatarsan' koşul, 'zinde kalırsın' sonuçtur."
  },
  {
   "id": "tr2404",
@@ -36057,7 +36057,7 @@
    "Amaç"
   ],
   "answer": 1,
-  "explanation": "Kıyas. Doğru cevap: Karşılaştırma."
+  "explanation": "'-den daha' kalıbıyla iki kişi karşılaştırılmıştır."
  },
  {
   "id": "tr2405",
@@ -36072,7 +36072,7 @@
    "Kitabı okudum."
   ],
   "answer": 1,
-  "explanation": "Tanım. Doğru cevap: Kitap, yazılı eserlerin genel adıdır.."
+  "explanation": "Bir kavramın ne olduğunu açıklayan cümle tanımlama cümlesidir: 'Kitap, yazılı eserlerin genel adıdır.'"
  },
  {
   "id": "tr2406",
@@ -36087,7 +36087,7 @@
    "Ağaç diktim."
   ],
   "answer": 1,
-  "explanation": "Örnek. Doğru cevap: Örneğin, ağaçlar oksijen üretir.."
+  "explanation": "'Örneğin' ile verilen cümle örneklendirme cümlesidir."
  },
  {
   "id": "tr2407",
@@ -36102,7 +36102,7 @@
    "Karşılaştırma"
   ],
   "answer": 2,
-  "explanation": "Çıkarım. Doğru cevap: Sonuç."
+  "explanation": "'Demek ki' bir sonuç çıkarmak için kullanılır."
  },
  {
   "id": "tr2408",
@@ -36117,7 +36117,7 @@
    "Neden"
   ],
   "answer": 2,
-  "explanation": "Fakat. Doğru cevap: Karşıtlık."
+  "explanation": "'Ancak' iki yargı arasında karşıtlık kurar."
  },
  {
   "id": "tr2409",
@@ -36132,7 +36132,7 @@
    "Koşul"
   ],
   "answer": 0,
-  "explanation": "Gerekçe. Doğru cevap: Neden."
+  "explanation": "'Çünkü' neden bildirir."
  },
  {
   "id": "tr2410",
@@ -36147,7 +36147,7 @@
    "Koşul"
   ],
   "answer": 0,
-  "explanation": "Açım. Doğru cevap: Açıklama."
+  "explanation": "'Yani' önceki sözü açıklamak için kullanılır."
  },
  {
   "id": "tr2411",
@@ -36162,7 +36162,7 @@
    "Tireli"
   ],
   "answer": 0,
-  "explanation": "Ayrı. Doğru cevap: Ayrı."
+  "explanation": "'Ya da' ayrı yazılır."
  },
  {
   "id": "tr2412",
@@ -36177,7 +36177,7 @@
    "Tireli"
   ],
   "answer": 0,
-  "explanation": "Bitişik. Doğru cevap: Bitişik."
+  "explanation": "'Hiçbir' bitişik yazılır."
  },
  {
   "id": "tr2413",
@@ -36192,7 +36192,7 @@
    "Açıklama yalnız"
   ],
   "answer": 1,
-  "explanation": "Alıntı. Doğru cevap: Başkasından alınan sözler."
+  "explanation": "Tırnak işareti, başkasından alınan sözleri göstermek için kullanılır."
  },
  {
   "id": "tr2414",
@@ -36207,7 +36207,7 @@
    "Açıklayıcı bilgi"
   ],
   "answer": 4,
-  "explanation": "( ). Doğru cevap: Açıklayıcı bilgi."
+  "explanation": "Yay ayraç, açıklayıcı bilgi vermek için kullanılır."
  },
  {
   "id": "tr2415",
@@ -36222,7 +36222,7 @@
    "Fiili niteleyen"
   ],
   "answer": 2,
-  "explanation": "Sıfat. Doğru cevap: İsmi niteleyen sözcük."
+  "explanation": "Sıfat, isimleri niteleyen ya da belirten sözcüktür."
  },
  {
   "id": "tr2416",
@@ -36237,7 +36237,7 @@
    "Bağlaç"
   ],
   "answer": 2,
-  "explanation": "Zarf. Doğru cevap: Fiili, sıfatı veya zarfı niteleyen sözcük."
+  "explanation": "Zarf, fiilleri, sıfatları ve başka zarfları niteleyen sözcüktür."
  },
  {
   "id": "tr2417",
@@ -36252,7 +36252,7 @@
    "İsim yerine geçen sözcük"
   ],
   "answer": 4,
-  "explanation": "Zamir. Doğru cevap: İsim yerine geçen sözcük."
+  "explanation": "Zamir, isim yerine geçen sözcüktür."
  },
  {
   "id": "tr2418",
@@ -36267,7 +36267,7 @@
    "Fiil bildirir"
   ],
   "answer": 3,
-  "explanation": "İlgeç. Doğru cevap: Sözcükleri ilişkilendirir, tek başına anlam taşımaz."
+  "explanation": "Edat, sözcükleri ve cümleleri ilişkilendirir; tek başına anlam taşımaz."
  },
  {
   "id": "tr2419",
@@ -36282,7 +36282,7 @@
    "Fiil bildirir"
   ],
   "answer": 1,
-  "explanation": "Bağlama. Doğru cevap: Sözcük ve cümleleri bağlar."
+  "explanation": "Bağlaç, eş görevli sözcük ve cümleleri bağlar."
  },
  {
   "id": "tr2420",
@@ -36297,7 +36297,7 @@
    "Nitelik"
   ],
   "answer": 0,
-  "explanation": "Ah, eyvah. Doğru cevap: Duygu ve seslenme bildirir."
+  "explanation": "Ünlem, duygu ve seslenme bildirir."
  },
  {
   "id": "tr2421",
@@ -36312,7 +36312,7 @@
    "Bağlama"
   ],
   "answer": 1,
-  "explanation": "Eylem. Doğru cevap: İş, oluş, durum bildirir."
+  "explanation": "Fiil, iş, oluş ve durum bildirir."
  },
  {
   "id": "tr2422",
@@ -36327,7 +36327,7 @@
    "Varlıkları karşılar"
   ],
   "answer": 4,
-  "explanation": "Ad. Doğru cevap: Varlıkları karşılar."
+  "explanation": "İsim, varlıkları karşılayan sözcüktür."
  },
  {
   "id": "tr2423",
@@ -36357,7 +36357,7 @@
    "Neden"
   ],
   "answer": 3,
-  "explanation": "Belirtili. Doğru cevap: Neyi, kimi."
+  "explanation": "Nesne 'neyi, kimi' sorusuna cevap verir."
  },
  {
   "id": "tr2425",
@@ -36387,7 +36387,7 @@
    "Kanadı (yumuşama)"
   ],
   "answer": 4,
-  "explanation": "t→d. Doğru cevap: Kanadı (yumuşama)."
+  "explanation": "'Kanat' sözcüğünde sondaki 't', ünlüyle başlayan ek gelince 'd'ye dönüşür: kanadı."
  },
  {
   "id": "tr2427",
@@ -36402,7 +36402,7 @@
    "Sokağa"
   ],
   "answer": 4,
-  "explanation": "k→ğ. Doğru cevap: Sokağa."
+  "explanation": "'Sokak' sözcüğündeki 'k', ünlüyle başlayan ek gelince 'ğ'ye dönüşür: sokağa."
  },
  {
   "id": "tr2428",
@@ -36417,7 +36417,7 @@
    "Kitapı"
   ],
   "answer": 1,
-  "explanation": "p→b. Doğru cevap: Kitabı."
+  "explanation": "'Kitap' sözcüğünde 'p', ünlüyle başlayan ek gelince 'b' olur: kitabı."
  },
  {
   "id": "tr2429",
@@ -36432,7 +36432,7 @@
    "Yaprağı"
   ],
   "answer": 4,
-  "explanation": "k→ğ. Doğru cevap: Yaprağı."
+  "explanation": "'Yaprak' sözcüğündeki 'k', ünlüyle başlayan ek gelince 'ğ'ye dönüşür: yaprağı."
  },
  {
   "id": "tr2430",
@@ -36447,7 +36447,7 @@
    "Çocuga"
   ],
   "answer": 3,
-  "explanation": "k→ğ. Doğru cevap: Çocuğa."
+  "explanation": "'Çocuk' sözcüğündeki 'k', ünlüyle başlayan ek gelince 'ğ'ye dönüşür: çocuğa."
  },
  {
   "id": "tr2431",
@@ -36462,7 +36462,7 @@
    "Dolab"
   ],
   "answer": 2,
-  "explanation": "p→b. Doğru cevap: Dolabı."
+  "explanation": "'Dolap' sözcüğünde 'p', ünlüyle başlayan ek gelince 'b' olur: dolabı."
  },
  {
   "id": "tr2432",
