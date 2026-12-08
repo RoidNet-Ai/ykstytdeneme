@@ -277677,7 +277677,7 @@
    "Su"
   ],
   "answer": 4,
-  "explanation": "Çok olan. Doğru cevap: Su."
+  "explanation": "Çözücü, çözeltide miktarca fazla olan maddedir; tuzlu suda çözücü sudur."
  },
  {
   "id": "fn3865",
@@ -277692,7 +277692,7 @@
    "Değişmez"
   ],
   "answer": 3,
-  "explanation": "Çoğu katı. Doğru cevap: Artar."
+  "explanation": "Katıların çoğunun çözünürlüğü sıcaklık arttıkça artar."
  },
  {
   "id": "fn3866",
@@ -277722,7 +277722,7 @@
    "100 g çözücüdeki"
   ],
   "answer": 2,
-  "explanation": "Kütlece %. Doğru cevap: 100 g çözeltideki çözünen miktarı."
+  "explanation": "Yüzde derişim, 100 g çözeltide çözünen maddenin gram miktarıdır."
  },
  {
   "id": "fn3868",
@@ -277737,7 +277737,7 @@
    "Nötron vermek"
   ],
   "answer": 1,
-  "explanation": "Oksidasyon. Doğru cevap: Elektron vermek."
+  "explanation": "Yükseltgenme, elektron vermektir; atomun yükü artar."
  },
  {
   "id": "fn3869",
@@ -277752,7 +277752,7 @@
    "Nötron"
   ],
   "answer": 0,
-  "explanation": "Redüksiyon. Doğru cevap: Elektron almak."
+  "explanation": "İndirgenme, elektron almaktır; atomun yükü azalır."
  },
  {
   "id": "fn3870",
@@ -277767,7 +277767,7 @@
    "CH3OH"
   ],
   "answer": 3,
-  "explanation": "Tam yanma. Doğru cevap: CO2 ve H2O."
+  "explanation": "Metanın yanması: CH4 + 2O2 → CO2 + 2H2O. Ürünler karbondioksit ve sudur."
  },
  {
   "id": "fn3871",
@@ -277827,7 +277827,7 @@
    "Enerji"
   ],
   "answer": 1,
-  "explanation": "Yönü vardır. Doğru cevap: Hız."
+  "explanation": "Hız, büyüklüğü ve yönü olan vektörel bir büyüklüktür. Zaman, kütle, sıcaklık ve enerji skalerdir."
  },
  {
   "id": "fn3875",
@@ -277842,7 +277842,7 @@
    "J"
   ],
   "answer": 2,
-  "explanation": "SI. Doğru cevap: m/s."
+  "explanation": "Hız, yer değiştirmenin zamana oranıdır; birimi m/s'dir."
  },
  {
   "id": "fn3876",
@@ -277857,7 +277857,7 @@
    "90"
   ],
   "answer": 3,
-  "explanation": "x/t. Doğru cevap: 60."
+  "explanation": "Hız = yol/zaman = 180/3 = 60 km/h."
  },
  {
   "id": "fn3877",
@@ -277872,7 +277872,7 @@
    "Eğimli doğru"
   ],
   "answer": 4,
-  "explanation": "Eğim hız. Doğru cevap: Eğimli doğru."
+  "explanation": "Sabit hızda konum zamanla doğru orantılı artar; grafik eğimli bir doğrudur."
  },
  {
   "id": "fn3878",
@@ -277887,7 +277887,7 @@
    "Yük−kol"
   ],
   "answer": 1,
-  "explanation": "Moment. Doğru cevap: Kuvvet×kuvvet kolu = yük×yük kolu."
+  "explanation": "Kaldıraçta denge için kuvvet × kuvvet kolu = yük × yük kolu olmalıdır."
  },
  {
   "id": "fn3879",
@@ -277917,7 +277917,7 @@
    "Çubuk hücreleri"
   ],
   "answer": 4,
-  "explanation": "Gece görme. Doğru cevap: Çubuk hücreleri."
+  "explanation": "Çubuk hücreleri loş ışıkta görmeyi sağlar; koniler renk ve keskin görmeyi sağlar."
  },
  {
   "id": "fn3881",
@@ -277932,7 +277932,7 @@
    "İris (göz bebeği)"
   ],
   "answer": 4,
-  "explanation": "Pupilla. Doğru cevap: İris (göz bebeği)."
+  "explanation": "İris, göz bebeğinin çapını değiştirerek göze giren ışık miktarını ayarlar."
  },
  {
   "id": "fn3882",
@@ -277947,7 +277947,7 @@
    "Salyangoz (koklea)"
   ],
   "answer": 4,
-  "explanation": "İç kulak. Doğru cevap: Salyangoz (koklea)."
+  "explanation": "Koklea (salyangoz), ses titreşimlerini sinir uyarısına çevirir."
  },
  {
   "id": "fn3883",
@@ -277962,7 +277962,7 @@
    "Çekiç, örs, üzengi"
   ],
   "answer": 4,
-  "explanation": "Ses iletimi. Doğru cevap: Çekiç, örs, üzengi."
+  "explanation": "Orta kulakta çekiç, örs ve üzengi kemikleri bulunur."
  },
  {
   "id": "fn3884",
@@ -277977,7 +277977,7 @@
    "Dil"
   ],
   "answer": 0,
-  "explanation": "Reseptörler. Doğru cevap: Deri."
+  "explanation": "Dokunma duyusunun organı deridir."
  },
  {
   "id": "fn3885",
@@ -278007,7 +278007,7 @@
    "Kol"
   ],
   "answer": 1,
-  "explanation": "İstemsiz. Doğru cevap: Bağırsak."
+  "explanation": "Düz kas, bağırsak gibi iç organların çeperinde bulunur."
  },
  {
   "id": "fn3887",
@@ -278022,7 +278022,7 @@
    "Düz ve istemsiz"
   ],
   "answer": 1,
-  "explanation": "Yorulmaz. Doğru cevap: Çizgili ve istemsiz."
+  "explanation": "Kalp kası çizgili görünümlüdür ama istemsiz çalışır."
  },
  {
   "id": "fn3888",
@@ -278037,7 +278037,7 @@
    "Deri"
   ],
   "answer": 2,
-  "explanation": "Oynar eklem. Doğru cevap: Eklem."
+  "explanation": "Kemiklerin birleştiği yere eklem denir."
  },
  {
   "id": "fn3889",
@@ -278067,7 +278067,7 @@
    "Rahim"
   ],
   "answer": 4,
-  "explanation": "Gebelik. Doğru cevap: Rahim."
+  "explanation": "Embriyo, rahimde gelişir."
  },
  {
   "id": "fn3891",
@@ -278082,7 +278082,7 @@
    "Yumurtalık"
   ],
   "answer": 0,
-  "explanation": "Gebelikte. Doğru cevap: Plasenta."
+  "explanation": "Anne ile bebek arasındaki madde alışverişi plasenta ile olur."
  },
  {
   "id": "fn3892",
@@ -278097,7 +278097,7 @@
    "Bağımsız"
   ],
   "answer": 2,
-  "explanation": "Boyle. Doğru cevap: Ters orantılı."
+  "explanation": "Sabit sıcaklıkta gazın basıncı ile hacmi ters orantılıdır (Boyle yasası)."
  },
  {
   "id": "fn3893",
@@ -278112,7 +278112,7 @@
    "Ters orantılı"
   ],
   "answer": 2,
-  "explanation": "Charles. Doğru cevap: Doğru orantılı."
+  "explanation": "Sabit basınçta gazın hacmi mutlak sıcaklıkla doğru orantılıdır (Charles yasası)."
  },
  {
   "id": "fn3894",
@@ -278127,7 +278127,7 @@
    "−373"
   ],
   "answer": 1,
-  "explanation": "0 K. Doğru cevap: −273."
+  "explanation": "Mutlak sıfır 0 K'dir, yani yaklaşık −273°C'dir."
  },
  {
   "id": "fn3895",
@@ -278157,7 +278157,7 @@
    "Isı alınır, soğur"
   ],
   "answer": 4,
-  "explanation": "Soğuma. Doğru cevap: Isı alınır, soğur."
+  "explanation": "Endotermik tepkime ortamdan ısı alır; ortam soğur."
  },
  {
   "id": "fn3897",
@@ -278172,7 +278172,7 @@
    "Yanma"
   ],
   "answer": 4,
-  "explanation": "Isı verir. Doğru cevap: Yanma."
+  "explanation": "Yanma ısı veren, yani ekzotermik bir tepkimedir."
  },
  {
   "id": "fn3898",
@@ -278202,7 +278202,7 @@
    "Yanma"
   ],
   "answer": 2,
-  "explanation": "Tuz ve su. Doğru cevap: Nötrleşme."
+  "explanation": "Asit ile bazın tepkimesine nötrleşme denir."
  },
  {
   "id": "fn3900",
@@ -278217,7 +278217,7 @@
    "Cl2"
   ],
   "answer": 0,
-  "explanation": "Tuz+su. Doğru cevap: NaCl ve H2O."
+  "explanation": "HCl + NaOH → NaCl + H2O. Tuz ve su oluşur."
  },
  {
   "id": "fn3901",
@@ -278247,7 +278247,7 @@
    "Tuz"
   ],
   "answer": 3,
-  "explanation": "Sitrik asit. Doğru cevap: Asidik."
+  "explanation": "Limon suyu sitrik asit içerir; asidiktir."
  },
  {
   "id": "fn3903",
@@ -278277,7 +278277,7 @@
    "CO2"
   ],
   "answer": 0,
-  "explanation": "Üç oksijen. Doğru cevap: O3."
+  "explanation": "Ozonun formülü O3'tür (üç oksijen atomu)."
  },
  {
   "id": "fn3905",
@@ -278307,7 +278307,7 @@
    "0"
   ],
   "answer": 4,
-  "explanation": "Hız sabit. Doğru cevap: 0."
+  "explanation": "Düzgün doğrusal harekette hız sabittir; ivme 0'dır."
  },
  {
   "id": "fn3907",
@@ -278337,7 +278337,7 @@
    "Durma"
   ],
   "answer": 0,
-  "explanation": "g ivmesi. Doğru cevap: Serbest düşme."
+  "explanation": "Yatay atışta düşey doğrultuda cisim serbest düşme hareketi yapar."
  },
  {
   "id": "fn3909",
@@ -278352,7 +278352,7 @@
    "30°"
   ],
   "answer": 2,
-  "explanation": "Maksimum. Doğru cevap: 45°."
+  "explanation": "Sürtünmesiz ortamda menzil 45° açıyla atışta en fazladır."
  },
  {
   "id": "fn3910",
@@ -278382,7 +278382,7 @@
    "Yukarı"
   ],
   "answer": 3,
-  "explanation": "Dönmede. Doğru cevap: Çember merkezine."
+  "explanation": "Merkezcil kuvvet çember merkezine doğrudur."
  },
  {
   "id": "fn3912",
@@ -278427,7 +278427,7 @@
    "J/(kg·K)"
   ],
   "answer": 4,
-  "explanation": "c. Doğru cevap: J/(kg·K)."
+  "explanation": "Öz ısının birimi J/(kg·K)'dir."
  },
  {
   "id": "fn3915",
@@ -278442,7 +278442,7 @@
    "m·ΔT"
   ],
   "answer": 2,
-  "explanation": "Hesap. Doğru cevap: m·c·ΔT."
+  "explanation": "Isı alışverişi Q = m·c·ΔT bağıntısıyla bulunur."
  },
  {
   "id": "fn3916",
@@ -278457,7 +278457,7 @@
    "Darwin"
   ],
   "answer": 1,
-  "explanation": "Latince. Doğru cevap: Linnaeus."
+  "explanation": "İkili adlandırma sistemini Linnaeus geliştirmiştir."
  },
  {
   "id": "fn3917",
@@ -278472,7 +278472,7 @@
    "Beş"
   ],
   "answer": 3,
-  "explanation": "Cins+tür. Doğru cevap: İki."
+  "explanation": "İkili adlandırmada tür adı iki sözcüktür: cins adı ve tür sıfatı."
  },
  {
   "id": "fn3918",
@@ -278487,7 +278487,7 @@
    "Darwin"
   ],
   "answer": 4,
-  "explanation": "Evrim. Doğru cevap: Darwin."
+  "explanation": "Doğal seçilim kuramı Darwin'e aittir."
  },
  {
   "id": "fn3919",
@@ -278532,7 +278532,7 @@
    "Yalnız dokulardan"
   ],
   "answer": 3,
-  "explanation": "Temel birim. Doğru cevap: Hücrelerden oluşur."
+  "explanation": "Hücre teorisine göre bütün canlılar bir veya daha fazla hücreden oluşur."
  },
  {
   "id": "fn3922",
@@ -278547,7 +278547,7 @@
    "Objektif × okülerin büyütmesi"
   ],
   "answer": 4,
-  "explanation": "Çarpım. Doğru cevap: Objektif × okülerin büyütmesi."
+  "explanation": "Toplam büyütme, objektif ve oküler büyütmelerinin çarpımıdır."
  },
  {
   "id": "fn3923",
@@ -278592,7 +278592,7 @@
    "Amino asit"
   ],
   "answer": 2,
-  "explanation": "Glikoz. Doğru cevap: Monosakkarit."
+  "explanation": "Karbonhidratların yapı taşı monosakkarittir (glikoz gibi)."
  },
  {
   "id": "fn3926",
@@ -278607,7 +278607,7 @@
    "Monosakkarit"
   ],
   "answer": 1,
-  "explanation": "Peptit bağı. Doğru cevap: Amino asit."
+  "explanation": "Proteinlerin yapı taşı amino asittir."
  },
  {
   "id": "fn3927",
@@ -278622,7 +278622,7 @@
    "Amino asit"
   ],
   "answer": 0,
-  "explanation": "Lipit. Doğru cevap: Gliserol ve yağ asitleri."
+  "explanation": "Yağlar, gliserol ve yağ asitlerinden oluşur."
  },
  {
   "id": "fn3928",
@@ -278682,7 +278682,7 @@
    "A vitamini"
   ],
   "answer": 3,
-  "explanation": "B ve C. Doğru cevap: C vitamini."
+  "explanation": "C vitamini ve B vitaminleri suda çözünür. A, D, E ve K yağda çözünür."
  },
  {
   "id": "fn3932",
@@ -278697,7 +278697,7 @@
    "Folik asit"
   ],
   "answer": 0,
-  "explanation": "A, D, E, K. Doğru cevap: A vitamini."
+  "explanation": "A vitamini yağda çözünür. B12, C ve folik asit suda çözünür."
  },
  {
   "id": "fn3933",
@@ -278712,7 +278712,7 @@
    "D"
   ],
   "answer": 1,
-  "explanation": "Pıhtılaşma. Doğru cevap: K vitamini."
+  "explanation": "K vitamini kanın pıhtılaşmasında rol oynar."
  },
  {
   "id": "fn3934",
@@ -278727,7 +278727,7 @@
    "30"
   ],
   "answer": 3,
-  "explanation": "Normal. Doğru cevap: 37."
+  "explanation": "İnsan vücut ısısı yaklaşık 37°C'dir."
  },
  {
   "id": "fn3935",
@@ -278742,7 +278742,7 @@
    "Hipotalamus"
   ],
   "answer": 4,
-  "explanation": "Beyin. Doğru cevap: Hipotalamus."
+  "explanation": "Vücut ısısını hipotalamus düzenler."
  },
  {
   "id": "fn3936",
@@ -278757,7 +278757,7 @@
    "Elektron ve nötron"
   ],
   "answer": 3,
-  "explanation": "Nükleon. Doğru cevap: Proton ve nötron."
+  "explanation": "Atom çekirdeğinde proton ve nötron bulunur; elektronlar çekirdeğin dışındadır."
  },
  {
   "id": "fn3937",
@@ -278817,7 +278817,7 @@
    "Na⁺"
   ],
   "answer": 4,
-  "explanation": "Katyon. Doğru cevap: Na⁺."
+  "explanation": "Na bir elektron verir ve Na⁺ iyonu olur."
  },
  {
   "id": "fn3941",
@@ -278832,7 +278832,7 @@
    "Cl²⁺"
   ],
   "answer": 2,
-  "explanation": "Anyon. Doğru cevap: Cl⁻."
+  "explanation": "Cl bir elektron alır ve Cl⁻ iyonu olur."
  },
  {
   "id": "fn3942",
@@ -278847,7 +278847,7 @@
    "3"
   ],
   "answer": 3,
-  "explanation": "2A grubu. Doğru cevap: 2."
+  "explanation": "Mg'nin son katmanında 2 elektron vardır; 2 elektron vererek kararlı olur."
  },
  {
   "id": "fn3943",
@@ -278862,7 +278862,7 @@
    "1A"
   ],
   "answer": 2,
-  "explanation": "Atom no 5. Doğru cevap: 3A."
+  "explanation": "Bor'un değerlik elektron sayısı 3'tür; 3A grubundadır."
  },
  {
   "id": "fn3944",
@@ -278877,7 +278877,7 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "6A. Doğru cevap: 2."
+  "explanation": "Oksijenin son katmanında 6 elektron vardır; oktet için 2 elektron almalıdır."
  },
  {
   "id": "fn3945",
@@ -278892,7 +278892,7 @@
    "7"
   ],
   "answer": 3,
-  "explanation": "5A. Doğru cevap: 5."
+  "explanation": "Azotun elektron dizilimi 2, 5'tir; son katmanda 5 elektron vardır."
  },
  {
   "id": "fn3946",
@@ -278907,7 +278907,7 @@
    "Blok"
   ],
   "answer": 3,
-  "explanation": "Yatay. Doğru cevap: Periyot."
+  "explanation": "Periyodik tablodaki yatay satırlara periyot denir."
  },
  {
   "id": "fn3947",
@@ -278922,7 +278922,7 @@
    "Seri"
   ],
   "answer": 0,
-  "explanation": "Dikey. Doğru cevap: Grup."
+  "explanation": "Periyodik tablodaki düşey sütunlara grup denir."
  },
  {
   "id": "fn3948",
@@ -278937,7 +278937,7 @@
    "Nötron"
   ],
   "answer": 1,
-  "explanation": "Katman. Doğru cevap: Elektron katman sayısını."
+  "explanation": "Periyot numarası elektron katman sayısını gösterir."
  },
  {
   "id": "fn3949",
@@ -278952,7 +278952,7 @@
    "Proton"
   ],
   "answer": 3,
-  "explanation": "Son katman. Doğru cevap: Değerlik elektron sayısını."
+  "explanation": "A grubu numarası değerlik elektron sayısını gösterir."
  },
  {
   "id": "fn3950",
