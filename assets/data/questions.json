@@ -41037,7 +41037,7 @@
       "Ahmet ile Ayşe"
     ],
     "answer": 1,
-    "explanation": "Araç. Doğru cevap: Kalemle yazdı.."
+    "explanation": "'Kalemle yazdı' cümlesinde -le eki araç bildirir; edat görevindedir. Diğer seçeneklerde 'ile' iki ismi bağlayan bağlaçtır."
   },
   {
     "id": "tr2737",
@@ -41067,7 +41067,7 @@
       "Gel!"
     ],
     "answer": 1,
-    "explanation": "Yan cümle. Doğru cevap: Yağmur yağdığı için gelmedi.."
+    "explanation": "'Yağmur yağdığı için gelmedi' cümlesinde 'yağmur yağdığı için' yan cümledir; temel cümle 'gelmedi'dir. Diğerleri tek yüklemldir."
   },
   {
     "id": "tr2739",
@@ -41112,7 +41112,7 @@
       "Okuduğum kitap güzeldi"
     ],
     "answer": 0,
-    "explanation": "Sıfat-fiil. Doğru cevap: Okuduğum."
+    "explanation": "'Okuduğum' sözcüğü sıfat-fiilli yan cümledir; 'kitap' ismini niteler."
   },
   {
     "id": "tr2742",
@@ -41157,7 +41157,7 @@
       "Mısra"
     ],
     "answer": 1,
-    "explanation": "Uyak. Doğru cevap: Dize sonlarındaki ses benzerliği."
+    "explanation": "Kafiye (uyak), dize sonlarındaki ses benzerliğidir."
   },
   {
     "id": "tr2745",
@@ -41172,7 +41172,7 @@
       "Bent"
     ],
     "answer": 3,
-    "explanation": "Vezin. Doğru cevap: Ölçü."
+    "explanation": "Dizelerdeki hece sayısının eşitliğine dayanan ölçüye hece ölçüsü denir."
   },
   {
     "id": "tr2746",
@@ -41187,7 +41187,7 @@
       "Hecelerin uzun-kısa oluşuna"
     ],
     "answer": 4,
-    "explanation": "Divan şiiri. Doğru cevap: Hecelerin uzun-kısa oluşuna."
+    "explanation": "Aruz ölçüsü, hecelerin uzun-kısa oluşuna dayanır; divan şiirinde kullanılır."
   },
   {
     "id": "tr2747",
@@ -41202,7 +41202,7 @@
       "Uzun-kısa heceye"
     ],
     "answer": 2,
-    "explanation": "Halk şiiri. Doğru cevap: Hece sayısına."
+    "explanation": "Hece ölçüsü, dizelerdeki hece sayısının eşitliğine dayanır; halk şiirinde yaygındır."
   },
   {
     "id": "tr2748",
@@ -41217,7 +41217,7 @@
       "Mektup"
     ],
     "answer": 0,
-    "explanation": "Öğüt. Doğru cevap: Fabl."
+    "explanation": "Fabl, kahramanları hayvanlar olan ve sonunda ders vermeyi amaçlayan öykü türüdür."
   },
   {
     "id": "tr2749",
@@ -41232,7 +41232,7 @@
       "Gezi"
     ],
     "answer": 2,
-    "explanation": "Mizah. Doğru cevap: Kısa gülmece ve olay."
+    "explanation": "Fıkra, kısa bir gülmece ve günlük bir olayı anlatan türdür."
   },
   {
     "id": "tr2750",
@@ -41247,7 +41247,7 @@
       "Yazarın kendisi"
     ],
     "answer": 4,
-    "explanation": "Yaşanmış. Doğru cevap: Yazarın kendisi."
+    "explanation": "Anı (hatıra) türünde anlatıcı, yaşadıklarını yazan yazarın kendisidir."
   },
   {
     "id": "tr2751",
@@ -41262,7 +41262,7 @@
       "Hikâye anlatmak"
     ],
     "answer": 2,
-    "explanation": "Yerler. Doğru cevap: Görülen yerleri tanıtmak."
+    "explanation": "Gezi yazısının amacı, yazarın gezip gördüğü yerleri tanıtmaktır."
   },
   {
     "id": "tr2752",
@@ -41277,7 +41277,7 @@
       "Anı"
     ],
     "answer": 1,
-    "explanation": "Görüşme. Doğru cevap: Soru-cevap şeklinde yapılan haber."
+    "explanation": "Röportaj, soru-cevap biçiminde yapılan haber ve tanıtma yazısıdır."
   },
   {
     "id": "tr2753",
@@ -41322,7 +41322,7 @@
       "Zarf"
     ],
     "answer": 2,
-    "explanation": "Yazan kişi. Doğru cevap: İsim."
+    "explanation": "'Yazar' isimdir; 'yaz-' kökünden yapım ekiyle türemiş varlık adıdır."
   },
   {
     "id": "tr2756",
@@ -41337,7 +41337,7 @@
       "Sıfat"
     ],
     "answer": 4,
-    "explanation": "Niteler. Doğru cevap: Sıfat."
+    "explanation": "'Dolu bardak' ifadesinde 'dolu' sıfattır; 'bardak' ismini niteler."
   },
   {
     "id": "tr2757",
@@ -41352,7 +41352,7 @@
       "Sıfat"
     ],
     "answer": 4,
-    "explanation": "Niteler. Doğru cevap: Sıfat."
+    "explanation": "'Yüksek ses' ifadesinde 'yüksek' sıfattır; 'ses' ismini niteler."
   },
   {
     "id": "tr2758",
@@ -41367,7 +41367,7 @@
       "Edat"
     ],
     "answer": 0,
-    "explanation": "Soru. Doğru cevap: Soru sıfatı."
+    "explanation": "'Hangi', isimlerin önünde soru soran soru sıfatıdır ('hangi kitap')."
   },
   {
     "id": "tr2759",
@@ -41397,7 +41397,7 @@
       "-ler"
     ],
     "answer": 2,
-    "explanation": "Eğlen-ce. Doğru cevap: -ce."
+    "explanation": "'Eğlence', 'eğlen-' fiiline -ce yapım eki eklenerek türetilmiştir."
   },
   {
     "id": "tr2761",
@@ -41412,7 +41412,7 @@
       "-yü"
     ],
     "answer": 0,
-    "explanation": "Yürü-yüş. Doğru cevap: -ış."
+    "explanation": "'Yürüyüş', 'yürü-' fiiline -ış yapım eki eklenerek türetilmiştir."
   },
   {
     "id": "tr2762",
@@ -41442,7 +41442,7 @@
       "-ön"
     ],
     "answer": 3,
-    "explanation": "Dön-üş-üm. Doğru cevap: -üm."
+    "explanation": "'Dönüşüm', 'dön-' fiiline -üş ve -üm yapım ekleriyle türetilmiştir; -üm yapım ekidir."
   },
   {
     "id": "tr2764",
@@ -41457,7 +41457,7 @@
       "-üc"
     ],
     "answer": 0,
-    "explanation": "Sür-ücü. Doğru cevap: -ücü."
+    "explanation": "'Sürücü', 'sür-' fiiline -ücü yapım eki eklenerek türetilmiştir."
   },
   {
     "id": "tr2765",
@@ -41472,7 +41472,7 @@
       "sev"
     ],
     "answer": 4,
-    "explanation": "Kök sev-. Doğru cevap: sev."
+    "explanation": "'Sevinç' sözcüğünün kökü 'sev-'dir; -in ve -ç yapım ekleriyle türemiştir."
   },
   {
     "id": "tr2766",
@@ -41487,7 +41487,7 @@
       "arı"
     ],
     "answer": 3,
-    "explanation": "Başar-ı. Doğru cevap: başar."
+    "explanation": "'Başarı' sözcüğünün kökü 'başar-' fiilidir; -ı yapım ekiyle türemiştir."
   },
   {
     "id": "tr2767",
@@ -41502,7 +41502,7 @@
       "Biliyorum ki gelecek."
     ],
     "answer": 1,
-    "explanation": "Aitlik eki. Doğru cevap: Dünkü yazı güzeldi.."
+    "explanation": "'Dünkü yazı' ifadesinde -ki yapım ekidir ('dün-kü'). Diğerlerindeki 'ki' bağlaçtır."
   },
   {
     "id": "tr2768",
@@ -41532,7 +41532,7 @@
       "Zarf"
     ],
     "answer": 2,
-    "explanation": "İlgi eki. Doğru cevap: Belirtili isim tamlaması."
+    "explanation": "'Çocukların oyunu' belirtili isim tamlamasıdır; hem tamlayan (-ın) hem tamlanan (-u) ek almıştır."
   },
   {
     "id": "tr2770",
@@ -41547,7 +41547,7 @@
       "Bağlaç"
     ],
     "answer": 3,
-    "explanation": "Miktar. Doğru cevap: Sayı sıfatı."
+    "explanation": "'Dört kitap' ifadesinde 'dört' sayı sıfatıdır; ismin sayısını bildirir."
   },
   {
     "id": "tr2771",
@@ -41562,7 +41562,7 @@
       "Zamir"
     ],
     "answer": 2,
-    "explanation": "Sıra. Doğru cevap: Sıra sayı sıfatı."
+    "explanation": "'İlk gün' ifadesinde 'ilk' sıra sayı sıfatıdır; sıralama bildirir."
   },
   {
     "id": "tr2772",
@@ -41577,7 +41577,7 @@
       "Zamir"
     ],
     "answer": 3,
-    "explanation": "Dağılım. Doğru cevap: Üleştirme sayı sıfatı."
+    "explanation": "'Beşer kitap' ifadesinde 'beşer' üleştirme sayı sıfatıdır; dağıtma anlamı verir."
   },
   {
     "id": "tr2773",
@@ -41592,7 +41592,7 @@
       "Kesir sayı sıfatı"
     ],
     "answer": 4,
-    "explanation": "Kesir. Doğru cevap: Kesir sayı sıfatı."
+    "explanation": "'Yarım ekmek' ifadesinde 'yarım' kesir sayı sıfatıdır; bütünün parçasını bildirir."
   },
   {
     "id": "tr2774",
@@ -41607,7 +41607,7 @@
       "Kitap kapağı"
     ],
     "answer": 3,
-    "explanation": "Niteleyen. Doğru cevap: Kırmızı balon."
+    "explanation": "'Kırmızı balon' sıfat tamlamasıdır; sıfat + isimden oluşur. Diğerleri isim tamlamasıdır."
   },
   {
     "id": "tr2775",
@@ -41622,7 +41622,7 @@
       "Fiil"
     ],
     "answer": 2,
-    "explanation": "Niteler. Doğru cevap: Sıfat."
+    "explanation": "'Konuşkan' sıfattır; nitelik bildirir ('konuşkan çocuk')."
   },
   {
     "id": "tr2776",
@@ -41637,7 +41637,7 @@
       "İsim"
     ],
     "answer": 4,
-    "explanation": "Kişi. Doğru cevap: İsim."
+    "explanation": "'Konuşmacı' isimdir; 'konuş-' fiiline -ma ve -cı yapım ekleriyle türemiş kişi adıdır."
   },
   {
     "id": "tr2777",
@@ -41667,7 +41667,7 @@
       "içtim"
     ],
     "answer": 3,
-    "explanation": "Neyi içtim? Doğru cevap: su."
+    "explanation": "'Su içtim.' cümlesinde nesne 'su'dur; 'neyi içtim?' sorusunun yanıtıdır."
   },
   {
     "id": "tr2779",
@@ -41682,7 +41682,7 @@
       "Ali'ye"
     ],
     "answer": 1,
-    "explanation": "Belirtili. Doğru cevap: Kitabı."
+    "explanation": "'Kitabı Ali'ye verdim.' cümlesinde nesne 'kitabı'dır; belirtili nesnedir (-ı eki)."
   },
   {
     "id": "tr2780",
@@ -41697,7 +41697,7 @@
       "verdim"
     ],
     "answer": 1,
-    "explanation": "Yönelme. Doğru cevap: Ali'ye."
+    "explanation": "'Kitabı Ali'ye verdim.' cümlesinde dolaylı tümleç 'Ali'ye'dir; 'kime verdim?' sorusunun yanıtıdır."
   },
   {
     "id": "tr2781",
@@ -41712,7 +41712,7 @@
       "Çok korkmak"
     ],
     "answer": 4,
-    "explanation": "Ani korku. Doğru cevap: Çok korkmak."
+    "explanation": "'Yüreği ağzına gelmek', çok korkmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2782",
@@ -41742,7 +41742,7 @@
       "Tembel"
     ],
     "answer": 0,
-    "explanation": "Verici. Doğru cevap: Cömert."
+    "explanation": "'Eli açık', cömert anlamına gelen deyimdir."
   },
   {
     "id": "tr2784",
@@ -41757,7 +41757,7 @@
       "Güçlü"
     ],
     "answer": 0,
-    "explanation": "Harcamayan. Doğru cevap: Cimri."
+    "explanation": "'Eli sıkı', cimri anlamına gelen deyimdir."
   },
   {
     "id": "tr2785",
@@ -41772,7 +41772,7 @@
       "Küfretmek"
     ],
     "answer": 3,
-    "explanation": "Tatlı sözle. Doğru cevap: Ikna etmeye çalışmak."
+    "explanation": "'Dil dökmek', ikna etmeye çalışmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2786",
@@ -41817,7 +41817,7 @@
       "Küçük birikimler büyür"
     ],
     "answer": 4,
-    "explanation": "Tasarruf. Doğru cevap: Küçük birikimler büyür."
+    "explanation": "'Damlaya damlaya göl olur', küçük birikimlerin zamanla büyük sonuçlar doğurduğunu anlatır."
   },
   {
     "id": "tr2789",
@@ -41832,7 +41832,7 @@
       "Her şeyin bir gün işe yarayacağı"
     ],
     "answer": 4,
-    "explanation": "Tutumluluk. Doğru cevap: Her şeyin bir gün işe yarayacağı."
+    "explanation": "'Sakla samanı gelir zamanı', her şeyin bir gün işe yarayacağını anlatır."
   },
   {
     "id": "tr2790",
@@ -41847,7 +41847,7 @@
       "Uzun ol"
     ],
     "answer": 3,
-    "explanation": "Ölçülü ol. Doğru cevap: Gelire göre harcama yap."
+    "explanation": "'Ayağını yorganına göre uzat', gelire göre harcama yapılması gerektiğini anlatır."
   },
   {
     "id": "tr2791",
@@ -41862,7 +41862,7 @@
       "Bağ bozumu"
     ],
     "answer": 1,
-    "explanation": "Örnek alma. Doğru cevap: İnsan çevresinden etkilenir."
+    "explanation": "'Üzüm üzüme baka baka kararır', insanın çevresindekilerden etkilendiğini anlatır."
   },
   {
     "id": "tr2792",
@@ -41877,7 +41877,7 @@
       "Gül kokar"
     ],
     "answer": 1,
-    "explanation": "Fedakârlık. Doğru cevap: Sevilen için zorluğa katlanılır."
+    "explanation": "'Gülü seven dikenine katlanır', sevilen bir şey için zorluklara katlanıldığını anlatır."
   },
   {
     "id": "tr2793",
@@ -41892,7 +41892,7 @@
       "Derviş fakir"
     ],
     "answer": 0,
-    "explanation": "Sabır. Doğru cevap: Sabırla amaca ulaşılır."
+    "explanation": "'Sabreden derviş muradına ermiş', sabırla amaca ulaşıldığını anlatır."
   },
   {
     "id": "tr2794",
@@ -41907,7 +41907,7 @@
       "Gözlük"
     ],
     "answer": 4,
-    "explanation": "göz + -lük. Doğru cevap: Gözlük."
+    "explanation": "'Gözlük', 'göz' sözcüğüne -lık yapım eki eklenerek türetilmiştir; diğerleri basit sözcüktür."
   },
   {
     "id": "tr2795",
@@ -41937,7 +41937,7 @@
       "Zarf eki"
     ],
     "answer": 1,
-    "explanation": "Çoğul. Doğru cevap: Çekim eki."
+    "explanation": "'Evler' sözcüğündeki -ler, çekim ekidir (çokluk eki); sözcüğe yeni anlam katmaz, yapım eki değildir."
   },
   {
     "id": "tr2797",
@@ -41967,7 +41967,7 @@
       "Sıfat"
     ],
     "answer": 1,
-    "explanation": "Kişi zamiri. Doğru cevap: Zamir."
+    "explanation": "'Ben geldim.' cümlesinde 'ben' zamirdir; kişi zamiridir."
   },
   {
     "id": "tr2799",
@@ -42012,7 +42012,7 @@
       "kitabı"
     ],
     "answer": 3,
-    "explanation": "İş bildiren. Doğru cevap: okudu."
+    "explanation": "'Ali kitabı okudu.' cümlesinde yüklem 'okudu'dur; işi, oluşu bildiren sözcüktür."
   },
   {
     "id": "tr2802",
@@ -42042,7 +42042,7 @@
       "Güzel"
     ],
     "answer": 0,
-    "explanation": "Karşıt. Doğru cevap: Doğru."
+    "explanation": "'Yanlış'ın zıt anlamlısı 'doğru'dur."
   },
   {
     "id": "tr2804",
@@ -42057,7 +42057,7 @@
       "Yakın anlam"
     ],
     "answer": 3,
-    "explanation": "Karşıt. Doğru cevap: Zıt anlam."
+    "explanation": "'Hasta' ile 'sağlıklı' arasında zıt anlam ilişkisi vardır."
   },
   {
     "id": "tr2805",
@@ -42072,7 +42072,7 @@
       "3"
     ],
     "answer": 1,
-    "explanation": "ço-cuk. Doğru cevap: 2."
+    "explanation": "'Çocuk' 2 hecelidir: ço-cuk."
   },
   {
     "id": "tr2806",
@@ -42087,7 +42087,7 @@
       "3"
     ],
     "answer": 4,
-    "explanation": "ke-le-bek. Doğru cevap: 3."
+    "explanation": "'Kelebek' 3 hecelidir: ke-le-bek."
   },
   {
     "id": "tr2807",
@@ -42102,7 +42102,7 @@
       "Kitapta"
     ],
     "answer": 3,
-    "explanation": "p > b. Doğru cevap: Kitabı."
+    "explanation": "'Kitabı' biçiminde p ünsüsü b'ye dönüşür: ünsüz yumuşaması. Diğer biçimlerde p korunur."
   },
   {
     "id": "tr2808",
@@ -42147,7 +42147,7 @@
       "Betimleme"
     ],
     "answer": 4,
-    "explanation": "Resmetme. Doğru cevap: Betimleme."
+    "explanation": "Bir nesneyi görünüşüyle, göz önünde canlandırarak anlatan biçim betimlemedir."
   },
   {
     "id": "tr2811",
@@ -42177,7 +42177,7 @@
       "Ölçü"
     ],
     "answer": 3,
-    "explanation": "Kafiye. Doğru cevap: Uyak."
+    "explanation": "Dize sonlarındaki ses benzerliğine uyak (kafiye) denir."
   },
   {
     "id": "tr2813",
@@ -42192,7 +42192,7 @@
       "Ağlamak"
     ],
     "answer": 2,
-    "explanation": "Yılgınlık. Doğru cevap: Pes etmek."
+    "explanation": "'Su koyvermek', pes etmek, mücadeleyi bırakmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2814",
@@ -42222,7 +42222,7 @@
       "Susmak"
     ],
     "answer": 0,
-    "explanation": "Tecrübe. Doğru cevap: Ders almak."
+    "explanation": "'Kulağına küpe olmak', bir olaydan ders almak anlamına gelen deyimdir."
   },
   {
     "id": "tr2816",
@@ -42237,7 +42237,7 @@
       "Kırgınlığı gidermek"
     ],
     "answer": 4,
-    "explanation": "Teselli. Doğru cevap: Kırgınlığı gidermek."
+    "explanation": "'Gönlünü almak', kırgınlığı gidermek, özür dileyip barışmak anlamına gelen deyimdir."
   },
   {
     "id": "tr2817",
@@ -42297,7 +42297,7 @@
       "Alkış"
     ],
     "answer": 2,
-    "explanation": "Dayanışma. Doğru cevap: Birlik gücü artırır."
+    "explanation": "'Bir elin nesi var, iki elin sesi var', birlik olmanın gücü artırdığını anlatır."
   },
   {
     "id": "tr2821",
@@ -42327,7 +42327,7 @@
       "Ateş gerekli"
     ],
     "answer": 3,
-    "explanation": "Yardımlaşma. Doğru cevap: İnsanlar birbirine ihtiyaç duyar."
+    "explanation": "'Komşu komşunun külüne muhtaçtır', insanların en küçük konularda bile birbirine ihtiyaç duyduğunu anlatır."
   },
   {
     "id": "tr2823",
