@@ -184182,7 +184182,7 @@
    "Akdeniz ve Hazar"
   ],
   "answer": 3,
-  "explanation": "Hellespont. Doğru cevap: Marmara ve Ege."
+  "explanation": "Canakkale Bogazi, Marmara Denizi ile Ege Denizi'ni birbirine baglar."
  },
  {
   "id": "sb3738",
@@ -184197,7 +184197,7 @@
    "Kızıldeniz ve Basra"
   ],
   "answer": 1,
-  "explanation": "Mısır. Doğru cevap: Akdeniz ve Kızıldeniz."
+  "explanation": "Suveys Kanali, Akdeniz ile Kizildeniz'i birbirine baglar; Avrupa-Asya deniz ticaretini kisaltir."
  },
  {
   "id": "sb3739",
@@ -184227,7 +184227,7 @@
    "Kızıldeniz'i Hint'e"
   ],
   "answer": 0,
-  "explanation": "İspanya-Fas. Doğru cevap: Akdeniz'i Atlas'a."
+  "explanation": "Cebelitarik Bogazi, Akdeniz'i Atlas Okyanusu'na baglar."
  },
  {
   "id": "sb3741",
@@ -184242,7 +184242,7 @@
    "Hazar"
   ],
   "answer": 2,
-  "explanation": "Sibirya. Doğru cevap: Baykal."
+  "explanation": "Dunyanin en derin tatli su golu Baykal Golu'dur (yaklasik 1642 m)."
  },
  {
   "id": "sb3742",
@@ -184287,7 +184287,7 @@
    "Etik"
   ],
   "answer": 1,
-  "explanation": "Antik Yunan. Doğru cevap: Matematik."
+  "explanation": "Bilimin felsefeden ayrildigi ilk alanlardan biri matematiktir; akil yurutmeye dayali kesin bilgiler uretir."
  },
  {
   "id": "sb3745",
@@ -184302,7 +184302,7 @@
    "Çoğunluk"
   ],
   "answer": 0,
-  "explanation": "Tutarlılık. Doğru cevap: Önermeler arası uyum."
+  "explanation": "Tutarlilik kuramina gore bir onermenin dogrulugu, diger onermelerle uyumlu ve celiskisiz olmasina baglidir."
  },
  {
   "id": "sb3746",
@@ -184377,7 +184377,7 @@
    "Âyet"
   ],
   "answer": 1,
-  "explanation": "30 cüz. Doğru cevap: Cüz."
+  "explanation": "Kur'an, hatim kolayligi icin 30 cuzden olusur; her cuz yaklasik esit uzunluktadir."
  },
  {
   "id": "sb3751",
@@ -184392,7 +184392,7 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "Mushaf. Doğru cevap: 30."
+  "explanation": "Kur'an-i Kerim 30 cuzden olusur."
  },
  {
   "id": "sb3752",
@@ -184407,7 +184407,7 @@
    "Akşam"
   ],
   "answer": 0,
-  "explanation": "Cemaatle. Doğru cevap: Öğle vakti."
+  "explanation": "Cuma namazi, ogle vaktinde cemaatle kilinir; Cuma gununun ogle namazi yerine gecer."
  },
  {
   "id": "sb3753",
@@ -184437,7 +184437,7 @@
    "Divan-ı Hikmet"
   ],
   "answer": 2,
-  "explanation": "Konya. Doğru cevap: Mesnevi."
+  "explanation": "Mevlana Celaleddin Rumi'nin unlu eseri Mesnevi'dir; tasavvufi ogretileri beyitlerle anlatir."
  },
  {
   "id": "sb3755",
@@ -184452,7 +184452,7 @@
    "Mesnevi"
   ],
   "answer": 2,
-  "explanation": "Türkistan. Doğru cevap: Divan-ı Hikmet."
+  "explanation": "Ahmet Yesevi'nin eseri Divan-i Hikmet'tir; hikmet adi verilen siirlerden olusur."
  },
  {
   "id": "sb3756",
@@ -184467,7 +184467,7 @@
    "Frigler"
   ],
   "answer": 2,
-  "explanation": "Mezopotamya. Doğru cevap: Sümerler."
+  "explanation": "Civi yazisini ilk bulan uygarlik Sumerler'dir."
  },
  {
   "id": "sb3757",
@@ -184482,7 +184482,7 @@
    "Fenike"
   ],
   "answer": 2,
-  "explanation": "Nil. Doğru cevap: Mısır."
+  "explanation": "Hiyeroglif (resim) yazisi Antik Misir uygarligina aittir."
  },
  {
   "id": "sb3758",
@@ -184497,7 +184497,7 @@
    "Mısırlılar"
   ],
   "answer": 3,
-  "explanation": "Ticaret. Doğru cevap: Fenikeliler."
+  "explanation": "Alfabeyi (harf sistemini) gelistiren uygarlik Fenikeliler'dir."
  },
  {
   "id": "sb3759",
@@ -184512,7 +184512,7 @@
    "Frig"
   ],
   "answer": 0,
-  "explanation": "Sardes-Susa. Doğru cevap: Lidya."
+  "explanation": "Turk ders kitaplarina gore Kral Yolu'nu Lidyalilar yaptirmistir; ticareti gelistirerek zenginlesmelerini saglamistir."
  },
  {
   "id": "sb3760",
@@ -184557,7 +184557,7 @@
    "Aydın"
   ],
   "answer": 3,
-  "explanation": "Ege'de. Doğru cevap: Çanakkale."
+  "explanation": "Truva (Troya) antik kenti Canakkale bolgesindedir."
  },
  {
   "id": "sb3763",
@@ -184572,7 +184572,7 @@
    "Denizli"
   ],
   "answer": 2,
-  "explanation": "Selçuk. Doğru cevap: İzmir."
+  "explanation": "Efes Antik Kenti, Izmir'in Selcuk ilcesindedir; Artemis Tapinagi ile unludur."
  },
  {
   "id": "sb3764",
@@ -184587,7 +184587,7 @@
    "İskender"
   ],
   "answer": 2,
-  "explanation": "M.Ö. 550. Doğru cevap: Kyros (Büyük Kiros)."
+  "explanation": "Ahamenis (Pers) Imparatorlugu'nun kurucusu Buyuk Kiros'tur (Kyros)."
  },
  {
   "id": "sb3765",
@@ -184602,7 +184602,7 @@
    "Kartaca"
   ],
   "answer": 3,
-  "explanation": "Antik Yunan. Doğru cevap: Atina."
+  "explanation": "Demokrasinin besigi sayilan antik sehir devleti Atina'dir."
  },
  {
   "id": "sb3766",
@@ -184677,7 +184677,7 @@
    "Hat"
   ],
   "answer": 2,
-  "explanation": "Merkez üssü. Doğru cevap: Episantr."
+  "explanation": "Depremin yeryuzunde en siddetli hissedildigi noktaya episantr (merkez ussu) denir."
  },
  {
   "id": "sb3771",
@@ -184692,7 +184692,7 @@
    "Richter"
   ],
   "answer": 4,
-  "explanation": "Magnitüd. Doğru cevap: Richter."
+  "explanation": "Depremin buyuklugu Richter olcegiyle ifade edilir."
  },
  {
   "id": "sb3772",
@@ -184737,7 +184737,7 @@
    "Marmara"
   ],
   "answer": 4,
-  "explanation": "Sanayi. Doğru cevap: Marmara."
+  "explanation": "Turkiye'de sehirlesme orani en yuksek bolge Marmara Bolgesi'dir."
  },
  {
   "id": "sb3775",
@@ -184752,7 +184752,7 @@
    "Kutup"
   ],
   "answer": 1,
-  "explanation": "Enlem. Doğru cevap: Paralel."
+  "explanation": "Ekvator'a paralel cizilen hayali cizgilere paralel (enlem) denir."
  },
  {
   "id": "sb3776",
@@ -184767,7 +184767,7 @@
    "Meridyen"
   ],
   "answer": 4,
-  "explanation": "Boylam. Doğru cevap: Meridyen."
+  "explanation": "Kutup noktalarindan gecen hayali cizgilere meridyen (boylam) denir."
  },
  {
   "id": "sb3777",
@@ -184842,7 +184842,7 @@
    "1 Ocak"
   ],
   "answer": 1,
-  "explanation": "Ekinokslar. Doğru cevap: 21 Mart ve 23 Eylül."
+  "explanation": "Gece ile gunduzun esit oldugu tarihler 21 Mart ve 23 Eylul'dur (ekinoks tarihleri)."
  },
  {
   "id": "sb3782",
@@ -184857,7 +184857,7 @@
    "Kesin dogma olması"
   ],
   "answer": 0,
-  "explanation": "Kanıt. Doğru cevap: Test edilebilir olması."
+  "explanation": "Bilimsel bilginin temel ozelligi, test edilebilir ve denetlenebilir olmasidir."
  },
  {
   "id": "sb3783",
@@ -184872,7 +184872,7 @@
    "Kudüs"
   ],
   "answer": 2,
-  "explanation": "Antik Yunan. Doğru cevap: Atina."
+  "explanation": "Sokrates, Antik Yunan'in Atina sehrinde yasadi ve orada yargilanip idam edildi."
  },
  {
   "id": "sb3784",
@@ -185007,7 +185007,7 @@
    "1928"
   ],
   "answer": 1,
-  "explanation": "Doğu'da. Doğru cevap: 1925."
+  "explanation": "Seyh Said Isyani, 1925'te cikti; Takrir-i Sukun Kanunu ve Istiklal Mahkemelerinin kurulmasina yol acti."
  },
  {
   "id": "sb3793",
@@ -185037,7 +185037,7 @@
    "1934"
   ],
   "answer": 3,
-  "explanation": "Kubilay. Doğru cevap: 1930."
+  "explanation": "Menemen Olayi, 23 Aralik 1930'da gerceklesti; Astegezmen Kubilay sehit edildi."
  },
  {
   "id": "sb3795",
@@ -185052,7 +185052,7 @@
    "1876"
   ],
   "answer": 1,
-  "explanation": "Selanik. Doğru cevap: 1881."
+  "explanation": "Ataturk, genel kabule gore 1881'de Selanik'te dogmustur."
  },
  {
   "id": "sb3796",
@@ -185097,7 +185097,7 @@
    "29 Ekim 1923"
   ],
   "answer": 4,
-  "explanation": "Atatürk. Doğru cevap: 29 Ekim 1923."
+  "explanation": "Cumhuriyet'in ilani ve ilk cumhurbaskaninin secimi 29 Ekim 1923'te oldu."
  },
  {
   "id": "sb3799",
@@ -185127,7 +185127,7 @@
    "1934"
   ],
   "answer": 4,
-  "explanation": "Genel seçim. Doğru cevap: 1934."
+  "explanation": "Kadinlara milletvekili secme ve secilme hakki, 5 Aralik 1934'te tanindi."
  },
  {
   "id": "sb3801",
@@ -185142,7 +185142,7 @@
    "İngiltere"
   ],
   "answer": 0,
-  "explanation": "1926. Doğru cevap: İsviçre."
+  "explanation": "Turk Medeni Kanunu (1926), Isvicre Medeni Kanunu'ndan alinmistir."
  },
  {
   "id": "sb3802",
@@ -185157,7 +185157,7 @@
    "Rusya"
   ],
   "answer": 1,
-  "explanation": "Kuzeydoğu. Doğru cevap: Gürcistan."
+  "explanation": "Turkiye'nin komsulari arasinda Gurcistan vardir (kuzeydogu sinir komsumuz)."
  },
  {
   "id": "sb3803",
@@ -185217,7 +185217,7 @@
    "Hazar"
   ],
   "answer": 0,
-  "explanation": "Aydın. Doğru cevap: Ege."
+  "explanation": "Buyuk Menderes Nehri, Ege Denizi'ne dokulur."
  },
  {
   "id": "sb3807",
@@ -185232,7 +185232,7 @@
    "Akdeniz"
   ],
   "answer": 4,
-  "explanation": "Adana. Doğru cevap: Akdeniz."
+  "explanation": "Seyhan Nehri, Akdeniz'e dokulur (Adana)."
  },
  {
   "id": "sb3808",
@@ -185247,7 +185247,7 @@
    "Akabe"
   ],
   "answer": 0,
-  "explanation": "Şattülarap. Doğru cevap: Basra."
+  "explanation": "Dicle ve Firat, birleserek Sattularab'i olusturur ve Basra Korfezi'ne dokulur."
  },
  {
   "id": "sb3809",
@@ -185262,7 +185262,7 @@
    "Akdeniz"
   ],
   "answer": 2,
-  "explanation": "Kura ile. Doğru cevap: Hazar Denizi."
+  "explanation": "Aras Nehri, Kura ile birleserek Hazar Denizi'ne ulasir."
  },
  {
   "id": "sb3810",
@@ -185292,7 +185292,7 @@
    "Burdur"
   ],
   "answer": 2,
-  "explanation": "Konya. Doğru cevap: Beyşehir."
+  "explanation": "Beysehir Golu, Turkiye'nin onemli tatli su gollerindendir; Van, Tuz, Acigol ve Burdur golleri tuzludur."
  },
  {
   "id": "sb3812",
@@ -185307,7 +185307,7 @@
    "Harran"
   ],
   "answer": 1,
-  "explanation": "Manisa. Doğru cevap: Gediz Ovası."
+  "explanation": "Gediz Ovasi, Ege Bolgesi'ndedir; Gediz Nehri'nin tasidigi aluvyonlarla olusmustur."
  },
  {
   "id": "sb3813",
@@ -185322,7 +185322,7 @@
    "Samsun"
   ],
   "answer": 1,
-  "explanation": "Pamuk. Doğru cevap: Adana."
+  "explanation": "Cukurova, Adana ve cevresindeki verimli ovadir; pamuk uretimiyle unludur."
  },
  {
   "id": "sb3814",
@@ -185337,7 +185337,7 @@
    "Ege"
   ],
   "answer": 2,
-  "explanation": "Şanlıurfa. Doğru cevap: Güneydoğu Anadolu."
+  "explanation": "Harran Ovasi, Guneydogu Anadolu Bolgesi'nde (Sanliurfa) yer alir; GAP ile sulamaya acilmistir."
  },
  {
   "id": "sb3815",
@@ -185352,7 +185352,7 @@
    "İnanç kanıtlıdır"
   ],
   "answer": 1,
-  "explanation": "Doğrulama. Doğru cevap: Bilgi doğrulanabilir."
+  "explanation": "Bilgi dogrulanabilir ve gerekcelendirilebilir; inanc ise kisinin dogrulugunu sorgulamadan kabuludur."
  },
  {
   "id": "sb3816",
@@ -185367,7 +185367,7 @@
    "Dogma olması"
   ],
   "answer": 0,
-  "explanation": "Yöntem. Doğru cevap: Sistematik ve denetlenebilir olması."
+  "explanation": "Bilimsel bilgi sistemli, tutarli ve denetlenebilirdir; gunluk bilgi daginik ve ozneldir."
  },
  {
   "id": "sb3817",
@@ -185382,7 +185382,7 @@
    "Haz (acıdan kurtulmak)"
   ],
   "answer": 4,
-  "explanation": "Sakin haz. Doğru cevap: Haz (acıdan kurtulmak)."
+  "explanation": "Epikuros'a gore yasamin amaci hazdir; bu, acidan ve kaygidan kurtulmus dingin bir yasam demektir."
  },
  {
   "id": "sb3818",
@@ -185397,7 +185397,7 @@
    "Eğlence"
   ],
   "answer": 1,
-  "explanation": "Zenon. Doğru cevap: Doğaya uygun yaşamak."
+  "explanation": "Stoaciliga gore mutluluk, dogaya ve akla uygun erdemli bir yasam surmektir."
  },
  {
   "id": "sb3819",
@@ -185412,7 +185412,7 @@
    "Organon"
   ],
   "answer": 1,
-  "explanation": "Politeia. Doğru cevap: Devlet."
+  "explanation": "Platon'un unlu eseri Devlet'tir (Politeia); ideal devlet duzenini anlatir."
  },
  {
   "id": "sb3820",
@@ -185427,7 +185427,7 @@
    "Organon"
   ],
   "answer": 4,
-  "explanation": "Mantık. Doğru cevap: Organon."
+  "explanation": "Aristoteles'in mantik eserlerinin toplu adi Organon'dur."
  },
  {
   "id": "sb3821",
@@ -185442,7 +185442,7 @@
    "Şan"
   ],
   "answer": 0,
-  "explanation": "İhlas. Doğru cevap: Allah'a kulluk."
+  "explanation": "Islam'da ibadetlerin temel amaci Allah'a kulluk etmek ve O'nun rizasini kazanmaktir."
  },
  {
   "id": "sb3822",
@@ -185457,7 +185457,7 @@
    "Zorunlu oruç"
   ],
   "answer": 2,
-  "explanation": "Nafile. Doğru cevap: Gönüllü yardım."
+  "explanation": "Sadaka, gonullu yapilan maddi ve manevi yardimdir; zorunlu degildir."
  },
  {
   "id": "sb3823",
@@ -185472,7 +185472,7 @@
    "Hacda"
   ],
   "answer": 2,
-  "explanation": "Fitre. Doğru cevap: Ramazan Bayramı'ndan önce."
+  "explanation": "Fitir sadakasi (fitre), Ramazan Bayrami namazindan once verilir."
  },
  {
   "id": "sb3824",
@@ -185517,7 +185517,7 @@
    "Hz. Ebubekir"
   ],
   "answer": 4,
-  "explanation": "632. Doğru cevap: Hz. Ebubekir."
+  "explanation": "Hz. Muhammed'den sonra secilen ilk halife Hz. Ebubekir'dir (632)."
  },
  {
   "id": "sb3827",
@@ -185547,7 +185547,7 @@
    "Kudüs"
   ],
   "answer": 4,
-  "explanation": "1096. Doğru cevap: Kudüs."
+  "explanation": "Hacli Seferleri, Kudus'u ve kutsal topraklari Muslimanlardan almak amaciyla basladi."
  },
  {
   "id": "sb3829",
@@ -185562,7 +185562,7 @@
    "Alparslan"
   ],
   "answer": 2,
-  "explanation": "1187 Hıttin. Doğru cevap: Selahaddin Eyyubi."
+  "explanation": "Kudus'u 1187'de Haclilardan geri alan Eyyubi sultani Selahaddin Eyyubi'dir."
  },
  {
   "id": "sb3830",
@@ -185577,7 +185577,7 @@
    "Cengiz"
   ],
   "answer": 1,
-  "explanation": "1258. Doğru cevap: Hülagu."
+  "explanation": "Bagdat'i 1258'de yikan Mogol komutani Hulagu'dur."
  },
  {
   "id": "sb3831",
@@ -185592,7 +185592,7 @@
    "Malazgirt"
   ],
   "answer": 2,
-  "explanation": "1260. Doğru cevap: Ayn Calut."
+  "explanation": "Memlukler, 1260 Ayn Calut Savasi'nda Mogollari yendi; Mogol ilerleyisi durdu."
  },
  {
   "id": "sb3832",
@@ -185607,7 +185607,7 @@
    "Abdülhamid"
   ],
   "answer": 1,
-  "explanation": "16. yüzyıl. Doğru cevap: Kanuni dönemi."
+  "explanation": "Osmanli Devleti en genis sinirlarina Kanuni Sultan Suleyman doneminde ulasti."
  },
  {
   "id": "sb3833",
@@ -185622,7 +185622,7 @@
    "Zitvatorok"
   ],
   "answer": 1,
-  "explanation": "1699. Doğru cevap: Karlofça."
+  "explanation": "Gerileme donemi, Karlofca Antlasmasi (1699) ile baslar; Batida ilk buyuk toprak kaybidir."
  },
  {
   "id": "sb3834",
@@ -185637,7 +185637,7 @@
    "1920"
   ],
   "answer": 3,
-  "explanation": "Abdülhamid. Doğru cevap: 1877."
+  "explanation": "Birinci Mesrutiyet'in ilk Meclis-i Mebusani, 19 Mart 1877'de acildi."
  },
  {
   "id": "sb3835",
@@ -185652,7 +185652,7 @@
    "1878"
   ],
   "answer": 4,
-  "explanation": "93 Harbi. Doğru cevap: 1878."
+  "explanation": "II. Abdulhamid, Meclis-i Mebusan'i 1878'de kapatarak Mesrutiyet'i askiya aldi."
  },
  {
   "id": "sb3836",
