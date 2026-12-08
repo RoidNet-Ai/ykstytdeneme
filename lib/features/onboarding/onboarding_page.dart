@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../core/config/iap_config.dart';
 import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
+import '../../widgets/back_scope.dart';
 
 /// One page of the first-launch intro.
 class _IntroPage {
@@ -81,7 +82,15 @@ class _OnboardingPageState extends State<OnboardingPage> {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final last = _page == _pages.length - 1;
-    return Scaffold(
+    return BackScope(
+      message: 'Çıkmak için tekrar geri bas',
+      onBack: () {
+        if (_page == 0) return false;
+        _controller.previousPage(
+            duration: const Duration(milliseconds: 280), curve: Curves.easeOut);
+        return true;
+      },
+      child: Scaffold(
       body: SafeArea(
         child: Column(
           children: [
@@ -161,6 +170,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
           ],
         ),
       ),
+    ),
     );
   }
 }
