@@ -272982,7 +272982,7 @@
    "Üre"
   ],
   "answer": 2,
-  "explanation": "Plazmada. Doğru cevap: Bikarbonat iyonu."
+  "explanation": "Kanda CO2'nin büyük bölümü (yaklaşık %70) bikarbonat iyonu (HCO3⁻) olarak taşınır."
  },
  {
   "id": "fn3552",
@@ -272997,7 +272997,7 @@
    "Plazma"
   ],
   "answer": 3,
-  "explanation": "Alyuvar. Doğru cevap: Hemoglobin."
+  "explanation": "Oksijenin büyük bölümü alyuvarlardaki hemoglobine bağlanarak taşınır."
  },
  {
   "id": "fn3553",
@@ -273042,7 +273042,7 @@
    "Beyin"
   ],
   "answer": 2,
-  "explanation": "Hızlı yanıt. Doğru cevap: Omurilik."
+  "explanation": "Refleksleri beyin değil, omurilik yönetir; bu yüzden çok hızlıdır."
  },
  {
   "id": "fn3556",
@@ -273057,7 +273057,7 @@
    "Efektör"
   ],
   "answer": 0,
-  "explanation": "Uyarı alır. Doğru cevap: Reseptör."
+  "explanation": "Refleks yayı reseptörle başlar; uyarıyı alır ve duyu nöronuyla iletir."
  },
  {
   "id": "fn3557",
@@ -273087,7 +273087,7 @@
    "Hormon"
   ],
   "answer": 3,
-  "explanation": "Kas ve bez. Doğru cevap: Emri efektöre."
+  "explanation": "Motor nöron, merkezden gelen emri efektöre (kas veya bez) taşır."
  },
  {
   "id": "fn3559",
@@ -273102,7 +273102,7 @@
    "Duyuları"
   ],
   "answer": 2,
-  "explanation": "İstem dışı. Doğru cevap: İç organları."
+  "explanation": "Otonom sinir sistemi kalp, mide ve bağırsak gibi iç organları isteğimiz dışında kontrol eder."
  },
  {
   "id": "fn3560",
@@ -273117,7 +273117,7 @@
    "Yavaşlatır"
   ],
   "answer": 1,
-  "explanation": "Stres. Doğru cevap: Hızlandırır."
+  "explanation": "Sempatik sistem heyecan ve tehlike anında kalp atışını hızlandırır."
  },
  {
   "id": "fn3561",
@@ -273132,7 +273132,7 @@
    "Artırır"
   ],
   "answer": 3,
-  "explanation": "Dinlenme. Doğru cevap: Yavaşlatır."
+  "explanation": "Parasempatik sistem dinlenme durumunda kalp atışını yavaşlatır."
  },
  {
   "id": "fn3562",
@@ -273147,7 +273147,7 @@
    "Dışarı"
   ],
   "answer": 2,
-  "explanation": "Hormon. Doğru cevap: Kana."
+  "explanation": "Endokrin bezlerin kanalı yoktur; hormonlarını doğrudan kana verir."
  },
  {
   "id": "fn3563",
@@ -273207,7 +273207,7 @@
    "Demir"
   ],
   "answer": 3,
-  "explanation": "Tiroit. Doğru cevap: İyot."
+  "explanation": "Guatr, tiroit hormonu yapımı için gerekli iyot eksikliğiyle ilgilidir."
  },
  {
   "id": "fn3567",
@@ -273222,7 +273222,7 @@
    "Demir"
   ],
   "answer": 4,
-  "explanation": "Hemoglobin. Doğru cevap: Demir."
+  "explanation": "Demir, hemoglobin yapımında gerekir; eksikliğinde anemi (kansızlık) görülür."
  },
  {
   "id": "fn3568",
@@ -273237,7 +273237,7 @@
    "Oksijen"
   ],
   "answer": 1,
-  "explanation": "SO2. Doğru cevap: Kükürt dioksit."
+  "explanation": "Kükürt dioksit (SO2) havadaki suyla birleşerek asit yağmuru oluşturur."
  },
  {
   "id": "fn3569",
@@ -273267,7 +273267,7 @@
    "Fosil artışı"
   ],
   "answer": 3,
-  "explanation": "Önlem. Doğru cevap: Filtre ve temiz enerji kullanmak."
+  "explanation": "Filtre kullanmak ve temiz enerjiye geçmek hava kirliliğini azaltır."
  },
  {
   "id": "fn3571",
@@ -273282,7 +273282,7 @@
    "Gelgit"
   ],
   "answer": 2,
-  "explanation": "Kirlilik. Doğru cevap: Endüstriyel atık."
+  "explanation": "Endüstriyel atıklar suya karışarak su kirliliğine yol açar."
  },
  {
   "id": "fn3572",
@@ -273297,7 +273297,7 @@
    "Ca ve Mg iyonları"
   ],
   "answer": 4,
-  "explanation": "Kireç. Doğru cevap: Ca ve Mg iyonları."
+  "explanation": "Suyun sertliği, çözünmüş Ca²⁺ ve Mg²⁺ iyonlarından kaynaklanır."
  },
  {
   "id": "fn3573",
@@ -273327,7 +273327,7 @@
    "Ca²⁺ ve Cl⁻"
   ],
   "answer": 1,
-  "explanation": "NaCl. Doğru cevap: Na⁺ ve Cl⁻."
+  "explanation": "Sofra tuzu (NaCl), Na⁺ ve Cl⁻ iyonlarından oluşur."
  },
  {
   "id": "fn3575",
@@ -273357,7 +273357,7 @@
    "MgO3"
   ],
   "answer": 3,
-  "explanation": "Mg²⁺ ve O²⁻. Doğru cevap: MgO."
+  "explanation": "Mg²⁺ ile O²⁻ 1:1 birleşir; formül MgO'dur."
  },
  {
   "id": "fn3577",
@@ -273372,7 +273372,7 @@
    "AlO"
   ],
   "answer": 3,
-  "explanation": "Al³⁺ ve O²⁻. Doğru cevap: Al2O3."
+  "explanation": "Al³⁺ ve O²⁻ iyonlarında yükler çaprazlanır; formül Al2O3'tür."
  },
  {
   "id": "fn3578",
@@ -273387,7 +273387,7 @@
    "Na3O"
   ],
   "answer": 3,
-  "explanation": "Na⁺ ve O²⁻. Doğru cevap: Na2O."
+  "explanation": "Na⁺ ve O²⁻ iyonlarında iki Na gerekir; formül Na2O'dur."
  },
  {
   "id": "fn3579",
@@ -273477,7 +273477,7 @@
    "Renk"
   ],
   "answer": 0,
-  "explanation": "Asit. Doğru cevap: Asitlik."
+  "explanation": "H⁺ iyonu çözeltiye asitlik özelliği kazandırır."
  },
  {
   "id": "fn3585",
@@ -273507,7 +273507,7 @@
    "Nokta"
   ],
   "answer": 3,
-  "explanation": "Eğim hızdır. Doğru cevap: Eğimli doğru."
+  "explanation": "Sabit hızda yol zamanla orantılı artar; yol-zaman grafiği eğimli doğrudur."
  },
  {
   "id": "fn3587",
@@ -273522,7 +273522,7 @@
    "Kuvveti"
   ],
   "answer": 3,
-  "explanation": "Δx/Δt. Doğru cevap: Hızı."
+  "explanation": "Yol-zaman grafiğinin eğimi hızı verir."
  },
  {
   "id": "fn3588",
@@ -273552,7 +273552,7 @@
    "Momentum"
   ],
   "answer": 0,
-  "explanation": "W/t. Doğru cevap: Güç."
+  "explanation": "Birim zamanda yapılan işe güç denir: P = W/t."
  },
  {
   "id": "fn3590",
@@ -273567,7 +273567,7 @@
    "10000"
   ],
   "answer": 1,
-  "explanation": "E=Pt. Doğru cevap: 1000."
+  "explanation": "E = P·t = 100 W · 10 s = 1000 J."
  },
  {
   "id": "fn3591",
@@ -273582,7 +273582,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "G=mg. Doğru cevap: 20."
+  "explanation": "Ağırlık G = m·g = 2 · 10 = 20 N."
  },
  {
   "id": "fn3592",
@@ -273597,7 +273597,7 @@
    "7 J"
   ],
   "answer": 0,
-  "explanation": "W=Fx. Doğru cevap: 10 J."
+  "explanation": "W = F·x = 5 · 2 = 10 J."
  },
  {
   "id": "fn3593",
@@ -273612,7 +273612,7 @@
    "1000"
   ],
   "answer": 0,
-  "explanation": "mgh. Doğru cevap: 500."
+  "explanation": "Ep = m·g·h = 10 · 10 · 5 = 500 J."
  },
  {
   "id": "fn3594",
@@ -273627,7 +273627,7 @@
    "80"
   ],
   "answer": 1,
-  "explanation": "m=F/a. Doğru cevap: 5."
+  "explanation": "m = F/a = 20/4 = 5 kg."
  },
  {
   "id": "fn3595",
@@ -273642,7 +273642,7 @@
    "20"
   ],
   "answer": 4,
-  "explanation": "m=dV. Doğru cevap: 20."
+  "explanation": "m = d·V = 2 · 10 = 20 g."
  },
  {
   "id": "fn3596",
@@ -273657,7 +273657,7 @@
    "10"
   ],
   "answer": 4,
-  "explanation": "P=F/A. Doğru cevap: 10."
+  "explanation": "P = F/A = 5/0,5 = 10 Pa."
  },
  {
   "id": "fn3597",
@@ -273672,7 +273672,7 @@
    "Isı enerjisini"
   ],
   "answer": 3,
-  "explanation": "Fotosentez. Doğru cevap: Güneş enerjisini."
+  "explanation": "Üreticiler fotosentezle güneş enerjisini kimyasal enerjiye çevirir."
  },
  {
   "id": "fn3598",
@@ -273687,7 +273687,7 @@
    "Bitki"
   ],
   "answer": 3,
-  "explanation": "Otçulu yer. Doğru cevap: Etçil."
+  "explanation": "Bitki birincil üretici, otçul birincil tüketicidir; otçulları yiyen etçil ikincil tüketicidir."
  },
  {
   "id": "fn3599",
@@ -273702,7 +273702,7 @@
    "Yalnız bitkileri"
   ],
   "answer": 0,
-  "explanation": "Karmaşık. Doğru cevap: Birden çok besin zincirinin ilişkisini."
+  "explanation": "Besin ağı, bir ekosistemdeki birden çok besin zincirinin birbirine bağlanmasıdır."
  },
  {
   "id": "fn3600",
@@ -273717,7 +273717,7 @@
    "Mıknatıs"
   ],
   "answer": 3,
-  "explanation": "Isı. Doğru cevap: Güneş enerjisi."
+  "explanation": "Su döngüsünde buharlaşmanın enerjisini Güneş sağlar."
  },
  {
   "id": "fn3601",
@@ -273732,7 +273732,7 @@
    "Ayrıştırıcı mantar"
   ],
   "answer": 0,
-  "explanation": "Toprakta. Doğru cevap: Nitrifikasyon bakterileri."
+  "explanation": "Nitrifikasyon bakterileri amonyağı önce nitrite, sonra nitrata çevirir."
  },
  {
   "id": "fn3602",
@@ -273777,7 +273777,7 @@
    "Artırır"
   ],
   "answer": 0,
-  "explanation": "Denge. Doğru cevap: Popülasyonları dengeler."
+  "explanation": "Av-avcı ilişkisi popülasyonların büyüklüğünü dengede tutar."
  },
  {
   "id": "fn3605",
@@ -273792,7 +273792,7 @@
    "Hücre"
   ],
   "answer": 2,
-  "explanation": "Tundra, çöl. Doğru cevap: Geniş ölçekli ekosistem türü."
+  "explanation": "Biyom, iklim ve bitki örtüsüyle belirlenen geniş ölçekli ekosistemdir."
  },
  {
   "id": "fn3606",
@@ -273822,7 +273822,7 @@
    "Yosun"
   ],
   "answer": 2,
-  "explanation": "Çam, ladin. Doğru cevap: İğne yapraklı ağaçlar."
+  "explanation": "Tayga, iğne yapraklı ağaçların (çam, ladin) baskın olduğu soğuk bir biyomdur."
  },
  {
   "id": "fn3608",
@@ -273867,7 +273867,7 @@
    "Hastalık"
   ],
   "answer": 0,
-  "explanation": "Denge. Doğru cevap: Ekosistemin sağlıklı olduğunu."
+  "explanation": "Canlı çeşitliliğinin fazla olması ekosistemin sağlıklı ve dengeli olduğunu gösterir."
  },
  {
   "id": "fn3611",
@@ -273912,7 +273912,7 @@
    "Toprağın taşınması"
   ],
   "answer": 4,
-  "explanation": "Aşınım. Doğru cevap: Toprağın taşınması."
+  "explanation": "Erozyon, toprağın su ve rüzgârla aşınıp taşınmasıdır."
  },
  {
   "id": "fn3614",
@@ -273942,7 +273942,7 @@
    "Kimyasal"
   ],
   "answer": 0,
-  "explanation": "Doğal. Doğru cevap: Hayvan ve bitki atıkları."
+  "explanation": "Organik gübre, hayvan ve bitki atıklarından oluşur."
  },
  {
   "id": "fn3616",
@@ -273957,7 +273957,7 @@
    "Memeli"
   ],
   "answer": 1,
-  "explanation": "Üretim. Doğru cevap: Bakteri ve maya."
+  "explanation": "Biyoteknolojide en çok bakteri ve maya kullanılır; çoğalmaları hızlıdır."
  },
  {
   "id": "fn3617",
@@ -274002,7 +274002,7 @@
    "Hiç"
   ],
   "answer": 0,
-  "explanation": "İndirgenme. Doğru cevap: Alınır."
+  "explanation": "İndirgenmede madde elektron alır; yükseltgenmede elektron verir."
  },
  {
   "id": "fn3620",
@@ -274047,7 +274047,7 @@
    "Kireç taşı"
   ],
   "answer": 2,
-  "explanation": "Ca(OH)2. Doğru cevap: Sönmüş kireç."
+  "explanation": "Kalsiyum hidroksit (Ca(OH)2) sönmüş kireçtir. Sönmemiş kireç CaO'dur."
  },
  {
   "id": "fn3623",
@@ -274077,7 +274077,7 @@
    "Gümüş"
   ],
   "answer": 3,
-  "explanation": "Kalsiyum. Doğru cevap: Kireç taşı."
+  "explanation": "Çimento, kireç taşı ve kil karışımının pişirilmesiyle yapılır."
  },
  {
   "id": "fn3625",
@@ -274092,7 +274092,7 @@
    "MgO"
   ],
   "answer": 1,
-  "explanation": "NH4NO3. Doğru cevap: Amonyum nitrat."
+  "explanation": "Amonyum nitrat (NH4NO3) azot içerdiği için gübre olarak kullanılır."
  },
  {
   "id": "fn3626",
@@ -274122,7 +274122,7 @@
    "Vitamin"
   ],
   "answer": 1,
-  "explanation": "İlaç. Doğru cevap: Zararlıları öldüren kimyasal."
+  "explanation": "Pestisitler, zararlıları öldüren kimyasal maddelerdir."
  },
  {
   "id": "fn3628",
@@ -274137,7 +274137,7 @@
    "Nükleer"
   ],
   "answer": 2,
-  "explanation": "Geri döner. Doğru cevap: Fiziksel."
+  "explanation": "Şekerin suda çözünmesinde madde cinsi değişmez; fiziksel değişimdir."
  },
  {
   "id": "fn3629",
@@ -274152,7 +274152,7 @@
    "Çözünme"
   ],
   "answer": 1,
-  "explanation": "Yeni madde. Doğru cevap: Kimyasal."
+  "explanation": "Süt ekşirken yeni maddeler (laktik asit) oluşur; kimyasal değişimdir."
  },
  {
   "id": "fn3630",
@@ -274167,7 +274167,7 @@
    "Çözünme"
   ],
   "answer": 0,
-  "explanation": "Yanma. Doğru cevap: Kimyasal."
+  "explanation": "Odun yanınca yeni maddeler oluşur; kimyasal değişimdir."
  },
  {
   "id": "fn3631",
@@ -274257,7 +274257,7 @@
    "Bez"
   ],
   "answer": 3,
-  "explanation": "Ayna. Doğru cevap: Cilalı düz yüzeyde."
+  "explanation": "Düzgün yansıma, cilalı düz yüzeylerde (ayna gibi) olur."
  },
  {
   "id": "fn3637",
@@ -274287,7 +274287,7 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "360/90−1. Doğru cevap: 3."
+  "explanation": "90° açıyla yerleştirilen iki düz ayna (360/90) − 1 = 3 görüntü verir."
  },
  {
   "id": "fn3639",
@@ -274302,7 +274302,7 @@
    "Yalnız kırmızı"
   ],
   "answer": 2,
-  "explanation": "Beyaz. Doğru cevap: Tüm renkleri."
+  "explanation": "Beyaz cisim, üzerine düşen tüm renkleri yansıtır."
  },
  {
   "id": "fn3640",
@@ -274317,7 +274317,7 @@
    "Saçar"
   ],
   "answer": 3,
-  "explanation": "Isınır. Doğru cevap: Soğurur."
+  "explanation": "Siyah cisim ışığı soğurur; bu yüzden ısınır."
  },
  {
   "id": "fn3641",
@@ -274347,7 +274347,7 @@
    "Turuncu, mor, yeşil"
   ],
   "answer": 2,
-  "explanation": "RGB. Doğru cevap: Kırmızı, yeşil, mavi."
+  "explanation": "Işığın temel renkleri kırmızı, yeşil ve mavidir."
  },
  {
   "id": "fn3643",
@@ -274362,7 +274362,7 @@
    "Beyaz"
   ],
   "answer": 4,
-  "explanation": "Toplam. Doğru cevap: Beyaz."
+  "explanation": "Kırmızı, yeşil ve mavi ışık birleşince beyaz ışık oluşur."
  },
  {
   "id": "fn3644",
@@ -274392,7 +274392,7 @@
    "Katı"
   ],
   "answer": 4,
-  "explanation": "Yoğun ortam. Doğru cevap: Katı."
+  "explanation": "Ses en hızlı katılarda, en yavaş gazlarda yayılır; boşlukta yayılmaz."
  },
  {
   "id": "fn3646",
@@ -274407,7 +274407,7 @@
    "Genliğe"
   ],
   "answer": 4,
-  "explanation": "Genlik. Doğru cevap: Genliğe."
+  "explanation": "Ses şiddeti titreşimin genliğine bağlıdır."
  },
  {
   "id": "fn3647",
@@ -274437,7 +274437,7 @@
    "Yüksek"
   ],
   "answer": 0,
-  "explanation": "Bas. Doğru cevap: Düşük."
+  "explanation": "Kalın sesin frekansı düşük, ince sesin frekansı yüksektir."
  },
  {
   "id": "fn3649",
@@ -274452,7 +274452,7 @@
    "Replikasyon"
   ],
   "answer": 4,
-  "explanation": "S evresi. Doğru cevap: Replikasyon."
+  "explanation": "Hücre bölünmesinde DNA'nın kendini eşlemesine replikasyon denir."
  },
  {
   "id": "fn3650",
