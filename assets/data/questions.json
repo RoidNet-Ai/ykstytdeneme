@@ -30747,7 +30747,7 @@
    "Gerçek"
   ],
   "answer": 2,
-  "explanation": "Eş. Doğru cevap: Hatalı."
+  "explanation": "“Yanlış” ile “hatalı” eş anlamlıdır."
  },
  {
   "id": "tr2051",
@@ -30762,7 +30762,7 @@
    "Açık"
   ],
   "answer": 1,
-  "explanation": "Eş. Doğru cevap: Saklı."
+  "explanation": "“Gizli” ile “saklı” eş anlamlıdır."
  },
  {
   "id": "tr2052",
@@ -30777,7 +30777,7 @@
    "Sebep"
   ],
   "answer": 4,
-  "explanation": "Eş. Doğru cevap: Sebep."
+  "explanation": "“Neden” ile “sebep” eş anlamlıdır."
  },
  {
   "id": "tr2053",
@@ -30792,7 +30792,7 @@
    "Az"
   ],
   "answer": 2,
-  "explanation": "Eş. Doğru cevap: Kıymet."
+  "explanation": "“Değer” ile “kıymet” eş anlamlıdır."
  },
  {
   "id": "tr2054",
@@ -30807,7 +30807,7 @@
    "Genel"
   ],
   "answer": 2,
-  "explanation": "Eş. Doğru cevap: Detay."
+  "explanation": "“Ayrıntı” ile “detay” eş anlamlıdır."
  },
  {
   "id": "tr2055",
@@ -30822,7 +30822,7 @@
    "Tek"
   ],
   "answer": 0,
-  "explanation": "Eş. Doğru cevap: Umumi."
+  "explanation": "“Genel” ile “umumi” eş anlamlıdır."
  },
  {
   "id": "tr2056",
@@ -30837,7 +30837,7 @@
    "Kesmek"
   ],
   "answer": 0,
-  "explanation": "Zıt. Doğru cevap: Birleştirmek."
+  "explanation": "“Ayırmak” sözcüğünün zıt anlamlısı “birleştirmek”tir."
  },
  {
   "id": "tr2057",
@@ -30852,7 +30852,7 @@
    "Kuru yaprak"
   ],
   "answer": 0,
-  "explanation": "Mecaz. Doğru cevap: Kuru bir cevap verdi.."
+  "explanation": "“Kuru bir cevap”ta kuru, ilgisiz ve soğuk anlamında kullanılmıştır; mecaz anlamdır. Diğerlerinde nemsiz anlamındadır."
  },
  {
   "id": "tr2058",
@@ -30867,7 +30867,7 @@
    "Yumuşak ekmek"
   ],
   "answer": 0,
-  "explanation": "Mecaz. Doğru cevap: Yumuşak bir sesle konuştu.."
+  "explanation": "“Yumuşak bir sesle”de yumuşak, nazik ve tatlı anlamındadır; mecaz anlamdır."
  },
  {
   "id": "tr2059",
@@ -30882,7 +30882,7 @@
    "Ağır çanta"
   ],
   "answer": 2,
-  "explanation": "Mecaz. Doğru cevap: Ağır bir söz söyledi.."
+  "explanation": "“Ağır bir söz”de ağır, kırıcı anlamındadır; mecaz anlamdır. Diğerlerinde kütlesi çok demektir."
  },
  {
   "id": "tr2060",
@@ -30897,7 +30897,7 @@
    "Tatlı sözler"
   ],
   "answer": 0,
-  "explanation": "Gerçek. Doğru cevap: Meyve çok tatlıydı.."
+  "explanation": "“Meyve çok tatlıydı”da tatlı, tadı anlatır; gerçek anlamdır. Diğerleri mecazdır."
  },
  {
   "id": "tr2061",
@@ -30912,7 +30912,7 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "Öğ-ret-men. Doğru cevap: 3."
+  "explanation": "Öğ-ret-men: 3 hece (her hecede bir ünlü vardır: ö, e, e)."
  },
  {
   "id": "tr2062",
@@ -30942,7 +30942,7 @@
    "ki-tap-lık"
   ],
   "answer": 4,
-  "explanation": "Hece. Doğru cevap: ki-tap-lık."
+  "explanation": "Kitaplık: ki-tap-lık. Türkçede hece, ünlüyle biter; “p” sonraki hecenin başına geçmez, çünkü hece “tap” olur."
  },
  {
   "id": "tr2064",
@@ -30957,7 +30957,7 @@
    "ö"
   ],
   "answer": 2,
-  "explanation": "Kalın ünlü. Doğru cevap: a."
+  "explanation": "Kalın ünlüler: a, ı, o, u. Bunlardan biri “a”dır."
  },
  {
   "id": "tr2065",
@@ -30972,7 +30972,7 @@
    "a"
   ],
   "answer": 2,
-  "explanation": "İnce. Doğru cevap: e."
+  "explanation": "İnce ünlüler: e, i, ö, ü. Bunlardan biri “e”dir."
  },
  {
   "id": "tr2066",
@@ -30987,7 +30987,7 @@
    "ü"
   ],
   "answer": 0,
-  "explanation": "Düz. Doğru cevap: i."
+  "explanation": "Düz ünlüler: a, e, ı, i. Bunlardan biri “i”dir."
  },
  {
   "id": "tr2067",
@@ -31002,7 +31002,7 @@
    "a"
   ],
   "answer": 0,
-  "explanation": "Yuvarlak. Doğru cevap: ö."
+  "explanation": "Yuvarlak ünlüler: o, ö, u, ü. Bunlardan biri “ö”dür."
  },
  {
   "id": "tr2068",
@@ -31017,7 +31017,7 @@
    "İki nokta"
   ],
   "answer": 1,
-  "explanation": "Emir. Doğru cevap: Nokta veya ünlem."
+  "explanation": "Emir cümlelerinin sonunda nokta ya da ünlem işareti kullanılır."
  },
  {
   "id": "tr2069",
@@ -31032,7 +31032,7 @@
    "Tırnak"
   ],
   "answer": 4,
-  "explanation": "Tırnak. Doğru cevap: Tırnak."
+  "explanation": "Alıntı cümleleri tırnak işareti içine alınır."
  },
  {
   "id": "tr2070",
@@ -31047,7 +31047,7 @@
    "Köy"
   ],
   "answer": 3,
-  "explanation": "Yakın. Doğru cevap: Hudut."
+  "explanation": "“Sınır” ile “hudut” eş anlamlıdır."
  },
  {
   "id": "tr2071",
@@ -31062,7 +31062,7 @@
    "Dar"
   ],
   "answer": 3,
-  "explanation": "Zıt. Doğru cevap: İnce."
+  "explanation": "“Kalın” sözcüğünün zıt anlamlısı “ince”dir."
  },
  {
   "id": "tr2072",
@@ -31077,7 +31077,7 @@
    "Siyah"
   ],
   "answer": 2,
-  "explanation": "Zıt. Doğru cevap: Aydınlık."
+  "explanation": "“Karanlık” sözcüğünün zıt anlamlısı “aydınlık”tır."
  },
  {
   "id": "tr2073",
@@ -31092,7 +31092,7 @@
    "Küçülmek"
   ],
   "answer": 2,
-  "explanation": "Eş. Doğru cevap: Gelişmek."
+  "explanation": "“Büyümek” ile “gelişmek” yakın anlamlıdır."
  },
  {
   "id": "tr2074",
@@ -31107,7 +31107,7 @@
    "Tamamlamak"
   ],
   "answer": 4,
-  "explanation": "Eş. Doğru cevap: Tamamlamak."
+  "explanation": "“Bitirmek” ile “tamamlamak” eş anlamlıdır."
  },
  {
   "id": "tr2075",
@@ -31122,7 +31122,7 @@
    "Bitkin"
   ],
   "answer": 4,
-  "explanation": "Eş. Doğru cevap: Bitkin."
+  "explanation": "“Yorgun” ile “bitkin” eş anlamlıdır."
  },
  {
   "id": "tr2076",
@@ -31137,7 +31137,7 @@
    "Sayı"
   ],
   "answer": 1,
-  "explanation": "Eş. Doğru cevap: Özellik."
+  "explanation": "“Nitelik” ile “özellik” eş anlamlıdır."
  },
  {
   "id": "tr2077",
@@ -31152,7 +31152,7 @@
    "Tat"
   ],
   "answer": 1,
-  "explanation": "Eş. Doğru cevap: Miktar."
+  "explanation": "“Nicelik”, bir şeyin miktarıdır."
  },
  {
   "id": "tr2078",
@@ -31167,7 +31167,7 @@
    "Hal"
   ],
   "answer": 3,
-  "explanation": "Çokluk. Doğru cevap: Çokluk eki."
+  "explanation": "“Okullar”daki -lar eki çokluk ekidir."
  },
  {
   "id": "tr2079",
@@ -31182,7 +31182,7 @@
    "Ayrılma"
   ],
   "answer": 1,
-  "explanation": "-ın. Doğru cevap: İlgi hali."
+  "explanation": "“Elmanın”daki -ın eki ilgi hali ekidir."
  },
  {
   "id": "tr2080",
@@ -31197,7 +31197,7 @@
    "Bulunma"
   ],
   "answer": 1,
-  "explanation": "-yı. Doğru cevap: Belirtme hali."
+  "explanation": "“Elmayı”daki -yı eki belirtme hali ekidir."
  },
  {
   "id": "tr2081",
@@ -31212,7 +31212,7 @@
    "Ayrılma"
   ],
   "answer": 0,
-  "explanation": "-ya. Doğru cevap: Yönelme hali."
+  "explanation": "“Elmaya”daki -ya eki yönelme hali ekidir."
  },
  {
   "id": "tr2082",
@@ -31227,7 +31227,7 @@
    "Yönelme"
   ],
   "answer": 2,
-  "explanation": "-da. Doğru cevap: Bulunma hali."
+  "explanation": "“Elmada”daki -da eki bulunma hali ekidir."
  },
  {
   "id": "tr2083",
@@ -31242,7 +31242,7 @@
    "Ayrılma hali"
   ],
   "answer": 4,
-  "explanation": "-dan. Doğru cevap: Ayrılma hali."
+  "explanation": "“Elmadan”daki -dan eki ayrılma hali ekidir."
  },
  {
   "id": "tr2084",
@@ -31257,7 +31257,7 @@
    "Fiil"
   ],
   "answer": 0,
-  "explanation": "Niteler. Doğru cevap: Sıfat."
+  "explanation": "“Sıcak”, “yaz” adını niteler; sıfat görevindedir."
  },
  {
   "id": "tr2085",
@@ -31272,7 +31272,7 @@
    "Fiil"
   ],
   "answer": 1,
-  "explanation": "Sıfat. Doğru cevap: Sıfat tamlaması."
+  "explanation": "“Kırmızı” adı niteler (sıfat), “kalem” nitelenendir. Sıfat tamlamasıdır."
  },
  {
   "id": "tr2086",
@@ -31287,7 +31287,7 @@
    "Fiil"
   ],
   "answer": 2,
-  "explanation": "Ek yok. Doğru cevap: Belirtisiz isim tamlaması."
+  "explanation": "“Ağaç dalı”nda ilk söz ilgi eki almamış, ikinci söz iyelik eki almıştır (-ı). Belirtisiz isim tamlamasıdır."
  },
  {
   "id": "tr2087",
@@ -31302,7 +31302,7 @@
    "Zarf"
   ],
   "answer": 2,
-  "explanation": "İki ek. Doğru cevap: Belirtili isim tamlaması."
+  "explanation": "“Ağacın dalı”nda ilk söz ilgi eki (-ın), ikinci söz iyelik eki (-ı) almıştır. Belirtili isim tamlamasıdır."
  },
  {
   "id": "tr2088",
@@ -31317,7 +31317,7 @@
    "Virgül"
   ],
   "answer": 4,
-  "explanation": "Hitap. Doğru cevap: Virgül."
+  "explanation": "Seslenme sözcüğünden sonra virgül konur."
  },
  {
   "id": "tr2089",
@@ -31332,7 +31332,7 @@
    "Kıskanç"
   ],
   "answer": 0,
-  "explanation": "Cesur. Doğru cevap: Korkusuz."
+  "explanation": "“Gözü pek”, cesur, korkusuz demektir."
  },
  {
   "id": "tr2090",
@@ -31347,7 +31347,7 @@
    "Çok sevinmek"
   ],
   "answer": 4,
-  "explanation": "Sevinç. Doğru cevap: Çok sevinmek."
+  "explanation": "“Ağzı kulaklarına varmak”, çok sevinmek demektir."
  },
  {
   "id": "tr2091",
@@ -31377,7 +31377,7 @@
    "Bağırmak"
   ],
   "answer": 3,
-  "explanation": "Dinleme. Doğru cevap: Dikkatle dinlemek."
+  "explanation": "“Kulak vermek”, dikkatle dinlemek demektir."
  },
  {
   "id": "tr2093",
@@ -31407,7 +31407,7 @@
    "Kitap → kitaba"
   ],
   "answer": 1,
-  "explanation": "Ünlü düşer. Doğru cevap: Burun → burnum."
+  "explanation": "Burun → burnum: ikinci hecedeki “u” düşmüştür; ünlü düşmesidir."
  },
  {
   "id": "tr2095",
@@ -31422,7 +31422,7 @@
    "Dal → dalı"
   ],
   "answer": 0,
-  "explanation": "p→b. Doğru cevap: Kitap → kitabı."
+  "explanation": "Kitap → kitabı: sondaki “p”, ünlüyle başlayan ek gelince “b” olmuştur; ünsüz yumuşamasıdır."
  },
  {
   "id": "tr2096",
@@ -31452,7 +31452,7 @@
    "Kitap"
   ],
   "answer": 1,
-  "explanation": "Göz + -lük. Doğru cevap: Gözlük."
+  "explanation": "“Gözlük”, “göz” köküne -lük yapım ekinin gelmesiyle oluşmuştur; türemiş sözcüktür."
  },
  {
   "id": "tr2098",
@@ -31467,7 +31467,7 @@
    "Dağıtım"
   ],
   "answer": 2,
-  "explanation": "Ek almamış. Doğru cevap: Dağ."
+  "explanation": "“Dağ” yapım eki almamıştır; basit yapılıdır."
  },
  {
   "id": "tr2099",
@@ -31527,7 +31527,7 @@
    "Tatlı söz."
   ],
   "answer": 2,
-  "explanation": "Tat anlamı. Doğru cevap: Tatlı su içtim.."
+  "explanation": "“Tatlı su içtim”de tatlı, tuzsuz anlamındadır; gerçek anlamdır. Diğerlerinde mecaz anlam vardır."
  },
  {
   "id": "tr2103",
@@ -31542,7 +31542,7 @@
    "Yağmur"
   ],
   "answer": 2,
-  "explanation": "Eylem. Doğru cevap: Çiseliyor."
+  "explanation": "Yüklem, cümlenin işini bildiren “çiseliyor” sözcüğüdür."
  },
  {
   "id": "tr2104",
@@ -31557,7 +31557,7 @@
    "Okula"
   ],
   "answer": 2,
-  "explanation": "-lar eki. Doğru cevap: Okullar."
+  "explanation": "“Okul” sözcüğünün çoğul biçimi “okullar”dır."
  },
  {
   "id": "tr2105",
@@ -31572,7 +31572,7 @@
    "Ayrı"
   ],
   "answer": 1,
-  "explanation": "Hiçbir. Doğru cevap: Bitişik."
+  "explanation": "“Hiçbir” bitişik yazılır."
  },
  {
   "id": "tr2106",
@@ -31602,7 +31602,7 @@
    "Sabırsızlıkla beklemek"
   ],
   "answer": 4,
-  "explanation": "Özlem. Doğru cevap: Sabırsızlıkla beklemek."
+  "explanation": "“Dört gözle beklemek”, sabırsızlıkla beklemek demektir."
  },
  {
   "id": "tr2108",
@@ -31617,7 +31617,7 @@
    "Üzülmek"
   ],
   "answer": 2,
-  "explanation": "Kabul. Doğru cevap: Onaylamak."
+  "explanation": "“Kafa sallamak”, başı sallayarak onaylamak demektir."
  },
  {
   "id": "tr2109",
@@ -31632,7 +31632,7 @@
    "Beğenmemek"
   ],
   "answer": 4,
-  "explanation": "Küçümsemek. Doğru cevap: Beğenmemek."
+  "explanation": "“Burun kıvırmak”, beğenmemek, küçümsemek demektir."
  },
  {
   "id": "tr2110",
@@ -31647,7 +31647,7 @@
    "Tatlı sözle ikna etmeye çalışmak"
   ],
   "answer": 4,
-  "explanation": "İkna. Doğru cevap: Tatlı sözle ikna etmeye çalışmak."
+  "explanation": "“Dil dökmek”, tatlı sözlerle ikna etmeye çalışmak demektir."
  },
  {
   "id": "tr2111",
@@ -31662,7 +31662,7 @@
    "Taşımak"
   ],
   "answer": 2,
-  "explanation": "Sevgi. Doğru cevap: Çok değer vermek."
+  "explanation": "“El üstünde tutmak”, çok değer vermek demektir."
  },
  {
   "id": "tr2112",
@@ -31677,7 +31677,7 @@
    "Yanıcı"
   ],
   "answer": 2,
-  "explanation": "Fiyat. Doğru cevap: Çok pahalı."
+  "explanation": "“Ateş pahası”, çok pahalı demektir."
  },
  {
   "id": "tr2113",
@@ -31692,7 +31692,7 @@
    "Susamak"
   ],
   "answer": 0,
-  "explanation": "Zayıflık. Doğru cevap: Gevşemek, tutumunu bozmak."
+  "explanation": "“Su koyvermek”, gevşemek, tutumunu bozmak demektir."
  },
  {
   "id": "tr2114",
@@ -31722,7 +31722,7 @@
    "Yağmuru"
   ],
   "answer": 0,
-  "explanation": "Tasarruf. Doğru cevap: Küçük birikimlerin büyük sonuç verdiğini."
+  "explanation": "“Damlaya damlaya göl olur”, küçük birikimlerin zamanla büyük sonuç verdiğini anlatır."
  },
  {
   "id": "tr2116",
@@ -31737,7 +31737,7 @@
    "Mevsimi"
   ],
   "answer": 3,
-  "explanation": "Terbiye. Doğru cevap: Eğitimin küçük yaşta verilmesini."
+  "explanation": "“Ağaç yaşken eğilir”, eğitimin küçük yaşta verilmesi gerektiğini vurgular."
  },
  {
   "id": "tr2117",
@@ -31752,7 +31752,7 @@
    "Tembelliği"
   ],
   "answer": 1,
-  "explanation": "İhtiyaç anı. Doğru cevap: Tasarruf etmeyi."
+  "explanation": "“Sakla samanı gelir zamanı”, tasarruf etmeyi öğütler."
  },
  {
   "id": "tr2118",
@@ -31767,7 +31767,7 @@
    "Kavgayı"
   ],
   "answer": 0,
-  "explanation": "İşbirliği. Doğru cevap: Dayanışmayı."
+  "explanation": "“Bir elin nesi var, iki elin sesi var”, dayanışmanın gücünü vurgular."
  },
  {
   "id": "tr2119",
