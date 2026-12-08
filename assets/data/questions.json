@@ -158802,7 +158802,7 @@
    "Granit"
   ],
   "answer": 0,
-  "explanation": "Çözünme. Doğru cevap: Kalkerli (karstik)."
+  "explanation": "Mağaralar, kireç taşı gibi suda çözünen kayaçların bulunduğu kalkerli (karstik) arazilerde oluşur."
  },
  {
   "id": "sb2046",
@@ -158847,7 +158847,7 @@
    "Yardang"
   ],
   "answer": 3,
-  "explanation": "Kıyı. Doğru cevap: Falez (yalıyar)."
+  "explanation": "Dalgaların kıyıyı aşındırmasıyla oluşan dik yamaçlara falez (yalıyar) denir."
  },
  {
   "id": "sb2049",
@@ -158862,7 +158862,7 @@
    "Kum tepesi (kumul)"
   ],
   "answer": 4,
-  "explanation": "Kum. Doğru cevap: Kum tepesi (kumul)."
+  "explanation": "Rüzgârın taşıdığı kumu biriktirmesiyle kum tepeleri (kumullar) oluşur."
  },
  {
   "id": "sb2050",
@@ -158877,7 +158877,7 @@
    "Avrupa"
   ],
   "answer": 2,
-  "explanation": "Büyük çöl. Doğru cevap: Sahra (Afrika)."
+  "explanation": "Dünyadaki sıcak çöllerin en genişi, Kuzey Afrika'daki Sahra Çölü'dür."
  },
  {
   "id": "sb2051",
@@ -158892,7 +158892,7 @@
    "Atatürk"
   ],
   "answer": 0,
-  "explanation": "Kızılırmak. Doğru cevap: Hirfanlı."
+  "explanation": "Hirfanlı Barajı, Kızılırmak üzerinde kurulmuştur."
  },
  {
   "id": "sb2052",
@@ -158907,7 +158907,7 @@
    "Fırat"
   ],
   "answer": 4,
-  "explanation": "Elazığ. Doğru cevap: Fırat."
+  "explanation": "Keban Barajı Fırat Nehri üzerindedir ve Elazığ sınırlarındadır."
  },
  {
   "id": "sb2053",
@@ -158922,7 +158922,7 @@
    "Kaynak"
   ],
   "answer": 4,
-  "explanation": "Pınar. Doğru cevap: Kaynak."
+  "explanation": "Yer altı suyunun yeryüzüne çıktığı yere kaynak (pınar) denir."
  },
  {
   "id": "sb2054",
@@ -158937,7 +158937,7 @@
    "Mağara"
   ],
   "answer": 1,
-  "explanation": "Jeotermal. Doğru cevap: Kaplıca."
+  "explanation": "Yer altından sıcak su çıkan yerlere kaplıca denir; bunlar jeotermal kaynaklardır."
  },
  {
   "id": "sb2055",
@@ -158952,7 +158952,7 @@
    "Su"
   ],
   "answer": 0,
-  "explanation": "Yer içi. Doğru cevap: Yer ısısı."
+  "explanation": "Jeotermal enerji, yerin içindeki ısıdan elde edilir."
  },
  {
   "id": "sb2056",
@@ -158967,7 +158967,7 @@
    "Doğu Anadolu"
   ],
   "answer": 3,
-  "explanation": "Fay hatları. Doğru cevap: Ege."
+  "explanation": "Türkiye'de jeotermal kaynaklar, fay hatlarının yoğun olduğu Ege Bölgesi'nde en çok kullanılır."
  },
  {
   "id": "sb2057",
@@ -158982,7 +158982,7 @@
    "Hiyeroglif"
   ],
   "answer": 4,
-  "explanation": "Resim yazı. Doğru cevap: Hiyeroglif."
+  "explanation": "Eski Mısırlıların yazı sistemi, resimlerden oluşan hiyeroglifdir."
  },
  {
   "id": "sb2058",
@@ -158997,7 +158997,7 @@
    "Hiyeroglif"
   ],
   "answer": 1,
-  "explanation": "Mezopotamya. Doğru cevap: Çivi yazısı."
+  "explanation": "Sümerler, Mezopotamya'da kil tabletlere yazılan çivi yazısını kullandı."
  },
  {
   "id": "sb2059",
@@ -159012,7 +159012,7 @@
    "Maden"
   ],
   "answer": 2,
-  "explanation": "İlk dönem. Doğru cevap: Paleolitik (Eski Taş)."
+  "explanation": "Tarih öncesi çağların ilk dönemi Paleolitik'tir (Eski Taş Çağı)."
  },
  {
   "id": "sb2060",
@@ -159042,7 +159042,7 @@
    "Tunç"
   ],
   "answer": 1,
-  "explanation": "Konya. Doğru cevap: Neolitik."
+  "explanation": "Konya'daki Çatalhöyük, Neolitik (Yeni Taş) Çağ'a ait bir yerleşim yeridir."
  },
  {
   "id": "sb2062",
@@ -159057,7 +159057,7 @@
    "Muğla"
   ],
   "answer": 0,
-  "explanation": "Ege kıyısı. Doğru cevap: Çanakkale."
+  "explanation": "Truva (Troya) antik kenti Çanakkale ilimizdedir."
  },
  {
   "id": "sb2063",
@@ -159072,7 +159072,7 @@
    "Aydın"
   ],
   "answer": 1,
-  "explanation": "Selçuk. Doğru cevap: İzmir."
+  "explanation": "Efes antik kenti İzmir'in Selçuk ilçesindedir."
  },
  {
   "id": "sb2064",
@@ -159087,7 +159087,7 @@
    "Adıyaman"
   ],
   "answer": 4,
-  "explanation": "Kommagene. Doğru cevap: Adıyaman."
+  "explanation": "Nemrut Dağı'ndaki Kommagene heykelleri Adıyaman ilimizdedir."
  },
  {
   "id": "sb2065",
@@ -159117,7 +159117,7 @@
    "Augustus"
   ],
   "answer": 1,
-  "explanation": "Efsane. Doğru cevap: Romulus."
+  "explanation": "Roma'nın kurucusu olarak efsanelerde Romulus anılır."
  },
  {
   "id": "sb2067",
@@ -159132,7 +159132,7 @@
    "Augustus"
   ],
   "answer": 4,
-  "explanation": "MÖ 27. Doğru cevap: Augustus."
+  "explanation": "Roma'nın ilk imparatoru MÖ 27'de unvanı alan Augustus'tur."
  },
  {
   "id": "sb2068",
@@ -159147,7 +159147,7 @@
    "Sezar"
   ],
   "answer": 2,
-  "explanation": "313. Doğru cevap: Konstantin."
+  "explanation": "Hıristiyanlığı serbest bırakan Milano Fermanı 313'te Roma İmparatoru Konstantin döneminde çıkarıldı."
  },
  {
   "id": "sb2069",
@@ -159177,7 +159177,7 @@
    "İngiltere"
   ],
   "answer": 4,
-  "explanation": "1215. Doğru cevap: İngiltere."
+  "explanation": "Magna Carta 1215'te İngiltere'de imzalandı; kralın yetkilerini sınırlayan ilk belgelerden biridir."
  },
  {
   "id": "sb2071",
@@ -159192,7 +159192,7 @@
    "Ticaret azalması"
   ],
   "answer": 2,
-  "explanation": "Yeni yollar. Doğru cevap: Sömürgeciliğin gelişmesi."
+  "explanation": "Coğrafi Keşifler sonucunda Avrupalı devletler yeni toprakları ele geçirdi ve sömürgecilik gelişti."
  },
  {
   "id": "sb2072",
@@ -159222,7 +159222,7 @@
    "İnsanı ve aklı"
   ],
   "answer": 4,
-  "explanation": "Hümanizm. Doğru cevap: İnsanı ve aklı."
+  "explanation": "Rönesans felsefesi insanı ve aklı ön plana çıkarır; bu anlayışa hümanizm denir."
  },
  {
   "id": "sb2074",
@@ -159237,7 +159237,7 @@
    "Doğayı yalnız"
   ],
   "answer": 2,
-  "explanation": "İnsan. Doğru cevap: İnsanı."
+  "explanation": "Hümanizm insanı merkeze alan düşünce akımıdır."
  },
  {
   "id": "sb2075",
@@ -159267,7 +159267,7 @@
    "Devlete yalnız"
   ],
   "answer": 3,
-  "explanation": "Fakirler. Doğru cevap: İhtiyaç sahiplerine."
+  "explanation": "Zekât, dinen zengin sayılanların malından ihtiyaç sahiplerine verdiği ibadettir."
  },
  {
   "id": "sb2077",
@@ -159282,7 +159282,7 @@
    "Yatsı ile sabah"
   ],
   "answer": 0,
-  "explanation": "Gün boyu. Doğru cevap: İmsak ile akşam."
+  "explanation": "Oruç, imsak vaktinden akşam (iftar) vaktine kadar tutulur."
  },
  {
   "id": "sb2078",
@@ -159312,7 +159312,7 @@
    "Yosemite"
   ],
   "answer": 3,
-  "explanation": "Venezuela. Doğru cevap: Angel."
+  "explanation": "Dünyanın en yüksek şelalesi Venezuela'daki Angel Şelalesi'dir."
  },
  {
   "id": "sb2080",
@@ -159327,7 +159327,7 @@
    "Anadolu"
   ],
   "answer": 3,
-  "explanation": "Büyük. Doğru cevap: Arap Yarımadası."
+  "explanation": "Dünyanın en büyük yarımadası Arap Yarımadası'dır."
  },
  {
   "id": "sb2081",
@@ -159342,7 +159342,7 @@
    "Kapadokya"
   ],
   "answer": 3,
-  "explanation": "Asya'da. Doğru cevap: Anadolu."
+  "explanation": "Türkiye'nin Asya'daki bölümü, üç tarafı denizlerle çevrili olduğundan yarımada olan Anadolu'dur."
  },
  {
   "id": "sb2082",
@@ -159357,7 +159357,7 @@
    "Sahra"
   ],
   "answer": 2,
-  "explanation": "Soğuk çöl. Doğru cevap: Antarktika."
+  "explanation": "Yağış miktarı çok az olduğundan Antarktika, kutuplar dahil dünyanın en büyük (soğuk) çölüdür."
  },
  {
   "id": "sb2083",
@@ -159387,7 +159387,7 @@
    "İsveç"
   ],
   "answer": 3,
-  "explanation": "Balkan. Doğru cevap: Bulgaristan."
+  "explanation": "Bulgaristan, Balkan Yarımadası'nda yer alan bir ülkedir."
  },
  {
   "id": "sb2085",
@@ -159402,7 +159402,7 @@
    "Japonya"
   ],
   "answer": 3,
-  "explanation": "Orta Doğu. Doğru cevap: Ürdün."
+  "explanation": "Ürdün, Orta Doğu'da yer alan bir ülkedir."
  },
  {
   "id": "sb2086",
@@ -159432,7 +159432,7 @@
    "İspanyolca"
   ],
   "answer": 2,
-  "explanation": "Mandarin. Doğru cevap: Çince."
+  "explanation": "Dünyada en çok kişinin ana dili olarak konuştuğu dil Çince'dir (Mandarin)."
  },
  {
   "id": "sb2088",
@@ -159447,7 +159447,7 @@
    "Cenevre"
   ],
   "answer": 2,
-  "explanation": "ABD. Doğru cevap: New York."
+  "explanation": "Birleşmiş Milletler'in merkezi ABD'nin New York kentindedir."
  },
  {
   "id": "sb2089",
@@ -159462,7 +159462,7 @@
    "Brüksel"
   ],
   "answer": 4,
-  "explanation": "Belçika. Doğru cevap: Brüksel."
+  "explanation": "Avrupa Birliği'nin merkezi sayılan kent Belçika'nın başkenti Brüksel'dir."
  },
  {
   "id": "sb2090",
@@ -159477,7 +159477,7 @@
    "NATO"
   ],
   "answer": 1,
-  "explanation": "Kurucu üye. Doğru cevap: Birleşmiş Milletler."
+  "explanation": "Türkiye, 1945'te Birleşmiş Milletler'in kurucu üyeleri arasında yer aldı."
  },
  {
   "id": "sb2091",
@@ -159492,7 +159492,7 @@
    "Renk"
   ],
   "answer": 2,
-  "explanation": "Işın açısı. Doğru cevap: Enlem."
+  "explanation": "İklimin en önemli belirleyicisi enlemdir; çünkü Güneş ışınlarının geliş açısı enleme göre değişir."
  },
  {
   "id": "sb2092",
@@ -159507,7 +159507,7 @@
    "Kutup kuşağı"
   ],
   "answer": 4,
-  "explanation": "Kutuplar. Doğru cevap: Kutup kuşağı."
+  "explanation": "Dünyanın en soğuk iklimi, Güneş ışınlarının çok eğik geldiği kutup kuşağında görülür."
  },
  {
   "id": "sb2093",
@@ -159522,7 +159522,7 @@
    "634-644"
   ],
   "answer": 2,
-  "explanation": "İlk halife. Doğru cevap: 632-634."
+  "explanation": "Hz. Ebubekir'in halifeliği 632-634 yılları arasındadır; ilk halifedir."
  },
  {
   "id": "sb2094",
@@ -159552,7 +159552,7 @@
    "Muaviye"
   ],
   "answer": 1,
-  "explanation": "Yemame. Doğru cevap: Hz. Ebubekir."
+  "explanation": "Kur'an-ı Kerim ilk kez Yemame Savaşı'ndan sonra Hz. Ebubekir döneminde bir araya toplandı."
  },
  {
   "id": "sb2096",
@@ -159582,7 +159582,7 @@
    "Hz. Osman"
   ],
   "answer": 2,
-  "explanation": "656. Doğru cevap: Hz. Ali."
+  "explanation": "Cemel Vakası 656'da Hz. Ali'nin halifeliği döneminde yaşandı."
  },
  {
   "id": "sb2098",
@@ -159597,7 +159597,7 @@
    "Arapça'yı resmi dil yaptı"
   ],
   "answer": 4,
-  "explanation": "Devlet dili. Doğru cevap: Arapça'yı resmi dil yaptı."
+  "explanation": "Emevi halifesi Abdülmelik, Arapça'yı devletin resmi dili yaptı."
  },
  {
   "id": "sb2099",
@@ -159612,7 +159612,7 @@
    "Malazgirt"
   ],
   "answer": 3,
-  "explanation": "751. Doğru cevap: Talas."
+  "explanation": "751 Talas Savaşı'ndan sonra Türkler Müslümanlarla yakınlaştı ve İslam'ı kabul etmeye başladı."
  },
  {
   "id": "sb2100",
@@ -159642,7 +159642,7 @@
    "Nureddin"
   ],
   "answer": 3,
-  "explanation": "Eyyubiler. Doğru cevap: Selahaddin Eyyubi."
+  "explanation": "Mısır'da Eyyubi Devleti'ni Selahaddin Eyyubi kurdu."
  },
  {
   "id": "sb2102",
@@ -159657,7 +159657,7 @@
    "Miryokefalon"
   ],
   "answer": 1,
-  "explanation": "1260. Doğru cevap: Ayn-ı Calut."
+  "explanation": "Memlük komutanları Kutuz ve Baybars, 1260'ta Ayn-ı Calut Savaşı'nda Moğolları yendi."
  },
  {
   "id": "sb2103",
@@ -159687,7 +159687,7 @@
    "Defterdar"
   ],
   "answer": 4,
-  "explanation": "Maliye. Doğru cevap: Defterdar."
+  "explanation": "Osmanlı'da devletin vergi ve maliye işlerinden sorumlu görevli defterdardır."
  },
  {
   "id": "sb2105",
@@ -159702,7 +159702,7 @@
    "Nişancı"
   ],
   "answer": 1,
-  "explanation": "Denizci. Doğru cevap: Kaptan-ı Derya."
+  "explanation": "Osmanlı donanmasının komutanı kaptan-ı derya unvanını taşır."
  },
  {
   "id": "sb2106",
@@ -159717,7 +159717,7 @@
    "Nazır"
   ],
   "answer": 2,
-  "explanation": "Hoca. Doğru cevap: Müderris."
+  "explanation": "Osmanlı medreselerinde ders veren öğretmene müderris denir."
  },
  {
   "id": "sb2107",
@@ -159732,7 +159732,7 @@
    "Nazır"
   ],
   "answer": 0,
-  "explanation": "Yargı. Doğru cevap: Kadı."
+  "explanation": "Osmanlı'da şehirlerde adalet işlerine kadılar bakardı."
  },
  {
   "id": "sb2108",
@@ -159777,7 +159777,7 @@
    "İngiltere"
   ],
   "answer": 2,
-  "explanation": "Esinlenme. Doğru cevap: İsviçre."
+  "explanation": "Türk Medeni Kanunu, 1926'da İsviçre Medeni Kanunu esas alınarak hazırlandı."
  },
  {
   "id": "sb2111",
@@ -159792,7 +159792,7 @@
    "İtalya"
   ],
   "answer": 4,
-  "explanation": "Alınmıştır. Doğru cevap: İtalya."
+  "explanation": "1926'da kabul edilen Türk Ceza Kanunu İtalya'dan alındı."
  },
  {
   "id": "sb2112",
@@ -159807,7 +159807,7 @@
    "İtalya"
   ],
   "answer": 2,
-  "explanation": "Alınmıştır. Doğru cevap: Almanya."
+  "explanation": "1926'da kabul edilen Ticaret Kanunu Almanya'dan alındı."
  },
  {
   "id": "sb2113",
@@ -159822,7 +159822,7 @@
    "Fizik yalnız"
   ],
   "answer": 0,
-  "explanation": "Önermeler. Doğru cevap: Mantık."
+  "explanation": "Aristoteles mantık biliminin kurucusudur; doğru düşünmenin kurallarını sistemleştirmiştir."
  },
  {
   "id": "sb2114",
@@ -159852,7 +159852,7 @@
    "İbn-i Sina"
   ],
   "answer": 4,
-  "explanation": "Kanun. Doğru cevap: İbn-i Sina."
+  "explanation": "“El-Kanun fi't-Tıb” adlı tıp eserini İbn-i Sina yazmıştır."
  },
  {
   "id": "sb2116",
@@ -159867,7 +159867,7 @@
    "Gazali"
   ],
   "answer": 3,
-  "explanation": "Şifa. Doğru cevap: İbn-i Sina."
+  "explanation": "“Şifa” adlı felsefe eserini İbn-i Sina yazmıştır."
  },
  {
   "id": "sb2117",
@@ -159882,7 +159882,7 @@
    "Mirac ve Hicri"
   ],
   "answer": 0,
-  "explanation": "İki bayram. Doğru cevap: Ramazan ve Kurban."
+  "explanation": "İslam'da iki bayram vardır: Ramazan Bayramı ve Kurban Bayramı."
  },
  {
   "id": "sb2118",
@@ -159897,7 +159897,7 @@
    "Teravih"
   ],
   "answer": 3,
-  "explanation": "Cemaatle. Doğru cevap: Cuma namazı."
+  "explanation": "Cuma günü cemaatle kılınan ortak ibadet cuma namazıdır."
  },
  {
   "id": "sb2119",
@@ -159912,7 +159912,7 @@
    "Kars"
   ],
   "answer": 2,
-  "explanation": "Otomotiv. Doğru cevap: Bursa."
+  "explanation": "Bursa, Türkiye'nin önemli otomotiv sanayi merkezlerinden biridir."
  },
  {
   "id": "sb2120",
@@ -159927,7 +159927,7 @@
    "Kütahya"
   ],
   "answer": 4,
-  "explanation": "Çini. Doğru cevap: Kütahya."
+  "explanation": "Kütahya, çini, seramik ve cam sanayisiyle ünlüdür."
  },
  {
   "id": "sb2121",
