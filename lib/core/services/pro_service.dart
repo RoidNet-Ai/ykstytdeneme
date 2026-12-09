@@ -62,10 +62,26 @@ class ProService {
     } catch (_) {}
   }
 
+  /// Test hook: replaces the store call, including for the timeout test.
+  @visibleForTesting
+  static Future<Offering?> Function()? offeringOverride;
+
+  /// Never waits on the store forever: a stalled RevenueCat call gives up
+  /// after this, so onboarding and the paywall can carry on.
+  static const Duration storeTimeout = Duration(seconds: 5);
+
   static Future<Offering?> offering(String id) async {
+    final override = offeringOverride;
+    if (override != null) {
+      try {
+        return await override().timeout(storeTimeout);
+      } catch (_) {
+        return null;
+      }
+    }
     if (!_supported || !IAPConfig.isConfigured) return null;
     try {
-      final o = await Purchases.getOfferings();
+      final o = await Purchases.getOfferings().timeout(storeTimeout);
       return id == IAPConfig.offeringDefault ? o.current : o.all[id];
     } catch (_) {
       return null;
