@@ -5,6 +5,9 @@ on:
       lang:
         description: en, ar or tr
         default: en
+      device:
+        description: both, phone or pad
+        default: both
 jobs:
   shots:
     runs-on: macos-latest
@@ -23,7 +26,7 @@ jobs:
           flutter pub get
       - name: Block ad hosts
         run: |
-          sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n" >> /etc/hosts'
+          sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n127.0.0.1 api.revenuecat.com\n" >> /etc/hosts'
       - name: Capture
         env:
           LANG_CODE: ${{ github.event.inputs.lang || 'en' }}
@@ -34,6 +37,7 @@ jobs:
           echo "phone=$PHONE pad=$PAD lang=$LANG_CODE"
           for entry in "phone:$PHONE" "pad:$PAD"; do
             kind=${entry%%:*}; UDID=${entry#*:}
+            if [ "${{ github.event.inputs.device || 'both' }}" != "both" ] && [ "${{ github.event.inputs.device }}" != "$kind" ]; then continue; fi
             xcrun simctl boot "$UDID" || true
             sleep 25
             if [ "$LANG_CODE" != "en" ]; then
@@ -44,7 +48,11 @@ jobs:
               xcrun simctl boot "$UDID" || true
               sleep 40
             fi
-            perl -e 'alarm 1200; exec @ARGV' flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR=/tmp/shots/${kind}_${LANG_CODE} || echo "FAILED $kind"
+            perl -e 'alarm 1200; exec @ARGV' flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR=/tmp/shots/${kind}_${LANG_CODE} || {
+              echo "RETRY $kind"
+              sleep 15
+              perl -e 'alarm 1200; exec @ARGV' flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR=/tmp/shots/${kind}_${LANG_CODE} || echo "FAILED $kind"
+            }
             xcrun simctl shutdown "$UDID" || true
           done
           find /tmp/shots -name '*.png' | sort
