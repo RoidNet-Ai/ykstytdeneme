@@ -114,6 +114,7 @@ void main() {
       final x = _n.subtract(Duration(days: ago));
       return '${x.year.toString().padLeft(4, '0')}-${x.month.toString().padLeft(2, '0')}-${x.day.toString().padLeft(2, '0')}';
     }
+    final sp = await SharedPreferences.getInstance();
     await sp.setBool('onboarded', true);
     await sp.setInt('daily_goal', 40);
     await sp.setString('exam_date', _d(-21));
