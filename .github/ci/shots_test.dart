@@ -1,4 +1,6 @@
+import 'dart:convert';
 import 'dart:io';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -45,6 +47,17 @@ Offset? goButton(WidgetTester t) {
       if (best == null || c.dy > best.dy) best = c;
     } catch (_) {}
   }
+  if (best != null) return best;
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? '').trim().toLowerCase();
+    if (s.isEmpty || s == 'back' || s == 'skip' || s == 'geri' || s.startsWith('skip')) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy > size.height * 0.85 && c.dy < size.height - 4 && (best == null || c.dx > best.dx)) best = c;
+    } catch (_) {}
+  }
   return best;
 }
 
@@ -61,10 +74,12 @@ void main() {
       File('$dirPath/${(++n).toString().padLeft(2, '0')}.png').writeAsBytesSync(bytes);
     }
 
+    final sp = await SharedPreferences.getInstance();
+    
     await app.main();
     await pumpFor(t, 7000);
     var steps = 0;
-    while (steps < 10 && bottomIcons(t).length < 3) {
+    while (steps < 10 && bottomIcons(t).length < 2) {
       final p = goButton(t);
       if (p == null) break;
       await t.tapAt(p);
@@ -73,7 +88,7 @@ void main() {
     }
     await shot();
     final tabs = bottomIcons(t);
-    if (tabs.length >= 3) {
+    if (tabs.length >= 2) {
       for (final p in tabs) {
         if (n >= 6) break;
         await t.tapAt(p);
