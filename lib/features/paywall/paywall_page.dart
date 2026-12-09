@@ -16,9 +16,19 @@ enum PaywallSource { firstOpen, result, limit, locked, settings, welcome }
 /// when the store is unreachable (or keys are absent) the plans are hidden
 /// instead of showing invented prices.
 class PaywallPage extends StatefulWidget {
-  const PaywallPage({super.key, this.source = PaywallSource.settings});
+  const PaywallPage({
+    super.key,
+    this.source = PaywallSource.settings,
+    this.previewPlans,
+    this.previewAdRemoval,
+  });
 
   final PaywallSource source;
+
+  /// Test/review hooks: render these offerings instead of loading from
+  /// RevenueCat. Null in production.
+  final Offering? previewPlans;
+  final Offering? previewAdRemoval;
 
   /// Opens the paywall. Resolves to true when the user ends up with Pro.
   static Future<bool> show(BuildContext context,
@@ -72,8 +82,10 @@ class _PaywallPageState extends State<PaywallPage> {
   }
 
   Future<void> _load() async {
-    final plans = await ProService.offering(IAPConfig.offeringDefault);
-    final ads = await ProService.offering(IAPConfig.offeringAdRemoval);
+    final plans = widget.previewPlans ??
+        await ProService.offering(IAPConfig.offeringDefault);
+    final ads = widget.previewAdRemoval ??
+        await ProService.offering(IAPConfig.offeringAdRemoval);
     final welcome = await ProService.offering(IAPConfig.offeringWelcome);
     if (!mounted) return;
     final shown = widget.source == PaywallSource.welcome ? welcome : plans;
