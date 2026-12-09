@@ -2,8 +2,10 @@ import '../../core/widgets/native_ad_card.dart';
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/config/app_config.dart';
+import '../../core/services/ad_service.dart';
 import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
 import '../../core/models/question.dart';
@@ -37,6 +39,7 @@ class QuizPage extends StatefulWidget {
 
 class _QuizPageState extends State<QuizPage> {
   int _index = 0;
+  int _bonus = 0;
   final Map<int, int> _chosen = {};
   bool _revealed = false;
   Timer? _timer;
@@ -47,6 +50,9 @@ class _QuizPageState extends State<QuizPage> {
 
   @override
   void initState() {
+    AdPracticeBonus.of().then((b) {
+      if (mounted) setState(() => _bonus = b);
+    });
     super.initState();
     _secondsLeft = (widget.examMinutes ?? 0) * 60;
     final r = widget.resume;
@@ -100,6 +106,58 @@ class _QuizPageState extends State<QuizPage> {
     PaywallPage.show(context, source: PaywallSource.limit);
   }
 
+  /// The daily free-practice limit is a Pro boundary, and the video is the way
+  /// past it without Pro: ten more answers today, the same thing the video on the topic list gives, so a video never means two different things.
+  Future<void> _offerExtra(int option) async {
+    final choice = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Günlük ücretsiz soru bitti'),
+        content: const Text(
+            'Bugün için ücretsiz soru hakkın doldu. Bir video izleyip 10 soru daha açabilirsin.'),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.of(ctx).pop('later'),
+              child: const Text('Şimdi değil')),
+          TextButton(
+              onPressed: () => Navigator.of(ctx).pop('pro'),
+              child: const Text('Pro\'yu gör')),
+          FilledButton(
+              onPressed: () => Navigator.of(ctx).pop('ad'),
+              child: const Text('Video izle, 10 soru daha')),
+        ],
+      ),
+    );
+    if (!mounted || choice == null || choice == 'later') return;
+    if (choice == 'pro') {
+      _offerPro();
+      return;
+    }
+    var earned = false;
+    AdService.showRewarded(
+      onReward: () => earned = true,
+      onClosed: () async {
+        if (!earned) {
+          if (mounted) {
+            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                content: Text('Soru açılmadı: reklam tamamlanmadı.')));
+          }
+          return;
+        }
+        await AdPracticeBonus.grant(10);
+        final b = await AdPracticeBonus.of();
+        if (!mounted) return;
+        setState(() => _bonus = b);
+        _pick(option);
+      },
+      onFailed: () {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+            content: Text('Reklam şu anda hazır değil. Birazdan tekrar dene.')));
+      },
+    );
+  }
+
   void _pick(int option) {
     if (_exam) {
       setState(() => _chosen[_index] = option);
@@ -109,9 +167,8 @@ class _QuizPageState extends State<QuizPage> {
     if (_revealed) return;
     final store = AppScope.of(context);
     if (!ProService.isPro &&
-        store.practiceToday >=
-            AppConfig.freePracticePerDay) {
-      _offerPro();
+        store.practiceToday >= AppConfig.freePracticePerDay + _bonus) {
+      _offerExtra(option);
       return;
     }
     setState(() {
@@ -442,5 +499,35 @@ class _BottomBar extends StatelessWidget {
         ),
       ),
     );
+  }
+}
+
+/// Extra practice bought with a video: ten more answers today, reset daily.
+/// Only ever granted on the rewarded SDK's reward callback, never on show.
+class AdPracticeBonus {
+  static const _dayKey = 'yk_bonus_day';
+  static const _countKey = 'yk_bonus';
+
+  static String _today() {
+    final n = DateTime.now();
+    return '${n.year}-${n.month}-${n.day}';
+  }
+
+  /// Extra answers granted today.
+  static Future<int> of() async {
+    final p = await SharedPreferences.getInstance();
+    if (p.getString(_dayKey) != _today()) return 0;
+    return p.getInt(_countKey) ?? 0;
+  }
+
+  /// Grants [n] extra answers for today and returns the new total.
+  static Future<int> grant(int n) async {
+    final p = await SharedPreferences.getInstance();
+    final cur =
+        p.getString(_dayKey) == _today() ? (p.getInt(_countKey) ?? 0) : 0;
+    final next = cur + n;
+    await p.setString(_dayKey, _today());
+    await p.setInt(_countKey, next);
+    return next;
   }
 }
