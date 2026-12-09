@@ -108,7 +108,28 @@ void main() {
       debugPrint('SHOT $n $label');
     }
 
-    final sp = await SharedPreferences.getInstance();
+    // Fixture: a plausible used device, for screenshots only. Never runs in a real install.
+    final _n = DateTime.now();
+    String _d(int ago) {
+      final x = _n.subtract(Duration(days: ago));
+      return '${x.year.toString().padLeft(4, '0')}-${x.month.toString().padLeft(2, '0')}-${x.day.toString().padLeft(2, '0')}';
+    }
+    await sp.setBool('onboarded', true);
+    await sp.setInt('daily_goal', 20);
+    await sp.setString('exam_date', _d(-21));
+    await sp.setString('progress_v1', jsonEncode({
+      'last': {'tr001': true, 'tr002': true, 'tr003': true, 'tr004': true, 'tr005': true, 'tr006': true, 'tr007': true, 'tr008': true, 'tr009': true, 'tr010': true, 'tr011': true, 'tr012': true, 'mt001': true, 'mt002': true, 'mt003': true, 'mt004': true, 'mt005': true, 'mt006': true, 'mt007': true, 'mt008': true, 'mt009': true, 'mt010': true, 'mt011': true, 'mt012': true, 'sb001': true, 'sb002': true, 'sb003': true, 'sb004': true, 'sb005': true, 'sb006': true, 'sb007': true, 'sb008': true, 'sb009': true, 'sb010': true, 'sb011': true, 'sb012': true, 'fn001': false, 'fn002': false, 'fn003': false, 'fn004': false, 'fn005': false, 'fn006': false, 'fn007': false, 'fn008': false},
+      'answered': 44,
+      'correct': 36,
+      'daily': {_d(0): 22, _d(1): 18, _d(2): 27, _d(3): 14, _d(4): 21, _d(5): 16, _d(6): 25},
+      'practiceDaily': {_d(0): 22, _d(1): 18},
+      'due': {'fn001': [0, _d(0)], 'fn002': [0, _d(1)], 'fn003': [0, _d(2)], 'fn004': [0, _d(0)], 'fn005': [0, _d(1)]},
+      'denemeler': [
+        {'date': '${_d(1)}T19:20:00.000', 'd': 58, 'y': 8, 'b': 0, 's': {'turkce': [16, 2, 0], 'matematik': [14, 2, 0], 'sosyal': [14, 2, 0], 'fen': [14, 2, 0]}, 'm': 4},
+        {'date': '${_d(3)}T19:20:00.000', 'd': 51, 'y': 12, 'b': 4, 's': {'turkce': [15, 3, 1], 'matematik': [12, 3, 1], 'sosyal': [12, 3, 1], 'fen': [12, 3, 1]}, 'm': 3},
+        {'date': '${_d(6)}T19:20:00.000', 'd': 44, 'y': 16, 'b': 4, 's': {'turkce': [11, 4, 1], 'matematik': [11, 4, 1], 'sosyal': [11, 4, 1], 'fen': [11, 4, 1]}},
+      ],
+    }));
     
     await app.main();
     await pumpFor(t, 7000);
