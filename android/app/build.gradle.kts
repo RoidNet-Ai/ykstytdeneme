@@ -56,7 +56,11 @@ android {
         // AdMob app id: Google's public test id unless the pipeline passes
         // -PADMOB_APP_ID_ANDROID=ca-app-pub-xxxx~yyyy (real id, release only).
         val admobTestId = "ca-app-pub-3940256099942544~3347511713"
-        val admobAppId = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?) ?: admobTestId
+        // takeIf, not ?:: a property that arrives as an empty string is treated as
+        // missing, because "?: " alone only fires on null and let "" through, which
+        // made MobileAds throw at start before any app code ran.
+        val admobAppId = (project.findProperty("ADMOB_APP_ID_ANDROID") as String?)
+            ?.takeIf { it.isNotEmpty() } ?: admobTestId
         // No `profile {}` block: AGP 9's new DSL removed that build type.
         // Profile builds inherit the release placeholder below.
         debug {
@@ -64,6 +68,16 @@ android {
         }
         release {
             manifestPlaceholders["admobApplicationId"] = admobAppId
+            // A release build must not ship an empty or Google-test AdMob app id.
+            // An empty id throws at MobileAds init before any app code runs, and the
+            // test id earns nothing while looking like it works. Fail the build here.
+            if (gradle.startParameter.taskNames.any { it.contains("elease") } &&
+                (admobAppId.isBlank() || admobAppId == admobTestId)
+            ) {
+                throw GradleException(
+                    "Release build refused: AdMob app id resolves to '" + admobAppId + "'"
+                )
+            }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
