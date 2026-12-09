@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/models/question.dart';
+import '../../core/services/ad_service.dart';
 import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
 import '../../core/store/progress_store.dart';
@@ -21,7 +23,47 @@ class TopicListPage extends StatelessWidget {
       );
 }
 
-/// Topic rows with per-topic progress. Reused by the Konular tab.
+/// Questions one completed rewarded video adds to a topic.
+const int kAdQuestionsPerVideo = 10;
+
+/// Per-day rewarded unlocks: each completed opt-in rewarded video opens
+/// [kAdQuestionsPerVideo] more questions in one topic until local midnight,
+/// capped at that topic's paid questions, so the video can never open a
+/// whole topic. Same shape as the other question-bank apps.
+class AdTopicUnlocks {
+  static const _dayKey = 'yk_unlock_topic_day';
+
+  static String _key(String topic) => 'yk_unlock_topic_$topic';
+
+  static String _today() {
+    final n = DateTime.now();
+    return '${n.year}-${n.month}-${n.day}';
+  }
+
+  /// Questions unlocked today in [topic].
+  static Future<int> of(String topic) async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getString(_dayKey) != _today()) return 0;
+    return prefs.getInt(_key(topic)) ?? 0;
+  }
+
+  /// Grants up to [n] unlocks for today, capped at [cap] (the topic's paid
+  /// questions); returns the number actually granted.
+  static Future<int> grant(String topic, int n, int cap) async {
+    if (cap <= 0) return 0;
+    final prefs = await SharedPreferences.getInstance();
+    final cur = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_key(topic)) ?? 0)
+        : 0;
+    final add = n.clamp(0, cap - cur);
+    if (add > 0) {
+      await prefs.setString(_dayKey, _today());
+      await prefs.setInt(_key(topic), cur + add);
+    }
+    return add;
+  }
+}
+
 class TopicList extends StatelessWidget {
   const TopicList({super.key, required this.subject});
   final Subject subject;
@@ -32,9 +74,32 @@ class TopicList extends StatelessWidget {
     final bank = AppScope.bankOf(context);
     final color = AppColors.subjectColor(context, subject);
     final all = bank.ofSubject(subject);
+    final topics = bank.topics(subject);
+    final freeTotal = topics.fold<int>(
+        0,
+        (sum, topic) =>
+            sum +
+            AppConfig.freeCountForTopic(bank.ofTopic(subject, topic).length));
+    final paidTotal = all.length - freeTotal;
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
       children: [
+        if (!ProService.isPro)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
+            child: Row(
+              children: [
+                Icon(Icons.lock_outline, size: 16, color: color),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    'Ücretsiz $freeTotal soru · Pro ile $paidTotal soru',
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ),
+              ],
+            ),
+          ),
         Card(
           child: ListTile(
             contentPadding:
@@ -60,7 +125,7 @@ class TopicList extends StatelessWidget {
           ),
         ),
         const SectionTitle('Konular'),
-        for (final topic in bank.topics(subject)) ...[
+        for (final topic in topics) ...[
           _TopicRow(
             subject: subject,
             topic: topic,
@@ -81,7 +146,7 @@ class TopicList extends StatelessWidget {
   }
 }
 
-class _TopicRow extends StatelessWidget {
+class _TopicRow extends StatefulWidget {
   const _TopicRow({
     required this.subject,
     required this.topic,
@@ -97,17 +162,77 @@ class _TopicRow extends StatelessWidget {
   final Color color;
 
   @override
+  State<_TopicRow> createState() => _TopicRowState();
+}
+
+class _TopicRowState extends State<_TopicRow> {
+  int _unlocked = 0;
+
+  int get _base => AppConfig.freeCountForTopic(widget.questions.length);
+
+  int get _freeLimit => (_base + _unlocked).clamp(0, widget.questions.length);
+
+  int get _locked => widget.questions.length - _freeLimit;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final u = await AdTopicUnlocks.of(widget.topic);
+    if (mounted) setState(() => _unlocked = u);
+  }
+
+  /// Strictly opt-in rewarded ad: the unlock is granted only on the SDK
+  /// reward callback, never on show or dismiss.
+  void _watchAd() {
+    var earned = false;
+    AdService.showRewarded(
+      onReward: () => earned = true,
+      onClosed: () async {
+        if (!earned) {
+          if (mounted) {
+            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                content: Text('Soru açılmadı: reklam tamamlanmadı.')));
+          }
+          return;
+        }
+        final granted = await AdTopicUnlocks.grant(
+            widget.topic, kAdQuestionsPerVideo, widget.questions.length - _base);
+        await _load();
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content: Text(granted > 0
+                ? 'Bu konuda $granted soru daha açıldı, bugün için.'
+                : 'Bu konunun tüm soruları bugün için açık.')));
+      },
+      onFailed: () {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+            content: Text('Reklam şu anda hazır değil. Birazdan tekrar dene.')));
+      },
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final done = questions.where((q) => store.lastResult(q.id) == true).length;
+    final done = widget.questions
+        .where((q) => widget.store.lastResult(q.id) == true)
+        .length;
+    final showBoundary = !ProService.isPro && _locked > 0;
+    final freeSuffix =
+        ProService.isPro ? '' : ' · ilk $_freeLimit ücretsiz';
     return Card(
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
         onTap: () => TopicList._start(
             context,
-            topic,
-            ProService.isPro
-                ? questions
-                : questions.take(AppConfig.freeCountForTopic(questions.length)).toList()),
+            widget.topic,
+            ProService.isPro || _locked <= 0
+                ? widget.questions
+                : widget.questions.take(_freeLimit).toList()),
         child: Padding(
           padding: const EdgeInsets.all(16),
           child: Row(
@@ -117,7 +242,7 @@ class _TopicRow extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      topic,
+                      widget.topic,
                       style: Theme.of(context)
                           .textTheme
                           .titleSmall
@@ -125,16 +250,47 @@ class _TopicRow extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      ProService.isPro
-                          ? '$done / ${questions.length} doğru'
-                          : '$done / ${questions.length} doğru · ilk ${AppConfig.freeCountForTopic(questions.length)} ücretsiz',
+                      '$done / ${widget.questions.length} doğru$freeSuffix',
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 8),
                     ProgressBar(
-                      value: questions.isEmpty ? 0 : done / questions.length,
-                      color: color,
+                      value: widget.questions.isEmpty
+                          ? 0
+                          : done / widget.questions.length,
+                      color: widget.color,
                     ),
+                    if (showBoundary) ...[
+                      const SizedBox(height: 8),
+                      Row(
+                        children: [
+                          Icon(Icons.lock_outline_rounded,
+                              size: 14,
+                              color: Theme.of(context)
+                                  .colorScheme
+                                  .onSurfaceVariant),
+                          const SizedBox(width: 4),
+                          Expanded(
+                            child: Text(
+                              '$_locked soru kilitli',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(
+                                      color: Theme.of(context)
+                                          .colorScheme
+                                          .onSurfaceVariant),
+                            ),
+                          ),
+                          TextButton.icon(
+                            onPressed: _watchAd,
+                            icon: const Icon(Icons.play_circle_outline_rounded,
+                                size: 18),
+                            label: const Text('+$kAdQuestionsPerVideo soru'),
+                          ),
+                        ],
+                      ),
+                    ],
                   ],
                 ),
               ),
