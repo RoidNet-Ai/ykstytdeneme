@@ -1,5 +1,3 @@
-import 'package:shared_preferences/shared_preferences.dart';
-import '../../core/services/ad_service.dart';
 import '../../core/widgets/native_ad_card.dart';
 import 'dart:async';
 
@@ -50,9 +48,6 @@ class _QuizPageState extends State<QuizPage> {
   @override
   void initState() {
     super.initState();
-    _bonus().then((b) {
-      if (mounted) setState(() => _dailyBonus = b);
-    });
     _secondsLeft = (widget.examMinutes ?? 0) * 60;
     final r = widget.resume;
     if (r != null) {
@@ -98,84 +93,11 @@ class _QuizPageState extends State<QuizPage> {
     return '$m:$s';
   }
 
-  int _dailyBonus = 0;
-
-  static const _bonusDayKey = 'yk_practice_bonus_day';
-  static const _bonusKey = 'yk_practice_bonus';
-
-  String _today() {
-    final n = DateTime.now();
-    return '${n.year}-${n.month}-${n.day}';
-  }
-
-  Future<int> _bonus() async {
-    final prefs = await SharedPreferences.getInstance();
-    if (prefs.getString(_bonusDayKey) != _today()) return 0;
-    return prefs.getInt(_bonusKey) ?? 0;
-  }
-
-  Future<void> _grantBonus() async {
-    final prefs = await SharedPreferences.getInstance();
-    final b = prefs.getString(_bonusDayKey) == _today()
-        ? (prefs.getInt(_bonusKey) ?? 0)
-        : 0;
-    await prefs.setString(_bonusDayKey, _today());
-    await prefs.setInt(_bonusKey, b + 10);
-  }
-
-  Future<void> _offerLimitChoices() async {
-    final choice = await showDialog<String>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Günlük ücretsiz sınır doldu'),
-        content: const Text(
-            'Bugün 10 soru daha çözmek için kısa bir reklam izleyebilir ya da sınırsız çalışma için Pro\'ya geçebilirsin.'),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(ctx).pop('later'),
-            child: const Text('Şimdi değil'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(ctx).pop('pro'),
-            child: const Text('Pro'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(ctx).pop('ad'),
-            child: const Text('+10 için reklam izle'),
-          ),
-        ],
-      ),
-    );
-    if (!mounted || choice == null || choice == 'later') return;
-    if (choice == 'pro') {
-      PaywallPage.show(context, source: PaywallSource.limit);
-      return;
-    }
-    // Strictly opt-in rewarded ad: +10 answers granted only on the SDK
-    // reward callback, never on show or dismiss.
-    var earned = false;
-    AdService.showRewarded(
-      onReward: () {
-        earned = true;
-        _grantBonus();
-      },
-      onClosed: () async {
-        if (!mounted) return;
-        if (earned) {
-          final b = await _bonus();
-          if (mounted) setState(() => _dailyBonus = b);
-        } else {
-          PaywallPage.show(context, source: PaywallSource.limit);
-        }
-      },
-      onFailed: () {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-              content:
-                  Text('Reklam şu anda hazır değil. Birazdan tekrar dene.')));
-        }
-      },
-    );
+  /// The daily free-practice limit is a Pro boundary. The rewarded video now
+  /// lives on the topic list, where one video means 10 more questions in that
+  /// topic for the day, so a video never means two different things.
+  void _offerPro() {
+    PaywallPage.show(context, source: PaywallSource.limit);
   }
 
   void _pick(int option) {
@@ -188,8 +110,8 @@ class _QuizPageState extends State<QuizPage> {
     final store = AppScope.of(context);
     if (!ProService.isPro &&
         store.practiceToday >=
-            AppConfig.freePracticePerDay + _dailyBonus) {
-      _offerLimitChoices();
+            AppConfig.freePracticePerDay) {
+      _offerPro();
       return;
     }
     setState(() {
