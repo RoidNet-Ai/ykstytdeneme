@@ -14,13 +14,9 @@ class AppConfig {
   /// Free tier: the first 30% of every topic stays free (at least the first
   /// 20 questions; the whole topic when it is smaller). Pro opens the full
   /// bank with no daily limit.
-  static const double freeFractionPerTopic = 0.30;
-  static const int freeMinPerTopic = 20;
-  static int freeCountForTopic(int topicSize) {
-    final byFraction = (topicSize * freeFractionPerTopic).floor();
-    final n = byFraction > freeMinPerTopic ? byFraction : freeMinPerTopic;
-    return n > topicSize ? topicSize : n;
-  }
+  static const int freeQuestionsPerTopic = 100;
+  static int freeCountForTopic(int topicSize) =>
+      topicSize < freeQuestionsPerTopic ? topicSize : freeQuestionsPerTopic;
 
   static const int freePracticePerDay = 25;
 
