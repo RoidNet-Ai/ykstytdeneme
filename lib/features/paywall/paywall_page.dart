@@ -339,16 +339,22 @@ class _PaywallPageState extends State<PaywallPage> {
               child: const Text('Satın alımları geri yükle'),
             ),
             const SizedBox(height: 8),
-            Text(
-              'Abonelik, dönem bitiminden en az 24 saat önce iptal edilmezse '
-              'seçtiğin süreyle ve aynı ücretle otomatik yenilenir. Ödeme, satın '
-              'alma onayında Apple Kimliği veya Google Play hesabından tahsil edilir. '
-              'Aboneliği istediğin zaman mağaza hesabının abonelik ayarlarından '
-              '(Google Play: Ödemeler ve abonelikler; App Store: Apple Kimliği, Abonelikler) '
-              'iki dokunuşla iptal edebilirsin; iptal edersen dönem sonuna kadar Pro kalır. Geliştirmeye destek paketi tek seferlik '
-              'bir satın alımdır ve yenilenmez.',
-              style: Theme.of(context).textTheme.bodySmall,
-            ),
+            // A lifetime buyer must never be told the purchase renews.
+            if (_selected?.packageType != PackageType.lifetime)
+              Text(
+                'Abonelik, dönem bitiminden en az 24 saat önce iptal edilmezse '
+                'seçtiğin süreyle ve aynı ücretle otomatik yenilenir. Ödeme, satın '
+                'alma onayında Apple Kimliği veya Google Play hesabından tahsil edilir. '
+                'Aboneliği istediğin zaman mağaza hesabının abonelik ayarlarından '
+                '(Google Play: Ödemeler ve abonelikler; App Store: Apple Kimliği, Abonelikler) '
+                'iki dokunuşla iptal edebilirsin; iptal edersen dönem sonuna kadar Pro kalır.',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            if (_selected?.packageType == PackageType.lifetime)
+              Text(
+                'Geliştirmeye destek paketi tek seferlik bir satın alımdır ve yenilenmez.',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
             const SizedBox(height: 8),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
