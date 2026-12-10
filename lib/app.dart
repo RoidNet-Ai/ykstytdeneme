@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'core/config/app_config.dart';
+import 'core/l10n/strings.dart';
 import 'core/models/question.dart';
 import 'core/store/progress_store.dart';
 import 'core/theme/app_theme.dart';
@@ -74,6 +75,7 @@ class _AppShellState extends State<AppShell> {
   @override
   Widget build(BuildContext context) {
     final store = AppScope.of(context);
+    final t = S(store.lang);
     if (!store.onboarded) {
       return OnboardingPage(onDone: store.completeOnboarding);
     }
@@ -101,9 +103,9 @@ class _AppShellState extends State<AppShell> {
         _lastBack = now;
         ScaffoldMessenger.of(context)
           ..hideCurrentSnackBar()
-          ..showSnackBar(const SnackBar(
-            content: Text('Çıkmak için tekrar geri bas'),
-            duration: Duration(seconds: 2),
+          ..showSnackBar(SnackBar(
+            content: Text(t.t('cikmak_icin_geri')),
+            duration: const Duration(seconds: 2),
           ));
       },
       child: Scaffold(
@@ -114,31 +116,31 @@ class _AppShellState extends State<AppShell> {
         bottomNavigationBar: NavigationBar(
           selectedIndex: _tab,
           onDestinationSelected: _goTo,
-          destinations: const [
+          destinations: [
             NavigationDestination(
-              icon: Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home_rounded),
-              label: 'Ana Sayfa',
+              icon: const Icon(Icons.home_outlined),
+              selectedIcon: const Icon(Icons.home_rounded),
+              label: t.t('ana_sayfa'),
             ),
             NavigationDestination(
-              icon: Icon(Icons.menu_book_outlined),
-              selectedIcon: Icon(Icons.menu_book_rounded),
-              label: 'Konular',
+              icon: const Icon(Icons.menu_book_outlined),
+              selectedIcon: const Icon(Icons.menu_book_rounded),
+              label: t.t('konular_tab'),
             ),
             NavigationDestination(
-              icon: Icon(Icons.timer_outlined),
-              selectedIcon: Icon(Icons.timer_rounded),
-              label: 'Deneme',
+              icon: const Icon(Icons.timer_outlined),
+              selectedIcon: const Icon(Icons.timer_rounded),
+              label: t.t('deneme_tab'),
             ),
             NavigationDestination(
-              icon: Icon(Icons.insights_outlined),
-              selectedIcon: Icon(Icons.insights_rounded),
-              label: 'İstatistik',
+              icon: const Icon(Icons.insights_outlined),
+              selectedIcon: const Icon(Icons.insights_rounded),
+              label: t.t('istatistik'),
             ),
             NavigationDestination(
-              icon: Icon(Icons.settings_outlined),
-              selectedIcon: Icon(Icons.settings_rounded),
-              label: 'Ayarlar',
+              icon: const Icon(Icons.settings_outlined),
+              selectedIcon: const Icon(Icons.settings_rounded),
+              label: t.t('ayarlar_tab'),
             ),
           ],
         ),

@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/config/app_config.dart';
+import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
+
+import '../../core/config/app_config.dart';
 
 String formatDate(DateTime d) => '${d.day}.${d.month}.${d.year}';
 
@@ -12,15 +14,19 @@ Future<void> pickExamDate(BuildContext context, ProgressStore store) async {
   final year = await showDialog<int>(
     context: context,
     builder: (c) => SimpleDialog(
-      title: const Text('Hangi yıl sınava giriyorsun?'),
+      title: Text(S(AppScope.of(context).lang).t('hangi_yil')),
       children: [
         for (final y in [now.year, now.year + 1, now.year + 2])
           SimpleDialogOption(
             onPressed: () => Navigator.pop(c, y),
             child: Text(
               AppConfig.officialTytDates[y] != null
-                  ? '$y (ÖSYM: ${formatDate(AppConfig.officialTytDates[y]!)})'
-                  : '$y (ÖSYM tarihi henüz yok, sen gir)',
+                  ? S(AppScope.of(context).lang).f('osym_tarihli', {
+                      'y': '$y',
+                      'd': formatDate(AppConfig.officialTytDates[y]!),
+                    })
+                  : S(AppScope.of(context).lang)
+                      .f('osym_tarihi_yok', {'y': '$y'}),
             ),
           ),
       ],
@@ -34,7 +40,8 @@ Future<void> pickExamDate(BuildContext context, ProgressStore store) async {
   }
   final d = await showDatePicker(
     context: context,
-    helpText: '$year sınav tarihini gir',
+    helpText:
+        S(AppScope.of(context).lang).f('sinav_tarihini_gir', {'y': '$year'}),
     initialDate: DateTime(year, 6, 20),
     firstDate: now,
     lastDate: DateTime(now.year + 4, 12, 31),

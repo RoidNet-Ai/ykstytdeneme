@@ -162,6 +162,12 @@ const kTr = <String, String>{
   'cikmak_icin_geri': 'Çıkmak için tekrar geri bas',
   'basla': 'Başla',
   'ileri': 'İleri',
+  'ana_sayfa': 'Ana Sayfa',
+  'konular_tab': 'Konular',
+  'deneme_tab': 'Deneme',
+  'ayarlar_tab': 'Ayarlar',
+  'hangi_yil': 'Hangi yıl sınava giriyorsun?',
+  'gizlilik_yuklenemedi': 'Gizlilik seçenekleri yüklenemedi.',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -311,6 +317,12 @@ const kAr = <String, String>{
   'cikmak_icin_geri': 'اضغط رجوع مرة أخرى للخروج',
   'basla': 'ابدأ',
   'ileri': 'التالي',
+  'ana_sayfa': 'الرئيسية',
+  'konular_tab': 'المواضيع',
+  'deneme_tab': 'اختبار',
+  'ayarlar_tab': 'الإعدادات',
+  'hangi_yil': 'في أي سنة ستقدم الامتحان؟',
+  'gizlilik_yuklenemedi': 'تعذّر تحميل خيارات الخصوصية.',
 };
 
 /// English text for the keys in [kTr].
@@ -460,6 +472,12 @@ const kEn = <String, String>{
   'cikmak_icin_geri': 'Press back again to leave',
   'basla': 'Start',
   'ileri': 'Next',
+  'ana_sayfa': 'Home',
+  'konular_tab': 'Topics',
+  'deneme_tab': 'Exam',
+  'ayarlar_tab': 'Settings',
+  'hangi_yil': 'Which year are you taking the exam?',
+  'gizlilik_yuklenemedi': 'The privacy options could not load.',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -522,6 +540,9 @@ const kTrFmt = <String, String>{
   'deneme_ucretsiz_kural': 'Ücretsizde günde 1 deneme, Pro ile sınırsız',
   'deneme_satir': '{c} doğru, {w} yanlış, {b} boş',
   'yanlis_bekleyen': '{n} soru seni bekliyor',
+  'osym_tarihi_yok': '{y} (ÖSYM tarihi henüz yok, sen gir)',
+  'osym_tarihli': '{y} (ÖSYM: {d})',
+  'sinav_tarihini_gir': '{y} sınav tarihini gir',
 };
 
 const kArFmt = <String, String>{
@@ -583,6 +604,9 @@ const kArFmt = <String, String>{
   'deneme_ucretsiz_kural': 'مجانًا اختبار واحد يوميًا، ومع Pro بلا حدود',
   'deneme_satir': '{c} صحيح، {w} خطأ، {b} فارغ',
   'yanlis_bekleyen': '{n} سؤالًا في انتظارك',
+  'osym_tarihi_yok': '{y} (لا يوجد تاريخ ÖSYM بعد، أدخله بنفسك)',
+  'osym_tarihli': '{y} (ÖSYM: {d})',
+  'sinav_tarihini_gir': 'أدخل تاريخ امتحان {y}',
 };
 
 const kEnFmt = <String, String>{
@@ -644,6 +668,9 @@ const kEnFmt = <String, String>{
   'deneme_ucretsiz_kural': 'Free: 1 mock exam a day. With Pro: unlimited',
   'deneme_satir': '{c} correct, {w} wrong, {b} blank',
   'yanlis_bekleyen': '{n} questions are waiting',
+  'osym_tarihi_yok': '{y} (no ÖSYM date yet, enter it yourself)',
+  'osym_tarihli': '{y} (ÖSYM: {d})',
+  'sinav_tarihini_gir': 'Enter the {y} exam date',
 };
 
 
