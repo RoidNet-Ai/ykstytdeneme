@@ -83,7 +83,8 @@ class SettingsPage extends StatelessWidget {
                       await store.setDailyGoal(v.first);
                       if (store.reminderOn) {
                         await ReminderService.instance
-                            .scheduleDaily(store.reminderMinutes, v.first);
+                            .scheduleDaily(store.reminderMinutes, v.first,
+                                lang: store.lang);
                       }
                     },
                   ),
@@ -126,7 +127,8 @@ class SettingsPage extends StatelessWidget {
                       if (!ok) return;
                       await store.setReminder(true);
                       await ReminderService.instance
-                          .scheduleDaily(store.reminderMinutes, store.dailyGoal);
+                          .scheduleDaily(store.reminderMinutes, store.dailyGoal,
+                              lang: store.lang);
                     } else {
                       await store.setReminder(false);
                       await ReminderService.instance.cancel();
@@ -148,7 +150,7 @@ class SettingsPage extends StatelessWidget {
                       final m = t.hour * 60 + t.minute;
                       await store.setReminder(true, m);
                       await ReminderService.instance
-                          .scheduleDaily(m, store.dailyGoal);
+                          .scheduleDaily(m, store.dailyGoal, lang: store.lang);
                     },
                   ),
               ],

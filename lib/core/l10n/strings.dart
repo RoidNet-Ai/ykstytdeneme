@@ -168,6 +168,9 @@ const kTr = <String, String>{
   'ayarlar_tab': 'Ayarlar',
   'hangi_yil': 'Hangi yıl sınava giriyorsun?',
   'gizlilik_yuklenemedi': 'Gizlilik seçenekleri yüklenemedi.',
+  'hatirlatici_baslik': 'Bugünün TYT planı hazır',
+  'hatirlatici_kanal': 'Günlük çalışma hatırlatıcısı',
+  'hatirlatici_kanal_alt': 'Günde bir kez çalışma ve tekrar hatırlatması.',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -323,6 +326,9 @@ const kAr = <String, String>{
   'ayarlar_tab': 'الإعدادات',
   'hangi_yil': 'في أي سنة ستقدم الامتحان؟',
   'gizlilik_yuklenemedi': 'تعذّر تحميل خيارات الخصوصية.',
+  'hatirlatici_baslik': 'خطة TYT اليوم جاهزة',
+  'hatirlatici_kanal': 'تذكير الدراسة اليومي',
+  'hatirlatici_kanal_alt': 'تذكير مرة واحدة يوميًا بالدراسة والمراجعة.',
 };
 
 /// English text for the keys in [kTr].
@@ -478,6 +484,9 @@ const kEn = <String, String>{
   'ayarlar_tab': 'Settings',
   'hangi_yil': 'Which year are you taking the exam?',
   'gizlilik_yuklenemedi': 'The privacy options could not load.',
+  'hatirlatici_baslik': 'Your TYT plan for today is ready',
+  'hatirlatici_kanal': 'Daily study reminder',
+  'hatirlatici_kanal_alt': 'One reminder a day to study and review.',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -543,6 +552,7 @@ const kTrFmt = <String, String>{
   'osym_tarihi_yok': '{y} (ÖSYM tarihi henüz yok, sen gir)',
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': '{y} sınav tarihini gir',
+  'hatirlatici_govde': 'Günlük hedefin {g} soru. Yanlışlarını tekrar etmeyi unutma.',
 };
 
 const kArFmt = <String, String>{
@@ -607,6 +617,7 @@ const kArFmt = <String, String>{
   'osym_tarihi_yok': '{y} (لا يوجد تاريخ ÖSYM بعد، أدخله بنفسك)',
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': 'أدخل تاريخ امتحان {y}',
+  'hatirlatici_govde': 'هدفك اليومي {g} سؤالًا. لا تنسَ مراجعة أخطائك.',
 };
 
 const kEnFmt = <String, String>{
@@ -671,6 +682,7 @@ const kEnFmt = <String, String>{
   'osym_tarihi_yok': '{y} (no ÖSYM date yet, enter it yourself)',
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': 'Enter the {y} exam date',
+  'hatirlatici_govde': 'Your daily goal is {g} questions. Do not forget to review your mistakes.',
 };
 
 
