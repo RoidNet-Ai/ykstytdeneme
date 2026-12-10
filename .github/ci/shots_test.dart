@@ -195,11 +195,19 @@ Offset? bottomButton(WidgetTester t) {
 
 // The result page carries its own title, so the walker looks for that word
 // instead of for a layout.
+// The result page carries its own title, so the walker looks for that word
+// instead of for a layout. The word is the app's, so it is given in every
+// language the capture runs in: Turkish only meant the walker never saw the
+// result page in English or Arabic, and threw on a round that had finished.
+const _resultTitles = ['sonu\u00e7', 'result', '\u0627\u0644\u0646\u062a\u064a\u062c\u0629'];
+
 bool resultsShown(WidgetTester t) {
   for (final e in find.byType(Text).evaluate()) {
     final w = e.widget as Text;
     final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
-    if (s.contains('sonu\u00e7')) return true;
+    for (final k in _resultTitles) {
+      if (s.contains(k)) return true;
+    }
   }
   return false;
 }
