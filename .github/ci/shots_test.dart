@@ -160,23 +160,24 @@ void main() {
     if (tabs.length < 2) {
       throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
     }
+    var tabNo = 0;
     for (final p in tabs) {
       if (n >= 5) break;
       await t.tapAt(p);
       await pumpFor(t, 2500);
-      await shot('tab');
+      await shot('tab${++tabNo}');
     }
     if (tabs.isNotEmpty) {
       await t.tapAt(tabs.first);
       await pumpFor(t, 2000);
     }
     final sc = find.byType(Scrollable);
-    if (sc.evaluate().isNotEmpty && n < 6) {
+    if (sc.evaluate().isNotEmpty && n < 9) {
       await t.drag(sc.first, const Offset(0, -420));
       await pumpFor(t, 1500);
       await shot('scroll');
     }
-    if (n < 6) {
+    if (n < 9) {
       final row = midRow(t);
       if (row != null) {
         debugPrint('STEP row');
