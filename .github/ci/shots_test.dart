@@ -256,7 +256,11 @@ void main() {
         final scaffolds = find.byType(Scaffold).evaluate().length;
         final barriers = find.byType(ModalBarrier).evaluate().length;
         final texts = find.byType(Text).evaluate().take(6).map((e) => (e.widget as Text).data ?? '').where((s) => s.isNotEmpty).join(' | ');
-        debugPrint('BACK tab${tabNo + 1}: left the shell scaffolds=$scaffolds barriers=$barriers top="$texts"');
+        final line = 'BACK tab${tabNo + 1}: left the shell scaffolds=$scaffolds barriers=$barriers top="$texts"';
+        debugPrint(line);
+        try {
+          File('$dirPath/trace.txt').writeAsStringSync('$line\n', mode: FileMode.append);
+        } catch (_) {}
         await t.binding.handlePopRoute();
         await pumpFor(t, 1500);
         continue;
