@@ -347,7 +347,7 @@ class _PaywallPageState extends State<PaywallPage> {
             // A lifetime buyer must never be told the purchase renews.
             if (_selected?.packageType != PackageType.lifetime)
               Text(
-                S(AppScope.of(context).lang).t('abelik_notu'),
+                S(AppScope.of(context).lang).t('abonelik_notu'),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             if (_selected?.packageType == PackageType.lifetime)

@@ -189,7 +189,7 @@ class SettingsPage extends StatelessWidget {
               ),
             ),
           ),
-          const SectionTitle('Uygulama'),
+          SectionTitle(tx.t('uygulama')),
           Card(
             child: Column(
               children: [

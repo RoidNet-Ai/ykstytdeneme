@@ -313,7 +313,7 @@ class _TopicRowState extends State<_TopicRow> {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      S(AppScope.of(context).lang).f('cozulen_dogru', {'d': '$done', 'n': '${widget.questions.length}', 'v': freeSuffix}),
+                      '${S(AppScope.of(context).lang).f('cozulen_dogru', {'d': '$done', 't': '${widget.questions.length}'})}$freeSuffix',
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 8),
