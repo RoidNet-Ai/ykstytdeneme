@@ -47,18 +47,50 @@ class AdTopicUnlocks {
     return prefs.getInt(_key(topic)) ?? 0;
   }
 
-  /// Grants up to [n] unlocks for today, capped at [cap] (the topic's paid
-  /// questions); returns the number actually granted.
+  /// Videos one topic may reward in one day. Without a ceiling a user could
+  /// watch their way through a small topic and never need Pro.
+  static const int kAdGrantsPerTopicPerDay = 3;
+
+  static String _videoKey(String topic) => 'yk_unlock_videos_$topic';
+
+  /// Videos still available today for [topic]. The screen asks this before it
+  /// offers an ad, so no ad ever plays for zero questions.
+  static Future<int> grantsLeft(String topic) async {
+    final prefs = await SharedPreferences.getInstance();
+    final videos = prefs.getString(_dayKey) == _today()
+        ? (prefs.getInt(_videoKey(topic)) ?? 0)
+        : 0;
+    final left = kAdGrantsPerTopicPerDay - videos;
+    return left > 0 ? left : 0;
+  }
+
+  /// Paid questions a video can still open in a topic with [cap] paid
+  /// questions of which [unlocked] are already open today. Zero means an ad
+  /// buys nothing.
+  static int roomFor(int cap, int unlocked) {
+    final limit = cap > 1 ? cap - 1 : 0;
+    final room = limit - unlocked;
+    return room > 0 ? room : 0;
+  }
+
+  /// Grants up to [n] unlocks for today. [cap] is the topic's paid questions;
+  /// one of them always stays locked, so the topic is never fully open without
+  /// Pro, and at most [kAdGrantsPerTopicPerDay] videos count in one topic in
+  /// one day.
   static Future<int> grant(String topic, int n, int cap) async {
     if (cap <= 0) return 0;
     final prefs = await SharedPreferences.getInstance();
-    final cur = prefs.getString(_dayKey) == _today()
-        ? (prefs.getInt(_key(topic)) ?? 0)
-        : 0;
-    final add = n.clamp(0, cap - cur);
+    final fresh = prefs.getString(_dayKey) == _today();
+    final cur = fresh ? (prefs.getInt(_key(topic)) ?? 0) : 0;
+    final videos = fresh ? (prefs.getInt(_videoKey(topic)) ?? 0) : 0;
+    if (videos >= kAdGrantsPerTopicPerDay) return 0;
+    final limit = cap > 1 ? cap - 1 : 0;
+    final room = limit - cur;
+    final add = room <= 0 ? 0 : n.clamp(0, room);
     if (add > 0) {
       await prefs.setString(_dayKey, _today());
       await prefs.setInt(_key(topic), cur + add);
+      await prefs.setInt(_videoKey(topic), videos + 1);
     }
     return add;
   }
@@ -167,6 +199,7 @@ class _TopicRow extends StatefulWidget {
 
 class _TopicRowState extends State<_TopicRow> {
   int _unlocked = 0;
+  int _videosLeft = AdTopicUnlocks.kAdGrantsPerTopicPerDay;
 
   int get _base => AppConfig.freeCountForTopic(widget.questions.length);
 
@@ -182,12 +215,27 @@ class _TopicRowState extends State<_TopicRow> {
 
   Future<void> _load() async {
     final u = await AdTopicUnlocks.of(widget.topic);
-    if (mounted) setState(() => _unlocked = u);
+    final v = await AdTopicUnlocks.grantsLeft(widget.topic);
+    if (mounted) {
+      setState(() {
+        _unlocked = u;
+        _videosLeft = v;
+      });
+    }
   }
 
   /// Strictly opt-in rewarded ad: the unlock is granted only on the SDK
   /// reward callback, never on show or dismiss.
   void _watchAd() {
+    // No ad is shown when the day's bonus is used up or only the last paid
+    // question is left: the user would watch an ad and get nothing.
+    if (_videosLeft <= 0 ||
+        AdTopicUnlocks.roomFor(widget.questions.length - _base, _unlocked) <=
+            0) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+          content: Text('Bugünlük bonus bitti, gece yarısı yenilenir.')));
+      return;
+    }
     var earned = false;
     AdService.showRewarded(
       onReward: () => earned = true,
@@ -282,12 +330,30 @@ class _TopicRowState extends State<_TopicRow> {
                                           .onSurfaceVariant),
                             ),
                           ),
-                          TextButton.icon(
-                            onPressed: _watchAd,
-                            icon: const Icon(Icons.play_circle_outline_rounded,
-                                size: 18),
-                            label: const Text('+$kAdQuestionsPerVideo soru'),
-                          ),
+                          if (_videosLeft > 0 &&
+                              AdTopicUnlocks.roomFor(
+                                      widget.questions.length - _base,
+                                      _unlocked) >
+                                  0)
+                            TextButton.icon(
+                              onPressed: _watchAd,
+                              icon: const Icon(
+                                  Icons.play_circle_outline_rounded,
+                                  size: 18),
+                              label:
+                                  const Text('+$kAdQuestionsPerVideo soru'),
+                            )
+                          else
+                            Text(
+                              'Bugünlük bonus bitti',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(
+                                      color: Theme.of(context)
+                                          .colorScheme
+                                          .onSurfaceVariant),
+                            ),
                         ],
                       ),
                     ],
