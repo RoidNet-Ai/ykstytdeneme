@@ -18,6 +18,16 @@ const _go = [
   '\u0627\u0644\u062a\u0627\u0644\u064a', '\u0645\u062a\u0627\u0628\u0639\u0629', '\u0627\u0628\u062f\u0623', '\u062a\u0645', '\u0645\u0648\u0627\u0641\u0642',
 ];
 
+String pageSig(WidgetTester t) {
+  final parts = <String>[];
+  for (final e in find.byType(Text).evaluate().take(40)) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (s.isNotEmpty) parts.add(s);
+  }
+  return parts.join('|');
+}
+
 List<Offset> bottomIcons(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
   final res = <Offset>[];
@@ -116,6 +126,18 @@ void main() {
       final x = _n.subtract(Duration(days: ago));
       return '${x.year.toString().padLeft(4, '0')}-${x.month.toString().padLeft(2, '0')}-${x.day.toString().padLeft(2, '0')}';
     }
+    // Screens already photographed. A screen captured under one id is never
+    // photographed again under another, so a tap that lands in a nested flow
+    // cannot fill the set with the same screen under different names.
+    final seen = <String>{};
+    Future<bool> shotScreen(String label) async {
+      if (!seen.add(pageSig(t))) {
+        debugPrint('SKIP $label: screen already captured');
+        return false;
+      }
+      await shot(label);
+      return true;
+    }
     final sp = await SharedPreferences.getInstance();
     await sp.setBool('onboarded', true);
     await sp.setInt('daily_goal', 30);
@@ -153,29 +175,33 @@ void main() {
       await pumpFor(t, 2500);
       steps++;
     }
-    await shot('main');
+    await shotScreen('main');
     final tabs = bottomIcons(t);
     // The tab loop is only meaningful on the home screen. If onboarding never
     // finished, fail here instead of photographing the same screen four times.
     if (tabs.length < 2) {
       throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
     }
+    debugPrint('STEP tabs ${tabs.length}');
+    final home = tabs.first;
     var tabNo = 0;
     for (final p in tabs) {
-      if (n >= 5) break;
+      if (n >= 9) break;
+      // Back to the home tab before every tab shot: a tap that lands in a nested
+      // flow would otherwise leave the next tab shot photographing that flow.
+      await t.tapAt(home);
+      await pumpFor(t, 1500);
       await t.tapAt(p);
       await pumpFor(t, 2500);
-      await shot('tab${++tabNo}');
+      if (await shotScreen('tab${tabNo + 1}')) tabNo++;
     }
-    if (tabs.isNotEmpty) {
-      await t.tapAt(tabs.first);
-      await pumpFor(t, 2000);
-    }
+    await t.tapAt(home);
+    await pumpFor(t, 2000);
     final sc = find.byType(Scrollable);
     if (sc.evaluate().isNotEmpty && n < 9) {
       await t.drag(sc.first, const Offset(0, -420));
       await pumpFor(t, 1500);
-      await shot('scroll');
+      await shotScreen('scroll');
     }
     if (n < 9) {
       final row = midRow(t);
@@ -183,7 +209,7 @@ void main() {
         debugPrint('STEP row');
         await t.tapAt(row);
         await pumpFor(t, 2500);
-        await shot('detail');
+        await shotScreen('detail');
       }
     }
   });
