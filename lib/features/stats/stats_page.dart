@@ -1,11 +1,25 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/models/question.dart';
+import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
+
+import '../../core/models/question.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 
-const _days = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+List<String> _days(AppLang l) {
+  const tr = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+  const ar = ['الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
+  const en = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  switch (l) {
+    case AppLang.tr:
+      return tr;
+    case AppLang.ar:
+      return ar;
+    case AppLang.en:
+      return en;
+  }
+}
 
 class StatsPage extends StatelessWidget {
   const StatsPage({super.key});
@@ -22,7 +36,7 @@ class StatsPage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
         children: [
           Text(
-            'İstatistik',
+            S(AppScope.of(context).lang).t('istatistik'),
             style: Theme.of(context)
                 .textTheme
                 .headlineSmall
@@ -34,7 +48,7 @@ class StatsPage extends StatelessWidget {
               Expanded(
                 child: StatTile(
                   value: '${store.answered}',
-                  label: 'çözülen soru',
+                  label: S(AppScope.of(context).lang).t('cozulen_soru'),
                   icon: Icons.edit_note_rounded,
                 ),
               ),
@@ -44,7 +58,7 @@ class StatsPage extends StatelessWidget {
                   value: store.answered == 0
                       ? '–'
                       : '%${(store.accuracy * 100).round()}',
-                  label: 'doğru oranı',
+                  label: S(AppScope.of(context).lang).t('dogru_orani_k'),
                   icon: Icons.check_circle_rounded,
                   color: AppColors.success(context),
                 ),
@@ -53,19 +67,19 @@ class StatsPage extends StatelessWidget {
               Expanded(
                 child: StatTile(
                   value: '${store.streak}',
-                  label: 'gün seri',
+                  label: S(AppScope.of(context).lang).t('gun_seri_k'),
                   icon: Icons.local_fire_department_rounded,
                   color: AppColors.amber,
                 ),
               ),
             ],
           ),
-          const SectionTitle('Derse göre net (son denemeler)'),
+          SectionTitle(S(AppScope.of(context).lang).t('derse_gore_net')),
           for (final sub in Subject.values) ...[
             _NetRow(subject: sub, nets: store.subjectNets(sub)),
             const SizedBox(height: 8),
           ],
-          const SectionTitle('Son 7 gün'),
+          SectionTitle(S(AppScope.of(context).lang).t('son_7_gun')),
           Card(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 12),
@@ -93,7 +107,7 @@ class StatsPage extends StatelessWidget {
                               ),
                             ),
                             const SizedBox(height: 6),
-                            Text(_days[weekday - 1],
+                            Text(_days(AppScope.of(context).lang)[weekday - 1],
                                 style: Theme.of(context).textTheme.labelSmall),
                           ],
                         ),
@@ -104,7 +118,7 @@ class StatsPage extends StatelessWidget {
             ),
           ),
           for (final s in Subject.values) ...[
-            SectionTitle('${s.label} konuları'),
+            SectionTitle(S(AppScope.of(context).lang).f('konulari', {'s': s.label})),
             for (final topic in bank.topics(s)) ...[
               _TopicStat(
                 topic: topic,
@@ -138,7 +152,10 @@ class _TopicStat extends StatelessWidget {
   Widget build(BuildContext context) {
     final seen = questions.where((q) => store.lastResult(q.id) != null).length;
     final right = questions.where((q) => store.lastResult(q.id) == true).length;
-    final text = seen == 0 ? 'Başlamadın' : '$right / $seen doğru';
+    final text = seen == 0
+        ? S(AppScope.of(context).lang).t('baslamadin')
+        : S(AppScope.of(context).lang)
+            .f('konu_dogru_satir', {'d': '$right', 'n': '$seen', 'v': ''});
     return Card(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
@@ -189,7 +206,7 @@ class _NetRow extends StatelessWidget {
             ),
             Expanded(
               child: nets.isEmpty
-                  ? Text('Henüz deneme yok',
+                  ? Text(S(AppScope.of(context).lang).t('henuz_deneme_yok'),
                       style: Theme.of(context).textTheme.bodySmall)
                   : SizedBox(
                       height: 36,

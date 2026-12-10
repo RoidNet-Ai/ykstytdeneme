@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'package:shared_preferences/shared_preferences.dart';
+
+import '../../core/l10n/strings.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/models/question.dart';
@@ -125,7 +128,7 @@ class TopicList extends StatelessWidget {
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
-                    'Ücretsiz $freeTotal soru · Pro ile $paidTotal soru',
+                    S(AppScope.of(context).lang).f('ucretsiz_pro_soru', {'f': '$freeTotal', 'p': '$paidTotal'}),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ),
@@ -137,10 +140,10 @@ class TopicList extends StatelessWidget {
             contentPadding:
                 const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
             leading: Icon(Icons.shuffle_rounded, color: color),
-            title: Text('Tüm ${subject.label} soruları'),
+            title: Text(S(AppScope.of(context).lang).f('tum_sorular_baslik', {'s': subject.label})),
             subtitle: Text(ProService.isPro
-                ? '${all.length} soru, karışık sırayla'
-                : 'Pro ile ${all.length} soru, karışık sırayla'),
+                ? S(AppScope.of(context).lang).f('soru_karisik', {'n': '${all.length}'})
+                : S(AppScope.of(context).lang).f('pro_ile_soru_karisik', {'n': '${all.length}'})),
             trailing: Icon(ProService.isPro
                 ? Icons.chevron_right_rounded
                 : Icons.lock_rounded),
@@ -151,12 +154,12 @@ class TopicList extends StatelessWidget {
                 return;
               }
               if (!context.mounted) return;
-              _start(context, '${subject.label}: karışık',
+              _start(context, S(AppScope.of(context).lang).f('karisik_baslik', {'s': subject.label}),
                   List<Question>.of(all)..shuffle());
             },
           ),
         ),
-        const SectionTitle('Konular'),
+        SectionTitle(S(AppScope.of(context).lang).t('konular')),
         for (final topic in topics) ...[
           _TopicRow(
             subject: subject,
@@ -232,8 +235,8 @@ class _TopicRowState extends State<_TopicRow> {
     if (_videosLeft <= 0 ||
         AdTopicUnlocks.roomFor(widget.questions.length - _base, _unlocked) <=
             0) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-          content: Text('Bugünlük bonus bitti, gece yarısı yenilenir.')));
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+          content: Text(S(AppScope.of(context).lang).t('bonus_bitti_gece'))));
       return;
     }
     var earned = false;
@@ -242,8 +245,8 @@ class _TopicRowState extends State<_TopicRow> {
       onClosed: () async {
         if (!earned) {
           if (mounted) {
-            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                content: Text('Soru açılmadı: reklam tamamlanmadı.')));
+            ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                content: Text(S(AppScope.of(context).lang).t('soru_acilmadi'))));
           }
           return;
         }
@@ -253,13 +256,13 @@ class _TopicRowState extends State<_TopicRow> {
         if (!mounted) return;
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(
             content: Text(granted > 0
-                ? 'Bu konuda $granted soru daha açıldı, bugün için.'
-                : 'Bu konunun tüm soruları bugün için açık.')));
+                ? S(AppScope.of(context).lang).f('bonus_acildi', {'n': '$granted'})
+                : S(AppScope.of(context).lang).t('konu_hepsi_acik'))));
       },
       onFailed: () {
         if (!mounted) return;
-        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-            content: Text('Reklam şu anda hazır değil. Birazdan tekrar dene.')));
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+            content: Text(S(AppScope.of(context).lang).t('reklam_hazir_degil'))));
       },
     );
   }
@@ -271,7 +274,9 @@ class _TopicRowState extends State<_TopicRow> {
         .length;
     final showBoundary = !ProService.isPro && _locked > 0;
     final freeSuffix =
-        ProService.isPro ? '' : ' · ilk $_freeLimit ücretsiz';
+        ProService.isPro
+            ? ''
+            : S(AppScope.of(context).lang).f('ilk_ucretsiz', {'n': '$_freeLimit'});
     return Card(
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
@@ -298,7 +303,7 @@ class _TopicRowState extends State<_TopicRow> {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      '$done / ${widget.questions.length} doğru$freeSuffix',
+                      S(AppScope.of(context).lang).f('cozulen_dogru', {'d': '$done', 'n': '${widget.questions.length}', 'v': freeSuffix}),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 8),
@@ -345,7 +350,7 @@ class _TopicRowState extends State<_TopicRow> {
                               )
                             else
                               Text(
-                                'Bugünlük bonus bitti',
+                                S(AppScope.of(context).lang).t('bonus_bitti'),
                                 style: Theme.of(context)
                                     .textTheme
                                     .bodySmall
