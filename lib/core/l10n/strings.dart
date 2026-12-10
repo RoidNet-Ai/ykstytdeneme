@@ -48,6 +48,24 @@ const kTr = <String, String>{
   'vazgec': 'Vazgeç',
   'hakkinda': 'Hakkında',
   'dil': 'Dil',
+  'gun_seri': 'gün seri',
+  'bugun_cozulen': 'bugün çözülen',
+  'dogru_orani': 'doğru oranı',
+  'derse_gore_calis': 'Derse göre çalış',
+  'hizli_basla': 'Hızlı başla',
+  'bugunun_plani': 'Bugünün planı',
+  'yanlislarim': 'Yanlışlarım',
+  'yanlis_yok': 'Şu an yanlış sorun yok',
+  'karisik_sorular': 'Karışık sorular',
+  'on_karisik_coz': '10 karışık soru çöz',
+  'sinav_tarihin': 'Sınav tarihin',
+  'tarihini_sec': 'Tarihini seç',
+  'yil_sec_alt': 'Yıl seç, ÖSYM tarihi varsa otomatik gelir',
+  'sinav_gunu': 'Sınav günü',
+  'bugunun_tekrari': 'Bugünün tekrarı',
+  'devam_et_baslik': 'Kaldığın yerden devam et',
+  'en_zayif_konun': 'En zayıf konun',
+  'zayif_yok': 'Birkaç soru çözünce zayıf konun burada çıkar',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -84,6 +102,24 @@ const kAr = <String, String>{
   'vazgec': 'إلغاء',
   'hakkinda': 'حول',
   'dil': 'اللغة',
+  'gun_seri': 'يوم متتالٍ',
+  'bugun_cozulen': 'المحلولة اليوم',
+  'dogru_orani': 'نسبة الصواب',
+  'derse_gore_calis': 'ادرس حسب المادة',
+  'hizli_basla': 'ابدأ سريعًا',
+  'bugunun_plani': 'خطة اليوم',
+  'yanlislarim': 'أخطائي',
+  'yanlis_yok': 'لا أسئلة خاطئة الآن',
+  'karisik_sorular': 'أسئلة مختلطة',
+  'on_karisik_coz': 'حل 10 أسئلة مختلطة',
+  'sinav_tarihin': 'تاريخ امتحانك',
+  'tarihini_sec': 'اختر تاريخك',
+  'yil_sec_alt': 'اختر السنة؛ ويأتي تاريخ ÖSYM تلقائيًا إن وُجد',
+  'sinav_gunu': 'يوم الامتحان',
+  'bugunun_tekrari': 'مراجعة اليوم',
+  'devam_et_baslik': 'أكمل من حيث توقفت',
+  'en_zayif_konun': 'أضعف موضوع لديك',
+  'zayif_yok': 'سيظهر أضعف موضوع لديك بعد حل بعض الأسئلة',
 };
 
 /// English text for the keys in [kTr].
@@ -120,6 +156,24 @@ const kEn = <String, String>{
   'vazgec': 'Cancel',
   'hakkinda': 'About',
   'dil': 'Language',
+  'gun_seri': 'day streak',
+  'bugun_cozulen': 'solved today',
+  'dogru_orani': 'accuracy',
+  'derse_gore_calis': 'Study by subject',
+  'hizli_basla': 'Quick start',
+  'bugunun_plani': 'Today\'s plan',
+  'yanlislarim': 'My mistakes',
+  'yanlis_yok': 'No wrong answers right now',
+  'karisik_sorular': 'Mixed questions',
+  'on_karisik_coz': 'Solve 10 mixed questions',
+  'sinav_tarihin': 'Your exam date',
+  'tarihini_sec': 'Choose your date',
+  'yil_sec_alt': 'Pick the year; the ÖSYM date fills in if there is one',
+  'sinav_gunu': 'Exam day',
+  'bugunun_tekrari': 'Today\'s review',
+  'devam_et_baslik': 'Continue where you left off',
+  'en_zayif_konun': 'Your weakest topic',
+  'zayif_yok': 'Your weakest topic shows up here after a few questions',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -128,6 +182,17 @@ const kTrFmt = <String, String>{
       '{app}: TYT Türkçe, Matematik, Sosyal ve Fen soruları, açıklamalı çözümler ve deneme. {url}',
   'hakkinda_metin':
       'Sorular ve açıklamalar bu uygulama için özgün olarak hazırlanmıştır. Sınav yapısı ve tarihler ÖSYM açıklamalarına dayanır. Bu uygulama ÖSYM veya MEB ile bağlantılı değildir. Resmî duyurular için {url} adresine bak.',
+  'bugunun_plani_alt': '{d} / {g} soru, sınav tarihine göre otomatik',
+  'otuz_soru_alt': '30 soru, 35 dakika, net hesabı',
+  'yanlis_coz': '{n} soruyu tekrar çöz',
+  'yks_icin': 'YKS {y} (TYT) için',
+  'gun_kaldi': '{d} gün kaldı',
+  'tarih_ozel_alt': '{d}, senin girdiğin tarih',
+  'tarih_osym_alt': '{d}, ÖSYM takvimi',
+  'cozulen_dogru': '{d} / {t} soru doğru çözüldü',
+  'tekrar_zamani': '{n} soru tekrar zamanı geldi',
+  'devam_et_alt': '{t}, soru {i} / {n}',
+  'zayif_kalic': '{c} (%{p} doğru), şimdi çalış',
 };
 
 const kArFmt = <String, String>{
@@ -136,6 +201,17 @@ const kArFmt = <String, String>{
       '{app}: أسئلة اللغة التركية والرياضيات والاجتماعيات والعلوم لامتحان TYT، مع حلول مشروحة واختبارات تجريبية. {url}',
   'hakkinda_metin':
       'الأسئلة والشروح أُعدّت أصلاً لهذا التطبيق. هيكل الامتحان ومواعيده تستند إلى إعلانات ÖSYM. هذا التطبيق غير مرتبط بـ ÖSYM أو MEB. راجع {url} للإعلانات الرسمية.',
+  'bugunun_plani_alt': '{d} / {g} سؤالًا، تلقائيًا حسب تاريخ الامتحان',
+  'otuz_soru_alt': '30 سؤالًا، 35 دقيقة، بحساب صافٍ',
+  'yanlis_coz': 'أعد حل {n} سؤالًا',
+  'yks_icin': 'لامتحان YKS {y} (TYT)',
+  'gun_kaldi': 'بقي {d} يومًا',
+  'tarih_ozel_alt': '{d}، التاريخ الذي أدخلته',
+  'tarih_osym_alt': '{d}، تقويم ÖSYM',
+  'cozulen_dogru': '{d} من {t} سؤالًا حُلّت صحيحة',
+  'tekrar_zamani': 'حان وقت مراجعة {n} سؤالًا',
+  'devam_et_alt': '{t}، السؤال {i} / {n}',
+  'zayif_kalic': '{c} ({p}% صواب)، ادرس الآن',
 };
 
 const kEnFmt = <String, String>{
@@ -144,6 +220,17 @@ const kEnFmt = <String, String>{
       '{app}: TYT Turkish, Mathematics, Social Sciences and Science questions, explained solutions and mock exams. {url}',
   'hakkinda_metin':
       'The questions and explanations were written originally for this app. The exam structure and dates follow ÖSYM announcements. This app is not affiliated with ÖSYM or MEB. Check {url} for official announcements.',
+  'bugunun_plani_alt': '{d} / {g} questions, set from your exam date',
+  'otuz_soru_alt': '30 questions, 35 minutes, net scoring',
+  'yanlis_coz': 'Redo {n} questions',
+  'yks_icin': 'For YKS {y} (TYT)',
+  'gun_kaldi': '{d} days left',
+  'tarih_ozel_alt': '{d}, the date you entered',
+  'tarih_osym_alt': '{d}, ÖSYM\'s calendar',
+  'cozulen_dogru': '{d} of {t} questions solved correctly',
+  'tekrar_zamani': '{n} questions are due for review',
+  'devam_et_alt': '{t}, question {i} / {n}',
+  'zayif_kalic': '{c} ({p}% correct), study now',
 };
 
 

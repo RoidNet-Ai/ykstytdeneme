@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
+import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
@@ -9,6 +10,8 @@ import '../plan/plan_page.dart';
 import '../quiz/quiz_page.dart';
 import '../settings/exam_date_flow.dart';
 import '../topics/topic_list_page.dart';
+
+S _tx(BuildContext c) => S(AppScope.of(c).lang);
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key, required this.onOpenTab, this.now});
@@ -47,7 +50,7 @@ class HomePage extends StatelessWidget {
               Expanded(
                 child: StatTile(
                   value: '${store.streak}',
-                  label: 'gün seri',
+                  label: _tx(context).t('gun_seri'),
                   icon: Icons.local_fire_department_rounded,
                   color: AppColors.amber,
                 ),
@@ -56,7 +59,7 @@ class HomePage extends StatelessWidget {
               Expanded(
                 child: StatTile(
                   value: '${store.todayCount}',
-                  label: 'bugün çözülen',
+                  label: _tx(context).t('bugun_cozulen'),
                   icon: Icons.today_rounded,
                 ),
               ),
@@ -66,19 +69,19 @@ class HomePage extends StatelessWidget {
                   value: store.answered == 0
                       ? '–'
                       : '%${(store.accuracy * 100).round()}',
-                  label: 'doğru oranı',
+                  label: _tx(context).t('dogru_orani'),
                   icon: Icons.track_changes_rounded,
                   color: AppColors.success(context),
                 ),
               ),
             ],
           ),
-          const SectionTitle('Derse göre çalış'),
+          SectionTitle(_tx(context).t('derse_gore_calis')),
           for (final s in Subject.values) ...[
             _SubjectCard(subject: s),
             const SizedBox(height: 10),
           ],
-          const SectionTitle('Hızlı başla'),
+          SectionTitle(_tx(context).t('hizli_basla')),
           Card(
             child: ListTile(
               contentPadding:
@@ -87,8 +90,11 @@ class HomePage extends StatelessWidget {
                 backgroundColor: scheme.secondaryContainer,
                 child: Icon(Icons.event_note_rounded, color: scheme.onSecondaryContainer),
               ),
-              title: const Text('Bugünün planı'),
-              subtitle: Text('${store.todayCount} / ${store.dailyGoal} soru, sınav tarihine göre otomatik'),
+              title: Text(_tx(context).t('bugunun_plani')),
+              subtitle: Text(_tx(context).f('bugunun_plani_alt', {
+                'd': '${store.todayCount}',
+                'g': '${store.dailyGoal}',
+              })),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
                 builder: (_) => const PlanPage(),
@@ -106,7 +112,7 @@ class HomePage extends StatelessWidget {
                 child: Icon(Icons.timer_rounded, color: scheme.onPrimaryContainer),
               ),
               title: const Text('Mini deneme'),
-              subtitle: const Text('30 soru, 35 dakika, net hesabı'),
+              subtitle: Text(_tx(context).t('otuz_soru_alt')),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => onOpenTab(2),
             ),
@@ -120,11 +126,11 @@ class HomePage extends StatelessWidget {
                 backgroundColor: scheme.errorContainer,
                 child: Icon(Icons.replay_rounded, color: scheme.onErrorContainer),
               ),
-              title: const Text('Yanlışlarım'),
+              title: Text(_tx(context).t('yanlislarim')),
               subtitle: Text(
                 mistakes == 0
-                    ? 'Şu an yanlış sorun yok'
-                    : '$mistakes soruyu tekrar çöz',
+                    ? _tx(context).t('yanlis_yok')
+                    : _tx(context).f('yanlis_coz', {'n': '$mistakes'}),
               ),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
@@ -143,13 +149,13 @@ class HomePage extends StatelessWidget {
                 ..shuffle();
               Navigator.of(context).push(MaterialPageRoute<void>(
                 builder: (_) => QuizPage(
-                  title: 'Karışık sorular',
+                  title: _tx(context).t('karisik_sorular'),
                   questions: qs.take(10).toList(),
                 ),
               ));
             },
             icon: const Icon(Icons.play_arrow_rounded),
-            label: const Text('10 karışık soru çöz'),
+            label: Text(_tx(context).t('on_karisik_coz')),
           ),
         ],
       ),
@@ -165,21 +171,22 @@ class _Countdown extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final tx = _tx(context);
     final d = days;
     final exam = store.examDate;
     final String head;
     final String big;
     final String sub;
     if (d == null || exam == null) {
-      head = 'Sınav tarihin';
-      big = 'Tarihini seç';
-      sub = 'Yıl seç, ÖSYM tarihi varsa otomatik gelir';
+      head = tx.t('sinav_tarihin');
+      big = tx.t('tarihini_sec');
+      sub = tx.t('yil_sec_alt');
     } else {
-      head = 'YKS ${exam.year} (TYT) için';
-      big = d > 0 ? '$d gün kaldı' : 'Sınav günü';
+      head = tx.f('yks_icin', {'y': '${exam.year}'});
+      big = d > 0 ? tx.f('gun_kaldi', {'d': '$d'}) : tx.t('sinav_gunu');
       sub = store.examDateCustom
-          ? '${formatDate(exam)}, senin girdiğin tarih'
-          : '${formatDate(exam)}, ÖSYM takvimi';
+          ? tx.f('tarih_ozel_alt', {'d': formatDate(exam)})
+          : tx.f('tarih_osym_alt', {'d': formatDate(exam)});
     }
     return InkWell(
       borderRadius: BorderRadius.circular(24),
@@ -274,7 +281,10 @@ class _SubjectCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      '$done / ${qs.length} soru doğru çözüldü',
+                      _tx(context).f('cozulen_dogru', {
+                        'd': '$done',
+                        't': '${qs.length}',
+                      }),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 8),
@@ -322,12 +332,12 @@ class _DueCard extends StatelessWidget {
             child: Icon(Icons.event_repeat_rounded,
                 color: scheme.onSecondaryContainer),
           ),
-          title: const Text('Bugünün tekrarı'),
-          subtitle: Text('${qs.length} soru tekrar zamanı geldi'),
+          title: Text(_tx(context).t('bugunun_tekrari')),
+          subtitle: Text(_tx(context).f('tekrar_zamani', {'n': '${qs.length}'})),
           trailing: const Icon(Icons.chevron_right_rounded),
           onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
             builder: (_) => QuizPage(
-              title: 'Bugünün tekrarı',
+              title: _tx(context).t('bugunun_tekrari'),
               questions: qs.take(15).toList(),
             ),
           )),
@@ -365,11 +375,15 @@ class _ResumeCard extends StatelessWidget {
               const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
           leading: Icon(Icons.play_circle_fill_rounded,
               size: 36, color: scheme.onPrimaryContainer),
-          title: Text('Kaldığın yerden devam et',
+          title: Text(_tx(context).t('devam_et_baslik'),
               style: TextStyle(
                   fontWeight: FontWeight.w800,
                   color: scheme.onPrimaryContainer)),
-          subtitle: Text('${sess['title']}, soru $idx / ${qs.length}',
+          subtitle: Text(_tx(context).f('devam_et_alt', {
+            't': '${sess['title']}',
+            'i': '$idx',
+            'n': '${qs.length}',
+          }),
               style: TextStyle(color: scheme.onPrimaryContainer)),
           trailing: const Icon(Icons.chevron_right_rounded),
           onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
@@ -417,10 +431,13 @@ class _WeakTopicCard extends StatelessWidget {
           backgroundColor: scheme.tertiaryContainer,
           child: Icon(Icons.trending_up_rounded, color: scheme.onTertiaryContainer),
         ),
-        title: const Text('En zayıf konun'),
+        title: Text(_tx(context).t('en_zayif_konun')),
         subtitle: Text(w == null
-            ? 'Birkaç soru çözünce zayıf konun burada çıkar'
-            : '${w.$2} (%${(w.$3 * 100).round()} doğru), şimdi çalış'),
+            ? _tx(context).t('zayif_yok')
+            : _tx(context).f('zayif_kalic', {
+                'c': w.$2,
+                'p': '${(w.$3 * 100).round()}',
+              })),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: w == null
             ? null
