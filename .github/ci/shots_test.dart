@@ -172,6 +172,22 @@ Offset? closeIcon(WidgetTester t) {
   return best;
 }
 
+// A frame is a screen of this app, never whatever iOS puts on top of it: a share
+// sheet a row opened was photographed as a store frame. iOS takes the app out of
+// the resumed state while a system sheet is up, so this is visible before the
+// shot. The test cannot dismiss that sheet, so the capture fails and names the
+// screen rather than shipping the sheet as a store image.
+Future<void> requireForeground(WidgetTester t, String label) async {
+  for (var i = 0; i < 5; i++) {
+    final state = WidgetsBinding.instance.lifecycleState;
+    if (state == null || state == AppLifecycleState.resumed) return;
+    await pumpFor(t, 400);
+  }
+  final state = WidgetsBinding.instance.lifecycleState;
+  throw StateError('$label: the app is $state, so a system dialog is on top of it; '
+      'that frame is not a screen of this app and must not be shipped');
+}
+
 // A control of the app's own, found by the words it shows. Used where the label
 // is the only stable thing about it.
 Offset? labelTap(WidgetTester t, List<String> labels) {
