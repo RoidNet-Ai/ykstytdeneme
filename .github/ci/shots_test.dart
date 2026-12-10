@@ -485,7 +485,15 @@ void main() {
         await t.tapAt(nav.first);
         await pumpFor(t, 2000);
       }
-      final start = labelTap(t, const ['kar\u0131\u015f\u0131k soru']);
+      // The label is the app's own words, so it has to be given in every
+      // language the capture runs in. Turkish only meant the English and
+      // Arabic sets never reached the quiz, so a buyer saw no question and
+      // no result page at all.
+      final start = labelTap(t, const [
+        'kar\u0131\u015f\u0131k soru',
+        'mixed question',
+        '\u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
+      ]);
       if (start == null) {
         debugPrint('NOTE answer: no mixed-question button on the home screen');
       } else {
