@@ -347,6 +347,8 @@ const kAr = <String, String>{
   'hatirlatici_kanal_alt': 'تذكير مرة واحدة يوميًا بالدراسة والمراجعة.',
   'bize_yaz': 'راسلنا',
   'mizik_deneme': 'اختبار مصغّر',
+  'kullanim_kosullari': 'شروط الاستخدام',
+
 };
 
 /// English text for the keys in [kTr].
@@ -507,6 +509,8 @@ const kEn = <String, String>{
   'hatirlatici_kanal_alt': 'One reminder a day to study and review.',
   'bize_yaz': 'Write to us',
   'mizik_deneme': 'Mini mock exam',
+  'kullanim_kosullari': 'Terms of use',
+
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -648,6 +652,8 @@ const kArFmt = <String, String>{
   'soru_sayaci': 'السؤال {i} / {n}',
   'kilitli_soru': '{n} سؤالًا مقفل',
   'soru_ekle': '+{n} أسئلة',
+  'cozulen_dogru': '{d} / {t} سؤالًا حُلّت بشكل صحيح',
+
 };
 
 const kEnFmt = <String, String>{
@@ -718,6 +724,8 @@ const kEnFmt = <String, String>{
   'soru_sayaci': 'Question {i} / {n}',
   'kilitli_soru': '{n} questions locked',
   'soru_ekle': '+{n} questions',
+  'cozulen_dogru': '{d} / {t} questions solved correctly',
+
 };
 
 
