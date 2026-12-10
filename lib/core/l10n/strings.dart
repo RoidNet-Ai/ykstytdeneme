@@ -66,6 +66,15 @@ const kTr = <String, String>{
   'devam_et_baslik': 'Kaldığın yerden devam et',
   'en_zayif_konun': 'En zayıf konun',
   'zayif_yok': 'Birkaç soru çözünce zayıf konun burada çıkar',
+  'calisma_planin': 'Çalışma planın',
+  'sinav_tarihi_sec_ana': 'Sınav tarihini ana sayfadan seç',
+  'bugunun_gorevleri': 'Bugünün görevleri',
+  'zayif_konu_bulunamadi': 'Zayıf konu bulunamadı',
+  'plan_kisisellesir': 'Birkaç soru çözünce planın kişiselleşir',
+  'bu_dersin_hepsi_cozuldu': 'Bu dersin tüm soruları çözüldü',
+  'tekrar_yanlislarim': 'Tekrar: Yanlışlarım',
+  'yanlis_yok_kisa': 'Şu an yanlış sorun yok',
+  'plan_alt_not': 'Plan, çözdüğün sorulardan ve sınav tarihinden cihazında hesaplanır. Hatırlatıcıyı Ayarlar bölümünden açabilirsin.',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -120,6 +129,15 @@ const kAr = <String, String>{
   'devam_et_baslik': 'أكمل من حيث توقفت',
   'en_zayif_konun': 'أضعف موضوع لديك',
   'zayif_yok': 'سيظهر أضعف موضوع لديك بعد حل بعض الأسئلة',
+  'calisma_planin': 'خطة دراستك',
+  'sinav_tarihi_sec_ana': 'اختر تاريخ الامتحان من الصفحة الرئيسية',
+  'bugunun_gorevleri': 'مهام اليوم',
+  'zayif_konu_bulunamadi': 'لا موضوع ضعيف',
+  'plan_kisisellesir': 'تتخصّص خطتك بعد حل بعض الأسئلة',
+  'bu_dersin_hepsi_cozuldu': 'حُلّت كل أسئلة هذه المادة',
+  'tekrar_yanlislarim': 'مراجعة: أخطائي',
+  'yanlis_yok_kisa': 'لا أسئلة خاطئة الآن',
+  'plan_alt_not': 'تُحسب الخطة على جهازك من الأسئلة التي حللتها وتاريخ الامتحان. يمكنك تشغيل التذكير من الإعدادات.',
 };
 
 /// English text for the keys in [kTr].
@@ -174,6 +192,15 @@ const kEn = <String, String>{
   'devam_et_baslik': 'Continue where you left off',
   'en_zayif_konun': 'Your weakest topic',
   'zayif_yok': 'Your weakest topic shows up here after a few questions',
+  'calisma_planin': 'Your study plan',
+  'sinav_tarihi_sec_ana': 'Choose the exam date on the home screen',
+  'bugunun_gorevleri': 'Today\'s tasks',
+  'zayif_konu_bulunamadi': 'No weak topic found',
+  'plan_kisisellesir': 'Your plan personalises after a few questions',
+  'bu_dersin_hepsi_cozuldu': 'Every question in this subject is solved',
+  'tekrar_yanlislarim': 'Review: my mistakes',
+  'yanlis_yok_kisa': 'No wrong answers right now',
+  'plan_alt_not': 'The plan is calculated on your device from the questions you solved and your exam date. You can turn the reminder on in Settings.',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -193,6 +220,16 @@ const kTrFmt = <String, String>{
   'tekrar_zamani': '{n} soru tekrar zamanı geldi',
   'devam_et_alt': '{t}, soru {i} / {n}',
   'zayif_kalic': '{c} (%{p} doğru), şimdi çalış',
+  'tyt_gun_var': 'TYT\'ye {d} gün var',
+  'plan_hepsi_bitti': 'Tüm soruları en az bir kez çözdün. Şimdi yanlışlarına ve zayıf konularına dön.',
+  'plan_kalan': 'Henüz çözmediğin {n} soru var. Hepsini bitirmek için günde yaklaşık {need} soru yeter. Günlük hedefin: {goal}.',
+  'bugun_soru': 'Bugün {d} / {g} soru',
+  'zayif_konu': 'Zayıf konu: {c}',
+  'zayif_oran': '%{p} doğru, 10 soru çöz',
+  'yeni_konu': 'Yeni konu: {s}',
+  'yeni_sorular': '{n} yeni soru',
+  'yeni_sorular_baslik': '{s}: yeni sorular',
+  'yanlis_bekliyor': '{n} soru seni bekliyor',
 };
 
 const kArFmt = <String, String>{
@@ -212,6 +249,16 @@ const kArFmt = <String, String>{
   'tekrar_zamani': 'حان وقت مراجعة {n} سؤالًا',
   'devam_et_alt': '{t}، السؤال {i} / {n}',
   'zayif_kalic': '{c} ({p}% صواب)، ادرس الآن',
+  'tyt_gun_var': 'بقي {d} يومًا على TYT',
+  'plan_hepsi_bitti': 'حللت كل الأسئلة مرة واحدة على الأقل. عُد الآن إلى أخطائك ومواضيعك الضعيفة.',
+  'plan_kalan': 'بقي {n} سؤالًا لم تحلها. لحلّها كلها يكفي نحو {need} سؤالًا يوميًا. هدفك اليومي: {goal}.',
+  'bugun_soru': 'اليوم {d} / {g} سؤالًا',
+  'zayif_konu': 'موضوع ضعيف: {c}',
+  'zayif_oran': '{p}% صواب، حل 10 أسئلة',
+  'yeni_konu': 'موضوع جديد: {s}',
+  'yeni_sorular': '{n} أسئلة جديدة',
+  'yeni_sorular_baslik': '{s}: أسئلة جديدة',
+  'yanlis_bekliyor': '{n} سؤالًا في انتظارك',
 };
 
 const kEnFmt = <String, String>{
@@ -231,6 +278,16 @@ const kEnFmt = <String, String>{
   'tekrar_zamani': '{n} questions are due for review',
   'devam_et_alt': '{t}, question {i} / {n}',
   'zayif_kalic': '{c} ({p}% correct), study now',
+  'tyt_gun_var': '{d} days until TYT',
+  'plan_hepsi_bitti': 'You have solved every question at least once. Now go back to your mistakes and weak topics.',
+  'plan_kalan': 'You have {n} questions left. About {need} a day finishes them all. Your daily goal: {goal}.',
+  'bugun_soru': 'Today {d} / {g} questions',
+  'zayif_konu': 'Weak topic: {c}',
+  'zayif_oran': '{p}% correct, solve 10 questions',
+  'yeni_konu': 'New topic: {s}',
+  'yeni_sorular': '{n} new questions',
+  'yeni_sorular_baslik': '{s}: new questions',
+  'yanlis_bekliyor': '{n} questions are waiting',
 };
 
 
