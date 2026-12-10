@@ -2,7 +2,13 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:flutter/material.dart';
+// The app builds its widgets from package:material_ui, a re-hosted copy of the
+// Material library. Its InkWell, FilledButton, NavigationBar and Scaffold are
+// different classes from package:flutter/material.dart's even though they have
+// the same names, so a find.byType against the flutter copy matches nothing and
+// the finder falls back to pixels without saying so. The capture imports the
+// library the app itself imports, so a type finder matches the widgets on screen.
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:yks_tyt_deneme/main.dart' as app;
@@ -394,7 +400,11 @@ void main() {
     debugPrint('STEP tabs ${tabs.length}');
     final home = tabs.first;
     var tabNo = 0;
-    for (final p in tabs) {
+    // The first destination is home, which is the frame 'main' already holds: on
+    // the device pass the home tab came back identical to main on all three
+    // tries. Walking it again spends a frame on a screen the set already has,
+    // and the set is eight, so the tabs start at the second destination.
+    for (final p in tabs.skip(1)) {
       if (n >= 9) break;
       // Back to the home tab before every tab shot: a tap that lands in a nested
       // flow would otherwise leave the next tab shot photographing that flow.

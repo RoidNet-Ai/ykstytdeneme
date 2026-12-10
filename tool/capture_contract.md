@@ -83,8 +83,22 @@ key or an unsupplied placeholder or a key in both the plain and the formatted
 table, 2 when the table file is missing. A test that only checks that ar and en
 cover tr passes while the code invents a key that prints its own name on screen.
 
+## 9. A type finder resolves through the library the app imports
+
+The app builds its widgets from `package:material_ui`, a re-hosted copy of the
+Material library, so its `InkWell`, `FilledButton`, `NavigationBar` and
+`Scaffold` are different classes from `package:flutter/material.dart`'s even
+though the names are the same. A `find.byType` written against the flutter copy
+matches nothing and returns null, and the walker then falls back to pixels or
+skips the screen without saying so. Two device passes threw "the quiz opened but
+showed no answer option to tap" for exactly this reason: the options were on
+screen the whole time. The capture imports the library the app imports, and when
+an app re-hosts a widget library the capture imports that one too. A type finder
+that matches nothing fails the capture, so a wrong import is loud, not silent.
+
 ## Where each rule lives
 
 - Rules 1-5: the walker, `.github/ci/shots_test.dart`.
 - Rules 5-7: the guard, `tool/verify_shots.sh`, plus the workflow's capture step.
 - Rule 8: `tool/keys_gate.py`.
+- Rule 9: the walker's imports, `.github/ci/shots_test.dart`.
