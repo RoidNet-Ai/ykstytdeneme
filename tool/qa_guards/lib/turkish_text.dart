@@ -36,6 +36,9 @@ const kTurkishWords = <String>{
   'hic', 'yok', 'lutfen', 'tesekkurler', 'merhaba', 'hosgeldin', 'sec', 'secim',
   'secenek', 'secenekler', 'incele', 'oku', 'yaz', 'dinle', 'konus', 'pratik',
   'seviye', 'ilerleme', 'istatistik', 'ara', 'bul',
+  // The abbreviations a Turkish screen writes instead of the whole word: a
+  // duration line reads "2 dk 30 sn".
+  'dk', 'sn',
 };
 
 /// A Turkish word standing on its own. The boundary is spelled out rather than
