@@ -91,7 +91,7 @@ List<Offset> navTargets(WidgetTester t) {
     }
   }
   if (res.length >= 2) return res;
-  final fb = navBar(t);
+  final fb = bottomIcons(t);
   // The pixel fallback is ordered left to right, which in RTL is the reverse of
   // the logical order, so flip it back.
   return _rtlShell(t) ? fb.reversed.toList() : fb;
@@ -141,24 +141,6 @@ Offset? closeIcon(WidgetTester t) {
     } catch (_) {}
   }
   return best;
-}
-
-// The home tab, found by the icon it carries. The tab row is laid out right to
-// left in an Arabic shell, so "the first icon" is the settings tab there and a
-// whole pass was walked from settings: its scroll frame and the frame after it
-// were the settings page and the share sheet one of its rows opens. Position is
-// not a stable way to name a tab; the icon is.
-Offset? homeTarget(WidgetTester t) {
-  final size = t.view.physicalSize / t.view.devicePixelRatio;
-  for (final e in find.byType(Icon).evaluate()) {
-    final w = e.widget as Icon;
-    if (w.icon != Icons.home_outlined && w.icon != Icons.home_rounded) continue;
-    try {
-      final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy > size.height * 0.8) return c;
-    } catch (_) {}
-  }
-  return null;
 }
 
 // Rows that hand off to the system: share, rate, our other apps, mail. Tapping
@@ -409,7 +391,7 @@ void main() {
       throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
     }
     debugPrint('STEP tabs ${tabs.length}');
-    final home = homeTarget(t) ?? tabs.first;
+    final home = tabs.first;
     var tabNo = 0;
     for (final p in tabs) {
       if (n >= 9) break;
