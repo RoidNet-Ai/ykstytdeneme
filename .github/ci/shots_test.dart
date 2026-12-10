@@ -174,8 +174,14 @@ Offset? firstOption(WidgetTester t) {
   Offset? best;
   for (final e in find.byType(InkWell).evaluate()) {
     try {
-      final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy < size.height * 0.3 || c.dy > size.height * 0.95) continue;
+      final f = find.byElementPredicate((x) => x == e);
+      final c = t.getCenter(f);
+      // By the tile's own height, not a fraction of the screen: an option sits
+      // wherever the question ends, and a fixed fraction missed every option on
+      // the phone passes.
+      final box = t.getSize(f);
+      if (box.height < 44 || box.height > 200) continue;
+      if (c.dy < size.height * 0.06 || c.dy > size.height * 0.96) continue;
       if (best == null || c.dy < best.dy) best = c;
     } catch (_) {}
   }
