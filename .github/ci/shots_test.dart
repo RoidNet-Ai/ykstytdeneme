@@ -91,11 +91,39 @@ List<Offset> navTargets(WidgetTester t) {
       try { res.add(t.getCenter(find.byElementPredicate((x) => x == e))); } catch (_) {}
     }
   }
-  if (res.length >= 2) return res;
+  if (res.length >= 2) return _homeFirst(t, res);
   final fb = bottomIcons(t);
   // The pixel fallback is ordered left to right, which in RTL is the reverse of
   // the logical order, so flip it back.
-  return _rtlShell(t) ? fb.reversed.toList() : fb;
+  return _homeFirst(t, _rtlShell(t) ? fb.reversed.toList() : fb);
+}
+
+// Home is the first destination in this fleet's shells, and its icon is the same
+// in every language. If the list does not start at the home icon but ends at it,
+// the order came from pixels in a right-to-left shell and is reversed; the ar
+// pass opened settings and called it tab1 for exactly that reason. The icon is
+// used to check the order, not to build a second list.
+List<Offset> _homeFirst(WidgetTester t, List<Offset> tabs) {
+  final home = _homeIconOffset(t);
+  if (home == null || tabs.length < 2) return tabs;
+  bool at(Offset o) => (o.dx - home.dx).abs() < 24 && (o.dy - home.dy).abs() < 48;
+  if (at(tabs.first)) return tabs;
+  if (at(tabs.last)) return tabs.reversed.toList();
+  return tabs;
+}
+
+Offset? _homeIconOffset(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  final band = size.shortestSide >= 600 ? size.height - 100 : size.height * 0.86;
+  for (final e in find.byType(Icon).evaluate()) {
+    final w = e.widget as Icon;
+    if (w.icon != Icons.home_outlined && w.icon != Icons.home_rounded) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy > band && c.dy < size.height - 4) return c;
+    } catch (_) {}
+  }
+  return null;
 }
 
 bool _rtlShell(WidgetTester t) {
