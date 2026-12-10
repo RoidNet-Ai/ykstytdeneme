@@ -132,6 +132,57 @@ Offset? closeIcon(WidgetTester t) {
   return best;
 }
 
+// The home tab, found by the icon it carries. The tab row is laid out right to
+// left in an Arabic shell, so "the first icon" is the settings tab there and a
+// whole pass was walked from settings: its scroll frame and the frame after it
+// were the settings page and the share sheet one of its rows opens. Position is
+// not a stable way to name a tab; the icon is.
+Offset? homeTarget(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (final e in find.byType(Icon).evaluate()) {
+    final w = e.widget as Icon;
+    if (w.icon != Icons.home_outlined && w.icon != Icons.home_rounded) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy > size.height * 0.8) return c;
+    } catch (_) {}
+  }
+  return null;
+}
+
+// Rows that hand off to the system: share, rate, our other apps, mail. Tapping
+// one leaves the app, and the frame that follows is the system sheet, not a
+// screen. The walker photographs screens, so it steps past these.
+const _outboundRows = [
+  'paylaş', 'paylas', 'share', 'مشاركة', 'دعوة', 'davet', 'invite',
+  'puanla', 'değerlendir', 'degerlendir', 'rate', 'تقييم',
+  'uygulamalarımız', 'uygulamalarimiz', 'تطبيقاتنا', 'our apps',
+  'bize yaz', 'راسلنا', 'e-posta', 'mail',
+];
+
+bool outboundRow(String s) {
+  final l = s.toLowerCase();
+  for (final k in _outboundRows) {
+    if (l.contains(k)) return true;
+  }
+  return false;
+}
+
+// A frame is a screen of this app, never whatever iOS puts on top of it. iOS
+// takes the app out of the resumed state while a system sheet is up, so this is
+// visible before the shot. The test cannot dismiss that sheet, so the capture
+// fails and names the screen rather than shipping the sheet as a store image.
+Future<void> requireForeground(WidgetTester t, String label) async {
+  for (var i = 0; i < 5; i++) {
+    final state = WidgetsBinding.instance.lifecycleState;
+    if (state == null || state == AppLifecycleState.resumed) return;
+    await pumpFor(t, 400);
+  }
+  final state = WidgetsBinding.instance.lifecycleState;
+  throw StateError('$label: the app is $state, so a system dialog is on top of it; '
+      'that frame is not a screen of this app and must not be shipped');
+}
+
 Offset? midRow(WidgetTester t) {
   final size = t.view.physicalSize / t.view.devicePixelRatio;
   Offset? best;
@@ -140,6 +191,7 @@ Offset? midRow(WidgetTester t) {
     final w = e.widget as Text;
     final s = (w.data ?? '').trim();
     if (s.length < 4) continue;
+    if (outboundRow(s)) continue;
     try {
       final c = t.getCenter(find.byElementPredicate((x) => x == e));
       if (c.dy < size.height * 0.22 || c.dy > size.height * 0.85) continue;
@@ -245,6 +297,7 @@ void main() {
       // A screenshot taken too early can return the previous surface, so an
       // image that repeats an earlier frame is retried before it is dropped.
       for (var attempt = 0; attempt < 3; attempt++) {
+        await requireForeground(t, label);
         if (limitDialogUp(t)) {
           await clearLimit(t);
           await pumpFor(t, 800);
@@ -256,6 +309,9 @@ void main() {
         await b.convertFlutterSurfaceToImage();
         await t.pump();
         final bytes = await b.takeScreenshot('s${shotCalls++}');
+        // The sheet can come up between the check and the shot, so the frame
+        // that was just taken is thrown away rather than written.
+        await requireForeground(t, label);
         if (sameAsEarlier(bytes)) {
           debugPrint('SKIP $label: identical to an earlier frame (try ${attempt + 1})');
           await pumpFor(t, 800);
@@ -342,7 +398,7 @@ void main() {
       throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
     }
     debugPrint('STEP tabs ${tabs.length}');
-    final home = tabs.first;
+    final home = homeTarget(t) ?? tabs.first;
     var tabNo = 0;
     for (final p in tabs) {
       if (n >= 9) break;
