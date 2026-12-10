@@ -110,12 +110,26 @@ class _QuizPageState extends State<QuizPage> {
   /// The daily free-practice limit is a Pro boundary, and the video is the way
   /// past it without Pro: ten more answers today, the same thing the video on the topic list gives, so a video never means two different things.
   Future<void> _offerExtra(int option) async {
+    final canAd = await AdPracticeBonus.videosLeft() > 0;
+    if (!mounted) return;
     final choice = await showDialog<String>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(S(AppScope.of(context).lang).t('gunluk_ucretsiz_bitti')),
-        content: Text(
-            S(AppScope.of(context).lang).t('gunluk_ucretsiz_metin')),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(S(AppScope.of(context).lang).t('gunluk_ucretsiz_metin')),
+            // The ad button used to vanish here, which reads as a broken
+            // screen. Say the day's bonus is used up instead.
+            if (!canAd)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: Text(S(AppScope.of(context).lang).t('soru_bitti')),
+              ),
+          ],
+        ),
         actions: [
           TextButton(
               onPressed: () => Navigator.of(ctx).pop('later'),
@@ -123,9 +137,10 @@ class _QuizPageState extends State<QuizPage> {
           TextButton(
               onPressed: () => Navigator.of(ctx).pop('pro'),
               child: Text(S(AppScope.of(context).lang).t('proyu_gor'))),
-          FilledButton(
-              onPressed: () => Navigator.of(ctx).pop('ad'),
-              child: Text(S(AppScope.of(context).lang).t('video_izle_10'))),
+          if (canAd)
+            FilledButton(
+                onPressed: () => Navigator.of(ctx).pop('ad'),
+                child: Text(S(AppScope.of(context).lang).t('video_izle_10'))),
         ],
       ),
     );
@@ -513,6 +528,11 @@ class _BottomBar extends StatelessWidget {
 class AdPracticeBonus {
   static const _dayKey = 'yk_bonus_day';
   static const _countKey = 'yk_bonus';
+  static const _videosKey = 'yk_bonus_videos';
+
+  /// Rewarded videos one day may pay out. Without a ceiling the +10 could be
+  /// repeated all day and the daily practice limit would never bind.
+  static const int kAdBonusVideosPerDay = 3;
 
   static String _today() {
     final n = DateTime.now();
@@ -526,14 +546,28 @@ class AdPracticeBonus {
     return p.getInt(_countKey) ?? 0;
   }
 
-  /// Grants [n] extra answers for today and returns the new total.
+  /// Videos still worth offering today. Zero means an ad buys nothing.
+  static Future<int> videosLeft() async {
+    final p = await SharedPreferences.getInstance();
+    final used = p.getString(_dayKey) == _today()
+        ? (p.getInt(_videosKey) ?? 0)
+        : 0;
+    final left = kAdBonusVideosPerDay - used;
+    return left > 0 ? left : 0;
+  }
+
+  /// Grants [n] extra answers for today and returns the new total, or the
+  /// unchanged total when the day's video ceiling is already reached.
   static Future<int> grant(int n) async {
     final p = await SharedPreferences.getInstance();
-    final cur =
-        p.getString(_dayKey) == _today() ? (p.getInt(_countKey) ?? 0) : 0;
+    final fresh = p.getString(_dayKey) == _today();
+    final cur = fresh ? (p.getInt(_countKey) ?? 0) : 0;
+    final v = fresh ? (p.getInt(_videosKey) ?? 0) : 0;
+    if (v >= kAdBonusVideosPerDay) return cur;
     final next = cur + n;
     await p.setString(_dayKey, _today());
     await p.setInt(_countKey, next);
+    await p.setInt(_videosKey, v + 1);
     return next;
   }
 }
