@@ -11,9 +11,9 @@ class AppConfig {
   static String get packageSuffix =>
       packageName.replaceFirst('com.roidnet.', '');
 
-  /// Free tier: the first 30% of every topic stays free (at least the first
-  /// 20 questions; the whole topic when it is smaller). Pro opens the full
-  /// bank with no daily limit.
+  /// Free tier: the first 35% of every topic stays free (rounded, capped at
+  /// 100 questions, no minimum; the whole topic when it is smaller). Pro opens
+  /// the full bank with no daily limit.
   static const int freeQuestionsPerTopic = 100;
 
   /// Questions a free user may open in a topic of [n] questions: 35% of the

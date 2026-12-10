@@ -1,1 +1,1 @@
-yks,tyt,turkey,exam,mock exam,practice,question bank,deneme,osym,university,net score
+yks,tyt,turkey,exam,mock exam,practice,question bank,practice test,exam prep,university,net score
