@@ -30,6 +30,9 @@ const kLangNames = <AppLang, String>{
 /// written from it, and a missing translation falls back to it rather than
 /// showing a blank line or a raw key.
 const kTr = <String, String>{
+  // The name this language's store listing uses, for the header, the
+  // task-switcher title and the share line. Always read it through this key.
+  'uygulama_adi': 'YKS TYT Deneme',
   'ayarlar': 'Ayarlar',
   'pro_aktif': 'Pro aktif',
   'proya_gec': 'Pro\'ya geç',
@@ -191,6 +194,9 @@ const kTr = <String, String>{
 
 /// Arabic text for the keys in [kTr].
 const kAr = <String, String>{
+  // The name this language's store listing uses, for the header, the
+  // task-switcher title and the share line. Always read it through this key.
+  'uygulama_adi': 'اختبارات YKS TYT',
   'ayarlar': 'الإعدادات',
   'pro_aktif': 'Pro مفعّل',
   'proya_gec': 'الانتقال إلى Pro',
@@ -353,6 +359,9 @@ const kAr = <String, String>{
 
 /// English text for the keys in [kTr].
 const kEn = <String, String>{
+  // The name this language's store listing uses, for the header, the
+  // task-switcher title and the share line. Always read it through this key.
+  'uygulama_adi': 'YKS TYT Quiz & Mock Exams',
   'ayarlar': 'Settings',
   'pro_aktif': 'Pro active',
   'proya_gec': 'Go Pro',

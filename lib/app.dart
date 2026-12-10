@@ -1,7 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'core/config/app_config.dart';
 import 'core/l10n/strings.dart';
 import 'core/models/question.dart';
 import 'core/store/progress_store.dart';
@@ -28,7 +27,7 @@ class YksApp extends StatelessWidget {
       bank: bank,
       child: Builder(
         builder: (context) => MaterialApp(
-          title: AppConfig.appName,
+          title: S(AppScope.of(context).lang).t('uygulama_adi'),
           debugShowCheckedModeBanner: false,
           theme: AppTheme.build(Brightness.light),
           darkTheme: AppTheme.build(Brightness.dark),

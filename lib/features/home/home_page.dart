@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
-import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -37,7 +36,7 @@ class HomePage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
         children: [
           Text(
-            AppConfig.appName,
+            _tx(context).t('uygulama_adi'),
             style: Theme.of(context)
                 .textTheme
                 .headlineSmall
