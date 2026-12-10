@@ -207,6 +207,85 @@ def check_locales(app, files):
     return [('G5', not problems, '; '.join(problems) if problems else note)]
 
 
+REVIEWER = ('متحدث أصلي', 'ناطق بالعربية', 'متحدث', 'native speaker', 'native-speaker')
+REVIEW_VERB = ('راجع', 'review')
+
+
+def check_no_native_note(app, files):
+    """The "not reviewed by a native speaker" claim is gone from the product.
+
+    It shipped in three apps in three different sentences, so the rule reads the
+    sentence rather than one exact phrase: a string literal that names a native
+    speaker AND carries a review verb is refused, in either language, whatever
+    the wording around it. A lesson that merely mentions native speakers, or an
+    Arabic speaker in course content, carries no review verb and is left alone.
+    """
+    hits = []
+    for p in files:
+        text = read(p)
+        for m in re.finditer(r"'([^'\n]{5,600})'", text):
+            lit = m.group(1)
+            low = lit.lower()
+            if any(w.lower() in low for w in REVIEWER) and any(v in low for v in REVIEW_VERB):
+                hits.append('%s: "%s"' % (os.path.relpath(p, app), lit[:70]))
+                break
+    return [('G11', not hits,
+             'native-speaker review claim in: ' + '; '.join(hits[:3]) if hits
+             else 'no native-speaker review claim in any file under lib')]
+
+
+TABLE_RE = re.compile(r"Map<\s*String\s*,\s*(?:Map<\s*String\s*,\s*String\s*>|String)\s*>")
+
+
+def string_tables(files):
+    """String tables found by what they are, not by what the file is called.
+
+    A table moved to lib/core/l10n.dart used to disappear from this check, and a
+    missing key then passed untouched.
+    """
+    out = {}
+    for p in files:
+        text = read(p)
+        # A typed map, or an untyped one: `const extraEn = {` with string keys is
+        # a table too, and that is where one app keeps half of its strings.
+        pairs = len(re.findall(r"^\s*'[A-Za-z0-9_]+'\s*:\s*'", text, re.M))
+        if TABLE_RE.search(text) or pairs >= 3:
+            out[p] = text
+    return out
+
+
+def check_key_parity(app, files):
+    """Every string key the code asks for must exist in a table.
+
+    t('close') with no 'close' key renders the word close in every language, in
+    a dialog nobody reads until a user opens it. When the code calls t() and no
+    table can be found at all, that is a failure and not a skip: a skip meaning
+    "I could not find it" is how a missing key survives.
+    """
+    tables = string_tables(files)
+    called = {}
+    for p in files:
+        text = read(p)
+        for m in re.finditer(r"\b(?:t|tr|S\.t)\(\s*'([A-Za-z0-9_]+)'", text):
+            called.setdefault(m.group(1), os.path.relpath(p, app))
+    if not tables:
+        if called:
+            return [('G12', False, 'the code asks for %d string keys but no string table was found '
+                     'under lib, so none of them can be checked' % len(called))]
+        return [('G12', True, 'this app builds its text without a keyed string table and calls no '
+                 't() key lookup, so there is no key to check')]
+    defined = set()
+    for text in tables.values():
+        for m in re.finditer(r"'([A-Za-z0-9_]+)'\s*:", text):
+            defined.add(m.group(1))
+    missing = sorted(k for k in called if k not in defined)
+    if missing:
+        return [('G12', False, 'keys asked for but defined in no table: %s'
+                 % ', '.join('%s (%s)' % (k, called[k]) for k in missing[:6]))]
+    return [('G12', True, 'every one of the %d keys the code asks for exists in the %d table files '
+             'found' % (len(called), len(tables)))]
+
+
 def check_topic_labels(app, files):
     """G8: every topic name rendered on screen needs an Arabic label.
 
@@ -825,6 +904,8 @@ def main():
     rows += check_screen(app)
     rows += check_banner(app)
     rows += check_locales(app, files)
+    rows += check_no_native_note(app, files)
+    rows += check_key_parity(app, files)
     rows += check_topic_labels(app, files)
     rows += check_ads(app, files)
     rows += check_build(app, args.skip_tests)
