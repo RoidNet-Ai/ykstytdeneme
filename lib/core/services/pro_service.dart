@@ -9,6 +9,12 @@ import 'ad_service.dart';
 
 /// Pro (subscription) and ad-removal state from RevenueCat. Everything
 /// degrades to "not pro" when keys are absent, on web and in tests.
+/// A screenshot capture build opens the whole app, so the store images show the
+/// real lessons, question banks and answered states instead of rows with a lock
+/// on them. Only the capture workflow passes this define; a release build never
+/// sets it, so shipped users are gated exactly as before.
+const bool captureUnlocked = bool.fromEnvironment('SHOTS_UNLOCKED');
+
 class ProService {
   ProService._();
 
@@ -17,7 +23,7 @@ class ProService {
   static final ValueNotifier<bool> proNotifier = ValueNotifier(false);
   static final ValueNotifier<bool> noAdsNotifier = ValueNotifier(false);
 
-  static bool get isPro => proNotifier.value;
+  static bool get isPro => captureUnlocked || proNotifier.value;
 
   /// Ads are off for Pro and for ad-removal buyers.
   static bool get adsRemoved => proNotifier.value || noAdsNotifier.value;
