@@ -22,7 +22,7 @@ import 'package:yks_tyt_deneme/features/quiz/results_page.dart';
 /// Run: flutter test --tags screenshots   (writes to /tmp/yks_shots)
 
 /// The pass draws the language in SHOT_LANG (default tr) and writes to
-/// build/store_shots/<lang>/. The app reads its language from app_lang, so the
+/// `build/store_shots/<lang>/`. The app reads its language from app_lang, so the
 /// seed carries it: without that key every pass draws the default language.
 const shotLang = String.fromEnvironment('SHOT_LANG', defaultValue: 'tr');
 const _knownLangs = ['tr', 'ar', 'en'];
