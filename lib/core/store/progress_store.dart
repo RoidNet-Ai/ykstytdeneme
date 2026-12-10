@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config/app_config.dart';
+import '../l10n/strings.dart';
 import '../models/question.dart';
 
 /// One finished mini deneme.
@@ -58,6 +59,24 @@ class ProgressStore extends ChangeNotifier {
   static const _onboardedKey = 'onboarded';
 
   /// First-launch intro pages and the paywall step are done.
+  static const _langKey = 'app_lang';
+
+  /// The language the interface is drawn in. Turkish until the student picks
+  /// another one, and Turkish again if the stored value is not a language this
+  /// build knows, so a downgrade can never leave the app with no text.
+  AppLang get lang {
+    final stored = _prefs.getString(_langKey);
+    for (final l in AppLang.values) {
+      if (l.name == stored) return l;
+    }
+    return AppLang.tr;
+  }
+
+  Future<void> setLang(AppLang l) async {
+    await _prefs.setString(_langKey, l.name);
+    notifyListeners();
+  }
+
   bool get onboarded => _prefs.getBool(_onboardedKey) ?? false;
 
   Future<void> completeOnboarding() async {
