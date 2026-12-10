@@ -50,12 +50,6 @@ final kTurkishWord = RegExp(
 bool looksTurkish(String literal) =>
     kTurkishLetter.hasMatch(literal) || kTurkishWord.hasMatch(literal);
 
-/// A literal, single or double quoted, on one line.
-final _literals = <RegExp>[
-  RegExp(r"'([^'\\]|\\.)*'"),
-  RegExp('"([^"\\\\]|\\\\.)*"'),
-];
-
 /// Calls whose string argument is a key, not a word a user reads: the string
 /// table's own lookups, and the storage keys the progress store keeps.
 final _keyCall = RegExp(
@@ -63,29 +57,68 @@ final _keyCall = RegExp(
   r'setDouble|getDouble|setStringList|getStringList|remove|containsKey)\s*\(\s*$',
 );
 
-/// The Turkish literals in one file's source, as (line number, literal). Keys,
-/// storage keys and import paths are skipped: a key is not a word anyone reads,
-/// and a path is not text at all.
+/// The Turkish literals in one file's source, as (line number, literal).
+///
+/// The scan walks each line as a small state machine rather than matching
+/// quotes with a pattern, because a pattern cannot tell a literal from a quote
+/// inside an interpolation: `'${(sec ~/ 60).toString().padLeft(2, '0')}'` is one
+/// literal, and a pattern sees three. Interpolated code is skipped, keys,
+/// storage keys, map keys and imports are skipped, and a comment is skipped.
 List<(int, String)> turkishLiteralsIn(String source) {
   final out = <(int, String)>[];
   final lines = source.split('\n');
   for (var i = 0; i < lines.length; i++) {
     final line = lines[i];
-    final trimmed = line.trimLeft();
-    // A comment explains the code and an import names a file; neither is shown.
-    if (trimmed.startsWith('//') || trimmed.startsWith('import ')) continue;
-    for (final re in _literals) {
-      for (final m in re.allMatches(line)) {
-        final text = m.group(0)!;
+    if (line.trimLeft().startsWith('import ')) continue;
+    var j = 0;
+    String? quote;
+    final buf = StringBuffer();
+    var startCol = 0;
+    while (j < line.length) {
+      final c = line[j];
+      if (quote == null) {
+        if (c == '/' && j + 1 < line.length && line[j + 1] == '/') break;
+        if (c == "'" || c == '"') {
+          quote = c;
+          buf.clear();
+          startCol = j;
+        }
+        j++;
+        continue;
+      }
+      if (c == r'\') {
+        j += 2;
+        continue;
+      }
+      if (c == quote) {
+        quote = null;
+        j++;
+        final text = buf.toString();
         if (!looksTurkish(text)) continue;
-        final before = line.substring(0, m.start);
+        final before = line.substring(0, startCol);
         if (_keyCall.hasMatch(before)) continue;
         // A map key ('denemeler': ...) and an index lookup (j['denemeler']) are
         // names in the store's own JSON, not words on a screen.
-        if (line.substring(m.end).trimLeft().startsWith(':')) continue;
+        if (line.substring(j).trimLeft().startsWith(':')) continue;
         if (before.trimRight().endsWith('[')) continue;
         out.add((i + 1, text));
+        continue;
       }
+      if (c == r'$' && j + 1 < line.length && line[j + 1] == '{') {
+        // Interpolated code: skip to its closing brace, and keep the literal
+        // recognisable without letting its contents count as text.
+        var depth = 1;
+        j += 2;
+        while (j < line.length && depth > 0) {
+          if (line[j] == '{') depth++;
+          if (line[j] == '}') depth--;
+          j++;
+        }
+        buf.write(' ');
+        continue;
+      }
+      buf.write(c);
+      j++;
     }
   }
   return out;
