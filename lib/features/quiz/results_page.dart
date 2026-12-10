@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
+import '../../core/l10n/strings.dart';
+import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 import '../../core/services/ad_service.dart';
@@ -39,7 +41,7 @@ class ResultsPage extends StatelessWidget {
     final net = d - y / 4;
     final ratio = questions.isEmpty ? 0.0 : d / questions.length;
     return Scaffold(
-      appBar: AppBar(title: const Text('Sonuç')),
+      appBar: AppBar(title: Text(S(AppScope.of(context).lang).t('sonuc'))),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.all(16),
@@ -59,7 +61,9 @@ class ResultsPage extends StatelessWidget {
                           .displaySmall
                           ?.copyWith(fontWeight: FontWeight.w900),
                     ),
-                    Text(exam ? 'net' : 'doğru'),
+                    Text(exam
+                        ? S(AppScope.of(context).lang).t('net')
+                        : S(AppScope.of(context).lang).t('dogru_sade')),
                     const SizedBox(height: 14),
                     ProgressBar(
                       value: ratio,
@@ -69,15 +73,18 @@ class ResultsPage extends StatelessWidget {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
-                        _Count('Doğru', d, AppColors.success(context)),
-                        _Count('Yanlış', y, AppColors.error(context)),
-                        _Count('Boş', blank, Theme.of(context).colorScheme.outline),
+                        _Count(S(AppScope.of(context).lang).t('dogru_label'), d,
+                            AppColors.success(context)),
+                        _Count(S(AppScope.of(context).lang).t('yanlis_label'), y,
+                            AppColors.error(context)),
+                        _Count(S(AppScope.of(context).lang).t('bos_label'), blank,
+                            Theme.of(context).colorScheme.outline),
                       ],
                     ),
                     if (exam) ...[
                       const SizedBox(height: 12),
                       Text(
-                        'Net = doğru − yanlış / 4',
+                        S(AppScope.of(context).lang).t('net_formul'),
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                     ],
@@ -86,7 +93,7 @@ class ResultsPage extends StatelessWidget {
               ),
             ),
             if (review.isNotEmpty) ...[
-              const SectionTitle('Yanlış ve boş sorular'),
+              SectionTitle(S(AppScope.of(context).lang).t('yanlis_ve_bos')),
               for (final i in review)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 10),
@@ -97,9 +104,10 @@ class ResultsPage extends StatelessWidget {
                   ),
                 ),
             ] else
-              const Padding(
-                padding: EdgeInsets.only(top: 24),
-                child: Center(child: Text('Hepsi doğru. Harika!')),
+              Padding(
+                padding: const EdgeInsets.only(top: 24),
+                child: Center(
+                    child: Text(S(AppScope.of(context).lang).t('hepsi_dogru'))),
               ),
             const SizedBox(height: 12),
             FilledButton(
@@ -107,7 +115,7 @@ class ResultsPage extends StatelessWidget {
                 Navigator.of(context).pop();
                 if (exam) AdService.showInterstitial();
               },
-              child: const Text('Tamam'),
+              child: Text(S(AppScope.of(context).lang).t('tamam')),
             ),
           ],
         ),
@@ -162,13 +170,16 @@ class _ReviewTile extends StatelessWidget {
           title: Text('$number. $stem', maxLines: 2, overflow: TextOverflow.ellipsis),
           subtitle: Text(
             chosen == null
-                ? 'Boş bırakıldı'
-                : 'Senin cevabın: ${Question.letters[chosen!]}',
+                ? S(AppScope.of(context).lang).t('bos_birakildi')
+                : S(AppScope.of(context).lang).f('senin_cevabin', {'l': Question.letters[chosen!]}),
             style: theme.bodySmall,
           ),
           children: [
             Text(
-              'Doğru cevap: ${Question.letters[question.answer]}) ${question.options[question.answer]}',
+              S(AppScope.of(context).lang).f('dogru_cevap_satir', {
+                'l': Question.letters[question.answer],
+                't': question.options[question.answer],
+              }),
               style: theme.bodyLarge?.copyWith(
                 fontWeight: FontWeight.w700,
                 color: AppColors.success(context),

@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/l10n/strings.dart';
+import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
 
 enum OptionState { normal, selected, correct, wrong, dimmed }
@@ -57,7 +59,7 @@ class OptionTile extends StatelessWidget {
     return Semantics(
       button: true,
       selected: state == OptionState.selected,
-      label: 'Seçenek $letter: $text',
+      label: S(AppScope.of(context).lang).f('secenek', {'l': letter, 't': text}),
       child: Opacity(
         opacity: state == OptionState.dimmed ? 0.6 : 1,
         child: Material(
