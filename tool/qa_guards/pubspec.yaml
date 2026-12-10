@@ -1,0 +1,7 @@
+name: roidnet_qa_guards
+description: The guards every RoidNet app's test suite runs, kept in one place so two apps cannot drift apart.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'

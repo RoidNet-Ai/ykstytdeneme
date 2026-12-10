@@ -325,7 +325,7 @@ class _TopicRowState extends State<_TopicRow> {
                           const SizedBox(width: 4),
                           Expanded(
                             child: Text(
-                              '$_locked soru kilitli',
+                              S(AppScope.of(context).lang).f('kilitli_soru', {'n': '$_locked'}),
                               style: Theme.of(context)
                                   .textTheme
                                   .bodySmall
@@ -345,8 +345,8 @@ class _TopicRowState extends State<_TopicRow> {
                                 icon: const Icon(
                                     Icons.play_circle_outline_rounded,
                                     size: 18),
-                                label: const Text(
-                                    '+$kAdQuestionsPerVideo soru'),
+                                label: Text(
+                                    S(AppScope.of(context).lang).f('soru_ekle', {'n': '$kAdQuestionsPerVideo'})),
                               )
                             else
                               Text(

@@ -185,6 +185,8 @@ const kTr = <String, String>{
   'hatirlatici_baslik': 'Bugünün TYT planı hazır',
   'hatirlatici_kanal': 'Günlük çalışma hatırlatıcısı',
   'hatirlatici_kanal_alt': 'Günde bir kez çalışma ve tekrar hatırlatması.',
+  'bize_yaz': 'Bize yaz',
+  'mizik_deneme': 'Mini deneme',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -343,6 +345,8 @@ const kAr = <String, String>{
   'hatirlatici_baslik': 'خطة TYT اليوم جاهزة',
   'hatirlatici_kanal': 'تذكير الدراسة اليومي',
   'hatirlatici_kanal_alt': 'تذكير مرة واحدة يوميًا بالدراسة والمراجعة.',
+  'bize_yaz': 'راسلنا',
+  'mizik_deneme': 'اختبار مصغّر',
 };
 
 /// English text for the keys in [kTr].
@@ -501,6 +505,8 @@ const kEn = <String, String>{
   'hatirlatici_baslik': 'Your TYT plan for today is ready',
   'hatirlatici_kanal': 'Daily study reminder',
   'hatirlatici_kanal_alt': 'One reminder a day to study and review.',
+  'bize_yaz': 'Write to us',
+  'mizik_deneme': 'Mini mock exam',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -567,6 +573,11 @@ const kTrFmt = <String, String>{
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': '{y} sınav tarihini gir',
   'hatirlatici_govde': 'Günlük hedefin {g} soru. Yanlışlarını tekrar etmeyi unutma.',
+  'tekrar_dene': 'Tekrar dene',
+  'bitir': 'Bitir',
+  'soru_sayaci': 'Soru {i} / {n}',
+  'kilitli_soru': '{n} soru kilitli',
+  'soru_ekle': '+{n} soru',
 };
 
 const kArFmt = <String, String>{
@@ -632,6 +643,11 @@ const kArFmt = <String, String>{
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': 'أدخل تاريخ امتحان {y}',
   'hatirlatici_govde': 'هدفك اليومي {g} سؤالًا. لا تنسَ مراجعة أخطائك.',
+  'tekrar_dene': 'أعد المحاولة',
+  'bitir': 'إنهاء',
+  'soru_sayaci': 'السؤال {i} / {n}',
+  'kilitli_soru': '{n} سؤالًا مقفل',
+  'soru_ekle': '+{n} أسئلة',
 };
 
 const kEnFmt = <String, String>{
@@ -697,6 +713,11 @@ const kEnFmt = <String, String>{
   'osym_tarihli': '{y} (ÖSYM: {d})',
   'sinav_tarihini_gir': 'Enter the {y} exam date',
   'hatirlatici_govde': 'Your daily goal is {g} questions. Do not forget to review your mistakes.',
+  'tekrar_dene': 'Try again',
+  'bitir': 'Finish',
+  'soru_sayaci': 'Question {i} / {n}',
+  'kilitli_soru': '{n} questions locked',
+  'soru_ekle': '+{n} questions',
 };
 
 

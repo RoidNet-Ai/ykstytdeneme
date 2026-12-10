@@ -30,6 +30,8 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
+  roidnet_qa_guards:
+    path: tool/qa_guards
 
 flutter:
   fonts:

@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
+import '../../core/store/progress_store.dart';
 import 'topic_list_page.dart';
 
 /// "Konular" tab: subject switch plus topic list.
@@ -24,7 +26,7 @@ class _TopicsPageState extends State<TopicsPage> {
             child: Row(
               children: [
                 Text(
-                  'Konular',
+                  S(AppScope.of(context).lang).t('konular'),
                   style: Theme.of(context)
                       .textTheme
                       .headlineSmall

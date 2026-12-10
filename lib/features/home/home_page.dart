@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
+import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -36,7 +37,7 @@ class HomePage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
         children: [
           Text(
-            'YKS TYT Deneme',
+            AppConfig.appName,
             style: Theme.of(context)
                 .textTheme
                 .headlineSmall
@@ -111,7 +112,7 @@ class HomePage extends StatelessWidget {
                 backgroundColor: scheme.primaryContainer,
                 child: Icon(Icons.timer_rounded, color: scheme.onPrimaryContainer),
               ),
-              title: const Text('Mini deneme'),
+              title: Text(_tx(context).t('mizik_deneme')),
               subtitle: Text(_tx(context).t('otuz_soru_alt')),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: () => onOpenTab(2),

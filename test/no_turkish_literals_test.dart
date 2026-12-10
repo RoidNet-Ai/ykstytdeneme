@@ -10,6 +10,9 @@
 //    under them are Turkish, and a candidate sitting YKS reads those words on
 //    the paper, so the label must not part company with the thing it labels.
 //    Same ruling as the subject and topic names in the other apps.
+//  - lib/core/config/app_config.dart holds the app's own name, which is a proper
+//    name and the same in every language, and the Arabic message a student sends
+//    the developer from the support row. Neither is interface chrome.
 //  - assets/data/questions.json is the question bank itself: stems, options and
 //    explanations in Turkish, by design under the interface-only decision.
 //
@@ -19,30 +22,27 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:roidnet_qa_guards/turkish_text.dart';
 
 const _exempt = <String>{
   'lib/core/l10n/strings.dart',
   'lib/core/models/question.dart',
+  'lib/core/config/app_config.dart',
   'assets/data/questions.json',
 };
 
-/// Letters that only Turkish uses among the languages this app ships.
-final _turkish = RegExp('[çğıöşüÇĞİÖŞÜ]');
-
-/// A quoted literal, single or double, on one line.
-final _literals = [
-  RegExp(r"'([^'\\]|\\.)*'"),
-  RegExp('"([^"\\\\]|\\\\.)*"'),
-];
+/// What counts as Turkish lives in one shared place, roidnet_qa_guards, so this
+/// guard and kpssales' cannot drift apart on it.
 
 void main() {
   test('the exempt set is exactly the pinned list', () {
-    expect(_exempt, hasLength(3));
+    expect(_exempt, hasLength(4));
     expect(
       _exempt,
       equals(<String>{
         'lib/core/l10n/strings.dart',
         'lib/core/models/question.dart',
+        'lib/core/config/app_config.dart',
         'assets/data/questions.json',
       }),
     );
@@ -57,19 +57,8 @@ void main() {
         .map((f) => f.path)
         .where((p) => !_exempt.contains(p));
     for (final path in files) {
-      final lines = File(path).readAsLinesSync();
-      for (var i = 0; i < lines.length; i++) {
-        final line = lines[i];
-        // A comment explains the code; it is not shown to anyone.
-        final code = line.trimLeft().startsWith('//') ? '' : line;
-        for (final re in _literals) {
-          for (final m in re.allMatches(code)) {
-            final text = m.group(0)!;
-            if (_turkish.hasMatch(text)) {
-              offenders.add('$path:${i + 1}: $text');
-            }
-          }
-        }
+      for (final (line, text) in turkishLiteralsIn(File(path).readAsStringSync())) {
+        offenders.add('$path:$line: $text');
       }
     }
     expect(offenders, isEmpty,
@@ -78,8 +67,13 @@ void main() {
   });
 
   test('the scan can see a Turkish literal at all', () {
-    // A guard that cannot fail is worse than none: prove the pattern matches.
-    expect(_turkish.hasMatch("'Çalışma planı'"), isTrue);
-    expect(_turkish.hasMatch("'Study plan'"), isFalse);
+    // A guard that cannot fail is worse than none: prove both halves match, and
+    // that an ordinary English word does not.
+    expect(looksTurkish("'Çalışma planı'"), isTrue);
+    expect(looksTurkish("'Kaydet'"), isTrue);
+    expect(looksTurkish("'sorular'"), isTrue);
+    expect(looksTurkish("'Study plan'"), isFalse);
+    expect(looksTurkish("'Save the settings'"), isFalse);
+    expect(looksTurkish("'test'"), isFalse);
   });
 }

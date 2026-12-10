@@ -269,7 +269,7 @@ class _PaywallPageState extends State<PaywallPage> {
                           setState(() => _loading = true);
                           _load();
                         },
-                        child: const Text('Tekrar dene'),
+                        child: Text(S(AppScope.of(context).lang).t('tekrar_dene')),
                       ),
                     ],
                   ),
@@ -322,7 +322,7 @@ class _PaywallPageState extends State<PaywallPage> {
                     ? const SizedBox(
                         height: 20, width: 20,
                         child: CircularProgressIndicator(strokeWidth: 2))
-                    : const Text('Devam et'),
+                    : Text(S(AppScope.of(context).lang).t('devam_et')),
               ),
             ],
             if (adPack != null) ...[

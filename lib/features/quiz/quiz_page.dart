@@ -209,7 +209,7 @@ class _QuizPageState extends State<QuizPage> {
             FilledButton(
               style: FilledButton.styleFrom(minimumSize: const Size(100, 44)),
               onPressed: () => Navigator.pop(c, true),
-              child: const Text('Bitir'),
+              child: Text(S(AppScope.of(context).lang).t('bitir')),
             ),
           ],
         ),
@@ -319,7 +319,7 @@ class _QuizPageState extends State<QuizPage> {
               child: Row(
                 children: [
                   Text(
-                    'Soru ${_index + 1} / $total',
+                    S(AppScope.of(context).lang).f('soru_sayaci', {'i': '${_index + 1}', 'n': '$total'}),
                     style: Theme.of(context).textTheme.labelLarge,
                   ),
                   const SizedBox(width: 12),
@@ -498,7 +498,8 @@ class _BottomBar extends StatelessWidget {
             ),
             if (onFinishEarly != null) ...[
               const SizedBox(width: 10),
-              TextButton(onPressed: onFinishEarly, child: const Text('Bitir')),
+              TextButton(
+                  onPressed: onFinishEarly, child: Text(S(AppScope.of(context).lang).t('bitir'))),
             ],
           ],
         ),

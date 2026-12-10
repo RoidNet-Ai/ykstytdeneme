@@ -43,7 +43,7 @@ class DenemePage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
         children: [
           Text(
-            'Mini deneme',
+            S(AppScope.of(context).lang).t('mizik_deneme'),
             style: Theme.of(context)
                 .textTheme
                 .headlineSmall
@@ -82,7 +82,7 @@ class DenemePage extends StatelessWidget {
                       Navigator.of(context).push(
                       MaterialPageRoute<void>(
                         builder: (_) => QuizPage(
-                          title: 'Mini deneme',
+                          title: S(AppScope.of(context).lang).t('mizik_deneme'),
                           questions: buildExam(bank),
                           examMinutes: kDenemeMinutes,
                         ),
