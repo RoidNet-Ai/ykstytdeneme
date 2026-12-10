@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/models/question.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/num_format.dart';
 import '../../core/store/progress_store.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
@@ -55,7 +56,9 @@ class ResultsPage extends StatelessWidget {
                     Text(title, style: Theme.of(context).textTheme.titleSmall),
                     const SizedBox(height: 8),
                     Text(
-                      exam ? net.toStringAsFixed(2) : '$d / ${questions.length}',
+                      exam
+                          ? formatDecimal(AppScope.of(context).lang.name, net)
+                          : '$d / ${questions.length}',
                       style: Theme.of(context)
                           .textTheme
                           .displaySmall

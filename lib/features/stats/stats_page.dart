@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/num_format.dart';
 import '../../core/store/progress_store.dart';
 
 import '../../core/models/question.dart';
@@ -227,7 +228,9 @@ class _NetRow extends StatelessWidget {
             ),
             const SizedBox(width: 10),
             Text(
-              nets.isEmpty ? '' : '${nets.last.toStringAsFixed(1)} net',
+              nets.isEmpty
+                  ? ''
+                  : '${formatDecimal(AppScope.of(context).lang.name, nets.last, decimals: 1)} net',
               style: const TextStyle(fontWeight: FontWeight.w700),
             ),
           ],

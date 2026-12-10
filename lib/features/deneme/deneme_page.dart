@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/num_format.dart';
 import '../../core/store/progress_store.dart';
 
 import '../../core/models/question.dart';
@@ -114,7 +115,7 @@ class DenemePage extends StatelessWidget {
                   leading: CircleAvatar(
                     backgroundColor: scheme.primaryContainer,
                     child: Text(
-                      r.net.toStringAsFixed(1),
+                      formatDecimal(AppScope.of(context).lang.name, r.net, decimals: 1),
                       style: TextStyle(
                         fontWeight: FontWeight.w800,
                         fontSize: 13,
@@ -122,13 +123,12 @@ class DenemePage extends StatelessWidget {
                       ),
                     ),
                   ),
-                  title: Text('${r.net.toStringAsFixed(2)} net'),
+                  title: Text('${formatDecimal(AppScope.of(context).lang.name, r.net)} net'),
                   subtitle: Text(
                     S(AppScope.of(context).lang).f('deneme_satir', {'c': '${r.correct}', 'w': '${r.wrong}', 'b': '${r.blank}'}),
                   ),
                   trailing: Text(
-                    '${r.date.day.toString().padLeft(2, '0')}.'
-                    '${r.date.month.toString().padLeft(2, '0')}',
+                    formatDayMonth(AppScope.of(context).lang.name, r.date),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ),
