@@ -72,12 +72,23 @@ def main() -> int:
             return 2
         tables[name] = keys
         if name == 'kTrFmt':
+            # A value may wrap onto following lines, so an entry runs from its
+            # key line to the next key line. Reading only the key line would see
+            # no placeholders at all for a wrapped value and blame the call site
+            # for an argument the value really does use.
             body = re.search(r'const\s+kTrFmt\s*=\s*<String,\s*String>\s*\{(.*?)\n\};',
                              source, re.S)
+            entry, name = [], None
             for line in body.group(1).splitlines():
                 m = KEY_LINE.match(line)
                 if m:
-                    values[m.group(1)] = line
+                    if name is not None:
+                        values[name] = '\n'.join(entry)
+                    name, entry = m.group(1), [line]
+                elif name is not None:
+                    entry.append(line)
+            if name is not None:
+                values[name] = '\n'.join(entry)
 
     missing = []
     asked = 0
