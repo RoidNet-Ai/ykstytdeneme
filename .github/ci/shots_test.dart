@@ -544,6 +544,12 @@ void main() {
           'name ${missing.length} missing or empty files: ${missing.join(", ")}');
     }
     debugPrint('FLUSH ok frames=$n');
-    exit(0);
+    // Do not exit() here. It killed the test isolate before the runner had the
+    // test's result, so flutter test printed "0 tests passed. No tests were
+    // found." and exited 1 on a capture whose seven frames were all written and
+    // flushed. The workflow read that as a failed capture, retried it, failed it
+    // again and never ran the pad. Returning normally lets the runner report the
+    // test as passed; the route pops above are what stop the walk from hanging on
+    // a pushed route.
   });
 }
