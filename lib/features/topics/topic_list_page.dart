@@ -50,6 +50,16 @@ class AdTopicUnlocks {
     return prefs.getInt(_key(topic)) ?? 0;
   }
 
+  /// The most questions a topic's rewarded videos may open in one day: 40% of
+  /// the topic's paid questions, and never the whole topic. Videos stop paying
+  /// out at whichever limit is lower.
+  static int rewardedLimitFor(int cap) {
+    if (cap <= 1) return 0;
+    final pct = cap * 40 ~/ 100;
+    final allButOne = cap - 1;
+    return pct < allButOne ? pct : allButOne;
+  }
+
   /// Videos one topic may reward in one day. Without a ceiling a user could
   /// watch their way through a small topic and never need Pro.
   static const int kAdGrantsPerTopicPerDay = 3;
@@ -71,7 +81,7 @@ class AdTopicUnlocks {
   /// questions of which [unlocked] are already open today. Zero means an ad
   /// buys nothing.
   static int roomFor(int cap, int unlocked) {
-    final limit = cap > 1 ? cap - 1 : 0;
+    final limit = rewardedLimitFor(cap);
     final room = limit - unlocked;
     return room > 0 ? room : 0;
   }
@@ -87,7 +97,7 @@ class AdTopicUnlocks {
     final cur = fresh ? (prefs.getInt(_key(topic)) ?? 0) : 0;
     final videos = fresh ? (prefs.getInt(_videoKey(topic)) ?? 0) : 0;
     if (videos >= kAdGrantsPerTopicPerDay) return 0;
-    final limit = cap > 1 ? cap - 1 : 0;
+    final limit = rewardedLimitFor(cap);
     final room = limit - cur;
     final add = room <= 0 ? 0 : n.clamp(0, room);
     if (add > 0) {
