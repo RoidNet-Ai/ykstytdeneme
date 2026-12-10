@@ -330,30 +330,30 @@ class _TopicRowState extends State<_TopicRow> {
                                           .onSurfaceVariant),
                             ),
                           ),
-                          if (_videosLeft > 0 &&
-                              AdTopicUnlocks.roomFor(
-                                      widget.questions.length - _base,
-                                      _unlocked) >
-                                  0)
-                            TextButton.icon(
-                              onPressed: _watchAd,
-                              icon: const Icon(
-                                  Icons.play_circle_outline_rounded,
-                                  size: 18),
-                              label:
-                                  const Text('+$kAdQuestionsPerVideo soru'),
-                            )
-                          else
-                            Text(
-                              'Bugünlük bonus bitti',
-                              style: Theme.of(context)
-                                  .textTheme
-                                  .bodySmall
-                                  ?.copyWith(
-                                      color: Theme.of(context)
-                                          .colorScheme
-                                          .onSurfaceVariant),
-                            ),
+                          if (AdTopicUnlocks.roomFor(
+                                  widget.questions.length - _base,
+                                  _unlocked) >
+                              0)
+                            if (_videosLeft > 0)
+                              TextButton.icon(
+                                onPressed: _watchAd,
+                                icon: const Icon(
+                                    Icons.play_circle_outline_rounded,
+                                    size: 18),
+                                label: const Text(
+                                    '+$kAdQuestionsPerVideo soru'),
+                              )
+                            else
+                              Text(
+                                'Bugünlük bonus bitti',
+                                style: Theme.of(context)
+                                    .textTheme
+                                    .bodySmall
+                                    ?.copyWith(
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .onSurfaceVariant),
+                              ),
                         ],
                       ),
                     ],
