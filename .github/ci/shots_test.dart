@@ -153,6 +153,11 @@ void main() {
     }
     await shot('main');
     final tabs = bottomIcons(t);
+    // The tab loop is only meaningful on the home screen. If onboarding never
+    // finished, fail here instead of photographing the same screen four times.
+    if (tabs.length < 2) {
+      throw StateError('home screen not reached: ${tabs.length} tabs after onboarding');
+    }
     for (final p in tabs) {
       if (n >= 5) break;
       await t.tapAt(p);
