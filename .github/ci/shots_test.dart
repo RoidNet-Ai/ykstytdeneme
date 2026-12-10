@@ -481,11 +481,23 @@ void main() {
       // language the capture runs in. Turkish only meant the English and
       // Arabic sets never reached the quiz, so a buyer saw no question and
       // no result page at all.
-      final start = labelTap(t, const [
-        'kar\u0131\u015f\u0131k soru',
-        'mixed question',
-        '\u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
-      ]);
+      // The mixed-question card sits below the fold on a phone, so the walk
+      // scrolls the home screen looking for it before giving up. Looking only at
+      // what happened to be on screen is what made this finder miss a button that
+      // was there all along.
+      Offset? start;
+      for (var look = 0; look < 4 && start == null; look++) {
+        start = labelTap(t, const [
+          'kar\u0131\u015f\u0131k soru',
+          'mixed question',
+          '\u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
+        ]);
+        if (start != null) break;
+        final sc = find.byType(Scrollable);
+        if (sc.evaluate().isEmpty) break;
+        await t.drag(sc.first, const Offset(0, -400));
+        await pumpFor(t, 1200);
+      }
       // A finder that matches nothing used to print a NOTE and skip the screen,
       // which turned a walk that was blind in two languages into a set that was
       // quietly one short. It fails the capture now.
