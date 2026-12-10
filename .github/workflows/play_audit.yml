@@ -1,0 +1,41 @@
+name: Play listing audit (read-only)
+
+# Which title does each app's Play listing carry, per language, and which feature
+# graphic does it serve? Opens a transient edit per app, reads the listings,
+# deletes the edit. Writes nothing to any store listing.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'only the first N candidate packages (pilot)'
+        required: false
+        default: ''
+      pkgs:
+        description: 'comma-separated packages instead of the whole account'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install google-auth requests
+      - name: Audit listings
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GITHUB_TOKEN: ${{ github.token }}
+          AUDIT_LIMIT: ${{ inputs.limit }}
+          AUDIT_PKGS: ${{ inputs.pkgs }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 .github/play_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: play-audit
+          path: play_audit.json
