@@ -60,6 +60,7 @@ jobs:
         if: always()
         env:
           LANG_CODE: ${{ github.event.inputs.lang || 'en' }}
+          OPTIONAL_IDS: "cta detail answer results"
         run: |
           PKG=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
           if [ -z "$PKG" ]; then echo "::error::could not read applicationId from the app's gradle file"; exit 1; fi

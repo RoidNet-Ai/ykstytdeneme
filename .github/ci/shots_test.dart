@@ -150,6 +150,61 @@ Offset? midRow(WidgetTester t) {
   return best;
 }
 
+// A control of the app's own, found by the words it shows. Used where the label
+// is the only stable thing about it.
+Offset? labelTap(WidgetTester t, List<String> labels) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.isEmpty || !labels.any((k) => s.contains(k))) continue;
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.1 || c.dy > size.height * 0.92) continue;
+      return c;
+    } catch (_) {}
+  }
+  return null;
+}
+
+// An answer option of the quiz: each one is an InkWell inside an OptionTile, so
+// the topmost one below the question is the first option.
+Offset? firstOption(WidgetTester t) {
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  Offset? best;
+  for (final e in find.byType(InkWell).evaluate()) {
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (c.dy < size.height * 0.3 || c.dy > size.height * 0.95) continue;
+      if (best == null || c.dy < best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
+// The quiz's Next button: a FilledButton in the bottom bar, so the lowest one.
+Offset? bottomButton(WidgetTester t) {
+  Offset? best;
+  for (final e in find.byType(FilledButton).evaluate()) {
+    try {
+      final c = t.getCenter(find.byElementPredicate((x) => x == e));
+      if (best == null || c.dy > best.dy) best = c;
+    } catch (_) {}
+  }
+  return best;
+}
+
+// The result page carries its own title, so the walker looks for that word
+// instead of for a layout.
+bool resultsShown(WidgetTester t) {
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
+    if (s.contains('sonu\u00e7')) return true;
+  }
+  return false;
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
@@ -355,6 +410,55 @@ void main() {
         await t.tapAt(row);
         await pumpFor(t, 2500);
         await shotScreen('detail');
+      }
+    }
+
+    // A question answered and the round's result page. The tab loop and the row
+    // step never enter the quiz, and these are screens of their own.
+    if (n < 9) {
+      for (var i = 0; i < 3 && navTargets(t).length < 2; i++) {
+        await t.binding.handlePopRoute();
+        await pumpFor(t, 1200);
+      }
+      final nav = navTargets(t);
+      if (nav.isNotEmpty) {
+        await t.tapAt(nav.first);
+        await pumpFor(t, 2000);
+      }
+      final start = labelTap(t, const ['kar\u0131\u015f\u0131k soru']);
+      if (start == null) {
+        debugPrint('NOTE answer: no mixed-question button on the home screen');
+      } else {
+        debugPrint('STEP answer');
+        await t.tapAt(start);
+        await pumpFor(t, 3000);
+        final opt = firstOption(t);
+        if (opt == null) {
+          debugPrint('NOTE answer: the quiz showed no option to tap');
+        } else {
+          await t.tapAt(opt);
+          await pumpFor(t, 2000);
+          await shotScreen('answer');
+          var done = false;
+          for (var q = 0; q < 16 && !done; q++) {
+            final o = firstOption(t);
+            if (o != null) {
+              await t.tapAt(o);
+              await pumpFor(t, 1000);
+            }
+            final next = bottomButton(t);
+            if (next == null) break;
+            await t.tapAt(next);
+            await pumpFor(t, 1300);
+            done = resultsShown(t);
+          }
+          if (done) {
+            debugPrint('STEP results');
+            await shotScreen('results');
+          } else {
+            debugPrint('NOTE results: the round did not reach its result page');
+          }
+        }
       }
     }
   });
