@@ -250,8 +250,13 @@ void main() {
       await pumpFor(t, 2500);
       if (navTargets(t).length < 2) {
         // That tap opened a nested flow instead of switching tabs. Back out so
-        // the next shot is not taken inside it.
-        debugPrint('BACK tab${tabNo + 1}: left the shell');
+        // the next shot is not taken inside it. Print what is on top, because
+        // a pushed page and an overlay both take the shell offstage and the
+        // fix is different for each.
+        final scaffolds = find.byType(Scaffold).evaluate().length;
+        final barriers = find.byType(ModalBarrier).evaluate().length;
+        final texts = find.byType(Text).evaluate().take(6).map((e) => (e.widget as Text).data ?? '').where((s) => s.isNotEmpty).join(' | ');
+        debugPrint('BACK tab${tabNo + 1}: left the shell scaffolds=$scaffolds barriers=$barriers top="$texts"');
         await t.binding.handlePopRoute();
         await pumpFor(t, 1500);
         continue;
