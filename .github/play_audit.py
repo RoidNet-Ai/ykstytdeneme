@@ -39,7 +39,7 @@ if not pkgs:
         names += [x['name'] for x in j]
         page += 1
     pkgs = ['com.roidnet.' + n for n in names if n != 'skills']
-limit = int(os.environ.get('AUDIT_LIMIT', '0'))
+limit = int(os.environ.get('AUDIT_LIMIT') or 0)
 if limit:
     pkgs = pkgs[:limit]
 print('candidates', len(pkgs), flush=True)
