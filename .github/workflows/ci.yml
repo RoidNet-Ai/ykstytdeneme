@@ -36,7 +36,10 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test --exclude-tags screenshots
-      - run: flutter build apk --release --target-platform android-arm64
+      # The release guard in android/app/build.gradle.kts refuses the Google
+      # test AdMob app id, so the debug-signed apk carries the real one, the
+      # same secret the release workflow uses.
+      - run: flutter build apk --release --target-platform android-arm64 -PADMOB_APP_ID="${{ secrets.ADMOB_APP_ID_ANDROID }}"
       - uses: actions/upload-artifact@v4
         with:
           name: yks-tyt-deneme-ci-apk
