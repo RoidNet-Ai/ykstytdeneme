@@ -8,16 +8,13 @@ import '../../core/theme/app_theme.dart';
 import '../../core/widgets/common.dart';
 
 List<String> _days(AppLang l) {
-  const tr = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
-  const ar = ['الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
-  const en = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
   switch (l) {
     case AppLang.tr:
-      return tr;
+      return kWeekdaysTr;
     case AppLang.ar:
-      return ar;
+      return kWeekdaysAr;
     case AppLang.en:
-      return en;
+      return kWeekdaysEn;
   }
 }
 

@@ -5,6 +5,20 @@ library;
 
 enum AppLang { tr, ar, en }
 
+/// The weekday strip, Monday first. A list rather than a key because the stats
+/// screen indexes it by weekday, and a translated list cannot be one string.
+const kWeekdaysTr = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+const kWeekdaysAr = [
+  'الاثنين',
+  'الثلاثاء',
+  'الأربعاء',
+  'الخميس',
+  'الجمعة',
+  'السبت',
+  'الأحد',
+];
+const kWeekdaysEn = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+
 /// The name of each language, written in that language, for the picker.
 const kLangNames = <AppLang, String>{
   AppLang.tr: 'Türkçe',

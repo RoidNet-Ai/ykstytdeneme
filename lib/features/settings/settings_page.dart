@@ -266,7 +266,7 @@ class SettingsPage extends StatelessWidget {
                       ),
                       TextButton(
                         onPressed: () => Navigator.pop(c, true),
-                        child: const Text('Sıfırla'),
+                        child: Text(tx.t('sifirla')),
                       ),
                     ],
                   ),
