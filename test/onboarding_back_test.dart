@@ -1,3 +1,6 @@
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:yks_tyt_deneme/core/models/question.dart';
+import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 import 'package:yks_tyt_deneme/core/theme/app_theme.dart';
 import 'package:yks_tyt_deneme/features/onboarding/onboarding_page.dart';
 import 'package:yks_tyt_deneme/widgets/back_scope.dart';
@@ -7,6 +10,7 @@ import 'package:material_ui/material_ui.dart';
 void main() {
   late int exits;
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     exits = 0;
     BackScope.exit = () => exits++;
   });
@@ -15,10 +19,15 @@ void main() {
     t.view.physicalSize = const Size(1170, 2532);
     t.view.devicePixelRatio = 3.0;
     addTearDown(t.view.reset);
+    final prefs = await SharedPreferences.getInstance();
     await t.pumpWidget(
-      MaterialApp(
-        theme: AppTheme.build(Brightness.light),
-        home: OnboardingPage(onDone: () {}),
+      AppScope(
+        store: ProgressStore(prefs),
+        bank: QuestionBank(const []),
+        child: MaterialApp(
+          theme: AppTheme.build(Brightness.light),
+          home: OnboardingPage(onDone: () {}),
+        ),
       ),
     );
     await t.pumpAndSettle();

@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/models/question.dart';
+import '../../core/l10n/strings.dart';
 import '../../core/store/progress_store.dart';
+
+import '../../core/models/question.dart';
 import '../../core/widgets/common.dart';
 import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
@@ -55,13 +57,13 @@ class DenemePage extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   _Rule(Icons.quiz_rounded,
-                      '$kDenemeTotal soru: 10 Türkçe, 5 Sosyal, 10 Matematik, 5 Fen'),
-                  _Rule(Icons.timer_rounded, '$kDenemeMinutes dakika süre'),
-                  _Rule(Icons.calculate_rounded,
-                      'Net hesabı: 4 yanlış 1 doğruyu götürür'),
+                      S(AppScope.of(context).lang).f('deneme_kapsam', {'n': '$kDenemeTotal'})),
+                  _Rule(Icons.timer_rounded,
+                      S(AppScope.of(context).lang).f('deneme_sure', {'m': '$kDenemeMinutes'})),
+                  _Rule(Icons.calculate_rounded, S(AppScope.of(context).lang).t('deneme_net_kural')),
                   _Rule(Icons.visibility_off_rounded,
-                      'Cevaplar sınav bitince açıklamalarıyla gösterilir'),
-                  _Rule(Icons.lock_open_rounded, 'Ücretsizde günde 1 deneme, Pro ile sınırsız'),
+                      S(AppScope.of(context).lang).t('deneme_aciklama_kural')),
+                  _Rule(Icons.lock_open_rounded, S(AppScope.of(context).lang).t('deneme_ucretsiz_kural')),
                   const SizedBox(height: 16),
                   FilledButton.icon(
                     onPressed: () async {
@@ -88,19 +90,19 @@ class DenemePage extends StatelessWidget {
                     );
                     },
                     icon: const Icon(Icons.play_arrow_rounded),
-                    label: const Text('Denemeyi başlat'),
+                    label: Text(S(AppScope.of(context).lang).t('denemeyi_baslat')),
                   ),
                 ],
               ),
             ),
           ),
-          const SectionTitle('Son denemelerin'),
+          SectionTitle(S(AppScope.of(context).lang).t('son_denemelerin')),
           if (history.isEmpty)
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(20),
                 child: Text(
-                  'Henüz deneme çözmedin. İlk denemeni çöz, netlerin burada görünsün.',
+                  S(AppScope.of(context).lang).t('henuz_deneme_cozmedin'),
                   style: Theme.of(context).textTheme.bodyMedium,
                 ),
               ),
@@ -122,7 +124,7 @@ class DenemePage extends StatelessWidget {
                   ),
                   title: Text('${r.net.toStringAsFixed(2)} net'),
                   subtitle: Text(
-                    '${r.correct} doğru, ${r.wrong} yanlış, ${r.blank} boş',
+                    S(AppScope.of(context).lang).f('deneme_satir', {'c': '${r.correct}', 'w': '${r.wrong}', 'b': '${r.blank}'}),
                   ),
                   trailing: Text(
                     '${r.date.day.toString().padLeft(2, '0')}.'

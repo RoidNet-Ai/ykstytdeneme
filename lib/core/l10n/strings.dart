@@ -146,6 +146,22 @@ const kTr = <String, String>{
   'k_reklamlar': 'Reklamlar',
   'k_reklam_var': 'Var',
   'k_reklam_kalkar': 'Tüm reklamlar kalkar',
+  'denemeyi_baslat': 'Denemeyi başlat',
+  'son_denemelerin': 'Son denemelerin',
+  'henuz_deneme_cozmedin': 'Henüz deneme çözmedin. İlk denemeni çöz, netlerin burada görünsün.',
+  'yanlis_sorun_yok': 'Yanlış sorun yok',
+  'yanlis_aciklama': 'Yanlış yaptığın sorular burada toplanır. Doğru çözünce listeden çıkar.',
+  'tekrar_coz': 'Tekrar çöz',
+  'tekrar_coz_pro': 'Tekrar çöz (Pro)',
+  'ob_plan_hazir': 'Sınav gününe kadar planın hazır',
+  'ob_plan_hazir_alt': 'Geri sayım ve günlük hedefin her zaman önünde. Bugün ne çözeceğini plan sayfası söyler.',
+  'ob_konu_konu': 'Konu konu çalış',
+  'ob_konu_konu_alt': 'Türkçe, Sosyal, Matematik ve Fen: her soru adım adım açıklamalı. Ücretsiz başla, Pro ile tüm bankayı aç.',
+  'ob_deneme': 'Mini denemelerle netini ölç',
+  'ob_deneme_alt': 'Günde bir ücretsiz mini deneme. Netlerin, yanlışların ve gelişimin kaydedilir.',
+  'cikmak_icin_geri': 'Çıkmak için tekrar geri bas',
+  'basla': 'Başla',
+  'ileri': 'İleri',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -279,6 +295,22 @@ const kAr = <String, String>{
   'k_reklamlar': 'الإعلانات',
   'k_reklam_var': 'موجودة',
   'k_reklam_kalkar': 'تُزال كل الإعلانات',
+  'denemeyi_baslat': 'ابدأ الاختبار',
+  'son_denemelerin': 'اختباراتك الأخيرة',
+  'henuz_deneme_cozmedin': 'لم تحل اختبارًا بعد. حلّ أول اختبار لتظهر صافيك هنا.',
+  'yanlis_sorun_yok': 'لا أسئلة خاطئة',
+  'yanlis_aciklama': 'تُجمع هنا الأسئلة التي أخطأت فيها. تخرج من القائمة عندما تحلها بشكل صحيح.',
+  'tekrar_coz': 'حل مرة أخرى',
+  'tekrar_coz_pro': 'حل مرة أخرى (Pro)',
+  'ob_plan_hazir': 'خطتك جاهزة حتى يوم الامتحان',
+  'ob_plan_hazir_alt': 'العدّ التنازلي وهدفك اليومي أمامك دائمًا. صفحة الخطة تخبرك بما تحلّه اليوم.',
+  'ob_konu_konu': 'ادرس موضوعًا موضوعًا',
+  'ob_konu_konu_alt': 'تركية واجتماعيات ورياضيات وعلوم: كل سؤال بشرح خطوة بخطوة. ابدأ مجانًا، ومع Pro افتح البنك كله.',
+  'ob_deneme': 'قِس صافيك بالاختبارات المصغّرة',
+  'ob_deneme_alt': 'اختبار مصغّر مجاني كل يوم. تُسجَّل صافيك وأخطاؤك وتقدّمك.',
+  'cikmak_icin_geri': 'اضغط رجوع مرة أخرى للخروج',
+  'basla': 'ابدأ',
+  'ileri': 'التالي',
 };
 
 /// English text for the keys in [kTr].
@@ -412,6 +444,22 @@ const kEn = <String, String>{
   'k_reklamlar': 'Ads',
   'k_reklam_var': 'Present',
   'k_reklam_kalkar': 'All ads removed',
+  'denemeyi_baslat': 'Start the mock exam',
+  'son_denemelerin': 'Your recent mock exams',
+  'henuz_deneme_cozmedin': 'You have not solved a mock exam yet. Solve your first one and your net scores appear here.',
+  'yanlis_sorun_yok': 'No wrong answers',
+  'yanlis_aciklama': 'The questions you got wrong collect here. They leave the list once you solve them correctly.',
+  'tekrar_coz': 'Solve again',
+  'tekrar_coz_pro': 'Solve again (Pro)',
+  'ob_plan_hazir': 'Your plan is ready until exam day',
+  'ob_plan_hazir_alt': 'Your countdown and daily goal are always in front of you. The plan page tells you what to solve today.',
+  'ob_konu_konu': 'Study topic by topic',
+  'ob_konu_konu_alt': 'Turkish, Social, Maths and Science: every question explained step by step. Start free, open the whole bank with Pro.',
+  'ob_deneme': 'Measure your net score with mini mock exams',
+  'ob_deneme_alt': 'One free mini mock exam a day. Your net scores, mistakes and progress are saved.',
+  'cikmak_icin_geri': 'Press back again to leave',
+  'basla': 'Start',
+  'ileri': 'Next',
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
@@ -467,6 +515,13 @@ const kTrFmt = <String, String>{
   'baslamadin': 'Başlamadın',
   'henuz_deneme_yok': 'Henüz deneme yok',
   'konu_dogru_satir': '{d} / {n} doğru{v}',
+  'deneme_kapsam': '{n} soru: 10 Türkçe, 5 Sosyal, 10 Matematik, 5 Fen',
+  'deneme_sure': '{m} dakika süre',
+  'deneme_net_kural': 'Net hesabı: 4 yanlış 1 doğruyu götürür',
+  'deneme_aciklama_kural': 'Cevaplar sınav bitince açıklamalarıyla gösterilir',
+  'deneme_ucretsiz_kural': 'Ücretsizde günde 1 deneme, Pro ile sınırsız',
+  'deneme_satir': '{c} doğru, {w} yanlış, {b} boş',
+  'yanlis_bekleyen': '{n} soru seni bekliyor',
 };
 
 const kArFmt = <String, String>{
@@ -521,6 +576,13 @@ const kArFmt = <String, String>{
   'baslamadin': 'لم تبدأ',
   'henuz_deneme_yok': 'لا اختبارات بعد',
   'konu_dogru_satir': '{d} / {n} صحيح{v}',
+  'deneme_kapsam': '{n} سؤالًا: 10 تركية، 5 اجتماعيات، 10 رياضيات، 5 علوم',
+  'deneme_sure': '{m} دقيقة',
+  'deneme_net_kural': 'حساب الصافي: 4 أخطاء تُلغي إجابة صحيحة',
+  'deneme_aciklama_kural': 'تُعرض الإجابات مع شروحها بعد انتهاء الاختبار',
+  'deneme_ucretsiz_kural': 'مجانًا اختبار واحد يوميًا، ومع Pro بلا حدود',
+  'deneme_satir': '{c} صحيح، {w} خطأ، {b} فارغ',
+  'yanlis_bekleyen': '{n} سؤالًا في انتظارك',
 };
 
 const kEnFmt = <String, String>{
@@ -575,6 +637,13 @@ const kEnFmt = <String, String>{
   'baslamadin': 'Not started',
   'henuz_deneme_yok': 'No mock exams yet',
   'konu_dogru_satir': '{d} / {n} correct{v}',
+  'deneme_kapsam': '{n} questions: 10 Turkish, 5 Social, 10 Maths, 5 Science',
+  'deneme_sure': '{m} minutes',
+  'deneme_net_kural': 'Net scoring: 4 wrong answers cancel 1 correct',
+  'deneme_aciklama_kural': 'Answers are shown with explanations when the exam ends',
+  'deneme_ucretsiz_kural': 'Free: 1 mock exam a day. With Pro: unlimited',
+  'deneme_satir': '{c} correct, {w} wrong, {b} blank',
+  'yanlis_bekleyen': '{n} questions are waiting',
 };
 
 
