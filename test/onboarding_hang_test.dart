@@ -4,7 +4,9 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:yks_tyt_deneme/core/models/question.dart';
 import 'package:yks_tyt_deneme/core/services/pro_service.dart';
+import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 import 'package:yks_tyt_deneme/core/theme/app_theme.dart';
 import 'package:yks_tyt_deneme/features/onboarding/onboarding_page.dart';
 import 'package:yks_tyt_deneme/features/paywall/paywall_page.dart';
@@ -32,9 +34,16 @@ Future<void> _throughOnboarding(WidgetTester t) async {
   t.view.physicalSize = const Size(1170, 2532);
   t.view.devicePixelRatio = 3.0;
   addTearDown(t.view.reset);
-  await t.pumpWidget(MaterialApp(
-    theme: AppTheme.build(Brightness.light),
-    home: const _Host(),
+  // The paywall reads its words from the string table, and the table hangs off
+  // AppScope, so the host needs one the way the real shell provides it.
+  final prefs = await SharedPreferences.getInstance();
+  await t.pumpWidget(AppScope(
+    store: ProgressStore(prefs),
+    bank: QuestionBank(const []),
+    child: MaterialApp(
+      theme: AppTheme.build(Brightness.light),
+      home: const _Host(),
+    ),
   ));
   await t.pumpAndSettle();
   await t.tap(find.text('İleri'));
