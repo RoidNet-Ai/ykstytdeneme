@@ -582,6 +582,7 @@ const kTrFmt = <String, String>{
   'soru_sayaci': 'Soru {i} / {n}',
   'kilitli_soru': '{n} soru kilitli',
   'soru_ekle': '+{n} soru',
+  'soru_bitti': 'Bugünkü ek sorular doldu · yarın yenilenir',
 };
 
 const kArFmt = <String, String>{
@@ -652,6 +653,7 @@ const kArFmt = <String, String>{
   'soru_sayaci': 'السؤال {i} / {n}',
   'kilitli_soru': '{n} سؤالًا مقفل',
   'soru_ekle': '+{n} أسئلة',
+  'soru_bitti': 'انتهت الأسئلة الإضافية لهذا اليوم · تتجدد غدًا',
   'cozulen_dogru': '{d} / {t} سؤالًا حُلّت بشكل صحيح',
 
 };
@@ -724,6 +726,7 @@ const kEnFmt = <String, String>{
   'soru_sayaci': 'Question {i} / {n}',
   'kilitli_soru': '{n} questions locked',
   'soru_ekle': '+{n} questions',
+  'soru_bitti': "Today's extra questions are used up · resets tomorrow",
   'cozulen_dogru': '{d} / {t} questions solved correctly',
 
 };

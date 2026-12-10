@@ -346,18 +346,36 @@ class _TopicRowState extends State<_TopicRow> {
                             ),
                           ),
                           if (AdTopicUnlocks.roomFor(
-                                  widget.questions.length - _base,
-                                  _unlocked) >
-                              0)
-                            if (_videosLeft > 0)
-                              TextButton.icon(
-                                onPressed: _watchAd,
-                                icon: const Icon(
-                                    Icons.play_circle_outline_rounded,
-                                    size: 18),
-                                label: Text(
-                                    S(AppScope.of(context).lang).f('soru_ekle', {'n': '$kAdQuestionsPerVideo'})),
-                              )
+                                      widget.questions.length - _base,
+                                      _unlocked) >
+                                  0 &&
+                              _videosLeft > 0)
+                            TextButton.icon(
+                              onPressed: _watchAd,
+                              icon: const Icon(
+                                  Icons.play_circle_outline_rounded,
+                                  size: 18),
+                              label: Text(S(AppScope.of(context).lang)
+                                  .f('soru_ekle', {
+                                'n': '$kAdQuestionsPerVideo'
+                              })),
+                            )
+                          // The button used to vanish here, which reads as a
+                          // broken screen. Say the day's unlocks are used up.
+                          else if (widget.questions.length - _base > 0)
+                            Padding(
+                              padding: const EdgeInsets.only(top: 4),
+                              child: Text(
+                                S(AppScope.of(context).lang).f('soru_bitti', {}),
+                                style: Theme.of(context)
+                                    .textTheme
+                                    .bodySmall
+                                    ?.copyWith(
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .onSurfaceVariant),
+                              ),
+                            )
                             else
                               Text(
                                 S(AppScope.of(context).lang).t('bonus_bitti'),
