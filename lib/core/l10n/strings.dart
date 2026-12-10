@@ -210,7 +210,6 @@ const kTr = <String, String>{
   'konu_hepsi_acik': 'Bu konunun tüm soruları bugün için açık.',
   'bonus_bitti': 'Bugünlük bonus bitti',
   'uygulama': 'Uygulama',
-  'mizik_deneme': 'Mini deneme',
 };
 
 /// Arabic text for the keys in [kTr].
@@ -636,7 +635,6 @@ const kTrFmt = <String, String>{
   'kilitli_soru': '{n} soru kilitli',
   'soru_ekle': '+{n} soru',
   'destek_paketi': 'Geliştirmeye destek, tek sefer {p}',
-  'soru_bitti': 'Bugünkü ek sorular doldu · yarın yenilenir',
 };
 
 const kArFmt = <String, String>{

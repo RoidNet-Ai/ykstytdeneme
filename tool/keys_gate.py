@@ -90,6 +90,12 @@ def main() -> int:
             if name is not None:
                 values[name] = '\n'.join(entry)
 
+    # A key defined in both the plain and the formatted table is ambiguous: t()
+    # reads one and f() the other, so the same key can show two different strings
+    # and one of the two callers is wrong. A duplicate inside one table is a
+    # compile error and the analyzer already reports it.
+    overlap = sorted(tables['kTr'] & tables['kTrFmt'])
+
     missing = []
     asked = 0
     for path in sorted((root / 'lib').rglob('*.dart')):
@@ -123,6 +129,9 @@ def main() -> int:
             if '.f(' in line and not FMT_CALL.search(line):
                 unchecked += 1
 
+    for key in overlap:
+        print(f'{TABLE_FILE}: {key!r} is in both kTr and kTrFmt; t() and f() would '
+              f'read different values for it')
     for rel, number, kind, key in missing:
         print(f'{rel}:{number}: {kind}(\'{key}\') has no entry in '
               f'{"kTr" if kind == "t" else "kTrFmt"}')
@@ -130,9 +139,10 @@ def main() -> int:
         print(f'{rel}:{number}: f(\'{key}\'): {why}')
     for rel, number, key, why in unused:
         print(f'note {rel}:{number}: f(\'{key}\'): {why}')
-    if missing or placeholder:
+    if missing or placeholder or overlap:
         print(f'\nkeys gate: {len(missing)} key(s) missing, '
-              f'{len(placeholder)} placeholder problem(s), {asked} call(s) checked')
+              f'{len(placeholder)} placeholder problem(s), '
+              f'{len(overlap)} key(s) in both tables, {asked} call(s) checked')
         return 1
     print(f'keys gate: {asked} call(s) checked, every key resolves, '
           f'placeholders match ({unchecked} f() call(s) span lines, not checked)')

@@ -366,7 +366,7 @@ class _TopicRowState extends State<_TopicRow> {
                             Padding(
                               padding: const EdgeInsets.only(top: 4),
                               child: Text(
-                                S(AppScope.of(context).lang).f('soru_bitti', {}),
+                                S(AppScope.of(context).lang).t('soru_bitti'),
                                 style: Theme.of(context)
                                     .textTheme
                                     .bodySmall
