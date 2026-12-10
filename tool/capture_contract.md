@@ -1,8 +1,7 @@
 # Capture contract
 
 Rules every store-screenshot capture in the fleet has to satisfy. Each one is
-here because a real run broke it, and each names the check that keeps it broken
-things out.
+here because a real run broke it, and each names the check that keeps it out.
 
 ## 1. A tab is found by its icon, never by its position
 
@@ -12,8 +11,8 @@ settings. A whole Arabic pass was walked from settings: its scroll frame was the
 settings page, and the row it tapped next opened the iOS share sheet. Every RTL
 set produced this way is wrong in the same way, in every app.
 
-Find the tab by the icon it carries (`Icons.home_outlined` /
-`Icons.home_rounded`) or by its label, and tap that. Position is never a name.
+Find a tab by the icon it carries or by its position in the widget tree, which is
+the logical order in every locale. Pixel order is never a name.
 
 ## 2. A frame is a screen of the app, or the capture fails
 
@@ -24,21 +23,27 @@ frame, and checks again right after the screenshot, because the sheet can arrive
 between the check and the shot.
 
 There is no way to dismiss a system sheet from inside the test, so a loud failure
-is the only honest outcome. A capture that fails beats a store frame that shows
-a dialog nobody looked at.
+is the only honest outcome. A capture that fails beats a store frame that shows a
+dialog nobody looked at.
 
-## 3. Rows that hand off to the system are not screens
+## 3. The walker taps only controls it looks for by name
 
-Share, rate, "our other apps", mail and outbound links leave the app. The walker
-skips them by label when it picks a row to open. That label list is a floor, not
-the whole set; rule 2 is what catches what the list misses.
+Rows that hand off to the system are not screens: share, rate, "our other apps",
+mail, outbound links. Tapping one leaves the app, and the next frame is a system
+sheet. The walker used to open whatever row sat nearest the middle of the screen,
+which is how a share sheet ended up in an Arabic set; it taps only the controls it
+finds by name now, so no row can hand the app off.
 
-## 4. The manifest names every frame
+## 4. A finder resolves labels through the app's table for the pass language
 
-One line per frame, `<path> <screen-id>#<n>`. A screen this device cannot
-honestly produce is recorded as `- <id>#0 not-applicable:<reason>` with a reason
-the guard knows, never left out silently. The guard refuses a frame the manifest
-does not name and a screen id the app does not capture.
+A finder that looks for a literal in one language is blind in the other two. The
+quiz step searched for the Turkish words "karışık soru", so the English and
+Arabic passes found nothing, skipped the quiz, and shipped a set that was one
+screen short instead of a walk that was broken. Take the label from the app's own
+table for the language of the pass, or give it in every language the capture runs.
+
+And a finder that matches nothing fails the capture. Skipping the screen is what
+makes a broken walk look like a short set.
 
 ## 5. A capture's exit code describes the capture, not the walk
 
@@ -60,15 +65,26 @@ A failure exits non-zero; the workflow retries once, and a second failure exits
 the step red. Never verify or publish a partial set as if it were complete, and
 never hide a capture step's status with `|| true`.
 
-## 7. Every key the UI asks for exists in the table it is asked of
+## 7. The manifest names every frame, and the set is eight
+
+One line per frame, `<path> <screen-id>#<n>`. A screen this device cannot
+honestly produce is recorded as `- <id>#0 not-applicable:<reason>` with a reason
+the guard knows, never left out silently. The guard refuses a frame the manifest
+does not name and a screen id the app does not capture.
+
+The house standard is eight screenshots per locale: the home screen, the tabs,
+the home screen scrolled, a question and the result page. Seven looks incomplete
+beside every other app in the store, and nine is one more than a listing needs.
+
+## 8. Every key the UI asks for exists in the table it is asked of
 
 `python3 tool/keys_gate.py` from the package root: exit 0 clean, 1 on a missing
-key or an unsupplied placeholder, 2 when the table file is missing. A test that
-only checks that ar and en cover tr passes while the code invents a key that
-prints its own name on screen.
+key or an unsupplied placeholder or a key in both the plain and the formatted
+table, 2 when the table file is missing. A test that only checks that ar and en
+cover tr passes while the code invents a key that prints its own name on screen.
 
 ## Where each rule lives
 
-- Rules 1-3: the walker, `.github/ci/shots_test.dart`.
-- Rules 4-6: the guard, `tool/verify_shots.sh`, plus the workflow's capture step.
-- Rule 6: `tool/keys_gate.py`.
+- Rules 1-5: the walker, `.github/ci/shots_test.dart`.
+- Rules 5-7: the guard, `tool/verify_shots.sh`, plus the workflow's capture step.
+- Rule 8: `tool/keys_gate.py`.

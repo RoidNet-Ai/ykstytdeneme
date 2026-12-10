@@ -143,58 +143,6 @@ Offset? closeIcon(WidgetTester t) {
   return best;
 }
 
-// Rows that hand off to the system: share, rate, our other apps, mail. Tapping
-// one leaves the app, and the frame that follows is the system sheet, not a
-// screen. The walker photographs screens, so it steps past these.
-const _outboundRows = [
-  'paylaş', 'paylas', 'share', 'مشاركة', 'دعوة', 'davet', 'invite',
-  'puanla', 'değerlendir', 'degerlendir', 'rate', 'تقييم',
-  'uygulamalarımız', 'uygulamalarimiz', 'تطبيقاتنا', 'our apps',
-  'bize yaz', 'راسلنا', 'e-posta', 'mail',
-];
-
-bool outboundRow(String s) {
-  final l = s.toLowerCase();
-  for (final k in _outboundRows) {
-    if (l.contains(k)) return true;
-  }
-  return false;
-}
-
-// A frame is a screen of this app, never whatever iOS puts on top of it. iOS
-// takes the app out of the resumed state while a system sheet is up, so this is
-// visible before the shot. The test cannot dismiss that sheet, so the capture
-// fails and names the screen rather than shipping the sheet as a store image.
-Future<void> requireForeground(WidgetTester t, String label) async {
-  for (var i = 0; i < 5; i++) {
-    final state = WidgetsBinding.instance.lifecycleState;
-    if (state == null || state == AppLifecycleState.resumed) return;
-    await pumpFor(t, 400);
-  }
-  final state = WidgetsBinding.instance.lifecycleState;
-  throw StateError('$label: the app is $state, so a system dialog is on top of it; '
-      'that frame is not a screen of this app and must not be shipped');
-}
-
-Offset? midRow(WidgetTester t) {
-  final size = t.view.physicalSize / t.view.devicePixelRatio;
-  Offset? best;
-  var bestD = 1e9;
-  for (final e in find.byType(Text).evaluate()) {
-    final w = e.widget as Text;
-    final s = (w.data ?? '').trim();
-    if (s.length < 4) continue;
-    if (outboundRow(s)) continue;
-    try {
-      final c = t.getCenter(find.byElementPredicate((x) => x == e));
-      if (c.dy < size.height * 0.22 || c.dy > size.height * 0.85) continue;
-      final d = (c.dy - size.height * 0.5).abs();
-      if (d < bestD) { bestD = d; best = c; }
-    } catch (_) {}
-  }
-  return best;
-}
-
 // A control of the app's own, found by the words it shows. Used where the label
 // is the only stable thing about it.
 Offset? labelTap(WidgetTester t, List<String> labels) {
@@ -463,15 +411,6 @@ void main() {
             'identical to one already taken; a pinned header or a stuck scrollable');
       }
     }
-    if (n < 9) {
-      final row = midRow(t);
-      if (row != null) {
-        debugPrint('STEP row');
-        await t.tapAt(row);
-        await pumpFor(t, 2500);
-        await shotScreen('detail');
-      }
-    }
 
     // A question answered and the round's result page. The tab loop and the row
     // step never enter the quiz, and these are screens of their own.
@@ -494,15 +433,20 @@ void main() {
         'mixed question',
         '\u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
       ]);
+      // A finder that matches nothing used to print a NOTE and skip the screen,
+      // which turned a walk that was blind in two languages into a set that was
+      // quietly one short. It fails the capture now.
       if (start == null) {
-        debugPrint('NOTE answer: no mixed-question button on the home screen');
-      } else {
+        throw StateError('no mixed-question button found in this pass language: '
+            'the quiz screens are missing from the set');
+      }
+      {
         debugPrint('STEP answer');
         await t.tapAt(start);
         await pumpFor(t, 3000);
         final opt = firstOption(t);
         if (opt == null) {
-          debugPrint('NOTE answer: the quiz showed no option to tap');
+          throw StateError('the quiz opened but showed no answer option to tap');
         } else {
           await t.tapAt(opt);
           await pumpFor(t, 2000);
@@ -520,12 +464,11 @@ void main() {
             await pumpFor(t, 1300);
             done = resultsShown(t);
           }
-          if (done) {
-            debugPrint('STEP results');
-            await shotScreen('results');
-          } else {
-            debugPrint('NOTE results: the round did not reach its result page');
+          if (!done) {
+            throw StateError('the round never reached its result page after 16 questions');
           }
+          debugPrint('STEP results');
+          await shotScreen('results');
         }
       }
     }
