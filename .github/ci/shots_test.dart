@@ -294,6 +294,11 @@ void main() {
     }
     final sp = await SharedPreferences.getInstance();
     await sp.setBool('onboarded', true);
+    // The language this run asks for. The capture used to ignore SHOT_LANG, so
+    // every set came out with Turkish chrome under English or Arabic captions.
+    const shotLang = String.fromEnvironment('SHOT_LANG', defaultValue: 'tr');
+    await sp.setString('app_lang',
+        shotLang == 'ar' || shotLang == 'en' ? shotLang : 'tr');
     await sp.setInt('daily_goal', 30);
     await sp.setString('exam_date', _d(-21));
     await sp.setString('progress_v1', jsonEncode({
