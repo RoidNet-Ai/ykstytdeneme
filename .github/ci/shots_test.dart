@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -503,12 +504,17 @@ void main() {
           'name ${missing.length} missing or empty files: ${missing.join(", ")}');
     }
     debugPrint('FLUSH ok frames=$n');
-    // Do not exit() here. It killed the test isolate before the runner had the
-    // test's result, so flutter test printed "0 tests passed. No tests were
-    // found." and exited 1 on a capture whose seven frames were all written and
-    // flushed. The workflow read that as a failed capture, retried it, failed it
-    // again and never ran the pad. Returning normally lets the runner report the
-    // test as passed; the route pops above are what stop the walk from hanging on
-    // a pushed route.
+    // The runner reports the test when this body returns, and then waits for the
+    // app to close. On this project that wait does not end: the ar pass printed
+    // "1 test passed" and then sat for minutes until the step was killed, which
+    // the workflow read as a failed capture, retried on a simulator that still
+    // had the old app on it, and never reached the pad. So the process is ended
+    // deliberately a few seconds after the report: long enough for the runner to
+    // have the result, short enough that it cannot stall the step.
+    //
+    // Exiting inside the body instead is what made a complete capture print
+    // "0 tests passed. No tests were found." and exit 1: the isolate died before
+    // the runner had the result. A capture's exit code describes the capture.
+    Timer(const Duration(seconds: 3), () => exit(0));
   });
 }
