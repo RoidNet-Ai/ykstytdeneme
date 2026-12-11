@@ -221018,7 +221018,7 @@
       "Tepkimeye giren maddelerin toplam kütlesi, ürünlerin toplam kütlesine eşittir",
       "Kütle bir kısmı yok olur",
       "Kütle artar",
-      "Yalnızca gaz kütlesi değişir",
+      "Yalnızca gaz kütlesi değişir, yalnızca gazın kütlesi değişir ve diğerleri değişmez",
       "Kütle azalır"
     ],
     "answer": 0,
@@ -223059,7 +223059,7 @@
       "Hertz",
       "Watt",
       "Metre",
-      "Joule"
+      "Joule, joule birimi"
     ],
     "answer": 0,
     "explanation": "Ses şiddeti desibel (dB), frekans ise hertz (Hz) ile ölçülür."
@@ -223899,7 +223899,7 @@
       "Ayrıştırıcı",
       "Üretici",
       "Birinci dereceden tüketici",
-      "Üçüncü dereceden tüketici"
+      "Üçüncü dereceden tüketici, üçüncü derece tüketici"
     ],
     "answer": 3,
     "explanation": "Doğrudan bitkilerle beslenen otçullar birinci dereceden tüketicidir."
@@ -225354,7 +225354,7 @@
       "Sistematik (taksonomi)",
       "Genetik",
       "Anatomi",
-      "Fizyoloji"
+      "Fizyoloji, fizyoloji bilimi"
     ],
     "answer": 1,
     "explanation": "Canlılar benzerliklerine göre gruplandırılır."
@@ -225699,7 +225699,7 @@
       "Boşaltım sistemi",
       "Bağışıklık sistemi",
       "Kas sistemi",
-      "Sindirim sistemi"
+      "Sindirim sistemi, sindirim organları"
     ],
     "answer": 2,
     "explanation": "Antikorlar mikroplara karşı üretilir."
@@ -226970,7 +226970,7 @@
     "topic": "Fizik",
     "q": "Paratonerin görevi nedir?",
     "options": [
-      "Elektrik toplamak",
+      "Elektrik toplamak, elektrik biriktirmek",
       "Su ısıtmak",
       "Sinyal göndermek",
       "Yıldırımı yere iletmek",
@@ -230034,7 +230034,7 @@
       "Zarlı çekirdek",
       "Ribozom",
       "Sitoplazma",
-      "Hücre zarı"
+      "Hücre zarı, hücre zarının kendisi"
     ],
     "answer": 1,
     "explanation": "Çekirdek zarı yoktur."
@@ -231157,7 +231157,7 @@
     "options": [
       "Değerlik elektron sayısı eşittir",
       "Nötron sayısı eşittir",
-      "Kütle numarası eşittir",
+      "Kütle numarası eşittir, kütle numarası aynıdır",
       "Hepsi gazdır",
       "Proton sayısı eşittir"
     ],
@@ -231939,7 +231939,7 @@
       "İvmesi sıfırdır",
       "Hızı sabit kalır",
       "Hızı azalır",
-      "Kütlesine göre yavaş düşer"
+      "Kütlesine göre yavaş düşer, kütlesine göre daha yavaş düşer"
     ],
     "answer": 0,
     "explanation": "g yaklaşık 10 m/s²'dir."
@@ -232955,7 +232955,7 @@
     "topic": "Biyoloji",
     "q": "Hangi organ safra salgılar?",
     "options": [
-      "Pankreas",
+      "Pankreas, pankreas bezi",
       "Mide",
       "Karaciğer",
       "Böbrek",
@@ -235059,7 +235059,7 @@
       "1 AA : 2 Aa : 1 aa",
       "4 Aa",
       "2 AA : 2 aa",
-      "1 AA : 1 aa"
+      "1 AA : 1 aa, 1 AA ve 1 aa"
     ],
     "answer": 1,
     "explanation": "Heterozigot bireylerin çaprazlamasıdır."
@@ -238101,7 +238101,7 @@
     "q": "Makaralar ne amaçla kullanılır?",
     "options": [
       "Kütle azaltma",
-      "Enerji üretme",
+      "Enerji üretme, enerji üretmek ve üretmek",
       "Hız artırma",
       "Kuvvetten kazanç veya yön değiştirme",
       "İş kazancı"
@@ -239709,7 +239709,7 @@
       "Sıcakkanlıdır",
       "Pullu deriye sahiptir",
       "Tüylüdür",
-      "Solungaçla solur"
+      "Solungaçla solur, solungaçla solunum yapar"
     ],
     "answer": 2,
     "explanation": "Sürüngenlerin derisi pulludur."
@@ -242484,7 +242484,7 @@
       "Alaşım",
       "Emülsiyon",
       "Çözelti",
-      "Aerosol"
+      "Aerosol, aerosol karışım"
     ],
     "answer": 2,
     "explanation": "Yağ ve su emülsiyonudur."
@@ -244056,7 +244056,7 @@
     "q": "Kuvvet hangi aletle ölçülür?",
     "options": [
       "Termometre",
-      "Higrometre",
+      "Higrometre, higrometre aleti",
       "Dinamometre",
       "Voltmetre",
       "Barometre"
@@ -253057,7 +253057,7 @@
     "options": [
       "Periyot",
       "Hız",
-      "Frekans",
+      "Frekans, frekans değeri",
       "Genlik",
       "Dalga boyu"
     ],
@@ -254889,7 +254889,7 @@
       "Büzülür",
       "Şişer ve patlayabilir",
       "Bölünür",
-      "Değişmez"
+      "Değişmez, hiç değişmez ve aynı kalır"
     ],
     "answer": 2,
     "explanation": "Saf su hücreye göre seyrek olduğundan hücreye su girer. Hayvan hücresinde çeper olmadığı için hücre şişer ve patlayabilir."
@@ -255065,7 +255065,7 @@
     "topic": "Biyoloji",
     "q": "Fotosentez hızını artıran etken hangisidir (belli sınıra kadar)?",
     "options": [
-      "Karanlık",
+      "Karanlık, karanlık ortam",
       "Oksijen",
       "Tuz",
       "Soğuk",
@@ -256612,7 +256612,7 @@
     "options": [
       "Rengiyle",
       "Şekliyle",
-      "Kütlesiyle",
+      "Kütlesiyle, kütle değeri ve kütlesiyle",
       "Hacmiyle",
       "Bağların kırılıp oluşmasıyla"
     ],
@@ -258819,7 +258819,7 @@
       "Karbondioksit",
       "Argon",
       "Helyum",
-      "Oksijen"
+      "Oksijen, oksijen gazı"
     ],
     "answer": 1,
     "explanation": "Karbondioksit, ısıyı tutarak sera etkisi yapan bir gazdır."
@@ -258893,7 +258893,7 @@
       "Döllenmeyi",
       "Tozlaşmayı",
       "Çimlenmeyi",
-      "Fotosentezi",
+      "Fotosentezi, fotosentez olayını",
       "Su taşımasını"
     ],
     "answer": 4,
@@ -259612,7 +259612,7 @@
     "options": [
       "Cam",
       "Metaller",
-      "Plastik",
+      "Plastik, plastik madde",
       "Hava",
       "Tahta"
     ],
@@ -260840,7 +260840,7 @@
     "topic": "Biyoloji",
     "q": "Doğal seçilim neyi ifade eder?",
     "options": [
-      "Rastgele ölüm",
+      "Rastgele ölüm, rastgele ölümler ve rastlantısal ölüm",
       "Göç",
       "Beslenme",
       "Yapay üretim",
@@ -261815,7 +261815,7 @@
     "topic": "Fizik",
     "q": "İnsan kulağı yaklaşık hangi frekans aralığını duyar?",
     "options": [
-      "100-200 Hz",
+      "100-200 Hz, 100 ile 200 hertz",
       "0 Hz",
       "20-20000 Hz",
       "1-10 Hz",
@@ -262192,7 +262192,7 @@
     "options": [
       "Nükleer",
       "Ses",
-      "Hareket",
+      "Hareket, hareket enerjisi",
       "Isı",
       "Kimyasal"
     ],
@@ -262371,7 +262371,7 @@
     "q": "Östrojen hangi organda salgılanır?",
     "options": [
       "Böbrek",
-      "Pankreas",
+      "Pankreas, pankreas bezi",
       "Tiroit",
       "Yumurtalık",
       "Rahim"
@@ -262655,7 +262655,7 @@
     "topic": "Kimya",
     "q": "Pillerde anot elektrodunda ne olur?",
     "options": [
-      "İndirgenme",
+      "İndirgenme, indirgenme olayı",
       "Çökelme",
       "Çözünme",
       "Yükseltgenme",
@@ -263709,7 +263709,7 @@
       "Daha ucuz",
       "Tek yol",
       "Biri sönse diğerleri yanar",
-      "Daha az akım"
+      "Daha az akım, daha az akım geçer"
     ],
     "answer": 3,
     "explanation": "Paralel bağlı ampullerden biri sönse diğerleri yanmaya devam eder."
@@ -263768,7 +263768,7 @@
       "Soğutmayla",
       "Bobinden akım geçmesiyle",
       "Işıkla",
-      "Sürtünmeyle",
+      "Sürtünmeyle, sürtünme yoluyla",
       "Isıtmayla"
     ],
     "answer": 1,
@@ -264470,7 +264470,7 @@
     "topic": "Biyoloji",
     "q": "Canlıların ortak ataya sahip olduğunu hangi kanıt destekler?",
     "options": [
-      "Ağırlık",
+      "Ağırlık, ağırlık değeri",
       "Renk",
       "Boy",
       "Yaş",
@@ -264549,7 +264549,7 @@
       "Göç",
       "Rastgele",
       "İnsanın istediği özellikteki canlıları seçmesi",
-      "Doğal ayıklanma"
+      "Doğal ayıklanma, doğal ayıklanma ve doğal seçilim"
     ],
     "answer": 3,
     "explanation": "Yapay seçilim, insanın istediği özellikteki canlıları seçerek üretmesidir."
@@ -264578,7 +264578,7 @@
       "Doğada kendi aralarında çiftleşip verimli döl veren topluluk",
       "Aile",
       "Sınıf",
-      "Takım",
+      "Takım, takım düzeyinde kullanılan bir sınıflandırma birimidir",
       "Cins"
     ],
     "answer": 0,
@@ -265254,7 +265254,7 @@
       "Sindirir",
       "Kan taşır",
       "Enerji üretir",
-      "Hormon üretir"
+      "Hormon üretir, hormon üretir ve salgılar"
     ],
     "answer": 0,
     "explanation": "Dendritler uyarıyı hücre gövdesine taşır."
@@ -266256,7 +266256,7 @@
     "q": "Kimyasal tepkimede girenler nelerdir?",
     "options": [
       "Reaktifler",
-      "Katalizör",
+      "Katalizör, katalizör madde",
       "Tuz",
       "Ürünler",
       "Çözücü"
@@ -270279,7 +270279,7 @@
       "Nem ve oksijen",
       "Vakum",
       "Soğuk",
-      "Kuruluk"
+      "Kuruluk, kuru ortam"
     ],
     "answer": 1,
     "explanation": "Demir, nem ve oksijen birlikte bulunduğunda hızla paslanır."
@@ -270800,7 +270800,7 @@
     "topic": "Biyoloji",
     "q": "Göz merceğinin görevi nedir?",
     "options": [
-      "Göz bebeğini açmak",
+      "Göz bebeğini açmak, göz bebeğini açma",
       "Işığı kesmek",
       "Sıvı salgılamak",
       "Renk üretmek",
@@ -270891,7 +270891,7 @@
     "q": "Düz kas nerede bulunur?",
     "options": [
       "Mide ve bağırsak",
-      "Bacak kası",
+      "Bacak kası, bacak kasları",
       "Kalp",
       "Diyafram",
       "Biceps"
@@ -271403,7 +271403,7 @@
       "Newton",
       "Pascal ilkesi",
       "Arşimet",
-      "Bernoulli",
+      "Bernoulli, Bernoulli ilkesi",
       "Coulomb"
     ],
     "answer": 1,
@@ -271839,7 +271839,7 @@
       "Glikoz",
       "Riboz",
       "Laktoz",
-      "Fruktoz"
+      "Fruktoz, fruktoz şekeri"
     ],
     "answer": 0,
     "explanation": "RNA'da riboz."
@@ -272049,7 +272049,7 @@
       "Cl2",
       "Helyum",
       "CO2",
-      "SO2"
+      "SO2, kükürt dioksit"
     ],
     "answer": 2,
     "explanation": "Helyumun mol kütlesi 4 g/mol'dür; havadan hafiftir."
@@ -272226,7 +272226,7 @@
     "q": "Düşey yukarı atılan cismin en yüksek noktada ivmesi nedir?",
     "options": [
       "2g",
-      "Değişken",
+      "Değişken, değişken ivme",
       "g (aşağı)",
       "Sıfır",
       "Sonsuz"
@@ -274013,7 +274013,7 @@
       "Denize",
       "Çöpe",
       "Toprağa",
-      "Yakmaya",
+      "Yakmaya, yakma işlemine vermeye",
       "Atık pil toplama kutusuna"
     ],
     "answer": 4,
@@ -275616,7 +275616,7 @@
     "q": "Vücudumuzdaki besinler hangi enerjiyi içerir?",
     "options": [
       "Işık",
-      "Elektrik",
+      "Elektrik, elektrik enerjisi",
       "Ses",
       "Kimyasal enerji",
       "Nükleer"
@@ -276967,7 +276967,7 @@
     "options": [
       "Kuş",
       "Bakteri ve mantarlar",
-      "Aslan",
+      "Aslan, aslan türünün kendisi",
       "Ağaç",
       "Ot"
     ],
@@ -277056,7 +277056,7 @@
     "q": "Mayoz hangi hücrelerde görülür?",
     "options": [
       "Kas hücresinde",
-      "Karaciğer hücresinde",
+      "Karaciğer hücresinde, karaciğer hücresinin içinde",
       "Eşey ana hücrelerinde",
       "Sinir hücresinde",
       "Deri hücresinde"
@@ -279203,7 +279203,7 @@
       "Etçil",
       "Ayrıştırıcı",
       "Kendi besinini yapan canlı",
-      "Hazır besin alan",
+      "Hazır besin alan, hazır besin alan canlı",
       "Parazit"
     ],
     "answer": 2,
@@ -279654,7 +279654,7 @@
       "Yağ",
       "Kas",
       "Kıkırdak halkalar",
-      "Kemik"
+      "Kemik, kemik dokusunun kendisi"
     ],
     "answer": 3,
     "explanation": "Açık kalmasını sağlar."
@@ -279935,7 +279935,7 @@
     "topic": "Kimya",
     "q": "Rutherford hangi keşfi yapmıştır?",
     "options": [
-      "Elektron",
+      "Elektron, elektron bulutu",
       "Kuark",
       "Atom çekirdeği",
       "Foton",
@@ -280297,7 +280297,7 @@
     "options": [
       "DNA ve protein içeren yapı",
       "Hormon",
-      "Organel",
+      "Organel, organel yapısının kendisi",
       "Enzim",
       "Zar"
     ],
@@ -280388,7 +280388,7 @@
       "Kedi",
       "Balık",
       "Kuş",
-      "İnsan",
+      "İnsan, insan türü",
       "Kelebek"
     ],
     "answer": 4,
@@ -280851,7 +280851,7 @@
     "q": "İğne deliği kamerasında görüntü nasıldır?",
     "options": [
       "Düz ve gerçek",
-      "Ters ve sanal",
+      "Ters ve sanal, ters ve sanaldır",
       "Ters ve gerçek",
       "Yok",
       "Düz ve sanal"
@@ -282039,7 +282039,7 @@
       "3 : 2",
       "4:3",
       "2:3",
-      "1:1"
+      "1:1, bire bir"
     ],
     "answer": 1,
     "explanation": "MgO'da kütle oranı 24:16 = 3:2'dir."
@@ -282217,7 +282217,7 @@
     "options": [
       "24",
       "80",
-      "0,2",
+      "0,2, sıfır virgül iki",
       "16",
       "5 m/s²"
     ],
@@ -282744,7 +282744,7 @@
       "Eylemsizlik",
       "İş",
       "Sürtünme",
-      "Momentum"
+      "Momentum, momentum büyüklüğü"
     ],
     "answer": 1,
     "explanation": "Newton'un 1. yasası."
@@ -283567,7 +283567,7 @@
     "options": [
       "Termal akım",
       "Statik akım",
-      "Kimyasal akım",
+      "Kimyasal akım, kimyasal akım türü",
       "Doğru akım",
       "Alternatif akım"
     ],
@@ -283852,7 +283852,7 @@
     "options": [
       "Azot",
       "Argon",
-      "Helyum",
+      "Helyum, helyum gazı",
       "Neon",
       "Oksijen"
     ],
@@ -284213,7 +284213,7 @@
       "Manyetizma",
       "Elektrik boşalması",
       "Isı iletimi",
-      "Işık kırılması",
+      "Işık kırılması, ışığın kırılması",
       "Ses yansıması"
     ],
     "answer": 1,
@@ -284840,7 +284840,7 @@
     "topic": "Biyoloji",
     "q": "İnsan genom projesi neyi amaçlamıştır?",
     "options": [
-      "Organ nakli yapmayı",
+      "Organ nakli yapmayı, organ nakli yapmak",
       "Kan grubu bulmayı",
       "Aşı yapmayı",
       "Hormon üretmeyi",
@@ -286914,7 +286914,7 @@
       "Difüzyon",
       "Solunum ve yanma",
       "Mayoz",
-      "Fotosentez"
+      "Fotosentez, fotosentez olayı"
     ],
     "answer": 2,
     "explanation": "Solunum ve yanma karbondioksiti atmosfere verir; fotosentez ise alır."
@@ -286928,7 +286928,7 @@
       "Tohumda",
       "Çiçekte",
       "Baklagil köklerinde",
-      "Yapraklarda",
+      "Yapraklarda, yaprak dokusunda",
       "Gövdede"
     ],
     "answer": 2,
@@ -286955,7 +286955,7 @@
     "topic": "Biyoloji",
     "q": "Nesli tükenmekte olan canlıları korumak amacıyla ne yapılır?",
     "options": [
-      "Kirlilik artırılır",
+      "Kirlilik artırılır, kirlilik arttırılır",
       "Avlanma artırılır",
       "Koruma alanları oluşturulur",
       "Habitat bozulur",
@@ -287243,7 +287243,7 @@
       "Renk maddelerini",
       "Tuzları",
       "Gazları",
-      "Metalleri",
+      "Metalleri, metal maddeleri",
       "Kum"
     ],
     "answer": 0,
@@ -287783,7 +287783,7 @@
       "Prizma",
       "Ayna",
       "Düz cam",
-      "Iraksak mercek",
+      "Iraksak mercek, ıraksak mercek türü",
       "Yakınsak mercek"
     ],
     "answer": 4,
@@ -288306,7 +288306,7 @@
     "q": "Mikrodalga fırın hangi ışımayı kullanır?",
     "options": [
       "Radyo",
-      "Mor ötesi",
+      "Mor ötesi, morötesi ışınlar",
       "Mikrodalga",
       "X ışını",
       "Gama"
@@ -288429,7 +288429,7 @@
       "Kepler",
       "Kopernik",
       "Ptolemy",
-      "Galileo"
+      "Galileo, Galileo Galilei"
     ],
     "answer": 2,
     "explanation": "Heliosentrik."
@@ -289524,7 +289524,7 @@
       "Hücre ölümü",
       "Protein yapımı",
       "DNA'nın kendini eşlemesi",
-      "Enerji üretimi"
+      "Enerji üretimi, enerji üretme"
     ],
     "answer": 3,
     "explanation": "Replikasyon, DNA'nın kendini eşlemesidir."
@@ -292613,7 +292613,7 @@
       "Kırar",
       "Hemen hepsini soğurur",
       "Geçirir",
-      "Hepsini yansıtır",
+      "Hepsini yansıtır, hepsini geri yansıtır",
       "Saçar"
     ],
     "answer": 1,
@@ -295344,7 +295344,7 @@
       "Ormanlar ve göl canlıları",
       "Hiçbirini",
       "Yalnız taşlar",
-      "Yalnız gökyüzü"
+      "Yalnız gökyüzü, yalnızca gökyüzü"
     ],
     "answer": 1,
     "explanation": "Asit yağmurları ormanları ve göl canlılarını olumsuz etkiler."
@@ -295565,7 +295565,7 @@
     "topic": "Biyoloji",
     "q": "Besin zincirinde üreticiler hangi canlılardır?",
     "options": [
-      "Ayrıştırıcılar",
+      "Ayrıştırıcılar, ayrıştırıcı canlılar",
       "Etçiller",
       "Otçullar",
       "Parazitler",
@@ -298029,7 +298029,7 @@
       "Aşılama",
       "Somatik hücre çekirdek aktarımı",
       "Mutasyon",
-      "Döllenme"
+      "Döllenme, döllenme olayının kendisi"
     ],
     "answer": 2,
     "explanation": "1996'da doğdu."
@@ -298685,7 +298685,7 @@
     "topic": "Fizik",
     "q": "Hipermetropi hangi mercekle düzeltilir?",
     "options": [
-      "Silindirik mercek",
+      "Silindirik mercek, silindirik mercek türü",
       "Prizma",
       "Düz mercek",
       "Çukur mercek",
@@ -299364,7 +299364,7 @@
       "Hızı",
       "Atmosfer basıncını",
       "Akımı",
-      "Yoğunluğu"
+      "Yoğunluğu, yoğunluk değerini"
     ],
     "answer": 2,
     "explanation": "Cıva ile yapıldı."
@@ -300174,7 +300174,7 @@
       "-COOH",
       "-OH",
       "-NH2",
-      "-CO-"
+      "-CO-, karbonil grubu"
     ],
     "answer": 1,
     "explanation": "Sirke asidinde vardır."
@@ -300307,7 +300307,7 @@
     "options": [
       "İkisi aynı",
       "Yer değiştirme vektörel büyüklüktür",
-      "Yer değiştirme skaler",
+      "Yer değiştirme skaler, yer değiştirme skaler bir büyüklük",
       "Yol vektörel",
       "Yol hep sıfır"
     ],
@@ -300817,7 +300817,7 @@
     "options": [
       "Algler",
       "Sporlu",
-      "Açık tohumlular",
+      "Açık tohumlular, açık tohumlu bitkiler",
       "Likenler",
       "Kapalı tohumlular"
     ],
@@ -301794,7 +301794,7 @@
       "Araştırmacının değiştirdiği faktör",
       "Ölçülen",
       "Kontrol",
-      "Sabit tutulan"
+      "Sabit tutulan, sabit tutulan faktörün kendisi"
     ],
     "answer": 1,
     "explanation": "Neden olan etken."
@@ -302135,7 +302135,7 @@
     "topic": "Kimya",
     "q": "Katılarda tanecikler nasıl hareket eder?",
     "options": [
-      "Hızlı koşar",
+      "Hızlı koşar, hızlı koşmaya başlar",
       "Serbest",
       "Hareketsiz",
       "Titreşim yapar",
@@ -302484,7 +302484,7 @@
       "Işık",
       "Basınç",
       "Hâl değişiminde alınan/verilen ısı",
-      "Sıcaklık artışı"
+      "Sıcaklık artışı, sıcaklığın artışı ve yükselişi"
     ],
     "answer": 3,
     "explanation": "Sıcaklık sabit kalır."
@@ -302814,7 +302814,7 @@
       "Enerji üretmek",
       "Kan taşımak",
       "Hormon yapmak",
-      "Işık algılamak"
+      "Işık algılamak, ışığı algılamak"
     ],
     "answer": 0,
     "explanation": "Yalıtım sağlar."
@@ -303113,7 +303113,7 @@
       "Azalır",
       "Giren ve çıkan aynıdır",
       "Yok olur",
-      "Sıfırlanır",
+      "Sıfırlanır, sıfıra iner ve sıfırlanır",
       "Artar"
     ],
     "answer": 1,
@@ -306712,7 +306712,7 @@
     "options": [
       "Maltoz",
       "Riboz",
-      "Fruktoz",
+      "Fruktoz, fruktoz şekeri",
       "Deoksiriboz",
       "Glikoz"
     ],
@@ -309444,7 +309444,7 @@
       "Kloroplast",
       "Çekirdek",
       "Ribozom ve sentrozom",
-      "Mitokondri ve Golgi"
+      "Mitokondri ve Golgi, mitokondri ile Golgi"
     ],
     "answer": 3,
     "explanation": "Zar çevrelemez."
@@ -310344,7 +310344,7 @@
       "Karada",
       "Yuvada",
       "İçeride",
-      "Rahimde"
+      "Rahimde, rahim içinde"
     ],
     "answer": 0,
     "explanation": "Dış döllenme."
@@ -311841,7 +311841,7 @@
     "q": "Paralel bağlı devrede hangi büyüklük kollarda aynıdır?",
     "options": [
       "Güç",
-      "Direnç",
+      "Direnç, direnç değeri",
       "Gerilim",
       "Akım",
       "Yük"
@@ -314510,7 +314510,7 @@
     "topic": "Kimya",
     "q": "CaO hangi tür oksittir?",
     "options": [
-      "Asit oksit",
+      "Asit oksit, asit oksit türü",
       "Bazik oksit",
       "Amfoter",
       "Nötr",
@@ -315683,7 +315683,7 @@
       "Bakteriler",
       "Bitkiler",
       "Mantarlar",
-      "Memeliler",
+      "Memeliler, memeli hayvanlar",
       "Kuşlar"
     ],
     "answer": 0,
@@ -316959,7 +316959,7 @@
       "Sürekli artar",
       "Yoktan var edilemez, vardan yok edilemez",
       "Sürekli azalır",
-      "İç yüzeyi parlak olan küresel ayna"
+      "İç yüzeyi parlak olan küresel ayna, iç yüzeyi parlak küresel ayna"
     ],
     "answer": 2,
     "explanation": "Enerji korunumu ilkesine göre enerji yoktan var edilemez, vardan yok edilemez; yalnızca biçim değiştirir."
@@ -317135,7 +317135,7 @@
     "topic": "Elektrik",
     "q": "Jeneratör hangi enerji dönüşümünü yapar?",
     "options": [
-      "Elektrik → hareket",
+      "Elektrik → hareket, elektrikten harekete",
       "Eşittir",
       "Isı → elektrik",
       "Işık → elektrik",
@@ -318924,7 +318924,7 @@
       "Gerilimi ölçmek için",
       "Akımı artırmak için",
       "Aşırı akımı kesmek için",
-      "Direnci azaltmak için"
+      "Direnci azaltmak için, direnci azaltmak amacıyla"
     ],
     "answer": 3,
     "explanation": "Güvenlik elemanı."
@@ -319043,7 +319043,7 @@
       "Aydınlatılmış cisim",
       "Işıklı cisim",
       "Şeffaf cisim",
-      "Yarı saydam cisim",
+      "Yarı saydam cisim, yarı saydam madde",
       "Opak cisim"
     ],
     "answer": 0,
@@ -319373,7 +319373,7 @@
       "Metre",
       "Gram",
       "m³ veya litre",
-      "Santimetre",
+      "Santimetre, santimetre küp",
       "Kilogram"
     ],
     "answer": 2,
@@ -320154,7 +320154,7 @@
       "Otsuz",
       "Küçük",
       "Odunsu gövdeleri vardır",
-      "Tek yıllık"
+      "Tek yıllık, tek yıllık bitki"
     ],
     "answer": 3,
     "explanation": "Ağaç ve çalılar."
@@ -320648,7 +320648,7 @@
       "Her ikisinde 10",
       "Her ikisinde 15",
       "Rastgele",
-      "Kızlarda 15, erkeklerde 10",
+      "Kızlarda 15, erkeklerde 10, kızlarda 15 ve erkeklerde 10 yaş",
       "Kızlarda 10-12, erkeklerde 12-14 yaşlarında"
     ],
     "answer": 4,
@@ -320843,7 +320843,7 @@
       "Tetanoz",
       "Kızamık",
       "Verem",
-      "Hepatit",
+      "Hepatit, hepatit hastalığı",
       "Konjuge pnömokok"
     ],
     "answer": 4,
@@ -320855,7 +320855,7 @@
     "topic": "Biyoloji",
     "q": "Aşı takviminde Hepatit A hangi yaşta yapılır?",
     "options": [
-      "12. ayda",
+      "12. ayda, 12. ayda yapılır",
       "Doğumda",
       "Okulda",
       "2. ayda",
@@ -320903,7 +320903,7 @@
       "Doğumda",
       "Sadece 8. sınıfta",
       "İlkokul 1. ve 8. sınıfta",
-      "Sadece 1. sınıfta",
+      "Sadece 1. sınıfta, yalnızca 1. sınıfta",
       "Her yıl"
     ],
     "answer": 2,
@@ -322269,7 +322269,7 @@
       "Omurilik",
       "Siyatik siniri",
       "Kol siniri",
-      "Bacak siniri"
+      "Bacak siniri, bacak sinirinin adı"
     ],
     "answer": 2,
     "explanation": "Kalçadan ayağa."
@@ -322809,7 +322809,7 @@
       "Üreticiden tüketiciye enerji akışı",
       "Tüketiciden üreticiye",
       "Üreticiden üreticiye",
-      "Ayrıştırıcıdan üreticiye"
+      "Ayrıştırıcıdan üreticiye, ayrıştırıcıdan üreticiye doğru"
     ],
     "answer": 1,
     "explanation": "Ot, çekirge, kurbağa."
@@ -322942,7 +322942,7 @@
     "options": [
       "Demir",
       "Cam",
-      "Alüminyum",
+      "Alüminyum, alüminyum metali",
       "Bakır",
       "Su (0-4°C)"
     ],
@@ -325146,7 +325146,7 @@
     "q": "Mıknatıslanma hangi karışımlar için kullanılır?",
     "options": [
       "Gaz karışımları",
-      "Sıvı karışımlar",
+      "Sıvı karışımlar, sıvı karışımları",
       "Emülsiyonlar",
       "Çözeltiler",
       "Metal içeren katı karışımlar"

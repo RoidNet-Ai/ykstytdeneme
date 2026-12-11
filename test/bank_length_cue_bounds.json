@@ -3,10 +3,10 @@
   "banks": [
     {
       "bank": "fen",
-      "observed": 0.39125,
+      "observed": 0.37278,
       "chance": 0.2,
       "rows": 5416,
-      "reason": "under repair: four batches landed tonight, 2119 of 5416 unique-maximum rows key-longest = 1.96x, 495 rows still to rewrite"
+      "reason": "under repair: five batches landed tonight, 2019 of 5416 unique-maximum rows key-longest = 1.86x, 395 rows still to rewrite"
     }
   ]
 }
