@@ -78,16 +78,25 @@ A failure exits non-zero; the workflow retries once, and a second failure exits
 the step red. Never verify or publish a partial set as if it were complete, and
 never hide a capture step's status with `|| true`.
 
-## 7. The manifest names every frame, and the set is eight
+## 7. The manifest names every frame, and the set is every surface the contract names
 
 One line per frame, `<path> <screen-id>#<n>`. A screen this device cannot
 honestly produce is recorded as `- <id>#0 not-applicable:<reason>` with a reason
 the guard knows, never left out silently. The guard refuses a frame the manifest
 does not name and a screen id the app does not capture.
 
-The house standard is eight screenshots per locale: the home screen, the tabs,
-the home screen scrolled, a question and the result page. Seven looks incomplete
-beside every other app in the store, and nine is one more than a listing needs.
+Eight is not the target. A set is complete when every reachable surface this
+contract names is photographed, and the count is whatever that comes to. Each
+frame must still be distinct from every other, and a surface the contract names
+that the walk misses is a failure with that surface's id in the list. A frame
+count is not evidence of completeness on its own: the ids in the manifest are.
+
+The answer frame carries its own numbers. The manifest line for it ends with
+`tapped=<i> correct=<i>`, the index of the option the walker tapped and the index
+the question's own bank marks correct. Equal means the frame shows a correct
+answer, and a capture whose two numbers differ on that frame has photographed a
+fail. The numbers are locale-independent and settle the verdict without reading
+a pixel.
 
 ## 8. Every key the UI asks for exists in the table it is asked of
 

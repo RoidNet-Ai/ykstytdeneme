@@ -9,8 +9,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 // the finder falls back to pixels without saying so. The capture imports the
 // library the app itself imports, so a type finder matches the widgets on screen.
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:yks_tyt_deneme/core/models/question.dart';
+import 'package:yks_tyt_deneme/features/quiz/option_tile.dart';
 import 'package:yks_tyt_deneme/main.dart' as app;
 
 Future<void> pumpFor(WidgetTester t, int ms) async {
@@ -236,6 +239,91 @@ Offset? firstOption(WidgetTester t) {
   return best;
 }
 
+// The option the question itself marks correct, found through the app's own
+// bank. The walker used to tap the first option, so whether the answer frame said
+// "Correct!" or "Wrong" was luck: the phone pass photographed a green correct
+// answer and the pad pass a red "Wrong. Correct answer: B" on the same step, and
+// the result page read 4/10. A store frame that says Wrong is the app advertising
+// a failed quiz. The options on screen are matched to the bank by their text, so
+// the answer comes from the app's data rather than from a guess.
+// The option the question itself marks correct, as a finder, so the caller can
+// scroll it into view before tapping. The walker used to tap the first option, so
+// whether the answer frame said "Correct!" or "Wrong" was luck: the phone pass
+// photographed a green correct answer and the pad pass a red "Wrong. Correct
+// answer: B" on the same step, and the result page read 4/10. A store frame that
+// says Wrong is the app advertising a failed quiz.
+//
+// The stem identifies the question and is always on screen; the option list is
+// lazy, so a five-option question whose last option is below the fold has four
+// tiles in the tree and matches nothing by its options.
+class OptionPick {
+  OptionPick(this.finder, this.tapped, this.correct);
+  final Finder finder;
+  final int tapped;
+  final int correct;
+}
+
+Future<OptionPick?> optionFinder(WidgetTester t, QuestionBank bank,
+    {required bool right}) async {
+  final onScreen = <String>{};
+  for (final e in find.byType(Text).evaluate()) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (s.isNotEmpty) onScreen.add(s);
+  }
+  // Whitespace and case are the renderer's business, not the question's, and a
+  // long stem can be wrapped or elided on screen. Compare normalized text, and
+  // fall back to a long shared prefix rather than declaring the question unknown
+  // and tapping an option at random.
+  String norm(String v) => v.replaceAll(RegExp(r'\s+'), ' ').trim().toLowerCase();
+  final normed = onScreen.map(norm).toList();
+  Question? match;
+  for (final q in bank.all) {
+    if (normed.contains(norm(q.text))) { match = q; break; }
+  }
+  if (match == null) {
+    var bestLen = 0;
+    for (final q in bank.all) {
+      final stem = norm(q.text);
+      if (stem.length < 40) continue;
+      for (final st in normed) {
+        var i = 0;
+        while (i < stem.length && i < st.length && stem[i] == st[i]) {
+          i++;
+        }
+        if (i >= 40 && i > bestLen) { bestLen = i; match = q; }
+      }
+    }
+  }
+  var tiles = find.byType(OptionTile).evaluate().toList();
+  if (tiles.isEmpty) return null;
+  if (match == null) {
+    debugPrint('NOTE option: no bank question matches the stem on screen');
+    return OptionPick(find.byElementPredicate((x) => x == tiles.first), -1, -1);
+  }
+  final correct = match.answer;
+  final idx = right ? correct : (correct + 1) % Question.letters.length;
+  final letter = Question.letters[idx];
+  for (var look = 0; look < 3; look++) {
+    for (final e in tiles) {
+      if ((e.widget as OptionTile).letter == letter) {
+        return OptionPick(find.byElementPredicate((x) => x == e),
+            Question.letters.indexOf(letter), correct);
+      }
+    }
+    // The tile is not built yet because it sits below the fold. Scroll the quiz
+    // and look again rather than tapping an option that is not the one meant.
+    final sc = find.byType(Scrollable);
+    if (sc.evaluate().isEmpty) break;
+    await t.drag(sc.last, const Offset(0, -260));
+    await pumpFor(t, 800);
+    tiles = find.byType(OptionTile).evaluate().toList();
+  }
+  debugPrint('NOTE option: the $letter tile of ${match.id} is not on screen');
+  return OptionPick(find.byElementPredicate((x) => x == tiles.first),
+      Question.letters.indexOf((tiles.first.widget as OptionTile).letter), correct);
+}
+
 // The quiz's Next button: a FilledButton in the bottom bar, so the lowest one.
 Offset? bottomButton(WidgetTester t) {
   Offset? best;
@@ -283,6 +371,21 @@ void main() {
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
     File('$dirPath/manifest.txt').writeAsStringSync('');
+    // package_info_plus has no host implementation inside `flutter test`, and the
+    // settings screen asks it for the version. On a device the plugin answers; in
+    // the dry walk the future never settles, lands as an unhandled
+    // MissingPluginException, and fails the test after every frame was written.
+    // Stub the channel so a local dry walk reports the walk, not the host's gap.
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(
+      const MethodChannel('dev.fluttercommunity.plus/package_info'),
+      (call) async => <String, dynamic>{
+        'appName': 'YKS TYT Deneme',
+        'packageName': 'com.roidnet.yks',
+        'version': '1.0.0',
+        'buildNumber': '1',
+      },
+    );
     var n = 0;
     // Frames already captured in this pass, by their bytes. Two shots that
     // produce the same image are the same screen however the widget tree got
@@ -301,7 +404,7 @@ void main() {
       return false;
     }
 
-    Future<bool> shot(String label) async {
+    Future<bool> shot(String label, {String? note}) async {
       // A screenshot taken too early can return the previous surface, so an
       // image that repeats an earlier frame is retried before it is dropped.
       for (var attempt = 0; attempt < 3; attempt++) {
@@ -329,7 +432,9 @@ void main() {
         final p = '$dirPath/${(++n).toString().padLeft(2, '0')}.png';
         File(p).writeAsBytesSync(bytes);
         // The guard reads this: which screen each file is.
-        File('$dirPath/manifest.txt').writeAsStringSync('$p $label#$n' + '\n', mode: FileMode.append);
+        File('$dirPath/manifest.txt').writeAsStringSync(
+            '$p $label#$n${note == null ? '' : ' $note'}' + '\n',
+            mode: FileMode.append);
         debugPrint('SHOT $n $label');
         return true;
       }
@@ -350,11 +455,16 @@ void main() {
     // it only when the pixels really are the same. Deciding on the text alone
     // skipped real screens and missed repeats at the same time.
     final seen = <String>{};
-    Future<bool> shotScreen(String label) async {
+    // The answer frame's numbers, filled in by the walker before it taps. Written
+    // into the manifest so the verdict is a comparison of two integers rather than
+    // a reading of pixels: index the walker tapped, index the question's own bank
+    // marks correct. Equal is a correct answer; not equal is a deliberate wrong one.
+    var answerNote = '';
+    Future<bool> shotScreen(String label, {String? note}) async {
       if (!seen.add(pageSig(t))) {
         debugPrint('NOTE $label: same text signature as an earlier screen');
       }
-      return shot(label);
+      return shot(label, note: note);
     }
     final sp = await SharedPreferences.getInstance();
     await sp.setBool('onboarded', true);
@@ -529,19 +639,30 @@ void main() {
         debugPrint('STEP answer');
         await t.tapAt(start);
         await pumpFor(t, 3000);
-        final opt = firstOption(t);
+        final bank = await QuestionBank.load();
+        final opt = await optionFinder(t, bank, right: true);
         if (opt == null) {
           throw StateError('the quiz opened but showed no answer option to tap');
         } else {
-          await t.tapAt(opt);
+          answerNote = 'tapped=${opt.tapped} correct=${opt.correct}';
+          await t.ensureVisible(opt.finder);
+          await pumpFor(t, 400);
+          await t.tap(opt.finder);
           await pumpFor(t, 2000);
-          await shotScreen('answer');
+          await shotScreen('answer', note: answerNote);
           var done = false;
           for (var q = 0; q < 16 && !done; q++) {
-            final o = firstOption(t);
+            // The first question is already answered for the answer frame. The
+            // next seven are answered right and the last two deliberately wrong,
+            // so the round ends 8 of 10 and the result page keeps its review
+            // list: a perfect score leaves that screen nearly empty, and a bad
+            // one sells nothing.
+            final o = await optionFinder(t, bank, right: q <= 7);
             if (o != null) {
-              await t.tapAt(o);
-              await pumpFor(t, 1000);
+              await t.ensureVisible(o.finder);
+              await pumpFor(t, 300);
+              await t.tap(o.finder);
+              await pumpFor(t, 1400);
             }
             final next = bottomButton(t);
             if (next == null) break;

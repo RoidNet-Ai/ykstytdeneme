@@ -20,6 +20,7 @@ OUT=${2:-test/dry_walk_test.dart}
       -e "s|await b.convertFlutterSurfaceToImage();|// dry: no surface to convert|" \
       -e "s|final bytes = await b.takeScreenshot('s\${shotCalls++}');|final bytes = <int>[shotCalls++, 1, 2, 3];|" \
       -e "s|Timer(const Duration(seconds: 3), () => exit(0));|// dry: never exit the test runner|" \
+      -e "s|        final bank = await QuestionBank.load();|        final bank = (await t.runAsync(() => QuestionBank.load()))!;|" \
       "$SRC"
 } > "$OUT"
 echo "wrote $OUT"
