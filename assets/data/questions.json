@@ -518,7 +518,7 @@
       "Sabah yola çıktık.",
       "Yarın okula gideceğim.",
       "Hepimiz birlikte beraber sinemaya gittik.",
-      "Maçı kazandığımız için çok sevindik.",
+      "Maçı kazandığımız için çok sevindik, sevindik.",
       "Bu kitabı bana arkadaşım verdi."
     ],
     "answer": 2,
@@ -756,7 +756,7 @@
     "q": "“Gözü doymak” deyimi aşağıdakilerden hangisini anlatır?",
     "options": [
       "Gözyaşı dökmek",
-      "Çok yemek yemek",
+      "Çok yemek yemek, çok yemek",
       "Uykusuz kalmak",
       "Çok iyi görmek",
       "Elindekiyle yetinmek"
@@ -1178,7 +1178,7 @@
       "Komşulara duyulan öfkeyi",
       "Geçmişteki toplumsal yakınlığa duyulan özlemi",
       "Bayramlardan duyulan korkuyu",
-      "Teknolojiye duyulan hayranlığı",
+      "Teknolojiye duyulan hayranlığı, teknoloji hayranlığı",
       "Köyden kurtulmanın sevincini"
     ],
     "answer": 1,
@@ -1298,7 +1298,7 @@
       "Düşünce kolu kırıldı.",
       "Söylediği söz arkadaşının kalbini kırdı.",
       "Çocuk topla camı kırdı.",
-      "Odunları baltayla kırdı.",
+      "Odunları baltayla kırdı, odunları baltayla.",
       "Fındıkları taşla kırdı."
     ],
     "answer": 1,
@@ -1971,7 +1971,7 @@
     "q": "Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan bir anlatım bozukluğu vardır?",
     "options": [
       "Bu konuyu yarın konuşalım.",
-      "Herkes birbiriyle çok iyi anlaşıyordu.",
+      "Herkes birbiriyle çok iyi anlaşıyordu, anlaşıyordu.",
       "Misafirler akşam yemeğine kalacak.",
       "Herkes birbirleriyle çok iyi anlaşıyordu.",
       "Çocuklar bahçede oyun oynuyordu."
@@ -2723,7 +2723,7 @@
       "Yağmur sık yağar",
       "Su kıttır",
       "Küçük birikimler zamanla büyük sonuç verir",
-      "Su israf edilmelidir",
+      "Su israf edilmelidir, su israf edilmemelidir",
       "Gölde su çoktur"
     ],
     "answer": 2,
@@ -3504,7 +3504,7 @@
       "Saat kaçta buluşacağız",
       "Ayşe bana nereye gittiğini sordu",
       "Yarın bize gelir misin",
-      "Sen şimdi nereye gidiyorsun"
+      "Sen şimdi nereye gidiyorsun, nereye"
     ],
     "answer": 2,
     "explanation": "İlk cümle dolaylı anlatım olduğu için haber cümlesidir ve nokta ile biter. Diğerleri doğrudan soru olduğundan soru işareti alır."
@@ -4268,7 +4268,7 @@
       "Evler yakın olmalıdır.",
       "Yardım istemek ayıptır.",
       "Kül çok değerlidir.",
-      "Komşular her zaman tartışır.",
+      "Komşular her zaman tartışır, komşular tartışır.",
       "İnsanlar birbirine ihtiyaç duyar."
     ],
     "answer": 4,
@@ -4402,7 +4402,7 @@
     "options": [
       "Koşmak",
       "Gelmek",
-      "Okumak",
+      "Okumak (okuma)",
       "Sulamak",
       "Yazmak"
     ],
@@ -5586,7 +5586,7 @@
     "q": "“Büyük” sözcüğü aşağıdaki cümlelerin hangisinde isim olarak kullanılmıştır?",
     "options": [
       "Büyük ev satıldı.",
-      "Çok büyük bir ağaç var.",
+      "Çok büyük bir ağaç var, büyük ağaç.",
       "Büyük kardeşim geldi.",
       "Büyükler küçüklere örnek olmalı.",
       "Büyük bir sorun çıktı."
@@ -7146,7 +7146,7 @@
     "q": "“Gözden çıkarmak” deyimi ne demektir?",
     "options": [
       "Göz kırpmak",
-      "Göz boyamak",
+      "Göz boyamak, göz boyama",
       "Göz doktoru",
       "Önemsememek, vazgeçmek",
       "Gözden yaş"
@@ -7613,7 +7613,7 @@
       "Altın yüzük taktı.",
       "Altın madeni açıldı.",
       "Altın kolye aldı.",
-      "Altının fiyatı arttı.",
+      "Altının fiyatı arttı, altın arttı.",
       "Altın gibi bir kalbi var."
     ],
     "answer": 4,
@@ -9875,7 +9875,7 @@
     "topic": "Noktalama",
     "q": "Özel adlara gelen ekleri ayırmak için hangi işaret kullanılır?",
     "options": [
-      "Parantez",
+      "Parantez (ayraç)",
       "Tırnak",
       "Üç nokta",
       "Kesme işareti",
@@ -10086,7 +10086,7 @@
     "q": "\"Gelecek\" sözcüğündeki zaman eki hangisidir?",
     "options": [
       "-di",
-      "-miş",
+      "-miş (-miş eki)",
       "-ecek",
       "-yor",
       "-ir"
@@ -12307,7 +12307,7 @@
     "options": [
       "Çoğul eki",
       "Hâl",
-      "İyelik",
+      "İyelik (iyelik eki)",
       "Zaman",
       "Yapım"
     ],
@@ -12831,7 +12831,7 @@
     "q": "\"Sakın gitme!\" cümlesi hangi anlamı taşır?",
     "options": [
       "Dilek",
-      "Şaşkınlık",
+      "Şaşkınlık, şaşırma",
       "Uyarı-yasak",
       "Övgü",
       "Merak"
@@ -14152,7 +14152,7 @@
     "options": [
       "Okula gitsin.",
       "Bugün okula gitmedi.",
-      "Bugün okula gitti.",
+      "Bugün okula gitti, okula gitti.",
       "Okula gidecek.",
       "Okula gidiyor."
     ],
@@ -14618,7 +14618,7 @@
       "Meslek",
       "Yer",
       "Aitlik",
-      "Çokluk",
+      "Çokluk (çoğul)",
       "Küçültme"
     ],
     "answer": 4,
@@ -16745,7 +16745,7 @@
     "topic": "Türkçe",
     "q": "\"Ne... ne de\" ifadesi hangi anlamı verir?",
     "options": [
-      "Seçenek",
+      "Seçenek, seçenek bildirme",
       "Neden",
       "Zaman",
       "Olumsuz ekleme",
@@ -17450,7 +17450,7 @@
     "topic": "Türkçe",
     "q": "Hangisi bileşik sözcüktür?",
     "options": [
-      "kitaplık",
+      "kitaplık (kitaplık)",
       "gözlük",
       "çalışkan",
       "akıllı",
@@ -18831,7 +18831,7 @@
     "q": "Tırnak işareti ne için kullanılır?",
     "options": [
       "Sıralamak",
-      "Cümleyi bitirmek",
+      "Cümleyi bitirmek, cümle bitirmek",
       "Başkasının sözünü aktarmak",
       "Adı ayırmak",
       "Soru sormak"
@@ -20076,7 +20076,7 @@
     "q": "'Etekleri zil çalmak' deyimi ne anlama gelir?",
     "options": [
       "Korkmak",
-      "Çok üzülmek",
+      "Çok üzülmek, çok üzgün",
       "Çok sevinmek",
       "Yorulmak",
       "Kızmak"
@@ -21620,7 +21620,7 @@
     "topic": "Cümle",
     "q": "'Ne kadar güzel bir manzara!' cümlesi nasıl bir cümledir?",
     "options": [
-      "Dilek",
+      "Dilek (dilek cümlesi)",
       "Koşul",
       "Emir",
       "Soru",
@@ -22417,7 +22417,7 @@
     "options": [
       "Soru",
       "Olumsuz",
-      "Olumlu",
+      "Olumlu (olumlu)",
       "Emir",
       "Ünlem"
     ],
@@ -23526,7 +23526,7 @@
     "q": "\"Mavi\" sözcüğü hangi anlam türündedir (gökyüzü rengi)?",
     "options": [
       "Gerçek anlam",
-      "Yan anlam",
+      "Yan anlam, yan anlam",
       "Terim",
       "Mecaz",
       "Deyim"
@@ -26302,7 +26302,7 @@
     "options": [
       "Dilek",
       "Nesnel (olgu)",
-      "Öznel",
+      "Öznel (öznel yargı)",
       "Soru",
       "Emir"
     ],
@@ -27801,7 +27801,7 @@
     "q": "\"Yüzü gülmek\" deyimi ne anlama gelir?",
     "options": [
       "Üzülmek",
-      "Yorulmak",
+      "Yorulmak, yorgunluk",
       "Kızmak",
       "Korkmak",
       "Mutlu olmak"
@@ -27861,7 +27861,7 @@
     "q": "\"Bir elin nesi var iki elin sesi var\" atasözü neyi anlatır?",
     "options": [
       "Cimriliği",
-      "Yalnızlığı",
+      "Yalnızlığı, yalnız kalmanın hâli",
       "Tembelliği",
       "Birlikte çalışmanın gücünü",
       "Kızmayı"
@@ -29184,7 +29184,7 @@
       "Hava sıcak.",
       "Sıcak bir karşılama yaptılar.",
       "Sıcak su aktı.",
-      "Sıcak çay içti."
+      "Sıcak çay içti, sıcak çay içildi."
     ],
     "answer": 2,
     "explanation": "“Sıcak bir karşılama”da sıcak, ısıyı değil içtenliği anlatır; mecaz anlamdadır."
@@ -29392,7 +29392,7 @@
     "options": [
       "Tartışma",
       "Olay anlatımı",
-      "Kanıtlama",
+      "Kanıtlama, kanıt",
       "Açıklama",
       "Tasvir"
     ],
@@ -29960,7 +29960,7 @@
     "topic": "Dil Bilgisi",
     "q": "Nesne alan fiillere ne denir?",
     "options": [
-      "Geçişsiz",
+      "Geçişsiz, geçişsiz fiil",
       "Dönüşlü",
       "Geçişli fiil",
       "Edilgen",
@@ -30219,7 +30219,7 @@
       "Yok",
       "sınıfta",
       "ders",
-      "çalışıyor"
+      "çalışıyor (çalışıyor)"
     ],
     "answer": 0,
     "explanation": "“Kim ders çalışıyor?” sorusunun cevabı “Öğrenciler”dir; özne odur."
@@ -31161,7 +31161,7 @@
     "q": "\"Okullar\" sözcüğündeki \"-lar\" eki hangisidir?",
     "options": [
       "İyelik",
-      "Ek fiil",
+      "Ek fiil (ek eylem)",
       "Yapım",
       "Çokluk eki",
       "Hal"
@@ -31628,7 +31628,7 @@
       "Beğenmek",
       "Üşümek",
       "Koklamak",
-      "Hapşırmak",
+      "Hapşırmak (hapşırık)",
       "Beğenmemek"
     ],
     "answer": 4,
@@ -31730,7 +31730,7 @@
     "topic": "Türkçe",
     "q": "'Ağaç yaşken eğilir' atasözü neyi vurgular?",
     "options": [
-      "Ağaç dikmeyi",
+      "Ağaç dikmeyi, ağaç dikmek gerektiğini",
       "Bahçeciliği",
       "Yaşlılığı",
       "Eğitimin küçük yaşta verilmesini",
@@ -33413,7 +33413,7 @@
       "Pantolon",
       "Göz",
       "Kalem",
-      "Pencere",
+      "Pencere (pencere)",
       "Çarşı"
     ],
     "answer": 0,
@@ -35109,7 +35109,7 @@
       "Gelmek",
       "Okulun bahçesi",
       "Koşan çocuk",
-      "Güzel bahçe"
+      "Güzel bahçe, güzel bir bahçe"
     ],
     "answer": 2,
     "explanation": "Tamlayan+tamlanan."
@@ -36260,7 +36260,7 @@
     "topic": "Türkçe",
     "q": "'Edat' hangi görevdedir?",
     "options": [
-      "İsim yerine geçer",
+      "İsim yerine geçer, ismin yerine geçer, ad olur, adıl",
       "Nitelik bildirir",
       "Sayı bildirir",
       "Sözcükleri ilişkilendirir, tek başına anlam taşımaz",
@@ -36713,7 +36713,7 @@
       "Kızmak",
       "Susmak",
       "Çok sevinmek",
-      "Üzülmek",
+      "Üzülmek, üzüntü",
       "Korkmak"
     ],
     "answer": 2,
@@ -36966,7 +36966,7 @@
     "q": "Ettirgen fiil hangisidir?",
     "options": [
       "Yaptı",
-      "Yapıldı",
+      "Yapıldı (yapıldı)",
       "Yapmış",
       "Yaptırdı",
       "Yapılır"
@@ -38153,7 +38153,7 @@
       "şu",
       "bu",
       "her",
-      "bazı",
+      "bazı (bazı)",
       "hangi"
     ],
     "answer": 4,
@@ -41078,7 +41078,7 @@
       "Kuş uçtu.",
       "Çalışırsan başarırsın.",
       "Hava güzel.",
-      "Çocuk güldü.",
+      "Çocuk güldü, çocuk gülüyor.",
       "Ali geldi."
     ],
     "answer": 1,
@@ -41526,7 +41526,7 @@
     "q": "'Çocukların oyunu' hangi tamlamadır?",
     "options": [
       "Fiil",
-      "Belirtisiz",
+      "Belirtisiz, belirtisiz tamlama",
       "Belirtili isim tamlaması",
       "Sıfat",
       "Zarf"
@@ -41544,7 +41544,7 @@
       "Edat",
       "Zamir",
       "Sayı sıfatı",
-      "Bağlaç"
+      "Bağlaç (bağlaç)"
     ],
     "answer": 3,
     "explanation": "'Dört kitap' ifadesinde 'dört' sayı sıfatıdır; ismin sayısını bildirir."
@@ -43297,7 +43297,7 @@
     "options": [
       "Soru",
       "Ünlem",
-      "Cümle sonu",
+      "Cümle sonu, cümle sonunda",
       "Seslenme",
       "Açıklama veya örnek"
     ],
@@ -43925,7 +43925,7 @@
     "topic": "Türkçe",
     "q": "Bilinmeyen bir şeyin cevabını bulmaya yönelik kısa söz nedir?",
     "options": [
-      "Destan",
+      "Destan (destan)",
       "Mani",
       "Fıkra",
       "Bilmece",
@@ -44124,7 +44124,7 @@
       "Bakış açısı",
       "Tema",
       "Üslup",
-      "Mekân"
+      "Mekân (yer, mekân)"
     ],
     "answer": 1,
     "explanation": "Anlatıcının olay karşısındaki konumuna bakış açısı denir."
@@ -44316,7 +44316,7 @@
     "q": "'Yarın geleceğim.' cümlesinde 'yarın' hangi türdendir?",
     "options": [
       "Edat",
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "Zaman zarfı",
       "Sıfat",
       "Zamir"
@@ -46164,7 +46164,7 @@
       "Sıkıntılı",
       "Zengin",
       "Mutlu",
-      "Uykulu"
+      "Uykulu (uykulu olan)"
     ],
     "answer": 1,
     "explanation": "'Başı dumanlı' kişinin sıkıntılı, dertli olduğunu anlatır. Dert başının üstünde duman gibi asılı durur."
@@ -46627,7 +46627,7 @@
     "options": [
       "ağaç",
       "masa",
-      "kalem",
+      "kalem (kalem)",
       "adalet",
       "dağ"
     ],
@@ -47377,7 +47377,7 @@
     "options": [
       "Uyumak",
       "Üstün gelmek",
-      "Yüklenmek",
+      "Yüklenmek, yüklenme",
       "Basılmak",
       "Düşmek"
     ],
@@ -48039,7 +48039,7 @@
       "Şiir",
       "Gölge oyunu",
       "Hikâye",
-      "Makale"
+      "Makale (makale türü)"
     ],
     "answer": 2,
     "explanation": "Geleneksel Türk tiyatrosu."
@@ -49040,7 +49040,7 @@
     "topic": "Türkçe",
     "q": "'Sessizlik rıza alametidir.' ne anlatır?",
     "options": [
-      "Sessizlik güzeldir",
+      "Sessizlik güzeldir, sessizlik güzel",
       "Susan kabul etmiş sayılır",
       "Oda boş",
       "Ders başlar",
@@ -49718,7 +49718,7 @@
       "Tümleç, yüklem",
       "Nesne, özne",
       "Yüklem, özne",
-      "Yüklem, tümleç",
+      "Yüklem, tümleç, yüklem",
       "Özne, tümleç, yüklem"
     ],
     "answer": 4,
@@ -50136,7 +50136,7 @@
     "q": "'Kulağı kirişte' ne anlama gelir?",
     "options": [
       "Sağır",
-      "Uykulu",
+      "Uykulu (uykulu olan)",
       "Dikkatle bekleyen",
       "Hasta",
       "Mutlu"
@@ -50229,7 +50229,7 @@
       "Kızmak",
       "Üzülmek",
       "Korkmak",
-      "Yorulmak"
+      "Yorulmak, yorgunluk"
     ],
     "answer": 0,
     "explanation": "Neşeli olmak."
@@ -51756,7 +51756,7 @@
     "q": "'Açık sözlü' sözcüğü ne anlam taşır?",
     "options": [
       "Sessiz",
-      "Kapıyı açık",
+      "Kapıyı açık, kapı açık",
       "Utangaç",
       "Sert",
       "Dürüst konuşan"
@@ -52178,7 +52178,7 @@
       "Takısız isim tamlaması",
       "Edat tamlaması",
       "Zincirleme tamlama",
-      "Takılı isim tamlaması",
+      "Takılı isim tamlaması, takılı",
       "Sıfat tamlaması"
     ],
     "answer": 0,
@@ -52476,7 +52476,7 @@
     "q": "Hangi söz ses yansımasıdır?",
     "options": [
       "Kocaman",
-      "Sessizce",
+      "Sessizce, sessiz",
       "Çatır çatır",
       "Güzelce",
       "Yavaşça"
@@ -52494,7 +52494,7 @@
       "Pekiştirme",
       "Yansıma ikileme",
       "Sıfat",
-      "Zıt anlamlı"
+      "Zıt anlamlı, zıt"
     ],
     "answer": 2,
     "explanation": "Sesten alınmış."
@@ -52688,7 +52688,7 @@
       "İşaret",
       "Sayı",
       "Belgisiz sıfat",
-      "Niteleme",
+      "Niteleme (niteleme sıfatı)",
       "Soru"
     ],
     "answer": 2,
@@ -53841,7 +53841,7 @@
     "q": "Üç nokta (...) ne anlama gelir?",
     "options": [
       "Cümle yarım bırakıldı",
-      "Cümle bitti",
+      "Cümle bitti, cümle bitmiştir",
       "Ünlem",
       "Alıntı",
       "Soru"
@@ -54279,7 +54279,7 @@
       "Yüklem",
       "Özne",
       "Nesne",
-      "Zarf tümleci"
+      "Zarf tümleci, zarf"
     ],
     "answer": 0,
     "explanation": "Ayrılma hâli."
@@ -54425,7 +54425,7 @@
     "topic": "Türkçe",
     "q": "'Ali çok çalışkan.' cümlesinde çalışkan hangi görevdedir?",
     "options": [
-      "Nesne",
+      "Nesne (nesne)",
       "Yüklem",
       "Özne",
       "Zarf",
@@ -54728,7 +54728,7 @@
       "Yardım etmek",
       "Gelmek",
       "Okumak",
-      "Yazmak",
+      "Yazmak (yazma)",
       "Gitmek"
     ],
     "answer": 0,
@@ -54967,7 +54967,7 @@
     "options": [
       "Gelecek",
       "Geniş",
-      "Duyulan geçmiş",
+      "Duyulan geçmiş, duyulan geçmiş zaman",
       "Görülen geçmiş zaman",
       "Şimdiki"
     ],
@@ -56063,7 +56063,7 @@
       "Nazik",
       "Huysuz",
       "Çalışkan",
-      "Uyumlu",
+      "Uyumlu (uyumlu)",
       "Sessiz"
     ],
     "answer": 2,
@@ -57321,7 +57321,7 @@
     "q": "İstek kipi hangi cümlede vardır?",
     "options": [
       "Geleceğim.",
-      "Gelmeliyim.",
+      "Gelmeliyim, gelmeliyim.",
       "Geliyorum.",
       "Geldim.",
       "Geleyim anne."
@@ -57486,7 +57486,7 @@
     "q": "'Çocuk yıkandı.' cümlesinde iş kime döner?",
     "options": [
       "Öznenin kendisine",
-      "Başkasına",
+      "Başkasına, başkası",
       "Tümlece",
       "Zarfa",
       "Nesneye"
@@ -57547,7 +57547,7 @@
     "options": [
       "Bazısı",
       "Bu",
-      "Ben",
+      "Ben (ben)",
       "Kim",
       "Şu"
     ],
@@ -59078,7 +59078,7 @@
       "Necip Fazıl",
       "Yahya Kemal",
       "Orhan Veli",
-      "Mehmet Akif",
+      "Mehmet Akif (şair)",
       "Nazım Hikmet"
     ],
     "answer": 4,
@@ -59694,7 +59694,7 @@
       "Yumuşama",
       "Benzeşme",
       "Darılma",
-      "Kaynaştırma"
+      "Kaynaştırma, kaynaşma"
     ],
     "answer": 0,
     "explanation": "isim-i: ismi."
@@ -59841,7 +59841,7 @@
     "q": "'Kağıt' sözcüğünde 'kağıttan' biçiminde hangi ses olayı vardır?",
     "options": [
       "Ünsüz benzeşmesi",
-      "Ünlü düşmesi",
+      "Ünlü düşmesi, ünlü düşer",
       "Ulama",
       "Kaynaştırma",
       "Yumuşama"
@@ -60126,7 +60126,7 @@
     "q": "Tevriye sanatı nedir?",
     "options": [
       "Benzetme",
-      "Ses tekrarı",
+      "Ses tekrarı, ses yinelemesi, tekrar",
       "Abartma",
       "Sözcüğü iki anlamıyla kullanma",
       "Karşıtlık"
@@ -60231,7 +60231,7 @@
     "q": "Paragrafın giriş cümlesi genelde ne işe yarar?",
     "options": [
       "Konuyu tanıtır",
-      "Sonucu verir",
+      "Sonucu verir, sonuç verir",
       "Kanıtlar",
       "Örnek verir",
       "Özetler"
@@ -61340,7 +61340,7 @@
     "topic": "Türkçe",
     "q": "Tanımlama hangi anlatım tekniğidir?",
     "options": [
-      "Tanık gösterme",
+      "Tanık gösterme, tanık gösterme yolu",
       "Bir kavramın ne olduğunu açıklama",
       "Öyküleme",
       "Örnek verme",
@@ -61689,7 +61689,7 @@
       "Isırmayı",
       "Çok söyleyenin az yaptığını",
       "Havlamayı",
-      "Köpekleri"
+      "Köpekleri, köpekler havlar, havlar"
     ],
     "answer": 2,
     "explanation": "Gürültücüden zarar gelmez."
@@ -64222,7 +64222,7 @@
     "options": [
       "Geniş",
       "Geçmiş",
-      "Gelecek",
+      "Gelecek, gelecek zaman",
       "Şimdiki zaman",
       "Şart"
     ],
@@ -64806,7 +64806,7 @@
     "q": "\"Küplere binmek\" deyimi ne anlama gelir?",
     "options": [
       "Çok kızmak",
-      "Sevinmek",
+      "Sevinmek, sevinç",
       "Üzülmek",
       "Korkmak",
       "Şaşırmak"
@@ -65122,7 +65122,7 @@
     "options": [
       "Vurgu için",
       "Sıralama için",
-      "Açıklama için",
+      "Açıklama için, açıklama amacıyla kullanılır",
       "Özne için",
       "Özel adın iyelik eki aldığını göstermek için"
     ],
@@ -68034,7 +68034,7 @@
       "Ders çalıştı.",
       "Eve döndü.",
       "Okumak için kütüphaneye gitti.",
-      "Kütüphane büyüktü."
+      "Kütüphane büyüktü, kütüphane büyük."
     ],
     "answer": 3,
     "explanation": "Amaç anlamı vardır."
@@ -68062,7 +68062,7 @@
     "options": [
       "Koştu geldi.",
       "Yağmur yağdı.",
-      "Ders çalıştı.",
+      "Ders çalıştı, ders çalışıyor.",
       "Kuşlar uçtu.",
       "O öğretmendir."
     ],
@@ -69231,7 +69231,7 @@
     "q": "Aşağıdaki cümlelerin hangisinde üzüntü vardır?",
     "options": [
       "Ne güzel ki gördüm.",
-      "Ne mutlu ki geldim.",
+      "Ne mutlu ki geldim, ne mutlu.",
       "Ne yazık ki geç kaldım.",
       "Ne şanslıyım.",
       "Ne iyisin."
@@ -69518,7 +69518,7 @@
       "Elma",
       "Okul",
       "Kalem",
-      "Kedi",
+      "Kedi (kedi)",
       "Sıra"
     ],
     "answer": 2,
@@ -70897,7 +70897,7 @@
     "options": [
       "Gerçeği olduğu gibi yansıtan akım",
       "Kuralları yansıtan akım",
-      "Hayal dünyasını yansıtan akım",
+      "Hayal dünyasını yansıtan akım, hayal",
       "İdeal dünyayı yansıtan akım",
       "Duyguları yansıtan akım"
     ],
@@ -71288,7 +71288,7 @@
       "Özel adlara gelen eklerde",
       "Cümle sonunda",
       "Ünlem sonunda",
-      "Kelime sonunda",
+      "Kelime sonunda, sözcük sonunda",
       "Soru sonunda"
     ],
     "answer": 0,
@@ -71316,7 +71316,7 @@
     "q": "Tire (-) ne zaman kullanılır?",
     "options": [
       "Cümle sonunda",
-      "Kelime sonunda",
+      "Kelime sonunda, sözcük sonunda",
       "Soru sonunda",
       "Ünlem sonunda",
       "Konuşma çizgisi olarak"
@@ -71662,7 +71662,7 @@
     "options": [
       "Yön bildiren ek",
       "Durum bildiren ek",
-      "Ayrılık bildiren ek",
+      "Ayrılık bildiren ek, ayrılık eki",
       "Sahiplik bildiren ek",
       "Çokluk bildiren ek"
     ],
@@ -71795,7 +71795,7 @@
     "topic": "Türkçe",
     "q": "'Bir musibet bin nasihatten iyidir' atasözünün anlamı nedir?",
     "options": [
-      "Öğüt dinlemek gerekir.",
+      "Öğüt dinlemek gerekir, öğüt dinle",
       "Acı tecrübe öğreticidir.",
       "Musibetler kötüdür.",
       "Tecrübe önemlidir.",
@@ -75488,7 +75488,7 @@
       "Kişisel eleştiri",
       "Teknik eleştiri",
       "Sanatsal eleştiri",
-      "Bilimsel eleştiri",
+      "Bilimsel eleştiri, bilimsel",
       "Toplumsal eleştiri"
     ],
     "answer": 4,
