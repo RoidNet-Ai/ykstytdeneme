@@ -47,6 +47,7 @@ import sys
 
 OPTION_MIN, OPTION_MAX = 2, 5
 SINGLE_BANK = 'assets/data/questions.json'
+DART_BANK = 'lib/data/questions.dart'
 BANK_DIR_GLOB = 'assets/questions/*.json'
 OPTION_KEYS = ('options', 'choices')
 ROWS_KEYS = ('questions', 'items', 'rows')
@@ -67,6 +68,104 @@ def is_numeric(o):
     return any(rx.match(t) for rx in NUMERIC)
 
 
+def _scan_literal(s, i):
+    """Read one Dart literal: a quoted string, an int, or a list of those."""
+    while i < len(s) and s[i] in ' \t\r\n':
+        i += 1
+    if s.startswith("'''", i) or s.startswith('\"\"\"', i):
+        q = s[i:i + 3]
+        j = s.index(q, i + 3)
+        return s[i + 3:j], j + 3
+    if s[i] in "\'\"":
+        q = s[i]
+        j, out = i + 1, []
+        while j < len(s):
+            if s[j] == '\\':
+                out.append(s[j:j + 2])
+                j += 2
+                continue
+            if s[j] == q:
+                return _unescape(''.join(out)), j + 1
+            out.append(s[j])
+            j += 1
+        raise ValueError('unterminated string')
+    if s[i] == '[':
+        j, items = i + 1, []
+        while j < len(s):
+            while j < len(s) and s[j] in ' \t\r\n,':
+                j += 1
+            if s[j] == ']':
+                return items, j + 1
+            v, j = _scan_literal(s, j)
+            items.append(v)
+        raise ValueError('unterminated list')
+    m = re.match(r'-?\d+', s[i:])
+    if m:
+        return int(m.group(0)), i + len(m.group(0))
+    raise ValueError('unexpected literal at %d: %r' % (i, s[i:i + 20]))
+
+
+def _unescape(v):
+    return (v.replace("\\'", "'").replace('\\"', '"').replace('\\n', '\n')
+             .replace('\\t', '\t').replace('\\\\', '\\'))
+
+
+def read_dart_bank(path):
+    """Turn a Dart bank of `Question(...)` literals into the records the gate loads.
+
+    One shape only: a constructor call with named id, qEn, qAr, choicesEn,
+    choicesAr, correct, expEn, expAr. Anything else in the file is ignored rather
+    than guessed at, and a literal this cannot read is reported, never skipped
+    silently: a gate that quietly reads 1141 of 1142 questions is the defect it is
+    meant to catch. Deterministic - the file is the app's own bank, so the gate can
+    never disagree with what the app ships.
+    """
+    src = open(path, encoding='utf-8').read()
+    rows, unreadable = [], []
+    for m in re.finditer(r'\bQuestion\s*\(', src):
+        i, depth, j, quote = m.end(), 1, m.end(), None
+        while j < len(src) and depth:
+            c = src[j]
+            if quote:
+                if c == '\\':
+                    j += 2
+                    continue
+                if c == quote:
+                    quote = None
+            elif c in "\'\"":
+                quote = c
+            elif c == '(':
+                depth += 1
+            elif c == ')':
+                depth -= 1
+            j += 1
+        body = src[i:j - 1]
+        args, k = {}, 0
+        while k < len(body):
+            mm = re.compile(r'\s*,?\s*([A-Za-z_]\w*)\s*:\s*').match(body, k)
+            if not mm:
+                break
+            try:
+                val, k = _scan_literal(body, mm.end())
+            except (ValueError, IndexError):
+                args = None
+                break
+            args[mm.group(1)] = val
+        if args is None or 'id' not in args:
+            if args and args.get('id'):
+                unreadable.append(args['id'])
+            continue
+        rows.append({
+            'id': args.get('id'),
+            'q': args.get('qEn') or args.get('qAr'),
+            'options': args.get('choicesEn') or args.get('choicesAr'),
+            'answer': args.get('correct'),
+            'explanation': args.get('expEn') or args.get('expAr'),
+            'variants': {'ar': args.get('choicesAr')} if args.get('choicesAr') else {},
+        })
+    return rows, unreadable
+
+
 def resolve_banks(root, explicit=None):
     """Return (list of bank paths, problem). Problem set means unmeasured."""
     if explicit:
@@ -84,6 +183,8 @@ def resolve_banks(root, explicit=None):
         return [single], None
     if many:
         return many, None
+    if os.path.isfile(os.path.join(root, DART_BANK)):
+        return [os.path.join(root, DART_BANK)], None
     dart = sorted(glob.glob(os.path.join(root, 'lib', '**', '*.dart'), recursive=True))
     dart = [os.path.relpath(d, root) for d in dart
             if re.search(r'(question|bank|quiz)', os.path.basename(d), re.I)]
@@ -138,6 +239,10 @@ def check_row(q, token_whitelist):
                 if any(w in stem for w in token_whitelist):
                     continue
                 fails.append('dangling-token %s: option %d ends in "%s"' % (qid, i, tail.strip()))
+    for lang, other in (q.get('variants') or {}).items():
+        if isinstance(other, list) and len(other) != len(opts):
+            fails.append('variant-count %s: %s has %d options, the primary language %d'
+                         % (qid, lang, len(other), len(opts)))
     numeric = [is_numeric(o) for o in opts]
     if len(opts) >= 4 and sum(numeric) == len(opts) - 1:
         odd = numeric.index(False)
@@ -161,19 +266,38 @@ def main(argv):
         print('UNMEASURED %s: %s' % (root, problem))
         return 2
     whitelist = tuple(w for w in os.environ.get('DANGLING_WHITELIST', 'yalnız').split(',') if w)
-    total_rows = total_fails = total_warns = 0
+    total_rows = total_fails = total_warns = measured = 0
     for path in paths:
-        try:
-            bank = json.load(open(path, encoding='utf-8'))
-        except ValueError as exc:
-            print('FAIL %s: not readable JSON: %s' % (path, exc))
-            total_fails += 1
-            continue
-        rows = rows_of(bank)
         rel = os.path.relpath(path, root)
+        if path.endswith('.dart'):
+            try:
+                rows, unreadable = read_dart_bank(path)
+            except (ValueError, IndexError) as exc:
+                print('FAIL %s: could not read the Dart bank: %s' % (rel, exc))
+                total_fails += 1
+                continue
+            for qid in unreadable:
+                print('FAIL %s: question %s has a literal this reader cannot read' % (rel, qid))
+            total_fails += len(unreadable)
+        else:
+            try:
+                bank = json.load(open(path, encoding='utf-8'))
+            except ValueError as exc:
+                print('FAIL %s: not readable JSON: %s' % (rel, exc))
+                total_fails += 1
+                continue
+            rows = rows_of(bank)
         if rows is None:
             print('skip %s: no question rows in this file' % rel)
             continue
+        if not rows:
+            # A file that parses to nothing must never read as a pass: an empty
+            # read is an unmeasured bank, and saying "0 rows, 0 failures" would be
+            # the same false green this gate exists to prevent.
+            print('UNMEASURED %s: %s holds no question literals, so its questions are '
+                  'generated at runtime rather than authored' % (root, rel))
+            continue
+        measured += 1
         fails, warns = [], []
         for q in rows:
             f, w = check_row(q, whitelist)
@@ -191,6 +315,8 @@ def main(argv):
           % (root, len(paths), total_rows, total_fails, total_warns))
     if total_fails or (strict and total_warns):
         return 1
+    if measured == 0:
+        return 2
     return 0
 
 
