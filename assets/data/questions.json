@@ -62286,13 +62286,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde özne eksiktir?",
     "options": [
       "O, kitabı okudu.",
-      "Ateşten Gömlek",
+      "Ali kitabı okudu.",
       "Ben kitabı okudum.",
       "Kitabı okudum.",
       "Sen kitabı okudun."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudum.' cümlesinde işi yapan kişi söylenmemiş, yalnızca yüklemdeki '-m' ekiyle sezdirilmiştir; bu yüzden cümlede özne yoktur. Diğer seçeneklerde özne (O, Ben, Ali, Sen) açıkça yer alır."
   },
   {
     "id": "tr4154",
@@ -62300,14 +62300,14 @@
     "topic": "Cümle Ögeleri",
     "q": "Aşağıdaki cümlelerin hangisinde zarf tümleci vardır?",
     "options": [
-      "Kısa olay anlatımı",
+      "Kitabı masaya koydu.",
       "Kitabı okudu.",
       "Suyu içti.",
       "Eve gitti.",
       "Hızlı koştu."
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Hızlı koştu.' cümlesinde 'nasıl koştu?' sorusuna cevap veren 'hızlı' sözcüğü zarf tümlecidir. 'Eve gitti.' cümlesindeki 'eve' ise yer tamlayıcısıdır, zarf tümleci değildir."
   },
   {
     "id": "tr4155",
@@ -62319,10 +62319,10 @@
       "Suyu içtim.",
       "Kitabı okudum.",
       "Onunla konuştum.",
-      "Kitaptan"
+      "Kitabı masaya bıraktım."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Onunla konuştum.' cümlesindeki '-la' eki 'ile' edatının ekleşmiş biçimidir ve 'kiminle' sorusuna cevap verir. Diğer cümlelerde edat yoktur."
   },
   {
     "id": "tr4156",
@@ -62334,10 +62334,10 @@
       "Kitabı okudum.",
       "Eve gittim.",
       "O geldi ve gitti.",
-      "Hiçbir"
+      "Kitabı masaya bıraktım."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'O geldi ve gitti.' cümlesindeki 've' iki yüklemi birbirine bağlayan bağlaçtır; diğer cümlelerde bağlaç yoktur."
   },
   {
     "id": "tr4157",
@@ -62352,7 +62352,7 @@
       "Kitabı okudum."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Hey, buraya gel!' cümlesindeki 'Hey' seslenme bildiren ünlemdir ve cümle ünlem işaretiyle bitmektedir; diğer cümlelerde ünlem yoktur."
   },
   {
     "id": "tr4158",
@@ -62362,12 +62362,12 @@
     "options": [
       "O, kitabı okudu.",
       "Kitap masada duruyor.",
-      "Ayaşlı ile Kiracıları",
+      "Ali kitabı okudu.",
       "Suyu içti.",
       "Eve gitti."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'O, kitabı okudu.' cümlesindeki 'O' sözcüğü bir adın yerini tuttuğu için kişi zamiridir; diğer cümlelerde adlar açıkça kullanılmıştır."
   },
   {
     "id": "tr4159",
@@ -62376,13 +62376,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde sıfat vardır?",
     "options": [
       "Suyu içtim.",
-      "Yazarın serbestçe düşüncelerini yazması",
+      "Kitabı masaya bıraktım.",
       "Eve gittim.",
       "Kitabı okudum.",
       "Kırmızı arabayı gördüm."
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kırmızı arabayı gördüm.' cümlesinde 'kırmızı' sözcüğü 'araba' adını nitelediği için sıfattır; diğer cümlelerde niteleyici sözcük yoktur."
   },
   {
     "id": "tr4160",
@@ -62392,12 +62392,12 @@
     "options": [
       "Kitap okur.",
       "Kitap okundu.",
-      "İnce Memed",
+      "Kitap okuyor.",
       "Kitabı okudum.",
       "Kitap okuyacak."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitap okundu.' cümlesinde işi yapan belli değildir ve yüklem '-n' edilgenlik ekiyle kurulmuştur; diğer seçeneklerde yüklem etkendir."
   },
   {
     "id": "tr4161",
@@ -62405,14 +62405,14 @@
     "topic": "Fiilde Çatı",
     "q": "Aşağıdaki cümlelerin hangisinde etken fiil vardır?",
     "options": [
-      "Kitaplar",
+      "Kitap okunmuş.",
       "Kitap okunacak.",
       "Kitabı okudum.",
       "Kitap okunuyor.",
       "Kitap okundu."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudum.' cümlesinde işi yapan 'ben' bellidir, yüklem etkendir. Diğer seçeneklerde '-n' edilgenlik eki vardır: okunacak, okunuyor, okundu, okunmuş."
   },
   {
     "id": "tr4162",
@@ -62427,7 +62427,7 @@
       "Kitabı okudum."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kendini yıkadı.' cümlesinde yüklemin bildirdiği iş yine özneye döndüğü ve 'kendi' dönüşlülük zamiriyle desteklendiği için fiil dönüşlüdür; diğer cümlelerde iş başkasına yönelir."
   },
   {
     "id": "tr4163",
@@ -62435,14 +62435,14 @@
     "topic": "Fiilde Çatı",
     "q": "Aşağıdaki cümlelerin hangisinde işteş fiil vardır?",
     "options": [
-      "Buluşuldu.",
+      "Bekledi.",
       "Buluştuk.",
-      "Buluşacaktı.",
-      "Olay anlatma",
+      "Bekleyecekti.",
+      "Bekledim.",
       "Buluşturdum."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Buluştuk.' cümlesindeki 'buluş-' fiili, işi karşılıklı yapan birden çok kişiyi bildirdiği için işteştir. 'Buluşturdum.' ettirgen, 'bekledi' ve 'bekleyecekti' ise işteşlik bildirmeyen çekimlerdir."
   },
   {
     "id": "tr4164",
@@ -62452,12 +62452,12 @@
     "options": [
       "Gelseydi, görürdüm.",
       "Geliyor.",
-      "Sürtünme kuvveti hareketi zorlaştırır.",
+      "Gelmiş.",
       "Geldi.",
       "Gelecek."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Gelseydi, görürdüm.' cümlesindeki '-se' ekiyle kurulan 'gelseydi' yüklemi şart kipindedir; diğer seçeneklerde haber kipi kullanılmıştır."
   },
   {
     "id": "tr4165",
@@ -62467,12 +62467,12 @@
     "options": [
       "Geldi.",
       "Geliyor.",
-      "Bir düşünceyi kanıtlama amacı",
+      "Gelmiş.",
       "Gelsin.",
       "Gelecek."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Gelsin.' yüklemi '-sin' ekiyle istek bildirmektedir; diğer seçeneklerde haber kipi ekleri vardır."
   },
   {
     "id": "tr4166",
@@ -62480,14 +62480,14 @@
     "topic": "Fiilde Kip",
     "q": "Aşağıdaki cümlelerin hangisinde emir kipi vardır?",
     "options": [
-      "Klasik Türk edebiyatı",
+      "Gelmiş.",
       "Gelecek.",
       "Geldi.",
       "Gel.",
       "Geliyor."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Gel.' yüklemi hiçbir kip eki almadan kurulan emir kipidir; diğer seçeneklerde haber kipi ekleri vardır."
   },
   {
     "id": "tr4167",
@@ -62497,12 +62497,12 @@
     "options": [
       "Gelseydi.",
       "Gel.",
-      "Halk edebiyatı",
+      "Gelin.",
       "Geldi.",
       "Gelsin."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Geldi.' yüklemi '-di' ekiyle belirtili geçmiş zaman, yani haber kipi bildirmektedir. 'Gelseydi' şart, 'Gel' ve 'Gelin' emir, 'Gelsin' istek kipindedir."
   },
   {
     "id": "tr4168",
@@ -62517,7 +62517,7 @@
       "Kitap okuyacağım."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitap okurum.' cümlesindeki '-r' eki geniş zamanı bildirir; 'okuyorum' şimdiki, 'okudum' belirtili geçmiş, 'okuyacağım' gelecek zamandır."
   },
   {
     "id": "tr4169",
@@ -62526,13 +62526,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde şimdiki zaman vardır?",
     "options": [
       "Kitap okuyacağım.",
-      "Kitaba",
+      "Kitap okumuşum.",
       "Kitap okuyorum.",
       "Kitap okudum.",
       "Kitap okurum."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitap okuyorum.' cümlesindeki '-yor' eki şimdiki zamanı bildirir; diğer seçenekler gelecek, belirtili geçmiş, geniş zaman ve öğrenilen geçmiştir."
   },
   {
     "id": "tr4170",
@@ -62540,14 +62540,14 @@
     "topic": "Fiilde Zaman",
     "q": "Aşağıdaki cümlelerin hangisinde belirtili geçmiş zaman vardır?",
     "options": [
-      "Kitapta",
+      "Kitap okumuşum.",
       "Kitap okuyorum.",
       "Kitap okurum.",
       "Kitap okuyacağım.",
       "Kitabı okudum."
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudum.' cümlesindeki '-dı' eki görülen (belirtili) geçmiş zamanı bildirir; 'okumuşum' öğrenilen geçmiş, diğerleri şimdiki, geniş ve gelecek zamandır."
   },
   {
     "id": "tr4171",
@@ -62556,13 +62556,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde öğrenilen geçmiş zaman vardır?",
     "options": [
       "Kitap okumuşum.",
-      "Herkes",
+      "Kitap okurum.",
       "Kitap okuyacağım.",
       "Kitap okuyorum.",
       "Kitabı okudum."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitap okumuşum.' cümlesindeki '-mış' eki öğrenilen (duyulan) geçmiş zamanı bildirir; 'okudum' belirtili geçmiş, diğerleri şimdiki, geniş ve gelecek zamandır."
   },
   {
     "id": "tr4172",
@@ -62570,14 +62570,14 @@
     "topic": "Fiilde Zaman",
     "q": "Aşağıdaki cümlelerin hangisinde gelecek zaman vardır?",
     "options": [
-      "Hayvanların konuştuğu öğretici hikâye",
+      "Kitap okumuşum.",
       "Kitap okuyorum.",
       "Kitap okuyacağım.",
       "Kitap okurum.",
       "Kitap okudum."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitap okuyacağım.' cümlesindeki '-acak' eki gelecek zamanı bildirir; diğerleri şimdiki, geniş, belirtili ve öğrenilen geçmiş zamandır."
   },
   {
     "id": "tr4173",
@@ -62585,14 +62585,14 @@
     "topic": "Fiilimsi",
     "q": "Aşağıdaki cümlelerin hangisinde sıfat fiil vardır?",
     "options": [
-      "İnce Memed",
+      "Kitap okumuşum.",
       "Kitap okuyacağım.",
       "Kitap okurum.",
       "Okuduğum kitap kalındı.",
       "Kitap okudum."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Okuduğum kitap kalındı.' cümlesindeki '-duk' ekli 'okuduğum' sözcüğü 'kitap' adını niteleyen sıfat fiildir; diğer seçeneklerde çekimli fiil vardır."
   },
   {
     "id": "tr4174",
@@ -62607,7 +62607,7 @@
       "Kitap okudum."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Okumak güzeldir.' cümlesindeki '-mak' ekli 'okumak' sözcüğü ad gibi kullanılan isim fiildir; diğer cümlelerde fiilimsi yoktur."
   },
   {
     "id": "tr4175",
@@ -62619,10 +62619,10 @@
       "Kitap okudum.",
       "Koşarak geldi.",
       "Kitap okurum.",
-      "Sözcüklerle resim çizme"
+      "Kitap okumuşum."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Koşarak geldi.' cümlesindeki '-arak' ekli 'koşarak' sözcüğü yüklemi zarf yönünden belirten zarf fiildir; diğer cümlelerde fiilimsi yoktur."
   },
   {
     "id": "tr4176",
@@ -62633,11 +62633,11 @@
       "Kitabım",
       "Kitabı",
       "Kitap",
-      "1839",
+      "Kitapta",
       "Kitaplar"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabım' sözcüğündeki '-ım' eki varlığın kime ait olduğunu bildiren 1. tekil kişi iyelik ekidir; 'kitabı' belirtme hâl, 'kitaplar' çokluk, 'kitapta' bulunma hâl eki taşır."
   },
   {
     "id": "tr4177",
@@ -62648,11 +62648,11 @@
       "Kitabı",
       "Kitaplar",
       "Kitap",
-      "Olağanüstü olaylar ve kahramanlar",
+      "Kitapta",
       "Kitabım"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitaplar' sözcüğündeki '-lar' eki çokluk ekidir; 'kitabı' belirtme hâl, 'kitabım' iyelik, 'kitapta' bulunma hâl eki taşır."
   },
   {
     "id": "tr4178",
@@ -62660,14 +62660,14 @@
     "topic": "Sözcükte Yapı",
     "q": "Aşağıdaki sözcüklerin hangisinde yönelme hâl eki vardır?",
     "options": [
-      "Aslan gibi güçlüdür.",
+      "Kitapta",
       "Kitaba",
       "Kitaplar",
       "Kitabım",
       "Kitap"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitaba' sözcüğündeki '-a' eki yönelme (yaklaşma) hâl ekidir; 'kitaplar' çokluk, 'kitabım' iyelik, 'kitapta' bulunma hâl eki taşır."
   },
   {
     "id": "tr4179",
@@ -62676,13 +62676,13 @@
     "q": "Aşağıdaki sözcüklerin hangisinde bulunma hâl eki vardır?",
     "options": [
       "Kitabım",
-      "Hikâye",
+      "Kitaba",
       "Kitaplar",
       "Kitapta",
       "Kitap"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitapta' sözcüğündeki '-ta' eki bulunma hâl ekidir; 'kitabım' iyelik, 'kitaplar' çokluk, 'kitaba' yönelme hâl eki taşır."
   },
   {
     "id": "tr4180",
@@ -62693,11 +62693,11 @@
       "Kitaplar",
       "Kitaptan",
       "Kitabım",
-      "Saz",
+      "Kitaba",
       "Kitap"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitaptan' sözcüğündeki '-tan' eki ayrılma (çıkma) hâl ekidir; 'kitaplar' çokluk, 'kitabım' iyelik, 'kitaba' yönelme hâl eki taşır."
   },
   {
     "id": "tr4181",
@@ -62706,13 +62706,13 @@
     "q": "Aşağıdaki sözcüklerin hangisinde belirtme hâl eki vardır?",
     "options": [
       "Kitabı",
-      "Onunla konuştum.",
+      "Kitapta",
       "Kitabım",
       "Kitap",
       "Kitaplar"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı' sözcüğü burada '-ı' belirtme (yükleme) hâl ekiyle kullanılmıştır: 'kitabı okudum'. 'Kitabım' iyelik, 'kitaplar' çokluk, 'kitapta' bulunma hâl eki taşır."
   },
   {
     "id": "tr4182",
@@ -62723,11 +62723,11 @@
       "Kalbi kırıldı.",
       "Bardak kırıldı.",
       "Cam kırıldı.",
-      "Ahmet'in kitabını aldım.",
+      "Kalem kırıldı.",
       "Taş kırıldı."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kalbi kırıldı.' cümlesinde 'kırılmak' sözcüğü gerçek anlamından uzaklaşıp 'gücenmek, üzülmek' anlamında kullanıldığı için mecazdır; diğer cümlelerde gerçek anlamdadır."
   },
   {
     "id": "tr4183",
@@ -62735,14 +62735,14 @@
     "topic": "Sözcükte Anlam",
     "q": "Aşağıdaki cümlelerin hangisinde terim anlam vardır?",
     "options": [
-      "Yüz (sayı) - yüz (organ)",
+      "Kitabı masaya bıraktım.",
       "Sürtünme kuvveti hareketi zorlaştırır.",
       "Sürtünme sesi duydum.",
       "Sürtünme kokusu geldi.",
       "Sürtünme rengi güzeldi."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Sürtünme kuvveti hareketi zorlaştırır.' cümlesindeki 'sürtünme kuvveti' fizik bilimine ait bir terimdir; diğer cümlelerde sözcük günlük anlamıyla kullanılmıştır."
   },
   {
     "id": "tr4184",
@@ -62751,13 +62751,13 @@
     "q": "Aşağıdaki sözcük çiftlerinin hangisinde eş anlamlılık vardır?",
     "options": [
       "Büyük - uzun",
-      "Onunla konuştum.",
+      "Büyük - geniş",
       "Büyük - iri",
       "Büyük - kısa",
       "Büyük - küçük"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Büyük' ve 'iri' sözcükleri aynı anlamı karşıladığı için eş anlamlıdır; 'büyük - küçük' zıt anlamlıdır, 'büyük - geniş' ve 'büyük - uzun' ise ayrı kavramları anlatır."
   },
   {
     "id": "tr4185",
@@ -62767,12 +62767,12 @@
     "options": [
       "Büyük - uzun",
       "Büyük - geniş",
-      "Herkez",
+      "Büyük - kısa",
       "Büyük - iri",
       "Büyük - küçük"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Büyük' ve 'küçük' karşıt anlamlı sözcüklerdir; 'büyük - iri' eş anlamlıdır, 'büyük - kısa' ve 'büyük - uzun' karşıtlık bildirmez."
   },
   {
     "id": "tr4186",
@@ -62784,10 +62784,10 @@
       "Büyük - küçük",
       "Yüz (sayı) - yüz (organ)",
       "Büyük - iri",
-      "1896"
+      "Büyük - geniş"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Yüz' sözcüğü hem sayı hem organ adı olarak kullanıldığı için eş seslidir (sesteş); diğer çiftler eş ya da zıt anlamlılık bildirir."
   },
   {
     "id": "tr4187",
@@ -62795,14 +62795,14 @@
     "topic": "Söz Sanatları",
     "q": "Aşağıdaki cümlelerin hangisinde benzetme vardır?",
     "options": [
-      "Büyük - iri",
+      "Aslan hızlı koştu.",
       "Aslan uyudu.",
       "Aslan gibi güçlüdür.",
       "Aslan kükredi.",
       "Aslan koştu."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Aslan gibi güçlüdür.' cümlesinde 'gibi' edatıyla güç aslana benzetildiği için benzetme (teşbih) vardır; diğer cümlelerde benzetme yoktur."
   },
   {
     "id": "tr4188",
@@ -62814,10 +62814,10 @@
       "Rüzgâr fısıldadı.",
       "Rüzgâr esti.",
       "Rüzgâr dindi.",
-      "Kitap okumuşum."
+      "Rüzgâr soğuktu."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Rüzgâr fısıldadı.' cümlesinde insana özgü 'fısıldamak' eylemi rüzgâra verildiği için kişileştirme vardır; diğer cümlelerde doğa olayı kendi anlamıyla anlatılmıştır."
   },
   {
     "id": "tr4189",
@@ -62829,10 +62829,10 @@
       "Geldin mi?",
       "Ne zaman geldin?",
       "Saat kaç?",
-      "Yazarın serbestçe düşüncelerini yazması"
+      "Erken geldin."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Bu saatte mi geldin bakalım?' cümlesi görünüşte soru sorarken 'çok geç kaldın' anlamını sezdirdiği için kinayelidir; diğerleri gerçek anlamda soru ya da düz bilgi cümlesidir."
   },
   {
     "id": "tr4190",
@@ -62841,13 +62841,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde deyim vardır?",
     "options": [
       "Etek dikti.",
-      "Geldi.",
+      "Etek ütüledi.",
       "Etek aldı.",
       "Etekleri zil çalıyor.",
       "Etek giydi."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Etekleri zil çalıyor.' sözü 'çok sevinmek' anlamında kalıplaşmış bir deyimdir; diğer cümlelerde 'etek' sözcüğü gerçek anlamıyla kullanılmıştır."
   },
   {
     "id": "tr4191",
@@ -62855,14 +62855,14 @@
     "topic": "Deyimler ve Atasözleri",
     "q": "Aşağıdakilerin hangisi atasözüdür?",
     "options": [
-      "Hey, buraya gel!",
+      "Ağzı kulaklarına vardı.",
       "Bir lisan bir insan.",
-      "Kitap okudum.",
-      "Suyu içtim.",
-      "Eve gittim."
+      "Eli kulağında.",
+      "Dili damağı kurudu.",
+      "Gözü kara."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Bir lisan bir insan.' uzun deneyimlerden çıkan, kalıplaşmış ve genel yargı bildiren bir atasözüdür; diğer seçenekler anlık durum bildiren deyimlerdir."
   },
   {
     "id": "tr4192",
@@ -62873,11 +62873,11 @@
       "Kitabı okudum. Eve gittim.",
       "Kitabı okudum! eve gittim.",
       "Kitabı okudum: eve gittim.",
-      "Serbest ölçü",
+      "Kitabı okudum eve gittim.",
       "Kitabı okudum? eve gittim."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudum. Eve gittim.' cümlesinde iki ayrı yargı noktayla ayrılmış ve yeni cümle büyük harfle başlamıştır; diğer seçeneklerde nokta yerine yanlış işaret kullanılmış ya da hiç kullanılmamıştır."
   },
   {
     "id": "tr4193",
@@ -62886,13 +62886,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde virgül doğru kullanılmıştır?",
     "options": [
       "Kitabı: kalemi ve defteri aldım.",
-      "İstanbul'a gittim.",
+      "Kitabı, kalemi, ve defteri aldım.",
       "Kitabı kalemi ve defteri aldım.",
       "Kitabı, kalemi ve defteri aldım.",
       "Kitabı! kalemi ve defteri aldım."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı, kalemi ve defteri aldım.' cümlesinde sıralı ögeler virgülle ayrılmış, 've' bağlacından önce virgül konmamıştır; bu yüzden virgül doğru kullanılmıştır."
   },
   {
     "id": "tr4194",
@@ -62904,10 +62904,10 @@
       "Kitabı okudum! defteri kapattım.",
       "Kitabı okudum? defteri kapattım.",
       "Kitabı okudum; defteri kapattım; eve gittim.",
-      "Olay anlatma"
+      "Kitabı okudum defteri kapattım."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudum; defteri kapattım; eve gittim.' cümlesinde anlamca birbirine bağlı ama virgülle ayrılamayacak bağımsız yargılar noktalı virgülle ayrılmıştır; diğer seçeneklerde yanlış işaret kullanılmıştır."
   },
   {
     "id": "tr4195",
@@ -62918,11 +62918,11 @@
       "Şunları aldım: kitap, kalem, defter.",
       "Şunları aldım? kitap, kalem, defter.",
       "Şunları aldım, kitap, kalem, defter.",
-      "Büyük - küçük",
+      "Şunları aldım kitap, kalem, defter.",
       "Şunları aldım! kitap, kalem, defter."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Şunları aldım: kitap, kalem, defter.' cümlesinde iki nokta kendisinden sonra sıralanacak ögeleri bildirmek için doğru kullanılmıştır; diğer seçeneklerde iki nokta yerine yanlış işaret konmuş ya da hiç konmamıştır."
   },
   {
     "id": "tr4196",
@@ -62931,13 +62931,13 @@
     "q": "Aşağıdaki cümlelerin hangisinde soru işareti doğru kullanılmıştır?",
     "options": [
       "Kitabı okudun mu:",
-      "Kitaba",
+      "Kitabı okudun mu,",
       "Kitabı okudun mu.",
       "Kitabı okudun mu!",
       "Kitabı okudun mu?"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı okudun mu?' cümlesi soru anlamı taşıdığı için sonuna soru işareti konmuştur; diğer seçeneklerde soru işareti yerine yanlış işaret kullanılmıştır."
   },
   {
     "id": "tr4197",
@@ -62945,14 +62945,14 @@
     "topic": "Noktalama",
     "q": "Aşağıdaki cümlelerin hangisinde ünlem işareti doğru kullanılmıştır?",
     "options": [
-      "Çalıkuşu",
+      "Hey, buraya gel,",
       "Hey, buraya gel?",
       "Hey, buraya gel!",
       "Hey, buraya gel:",
       "Hey, buraya gel."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Hey, buraya gel!' cümlesi seslenme ve coşku bildirdiği için ünlem işaretiyle bitmesi doğrudur; diğer seçeneklerde yanlış işaret kullanılmıştır."
   },
   {
     "id": "tr4198",
@@ -62960,14 +62960,14 @@
     "topic": "Noktalama",
     "q": "Aşağıdaki cümlelerin hangisinde tırnak işareti doğru kullanılmıştır?",
     "options": [
-      "Bir düşünceyi kanıtlama amacı",
+      "Kitabı okudum... dedi.",
       "Kitabı okudum, dedi.",
       "\"Kitabı okudum,\" dedi.",
       "'Kitabı okudum,' dedi.",
       "Kitabı okudum: dedi."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Başkasından aktarılan söz çift tırnak içine alınır ve tırnak içindeki cümlenin virgülü tırnağın içinde kalır: \"Kitabı okudum,\" dedi. Diğer seçeneklerde tırnak yanlış ya da eksik kullanılmıştır."
   },
   {
     "id": "tr4199",
@@ -62975,14 +62975,14 @@
     "topic": "Noktalama",
     "q": "Aşağıdaki cümlelerin hangisinde kesme işareti doğru kullanılmıştır?",
     "options": [
-      "Kitabı okudum.",
+      "Kitab'ı okudum.",
       "Ahmet'in kitabını aldım.",
       "Ahmetin kitabını aldım.",
       "Ahmet-in kitabını aldım.",
       "Ahmet in kitabını aldım."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Ahmet'in kitabını aldım.' cümlesinde özel ada gelen ek kesme işaretiyle ayrılmıştır; 'kitap' gibi tür adlarına gelen ekler ise kesmeyle ayrılmaz."
   },
   {
     "id": "tr4200",
@@ -62990,14 +62990,14 @@
     "topic": "Yazım Kuralları",
     "q": "Aşağıdaki cümlelerin hangisinde özel ad büyük harfle başlamıştır?",
     "options": [
-      "Birçok",
+      "Okula gittim.",
       "istanbul'a gittim.",
       "istanbul'A gittim.",
       "İStanbul'a gittim.",
       "İstanbul'a gittim."
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'İstanbul'a gittim.' cümlesinde özel ad olan 'İstanbul' büyük harfle başlamış ve aldığı ek kesmeyle ayrılmıştır; diğer seçeneklerde büyük harf yanlış yerde ya da hiç kullanılmamıştır."
   },
   {
     "id": "tr4201",
@@ -63005,14 +63005,14 @@
     "topic": "Yazım Kuralları",
     "q": "Aşağıdaki cümlelerin hangisinde de/da eki doğru yazılmıştır?",
     "options": [
-      "\"Kitabı okudum,\" dedi.",
+      "Kitabı dA okudum.",
       "Kitabıda okudum.",
       "Kitabıde okudum.",
       "Kitabı da okudum.",
       "Kitabı-de okudum."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Kitabı da okudum.' cümlesinde bağlaç olan 'da' ayrı yazılmıştır; bağlaç 'da/de' bitişik ya da büyük harfli yazılmaz."
   },
   {
     "id": "tr4202",
@@ -63022,12 +63022,12 @@
     "options": [
       "Geldinmi?",
       "Geldin mi?",
-      "Kitaplar",
+      "Geldin Mi?",
       "Geldin mİ?",
       "Geldin-mi?"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Geldin mi?' cümlesinde soru eki olan 'mi' ayrı yazılmış ve ünlü uyumuna uyduğu için 'mi' biçiminde kalmıştır; 'Geldinmi', 'Geldin-mi' ve 'Geldin mİ' yazımları yanlıştır."
   },
   {
     "id": "tr4203",
@@ -63037,12 +63037,12 @@
     "options": [
       "Öyle-ki herkes kabul etti.",
       "Öylekİ herkes kabul etti.",
-      "Hikâye",
+      "Öyle Ki herkes kabul etti.",
       "Öyleki herkes kabul etti.",
       "Öyle ki, herkes kabul etti."
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Öyle ki, herkes kabul etti.' cümlesinde bağlaç olan 'ki' ayrı yazılmıştır; bağlaç 'ki' bitişik ya da tireyle yazılmaz."
   },
   {
     "id": "tr4204",
@@ -63054,10 +63054,10 @@
       "Birlikte",
       "Yalnız",
       "Yanlız",
-      "Kitabı da okudum."
+      "Yalnızca"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Yanlız' yazımı yanlıştır, doğrusu 'yalnız'dır; diğer sözcükler doğru yazılmıştır."
   },
   {
     "id": "tr4205",
@@ -63067,12 +63067,12 @@
     "options": [
       "Hiçbir",
       "Birçok",
-      "Günü gününe yazılan metinler",
+      "Sözcük",
       "Herkez",
       "Herkes"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "'Herkez' yazımı yanlıştır, doğrusu 'herkes'tir; diğer sözcükler doğru yazılmıştır."
   },
   {
     "id": "tr4206",
@@ -63080,14 +63080,14 @@
     "topic": "Paragraf",
     "q": "Paragrafın ana düşüncesi nasıl bulunur?",
     "options": [
-      "\"Kitabı okudum,\" dedi.",
+      "Sadece son cümleye bakılarak",
       "Sadece başlığa bakılarak",
       "Metnin bütününe bakılarak",
       "Sadece ilk cümleye bakılarak",
       "Sadece son kelimeye bakılarak"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Ana düşünce metnin tamamını kapsadığı için ancak metnin bütünü okunarak bulunabilir; tek bir cümleye, başlığa ya da sözcüğe bakmak yeterli değildir."
   },
   {
     "id": "tr4207",
@@ -63099,10 +63099,10 @@
       "Ana düşünceyi destekler",
       "Ana düşünceyi çürütür",
       "Metni uzatır",
-      "Uzun olay ve kişi anlatımı"
+      "Yeni bir konu açar."
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Yardımcı düşünceler ana düşünceyi açıklamak, örneklendirmek ve desteklemek için vardır; ana düşüncenin yerini almaz, onu çürütmez."
   },
   {
     "id": "tr4208",
@@ -63110,14 +63110,14 @@
     "topic": "Paragraf",
     "q": "Bir paragrafın konusu nasıl belirlenir?",
     "options": [
-      "Ana düşünceyi destekler",
+      "Sadece başlığa bakılarak",
       "Son cümleye bakılarak",
       "En uzun cümleye bakılarak",
       "Metinde en çok üzerinde durulan kavram bulunarak",
       "İlk kelimeye bakılarak"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Paragrafın konusu, metinde en çok üzerinde durulan ve tekrar edilen kavramdan bulunur; tek bir cümleye ya da sözcüğe bakmak konuyu vermez."
   },
   {
     "id": "tr4209",
@@ -63132,7 +63132,7 @@
       "Düşünce kanıtlama"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Betimlemede sözcüklerle görüntü oluşturulur, yani sözcüklerle resim çizilir; olay anlatma öyküleme, bilgi verme açıklama, düşünce kanıtlama tartışmadır."
   },
   {
     "id": "tr4210",
@@ -63143,11 +63143,11 @@
       "Bilgi verme",
       "Resim çizme",
       "Olay anlatma",
-      "Sürtünme kuvveti hareketi zorlaştırır.",
+      "Örnek verme.",
       "Düşünce kanıtlama"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Öyküleme, bir olayın yer, zaman ve kişilere bağlı olarak anlatılmasıdır; resim çizme betimleme, bilgi verme açıklama, düşünce kanıtlama tartışmadır."
   },
   {
     "id": "tr4211",
@@ -63158,11 +63158,11 @@
       "Düşünce kanıtlama",
       "Olay anlatma",
       "Resim çizme",
-      "Hey, buraya gel!",
+      "Örnek verme.",
       "Bilgi verme"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Açıklamada okuyucuya bilgi verilir, konu öğretilir; olay anlatma öyküleme, resim çizme betimleme, düşünce kanıtlama tartışmadır."
   },
   {
     "id": "tr4212",
@@ -63174,10 +63174,10 @@
       "Olay anlatma",
       "Resim çizme",
       "Düşünce kanıtlama",
-      "Okumak güzeldir."
+      "Örnek verme."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Tartışmada bir düşünce öne sürülür ve kanıtlanmaya çalışılır; bilgi verme açıklama, olay anlatma öyküleme, resim çizme betimlemedir."
   },
   {
     "id": "tr4213",
@@ -63188,11 +63188,11 @@
       "Şiirin konusu",
       "Dizelerin hece veya durak bakımından düzeni",
       "Şiirin uzunluğu",
-      "Kitabı okudum.",
+      "Şiirin başlığı.",
       "Şiirin dili"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Ölçü, dizelerin hece sayısı ya da durak düzeni bakımından kurallı olmasıdır; konu, uzunluk, başlık ve dil ölçüyle ilgili değildir."
   },
   {
     "id": "tr4214",
@@ -63202,12 +63202,12 @@
     "options": [
       "Dizelerin uzunluğu",
       "Durak sayısı",
-      "Ahmet'in kitabını aldım.",
+      "Dize sayısı.",
       "Dizelerdeki hece sayısının eşitliği",
       "Kafiye düzeni"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Hece ölçüsünde dizelerdeki hece sayısı eşit olur; durak ve kafiye ölçünün kendisi değil, şiirin diğer düzen unsurlarıdır."
   },
   {
     "id": "tr4215",
@@ -63219,10 +63219,10 @@
       "Hece sayısı eşitliği",
       "Kafiye düzeni",
       "Uzun ve kısa hecelerin düzeni",
-      "Saz"
+      "Dize sayısı."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Aruz ölçüsü hecelerin uzunluk ve kısalığına dayanan kalıplarla kurulur; hece sayısı eşitliği hece ölçüsünün özelliğidir."
   },
   {
     "id": "tr4216",
@@ -63230,14 +63230,14 @@
     "topic": "Edebiyat",
     "q": "Kafiye nedir?",
     "options": [
-      "Tasavvuf edebiyatı",
+      "Dize sayısı.",
       "Dize başlarındaki benzerlik",
       "Dize sonlarındaki ses benzerliği",
       "Hece sayısı",
       "Durak düzeni"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Kafiye, dize sonlarında aynı seslerin tekrarlanmasıyla oluşan ses benzerliğidir; dize başlarındaki benzerlik kafiye değildir."
   },
   {
     "id": "tr4217",
@@ -63245,14 +63245,14 @@
     "topic": "Edebiyat",
     "q": "Roman türünün özelliği nedir?",
     "options": [
-      "Birçok",
+      "Sadece duygu.",
       "Kısa olay anlatımı",
       "Sadece bilgi",
       "Uzun olay ve kişi anlatımı",
       "Sadece şiir"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Roman, olayları ve kişileri uzun soluklu biçimde anlatan bir türdür; kısa olay anlatımı hikâyenin özelliğidir."
   },
   {
     "id": "tr4218",
@@ -63262,12 +63262,12 @@
     "options": [
       "Sadece şiir",
       "Uzun olay anlatımı",
-      "Herkes",
+      "Sadece duygu.",
       "Kısa olay anlatımı",
       "Sadece bilgi"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Hikâye, olayı romana göre kısa ve sınırlı bir zaman kesitinde anlatır; uzun olay ve kişi anlatımı romanın özelliğidir."
   },
   {
     "id": "tr4219",
@@ -63279,10 +63279,10 @@
       "Masal",
       "Uzun roman",
       "Yazarın serbestçe düşüncelerini yazması",
-      "Şiir"
+      "Sadece bilgi verme."
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Mektup, bir kişiye hitaben yazılan ve gönderilen iletidir; masal ve roman ayrı türlerdir, deneme ise yazarın düşüncelerini serbestçe anlattığı türdür."
   },
   {
     "id": "tr4220",
@@ -63290,14 +63290,14 @@
     "topic": "Edebiyat",
     "q": "Biyografi türünün özelliği nedir?",
     "options": [
-      "İnce Memed",
+      "Sadece bilgi verme.",
       "Hayal ürünü",
-      "Şiir",
+      "Kurgusal olay örgüsü.",
       "Kendi hayatını anlatma",
       "Bir kişinin hayatını anlatan eser"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Biyografi, başka bir kişinin hayatını anlatan eserdir; kişinin kendi hayatını anlatması otobiyografidir."
   },
   {
     "id": "tr4221",
@@ -63307,12 +63307,12 @@
     "options": [
       "Kişinin kendi hayatını anlatması",
       "Hayal ürünü",
-      "Dokuzuncu Hariciye Koğuşu",
-      "Şiir",
+      "Kurgusal olay örgüsü.",
+      "Sadece bilgi verme.",
       "Başkasının hayatı"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Otobiyografi, yazarın kendi hayatını anlattığı türdür; başkasının hayatını anlatmak biyografidir."
   },
   {
     "id": "tr4222",
@@ -63320,14 +63320,14 @@
     "topic": "Edebiyat",
     "q": "Divan edebiyatının diğer adı nedir?",
     "options": [
-      "Yüz (sayı) - yüz (organ)",
+      "Tanzimat edebiyatı.",
       "Halk edebiyatı",
       "Modern edebiyat",
       "Cumhuriyet edebiyatı",
       "Klasik Türk edebiyatı"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Divan edebiyatı, saray ve aydın çevresinde geliştiği ve yüzyıllar boyunca sürdüğü için 'klasik Türk edebiyatı' olarak da adlandırılır."
   },
   {
     "id": "tr4223",
@@ -63336,13 +63336,13 @@
     "q": "Halk edebiyatında aşık tarzı şiirin enstrümanı nedir?",
     "options": [
       "Ud",
-      "O geldi ve gitti.",
+      "Kaval.",
       "Saz",
       "Ney",
       "Keman"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Aşık tarzı halk şiirinde şiirler saz (bağlama) eşliğinde söylenir; ud, ney ve keman bu geleneğin enstrümanı değildir."
   },
   {
     "id": "tr4224",
@@ -63353,11 +63353,11 @@
       "Servet-i Fünun",
       "Tasavvuf edebiyatı",
       "Modern edebiyat",
-      "Kişinin kendi hayatını anlatması",
+      "Fecr-i Ati.",
       "Divan edebiyatı"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Yunus Emre, tasavvuf düşüncesini işleyen tekke edebiyatının en büyük temsilcisidir; Servet-i Fünun ve Fecr-i Ati ondan yüzyıllar sonra ortaya çıkmıştır."
   },
   {
     "id": "tr4225",
@@ -63369,10 +63369,10 @@
       "Halk edebiyatı",
       "Millî edebiyat",
       "Divan edebiyatı",
-      "Serbest ölçü"
+      "Tanzimat edebiyatı."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Fuzuli, divan edebiyatının en büyük şairlerinden biridir; Tanzimat ve Millî edebiyat ondan sonraki dönemlerdir."
   },
   {
     "id": "tr4226",
@@ -63384,10 +63384,10 @@
       "Tanzimat",
       "Servet-i Fünun",
       "Divan edebiyatı",
-      "Metinde en çok üzerinde durulan kavram bulunarak"
+      "Fecr-i Ati."
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Nedim, 18. yüzyıl divan şairidir; Tanzimat, Servet-i Fünun ve Fecr-i Ati çok sonraki dönemlerin topluluklarıdır."
   },
   {
     "id": "tr4227",
@@ -63395,14 +63395,14 @@
     "topic": "Edebiyat",
     "q": "Tanzimat edebiyatı hangi yılda başlamıştır?",
     "options": [
-      "1908",
+      "1860",
       "1876",
       "1839",
       "1923",
       "1896"
     ],
-    "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "answer": 0,
+    "explanation": "Tanzimat edebiyatı 1860'ta Şinasi'nin Tercüman-ı Ahval gazetesini çıkarmasıyla başlar. Tanzimat Fermanı ise 1839'da ilan edilmiştir; Ferman'ın yılı edebiyatın başlangıcı değildir, bu yüzden doğru yıl 1860'tır."
   },
   {
     "id": "tr4228",
@@ -63417,7 +63417,7 @@
       "1923"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Servet-i Fünun topluluğu 1896'da Servet-i Fünun dergisinde bir araya gelerek yeni bir edebiyat dönemi başlatmıştır; 1860 Tanzimat'ın, 1876 I. Meşrutiyet'in, 1908 II. Meşrutiyet'in tarihidir."
   },
   {
     "id": "tr4229",
@@ -63429,10 +63429,10 @@
       "Fecr-i Ati",
       "Servet-i Fünun",
       "Tanzimat",
-      "Bir kişinin hayatını anlatan eser"
+      "Divan edebiyatı."
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Tevfik Fikret, Servet-i Fünun topluluğunun şiirdeki en güçlü adıdır; Fecr-i Ati ise onun ardından gelen kuşağın topluluğudur."
   },
   {
     "id": "tr4230",
@@ -63442,12 +63442,12 @@
     "options": [
       "Safahat",
       "Rubailer",
-      "İstanbul'a gittim.",
+      "Çile",
       "Divan",
       "Makber"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Mehmet Akif'in şiirlerini topladığı eser Safahat'tır; Makber Abdülhak Hamit'in eseridir."
   },
   {
     "id": "tr4231",
@@ -63456,13 +63456,13 @@
     "q": "Nazım Hikmet hangi şiir tarzıyla ünlüdür?",
     "options": [
       "Serbest ölçü",
-      "Kitap okundu.",
+      "Beyit düzeni.",
       "Sone",
       "Aruz ölçüsü",
       "Hece ölçüsü"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Nazım Hikmet, ölçüye ve uyağa bağlı kalmayan serbest ölçüyle yazdığı şiirlerle tanınır; aruz ve hece ölçüsü ondan önceki şiirin ölçüleridir."
   },
   {
     "id": "tr4232",
@@ -63471,13 +63471,13 @@
     "q": "Sait Faik Abasıyanık hangi türde ünlüdür?",
     "options": [
       "Tiyatro",
-      "1839",
+      "Deneme.",
       "Şiir",
       "Hikâye",
       "Roman"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Sait Faik Abasıyanık, Türk hikâyeciliğinin en önemli adlarından biridir; şiir, roman ve tiyatro onun asıl türü değildir."
   },
   {
     "id": "tr4233",
@@ -63492,7 +63492,7 @@
       "İkinci Yeni"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Orhan Veli, 1941'de Garip adlı kitabıyla ölçü ve uyak karşıtlığına dayanan Garip akımının öncüsü olmuştur; İkinci Yeni ondan sonra gelen akımdır."
   },
   {
     "id": "tr4234",
@@ -63507,7 +63507,7 @@
       "1933"
     ],
     "answer": 3,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Garip akımı, Orhan Veli ve arkadaşlarının Garip adlı kitabını yayımladığı 1941 yılında ortaya çıkmıştır; 1923 Cumhuriyet'in ilanı, 1950 ve 1960 ise sonraki dönemlerin tarihleridir."
   },
   {
     "id": "tr4235",
@@ -63522,7 +63522,7 @@
       "Ağrı Dağı Efsanesi"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Yaşar Kemal'in en ünlü romanı, Çukurova'yı ve Anadolu insanını anlatan İnce Memed'dir; Ortadirek ve Teneke de ona ait olmakla birlikte en bilineni İnce Memed'dir."
   },
   {
     "id": "tr4236",
@@ -63533,11 +63533,11 @@
       "Yaprak Dökümü",
       "Acımak",
       "Miskinler Tekkesi",
-      "Dizelerdeki hece sayısının eşitliği",
+      "Kuyucaklı Yusuf",
       "Çalıkuşu"
     ],
     "answer": 4,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Reşat Nuri Güntekin'in en bilinen romanı Çalıkuşu'dur; Yaprak Dökümü, Acımak ve Miskinler Tekkesi de ona ait olmakla birlikte en ünlüsü Çalıkuşu'dur."
   },
   {
     "id": "tr4237",
@@ -63547,12 +63547,12 @@
     "options": [
       "Handan",
       "Ateşten Gömlek",
-      "Gel.",
-      "Vurun Kahpeye",
+      "Yaban",
+      "Kuyucaklı Yusuf",
       "Sinekli Bakkal"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Halide Edib'in Kurtuluş Savaşı'nı cepheden yaşayan bir anlatıcının gözünden aktaran romanı Ateşten Gömlek'tir; Handan ve Sinekli Bakkal başka konuları işler, Yaban ve Kuyucaklı Yusuf başka yazarların romanlarıdır."
   },
   {
     "id": "tr4238",
@@ -63564,10 +63564,10 @@
       "Fatih-Harbiye",
       "Dokuzuncu Hariciye Koğuşu",
       "Matmazel Noraliya",
-      "Büyük - küçük"
+      "Yaban"
     ],
     "answer": 2,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Peyami Safa'nın en bilinen romanı Dokuzuncu Hariciye Koğuşu'dur; Yalnızız, Fatih-Harbiye ve Matmazel Noraliya'nın Koltuğu da ona aittir."
   },
   {
     "id": "tr4239",
@@ -63577,12 +63577,12 @@
     "options": [
       "Deneme",
       "Hikâye",
-      "İstanbul'a gittim.",
+      "Tiyatro.",
       "Şiir",
       "Roman"
     ],
     "answer": 1,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Ömer Seyfettin, Türk hikâyeciliğinin önde gelen adıdır; roman, şiir ve tiyatro onun asıl türü değildir."
   },
   {
     "id": "tr4240",
@@ -63593,11 +63593,11 @@
       "Ayaşlı ile Kiracıları",
       "Vassaf Bey",
       "Koca Konak",
-      "Geldi.",
+      "Yaban",
       "Miras"
     ],
     "answer": 0,
-    "explanation": "Doğru cevap işaretlenen seçenektir."
+    "explanation": "Memduh Şevket Esendal'ın en bilinen romanı Ayaşlı ile Kiracıları'dır; Vassaf Bey ve Miras da ona ait olmakla birlikte en ünlüsü Ayaşlı ile Kiracıları'dır."
   },
   {
     "id": "tr4241",
