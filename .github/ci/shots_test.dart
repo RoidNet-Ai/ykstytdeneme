@@ -570,14 +570,11 @@ void main() {
           'name ${missing.length} missing or empty files: ${missing.join(", ")}');
     }
     debugPrint('FLUSH ok frames=$n');
-    // The runner reports the test when this body returns, and then terminates the
-    // app itself. On this project that teardown is what hangs: with no exit the
-    // ar pass printed "1 test passed" and then sat until the step was killed, and
-    // with a three-second exit(0) the runner's terminate landed after the app was
-    // already gone ("found nothing to terminate") and the step hung for the rest
-    // of the job. Neither belongs in the walk. The capture step starts this test
-    // and ends it as soon as the log says the frames are flushed, so the body
-    // just returns and lets the frames speak. A capture's exit code describes the
-    // capture, not the runner's teardown.
+    // No exit here. `exit(0)` inside the body ends the process before the test
+    // reporter sees the test finish, and the runner then prints "No tests were
+    // found. 0 tests passed" and fails the job even though every frame is on
+    // disk. Run 48537418126 finished its body and reported one passing test six
+    // seconds later, so the body is allowed to end on its own; the job's alarm
+    // still bounds a walk that never returns.
   });
 }
