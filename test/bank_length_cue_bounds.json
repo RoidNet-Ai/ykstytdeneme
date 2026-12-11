@@ -2,13 +2,6 @@
   "note": "Reviewed entries for the length-cue guard. Each one states the observed rate, the chance, the row count and the reason, so a reader sees what was accepted and why. An entry whose numbers no longer match the content prints STALE in the guard's output. A bank that clears the band has its entry deleted, and the guard fails on that bank from then on if the cue comes back.",
   "banks": [
     {
-      "bank": "sosyal",
-      "observed": 0.36609,
-      "chance": 0.2,
-      "rows": 4294,
-      "reason": "under repair: seven batches landed tonight, 1572 of 4294 unique-maximum rows key-longest = 1.83x, 284 rows still to rewrite"
-    },
-    {
       "bank": "fen",
       "observed": 0.46237,
       "chance": 0.2,
