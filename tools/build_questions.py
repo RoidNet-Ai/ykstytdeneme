@@ -1,5 +1,5 @@
 from bank_guard import guard, stable_ids  # refuse a build that would lose or rewrite a shipped question
-import json, random, sys
+import json, random, sys, os
 sys.path.insert(0, '.')
 from content_tr import TR
 from content_math import MATH
@@ -341,14 +341,16 @@ for _q in out:
         _q['explanation']=_q['explanation'].strip()+' Doğru cevap: '+str(_q['options'][_q['answer']])+'.'
 out = stable_ids('../assets/data/questions.json', out)
 
-# ---- the length cue, measured, as a condition of writing -------------------
-# The key must be the uniquely longest option at about chance: a 1.5x ceiling and a
-# 0.5x floor on the multiple, over the rows that have a unique longest option. Both
-# directions are defects. A key that is systematically longer hands the answer away;
-# a key that is systematically shorter tells a student to cross out the longest
-# option, which is the same leak with the sign flipped. This is a measurement, not a
-# prohibition: a prohibition on "the key is the longest" would install the inverted
-# cue, and this repo shipped one for exactly that reason.
+# ---- proposal first, then the measurement, then a flag ---------------------
+# The shipped bank at assets/data/questions.json is the source of truth and is verified
+# by the gates; this build does not write it. What it produces is a PROPOSAL, written to
+# build/ with a sidecar report of the length cue, so a row can be reviewed and added by
+# hand. The measurement flags the proposal rather than suppressing it: a tool that refuses
+# before writing gives nobody anything to inspect.
+SCRATCH = os.environ.get('QUESTIONS_SCRATCH', '../build/proposed_questions.json')
+os.makedirs(os.path.dirname(SCRATCH), exist_ok=True)
+json.dump(out, open(SCRATCH, 'w'), ensure_ascii=False, indent=1)
+
 def _cue(rows):
     by = {}
     for q in rows:
@@ -360,21 +362,24 @@ def _cue(rows):
             if lens[q['answer']] == mx:
                 b[1] += 1
     return by
-_fail = []
+
+report, fail = [], []
 for _subj, (_uniq, _kl) in sorted(_cue(out).items()):
-    if _uniq < 20:
-        print(f'cue {_subj}: {_uniq} unique-longest rows, too few to judge')
-        continue
     _p = 1.0 / 5
+    if _uniq < 20:
+        report.append(dict(subject=_subj, uniq=_uniq, key_longest=_kl, verdict='UNJUDGED'))
+        continue
     _mult = (_kl / _uniq) / _p
     _verdict = 'CEILING' if _mult > 1.5 else ('FLOOR' if _mult < 0.5 else 'ok')
-    print(f'cue {_subj}: {_kl} of {_uniq} unique-longest rows key-longest = {100*_kl/_uniq:.1f}% = {_mult:.2f}x chance ({_verdict})')
+    report.append(dict(subject=_subj, uniq=_uniq, key_longest=_kl,
+                       share=round(100 * _kl / _uniq, 1), multiple=round(_mult, 2),
+                       ceiling=1.5, floor=0.5, verdict=_verdict))
+    print(f"cue {_subj}: {_kl} of {_uniq} unique-longest rows key-longest = {100*_kl/_uniq:.1f}% = {_mult:.2f}x chance ({_verdict})")
     if _verdict != 'ok':
-        _fail.append(f'{_subj} at {_mult:.2f}x')
-if _fail:
-    raise SystemExit('build_questions: refusing to write the bank: the length cue is outside the band in '
-                     + ', '.join(_fail) + '. Repair the rows, do not widen the band.')
-guard('../assets/data/questions.json', out)
-json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
-from collections import Counter
-print('fixed',_FIXED);print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
+        fail.append(f'{_subj} at {_mult:.2f}x')
+json.dump(dict(proposal=SCRATCH, subjects=report), open(SCRATCH + '.report.json', 'w'), ensure_ascii=False, indent=1)
+print(f'proposal written to {SCRATCH}; assets/data/questions.json was not touched')
+if fail:
+    print('FLAGGED: the proposal is outside the band in ' + ', '.join(fail)
+          + '. It is a proposal, not the bank - review the rows, do not widen the band.')
+    raise SystemExit(1)
