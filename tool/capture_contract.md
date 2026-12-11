@@ -59,6 +59,12 @@ So: never end the walk with `exit()`. Return normally and let the runner report
 the test. If a run's frames are complete and the step is still red, the exit code
 is the bug to fix, not something to retry around.
 
+`tool/capture_run.sh` is that rule as one script: it runs the walker, ends the
+runner on `FLUSH ok frames=N`, kills a runner that has printed nothing new for
+five minutes (a total-time cap is always either shorter than a cold build or too
+long to catch a hang), and returns 0 only when the walker flushed. Every repo can
+call it instead of copying the loop into its workflow.
+
 The capture step ends the test runner itself as soon as the walker prints
 `FLUSH ok frames=N`: everything after that print is the runner terminating the
 app, and on this project that teardown hangs. One pass printed "1 test passed"
