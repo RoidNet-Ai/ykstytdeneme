@@ -64,6 +64,19 @@ workflows:
               # child would let whichever fires first decide the outcome. Its 66
               # cannot tell a finished capture from a broken one, which is the whole
               # reason capture_run.sh exists.
+              # Two constants, and where they came from rather than from taste.
+              # STALL_SECONDS=600 is measured against a cold build: in the kpssales
+              # cold log the longest silent stretch is "Running Xcode build..." to
+              # "Xcode build done. 321.8s", so 322 seconds of silence with nothing
+              # wrong, and 600 leaves 278 seconds of margin. The rule is true only
+              # once the walk has started, because every screen prints a line; before
+              # the first SHOT the silence is a compiler, not a walker. Arming the
+              # silence clock on the first SHOT line is the durable fix and belongs in
+              # capture_run.sh, which this repo does not own. Do not "make it safe" by
+              # raising 600: that hides a stalled walk for longer without fixing why
+              # the number was wrong.
+              # CEILING_SECONDS=3600 covers the whole cold build plus the walk, and is
+              # a backstop, not a policy.
               attempt=0
               while [ "$attempt" -lt 2 ]; do
                 attempt=$((attempt + 1))
