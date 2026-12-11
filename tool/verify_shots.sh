@@ -26,7 +26,17 @@
 #                                                        (a language switch that did nothing)
 #
 # An English run writes both tool/shot_baseline_en.txt and tool/shots_screens.txt
-# from its own frames; the workflow uploads them so they can be committed.
+# from its own frames, and only when WRITE_TABLE=1; the workflow uploads them so they
+# can be committed.
+#
+# Exit codes, so a workflow can tell an unmeasured run from a broken one:
+#   0  verified  - every set was compared against the committed rows for its kind
+#   1  failed    - a set was refused
+#   2  unmeasured - a set had no committed baseline for its kind, so nothing was
+#                   compared. This is not green and it is not a failure of the frames:
+#                   seed the baseline with a dispatch that sets WRITE_TABLE=1, then
+#                   compare against it. A gate whose first run is green has never
+#                   checked anything.
 set -u
 DIR=${1:?shot dir}
 LANG_CODE=${2:-en}
@@ -64,7 +74,7 @@ report() {
   if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then printf '%s\n' "$*" >> "$GITHUB_STEP_SUMMARY"; fi
   return 0
 }
-die() { echo "::error::$*"; report "FAILED: $*"; exit 1; }
+die() { echo "::error::$*"; report "FAILED (exit 1): $*"; exit 1; }
 # An advisory is not a failure. Codemagic fails a step that prints ::error:: even
 # when the shell exits 0, so anything the guard means to advise on has to be a
 # warning: a set short of the house target, a comparison that is ambiguous rather
@@ -455,9 +465,9 @@ done
 [ "$FAILED" -eq 0 ] || die "$FAILED of $SETS capture sets failed verification"
 if [ -s "$UNVERIFIED" ]; then
   # A gate whose first run is green has never checked anything.
-  report "RESULT: UNMEASURED ($SETS capture sets, lang $LANG_CODE, package $PKG): at least one set had no committed baseline for its kind, so it was recorded and not verified. Seed the baseline with a capture dispatched with WRITE_TABLE=1, then compare against it."
+  report "RESULT: UNMEASURED (exit 2; $SETS capture sets, lang $LANG_CODE, package $PKG): at least one set had no committed baseline for its kind, so it was recorded and not verified. Seed the baseline with a capture dispatched with WRITE_TABLE=1, then compare against it."
   echo "RESULT: UNMEASURED - at least one set had no baseline for its kind and was not verified"
   exit 2
 fi
 echo "all $SETS capture sets verified"
-report "RESULT: PASS ($SETS capture sets, lang $LANG_CODE, package $PKG)"
+report "RESULT: PASS (exit 0; $SETS capture sets, lang $LANG_CODE, package $PKG)"
