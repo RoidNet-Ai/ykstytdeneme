@@ -54,9 +54,15 @@ workflows:
               # says its frames are flushed. Same contract as the GH workflow, see
               # tool/capture_contract.md rule 5.
               capture_run() {
-                local log="$DIR.log" pid waited=0
+                local log="$DIR.log" pid
                 : > "$log"
-                perl -e "alarm $CAPTURE_ALARM_SECONDS; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" \
+                # A total-time stopwatch is always either too short for a cold
+                # build or too long to catch a hang: the Xcode build inside this
+                # same invocation is silent for about 322s on its own. The guard
+                # watches output instead, and its 66 (stall) and 67 (ceiling) stay
+                # distinct from the child's own status.
+                STALL_SECONDS=600 CEILING_SECONDS=3600 tool/stall_guard.sh \
+                  flutter test integration_test/shots_test.dart -d "$UDID" \
                   --dart-define=SHOT_DIR="$DIR" \
                   --dart-define=SHOT_LANG="$LANG_CODE" \
                   --dart-define=FIREBASE_ENABLED=false > "$log" 2>&1 &
@@ -68,14 +74,7 @@ workflows:
                     pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
                     break
                   fi
-                  if [ "$waited" -ge "$CAPTURE_ALARM_SECONDS" ]; then
-                    echo "::warning::the capture hit its ${CAPTURE_ALARM_SECONDS}s limit without flushing"
-                    kill -9 "$pid" 2>/dev/null || true
-                    pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
-                    break
-                  fi
                   sleep 5
-                  waited=$((waited + 5))
                 done
                 wait "$pid" 2>/dev/null || true
                 xcrun simctl terminate "$UDID" "$PKG_ID" 2>/dev/null || true
