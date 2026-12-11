@@ -340,6 +340,40 @@ for _q in out:
     if len(_q['explanation'].strip())<=12:
         _q['explanation']=_q['explanation'].strip()+' Doğru cevap: '+str(_q['options'][_q['answer']])+'.'
 out = stable_ids('../assets/data/questions.json', out)
+
+# ---- the length cue, measured, as a condition of writing -------------------
+# The key must be the uniquely longest option at about chance: a 1.5x ceiling and a
+# 0.5x floor on the multiple, over the rows that have a unique longest option. Both
+# directions are defects. A key that is systematically longer hands the answer away;
+# a key that is systematically shorter tells a student to cross out the longest
+# option, which is the same leak with the sign flipped. This is a measurement, not a
+# prohibition: a prohibition on "the key is the longest" would install the inverted
+# cue, and this repo shipped one for exactly that reason.
+def _cue(rows):
+    by = {}
+    for q in rows:
+        lens = [len(str(o)) for o in q['options']]
+        mx = max(lens)
+        b = by.setdefault(q['subject'], [0, 0])
+        if lens.count(mx) == 1:
+            b[0] += 1
+            if lens[q['answer']] == mx:
+                b[1] += 1
+    return by
+_fail = []
+for _subj, (_uniq, _kl) in sorted(_cue(out).items()):
+    if _uniq < 20:
+        print(f'cue {_subj}: {_uniq} unique-longest rows, too few to judge')
+        continue
+    _p = 1.0 / 5
+    _mult = (_kl / _uniq) / _p
+    _verdict = 'CEILING' if _mult > 1.5 else ('FLOOR' if _mult < 0.5 else 'ok')
+    print(f'cue {_subj}: {_kl} of {_uniq} unique-longest rows key-longest = {100*_kl/_uniq:.1f}% = {_mult:.2f}x chance ({_verdict})')
+    if _verdict != 'ok':
+        _fail.append(f'{_subj} at {_mult:.2f}x')
+if _fail:
+    raise SystemExit('build_questions: refusing to write the bank: the length cue is outside the band in '
+                     + ', '.join(_fail) + '. Repair the rows, do not widen the band.')
 guard('../assets/data/questions.json', out)
 json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
