@@ -19102,7 +19102,7 @@
     "options": [
       "Pazar",
       "Okul",
-      "Dağın zirvesi yalnız",
+      "Dağın zirvesi",
       "Ücra yer",
       "Büyük şehir"
     ],
@@ -19731,8 +19731,8 @@
     "q": "Edebi metinlerde dilin ağırlıklı işlevi hangisidir?",
     "options": [
       "Alay etmek",
-      "Bilgi vermek yalnız",
-      "Duyurmak yalnız",
+      "Bilgi vermek",
+      "Duyurmak",
       "Sanatsal",
       "Emir vermek"
     ],
@@ -20528,7 +20528,7 @@
       "İki nokta",
       "Nokta",
       "Ünlem",
-      "Virgül yalnız",
+      "Virgül",
       "Soru işareti"
     ],
     "answer": 1,
@@ -20991,7 +20991,7 @@
     "q": "'Sürü' sözcüğü hangi isim türüne girer?",
     "options": [
       "Sıfat",
-      "Cins isim yalnız",
+      "Cins isim",
       "Özel isim",
       "Topluluk ismi",
       "Zamir"
@@ -22148,7 +22148,7 @@
       "Eleştirel",
       "Öyküleyici",
       "Öğretici",
-      "Betimleyici yalnız",
+      "Betimleyici",
       "Tartışmacı"
     ],
     "answer": 1,
@@ -22298,7 +22298,7 @@
       "Zamir",
       "Bağlaç",
       "Sıfat",
-      "Zarf yalnız",
+      "Zarf",
       "Edat"
     ],
     "answer": 1,
@@ -23045,7 +23045,7 @@
     "topic": "Anlam",
     "q": "'Elden ayaktan düşmek' deyimi ne anlama gelir?",
     "options": [
-      "Yorulmak yalnız",
+      "Yorulmak",
       "Yürümek",
       "Zıplamak",
       "Yaşlanıp güçsüz kalmak",
@@ -24714,7 +24714,7 @@
       "Neden söz edildiğini",
       "Yazım biçimini",
       "Yazarın yargısını",
-      "Sonucu yalnız"
+      "Sonucu"
     ],
     "answer": 1,
     "explanation": "Hakkında konuşulan."
@@ -25716,7 +25716,7 @@
     "q": "\"Elma\" sözcüğünün üst kavramı hangisidir?",
     "options": [
       "Baklagil",
-      "Ağaç yalnız",
+      "Ağaç",
       "Meyve",
       "Sebze",
       "Tahıl"
@@ -25761,7 +25761,7 @@
     "q": "\"Elbette\" sözcüğü cümleye hangi anlamı katar?",
     "options": [
       "Olasılık",
-      "Zorunluluk yalnız",
+      "Zorunluluk",
       "Yasak",
       "Şüphe",
       "Kesinlik"
@@ -25835,10 +25835,10 @@
     "topic": "Dil Bilgisi",
     "q": "\"Yalnız\" sözcüğü hangi türde kullanılabilir?",
     "options": [
-      "İsim yalnız",
+      "İsim",
       "Fiil",
       "Zamir",
-      "Edat yalnız",
+      "Edat",
       "Zarf"
     ],
     "answer": 4,
@@ -27083,7 +27083,7 @@
       "Kim?",
       "Neyi?",
       "Nasıl? Ne zaman? Neden?",
-      "Nerede? yalnız",
+      "Nerede?",
       "Kime?"
     ],
     "answer": 2,
@@ -27261,7 +27261,7 @@
     "q": "\"İyi\" sözcüğünün zıt anlamlısı hangisidir?",
     "options": [
       "Hoş",
-      "Güzel yalnız",
+      "Çirkin",
       "Güzel",
       "Kötü",
       "Tatlı"
@@ -29405,7 +29405,7 @@
     "topic": "Anlam",
     "q": "Açıklayıcı anlatımda amaç nedir?",
     "options": [
-      "İkna etmek yalnız",
+      "İkna etmek",
       "Süslemek",
       "Eğlendirmek",
       "Şaşırtmak",
@@ -31640,7 +31640,7 @@
     "topic": "Türkçe",
     "q": "'Dil dökmek' ne demektir?",
     "options": [
-      "Yalan söylemek yalnız",
+      "Yalan söylemek",
       "Kavga etmek",
       "Bağırmak",
       "Susmak",
@@ -32109,7 +32109,7 @@
       "Yağdı",
       "Dün geceleyin",
       "Dün",
-      "Geceleyin yalnız"
+      "Geceleyin"
     ],
     "answer": 2,
     "explanation": "Zaman bildirir."
@@ -32121,7 +32121,7 @@
     "q": "Virgül (,) hangi durumda kullanılır?",
     "options": [
       "Cümleyi bitirmek için",
-      "Tarih yazmak için yalnız",
+      "Tarih yazmak için",
       "Alıntı yapmak için",
       "Sıralı eş görevli sözcükleri ayırmak için",
       "Soru işareti yerine"
@@ -32438,7 +32438,7 @@
       "Son kelime",
       "İlk cümle",
       "Yazarın okuyucuya vermek istediği temel fikir",
-      "Başlık yalnız",
+      "Başlık",
       "Yazarın yaşı"
     ],
     "answer": 2,
@@ -32557,7 +32557,7 @@
     "options": [
       "Çok sevinmek",
       "Yorulmak",
-      "Dans etmek yalnız",
+      "Dans etmek",
       "Korkmak",
       "Üzülmek"
     ],
@@ -32603,7 +32603,7 @@
       "Zaman",
       "Yönelme",
       "Bulunma",
-      "Çokluk yalnız",
+      "Çokluk",
       "Yer, durum veya araç"
     ],
     "answer": 4,
@@ -33185,7 +33185,7 @@
     "topic": "Türkçe",
     "q": "'Beş' sözcüğü hangi türdür?",
     "options": [
-      "Zamir yalnız",
+      "Zamir",
       "Bağlaç",
       "Fiil",
       "Edat",
@@ -34040,7 +34040,7 @@
     "topic": "Türkçe",
     "q": "Karşılaştırma cümlesinde hangi sözcük sık kullanılır?",
     "options": [
-      "Ama yalnız",
+      "Ama",
       "Daha, kadar, gibi",
       "Eğer",
       "Çünkü",
@@ -34221,7 +34221,7 @@
     "q": "Sait Faik hangi türde ün yapmıştır?",
     "options": [
       "Roman",
-      "Deneme yalnız",
+      "Deneme",
       "Şiir",
       "Tiyatro",
       "Hikâye"
@@ -35317,7 +35317,7 @@
     "options": [
       "Birlikte çalışmak",
       "Kavga",
-      "Tokalaşmak yalnız",
+      "Tokalaşmak",
       "Dans etmek",
       "Bırakmak"
     ],
@@ -36189,7 +36189,7 @@
       "Başkasından alınan sözler",
       "Ünlem",
       "Soru",
-      "Açıklama yalnız"
+      "Açıklama"
     ],
     "answer": 1,
     "explanation": "Tırnak işareti, başkasından alınan sözleri göstermek için kullanılır."
@@ -36605,7 +36605,7 @@
     "topic": "Türkçe",
     "q": "'Eli açık' deyimi ne demektir?",
     "options": [
-      "Zengin yalnız",
+      "Zengin",
       "Cömert",
       "Cimri",
       "Fakir",
@@ -36744,7 +36744,7 @@
       "Çok yakın dost",
       "Yabancı",
       "Rakip",
-      "Akraba yalnız"
+      "Akraba"
     ],
     "answer": 1,
     "explanation": "'Kan kardeşi', çok yakın dost anlamındadır."
@@ -36819,7 +36819,7 @@
       "Siyah",
       "Çok değerli, özenle korunan",
       "Küçük",
-      "Pahalı yalnız"
+      "Pahalı"
     ],
     "answer": 2,
     "explanation": "'Göz bebeği gibi', çok değerli, özenle korunan demektir."
@@ -37835,7 +37835,7 @@
     "topic": "Türkçe",
     "q": "Divan şiirinde iki dizeden oluşan nazım birimi hangisidir?",
     "options": [
-      "Bent yalnız",
+      "Bent",
       "Beyit",
       "Dörtlük",
       "Üçlük",
@@ -37854,7 +37854,7 @@
       "Dörtlük",
       "Beyit",
       "İkilik",
-      "Bent yalnız"
+      "Bent"
     ],
     "answer": 1,
     "explanation": "Dört dizelik birime dörtlük denir."
@@ -37866,7 +37866,7 @@
     "q": "Şiirde ses benzerliğine ne ad verilir?",
     "options": [
       "Ölçü",
-      "Aliterasyon yalnız",
+      "Aliterasyon",
       "Uyak",
       "Nazım",
       "Redif"
@@ -39110,8 +39110,8 @@
     "topic": "Türkçe",
     "q": "Bir metinde 'örnekleme' ne işe yarar?",
     "options": [
-      "Metni uzatır yalnız",
-      "Dili süsler yalnız",
+      "Metni uzatır",
+      "Dili süsler",
       "Düşünceyi siler",
       "Konuyu değiştirir",
       "Düşünceyi somutlaştırır"
@@ -39758,7 +39758,7 @@
       "Şiir yazmak",
       "Hikâye anlatmak",
       "Düşünce savunmak",
-      "Eğlendirmek yalnız",
+      "Eğlendirmek",
       "Gezi anlatmak"
     ],
     "answer": 2,
@@ -39770,11 +39770,11 @@
     "topic": "Türkçe",
     "q": "Gezi yazısı neyi anlatır?",
     "options": [
-      "Düşünceyi yalnız",
+      "Düşünceyi",
       "Görülen yerleri",
       "Hayalleri",
       "Şiiri",
-      "Savaşları yalnız"
+      "Savaşları"
     ],
     "answer": 1,
     "explanation": "Gezi yazısı, gezilip görülen yerlerin izlenimlerle anlatıldığı yazı türüdür."
@@ -40044,7 +40044,7 @@
       "Yargı bildirir",
       "Mecaz anlamlıdır ve kalıplaşmıştır",
       "Gerçek anlamdadır",
-      "Öğüt verir yalnız"
+      "Öğüt verir"
     ],
     "answer": 2,
     "explanation": "Deyimler mecaz anlamlı ve kalıplaşmış söz gruplarıdır; gerçek anlamlarından uzaklaşmışlardır."
@@ -40853,7 +40853,7 @@
       "Gerçek anlamın dışında kullanım",
       "Zıt anlam",
       "Sözlük anlamı",
-      "Yan anlam yalnız",
+      "Yan anlam",
       "Eş anlam"
     ],
     "answer": 0,
@@ -40884,7 +40884,7 @@
       "Terim anlamı",
       "Eş anlamı",
       "Zıt anlamı",
-      "Mecaz yalnız"
+      "Mecaz"
     ],
     "answer": 0,
     "explanation": "Çok anlamlılık."
@@ -43280,7 +43280,7 @@
     "topic": "Türkçe",
     "q": "Virgül hangi durumda kullanılır?",
     "options": [
-      "Alıntıda yalnız",
+      "Alıntıda",
       "Cümle bitince",
       "Başlıkta",
       "Sıralı sözcükleri ayırırken",
@@ -43686,7 +43686,7 @@
     "q": "'Alın teri' ne anlama gelir?",
     "options": [
       "Korku",
-      "Yorgunluk yalnız",
+      "Yorgunluk",
       "Emek",
       "Sıcak",
       "Hastalık"
@@ -44481,7 +44481,7 @@
     "q": "Anlatım biçimlerinden hangisi görüş savunma amacı taşır?",
     "options": [
       "Betimleme",
-      "Kanıtlama yalnız",
+      "Kanıtlama",
       "Tartışma",
       "Anlatma",
       "Öyküleme"
@@ -45846,7 +45846,7 @@
     "q": "'Annem için aldım.' cümlesinde 'için' neyi bildirir?",
     "options": [
       "Durum",
-      "Neden yalnız",
+      "Neden",
       "Amaç veya yarar",
       "Yer",
       "Zaman"
@@ -50540,7 +50540,7 @@
     "topic": "Türkçe",
     "q": "Nesnel anlatımda ne bulunur?",
     "options": [
-      "Yorum yalnız",
+      "Yorum",
       "Kanıtlanabilir bilgi",
       "Şiir",
       "Kişisel duygu",
@@ -50783,7 +50783,7 @@
       "Korkmak",
       "Ağlamak",
       "Ölmek",
-      "Uyumak yalnız",
+      "Uyumak",
       "Gülmek"
     ],
     "answer": 2,
@@ -51324,7 +51324,7 @@
       "Çekim almış sözcük",
       "Çekim eki almamış sözcüktür",
       "Hece",
-      "Yalın kök yalnız"
+      "Yalın kök"
     ],
     "answer": 2,
     "explanation": "Yapım eki alabilir."
@@ -51382,8 +51382,8 @@
     "options": [
       "Topluluk ismi",
       "Özel isim",
-      "Somut yalnız",
-      "Cins yalnız",
+      "Somut",
+      "Cins",
       "Soyut isim"
     ],
     "answer": 0,
@@ -51681,7 +51681,7 @@
     "q": "'Yapıcı' sözcüğü hangi türdendir?",
     "options": [
       "Sıfat",
-      "İsim yalnız",
+      "İsim",
       "Zarf",
       "Edat",
       "Fiil"
@@ -55175,7 +55175,7 @@
     "topic": "Türkçe",
     "q": "'Çok güzel konuştu.' cümlesinde 'çok' neyi niteler?",
     "options": [
-      "Yükleme yalnız",
+      "Yükleme",
       "Zarf olan güzel'i",
       "Bağlacı",
       "Özneyi",
@@ -55508,7 +55508,7 @@
       "His",
       "Duygu",
       "Eylem",
-      "Hayal yalnız",
+      "Hayal",
       "Fikir"
     ],
     "answer": 4,
@@ -134904,7 +134904,7 @@
       "Nem",
       "Basınç farkları",
       "Yer çekimi",
-      "Sıcaklık farkı yalnız"
+      "Sıcaklık farkı"
     ],
     "answer": 2,
     "explanation": "Yüksek basınçtan alçak basınca doğru eser."
@@ -135054,7 +135054,7 @@
       "Rasyonalizm",
       "İdealizm",
       "Empirizm",
-      "Pozitivizm yalnız"
+      "Pozitivizm"
     ],
     "answer": 3,
     "explanation": "Locke ve Hume empiristtir."
@@ -136070,7 +136070,7 @@
     "topic": "Felsefe",
     "q": "Hume hangi görüşün temsilcisidir?",
     "options": [
-      "İdealizm yalnız",
+      "İdealizm",
       "Pozitivizm",
       "Rasyonalizm",
       "Varoluşçuluk",
@@ -136116,7 +136116,7 @@
     "q": "İlk Türk-İslam devletlerinde bilim adamı olan İbn Sina hangi alanda ünlüdür?",
     "options": [
       "Savaş",
-      "Şiir yalnız",
+      "Şiir",
       "Denizcilik",
       "Tıp",
       "Hukuk"
@@ -136205,11 +136205,11 @@
     "topic": "Tarih",
     "q": "Lozan Antlaşması hangi devletlerle imzalandı?",
     "options": [
-      "Japonya yalnız",
+      "Japonya",
       "İtilaf devletleri",
       "Osmanlı",
       "Almanya",
-      "Rusya yalnız"
+      "Rusya"
     ],
     "answer": 1,
     "explanation": "Türkiye İtilaf devletleriyle imzaladı."
@@ -136359,7 +136359,7 @@
       "Hz. Nuh",
       "Hz. İshak ve Hz. İsmail",
       "Hz. Musa",
-      "Hz. Muhammed yalnız"
+      "Hz. Muhammed"
     ],
     "answer": 2,
     "explanation": "İbrahim kalıt ataydır."
@@ -136520,7 +136520,7 @@
     "topic": "Tarih",
     "q": "Atatürk döneminde tarım alanında kurulan banka hangisidir?",
     "options": [
-      "Halkbank yalnız",
+      "Halkbank",
       "Etibank",
       "Sümerbank",
       "Ziraat Bankası",
@@ -137135,7 +137135,7 @@
     "topic": "Tarih",
     "q": "Hititler hangi yazıyı kullanmıştır?",
     "options": [
-      "Hiyeroglif yalnız",
+      "Hiyeroglif",
       "Runik",
       "Çivi yazısı",
       "Uygur",
@@ -137482,7 +137482,7 @@
     "options": [
       "Senato",
       "Kabine",
-      "Meşvere yalnız",
+      "Meşvere",
       "Divan",
       "Kurultay"
     ],
@@ -137526,7 +137526,7 @@
     "q": "Uygurlar hangi dinleri kabul etmiştir?",
     "options": [
       "Hristiyanlık",
-      "Şamanizm yalnız",
+      "Şamanizm",
       "Maniheizm ve Budizm",
       "Yahudilik",
       "İslam"
@@ -137769,7 +137769,7 @@
       "Ticaret",
       "Eğitim",
       "Kurtuluş",
-      "Yolculuk yalnız"
+      "Yolculuk"
     ],
     "answer": 3,
     "explanation": "İnananlar kurtulur."
@@ -137795,7 +137795,7 @@
     "topic": "Felsefe",
     "q": "Aydınlanma Çağı'nın temel vurgusu nedir?",
     "options": [
-      "Din yalnız",
+      "Din",
       "Gelenek",
       "Akıl",
       "Mitoloji",
@@ -138141,8 +138141,8 @@
     "q": "Hz. Yusuf hangi özelliğiyle bilinir?",
     "options": [
       "Savaşçılığıyla",
-      "Çobanlık yalnız",
-      "Tüccarlık yalnız",
+      "Çobanlık",
+      "Tüccarlık",
       "Güzel ahlakı ve sabrıyla",
       "Gemicilik"
     ],
@@ -139370,7 +139370,7 @@
     "topic": "Coğrafya",
     "q": "Haritalarda renkler neyi gösterir?",
     "options": [
-      "İklim yalnız",
+      "İklim",
       "Yol",
       "Ülke adı",
       "Yükseklik ve derinlik",
@@ -139463,7 +139463,7 @@
       "Sıcaklığı",
       "Yeri belirlemeye",
       "Hızı",
-      "Zamanı yalnız",
+      "Zamanı",
       "Nüfusu"
     ],
     "answer": 1,
@@ -150530,7 +150530,7 @@
     "topic": "Felsefe",
     "q": "Aristoteles'in felsefeye katkısı olarak bilinen bilim hangisidir?",
     "options": [
-      "Fizik yalnız",
+      "Fizik",
       "Matematik",
       "Kimya",
       "Mantık",
@@ -150819,7 +150819,7 @@
       "Ege Fayı",
       "Toros Fayı",
       "Kuzey Anadolu Fayı",
-      "Marmara Fayı yalnız"
+      "Marmara Fayı"
     ],
     "answer": 3,
     "explanation": "Doğu-batı doğrultulu büyük bir fay hattıdır."
@@ -151824,7 +151824,7 @@
       "Deniz tuzluluğu",
       "Ay'ın çekimi",
       "Basınç farkı",
-      "Dünya'nın şekli yalnız"
+      "Dünya'nın şekli"
     ],
     "answer": 3,
     "explanation": "Rüzgâr yüksek basınçtan alçak basınca eser."
@@ -151839,7 +151839,7 @@
       "Hareketsizdir",
       "Alçalır",
       "Yükselir",
-      "Yatay gider yalnız"
+      "Yatay gider"
     ],
     "answer": 3,
     "explanation": "Alçak basınçta hava yükselir."
@@ -152676,7 +152676,7 @@
     "q": "Gün batımında Güneş hangi yönde batar?",
     "options": [
       "Batı",
-      "Güneybatı yalnız",
+      "Güneybatı",
       "Doğu",
       "Kuzey",
       "Güney"
@@ -153159,7 +153159,7 @@
       "Maniheizm ve Budizm",
       "Yahudilik",
       "Hristiyanlık",
-      "Zerdüştlük yalnız"
+      "Zerdüştlük"
     ],
     "answer": 1,
     "explanation": "Uygurlar Mani dinini benimsedi."
@@ -153291,7 +153291,7 @@
     "q": "Hacı Bektaş-ı Veli hangi bölgede etkili olmuştur?",
     "options": [
       "Orta Asya",
-      "Balkanlar yalnız",
+      "Balkanlar",
       "Anadolu",
       "Hindistan",
       "Mısır"
@@ -153457,7 +153457,7 @@
     "options": [
       "İnsan gücü",
       "Zaman",
-      "Bilgi yalnız",
+      "Bilgi",
       "Üretimde kullanılan para ve araç gereç",
       "Doğa"
     ],
@@ -154779,7 +154779,7 @@
       "Karadeniz",
       "Marmara",
       "Doğu Anadolu",
-      "Ege yalnız"
+      "Ege"
     ],
     "answer": 0,
     "explanation": "GAP sulaması etkilidir."
@@ -155273,7 +155273,7 @@
       "Erciyes",
       "Kaçkar",
       "Toros",
-      "Nemrut yalnız",
+      "Nemrut",
       "Uludağ"
     ],
     "answer": 0,
@@ -155855,7 +155855,7 @@
     "topic": "Tarih",
     "q": "Ahilik teşkilatı hangi alanla ilgilidir?",
     "options": [
-      "Eğitim yalnız",
+      "Eğitim",
       "Esnaf ve ahlak",
       "Denizcilik",
       "Askeri",
@@ -155886,7 +155886,7 @@
     "q": "Osmanlı toprak sisteminin adı nedir?",
     "options": [
       "Tımar",
-      "İltizam yalnız",
+      "İltizam",
       "Lonca",
       "Vakıf",
       "Cizye"
@@ -156156,7 +156156,7 @@
     "q": "Türkiye'de depremlerin en çok görüldüğü fay hattı hangisidir?",
     "options": [
       "Toros",
-      "Doğu Anadolu yalnız",
+      "Doğu Anadolu",
       "Kuzey Anadolu Fayı",
       "Ergene",
       "Menderes"
@@ -156200,9 +156200,9 @@
     "topic": "Coğrafya",
     "q": "Hangisi bir göç türüdür (köyden kente)?",
     "options": [
-      "Mevsimlik göç yalnız",
+      "Mevsimlik göç",
       "Dış göç",
-      "Zorunlu göç yalnız",
+      "Zorunlu göç",
       "Sürgün",
       "İç göç"
     ],
@@ -156918,7 +156918,7 @@
     "id": "sb1920",
     "subject": "sosyal",
     "topic": "Tarih",
-    "q": "Türkiye'nin ilk anayasası hangisidir?",
+    "q": "Türkiye Büyük Millet Meclisi'nin kabul ettiği ilk anayasa hangisidir?",
     "options": [
       "1982",
       "1961",
@@ -157224,7 +157224,7 @@
       "Akdeniz",
       "Doğu Anadolu",
       "Karadeniz",
-      "Ege yalnız"
+      "Ege"
     ],
     "answer": 1,
     "explanation": "Mersin, Adana."
@@ -157238,7 +157238,7 @@
       "Karadeniz",
       "Ege",
       "Akdeniz",
-      "Marmara yalnız",
+      "Marmara",
       "İç Anadolu"
     ],
     "answer": 4,
@@ -157269,7 +157269,7 @@
       "Bağdat",
       "Mekke",
       "Kudüs",
-      "Şam yalnız"
+      "Şam"
     ],
     "answer": 3,
     "explanation": "Kudüs, Hz. Ömer döneminde 638'de fethedildi."
@@ -157295,7 +157295,7 @@
     "topic": "Tarih",
     "q": "Abbasi Devleti'nin en parlak halifesi kimdir?",
     "options": [
-      "Memun yalnız",
+      "Memun",
       "Ebubekir",
       "Muaviye",
       "Ömer",
@@ -157642,7 +157642,7 @@
     "options": [
       "Yalnız okyanus",
       "Küçük alanı ayrıntılı",
-      "İklim yalnız",
+      "İklim",
       "Yalnız yön",
       "Büyük alanı ayrıntısız"
     ],
@@ -157716,8 +157716,8 @@
     "q": "Rüzgarlar yüksek basınçtan nereye doğru eser?",
     "options": [
       "Denize",
-      "Ekvatora yalnız",
-      "Kutba yalnız",
+      "Ekvatora",
+      "Kutba",
       "Yüksek basınca",
       "Alçak basınca"
     ],
@@ -157745,8 +157745,8 @@
     "topic": "Coğrafya",
     "q": "Yükselici hava hareketi genelde ne getirir?",
     "options": [
-      "Don yalnız",
-      "Sis yalnız",
+      "Don",
+      "Sis",
       "Açık hava",
       "Kuraklık",
       "Bulut ve yağış"
@@ -158135,10 +158135,10 @@
     "topic": "Coğrafya",
     "q": "Nüfus artış hızı neye bağlıdır?",
     "options": [
-      "Sanayi yalnız",
-      "İklim yalnız",
+      "Sanayi",
+      "İklim",
       "Yer şekilleri",
-      "Yağış yalnız",
+      "Yağış",
       "Doğum, ölüm ve göç"
     ],
     "answer": 4,
@@ -158257,7 +158257,7 @@
     "options": [
       "Maden",
       "Balık",
-      "Su yalnız",
+      "Su",
       "Orman",
       "Tarım"
     ],
@@ -159234,7 +159234,7 @@
       "Devleti",
       "İnsanı",
       "Tanrıyı",
-      "Doğayı yalnız"
+      "Doğayı"
     ],
     "answer": 2,
     "explanation": "Hümanizm insanı merkeze alan düşünce akımıdır."
@@ -159260,11 +159260,11 @@
     "topic": "Din",
     "q": "Zekat kimlere verilir?",
     "options": [
-      "Yabancılara yalnız",
+      "Yabancılara",
       "Zenginlere",
-      "Akrabalara yalnız",
+      "Akrabalara",
       "İhtiyaç sahiplerine",
-      "Devlete yalnız"
+      "Devlete"
     ],
     "answer": 3,
     "explanation": "Zekât, dinen zengin sayılanların malından ihtiyaç sahiplerine verdiği ibadettir."
@@ -159818,8 +159818,8 @@
       "Mantık",
       "Astronomi",
       "Kimya",
-      "Biyoloji yalnız",
-      "Fizik yalnız"
+      "Biyoloji",
+      "Fizik"
     ],
     "answer": 0,
     "explanation": "Aristoteles mantık biliminin kurucusudur; doğru düşünmenin kurallarını sistemleştirmiştir."
@@ -159965,7 +159965,7 @@
     "topic": "Coğrafya",
     "q": "Rize hangi ürünle ünlüdür?",
     "options": [
-      "Fındık yalnız",
+      "Fındık",
       "Çay",
       "Zeytin",
       "Pamuk",
@@ -159996,7 +159996,7 @@
     "q": "Aydın hangi ürünle ünlüdür?",
     "options": [
       "İncir",
-      "Pamuk yalnız",
+      "Pamuk",
       "Çay",
       "Fındık",
       "Kayısı"
@@ -160010,7 +160010,7 @@
     "topic": "Coğrafya",
     "q": "Manisa hangi ürünle ünlüdür?",
     "options": [
-      "Elma yalnız",
+      "Elma",
       "Fındık",
       "Kayısı",
       "Üzüm",
@@ -161721,7 +161721,7 @@
     "q": "Mevsimlerin oluşmasının nedeni nedir?",
     "options": [
       "Eksen eğikliği ve Güneş çevresinde dönüş",
-      "Dünyanın şekli yalnız",
+      "Dünyanın şekli",
       "Okyanus akıntıları",
       "Rüzgar",
       "Ay'ın çekimi"
@@ -161870,7 +161870,7 @@
     "topic": "Tarih",
     "q": "Demokrat Parti kimler tarafından kurulmuştur?",
     "options": [
-      "Menderes yalnız",
+      "Menderes",
       "Celal Bayar ve arkadaşları",
       "Atatürk",
       "Özal",
@@ -163071,10 +163071,10 @@
     "q": "Uygurlar hangi dinlerle tanışmıştır?",
     "options": [
       "Maniheizm, Budizm",
-      "Hristiyanlık yalnız",
-      "Musevilik yalnız",
-      "İslam yalnız",
-      "Zerdüşt yalnız"
+      "Hristiyanlık",
+      "Musevilik",
+      "İslam",
+      "Zerdüşt"
     ],
     "answer": 0,
     "explanation": "Uygurlar Maniheizm ve Budizm ile tanışmıştır."
@@ -163133,7 +163133,7 @@
       "Vahiy",
       "Akıl",
       "Deney",
-      "Sezgi yalnız",
+      "Sezgi",
       "Duyu"
     ],
     "answer": 1,
@@ -164543,7 +164543,7 @@
       "Van",
       "Rize",
       "Soma, Elbistan",
-      "Muğla yalnız",
+      "Muğla",
       "Sinop"
     ],
     "answer": 2,
@@ -164871,7 +164871,7 @@
     "q": "Metafizik neyi inceler?",
     "options": [
       "Dili",
-      "Doğayı yalnız",
+      "Doğayı",
       "Varlığın ilk nedenini ve anlamını",
       "Sayıları",
       "Sanatı"
@@ -166145,7 +166145,7 @@
     "topic": "Tarih",
     "q": "Biruni hangi alanda önemlidir?",
     "options": [
-      "Tıp yalnız",
+      "Tıp",
       "Astronomi ve coğrafya",
       "Şiir",
       "Mimari",
@@ -167017,7 +167017,7 @@
     "options": [
       "Batı",
       "Güney",
-      "Güneydoğu yalnız",
+      "Güneydoğu",
       "Kuzey",
       "Doğu"
     ],
@@ -167888,7 +167888,7 @@
       "Mevsimler",
       "Dönenceler",
       "Yıl",
-      "Kutup gecesi yalnız",
+      "Kutup gecesi",
       "Gece-gündüz"
     ],
     "answer": 4,
@@ -168533,7 +168533,7 @@
       "Nem",
       "Basınç farkı",
       "Bulut",
-      "Sıcaklık yalnız",
+      "Sıcaklık",
       "Yağış"
     ],
     "answer": 1,
@@ -168744,7 +168744,7 @@
       "Kalbî ibadet",
       "Malî ibadet",
       "Bedenî ibadet",
-      "Ortak ibadet yalnız"
+      "Ortak ibadet"
     ],
     "answer": 2,
     "explanation": "Mal ile yapılır."
@@ -169132,7 +169132,7 @@
     "options": [
       "Tümevarım",
       "Tümdengelim",
-      "Çıkarım yalnız",
+      "Çıkarım",
       "Önerme",
       "Analoji"
     ],
@@ -169147,7 +169147,7 @@
     "options": [
       "Yasayı",
       "Sınanacak geçici açıklamayı",
-      "Gözlemi yalnız",
+      "Gözlemi",
       "Kesin sonucu",
       "Teoriyi"
     ],
@@ -169401,7 +169401,7 @@
     "q": "Dünya'nın Güneş çevresindeki bir turu ne kadar sürer?",
     "options": [
       "Yaklaşık 365 gün",
-      "12 ay yalnız",
+      "12 ay",
       "24 saat",
       "30 gün",
       "7 gün"
@@ -169521,7 +169521,7 @@
     "q": "Sokrates'in kullandığı yönteme ne denir?",
     "options": [
       "Tecrübe",
-      "Tümevarım yalnız",
+      "Tümevarım",
       "Deney",
       "Diyalektik (Ebelik) yöntem",
       "Şüphe"
@@ -169567,7 +169567,7 @@
     "options": [
       "Gelenek",
       "Kader",
-      "İnanç yalnız",
+      "İnanç",
       "Otorite",
       "Akıl"
     ],
@@ -170000,11 +170000,11 @@
     "topic": "Tarih",
     "q": "Ahilik teşkilatı hangi alanda faaliyet göstermiştir?",
     "options": [
-      "Din yalnız",
+      "Din",
       "Maliye",
       "Ordu",
       "Esnaf ve ahlak",
-      "Eğitim yalnız"
+      "Eğitim"
     ],
     "answer": 3,
     "explanation": "Ahilik, esnaf teşkilatı ve ahlak kurallarını düzenleyen bir yapıdır."
@@ -170107,7 +170107,7 @@
     "options": [
       "İran",
       "Mısır",
-      "Suriye yalnız",
+      "Suriye",
       "Anadolu",
       "Irak"
     ],
@@ -170197,7 +170197,7 @@
     "options": [
       "Ege",
       "Marmara",
-      "Karadeniz yalnız",
+      "Karadeniz",
       "Doğu Anadolu",
       "Akdeniz"
     ],
@@ -170240,7 +170240,7 @@
     "topic": "Coğrafya",
     "q": "Hayvancılığın en yaygın olduğu bölge hangisidir?",
     "options": [
-      "Karadeniz yalnız",
+      "Karadeniz",
       "Akdeniz",
       "Doğu Anadolu",
       "Marmara",
@@ -171113,7 +171113,7 @@
       "Haberleşme ve ticaret",
       "Spor",
       "Tarım",
-      "Savunma yalnız",
+      "Savunma",
       "Din"
     ],
     "answer": 0,
@@ -171365,7 +171365,7 @@
     "topic": "Coğrafya",
     "q": "Kıtaların birbirinden ayrıldığını öne süren kuram hangisidir?",
     "options": [
-      "Tektonik yalnız",
+      "Tektonik",
       "Gelgit",
       "Yörünge",
       "Kıtaların kayması",
@@ -171683,7 +171683,7 @@
       "Hint",
       "Arktik",
       "Güney",
-      "Atlas yalnız",
+      "Atlas",
       "Büyük Okyanus"
     ],
     "answer": 4,
@@ -171801,7 +171801,7 @@
     "q": "Ankara tiftik keçisi hangi ürünle ünlüdür?",
     "options": [
       "Tiftik",
-      "Süt yalnız",
+      "Süt",
       "Yün",
       "Pamuk",
       "Ipek"
@@ -172085,7 +172085,7 @@
     "topic": "Tarih",
     "q": "Miletli Thales neyle bilinir?",
     "options": [
-      "Şair yalnız",
+      "Şair",
       "Asker",
       "Kral",
       "Tüccar",
@@ -173063,7 +173063,7 @@
       "Brezilya",
       "Mısır",
       "Hindistan",
-      "Rusya yalnız",
+      "Rusya",
       "Kanada"
     ],
     "answer": 2,
@@ -173094,7 +173094,7 @@
       "Akılla, idealar yoluyla",
       "Deneyle",
       "Duyularla",
-      "Sezgiyle yalnız"
+      "Sezgiyle"
     ],
     "answer": 1,
     "explanation": "Platon'a göre gerçek bilgi akılla elde edilir; idealar dünyası ancak akılla kavranabilir (rasyonalizm). Duyular yanıltıcıdır."
@@ -173154,7 +173154,7 @@
       "Efsane",
       "Kur'an ve sünnet",
       "Rivayet",
-      "Gelenek yalnız"
+      "Gelenek"
     ],
     "answer": 2,
     "explanation": "Temel kaynak."
@@ -174022,8 +174022,8 @@
     "options": [
       "Maniheizm ve Budizm",
       "Musevilik",
-      "Hristiyanlık yalnız",
-      "Zerdüştlük yalnız",
+      "Hristiyanlık",
+      "Zerdüştlük",
       "İslam"
     ],
     "answer": 0,
@@ -174202,9 +174202,9 @@
     "options": [
       "Güzellik",
       "Devlet ve toplum düzeni",
-      "Bilgi yalnız",
-      "Din yalnız",
-      "Ahlak yalnız"
+      "Bilgi",
+      "Din",
+      "Ahlak"
     ],
     "answer": 1,
     "explanation": "Siyaset felsefesi devlet, iktidar, adalet ve toplum duzenini konu alir; ideal yonetim bicimini sorgular."
@@ -174593,7 +174593,7 @@
       "Kutuplarda",
       "Dağlarda",
       "Ormanlarda",
-      "Çölde yalnız",
+      "Çölde",
       "Ovalarda ve su kaynaklarında"
     ],
     "answer": 4,
@@ -175010,7 +175010,7 @@
     "topic": "Coğrafya",
     "q": "Delta nerede oluşur?",
     "options": [
-      "Gölde yalnız",
+      "Gölde",
       "Mağarada",
       "Dağda",
       "Çölde",
@@ -175130,7 +175130,7 @@
     "topic": "Tarih",
     "q": "Çatalhöyük hangi dönemin yerleşimidir?",
     "options": [
-      "Kalkolitik yalnız",
+      "Kalkolitik",
       "Neolitik",
       "Demir",
       "Paleolitik",
@@ -175385,7 +175385,7 @@
     "topic": "Coğrafya",
     "q": "Mağaralar hangi kayaçta oluşur?",
     "options": [
-      "Mermer yalnız",
+      "Mermer",
       "Granit",
       "Bazalt",
       "Kuvars",
@@ -175490,7 +175490,7 @@
     "topic": "Felsefe",
     "q": "Descartes'ın yönteminin temeli nedir?",
     "options": [
-      "Sezgi yalnız",
+      "Sezgi",
       "Şüphe",
       "Vahiy",
       "Deney",
@@ -175760,7 +175760,7 @@
     "topic": "Din",
     "q": "İslam'da abdest hangi ibadet için gerekir?",
     "options": [
-      "Hac yalnız",
+      "Hac",
       "Kurban",
       "Namaz",
       "Oruç",
@@ -176106,7 +176106,7 @@
     "q": "Aristoteles'e göre insan nasıl bir varlıktır?",
     "options": [
       "Makine",
-      "Hayvan yalnız",
+      "Hayvan",
       "Tanrı",
       "Toplumsal (zoon politikon)",
       "Yalnız"
@@ -177129,7 +177129,7 @@
       "Sıbyan",
       "Rüştiye",
       "Enderun",
-      "Medrese yalnız"
+      "Medrese"
     ],
     "answer": 0,
     "explanation": "Osmanli'da universite benzeri ilk yuksekogretim kurumu, 1863'te acilan Darulfunun'dur."
@@ -177247,7 +177247,7 @@
     "options": [
       "Rodos",
       "Bağdat",
-      "Kudüs yalnız",
+      "Kudüs",
       "Girit",
       "Mısır"
     ],
@@ -178161,7 +178161,7 @@
     "q": "Ege Bölgesi'nin en önemli tarım ürünlerinden biri hangisidir?",
     "options": [
       "Çay",
-      "Pamuk yalnız",
+      "Pamuk",
       "Zeytin",
       "Fındık",
       "Muz"
@@ -178254,7 +178254,7 @@
       "Gözlem",
       "Deney",
       "Diyalog",
-      "Tümevarım yalnız"
+      "Tümevarım"
     ],
     "answer": 3,
     "explanation": "Soru-cevap yöntemi."
@@ -178371,7 +178371,7 @@
     "q": "Roma İmparatorluğu hangi olay sonucu ikiye bölünmüştür?",
     "options": [
       "Hun fethi",
-      "Kavimler Göçü yalnız",
+      "Kavimler Göçü",
       "Theodosius'un ölümü",
       "Haçlı Seferleri",
       "Malazgirt"
@@ -178581,7 +178581,7 @@
     "q": "Türkiye'de linyit rezervleri hangi bölgede yaygındır?",
     "options": [
       "Ege (Soma)",
-      "Güneydoğu yalnız",
+      "Güneydoğu",
       "Akdeniz kıyısı",
       "Karadeniz kıyısı",
       "Marmara kıyısı"
@@ -178958,7 +178958,7 @@
       "Ege kıyısı",
       "İç Anadolu",
       "Karadeniz kıyısı",
-      "Marmara kıyısı yalnız",
+      "Marmara kıyısı",
       "Akdeniz kıyısı"
     ],
     "answer": 1,
@@ -179228,7 +179228,7 @@
       "Ticaret",
       "Denizcilik",
       "Toprak yönetimi ve askerlik",
-      "Vergi muafiyeti yalnız",
+      "Vergi muafiyeti",
       "Din eğitimi"
     ],
     "answer": 2,
@@ -180324,7 +180324,7 @@
       "Bazalt",
       "Kalker",
       "Granit",
-      "Mermer yalnız"
+      "Mermer"
     ],
     "answer": 2,
     "explanation": "Termal sular."
@@ -180699,7 +180699,7 @@
       "Arjantin",
       "Brezilya",
       "Meksika",
-      "Kolombiya yalnız"
+      "Kolombiya"
     ],
     "answer": 2,
     "explanation": "Amazon ormanlarinin buyuk bolumu Brezilya sinirlari icindedir."
@@ -181161,7 +181161,7 @@
     "q": "Bilimsel bilginin bilgisel değeri neye dayanır?",
     "options": [
       "İnanç",
-      "Sezgi yalnız",
+      "Sezgi",
       "Otorite",
       "Kanıt ve doğrulama",
       "Gelenek"
@@ -181312,7 +181312,7 @@
     "options": [
       "Kâğıt",
       "Papirüs",
-      "Taş yalnız",
+      "Taş",
       "Kil tablet",
       "Parşömen"
     ],
@@ -181461,7 +181461,7 @@
     "q": "Dünya'nın Güneş çevresindeki dolanımı ne kadar sürer?",
     "options": [
       "Yaklaşık 365 gün",
-      "12 ay yalnız",
+      "12 ay",
       "30 gün",
       "24 saat",
       "7 gün"
@@ -182664,7 +182664,7 @@
       "Sanatı",
       "Bilimi",
       "Adalet ve hukukun temelini",
-      "Ahlakı yalnız"
+      "Ahlakı"
     ],
     "answer": 3,
     "explanation": "Hukuk felsefesi, adaletin ne oldugunu ve hukukun temelini, mesruiyetini sorgular."
@@ -182690,7 +182690,7 @@
     "topic": "Felsefe",
     "q": "Bilim felsefesi neyi inceler?",
     "options": [
-      "Dili yalnız",
+      "Dili",
       "Dini",
       "Ahlakı",
       "Sanatı",
@@ -183789,7 +183789,7 @@
       "Doğu Anadolu",
       "İç Anadolu",
       "Ege ve Çukurova",
-      "Marmara yalnız"
+      "Marmara"
     ],
     "answer": 3,
     "explanation": "Sıcak ve sulak."
@@ -184113,7 +184113,7 @@
     "id": "sb3733",
     "subject": "sosyal",
     "topic": "Tarih",
-    "q": "Cumhuriyet'in ilk anayasası hangisidir?",
+    "q": "Cumhuriyet döneminin ilk anayasası hangisidir?",
     "options": [
       "1876 Kanun-ı Esasi",
       "1924 Anayasası",
@@ -184146,9 +184146,9 @@
     "q": "Türkiye'de kıyı tipi ria tipi kıyılar hangi denizdedir?",
     "options": [
       "Karadeniz",
-      "Akdeniz yalnız",
+      "Akdeniz",
       "Ege",
-      "Marmara yalnız",
+      "Marmara",
       "Hazar"
     ],
     "answer": 2,
@@ -184730,7 +184730,7 @@
     "topic": "Coğrafya",
     "q": "Türkiye'de şehirleşme oranı en yüksek bölge hangisidir?",
     "options": [
-      "Ege yalnız",
+      "Ege",
       "Güneydoğu",
       "Doğu Anadolu",
       "Karadeniz",
@@ -184898,7 +184898,7 @@
       "Totoloji",
       "Tümdengelim",
       "Çelişki",
-      "Analoji yalnız",
+      "Analoji",
       "Tümevarım"
     ],
     "answer": 4,
@@ -185735,8 +185735,8 @@
     "topic": "Felsefe",
     "q": "Leibniz hangi kavramıyla anılır?",
     "options": [
-      "Ruh yalnız",
-      "Töz yalnız",
+      "Ruh",
+      "Töz",
       "Monad",
       "Atom",
       "İdea"
@@ -185782,7 +185782,7 @@
     "options": [
       "Kur'an ve sünnet",
       "Ticaret",
-      "Akıl yalnız",
+      "Akıl",
       "Gelenek",
       "Güç"
     ],
@@ -185798,7 +185798,7 @@
       "Halifeler",
       "Alimler",
       "Hz. Muhammed'in sözleri ve davranışları",
-      "Sahabe yalnız",
+      "Sahabe",
       "Meleklerin"
     ],
     "answer": 2,
@@ -186084,7 +186084,7 @@
       "Doğu Karadeniz",
       "Güneydoğu ve Akdeniz",
       "Karadeniz",
-      "İç Ege yalnız"
+      "İç Ege"
     ],
     "answer": 2,
     "explanation": "Gunes enerjisi potansiyeli en yuksek bolgeler Guneydogu ve Akdeniz'dir; guneslenme suresi uzundur."
@@ -186291,7 +186291,7 @@
     "q": "Karstik arazide eriyen kayaç hangisidir?",
     "options": [
       "Bazalt",
-      "Mermer yalnız",
+      "Mermer",
       "Granit",
       "Kuvars",
       "Kireç taşı"
@@ -186395,7 +186395,7 @@
     "topic": "Felsefe",
     "q": "Rönesans döneminde hangi anlayış ön plana çıkmıştır?",
     "options": [
-      "Skolastik yalnız",
+      "Skolastik",
       "İnsan merkezli düşünce",
       "Doğa dışı",
       "Tanrı merkezli",
@@ -186471,10 +186471,10 @@
     "q": "Kur'an'ı Cebrail'in getirdiğine inanmak hangi esastandır?",
     "options": [
       "Ahirete iman",
-      "Peygamberlere iman yalnız",
+      "Peygamberlere iman",
       "Kitaplara iman",
       "Kadere iman",
-      "Meleklere iman yalnız"
+      "Meleklere iman"
     ],
     "answer": 2,
     "explanation": "Kur'an'in Cebrail araciligiyla indirildigine inanmak, kitaplara iman esasina girer."
@@ -186740,7 +186740,7 @@
     "topic": "Tarih",
     "q": "Avrupa Birliği'nin temelini oluşturan antlaşma hangisidir?",
     "options": [
-      "Maastricht yalnız",
+      "Maastricht",
       "Lozan",
       "Berlin",
       "Sevr",
@@ -187042,7 +187042,7 @@
     "options": [
       "İdealizm",
       "Skolastik",
-      "Estetik yalnız",
+      "Estetik",
       "Tarihsel materyalizm",
       "Septisizm"
     ],
@@ -187116,7 +187116,7 @@
     "q": "Sahur ne zaman yapılır?",
     "options": [
       "Akşam",
-      "Gece yarısı sonrası yalnız",
+      "Gece yarısı sonrası",
       "İmsaktan önce",
       "İkindi",
       "Öğle"
@@ -190598,7 +190598,7 @@
       "Sözlü kültürü",
       "Siyaseti",
       "Maddi kalıntıları",
-      "Yazıtları yalnız",
+      "Yazıtları",
       "Dilleri"
     ],
     "answer": 2,
@@ -190940,7 +190940,7 @@
     "topic": "Coğrafya",
     "q": "Volkanik patlamayla ortaya çıkan malzemeye ne denir?",
     "options": [
-      "Taş yalnız",
+      "Taş",
       "Tortul",
       "Magma/lav",
       "Kum",
@@ -191152,7 +191152,7 @@
     "options": [
       "Ege",
       "Doğu Anadolu",
-      "Marmara yalnız",
+      "Marmara",
       "İç Anadolu",
       "Karadeniz"
     ],
@@ -191555,10 +191555,10 @@
     "topic": "Tarih",
     "q": "Alaaddin Keykubat döneminde yapılan önemli bir ticaret yapısı nedir?",
     "options": [
-      "Saray yalnız",
-      "Han yalnız",
-      "Cami yalnız",
-      "Medrese yalnız",
+      "Saray",
+      "Han",
+      "Cami",
+      "Medrese",
       "Kervansaray"
     ],
     "answer": 4,
@@ -191585,7 +191585,7 @@
     "topic": "Tarih",
     "q": "Beylikler döneminde Anadolu'ya hâkim olan boy/halk kimdir?",
     "options": [
-      "Kürtler yalnız",
+      "Kürtler",
       "Türkmenler",
       "Mısırlılar",
       "Persler",
@@ -191615,7 +191615,7 @@
     "topic": "Tarih",
     "q": "Osmanlı'nın İstanbul'dan önce başkentleri hangileridir?",
     "options": [
-      "Söğüt yalnız",
+      "Söğüt",
       "İznik ve Konya",
       "Ankara",
       "Konya ve Sivas",
@@ -191630,7 +191630,7 @@
     "topic": "Tarih",
     "q": "Osmanlı Devleti'nde 'Divan-ı Hümayun' ne işe yarardı?",
     "options": [
-      "Yargı yalnız",
+      "Yargı",
       "Eğitim",
       "Askeri okul",
       "Sağlık",
@@ -191649,7 +191649,7 @@
       "Tüccarlar",
       "Zanaatkârlar",
       "Çiftçiler",
-      "Sanatçılar yalnız"
+      "Sanatçılar"
     ],
     "answer": 0,
     "explanation": "Saray okuluydu."
@@ -191661,7 +191661,7 @@
     "q": "Osmanlı'da medrese hangi alanda eğitim verirdi?",
     "options": [
       "Ticaret",
-      "Askerî eğitim yalnız",
+      "Askerî eğitim",
       "Spor",
       "Sanat",
       "Dinî ve ilmî eğitim"
@@ -191736,7 +191736,7 @@
     "q": "Öşür vergisi neydi?",
     "options": [
       "Baş vergisi",
-      "Arazi vergisi yalnız",
+      "Arazi vergisi",
       "Tarım ürünlerinin onda biri",
       "Ticaret vergisi",
       "Hayvan vergisi"
@@ -191752,7 +191752,7 @@
     "options": [
       "Devşirme",
       "Tımar",
-      "Mukataa yalnız",
+      "Mukataa",
       "Vakıf",
       "İltizam"
     ],
@@ -191842,7 +191842,7 @@
     "options": [
       "İttifak Devletleri",
       "Antant",
-      "Üçlü İttifak yalnız",
+      "Üçlü İttifak",
       "Bağlantısızlar",
       "Milletler Cemiyeti"
     ],
@@ -192035,7 +192035,7 @@
     "topic": "Coğrafya",
     "q": "İngiltere hangi denizle çevrilidir?",
     "options": [
-      "Baltık yalnız",
+      "Baltık",
       "Karadeniz",
       "Kuzey Denizi ve Atlas",
       "Akdeniz",
@@ -192353,7 +192353,7 @@
       "Helal",
       "Haram",
       "Müstehap",
-      "Mübah yalnız",
+      "Mübah",
       "Mekruh"
     ],
     "answer": 0,
@@ -192533,7 +192533,7 @@
       "Çok tanrılı",
       "Putperest",
       "Ateşe tapma",
-      "Doğa güçleri yalnız",
+      "Doğa güçleri",
       "Tek tanrılı (Tengri)"
     ],
     "answer": 4,
@@ -192622,7 +192622,7 @@
     "options": [
       "Halife",
       "Sultan",
-      "Şah yalnız",
+      "Şah",
       "Han",
       "Emir"
     ],
@@ -192908,7 +192908,7 @@
       "Tütün",
       "Fındık",
       "Çay",
-      "Pamuk yalnız",
+      "Pamuk",
       "Narenciye"
     ],
     "answer": 4,
@@ -192938,7 +192938,7 @@
       "Güneydoğu",
       "Doğu Anadolu",
       "Ege",
-      "Karadeniz yalnız",
+      "Karadeniz",
       "Marmara (Trakya)"
     ],
     "answer": 4,
@@ -193746,7 +193746,7 @@
     "q": "Lozan'da hangi konuda uzun tartışma yaşandı?",
     "options": [
       "Anayasa",
-      "Ticaret yalnız",
+      "Ticaret",
       "Yargı",
       "Boğazlar ve kapitülasyonlar",
       "Eğitim"
@@ -193854,7 +193854,7 @@
       "Doğudan batıya",
       "Batıdan doğuya",
       "Ekvator'dan kutuplara doğru",
-      "Kutuptan ekvatora yalnız"
+      "Kutuptan ekvatora"
     ],
     "answer": 3,
     "explanation": "Enlem dereceleri Ekvator'dan kutuplara doğru 0°-90° arasında sayılır. Boylamlar Greenwich'ten başlar."
@@ -193867,7 +193867,7 @@
     "options": [
       "0-180 doğu ve batı",
       "0-90",
-      "0-360 yalnız",
+      "0-360",
       "0-100",
       "0-45"
     ],
@@ -194317,9 +194317,9 @@
     "options": [
       "Yürümek",
       "Konuşmak",
-      "Uyku yalnız",
+      "Uyku",
       "Küçük ve büyük abdest bozma ile",
-      "Gülmek yalnız"
+      "Gülmek"
     ],
     "answer": 3,
     "explanation": "Diğer bozan şeyler de var."
@@ -196416,7 +196416,7 @@
     "q": "Alçak basınç alanında hava nasıl hareket eder?",
     "options": [
       "Yükselir",
-      "Yoğunlaşır yalnız",
+      "Yoğunlaşır",
       "Durur",
       "Alçalır",
       "Yatay gider"
@@ -199477,7 +199477,7 @@
     "options": [
       "Din değiştirme",
       "Ordu",
-      "Eğitim yalnız",
+      "Eğitim",
       "Gayrimüslimlerin hakları",
       "Ticaret"
     ],
@@ -199537,7 +199537,7 @@
     "options": [
       "Hilafet",
       "Meşrutiyet",
-      "Cumhuriyet yalnız",
+      "Cumhuriyet",
       "Mutlakiyet",
       "Krallık"
     ],
@@ -199644,7 +199644,7 @@
       "Avusturya",
       "İtalya",
       "Almanya",
-      "Fransa yalnız"
+      "Fransa"
     ],
     "answer": 0,
     "explanation": "İtilaf Devletleri."
@@ -199867,7 +199867,7 @@
     "options": [
       "Ergene",
       "Meriç",
-      "Sakarya yalnız",
+      "Sakarya",
       "Gediz",
       "Fırat, Dicle, Kızılırmak"
     ],
@@ -200135,7 +200135,7 @@
     "topic": "Tarih",
     "q": "Türklerin İslam'dan önceki dini inanışı hangisidir?",
     "options": [
-      "Budizm yalnız",
+      "Budizm",
       "Hristiyanlık",
       "Gök Tanrı inancı",
       "Musevilik",
@@ -200210,7 +200210,7 @@
     "topic": "Tarih",
     "q": "Hunlarda ordu sistemi nasıldır?",
     "options": [
-      "Yüzlü yalnız",
+      "Yüzlü",
       "Onlu sistem",
       "Dörtlü",
       "Beşli",
@@ -200229,7 +200229,7 @@
       "Tarım",
       "At ve hayvancılık",
       "Denizcilik",
-      "Ticaret yalnız"
+      "Ticaret"
     ],
     "answer": 2,
     "explanation": "Hareketli yaşam."
@@ -200244,7 +200244,7 @@
       "Kiril",
       "Uygur alfabesi",
       "Latin",
-      "Arap yalnız"
+      "Arap"
     ],
     "answer": 2,
     "explanation": "Soğd temelli."
@@ -200514,7 +200514,7 @@
       "Avrupa",
       "Orta Doğu",
       "Antarktika",
-      "Güney Amerika yalnız"
+      "Güney Amerika"
     ],
     "answer": 2,
     "explanation": "Basra Körfezi."
@@ -200572,7 +200572,7 @@
     "options": [
       "İspanya",
       "İtalya",
-      "Türkiye yalnız",
+      "Türkiye",
       "Çin",
       "Mısır"
     ],
@@ -200799,7 +200799,7 @@
       "Mescid-i Aksa",
       "Mescid-i Haram",
       "Kâbe",
-      "Kubâ yalnız"
+      "Kubâ"
     ],
     "answer": 0,
     "explanation": "Mescid ve evi."
@@ -207249,7 +207249,7 @@
       "1839",
       "1876",
       "1908",
-      "İç Anadolu"
+      "1878"
     ],
     "answer": 2,
     "explanation": "Meşrutiyet ilk kez 1876'da (I. Meşrutiyet) ilan edilmiştir; Kanun-i Esasi yürürlüğe girmiştir."
@@ -207275,7 +207275,7 @@
     "topic": "Dünya Tarihi",
     "q": "Birinci Dünya Savaşı hangi yıllarda olmuştur?",
     "options": [
-      "Doğu Anadolu",
+      "1916-1920",
       "1915-1919",
       "1912-1916",
       "1914-1918",
@@ -207321,7 +207321,7 @@
     "q": "Türk kadınına seçme ve seçilme hakkı hangi yılda verilmiştir?",
     "options": [
       "1923",
-      "İç Anadolu",
+      "1928",
       "1926",
       "1934",
       "1930"
@@ -207337,7 +207337,7 @@
     "options": [
       "1922",
       "1924",
-      "Doğu Anadolu",
+      "1926",
       "1925",
       "1923"
     ],
@@ -207354,7 +207354,7 @@
       "1919",
       "1921",
       "1920",
-      "Güneydoğu Anadolu"
+      "1917"
     ],
     "answer": 1,
     "explanation": "Sivas Kongresi 4-11 Eylül 1919'da toplanmıştır; manda ve himaye reddedilmiş, milli irade egemen kılınmıştır."
@@ -216596,8 +216596,8 @@
       "Resmi olarak girmedi",
       "1941"
     ],
-    "answer": 3,
-    "explanation": "23 Şubat 1945'te ilan etti."
+    "answer": 1,
+    "explanation": "Türkiye 23 Şubat 1945'te Almanya ve Japonya'ya savaş ilan etti; fiilen çatışmaya girmedi. Savaş ilanı 1945 yılına aittir."
   },
   {
     "id": "sb5899",
@@ -224993,7 +224993,7 @@
       "Kan pulcukları",
       "Lenf",
       "Akyuvarlar",
-      "Plazma proteinleri yalnız",
+      "Plazma proteinleri",
       "Alyuvarlar"
     ],
     "answer": 0,
@@ -225906,7 +225906,7 @@
     "q": "Bir sarkacın salınım süresini hangisi etkiler?",
     "options": [
       "Cismin rengi",
-      "Cismin şekli yalnız",
+      "Cismin şekli",
       "Cismin kütlesi",
       "Ortamın sıcaklığı",
       "İp uzunluğu"
@@ -226536,7 +226536,7 @@
     "q": "Esnek bir yayın uzaması neyle orantılıdır?",
     "options": [
       "Sıcaklığıyla",
-      "Kütlesiyle yalnız",
+      "Kütlesiyle",
       "Boyuyla ters",
       "Rengiyle",
       "Uygulanan kuvvetle"
@@ -226655,7 +226655,7 @@
     "topic": "Biyoloji",
     "q": "İnsanda kan grupları hangi sistemle belirlenir?",
     "options": [
-      "Rh yalnız",
+      "Rh",
       "XY sistemi",
       "DNA sistemi",
       "ABO sistemi",
@@ -226911,7 +226911,7 @@
     "q": "Elektrik akımı iletkenlerde neyin hareketidir?",
     "options": [
       "Atomların",
-      "İyonların yalnız",
+      "İyonların",
       "Protonların",
       "Elektronların",
       "Nötronların"
@@ -226956,7 +226956,7 @@
     "q": "Sürtünerek elektriklenmede cisimler ne kazanır?",
     "options": [
       "Renk",
-      "Isı yalnız",
+      "Isı",
       "Yük",
       "Hacim",
       "Kütle"
@@ -227002,8 +227002,8 @@
     "options": [
       "Derinliğe ve sıvı yoğunluğuna",
       "Sıvının hacmine tek başına",
-      "Sıcaklığa yalnız",
-      "Kabın şekline yalnız",
+      "Sıcaklığa",
+      "Kabın şekline",
       "Kabın rengine"
     ],
     "answer": 0,
@@ -227437,7 +227437,7 @@
     "options": [
       "Hemoglobin",
       "Lenf",
-      "Serum yalnız",
+      "Serum",
       "Plazma",
       "Trombosit"
     ],
@@ -228262,7 +228262,7 @@
     "options": [
       "Toprak",
       "Böcekler ve rüzgar",
-      "Yağmur kar yalnız",
+      "Yağmur kar",
       "Mineral",
       "Işık"
     ],
@@ -228485,7 +228485,7 @@
     "topic": "Fizik",
     "q": "Elektromıknatısın gücü neye bağlıdır?",
     "options": [
-      "Boyuna yalnız",
+      "Boyuna",
       "Sarım sayısına ve akıma",
       "Yüzey alanına",
       "Rengine",
@@ -228590,7 +228590,7 @@
     "topic": "Biyoloji",
     "q": "Mantarlar hangi şekilde beslenir?",
     "options": [
-      "Hava solur yalnız",
+      "Hava solur",
       "Ayrıştırıcı (heterotrof)",
       "Yalnız avlanarak",
       "Kemosentez",
@@ -228665,7 +228665,7 @@
     "topic": "Kimya",
     "q": "Yağ-su karışımı hangi yöntemle ayrılır?",
     "options": [
-      "Damıtma yalnız",
+      "Damıtma",
       "Süzme",
       "Ayırma hunisi",
       "Mıknatıs",
@@ -228818,7 +228818,7 @@
       "Işık alanı",
       "Çekim alanı yok",
       "Elektrik alanı",
-      "Manyetik alan yalnız",
+      "Manyetik alan",
       "Ses alanı"
     ],
     "answer": 2,
@@ -228876,7 +228876,7 @@
     "q": "İnsanın ince bağırsağında hangi enzim protein sindirir?",
     "options": [
       "Tripsin",
-      "Pepsin yalnız",
+      "Pepsin",
       "Laktaz",
       "Amilaz",
       "Lipaz"
@@ -229329,7 +229329,7 @@
       "Soluk borusu",
       "Akciğer",
       "Gırtlak",
-      "Deri yalnız"
+      "Deri"
     ],
     "answer": 0,
     "explanation": "Suda çözünmüş oksijeni alır."
@@ -229400,7 +229400,7 @@
     "topic": "Kimya",
     "q": "Çözeltinin derişimi nedir?",
     "options": [
-      "Kütlesi yalnız",
+      "Kütlesi",
       "Rengi",
       "Sıcaklığı",
       "Birim hacimdeki çözünen miktarı",
@@ -230060,11 +230060,11 @@
     "topic": "Biyoloji",
     "q": "Hücre kuramına göre tüm canlılar nelerden oluşur?",
     "options": [
-      "Organlardan yalnız",
+      "Organlardan",
       "Moleküllerden",
-      "Dokulardan yalnız",
+      "Dokulardan",
       "Hücrelerden",
-      "Atomlardan yalnız"
+      "Atomlardan"
     ],
     "answer": 3,
     "explanation": "Hücre yaşamın temel birimi."
@@ -230527,7 +230527,7 @@
     "options": [
       "Nötron sayısını",
       "Proton sayısını",
-      "Elektron sayısını yalnız",
+      "Elektron sayısını",
       "Kütle numarasını",
       "Hacmi"
     ],
@@ -244748,7 +244748,7 @@
       "Isı",
       "Elektrik",
       "Nükleer",
-      "Ses yalnız",
+      "Ses",
       "Işık"
     ],
     "answer": 0,
@@ -245828,7 +245828,7 @@
       "Hacmini",
       "Kütlesini",
       "Rengini",
-      "Erime noktasını yalnız",
+      "Erime noktasını",
       "Bağ yapma özelliğini"
     ],
     "answer": 4,
@@ -245961,7 +245961,7 @@
     "q": "DNA'nın şekli nasıldır?",
     "options": [
       "Kare",
-      "Halka yalnız",
+      "Halka",
       "Tek zincir",
       "Küre",
       "Çift sarmal"
@@ -246006,10 +246006,10 @@
     "q": "Bitkilerde besin depolayan organ hangisi olabilir?",
     "options": [
       "Kök (havuç)",
-      "Çiçek yalnız",
+      "Çiçek",
       "Tohum zarı",
       "Polen",
-      "Yaprak yalnız"
+      "Yaprak"
     ],
     "answer": 0,
     "explanation": "Havuç besin depolayan köktür."
@@ -247927,7 +247927,7 @@
     "options": [
       "AB",
       "B",
-      "Rh yalnız",
+      "Rh",
       "A",
       "Hiçbiri"
     ],
@@ -248257,7 +248257,7 @@
     "options": [
       "Embriyo",
       "Zigot",
-      "Polen yalnız",
+      "Polen",
       "Yumurta",
       "Sperm"
     ],
@@ -248438,7 +248438,7 @@
       "Petrol",
       "Demir-kükürt",
       "Tuz-kum",
-      "Tuz-su yalnız",
+      "Tuz-su",
       "Kum-su"
     ],
     "answer": 0,
@@ -248468,7 +248468,7 @@
       "Yağ",
       "Glikoz",
       "Vitamin",
-      "Nişasta yalnız",
+      "Nişasta",
       "Protein"
     ],
     "answer": 1,
@@ -248483,7 +248483,7 @@
       "Klorofil",
       "Hemoglobin",
       "Keratin",
-      "Karoten yalnız",
+      "Karoten",
       "Melanin"
     ],
     "answer": 0,
@@ -248525,10 +248525,10 @@
     "topic": "Biyoloji",
     "q": "Tohumun çimlenmesi için gerekli koşullardan biri hangisidir?",
     "options": [
-      "Gübre yalnız",
+      "Gübre",
       "Su",
       "Rüzgar",
-      "Işık yalnız",
+      "Işık",
       "Kar"
     ],
     "answer": 1,
@@ -248555,7 +248555,7 @@
     "topic": "Biyoloji",
     "q": "Bitkilerde yaprağın temel görevi nedir?",
     "options": [
-      "Taşıma yalnız",
+      "Taşıma",
       "Tohum oluşturmak",
       "Fotosentez",
       "Üreme",
@@ -249020,7 +249020,7 @@
     "topic": "Kimya",
     "q": "Karışımlarda erime sırasında sıcaklık nasıl değişir?",
     "options": [
-      "Düşer yalnız",
+      "Düşer",
       "Sıfır olur",
       "Sabit kalır",
       "Değişir",
@@ -249590,7 +249590,7 @@
     "topic": "Biyoloji",
     "q": "Kloroplastta hangi pigment bulunur?",
     "options": [
-      "Karoten yalnız",
+      "Karoten",
       "Miyoglobin",
       "Melanin",
       "Hemoglobin",
@@ -249905,7 +249905,7 @@
     "topic": "Kimya",
     "q": "Asit ile bazın tepkimesine ne ad verilir?",
     "options": [
-      "Çökelme yalnız",
+      "Çökelme",
       "Hâl değişimi",
       "Nötrleşme",
       "Çözünme",
@@ -250164,7 +250164,7 @@
       "Karbondioksit",
       "Nişasta olmayan yağ",
       "Protein",
-      "Su yalnız"
+      "Su"
     ],
     "answer": 0,
     "explanation": "Organik besin üretilir."
@@ -250235,7 +250235,7 @@
     "topic": "Biyoloji",
     "q": "İnsanda kan grubu hangi tür kalıtımla ilgilidir?",
     "options": [
-      "Yarım baskınlık yalnız",
+      "Yarım baskınlık",
       "Plazmit",
       "Çoklu alel",
       "Eşeye bağlı",
@@ -250282,7 +250282,7 @@
     "options": [
       "Stoma",
       "Kök tüyü",
-      "Lentisel yalnız",
+      "Lentisel",
       "Odun borusu",
       "Kütikula"
     ],
@@ -251047,7 +251047,7 @@
     "options": [
       "Düz ayna",
       "Kalın kenarlı",
-      "Çukur ayna yalnız",
+      "Çukur ayna",
       "Prizma",
       "İnce kenarlı mercek"
     ],
@@ -251781,7 +251781,7 @@
     "q": "Pascal ilkesi hangi akışkanlarda geçerlidir?",
     "options": [
       "Işık",
-      "Katılar yalnız",
+      "Katılar",
       "Sıvılar",
       "Plazma",
       "Boşluk"
@@ -252232,7 +252232,7 @@
     "options": [
       "Oksijen",
       "Argon",
-      "Azot gazı yalnız",
+      "Azot gazı",
       "Helyum",
       "Kükürt dioksit"
     ],
@@ -252471,7 +252471,7 @@
     "q": "Güneş panelleri hangi enerjiyi elektriğe çevirir?",
     "options": [
       "Rüzgar",
-      "Isı yalnız",
+      "Isı",
       "Ses",
       "Kimyasal",
       "Işık"
@@ -252519,7 +252519,7 @@
       "Şekil",
       "Sıcaklık",
       "Kütleler ve aralarındaki uzaklık",
-      "Yoğunluk yalnız"
+      "Yoğunluk"
     ],
     "answer": 3,
     "explanation": "Newton'un kütle çekim yasasına göre kuvvet, cisimlerin kütlelerine ve aralarındaki uzaklığa bağlıdır."
@@ -252743,8 +252743,8 @@
       "Somatik sinir sistemi",
       "Bağırsak",
       "Otonom",
-      "Parasempatik yalnız",
-      "Sempatik yalnız"
+      "Parasempatik",
+      "Sempatik"
     ],
     "answer": 0,
     "explanation": "İskelet kasları istemli çalışır ve somatik sinir sistemi tarafından kontrol edilir."
@@ -253027,7 +253027,7 @@
     "options": [
       "Işığa",
       "Elektriğe",
-      "Sese yalnız",
+      "Sese",
       "Potansiyele",
       "Isıya"
     ],
@@ -253299,7 +253299,7 @@
       "Savunma",
       "Enerji taşır",
       "Yapı",
-      "Taşıma yalnız"
+      "Taşıma"
     ],
     "answer": 2,
     "explanation": "Enerji para birimi."
@@ -253821,7 +253821,7 @@
     "q": "Silindirik kapta sıvı basıncı neye bağlıdır?",
     "options": [
       "Derinlik ve yoğunluk",
-      "Sıvı miktarı yalnız",
+      "Sıvı miktarı",
       "Kabın şekli",
       "Kabın kütlesi",
       "Kabın rengi"
@@ -253986,7 +253986,7 @@
     "q": "A kan grubunda alyuvar yüzeyinde hangi antijen vardır?",
     "options": [
       "Her ikisi",
-      "Rh yalnız",
+      "Rh",
       "B antijeni",
       "Hiçbiri",
       "A antijeni"
@@ -254015,7 +254015,7 @@
     "topic": "Biyoloji",
     "q": "Bağışıklıkta antikor üreten hücreler hangileridir?",
     "options": [
-      "T lenfositler yalnız",
+      "T lenfositler",
       "Alyuvarlar",
       "Makrofajlar",
       "B lenfositler",
@@ -254064,7 +254064,7 @@
       "Bağışıklığın aşırı tepkisi",
       "Vitamin eksikliği",
       "Hormon eksikliği",
-      "Kalıtım hatası yalnız"
+      "Kalıtım hatası"
     ],
     "answer": 1,
     "explanation": "Alerji, bağışıklık sisteminin zararsız bir maddeye (alerjene) karşı aşırı tepki vermesidir."
@@ -254407,8 +254407,8 @@
     "options": [
       "Kireç taşı ve kil",
       "Demir",
-      "Kömür yalnız",
-      "Kum yalnız",
+      "Kömür",
+      "Kum",
       "Tuz"
     ],
     "answer": 0,
@@ -254467,7 +254467,7 @@
     "options": [
       "Güneyden kuzeye",
       "Kuzeyden güneye",
-      "Daireseldir yalnız",
+      "Daireseldir",
       "Çizgi yoktur",
       "Yalnız kuzeyde"
     ],
@@ -254499,7 +254499,7 @@
       "Sarım sayısı ve akımla",
       "Sesle",
       "Havayla",
-      "Sıcaklıkla yalnız"
+      "Sıcaklıkla"
     ],
     "answer": 1,
     "explanation": "Elektromıknatısın gücü, bobinin sarım sayısı ve içinden geçen akım artırılarak artar."
@@ -254796,10 +254796,10 @@
     "q": "Gaz basıncı neden oluşur?",
     "options": [
       "Moleküllerin kap çeperine çarpmasından",
-      "Isıdan yalnız",
+      "Isıdan",
       "Yer çekiminden",
       "Renkten",
-      "Kütleden yalnız"
+      "Kütleden"
     ],
     "answer": 0,
     "explanation": "Gaz basıncı, gaz moleküllerinin sürekli hareket edip kabın çeperlerine çarpmasından oluşur."
@@ -254828,7 +254828,7 @@
       "Osmozla",
       "Fermantasyonla",
       "Mayozla",
-      "Eşeysiz yalnız",
+      "Eşeysiz",
       "Mitoz bölünmelerle"
     ],
     "answer": 4,
@@ -255440,7 +255440,7 @@
     "topic": "Biyoloji",
     "q": "Bir hücreden başlayan çok hücreli canlının gelişmesi hangi bölünmeyle olur?",
     "options": [
-      "Amitoz yalnız",
+      "Amitoz",
       "Mitoz",
       "Mayoz",
       "Fermantasyon",
@@ -255546,7 +255546,7 @@
     "q": "Tohumun dağılmasında rolü olan etken hangisidir?",
     "options": [
       "Toprak",
-      "Işık yalnız",
+      "Işık",
       "Karanlık",
       "Rüzgar",
       "Gece"
@@ -255651,9 +255651,9 @@
     "q": "Tuz suda çözündüğünde hangi tanecikler oluşur?",
     "options": [
       "İyonlar",
-      "Elektronlar yalnız",
-      "Protonlar yalnız",
-      "Atomlar yalnız",
+      "Elektronlar",
+      "Protonlar",
+      "Atomlar",
       "Moleküller"
     ],
     "answer": 0,
@@ -255816,7 +255816,7 @@
     "q": "Metaller için hangisi doğrudur?",
     "options": [
       "Tel ve levha haline getirilebilir",
-      "Mat görünür yalnız",
+      "Mat görünür",
       "Elektriği iletmez",
       "Yalıtkandır",
       "Kırılgandır"
@@ -255864,7 +255864,7 @@
       "Frekansa",
       "Renge",
       "Genliğe",
-      "Ortama yalnız"
+      "Ortama"
     ],
     "answer": 3,
     "explanation": "Sesin şiddeti (güçlü-zayıf), ses kaynağının titreşim genliğine bağlıdır."
@@ -255997,7 +255997,7 @@
     "options": [
       "Tam yansıma",
       "Girişim",
-      "Kırılma yalnız",
+      "Kırılma",
       "Dağılma",
       "Soğurulma"
     ],
@@ -256085,7 +256085,7 @@
     "topic": "Fizik",
     "q": "Bir cisme etki eden net kuvvet 0 ise cisim nasıl hareket eder?",
     "options": [
-      "Döner yalnız",
+      "Döner",
       "Sabit hızla veya durur",
       "Hızlanır",
       "Yön değiştirir",
@@ -256506,7 +256506,7 @@
     "q": "Balıklar solunumu hangi organla yapar?",
     "options": [
       "Akciğer",
-      "Deri yalnız",
+      "Deri",
       "Kese",
       "Trake",
       "Solungaç"
@@ -256524,7 +256524,7 @@
       "Nimf",
       "Pupa",
       "İribaş",
-      "Larva yalnız"
+      "Larva"
     ],
     "answer": 3,
     "explanation": "Kurbağa yavrusuna iribaş denir. İribaş başkalaşım geçirerek yetişkin kurbağa olur."
@@ -256551,7 +256551,7 @@
     "q": "Hangi canlı grubu fotosentez yapar?",
     "options": [
       "Algler",
-      "Bakteri yalnız",
+      "Bakteri",
       "Hayvanlar",
       "Mantarlar",
       "Virüsler"
@@ -256612,8 +256612,8 @@
     "options": [
       "Rengiyle",
       "Şekliyle",
-      "Kütlesiyle yalnız",
-      "Hacmiyle yalnız",
+      "Kütlesiyle",
+      "Hacmiyle",
       "Bağların kırılıp oluşmasıyla"
     ],
     "answer": 4,
@@ -256658,7 +256658,7 @@
       "Çözünmeyen katı",
       "Gaz",
       "Işık",
-      "Sıvı yalnız",
+      "Sıvı",
       "Radyasyon"
     ],
     "answer": 0,
@@ -257616,7 +257616,7 @@
     "q": "Hangisi çözünme olayında gerçekleşir?",
     "options": [
       "Taneciklerin dağılması",
-      "Renk kaybı yalnız",
+      "Renk kaybı",
       "Yeni atom oluşması",
       "Çekirdek bozulması",
       "Kütle kaybı"
@@ -259805,7 +259805,7 @@
     "topic": "Fizik",
     "q": "Sürtünme kuvveti hangisine bağlıdır?",
     "options": [
-      "Sıcaklık yalnız",
+      "Sıcaklık",
       "Yüzey alanı",
       "Yüzeyin cinsi ve normal kuvvet",
       "Hız",
@@ -260061,7 +260061,7 @@
     "q": "Aktif taşımada ne gereklidir?",
     "options": [
       "Su",
-      "Oksijen yalnız",
+      "Oksijen",
       "Işık",
       "Tuz",
       "ATP"
@@ -260541,7 +260541,7 @@
     "q": "Çarpışmalarda hangi büyüklük korunur?",
     "options": [
       "Hacim",
-      "Kütle yalnız",
+      "Kütle",
       "Sıcaklık",
       "Momentum",
       "Hız"
@@ -260765,7 +260765,7 @@
     "topic": "Biyoloji",
     "q": "Antibiyotik hangi canlılara karşı etkilidir?",
     "options": [
-      "Mantar yalnız",
+      "Mantar",
       "Bakteriler",
       "Virüsler",
       "Hepsi",
@@ -262132,9 +262132,9 @@
     "options": [
       "Sıcaklık ve yüzey alanı",
       "Hacim",
-      "Kütle yalnız",
+      "Kütle",
       "Renk",
-      "Kap şekli yalnız"
+      "Kap şekli"
     ],
     "answer": 0,
     "explanation": "Sıcaklık artar."
@@ -262581,7 +262581,7 @@
     "q": "Sert suyun içinde hangi iyonlar bulunur?",
     "options": [
       "K+",
-      "Cl- yalnız",
+      "Cl-",
       "Ca2+ ve Mg2+",
       "Na+",
       "H+"
@@ -263225,7 +263225,7 @@
     "topic": "Biyoloji",
     "q": "Vücut sıcaklığı nasıl dengelenir?",
     "options": [
-      "Koşarak yalnız",
+      "Koşarak",
       "Susuz kalarak",
       "Terleme ve titreme ile",
       "Aç kalarak",
@@ -263947,7 +263947,7 @@
     "options": [
       "Tomurcuk",
       "Sporla",
-      "Bölünme yalnız",
+      "Bölünme",
       "Tohumla",
       "Aşıyla"
     ],
@@ -264338,7 +264338,7 @@
       "Rüzgar",
       "Dalga",
       "Ay'ın çekimi",
-      "Güneş ışığı yalnız",
+      "Güneş ışığı",
       "Yağış"
     ],
     "answer": 2,
@@ -264605,11 +264605,11 @@
     "topic": "Biyoloji",
     "q": "Hangi sistem vücut sıvısı dengesini düzenler?",
     "options": [
-      "Dolaşım yalnız",
+      "Dolaşım",
       "Sindirim",
       "Boşaltım sistemi",
       "Solunum",
-      "Sinir yalnız"
+      "Sinir"
     ],
     "answer": 2,
     "explanation": "Vücut sıvısı dengesini boşaltım sistemi düzenler."
@@ -265642,7 +265642,7 @@
     "options": [
       "NH3",
       "N2",
-      "NH4OH yalnız",
+      "NH4OH",
       "NO2",
       "N2O"
     ],
@@ -265718,7 +265718,7 @@
       "Hacim",
       "Isı",
       "Işık",
-      "Ses yalnız",
+      "Ses",
       "Kütle"
     ],
     "answer": 1,
@@ -265805,8 +265805,8 @@
     "topic": "Fizik",
     "q": "Termos bardak ısıyı nasıl korur?",
     "options": [
-      "Kapak yalnız",
-      "Kalın cam yalnız",
+      "Kapak",
+      "Kalın cam",
       "Su",
       "Metal",
       "Boşluk ve yansıtıcı yüzey"
@@ -266469,7 +266469,7 @@
       "Kaynatmadan",
       "Çözünen eklenerek",
       "Soğutarak",
-      "Karıştırarak yalnız"
+      "Karıştırarak"
     ],
     "answer": 2,
     "explanation": "Çözünen madde eklendikçe derişim artar; su eklemek derişimi azaltır."
@@ -266543,7 +266543,7 @@
       "Östrojen",
       "Glukagon",
       "Tiroksin",
-      "Adrenalin yalnız",
+      "Adrenalin",
       "İnsülin"
     ],
     "answer": 1,
@@ -266978,7 +266978,7 @@
       "Mum",
       "Steroit",
       "Fosfolipit",
-      "Kolesterol yalnız",
+      "Kolesterol",
       "Trigliserit"
     ],
     "answer": 2,
@@ -267051,7 +267051,7 @@
     "q": "Tükürükte bulunan ve nişastayı sindiren enzim hangisidir?",
     "options": [
       "Amilaz",
-      "Maltaz yalnız",
+      "Maltaz",
       "Pepsin",
       "Lipaz",
       "Tripsin"
@@ -267277,7 +267277,7 @@
     "options": [
       "Kitin",
       "Pektin",
-      "Kitosan yalnız",
+      "Kitosan",
       "Lignin",
       "Selüloz"
     ],
@@ -267427,7 +267427,7 @@
     "options": [
       "Yoğunluk",
       "Basınç",
-      "Ağırlık yalnız",
+      "Ağırlık",
       "Hacim",
       "Kütle"
     ],
@@ -267621,7 +267621,7 @@
     "q": "Kalbin sağ yarısında hangi kan bulunur?",
     "options": [
       "Karışık kan",
-      "Plazma yalnız",
+      "Plazma",
       "Temiz kan",
       "Kirli kan",
       "Lenf"
@@ -267668,7 +267668,7 @@
       "Böbrek",
       "Dalak",
       "Beyin",
-      "Omurilik soğanı yalnız",
+      "Omurilik soğanı",
       "Kas"
     ],
     "answer": 2,
@@ -268086,7 +268086,7 @@
     "q": "Cam hangi maddeden başlıca yapılır?",
     "options": [
       "Demir oksit",
-      "Alüminyum oksit yalnız",
+      "Alüminyum oksit",
       "Sodyum klorür",
       "Kalsiyum klorür",
       "Silisyum dioksit"
@@ -268449,7 +268449,7 @@
       "Kommensalizm",
       "Rekabet",
       "Parazitlik",
-      "Simbiyoz yalnız"
+      "Simbiyoz"
     ],
     "answer": 3,
     "explanation": "Bir canlının yararlanıp diğerinin zarar gördüğü ilişki parazitliktir. Mutualizmde iki taraf da yarar görür."
@@ -268505,7 +268505,7 @@
     "topic": "Biyoloji",
     "q": "Çölde yaşayan bir bitkinin uyumu hangisidir?",
     "options": [
-      "Sığ kök yalnız",
+      "Sığ kök",
       "Su depolayan gövde",
       "İnce kutikula",
       "Geniş yaprak",
@@ -268524,7 +268524,7 @@
       "Hormon",
       "Mutasyon",
       "Bakteri",
-      "Doğal antikor yalnız"
+      "Doğal antikor"
     ],
     "answer": 0,
     "explanation": "Hafıza hücreleri."
@@ -268838,7 +268838,7 @@
       "Fosfor",
       "Demir",
       "Fransiyum",
-      "Fermiyum yalnız",
+      "Fermiyum",
       "Flor"
     ],
     "answer": 1,
@@ -269032,7 +269032,7 @@
     "options": [
       "1000",
       "110",
-      "380 yalnız",
+      "380",
       "12",
       "220"
     ],
@@ -269135,7 +269135,7 @@
     "topic": "Biyoloji",
     "q": "Endoplazmik retikulumun ribozomlu türü neyi sentezler?",
     "options": [
-      "Yağ yalnız",
+      "Yağ",
       "Nişasta",
       "Mineral",
       "Vitamin",
@@ -269360,7 +269360,7 @@
     "topic": "Biyoloji",
     "q": "Hemofili kalıtımı nasıl taşınır?",
     "options": [
-      "Mitokondriyal yalnız",
+      "Mitokondriyal",
       "Otozomal baskın",
       "X'e bağlı çekinik",
       "Y'ye bağlı",
@@ -269423,7 +269423,7 @@
       "Katmanlarda",
       "Protonda",
       "Çekirdekte",
-      "Bağlarda yalnız",
+      "Bağlarda",
       "Nötronda"
     ],
     "answer": 0,
@@ -269540,7 +269540,7 @@
     "topic": "Kimya",
     "q": "Suyun kaynama noktasının yüksek olmasının nedeni nedir?",
     "options": [
-      "Kovalent yalnız",
+      "Kovalent",
       "İyonik bağ",
       "London",
       "Metalik bağ",
@@ -269872,7 +269872,7 @@
     "options": [
       "Hıza her zaman",
       "Yüzey cinsi ve normal kuvvete",
-      "Sıcaklığa yalnız",
+      "Sıcaklığa",
       "Hacime",
       "Renge"
     ],
@@ -270278,7 +270278,7 @@
       "Yağ",
       "Nem ve oksijen",
       "Vakum",
-      "Soğuk yalnız",
+      "Soğuk",
       "Kuruluk"
     ],
     "answer": 1,
@@ -270292,7 +270292,7 @@
     "options": [
       "Bakır kaplama",
       "Altın kaplama",
-      "Boya yalnız",
+      "Boya",
       "Çinko kaplama",
       "Plastik"
     ],
@@ -270324,7 +270324,7 @@
       "Gümüş",
       "Platin",
       "Altın",
-      "Bakır yalnız"
+      "Bakır"
     ],
     "answer": 0,
     "explanation": "Kurşun-asit akülerinde elektrot olarak kurşun kullanılır."
@@ -270335,7 +270335,7 @@
     "topic": "Kimya",
     "q": "Plastiklerin ana hammaddesi nedir?",
     "options": [
-      "Kömür yalnız",
+      "Kömür",
       "Petrol",
       "Kum",
       "Tuz",
@@ -270504,7 +270504,7 @@
       "Tam yansıma",
       "Kırınım",
       "Saçılma",
-      "Kırılma yalnız"
+      "Kırılma"
     ],
     "answer": 1,
     "explanation": "Işık iletimi."
@@ -270519,7 +270519,7 @@
       "Iraksak",
       "Yakınsak (ince kenarlı)",
       "Düz",
-      "Çukur yalnız"
+      "Çukur"
     ],
     "answer": 2,
     "explanation": "Dışbükey mercek."
@@ -270579,7 +270579,7 @@
       "Direnç",
       "Ses",
       "İndüksiyon akımı",
-      "Isı yalnız"
+      "Isı"
     ],
     "answer": 3,
     "explanation": "Manyetik alan içinde hareket eden iletkende indüksiyon akımı oluşur (Faraday yasası)."
@@ -270592,7 +270592,7 @@
     "options": [
       "Direnci",
       "Kütleyi",
-      "Frekansı yalnız",
+      "Frekansı",
       "Alternatif gerilimi",
       "Doğru akımı"
     ],
@@ -270892,8 +270892,8 @@
     "options": [
       "Mide ve bağırsak",
       "Bacak kası",
-      "Kalp yalnız",
-      "Diyafram yalnız",
+      "Kalp",
+      "Diyafram",
       "Biceps"
     ],
     "answer": 0,
@@ -270982,7 +270982,7 @@
     "options": [
       "Hormon salgılamamak",
       "Bebeği ısıtmak",
-      "Kan yapmak yalnız",
+      "Kan yapmak",
       "Süt üretmek",
       "Anne ve bebek arasında madde alışverişi"
     ],
@@ -271508,7 +271508,7 @@
       "ATP",
       "Oksijen",
       "Su",
-      "Glikoz yalnız",
+      "Glikoz",
       "Tuz"
     ],
     "answer": 0,
@@ -271717,7 +271717,7 @@
     "options": [
       "Beyaz",
       "Sarı",
-      "Turuncu yalnız",
+      "Turuncu",
       "Yeşil",
       "Kırmızı ve mavi (soğurur)"
     ],
@@ -271731,7 +271731,7 @@
     "q": "Kemosentez yapan canlılar neyi kullanır?",
     "options": [
       "Ses",
-      "Isı yalnız",
+      "Isı",
       "Güneş",
       "Kimyasal enerji",
       "Elektrik"
@@ -272378,7 +272378,7 @@
       "Uyarıları iletmek",
       "Besin depolamak",
       "Destek",
-      "Hormon yapmak yalnız",
+      "Hormon yapmak",
       "Gaz taşımak"
     ],
     "answer": 0,
@@ -272510,8 +272510,8 @@
     "topic": "Biyoloji",
     "q": "Bakterilerde genetik madde nasıl bulunur?",
     "options": [
-      "Doğrusal kromozom yalnız",
-      "RNA yalnız",
+      "Doğrusal kromozom",
+      "RNA",
       "Halkasal DNA",
       "Protein",
       "Zarla çevrili çekirdek"
@@ -272976,7 +272976,7 @@
     "q": "Kanda CO2 çoğunlukla hangi biçimde taşınır?",
     "options": [
       "Glikoz",
-      "Hemoglobine bağlı yalnız",
+      "Hemoglobine bağlı",
       "Bikarbonat iyonu",
       "Serbest gaz",
       "Üre"
@@ -273905,7 +273905,7 @@
     "topic": "Biyoloji",
     "q": "Erozyon nedir?",
     "options": [
-      "Rüzgar yalnız",
+      "Rüzgar",
       "Tohum",
       "Yağış",
       "Toprağın oluşması",
@@ -276683,7 +276683,7 @@
       "Süzme",
       "Eleme",
       "Mıknatıs",
-      "Damıtma yalnız",
+      "Damıtma",
       "Ayırma hunisi"
     ],
     "answer": 4,
@@ -278049,7 +278049,7 @@
       "Testis",
       "Üreter",
       "Prostat",
-      "Epididim yalnız"
+      "Epididim"
     ],
     "answer": 1,
     "explanation": "Seminifer tüpler."
@@ -278077,7 +278077,7 @@
     "options": [
       "Plasenta",
       "Rahim ağzı",
-      "Göbek yalnız",
+      "Göbek",
       "Amniyon",
       "Yumurtalık"
     ],
@@ -279035,10 +279035,10 @@
     "topic": "Fizik",
     "q": "Elektrik yükleri arasındaki kuvvet neye bağlıdır?",
     "options": [
-      "Hıza yalnız",
+      "Hıza",
       "Sıcaklığa",
       "Renge",
-      "Kütleye yalnız",
+      "Kütleye",
       "Yüklerin büyüklüğüne ve uzaklığa"
     ],
     "answer": 4,
@@ -279144,7 +279144,7 @@
       "Yağ",
       "Glikoz ve oksijen",
       "Protein",
-      "Nişasta yalnız"
+      "Nişasta"
     ],
     "answer": 2,
     "explanation": "Fotosentezde CO2 ve sudan glikoz ve oksijen oluşur."
@@ -279275,8 +279275,8 @@
     "topic": "Kimya",
     "q": "Kimyasal denklemin denkleştirilmesinde neyi korumalıyız?",
     "options": [
-      "Mol sayısını yalnız",
-      "Toplam kütleyi yalnız",
+      "Mol sayısını",
+      "Toplam kütleyi",
       "Sıcaklık",
       "Renk",
       "Her elementin atom sayısını"
@@ -279486,7 +279486,7 @@
     "q": "Çökelme tepkimesi nedir?",
     "options": [
       "Isı",
-      "Renk değişimi yalnız",
+      "Renk değişimi",
       "Işık",
       "Gaz çıkması",
       "Çözünmeyen katı oluşması"
@@ -279652,7 +279652,7 @@
     "options": [
       "Zar",
       "Yağ",
-      "Kas yalnız",
+      "Kas",
       "Kıkırdak halkalar",
       "Kemik"
     ],
@@ -280100,7 +280100,7 @@
     "topic": "Kimya",
     "q": "Asit yağmurlarının nedeni hangi gazlardır?",
     "options": [
-      "N2 yalnız",
+      "N2",
       "H2 ve He",
       "Ar ve Kr",
       "He ve Ne",
@@ -280747,7 +280747,7 @@
     "options": [
       "Yer çekimi",
       "Elektrik",
-      "Manyetik alan yalnız",
+      "Manyetik alan",
       "Isı yayılımı",
       "Ses"
     ],
@@ -280824,7 +280824,7 @@
       "Yansıttığı ışığa",
       "Kütlesine",
       "Yoğunluğuna",
-      "Sıcaklığına yalnız"
+      "Sıcaklığına"
     ],
     "answer": 1,
     "explanation": "Seçici yansıtma."
@@ -281391,7 +281391,7 @@
     "q": "Lewis formülünde noktalar neyi gösterir?",
     "options": [
       "Değerlik elektronlarını",
-      "Yükü yalnız",
+      "Yükü",
       "Protonları",
       "Kütleyi",
       "Nötronları"
@@ -281498,7 +281498,7 @@
       "Toprağa",
       "Hiç",
       "Paralel",
-      "Karışık yalnız",
+      "Karışık",
       "Seri"
     ],
     "answer": 2,
@@ -281676,7 +281676,7 @@
     "q": "Rekabet nedir?",
     "options": [
       "Hiçbiri",
-      "Avcılık yalnız",
+      "Avcılık",
       "Bir canlının yararlanması",
       "Aynı kaynak için canlıların yarışması",
       "Karşılıklı yarar"
@@ -281918,8 +281918,8 @@
       "Renk",
       "Çözünen madde miktarı",
       "Işık",
-      "Yoğunluk yalnız",
-      "Kütle yalnız"
+      "Yoğunluk",
+      "Kütle"
     ],
     "answer": 1,
     "explanation": "Kaynama noktası yükselmesi, çözünen madde miktarına (tanecik sayısına) bağlıdır."
@@ -282305,7 +282305,7 @@
     "topic": "Biyoloji",
     "q": "Tükürükte bulunan enzim hangisidir?",
     "options": [
-      "Maltaz yalnız",
+      "Maltaz",
       "Lipaz",
       "Pepsin",
       "Tripsin",
@@ -282503,7 +282503,7 @@
       "Vücut ısısını düzenlemek",
       "Hormon üretmek",
       "Sindirim",
-      "Gaz alışverişi yalnız",
+      "Gaz alışverişi",
       "Kan yapmak"
     ],
     "answer": 0,
@@ -282785,7 +282785,7 @@
     "topic": "Kimya",
     "q": "Pozitif yüklü atom altı tanecik hangisidir?",
     "options": [
-      "Kuark yalnız",
+      "Kuark",
       "Nötron",
       "Elektron",
       "Proton",
@@ -282894,7 +282894,7 @@
       "Akyuvarlar",
       "Safra",
       "Alyuvarlar",
-      "Plazma proteinleri yalnız"
+      "Plazma proteinleri"
     ],
     "answer": 0,
     "explanation": "Trombositler."
@@ -283070,7 +283070,7 @@
     "topic": "Fizik",
     "q": "Suyun kaldırma kuvveti neye eşittir?",
     "options": [
-      "Cismin hacmine yalnız",
+      "Cismin hacmine",
       "Cismin kütlesine",
       "Sıvı sıcaklığına",
       "Taşırdığı sıvının ağırlığına",
@@ -283164,7 +283164,7 @@
       "Değerlik elektronları",
       "Nötronlar",
       "Foton",
-      "Çekirdek yükü yalnız"
+      "Çekirdek yükü"
     ],
     "answer": 1,
     "explanation": "Atomun kimyasal özelliklerini değerlik (son katman) elektronları belirler."
@@ -283554,7 +283554,7 @@
       "Gümüş",
       "Demir",
       "Kurşun",
-      "Alüminyum yalnız"
+      "Alüminyum"
     ],
     "answer": 1,
     "explanation": "Bakırdan da iyi."
@@ -283957,7 +283957,7 @@
     "options": [
       "Kıl",
       "Salgı",
-      "Kabuk yalnız",
+      "Kabuk",
       "Pullar",
       "Tüy"
     ],
@@ -284183,7 +284183,7 @@
       "Işıkla",
       "Sürtünme ile elektriklenme",
       "Suyla",
-      "Rüzgârla yalnız",
+      "Rüzgârla",
       "Sesle"
     ],
     "answer": 1,
@@ -284451,7 +284451,7 @@
     "q": "Enzimler hangi etkenlerden etkilenir?",
     "options": [
       "Kütle",
-      "Işık yalnız",
+      "Işık",
       "Sıcaklık ve pH",
       "Renk",
       "Ses"
@@ -284602,9 +284602,9 @@
     "options": [
       "Otomatik",
       "İstemsiz",
-      "Refleks yalnız",
+      "Refleks",
       "İstemli",
-      "Hormonla yalnız"
+      "Hormonla"
     ],
     "answer": 3,
     "explanation": "İskelet kasları çizgilidir ve istemli çalışır."
@@ -284709,7 +284709,7 @@
       "Modifikasyon",
       "Tek alelli",
       "Eşeye bağlı",
-      "Yarı baskınlık yalnız"
+      "Yarı baskınlık"
     ],
     "answer": 0,
     "explanation": "Kan grupları (A, B, 0) üç alelle belirlenir; bu çok alelli kalıtımdır."
@@ -285547,8 +285547,8 @@
     "options": [
       "Tuz",
       "Kireç taşı ve kil",
-      "Kum yalnız",
-      "Alçı yalnız",
+      "Kum",
+      "Alçı",
       "Şeker"
     ],
     "answer": 1,
@@ -285983,7 +285983,7 @@
       "Işığın kırılmasını",
       "Isıyı",
       "Manyetizmayı",
-      "Radyo dalgasını yalnız",
+      "Radyo dalgasını",
       "Sesin yansımasını"
     ],
     "answer": 4,
@@ -286104,7 +286104,7 @@
       "Atom numarasını",
       "Nötron sayısını",
       "Kütle numarasını",
-      "Yarıçapı yalnız"
+      "Yarıçapı"
     ],
     "answer": 0,
     "explanation": "Değerlik elektron sayısı atomun kimyasal özelliklerini belirler."
@@ -286236,7 +286236,7 @@
     "q": "Bitki hormonu olan oksin neyi sağlar?",
     "options": [
       "Terlemeyi",
-      "Çiçeklenmeyi yalnız",
+      "Çiçeklenmeyi",
       "Büyüme ve uzamayı",
       "Çimlenmeyi durdurmayı",
       "Solunumu"
@@ -286280,7 +286280,7 @@
     "topic": "Biyoloji",
     "q": "Rejenerasyon (yenilenme) hangi canlıda belirgindir?",
     "options": [
-      "Balık yalnız",
+      "Balık",
       "Planarya",
       "Kuş",
       "At",
@@ -286296,7 +286296,7 @@
     "q": "Hayvanlarda dış döllenme nerede görülür?",
     "options": [
       "Kuşlarda",
-      "Böceklerde yalnız",
+      "Böceklerde",
       "Memelilerde",
       "Balıklarda",
       "Sürüngenlerde"
@@ -286359,7 +286359,7 @@
       "Kan hücrelerinin depolanması ve yıkımı",
       "Gaz alışverişi",
       "İdrar oluşumu",
-      "Hormon üretimi yalnız"
+      "Hormon üretimi"
     ],
     "answer": 1,
     "explanation": "Yaşlı alyuvar."
@@ -286462,7 +286462,7 @@
     "options": [
       "İp uzunluğuna",
       "Hacmine",
-      "Genliğe yalnız",
+      "Genliğe",
       "Rengine",
       "Kütleye"
     ],
@@ -286538,7 +286538,7 @@
       "Kinetik enerjiden",
       "Isı enerjisinden",
       "Nükleer enerjiden",
-      "Potansiyel enerjiden yalnız",
+      "Potansiyel enerjiden",
       "Kimyasal enerjiden"
     ],
     "answer": 0,
@@ -286613,7 +286613,7 @@
       "Metalik bağlar",
       "Hidrojen bağları",
       "İyonik bağlar",
-      "Yer çekimi yalnız",
+      "Yer çekimi",
       "Nükleer kuvvet"
     ],
     "answer": 1,
@@ -287226,8 +287226,8 @@
     "q": "Süzme ile ne ayrılır?",
     "options": [
       "Katı-sıvı karışımı",
-      "Katı-katı yalnız",
-      "Sıvı-sıvı yalnız",
+      "Katı-katı",
+      "Sıvı-sıvı",
       "Gaz-gaz",
       "Alaşım"
     ],
@@ -287979,7 +287979,7 @@
       "Kovalent bağ",
       "Hidrojen bağı",
       "Metalik bağ",
-      "Van der Waals yalnız"
+      "Van der Waals"
     ],
     "answer": 1,
     "explanation": "O2 molekülünde iki ametal atomu elektron ortaklaşır; bağ kovalenttir."
@@ -288305,7 +288305,7 @@
     "topic": "Fizik",
     "q": "Mikrodalga fırın hangi ışımayı kullanır?",
     "options": [
-      "Radyo yalnız",
+      "Radyo",
       "Mor ötesi",
       "Mikrodalga",
       "X ışını",
@@ -288548,7 +288548,7 @@
       "Enerji harcanır",
       "Enerji açığa çıkar",
       "Değişmez",
-      "Artar yalnız",
+      "Artar",
       "Sıfır"
     ],
     "answer": 0,
@@ -288564,7 +288564,7 @@
       "Değişmez",
       "Enerji açığa çıkar",
       "Sıfır",
-      "Azalır yalnız"
+      "Azalır"
     ],
     "answer": 2,
     "explanation": "Kimyasal bağlar oluşurken enerji açığa çıkar."
@@ -288800,7 +288800,7 @@
     "topic": "Biyoloji",
     "q": "Kutup ayısının kalın yağ tabakası neye yarar?",
     "options": [
-      "Yüzme yalnız",
+      "Yüzme",
       "Su depolama",
       "Soğuktan korunma",
       "Görme",
@@ -289104,7 +289104,7 @@
       "Isı",
       "Toprak",
       "Rüzgâr",
-      "Işık yalnız"
+      "Işık"
     ],
     "answer": 1,
     "explanation": "Yanıcı, yakıcı, ısı."
@@ -289146,7 +289146,7 @@
     "q": "Kömür sobası zehirlenmesine hangi gaz neden olur?",
     "options": [
       "Karbonmonoksit",
-      "CO2 yalnız",
+      "CO2",
       "Azot",
       "Oksijen",
       "Hidrojen"
@@ -291292,7 +291292,7 @@
     "options": [
       "Gözenekle",
       "Akciğerle",
-      "Trake ile yalnız",
+      "Trake ile",
       "Solungaçla",
       "Deriyle"
     ],
@@ -291470,7 +291470,7 @@
     "topic": "Kimya",
     "q": "Plastiklerin ana hammaddesi hangisidir?",
     "options": [
-      "Kömür yalnız",
+      "Kömür",
       "Petrol",
       "Demir",
       "Kum",
@@ -291487,7 +291487,7 @@
     "options": [
       "Alçı",
       "Kum (silis)",
-      "Kireç yalnız",
+      "Kireç",
       "Demir",
       "Kil"
     ],
@@ -291503,7 +291503,7 @@
       "Kireç taşı ve kil",
       "Kömür",
       "Tuz",
-      "Kum yalnız",
+      "Kum",
       "Petrol"
     ],
     "answer": 0,
@@ -291533,7 +291533,7 @@
       "Benzin",
       "Sirke",
       "Metan",
-      "Aseton yalnız",
+      "Aseton",
       "Alkol"
     ],
     "answer": 4,
@@ -291788,7 +291788,7 @@
       "Mayoz",
       "Sporla",
       "Tomurcuklanma",
-      "Döllenme yalnız",
+      "Döllenme",
       "Tozlaşma"
     ],
     "answer": 2,
@@ -291879,7 +291879,7 @@
       "Keratin",
       "Hemoglobin",
       "Klorofil",
-      "Karoten yalnız"
+      "Karoten"
     ],
     "answer": 3,
     "explanation": "Kloroplastta."
@@ -292461,7 +292461,7 @@
     "q": "Benzinin ana kaynağı nedir?",
     "options": [
       "Ham petrol",
-      "Kömür yalnız",
+      "Kömür",
       "Su",
       "Odun",
       "Kum"
@@ -292523,7 +292523,7 @@
       "Dekantasyon",
       "Mıknatısla",
       "Süzme",
-      "Eleme yalnız",
+      "Eleme",
       "Damıtma"
     ],
     "answer": 1,
@@ -292580,7 +292580,7 @@
     "topic": "Fizik",
     "q": "Cisimlerin rengini ne belirler?",
     "options": [
-      "Soğurdukları ışık yalnız",
+      "Soğurdukları ışık",
       "Hızları",
       "Yoğunlukları",
       "Yansıttıkları ışık",
@@ -292625,7 +292625,7 @@
     "topic": "Fizik",
     "q": "Saydam cisim ne yapar?",
     "options": [
-      "Işığı yansıtır yalnız",
+      "Işığı yansıtır",
       "Işığı soğurur",
       "Işık üretir",
       "Işığı geçirir",
@@ -292882,7 +292882,7 @@
     "options": [
       "Rahim",
       "Over",
-      "Plasenta yalnız",
+      "Plasenta",
       "Tüp",
       "Mesane"
     ],
@@ -292989,7 +292989,7 @@
       "Mayoz",
       "Mutasyon",
       "Replikasyon",
-      "Modifikasyon yalnız"
+      "Modifikasyon"
     ],
     "answer": 0,
     "explanation": "Canlıların çevreye uyum sağlamasına adaptasyon denir."
@@ -293018,7 +293018,7 @@
       "Oksijeni",
       "Atık ve kaynak tüketimini",
       "Işığı",
-      "Suyu yalnız",
+      "Suyu",
       "Nüfusu"
     ],
     "answer": 1,
@@ -293166,7 +293166,7 @@
     "q": "Bileşke kuvvet sıfırsa cisim nasıldır?",
     "options": [
       "Yavaşlar",
-      "Döner yalnız",
+      "Döner",
       "Dengededir",
       "İvmelenir",
       "Hızlanır"
@@ -293480,7 +293480,7 @@
     "topic": "Biyoloji",
     "q": "Kemik, kıkırdak ve kan hangi doku grubundandır?",
     "options": [
-      "Yağ yalnız",
+      "Yağ",
       "Kas",
       "Sinir",
       "Bağ doku",
@@ -293528,7 +293528,7 @@
       "Beyin - kas",
       "Motor - duyu",
       "Kas - beyin",
-      "Duyu - beyin yalnız",
+      "Duyu - beyin",
       "Duyu nöronu - omurilik - motor nöron"
     ],
     "answer": 4,
@@ -294125,8 +294125,8 @@
     "topic": "Biyoloji",
     "q": "İnsan nefes verirken ne çıkarır?",
     "options": [
-      "Oksijen yalnız",
-      "Azot yalnız",
+      "Oksijen",
+      "Azot",
       "Karbondioksit",
       "Hidrojen",
       "Metan"
@@ -294188,7 +294188,7 @@
       "Kan taşır",
       "Besin taşır",
       "Havayı akciğere taşır",
-      "Ses yapar yalnız",
+      "Ses yapar",
       "Hormon salgılar"
     ],
     "answer": 2,
@@ -295176,7 +295176,7 @@
     "q": "Süt neden bozulur?",
     "options": [
       "Su",
-      "Sıcaklık yalnız",
+      "Sıcaklık",
       "Işık",
       "Mikroorganizmalar",
       "Rüzgâr"
@@ -295207,7 +295207,7 @@
     "options": [
       "Mikrop gelişimini engeller",
       "Renk verir",
-      "Tat verir yalnız",
+      "Tat verir",
       "Pahalıdır",
       "Kokar"
     ],
@@ -295282,7 +295282,7 @@
     "options": [
       "Azot fikseli bakteriler",
       "Mantarlar",
-      "Algler yalnız",
+      "Algler",
       "Alyuvarlar",
       "Virüsler"
     ],
@@ -300081,7 +300081,7 @@
     "q": "Yolların buzlanmasını önlemek için ne serpilir?",
     "options": [
       "Tuz",
-      "Kum yalnız",
+      "Kum",
       "Su",
       "Un",
       "Şeker"
@@ -300698,7 +300698,7 @@
       "Depolama",
       "Sindirim",
       "Hareket",
-      "Savunma yalnız",
+      "Savunma",
       "Enerji"
     ],
     "answer": 2,
@@ -301041,7 +301041,7 @@
     "q": "Yağ hangi çözücüde çözünür?",
     "options": [
       "Su",
-      "Alkol yalnız",
+      "Alkol",
       "Benzin",
       "Asit",
       "Tuzlu su"
@@ -301312,7 +301312,7 @@
     "options": [
       "Vakum",
       "Hava",
-      "Su yalnız",
+      "Su",
       "Boşluk",
       "Cam"
     ],
@@ -301430,7 +301430,7 @@
     "topic": "Fizik",
     "q": "Uzaktan kumanda hangi ışını kullanır?",
     "options": [
-      "Radyo yalnız",
+      "Radyo",
       "Morötesi",
       "X",
       "Gama",
@@ -301596,7 +301596,7 @@
     "q": "Fosiller neyi kanıtlar?",
     "options": [
       "Yalnız ağaç",
-      "İklim yalnız",
+      "İklim",
       "Okyanus",
       "Canlıların geçmişte yaşadığını",
       "Hava durumu"
@@ -302122,8 +302122,8 @@
     "options": [
       "Renk",
       "Koku",
-      "Kütle yalnız",
-      "Şekil yalnız",
+      "Kütle",
+      "Şekil",
       "Taneciklerin hareket serbestliği"
     ],
     "answer": 4,
@@ -302286,10 +302286,10 @@
     "q": "Statik sürtünme kuvveti hangi durumda vardır?",
     "options": [
       "Uçarken",
-      "Dönerken yalnız",
+      "Dönerken",
       "Hiç",
       "Cisim durgunken",
-      "Hareket ederken yalnız"
+      "Hareket ederken"
     ],
     "answer": 3,
     "explanation": "Hareketi başlatmayı zorlaştırır."
@@ -302303,7 +302303,7 @@
       "Havadayken",
       "Cisim hareket ederken",
       "Hiç",
-      "Uçarken yalnız",
+      "Uçarken",
       "Duruyorken"
     ],
     "answer": 1,
@@ -302720,7 +302720,7 @@
     "topic": "Biyoloji",
     "q": "Kalp atışı kontrolünü sağlayan sinir sistemi bölümü hangisidir?",
     "options": [
-      "Çevresel yalnız",
+      "Çevresel",
       "Omurilik",
       "Merkezi",
       "Otonom sinir sistemi",
@@ -303215,7 +303215,7 @@
     "topic": "Kimya",
     "q": "Geri dönüşümü en kolay maddelerden biri hangisidir?",
     "options": [
-      "Plastik yalnız",
+      "Plastik",
       "Cam",
       "Atık yağ",
       "Pil",
@@ -303605,7 +303605,7 @@
     "topic": "Fizik",
     "q": "Kuyruklu yıldız neyle oluşur?",
     "options": [
-      "Gaz yalnız",
+      "Gaz",
       "Altın",
       "Buz ve toz",
       "Demir",
@@ -305348,7 +305348,7 @@
       "Glikoz",
       "Nükleotit",
       "Amino asit",
-      "Fosfat yalnız",
+      "Fosfat",
       "Gliserol ve yağ asidi"
     ],
     "answer": 4,
@@ -305962,7 +305962,7 @@
     "options": [
       "Sindirim",
       "Kan dolaşımı",
-      "Sinir sistemi yalnız",
+      "Sinir sistemi",
       "Boşaltım ve ısı düzenleme",
       "Solunum"
     ],
@@ -307073,7 +307073,7 @@
       "Sarı",
       "Yeşil",
       "Kırmızı",
-      "Mavi ışık yalnız",
+      "Mavi ışık",
       "Mor ötesi"
     ],
     "answer": 4,
@@ -307117,7 +307117,7 @@
     "options": [
       "Mor ötesi",
       "Gama",
-      "Kızılötesi yalnız",
+      "Kızılötesi",
       "Mikrodalga",
       "Röntgen"
     ],
@@ -307193,7 +307193,7 @@
       "Frekans",
       "Hız",
       "Genlik",
-      "Dalga boyu yalnız",
+      "Dalga boyu",
       "Ortam"
     ],
     "answer": 0,
@@ -308030,7 +308030,7 @@
     "topic": "Biyoloji",
     "q": "Hormonlar nerede taşınır?",
     "options": [
-      "Lenfle yalnız",
+      "Lenfle",
       "Sinirle",
       "Dokuda kalır",
       "Kan yoluyla",
@@ -308677,7 +308677,7 @@
     "options": [
       "Virüslere",
       "İnsana",
-      "Mantara yalnız",
+      "Mantara",
       "Bitkilere",
       "Bakterilere"
     ],
@@ -308889,7 +308889,7 @@
       "Hemoglobin",
       "Klorofil",
       "Melanin",
-      "Karoten yalnız"
+      "Karoten"
     ],
     "answer": 2,
     "explanation": "Yeşil renk verir."
@@ -309065,7 +309065,7 @@
     "topic": "Kimya",
     "q": "Sofra tuzu suda çözününce ne olur?",
     "options": [
-      "Isı verir yalnız",
+      "Isı verir",
       "Gaz oluşur",
       "Kütle azalır",
       "İyonlarına ayrışır",
@@ -309158,7 +309158,7 @@
       "Yakınsak mercek",
       "Iraksak",
       "Düzlem",
-      "Ayna yalnız",
+      "Ayna",
       "Prizma"
     ],
     "answer": 0,
@@ -309187,7 +309187,7 @@
     "options": [
       "Küresel ayna",
       "Düzlem ayna",
-      "Prizma yalnız",
+      "Prizma",
       "Işık kaynağı",
       "Mercek"
     ],
@@ -309369,7 +309369,7 @@
       "Işığın kırılması",
       "Işığın doğrusal yayılması",
       "Yansıma",
-      "Soğurma yalnız"
+      "Soğurma"
     ],
     "answer": 2,
     "explanation": "Opak cisim ışığı keser."
@@ -309699,7 +309699,7 @@
       "Orbital",
       "Yörünge",
       "Çekirdek",
-      "Alt kabuk yalnız"
+      "Alt kabuk"
     ],
     "answer": 1,
     "explanation": "Kuantum modelinde."
@@ -309816,7 +309816,7 @@
     "q": "Gazların basıncı hangi cihazla ölçülür?",
     "options": [
       "Manometre",
-      "Barometre yalnız",
+      "Barometre",
       "Dinamometre",
       "Ampermetre",
       "Termometre"
@@ -309965,7 +309965,7 @@
     "topic": "Fizik",
     "q": "Termik santral hangi enerjiden elektrik üretir?",
     "options": [
-      "Nükleer yalnız",
+      "Nükleer",
       "Rüzgârdan",
       "Güneş ışığından",
       "Suyun yükseklik enerjisinden",
@@ -310178,7 +310178,7 @@
       "Rengi",
       "Yaşı",
       "Boyu",
-      "Mevsimi yalnız",
+      "Mevsimi",
       "Cinsiyeti"
     ],
     "answer": 1,
@@ -310282,7 +310282,7 @@
     "options": [
       "İkiye bölünme",
       "Sporla",
-      "Döllenmeyle yalnız",
+      "Döllenmeyle",
       "Mayozla",
       "Tomurcuklanma"
     ],
@@ -310326,7 +310326,7 @@
     "q": "Kuşların döllenmesi nerede olur?",
     "options": [
       "Yuvada",
-      "Yumurtada yalnız",
+      "Yumurtada",
       "Vücut içinde",
       "Suda",
       "Dışarıda"
@@ -310613,7 +310613,7 @@
       "Su",
       "Odun",
       "Ham petrol",
-      "Doğal gaz yalnız",
+      "Doğal gaz",
       "Kömür"
     ],
     "answer": 2,
@@ -310745,8 +310745,8 @@
     "topic": "Fizik",
     "q": "Hava direnci hangi özelliğe bağlıdır?",
     "options": [
-      "Yoğunluğu yalnız",
-      "Kütlesi yalnız",
+      "Yoğunluğu",
+      "Kütlesi",
       "Rengi",
       "Cismin şekli ve hızı",
       "Isısı"
@@ -310880,7 +310880,7 @@
     "topic": "Fizik",
     "q": "Elektrikte sigortaların atmasının nedeni hangisidir?",
     "options": [
-      "Isı yalnız",
+      "Isı",
       "Işık",
       "Direnç artışı",
       "Düşük gerilim",
@@ -310913,7 +310913,7 @@
       "Alternatif",
       "Doğru akım",
       "Statik",
-      "Dalgalı yalnız",
+      "Dalgalı",
       "Sönümlü"
     ],
     "answer": 1,
@@ -315681,8 +315681,8 @@
     "q": "Azot döngüsünde görevli canlılar hangileridir?",
     "options": [
       "Bakteriler",
-      "Bitkiler yalnız",
-      "Mantarlar yalnız",
+      "Bitkiler",
+      "Mantarlar",
       "Memeliler",
       "Kuşlar"
     ],
@@ -316374,7 +316374,7 @@
       "Titreşimle",
       "Isınmayla",
       "Işımayla",
-      "Sürtünmeyle yalnız"
+      "Sürtünmeyle"
     ],
     "answer": 1,
     "explanation": "Teller veya hava titrer."
