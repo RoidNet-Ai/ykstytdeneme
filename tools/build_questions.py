@@ -351,6 +351,10 @@ SCRATCH = os.environ.get('QUESTIONS_SCRATCH', '../build/proposed_questions.json'
 os.makedirs(os.path.dirname(SCRATCH), exist_ok=True)
 json.dump(out, open(SCRATCH, 'w'), ensure_ascii=False, indent=1)
 
+_blob = json.dumps(out, ensure_ascii=False, indent=1).encode()
+import hashlib as _h
+POP = f'{len(out)} rows, md5 {_h.md5(_blob).hexdigest()[:8]}'
+
 def _cue(rows):
     by = {}
     for q in rows:
@@ -367,14 +371,14 @@ report, fail = [], []
 for _subj, (_uniq, _kl) in sorted(_cue(out).items()):
     _p = 1.0 / 5
     if _uniq < 20:
-        report.append(dict(subject=_subj, uniq=_uniq, key_longest=_kl, verdict='UNJUDGED'))
+        report.append(dict(subject=_subj, uniq=_uniq, key_longest=_kl, verdict='UNJUDGED', population=POP))
         continue
     _mult = (_kl / _uniq) / _p
     _verdict = 'CEILING' if _mult > 1.5 else ('FLOOR' if _mult < 0.5 else 'ok')
     report.append(dict(subject=_subj, uniq=_uniq, key_longest=_kl,
                        share=round(100 * _kl / _uniq, 1), multiple=round(_mult, 2),
-                       ceiling=1.5, floor=0.5, verdict=_verdict))
-    print(f"cue {_subj}: {_kl} of {_uniq} unique-longest rows key-longest = {100*_kl/_uniq:.1f}% = {_mult:.2f}x chance ({_verdict})")
+                       ceiling=1.5, floor=0.5, verdict=_verdict, population=POP))
+    print(f"cue {_subj}: {_kl} of {_uniq} unique-longest rows key-longest = {100*_kl/_uniq:.1f}% = {_mult:.2f}x chance ({_verdict}) [measured on {POP}]")
     if _verdict != 'ok':
         fail.append(f'{_subj} at {_mult:.2f}x')
 json.dump(dict(proposal=SCRATCH, subjects=report), open(SCRATCH + '.report.json', 'w'), ensure_ascii=False, indent=1)
