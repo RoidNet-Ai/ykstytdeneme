@@ -27,16 +27,29 @@ What it does not check, on purpose:
   - an option naming someone absent from the stem. That needs name recognition,
     and the cheap version flags "Geldi." in a mood question.
 
-Usage: python3 tool/bank_content_gate.py <repo-root> [--strict]
-Exit 0 clean (warnings allowed), 1 findings, 2 unmeasured: no bank file, which is
-a real answer for a repo that ships no authored bank rather than a failure.
+Where the bank lives differs by repo, so the gate resolves it instead of assuming
+one path: assets/data/questions.json, else every assets/questions/*.json (a bank
+split by subject is one bank, and every file in it is checked). If both layouts
+exist the gate refuses to choose and names them - a gate that silently picks one
+of six bank files is worse than one that stops. Rows may spell their options
+"options" or "choices"; both are accepted because the repos differ.
+
+Usage: python3 tool/bank_content_gate.py <repo-root> [--strict] [--bank <path>]
+Exit 0 clean (warnings allowed), 1 findings, 2 unmeasured: no bank file found, or
+more than one layout to choose from, which is a real answer for a repo that ships
+no authored bank rather than a failure.
 """
+import glob
 import json
 import os
 import re
 import sys
 
 OPTION_MIN, OPTION_MAX = 2, 5
+SINGLE_BANK = 'assets/data/questions.json'
+BANK_DIR_GLOB = 'assets/questions/*.json'
+OPTION_KEYS = ('options', 'choices')
+ROWS_KEYS = ('questions', 'items', 'rows')
 DANGLING = (' yalnız',)
 NUMERIC = (
     re.compile(r'^\d{4}\s*[-\u2013]\s*\d{4}$'),
@@ -54,11 +67,55 @@ def is_numeric(o):
     return any(rx.match(t) for rx in NUMERIC)
 
 
+def resolve_banks(root, explicit=None):
+    """Return (list of bank paths, problem). Problem set means unmeasured."""
+    if explicit:
+        path = explicit if os.path.isabs(explicit) else os.path.join(root, explicit)
+        if os.path.isfile(path):
+            return [path], None
+        return [], 'no bank at the path given: %s' % explicit
+    single = os.path.join(root, SINGLE_BANK)
+    many = sorted(glob.glob(os.path.join(root, BANK_DIR_GLOB)))
+    has_single = os.path.isfile(single)
+    if has_single and many:
+        return [], ('two bank layouts, so this gate will not choose: %s and %d file(s) under %s'
+                    % (SINGLE_BANK, len(many), os.path.dirname(BANK_DIR_GLOB)))
+    if has_single:
+        return [single], None
+    if many:
+        return many, None
+    dart = sorted(glob.glob(os.path.join(root, 'lib', '**', '*.dart'), recursive=True))
+    dart = [os.path.relpath(d, root) for d in dart
+            if re.search(r'(question|bank|quiz)', os.path.basename(d), re.I)]
+    msg = 'no JSON bank at %s or %s' % (SINGLE_BANK, BANK_DIR_GLOB)
+    if dart:
+        msg += ('; this repo keeps questions in %s, which this gate cannot read yet'
+                % ', '.join(dart[:3]))
+    return [], msg
+
+
+def rows_of(bank):
+    if isinstance(bank, list):
+        return bank
+    if isinstance(bank, dict):
+        for key in ROWS_KEYS:
+            if isinstance(bank.get(key), list):
+                return bank[key]
+    return None
+
+
+def options_of(q):
+    for key in OPTION_KEYS:
+        if isinstance(q.get(key), list):
+            return q[key]
+    return None
+
+
 def check_row(q, token_whitelist):
     """Return (failures, warnings) for one row, each a string."""
     fails, warns = [], []
     qid = q.get('id', '?')
-    opts = q.get('options')
+    opts = options_of(q)
     ans = q.get('answer')
     stem = flat(q.get('q') or q.get('question') or '')
     if not isinstance(opts, list) or not (OPTION_MIN <= len(opts) <= OPTION_MAX):
@@ -94,30 +151,45 @@ def check_row(q, token_whitelist):
 def main(argv):
     root = (argv[1] if len(argv) > 1 else '.').rstrip('/')
     strict = '--strict' in argv
-    path = os.path.join(root, 'assets/data/questions.json')
-    if not os.path.isfile(path):
-        print('UNMEASURED %s: no assets/data/questions.json, so this repo ships no authored bank'
-              % root)
+    explicit = None
+    if '--bank' in argv:
+        i = argv.index('--bank')
+        if i + 1 < len(argv):
+            explicit = argv[i + 1]
+    paths, problem = resolve_banks(root, explicit)
+    if problem:
+        print('UNMEASURED %s: %s' % (root, problem))
         return 2
-    try:
-        bank = json.load(open(path, encoding='utf-8'))
-    except ValueError as exc:
-        print('FAIL %s: %s is not readable JSON: %s' % (root, path, exc))
-        return 1
-    rows = bank if isinstance(bank, list) else bank.get('questions', [])
     whitelist = tuple(w for w in os.environ.get('DANGLING_WHITELIST', 'yalnız').split(',') if w)
-    fails, warns = [], []
-    for q in rows:
-        f, w = check_row(q, whitelist)
-        fails += f
-        warns += w
-    for line in fails:
-        print('FAIL ' + line)
-    for line in warns:
-        print('warn ' + line)
-    print('%s: %d rows, %d failure(s), %d warning(s)'
-          % (root, len(rows), len(fails), len(warns)))
-    if fails or (strict and warns):
+    total_rows = total_fails = total_warns = 0
+    for path in paths:
+        try:
+            bank = json.load(open(path, encoding='utf-8'))
+        except ValueError as exc:
+            print('FAIL %s: not readable JSON: %s' % (path, exc))
+            total_fails += 1
+            continue
+        rows = rows_of(bank)
+        rel = os.path.relpath(path, root)
+        if rows is None:
+            print('skip %s: no question rows in this file' % rel)
+            continue
+        fails, warns = [], []
+        for q in rows:
+            f, w = check_row(q, whitelist)
+            fails += f
+            warns += w
+        for line in fails:
+            print('FAIL %s: %s' % (rel, line))
+        for line in warns:
+            print('warn %s: %s' % (rel, line))
+        print('%s: %d rows, %d failure(s), %d warning(s)' % (rel, len(rows), len(fails), len(warns)))
+        total_rows += len(rows)
+        total_fails += len(fails)
+        total_warns += len(warns)
+    print('%s: %d file(s), %d rows, %d failure(s), %d warning(s)'
+          % (root, len(paths), total_rows, total_fails, total_warns))
+    if total_fails or (strict and total_warns):
         return 1
     return 0
 
