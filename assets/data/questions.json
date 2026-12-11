@@ -227705,7 +227705,7 @@
     "topic": "Fizik",
     "q": "Elektrik motoru hangi dönüşümü yapar?",
     "options": [
-      "Sesi ışığa",
+      "Sesi ışığa, çünkü hoparlör elektrik enerjisini doğrudan ışığa çevirir",
       "Hareketi elektriğe",
       "Işığı ısıya",
       "Elektrik enerjisini hareket enerjisine",
@@ -227736,7 +227736,7 @@
     "q": "Enerji korunumu ne söyler?",
     "options": [
       "Enerji yoktan var, vardan yok edilemez",
-      "Enerji artar",
+      "Enerji artar, çünkü sürtünme kuvveti sistemin toplam enerjisini çoğaltır",
       "Enerji taşınmaz",
       "Enerji ısıya dönüşmez",
       "Enerji yok olur"
@@ -227750,7 +227750,7 @@
     "topic": "Fizik",
     "q": "Gölge oluşumunun nedeni nedir?",
     "options": [
-      "Işığın kırılması",
+      "Işığın kırılması, ışığın saydam ortamda yön değiştirmesidir",
       "Işığın dağılması",
       "Işığın soğurulması",
       "Işığın doğrusal yayılması",
@@ -227810,7 +227810,7 @@
     "topic": "Biyoloji",
     "q": "Ekolojik döngülerde karbon dönüşümünü hangi canlılar yapar?",
     "options": [
-      "Taşlar",
+      "Taşlar, ekosistemdeki cansız varlıklardır",
       "Yalnız hayvanlar",
       "Mineraller",
       "Gazlar",
@@ -227828,7 +227828,7 @@
       "Tuzun çözünmesini",
       "Suyun kaynamasını",
       "Azotun bitkilere yararlı hale gelmesini",
-      "Işık yutumunu",
+      "Işık yutumunu, çünkü azot bağlayan bakteriler ışığı doğrudan enerjiye çevirir",
       "Oksijen üretimini"
     ],
     "answer": 2,
@@ -227841,7 +227841,7 @@
     "q": "Popülasyon nedir?",
     "options": [
       "Bir bölgenin iklimi",
-      "Tek bir birey",
+      "Tek bir birey, popülasyonun tanımı gereği türün tamamını kapsar",
       "Aynı türün belirli bölgedeki bireyleri",
       "Besin zinciri",
       "Farklı türlerin tümü"
@@ -227856,7 +227856,7 @@
     "q": "Biyosfer nedir?",
     "options": [
       "Yalnız okyanus",
-      "Yalnız orman",
+      "Yalnız orman, biyosferin yalnızca ağaçlık alanları kapsadığı görüşüdür",
       "Yeryüzündeki tüm canlıların yaşadığı bölge",
       "Atmosferin tümü",
       "Bir gölün sularında"
@@ -227871,7 +227871,7 @@
     "q": "Hangi canlı grubu fotosentez yapabilir?",
     "options": [
       "Bitkiler ve algler",
-      "İnsanlar",
+      "İnsanlar, besin zincirinde üretici basamakta yer alır",
       "Mantarlar",
       "Hayvanlar",
       "Böcekler"
@@ -227900,7 +227900,7 @@
     "topic": "Kimya",
     "q": "Pasın temel nedeni nedir?",
     "options": [
-      "Demirin donması",
+      "Demirin donması, demirin paslanmasıyla aynı kimyasal olaydır",
       "Demirin oksijen ve nemle tepkimesi",
       "Demirin eşit dağılması",
       "Demirin erimesi",
@@ -227945,7 +227945,7 @@
     "topic": "Kimya",
     "q": "Molekül nedir?",
     "options": [
-      "Nötron",
+      "Nötron, atomların bir araya gelmesiyle oluşan yapının en küçük parçasıdır",
       "Çekirdek",
       "Proton",
       "Elektron",
@@ -227962,7 +227962,7 @@
     "options": [
       "NaCl",
       "H2O",
-      "O2",
+      "O2, iki oksijen atomundan oluşan molekül",
       "CO2",
       "CH4"
     ],
@@ -228215,7 +228215,7 @@
     "topic": "Biyoloji",
     "q": "İnsanda döllenme nerede gerçekleşir?",
     "options": [
-      "Mide",
+      "Mide, sindirim kanalının en geniş bölümüdür",
       "Yumurtalık",
       "Yumurta kanalı",
       "Vajina",
@@ -228275,7 +228275,7 @@
     "topic": "Kimya",
     "q": "Bir elementin kütle numarası neye eşittir?",
     "options": [
-      "Nötron sayısı",
+      "Nötron sayısı, izotoplar arasında değişen sayıdır",
       "Proton + nötron sayısı",
       "Proton sayısı",
       "Atom numarası",
@@ -228365,7 +228365,7 @@
     "topic": "Fizik",
     "q": "Sabit hızlı harekette hız-zaman grafiği nasıl görünür?",
     "options": [
-      "Daire",
+      "Daire, hız-zaman grafiğinde sabit hızı gösterir",
       "Dik doğru",
       "Parabol",
       "Eğik doğru",
@@ -228382,7 +228382,7 @@
     "options": [
       "Başlangıçtan geçen eğik doğru",
       "Parabol",
-      "Daire",
+      "Daire, yol-zaman grafiğinde sabit hızı gösterir",
       "Zaman eksenine paralel",
       "Düşey doğru"
     ],
@@ -228502,7 +228502,7 @@
     "options": [
       "Odun borusu",
       "Epidermis",
-      "Kambiyum",
+      "Kambiyum, bitkilerde enine büyümeyi sağlar",
       "Parankima",
       "Soymuk borusu"
     ],
@@ -228518,7 +228518,7 @@
       "Gaz alışverişi ve terleme",
       "Tohum yapımı",
       "Kök gelişimi",
-      "Çiçeklenme",
+      "Çiçeklenme, yaprakların gaz alışverişini hızlandırır",
       "Besin taşıma"
     ],
     "answer": 0,
@@ -228533,7 +228533,7 @@
       "Soymuk",
       "Odun borusu",
       "Epidermis",
-      "Stoma",
+      "Stoma, yaprakta fotosentez yapan hücrelerdir",
       "Palizat parankiması"
     ],
     "answer": 4,
@@ -228547,7 +228547,7 @@
     "options": [
       "Gaz üretmek",
       "Su ve mineral almak",
-      "Fotosentez",
+      "Fotosentez, kökün topraktan su almasını sağlar",
       "Tohum yapmak",
       "Çiçek açmak"
     ],
@@ -228590,7 +228590,7 @@
     "topic": "Biyoloji",
     "q": "Mantarlar hangi şekilde beslenir?",
     "options": [
-      "Hava solur",
+      "Hava solur, çünkü ayrıştırıcılar oksijensiz ortamda yaşar",
       "Ayrıştırıcı (heterotrof)",
       "Yalnız avlanarak",
       "Kemosentez",
@@ -228605,7 +228605,7 @@
     "topic": "Biyoloji",
     "q": "Virüsler için hangisi doğrudur?",
     "options": [
-      "Solunum yapar",
+      "Solunum yapar, çünkü virüsler kendi enerjisini üretir",
       "Bağımsız çoğalır",
       "Fotosentez yapar",
       "Hücre zarı vardır",
@@ -228623,7 +228623,7 @@
       "Su kaynaması",
       "Kağıt yırtmak",
       "Hidrojen + oksijen → su",
-      "Buz erimesi",
+      "Buz erimesi, kimyasal tepkimede yeni madde oluşur",
       "Şeker çözünmesi"
     ],
     "answer": 2,
@@ -228727,7 +228727,7 @@
     "options": [
       "Yeşil",
       "Kırmızı",
-      "Mor",
+      "Mor, ışığın en uzun dalga boylu rengidir",
       "Sarı",
       "Mavi"
     ],
@@ -228757,7 +228757,7 @@
     "options": [
       "Hareket etmeleri",
       "Kendi ışık yaymaları",
-      "Isınmaları",
+      "Isınmaları, cisimlerin renklerini belirleyen temel etkendir",
       "Belli renkleri yansıtmaları",
       "Hepsini soğurmaları"
     ],
@@ -228847,7 +228847,7 @@
     "options": [
       "Hareketi ışığa",
       "Elektrik enerjisini ses enerjisine",
-      "Isıyı sese",
+      "Isıyı sese, çünkü hoparlör elektrik enerjisini önce ısıya çevirir",
       "Işığı sese",
       "Sesi elektriğe"
     ],
@@ -228981,7 +228981,7 @@
     "q": "A vitamini eksikliğinde ne görülür?",
     "options": [
       "Raşitizm",
-      "Anemi",
+      "Anemi, kandaki alyuvar sayısının azalmasıdır",
       "Gece körlüğü",
       "Guatr",
       "Skorbüt"
@@ -228998,7 +228998,7 @@
       "Raşitizm",
       "Kansızlık (anemi)",
       "Diyabet",
-      "Guatr",
+      "Guatr, iyot eksikliğinde tiroit bezinin büyümesidir",
       "Skorbüt"
     ],
     "answer": 1,
@@ -229040,7 +229040,7 @@
     "topic": "Kimya",
     "q": "Atomun çekirdeğini keşfeden bilim insanı kimdir?",
     "options": [
-      "Bohr",
+      "Bohr, atom modelini ilk ortaya koyan bilim insanıdır",
       "Thomson",
       "Lavoisier",
       "Rutherford",
@@ -229221,7 +229221,7 @@
     "q": "Su ısıtıldığında hacmi ne olur?",
     "options": [
       "Değişmez",
-      "Donar",
+      "Donar, çünkü sıcaklık arttıkça çözünürlük düşer",
       "Sıfır olur",
       "Genellikle artar",
       "Azalır"
@@ -229299,7 +229299,7 @@
       "Sperm",
       "Embriyo yok",
       "Plazma",
-      "Bez"
+      "Bez, embriyonun ilk oluştuğu yapıdır"
     ],
     "answer": 0,
     "explanation": "Gametlerin birleşmesiyle oluşur."
@@ -229311,7 +229311,7 @@
     "q": "Hangi canlı sınıfında kalp 3 odacıklıdır?",
     "options": [
       "Sürüngenler ve kurbağalar",
-      "Kuşlar",
+      "Kuşlar, vücut sıcaklığı çevreye göre değişen canlılardır",
       "Memeliler",
       "Balıklar",
       "Böcekler"
@@ -229359,7 +229359,7 @@
       "Çok yüksek",
       "Sürekli artan",
       "Memeli gibi",
-      "Sabit"
+      "Sabit, çünkü vücut sıcaklığı çevreden bağımsızdır"
     ],
     "answer": 0,
     "explanation": "Değişken sıcaklıklıdır."
@@ -229372,7 +229372,7 @@
     "options": [
       "Basıncın artmasıyla katılarda",
       "Sıcaklığın artmasıyla (katılarda)",
-      "Kabıyla",
+      "Kabıyla, çünkü genleşme kabın rengine bağlıdır",
       "Rengiyle",
       "Kapak açmakla"
     ],
@@ -229401,7 +229401,7 @@
     "q": "Çözeltinin derişimi nedir?",
     "options": [
       "Kütlesi",
-      "Rengi",
+      "Rengi, çözeltinin derişimini belirleyen temel özelliktir",
       "Sıcaklığı",
       "Birim hacimdeki çözünen miktarı",
       "Hacmi"
@@ -229431,7 +229431,7 @@
     "q": "Hangi madde bazik özelliktedir?",
     "options": [
       "Çamaşır suyu",
-      "Sirke",
+      "Sirke, kuvvetli bir baz olduğu için asitleri nötrleştirir",
       "Limon",
       "Yoğurt",
       "Gazoz"
@@ -229460,7 +229460,7 @@
     "topic": "Kimya",
     "q": "İndikatör ne işe yarar?",
     "options": [
-      "Su ısıtmak",
+      "Su ısıtmak, asit ve bazı ayırt etmenin en kesin yoludur",
       "Gaz üretmek",
       "Metal eritmek",
       "Asit ve bazı ayırt etmek",
@@ -229477,7 +229477,7 @@
     "options": [
       "Dünya'nın düz olduğunu",
       "Güneş'in yakın olduğunu",
-      "Işığın yavaş olduğunu",
+      "Işığın yavaş olduğunu, çünkü ışık ses hızından daha yavaş yayılır",
       "Işığın sonsuz hızlı olduğunu",
       "Işığın hızının sonlu olduğunu"
     ],
@@ -229595,7 +229595,7 @@
     "topic": "Biyoloji",
     "q": "Enzimler hangi sıcaklıkta en iyi çalışır?",
     "options": [
-      "Sıfırda",
+      "Sıfırda, enzimler en hızlı bu sıcaklıkta çalışır",
       "Donarken",
       "Çok yüksekte",
       "Optimum sıcaklıkta",
@@ -229685,7 +229685,7 @@
     "topic": "Biyoloji",
     "q": "Akyuvarların bakteriyi yutması olayına ne denir?",
     "options": [
-      "Mayoz",
+      "Mayoz, hücrenin yabancı maddeyi yutmasıdır",
       "Mitoz",
       "Difüzyon",
       "Fagositoz",
@@ -229716,7 +229716,7 @@
     "q": "Adrenalin hormonu hangi bezden salgılanır?",
     "options": [
       "Pankreas",
-      "Timus",
+      "Timus, böbreğin üstünde yer alan iç salgı bezi",
       "Hipofiz",
       "Böbreküstü bezi",
       "Tiroit"
@@ -229745,7 +229745,7 @@
     "topic": "Kimya",
     "q": "Hangisi bir metaldir?",
     "options": [
-      "Azot",
+      "Azot, elektriği iyi ileten bir metaldir",
       "Kükürt",
       "Alüminyum",
       "Oksijen",
@@ -229822,7 +229822,7 @@
     "options": [
       "Karbondioksit",
       "Azot",
-      "Su",
+      "Su, kireç suyunu bulandıran gazdır",
       "Oksijen",
       "Metan"
     ],
@@ -229884,7 +229884,7 @@
       "Patlar",
       "Daha parlak yanar",
       "Isınır",
-      "Söner"
+      "Söner, çünkü oksijen miktarı arttıkça yanma hızlanır"
     ],
     "answer": 0,
     "explanation": "Her kol bağımsızdır."
@@ -229942,7 +229942,7 @@
     "options": [
       "Değişmez",
       "Uzunlukla artar",
-      "Azalır",
+      "Azalır, çünkü direnç uzunlukla ters orantılıdır",
       "Sıfır olur",
       "Ters orantılı"
     ],
@@ -229958,7 +229958,7 @@
       "Değişmez",
       "Çok artar",
       "Alan arttıkça azalır",
-      "Artar",
+      "Artar, çünkü basınç yüzey alanıyla doğru orantılıdır",
       "Sıfır olur"
     ],
     "answer": 2,
@@ -230075,7 +230075,7 @@
     "topic": "Biyoloji",
     "q": "Hücreyi ilk gören bilim insanı kimdir?",
     "options": [
-      "Darwin",
+      "Darwin, hücreyi ilk kez mikroskopla gözlemleyen bilim insanıdır",
       "Robert Hooke",
       "Newton",
       "Mendel",
@@ -230120,7 +230120,7 @@
     "topic": "Kimya",
     "q": "Kimyasal tepkimelerde değişmeyen nedir?",
     "options": [
-      "Hacim",
+      "Hacim, kimyasal tepkimede korunan büyüklüktür",
       "Molekül türü",
       "Atom sayısı ve türü",
       "Madde rengi",
@@ -230138,7 +230138,7 @@
       "Hacim",
       "Sıcaklık",
       "Her iki tarafta atom sayısı",
-      "Renk",
+      "Renk, denklemin denk olup olmadığını gösterir",
       "Basınç"
     ],
     "answer": 2,
@@ -230151,7 +230151,7 @@
     "q": "Yanma tepkimesi için ne gerekir?",
     "options": [
       "Ses",
-      "Su",
+      "Su, yanma olayının gerçekleşmesi için gerekli maddedir",
       "Toprak",
       "Yanıcı madde, oksijen ve ısı",
       "Rüzgar"
@@ -230168,7 +230168,7 @@
       "Ses",
       "Toprak",
       "Rüzgar",
-      "Su",
+      "Su, yanmayı başlatan gazdır",
       "Oksijen"
     ],
     "answer": 4,
@@ -230180,7 +230180,7 @@
     "topic": "Kimya",
     "q": "Katalizör ne yapar?",
     "options": [
-      "Ürünü azaltır",
+      "Ürünü azaltır, çünkü katalizör tepkimeyi yavaşlatır",
       "Tepkime hızını artırır",
       "Rengi değiştirir",
       "Hacim artırır",
@@ -230197,7 +230197,7 @@
     "options": [
       "Işıksız bırakma",
       "Sıcaklığın artırılması",
-      "Soğutma",
+      "Soğutma, tepkime hızını artıran etkendir",
       "Seyreltme",
       "Katı bütün tutma"
     ],
@@ -230227,7 +230227,7 @@
     "options": [
       "Hava direncini",
       "Yer çekimini",
-      "Işığı",
+      "Işığı, çünkü sürtünme kuvveti ışığın hızını azaltır",
       "Kütleyi",
       "Manyetizmayı"
     ],
@@ -230255,7 +230255,7 @@
     "topic": "Fizik",
     "q": "Kütle Ay'da değişir mi?",
     "options": [
-      "Artar",
+      "Artar, çünkü kütle her zaman korunur",
       "Azalır",
       "Hayır, aynı kalır",
       "Yarıya iner",
@@ -230287,7 +230287,7 @@
     "options": [
       "Boşluk ve yansıtıcı yüzey kullanarak",
       "Suyu karıştırarak",
-      "Isıtarak",
+      "Isıtarak, çünkü ısıtılan maddeler ışığı yansıtıcı yüzey gibi davranır",
       "Metal kullanarak",
       "Hava üfleyerek"
     ],
@@ -230318,7 +230318,7 @@
       "İletim",
       "Sürtünme",
       "Konveksiyon",
-      "Işıma",
+      "Işıma, sıvıların ısınırken yer değiştirmesidir",
       "Yansıma"
     ],
     "answer": 2,
@@ -230391,7 +230391,7 @@
     "q": "Kas dokusu çeşitlerinden biri hangisidir?",
     "options": [
       "Kalp kası",
-      "Sinir",
+      "Sinir, kasılmadan sorumlu doku türüdür",
       "Kemik",
       "Epitel",
       "Kıkırdak"
@@ -230405,7 +230405,7 @@
     "topic": "Biyoloji",
     "q": "İskelet kası hangi tür kastır?",
     "options": [
-      "Düz kas",
+      "Düz kas, isteğe bağlı çalışan kas türüdür",
       "Sinir kası",
       "Çizgili kas",
       "Kalp kası",
@@ -230469,7 +230469,7 @@
       "Kaslarda",
       "Sinirlerde",
       "Derinin yüzeyinde",
-      "Kanda"
+      "Kanda, çünkü dokunma reseptörleri derindedir"
     ],
     "answer": 3,
     "explanation": "Örtü dokusudur."
@@ -230511,7 +230511,7 @@
     "q": "Elektronların hareket ettiği bölgelere ne denir?",
     "options": [
       "Orbital / katman",
-      "Foton",
+      "Foton, elektronların bulunduğu bölgedir",
       "Proton",
       "Nötron",
       "Çekirdek"
@@ -230543,7 +230543,7 @@
       "O2 ve O3",
       "Cl ve Br",
       "H2 ve H2O",
-      "Na ve K",
+      "Na ve K, aynı elementin izotoplarıdır",
       "Karbon-12 ve Karbon-14"
     ],
     "answer": 4,
@@ -230555,7 +230555,7 @@
     "topic": "Kimya",
     "q": "Radyoaktif element örneği hangisidir?",
     "options": [
-      "Demir",
+      "Demir, nükleer santrallerde yakıt olarak kullanılır",
       "Çinko",
       "Uranyum",
       "Bakır",
@@ -230753,7 +230753,7 @@
       "Omur",
       "Kaval",
       "Kaburga",
-      "Kol",
+      "Kol, vücudun en uzun kemiğidir",
       "Uyluk kemiği"
     ],
     "answer": 4,
@@ -230781,7 +230781,7 @@
     "q": "Kafatası kemikleri nasıl birleşmiştir?",
     "options": [
       "Oynamaz eklemle",
-      "Bağsız",
+      "Bağsız, çünkü eklemler bağ dokusuyla sarılır",
       "Yarı hareketli",
       "Hareketli",
       "Ek yoktur"
@@ -230841,7 +230841,7 @@
     "q": "Küçük kan dolaşımı nereye kan gönderir?",
     "options": [
       "Deriye",
-      "Beyne",
+      "Beyne, oksijeni zengin kanı taşıyan organ",
       "Karaciğere",
       "Akciğerlere",
       "Böbreğe"
@@ -230857,7 +230857,7 @@
     "options": [
       "Dalak",
       "Kemik iliği",
-      "Mide",
+      "Mide, kan hücrelerinin üretildiği organdır",
       "Karaciğer",
       "Böbrek"
     ],
@@ -231065,7 +231065,7 @@
     "topic": "Fizik",
     "q": "Işık hangi ortamda yayılırken doğrusal yol izler?",
     "options": [
-      "Yalnızca suda",
+      "Yalnızca suda, çünkü ses her ortamda aynı hızla yayılır",
       "Tek düzeyli (homojen) ortamda",
       "Her zaman eğri",
       "Yalnızca camda",
@@ -231081,7 +231081,7 @@
     "q": "Düz aynada oluşan görüntü için hangisi doğrudur?",
     "options": [
       "Gerçektir ve büyüktür",
-      "Ters ve gerçektir",
+      "Ters ve gerçektir, çünkü tümsek aynada görüntü her zaman cisimden büyüktür",
       "Sanaldır ve cisim boyuna eşittir",
       "Gerçektir ve küçüktür",
       "Sanaldır ve büyüktür"
@@ -231095,7 +231095,7 @@
     "topic": "Fizik",
     "q": "Frekansı 50 Hz olan dalganın periyodu kaç saniyedir?",
     "options": [
-      "2",
+      "2, iki değeri",
       "0,02",
       "50",
       "0,5",
@@ -231171,7 +231171,7 @@
     "q": "Hücrede enerji üretiminin gerçekleştiği organel hangisidir?",
     "options": [
       "Lizozom",
-      "Golgi",
+      "Golgi, hücrenin enerji üreten organelidir",
       "Koful",
       "Mitokondri",
       "Ribozom"
@@ -231384,7 +231384,7 @@
       "Eylemsizlik",
       "Sürtünme",
       "Yoğunluk",
-      "Verim"
+      "Verim, cisimlerin hareketini koruma özelliğidir"
     ],
     "answer": 1,
     "explanation": "Newton'un birinci yasası eylemsizlik yasasıdır."
@@ -231456,7 +231456,7 @@
     "q": "Mıknatısla ayrılabilen karışım hangisidir?",
     "options": [
       "Demir tozu ve kum",
-      "Tuz ve su",
+      "Tuz ve su, mıknatısla ayrılabilen karışımdır",
       "Zeytinyağı ve su",
       "Alkol ve su",
       "Şeker ve su"
@@ -231517,7 +231517,7 @@
     "options": [
       "Akciğer alveolleri",
       "Böbrek",
-      "Mide",
+      "Mide, gaz alışverişinin gerçekleştiği organdır",
       "Kalp",
       "Karaciğer"
     ],
@@ -231653,7 +231653,7 @@
       "Renklerine ayrılır",
       "Kaybolur",
       "Siyaha dönüşür",
-      "Yansır",
+      "Yansır, çünkü prizma ışığı tek renk olarak geri verir",
       "Hiçbir şey olmaz"
     ],
     "answer": 0,
@@ -231669,7 +231669,7 @@
       "Kilogram",
       "Litre",
       "Pascal",
-      "Gram"
+      "Gram, kütlenin ölçü birimidir"
     ],
     "answer": 1,
     "explanation": "SI'da kütle birimi kilogramdır."
@@ -231952,7 +231952,7 @@
     "options": [
       "Sıcaklık düşüktür",
       "Hava yoktur",
-      "Işık azdır",
+      "Işık azdır, çünkü yükseklik arttıkça çekim ivmesi büyür",
       "Kütle azalır",
       "Çekim ivmesi daha küçüktür"
     ],
@@ -231968,7 +231968,7 @@
       "Dinamometre",
       "Ampermetre",
       "Termometre",
-      "Barometre",
+      "Barometre, kuvvet ölçmeye yarayan araçtır",
       "Voltmetre"
     ],
     "answer": 0,
@@ -232014,7 +232014,7 @@
       "Kol uzunlukları eşit olmalı",
       "Kuvvet kolu = 0",
       "Kuvvet = yük",
-      "Yük = 0"
+      "Yük = 0, çünkü kaldıraçta yük kolu her zaman kuvvet koluna eşittir"
     ],
     "answer": 0,
     "explanation": "Moment dengesi sağlanmalıdır."
@@ -232026,7 +232026,7 @@
     "q": "Eğik düzlem hangisini sağlar?",
     "options": [
       "Kuvvetten kazanç",
-      "Kütle kaybı",
+      "Kütle kaybı, basit makinelerin sağladığı temel yarardır",
       "Enerji üretimi",
       "Hızdan kazanç",
       "İşten kazanç"
@@ -232118,7 +232118,7 @@
       "Sıvı ve katı",
       "Metal, ametal, yarı metal",
       "Yalnızca gaz",
-      "Asit ve baz",
+      "Asit ve baz, elementlerin periyodik tablodaki sınıflarıdır",
       "Yalnızca metal"
     ],
     "answer": 1,
@@ -232175,7 +232175,7 @@
     "topic": "Biyoloji",
     "q": "Dünyada oksijen üreten en önemli canlı grubu hangisidir?",
     "options": [
-      "Virüsler",
+      "Virüsler, ekosistemdeki üreticiler arasında yer alır",
       "Hayvanlar",
       "Bakteriler",
       "Yeşil bitkiler ve algler",
@@ -232194,7 +232194,7 @@
       "Fotosentez",
       "Oksijen taşımak",
       "Ölü canlıları parçalamak",
-      "Avlanmak"
+      "Avlanmak, ayrıştırıcıların temel beslenme biçimidir"
     ],
     "answer": 3,
     "explanation": "Mantar ve bakteriler ayrıştırıcıdır."
@@ -232387,7 +232387,7 @@
     "options": [
       "Renk",
       "İncelik (tizlik)",
-      "Hız",
+      "Hız, sesin frekansını belirleyen büyüklüktür",
       "Yoğunluk",
       "Şiddet"
     ],
@@ -232538,7 +232538,7 @@
       "Glikoz ve oksijen",
       "Protein",
       "Su ve CO₂",
-      "Tuz",
+      "Tuz, solunumda tepkimeye giren maddedir",
       "Yağ"
     ],
     "answer": 0,
@@ -232554,7 +232554,7 @@
       "Oksijen",
       "Hidrojen",
       "Karbondioksit",
-      "Azot"
+      "Azot, fotosentezde açığa çıkan gazdır"
     ],
     "answer": 3,
     "explanation": "Bitki CO₂ alır."
@@ -232685,7 +232685,7 @@
     "topic": "Fizik",
     "q": "Birim zamanda geçen yük miktarı neyi verir?",
     "options": [
-      "Gücü",
+      "Gücü, ampermetre ile ölçülen büyüklük",
       "Akım şiddetini",
       "Gerilimi",
       "Direnci",
@@ -232717,7 +232717,7 @@
     "options": [
       "Okyanuslardadır",
       "Coğrafi kutuplara yakın",
-      "Ay'dadır",
+      "Ay’dadır, çünkü manyetik alan yalnızca Ay’da oluşur",
       "Hiç yoktur",
       "Ekvator'da"
     ],
@@ -232733,7 +232733,7 @@
       "Manyetik kuzeyi",
       "Yoğunluğu",
       "Basıncı",
-      "Hızı",
+      "Hızı, pusulanın gösterdiği yönü belirler",
       "Doğu"
     ],
     "answer": 0,
@@ -232746,7 +232746,7 @@
     "q": "Cisimlerin elektrikle yüklenmesine ne denir?",
     "options": [
       "Isınma",
-      "Erime",
+      "Erime, sürtünmeyle elektrik yükü kazanma olayıdır",
       "Çözünme",
       "Sürtünme",
       "Elektriklenme"
@@ -232805,7 +232805,7 @@
     "topic": "Kimya",
     "q": "Kütle numarası neye eşittir?",
     "options": [
-      "Proton sayısı",
+      "Proton sayısı, kütle numarasını tek başına verir",
       "Proton + nötron sayısı",
       "Proton − nötron",
       "Nötron sayısı",
@@ -232838,7 +232838,7 @@
       "Yüklü atom veya atom grubu",
       "Karışım",
       "Molekül",
-      "Alaşım",
+      "Alaşım, elektron kaybetmiş atomdur",
       "Yüksüz atom"
     ],
     "answer": 0,
@@ -232854,7 +232854,7 @@
       "Pozitif iyon oluşur",
       "Negatif iyon",
       "Nötr kalır",
-      "Gaz olur"
+      "Gaz olur, çünkü atom elektron aldığında iyonlaşır"
     ],
     "answer": 1,
     "explanation": "Elektron veren katyon olur."
@@ -232940,7 +232940,7 @@
     "topic": "Biyoloji",
     "q": "Solunumda atılan gaz hangisidir?",
     "options": [
-      "Azot",
+      "Azot, bitkilerin fotosentezde kullandığı gazdır",
       "Neon",
       "Hidrojen",
       "Oksijen",
@@ -233094,7 +233094,7 @@
       "Kütleye",
       "Enerji değişimine",
       "Yoğunluğa",
-      "Hıza"
+      "Hıza, çünkü iş cismin hızına bağlıdır"
     ],
     "answer": 2,
     "explanation": "İş enerjideki değişimdir."
@@ -233124,7 +233124,7 @@
       "Hız ve ivme",
       "Kütle ve yükseklik",
       "Yalnız zaman",
-      "Yalnız hız"
+      "Yalnız hız, potansiyel enerjiyi belirleyen büyüklüktür"
     ],
     "answer": 2,
     "explanation": "Potansiyel enerji Ep = m · g · h formülüyle bulunur. Kütleye ve yüksekliğe bağlıdır."
@@ -233166,7 +233166,7 @@
     "q": "Baraj gölündeki suyun enerjisi hangi enerji türüdür?",
     "options": [
       "Nükleer",
-      "Ses",
+      "Ses, yayın sıkışmasında depolanan enerjidir",
       "Kimyasal",
       "Işık",
       "Potansiyel enerji"
@@ -233240,7 +233240,7 @@
     "topic": "Biyoloji",
     "q": "Hücre zarında bulunan temel madde hangisidir?",
     "options": [
-      "Tuz",
+      "Tuz, hücre zarının temel yapısını oluşturur",
       "Vitamin",
       "Nişasta",
       "Lipit ve protein",
@@ -233255,7 +233255,7 @@
     "topic": "Biyoloji",
     "q": "Bitkilerde terleme hangi yapıdan olur?",
     "options": [
-      "Kök",
+      "Kök, yaprakta gaz alışverişini sağlar",
       "Çiçek",
       "Tohum",
       "Gözenek (stoma)",
@@ -233300,7 +233300,7 @@
     "topic": "Biyoloji",
     "q": "Memelilerin ortak özelliği hangisidir?",
     "options": [
-      "Yumurtlar",
+      "Yumurtlar, çünkü memeliler yavrularını sütle besler",
       "Yavrularını sütle besler",
       "Pul taşır",
       "Soğukkanlı",
@@ -233409,7 +233409,7 @@
       "Pascal ilkesi",
       "Arşimet ilkesi",
       "Newton yasası",
-      "Ohm yasası"
+      "Ohm yasası, kaldırma kuvvetini açıklar"
     ],
     "answer": 2,
     "explanation": "Sıvıya batan cisme kaldırma kuvveti etki eder."
@@ -233481,7 +233481,7 @@
     "q": "Termometre neyi ölçer?",
     "options": [
       "Basıncı",
-      "Hızı",
+      "Hızı, termometre ile ölçülen büyüklük",
       "Isıyı",
       "Nemi",
       "Sıcaklığı"
@@ -233556,7 +233556,7 @@
     "q": "Elementlerin kimyasal özelliklerini belirleyen nedir?",
     "options": [
       "Hacim",
-      "Renk",
+      "Renk, elementin kimyasal özelliğini belirler",
       "Nötron sayısı",
       "Değerlik elektron sayısı",
       "Kütle"
@@ -233586,7 +233586,7 @@
     "q": "Yatay satırlara ne ad verilir?",
     "options": [
       "Sütun",
-      "Blok",
+      "Blok, periyodik tablodaki yatay sıradır",
       "Grup",
       "Periyot",
       "Küme"
@@ -233664,7 +233664,7 @@
       "Hücresel yapı göstermez",
       "Mitokondri taşır",
       "Çekirdekleri vardır",
-      "Ribozom taşır"
+      "Ribozom taşır, çünkü virüsler protein sentezler"
     ],
     "answer": 1,
     "explanation": "Virüsler hücre dışı yapıdadır."
@@ -233707,7 +233707,7 @@
     "options": [
       "Kan pompalamak",
       "Vücut faaliyetlerini kontrol etmek",
-      "Safra üretmek",
+      "Safra üretmek, hipofiz bezinin salgıladığı temel hormon görevidir",
       "Besin sindirmek",
       "Oksijen taşımak"
     ],
@@ -233917,7 +233917,7 @@
     "options": [
       "Dalton",
       "Curie",
-      "Bohr",
+      "Bohr, periyodik tabloyu ilk düzenleyen bilim insanıdır",
       "Lavoisier",
       "Mendeleyev"
     ],
@@ -233978,7 +233978,7 @@
       "Yağ asidi",
       "Nişasta",
       "Vitamin",
-      "Glikoz",
+      "Glikoz, proteinlerin yapı taşıdır",
       "Amino asit"
     ],
     "answer": 4,
@@ -233993,7 +233993,7 @@
       "Mineral",
       "Lif",
       "Karbonhidrat",
-      "Su",
+      "Su, hücrenin başlıca enerji kaynağıdır",
       "Vitamin"
     ],
     "answer": 2,
@@ -234023,7 +234023,7 @@
       "Helyum",
       "Oksijen",
       "Karbondioksit",
-      "Azot",
+      "Azot, solunumda açığa çıkan gazdır",
       "Argon"
     ],
     "answer": 2,
@@ -234114,7 +234114,7 @@
       "Nükleer enerji",
       "Işık enerjisi",
       "Esneklik potansiyel enerjisi",
-      "Ses enerjisi"
+      "Ses enerjisi, gerilmiş yayda depolanan enerjidir"
     ],
     "answer": 3,
     "explanation": "Yay potansiyel enerji depolar."
@@ -234262,7 +234262,7 @@
     "options": [
       "Golgi aygıtı",
       "Ribozom",
-      "Koful",
+      "Koful, salgı maddelerini paketleyen organeldir",
       "Lizozom",
       "Mitokondri"
     ],
@@ -234293,7 +234293,7 @@
       "Hücre bölünmesi",
       "Az yoğundan çok yoğuna geçiş",
       "Maddelerin çok yoğundan az yoğuna geçişi",
-      "Fotosentez",
+      "Fotosentez, çünkü maddeler yalnızca az yoğundan çok yoğuna geçebilir",
       "Enerji ile geçiş"
     ],
     "answer": 2,
@@ -234305,7 +234305,7 @@
     "topic": "Biyoloji",
     "q": "Osmoz nedir?",
     "options": [
-      "Isı geçişi",
+      "Isı geçişi, osmozun tanımında yer alan temel olaydır",
       "Suyun yarı geçirgen zardan geçişi",
       "Katı geçişi",
       "Yağ geçişi",
@@ -234440,7 +234440,7 @@
     "topic": "Kimya",
     "q": "Sulu çözeltisi elektriği ileten maddeler ne adı verilir?",
     "options": [
-      "Gaz",
+      "Gaz, suda iyonlarına ayrışan madde",
       "Metal",
       "Elektrolit",
       "Kristal",
@@ -234456,7 +234456,7 @@
     "q": "Hangi madde asit yağmurlarına neden olur?",
     "options": [
       "Helyum",
-      "Azot",
+      "Azot, atmosferde en bol bulunan gazdır",
       "Oksijen",
       "Argon",
       "Kükürt dioksit"
@@ -234471,7 +234471,7 @@
     "q": "Aşağıdakilerden hangisi gaz hâlindeki bir elementtir?",
     "options": [
       "Oksijen",
-      "Su",
+      "Su, yanmayı destekleyen gazdır",
       "Tuz",
       "Demir",
       "Şeker"
@@ -234575,7 +234575,7 @@
     "topic": "Biyoloji",
     "q": "Kemikleri birbirine bağlayan yapı hangisidir?",
     "options": [
-      "Kas",
+      "Kas, kemikleri birbirine bağlayan dokudur",
       "Bağ dokusu (bağlar)",
       "Damar",
       "Sinir",
@@ -234590,7 +234590,7 @@
     "topic": "Biyoloji",
     "q": "İskelet sisteminin görevi nedir?",
     "options": [
-      "Salgı",
+      "Salgı, iskelet sisteminin temel görevidir",
       "Solunum",
       "Sindirim",
       "Boşaltım",
