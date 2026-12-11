@@ -3,10 +3,10 @@
   "banks": [
     {
       "bank": "fen",
-      "observed": 0.46237,
+      "observed": 0.42725,
       "chance": 0.2,
       "rows": 5416,
-      "reason": "under repair: not started, 879 rows still to rewrite, queued behind turkce and sosyal"
+      "reason": "under repair: two batches landed tonight, 2314 of 5416 unique-maximum rows key-longest = 2.14x, 690 rows still to rewrite"
     }
   ]
 }
