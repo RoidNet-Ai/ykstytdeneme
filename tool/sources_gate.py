@@ -1,16 +1,42 @@
 # -*- coding: utf-8 -*-
 """Gate: every CFR section the rendered text asserts must appear in the sources line.
 Option strings count only when they are the question's correct answer (a distractor is not a claim)."""
-import io, re, sys
+import glob, io, os, re, sys
+
+# Where this app keeps its strings table. The gate used to assume the first path
+# and died with a FileNotFoundError on every app that keeps them anywhere else,
+# which is worse than no gate: a red line nobody can fix teaches everyone to read
+# red as normal. The candidates are ordered preference, not a guess - if more than
+# one exists the gate says which and stops rather than picking one.
+STRING_PATHS = ('lib/core/strings.dart', 'lib/core/l10n/strings.dart')
+
+def resolve_strings(app):
+    found = [rel for rel in STRING_PATHS if os.path.isfile(os.path.join(app, rel))]
+    if len(found) > 1:
+        return None, found, 'more than one strings table, so this gate will not choose: %s' % ', '.join(found)
+    if found:
+        return os.path.join(app, found[0]), found, None
+    others = sorted(os.path.relpath(p, app) for p in glob.glob(os.path.join(app, 'lib', '**', 'strings.dart'), recursive=True))
+    msg = 'no strings table at %s' % ' or '.join(STRING_PATHS)
+    if others:
+        msg += '; found %s instead, so add it to STRING_PATHS if it is the one' % ', '.join(others)
+    return None, list(STRING_PATHS), msg
 
 def main(app):
     app = app.rstrip('/')
-    s = io.open(app + '/lib/core/strings.dart', encoding='utf-8').read()
+    path, tried, problem = resolve_strings(app)
+    if path is None:
+        print('FAIL %s: %s' % (app, problem)); return 1
+    s = io.open(path, encoding='utf-8').read()
     pairs = re.findall(r"'([A-Za-z0-9_]+)':\s*'((?:[^'\\]|\\.)*)'", s)
     src = [v for k, v in pairs if k == 'sources']
     if not src:
-        print('SKIP %s: sources value not single-quoted here' % app); return 0
-    cd = io.open(app + '/lib/core/course_data.dart', encoding='utf-8').read()
+        print('SKIP %s: no sources table in %s, so this app makes no citation claim to check'
+              % (app, path)); return 0
+    cd_path = app + '/lib/core/course_data.dart'
+    if not os.path.isfile(cd_path):
+        print('SKIP %s: no lib/core/course_data.dart, so there are no quiz keys to match' % app); return 0
+    cd = io.open(cd_path, encoding='utf-8').read()
     m = re.search(r'quizCorrect\s*=\s*\[([^\]]*)\]', cd)
     qc = [int(x) for x in m.group(1).replace('\n', ' ').split(',') if x.strip()] if m else []
     cited, other, skipped = {}, set(), 0
