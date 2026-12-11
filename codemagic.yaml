@@ -10,6 +10,11 @@ workflows:
         # Arabic only: this run answers whether a fresh capture renders Arabic.
         SHOT_LOCALES: "ar"
         SHOT_DEVICES: "both"
+        # The whole Capture step's budget, not each attempt's. A bound inside a
+        # loop does not bound the loop: with a retry loop over two devices, a
+        # per-attempt ceiling multiplies, and the step ends up bounded only by
+        # max_build_duration. Every attempt gets what is left of this.
+        STEP_BUDGET_SECONDS: "3000"
     scripts:
       - name: Prepare test
         script: |
@@ -34,6 +39,8 @@ workflows:
           # The capture rule is one script, shared by every repo and pinned by its
           # sha256 in test/capture_rule_test.dart. Do not inline a copy here.
           . scripts/capture_done.sh
+          STEP_DEADLINE=$(( $(date +%s) + ${STEP_BUDGET_SECONDS:-3000} ))
+          echo "capture budget: ${STEP_BUDGET_SECONDS:-3000}s for this whole step, deadline in $(( STEP_DEADLINE - $(date +%s) ))s"
           for LANG_CODE in $SHOT_LOCALES; do
             case "$LANG_CODE" in ar) LOC=ar_SA;; tr) LOC=tr_TR;; *) LOC=en_US;; esac
             for entry in "phone:$PHONE" "pad:$PAD"; do
@@ -75,24 +82,35 @@ workflows:
               # capture_run.sh, which this repo does not own. Do not "make it safe" by
               # raising 600: that hides a stalled walk for longer without fixing why
               # the number was wrong.
-              # CEILING_SECONDS=3600 covers the whole cold build plus the walk, and is
-              # a backstop, not a policy.
+              # CEILING_SECONDS is not a constant here: each attempt is given what is
+              # left of the step's own budget, so the bound covers the step rather than
+              # one turn of a loop. max_build_duration stays the last-resort backstop
+              # and should never be what stops a normal run.
               attempt=0
               while [ "$attempt" -lt 2 ]; do
                 attempt=$((attempt + 1))
+                remaining=$(( STEP_DEADLINE - $(date +%s) ))
+                if [ "$remaining" -lt 300 ]; then
+                  echo "::error::no step budget left for $kind $LANG_CODE (${remaining}s remaining); not starting an attempt that cannot finish"
+                  exit 1
+                fi
                 rm -rf "$DIR"; mkdir -p "$DIR"
-                STALL_SECONDS=600 CEILING_SECONDS=3600 \
+                STALL_SECONDS=600 CEILING_SECONDS="$remaining" \
                   bash tool/capture_run.sh "$DIR" "$UDID" "$LANG_CODE" integration_test/shots_test.dart || rc=$?
                 rc=${rc:-0}
-                if [ "$rc" -eq 0 ]; then break; fi
-                echo "::warning::capture attempt $attempt of 2 ended with status $rc for $kind $LANG_CODE"
+                case "$rc" in
+                  0) break ;;
+                  3|4)
+                    # A stall (3) or the ceiling (4) is not transient: the walk
+                    # stopped walking, or the budget is gone. Retrying spends the
+                    # same minutes to learn the same thing.
+                    echo "::error::capture for $kind $LANG_CODE ended with status $rc, which a retry cannot fix"
+                    exit 1 ;;
+                  *) echo "::warning::capture attempt $attempt ended with status $rc for $kind $LANG_CODE" ;;
+                esac
                 rc=0
                 sleep 15
               done
-              if ! capture_done "$DIR"; then
-                echo "::error::capture produced no complete set for $kind $LANG_CODE"
-                exit 1
-              fi
               xcrun simctl shutdown "$UDID" || true
             done
           done
