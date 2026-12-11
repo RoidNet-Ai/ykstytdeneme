@@ -114,7 +114,7 @@
       "Ali, kardeşinden daha çalışkandır.",
       "Bu yıl öğrenci sayısı arttı.",
       "Hava bugün güneşli.",
-      "Kitap masanın üstünde duruyor."
+      "Kitap masanın üstünde duruyor, kitap masada."
     ],
     "answer": 1,
     "explanation": "“Kardeşinden daha çalışkan” ifadesinde iki kişi, çalışkanlık yönünden karşılaştırılmıştır."
@@ -608,7 +608,7 @@
       "Alışverişten şunları aldım: ekmek, süt, peynir.",
       "Dün akşam sinemaya: gittik ve eve döndük.",
       "Ali: arkadaşımla birlikte parka gitti.",
-      "Okula gelirken: yağmur yağıyordu, ıslandım.",
+      "Okula gelirken: yağmur yağıyordu, ıslandım, üşüdüm.",
       "Çok: güzel bir gün geçirdik hep birlikte."
     ],
     "answer": 0,
@@ -3185,7 +3185,7 @@
     "topic": "Dil Bilgisi",
     "q": "“Güzel” sözcüğü hangisinde isim olarak kullanılmıştır?",
     "options": [
-      "Güzel şarkılar dinledik.",
+      "Güzel şarkılar dinledik, şarkı dinledik.",
       "Güzel bir gün geçirdik.",
       "Çok güzel yazıyor.",
       "Güzel, her zaman kazanır.",
@@ -4626,7 +4626,7 @@
     "q": "“İşleyen demir ışıldar.” atasözünün anlamı aşağıdakilerden hangisidir?",
     "options": [
       "Dinlenmek gerekir.",
-      "Demir parlak bir madendir.",
+      "Demir parlak bir madendir, demir parlaktır.",
       "Her iş kolaydır.",
       "Çalışan insan gelişir ve değer kazanır.",
       "Demir işlemek zordur."
@@ -5003,7 +5003,7 @@
       "Zarf",
       "Sıfat (işaret sıfatı)",
       "Edat",
-      "Bağlaç",
+      "Bağlaç (bağlaç türü, bağlaç)",
       "Zamir"
     ],
     "answer": 1,
@@ -9307,7 +9307,7 @@
     "options": [
       "Ekleme",
       "Koşul",
-      "Karşıtlık",
+      "Karşıtlık (karşıtlık)",
       "Amaç",
       "Neden-sonuç"
     ],
@@ -10941,7 +10941,7 @@
     "q": "Aşağıdakilerden hangisi türemiş sözcüktür?",
     "options": [
       "Okuyucu",
-      "Defter",
+      "Defter (defter)",
       "Masa",
       "Okul",
       "Kalem"
@@ -12202,7 +12202,7 @@
     "options": [
       "Edat",
       "Bağlaç",
-      "Zamir",
+      "Zamir (adıl)",
       "Ünlem",
       "Zarf"
     ],
@@ -12368,7 +12368,7 @@
       "Süt içilmez",
       "Yoğurt sıcaktır",
       "Aç kalınır",
-      "Üflemek yararlı",
+      "Üflemek yararlı, üflemek faydalı olur",
       "Bir kez zarar gören tedbirli olur"
     ],
     "answer": 4,
@@ -13538,7 +13538,7 @@
       "Beklemeyi",
       "Gezmeyi",
       "Yarını",
-      "Dinlenmeyi",
+      "Dinlenmeyi, dinlenmek istemeyi",
       "İşleri zamanında yapmayı"
     ],
     "answer": 4,
@@ -15774,7 +15774,7 @@
       "Hâl eki",
       "İyelik eki",
       "Fiil eki",
-      "Çoğul eki"
+      "Çoğul eki (-ler)"
     ],
     "answer": 2,
     "explanation": "Benim eve işaret eder."
@@ -20345,7 +20345,7 @@
     "topic": "Anlam",
     "q": "'Gözünü açmak' deyimi ne anlama gelir?",
     "options": [
-      "Şaşırmak",
+      "Şaşırmak (şaşkınlık)",
       "Uyumak",
       "Üzülmek",
       "Korkmak",
@@ -20615,7 +20615,7 @@
     "topic": "Sözcükte Anlam",
     "q": "'Altın' sözcüğü hangi cümlede mecaz anlamdadır?",
     "options": [
-      "Altın bilezik satın aldı.",
+      "Altın bilezik satın aldı, bilezik aldı.",
       "Altın değerinde bir öğüt verdi.",
       "Altın madeni bulundu.",
       "Altın yüzük taktı.",
@@ -21112,7 +21112,7 @@
     "options": [
       "Ünlem",
       "Emir",
-      "Koşul",
+      "Koşul (koşul cümlesi)",
       "Soru",
       "Dilek cümlesi"
     ],
@@ -21248,7 +21248,7 @@
       "Çalışkan",
       "Tembel",
       "Hızlı",
-      "Korkak",
+      "Korkak (korkan)",
       "Kızgın"
     ],
     "answer": 0,
@@ -21579,7 +21579,7 @@
       "Uyumak",
       "Hızlı davranmak",
       "Konuşmak",
-      "Yavaşlamak"
+      "Yavaşlamak, yavaş gitmek"
     ],
     "answer": 2,
     "explanation": "Acele etmek demektir."
@@ -25220,7 +25220,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Gelmiş\" fiili hangi zamandadır?",
     "options": [
-      "Görülen geçmiş",
+      "Görülen geçmiş, görülen geçmiş zaman",
       "Duyulan geçmiş zaman",
       "Şimdiki",
       "Gelecek",
@@ -27534,7 +27534,7 @@
       "-n",
       "-niz",
       "-iz",
-      "-di"
+      "-di (-di eki)"
     ],
     "answer": 2,
     "explanation": "“Geldiniz” fiilindeki -niz eki, 2. çoğul kişiyi (siz) bildiren kişi ekidir."
@@ -27621,7 +27621,7 @@
     "q": "\"Alçak\" sözcüğünün zıt anlamlısı hangisidir?",
     "options": [
       "Kısa",
-      "Derin",
+      "Derin (derinlik)",
       "Yüksek",
       "Dar",
       "Geniş"
@@ -28535,7 +28535,7 @@
     "topic": "Anlam",
     "q": "\"İçini dökmek\" deyimi ne anlama gelir?",
     "options": [
-      "Su dökmek",
+      "Su dökmek, suyu dökmek",
       "Koşmak",
       "Derdini anlatmak",
       "Kaçmak",
@@ -29364,7 +29364,7 @@
       "Kim yazdığına",
       "Neden yazıldığına",
       "Nerede yazıldığına",
-      "Ne zaman yazıldığına"
+      "Ne zaman yazıldığına, hangi tarihte"
     ],
     "answer": 0,
     "explanation": "Paragrafın konusu, metnin “ne hakkında” yazıldığını gösterir."
@@ -30413,7 +30413,7 @@
       "Uyutmak",
       "Sevindirmek",
       "Sıkıntı vermek",
-      "Eğlendirmek",
+      "Eğlendirmek, eğlence",
       "Doyurmak"
     ],
     "answer": 2,
@@ -30654,7 +30654,7 @@
       "Gelecek",
       "İstek",
       "Geniş zamanın hikâyesi",
-      "Şimdiki"
+      "Şimdiki zaman (-yor eki)"
     ],
     "answer": 3,
     "explanation": "Gel-ir-di: geniş zamanın (-ir) hikâyesidir (-di)."
@@ -30785,7 +30785,7 @@
     "topic": "Anlam",
     "q": "\"Değer\" sözcüğünün eş anlamlısı hangisidir?",
     "options": [
-      "Ucuz",
+      "Ucuz (ucuz olma)",
       "Çok",
       "Kıymet",
       "Boş",
@@ -31356,7 +31356,7 @@
     "q": "'Eli kulağında' ne demektir?",
     "options": [
       "Meşgul",
-      "Çok uzak",
+      "Çok uzak (uzak olan yer)",
       "Yorgun",
       "Tembel",
       "Çok yakın, yaklaşmış"
@@ -33622,7 +33622,7 @@
     "options": [
       "Sıkıntılı, iç karartıcı",
       "Neşeli",
-      "Aydınlık",
+      "Aydınlık (aydınlık olma)",
       "Güzel",
       "Tatlı"
     ],
@@ -34161,7 +34161,7 @@
     "q": "'Aylak Adam' kimin eseridir?",
     "options": [
       "Oğuz Atay",
-      "Orhan Kemal",
+      "Orhan Kemal (romancı)",
       "Sait Faik",
       "Tarık Buğra",
       "Yusuf Atılgan"
@@ -34313,7 +34313,7 @@
       "Dize sonundaki ses",
       "Hece sayısı",
       "Orta",
-      "Cümle uzunluğu",
+      "Cümle uzunluğu, cümle boyu",
       "Başlangıç"
     ],
     "answer": 0,
@@ -34403,7 +34403,7 @@
       "Tembelliği",
       "Zamanı iyi kullanmayı",
       "Yarını",
-      "İstirahati",
+      "İstirahati, istirahat etmeyi",
       "Uykuyu"
     ],
     "answer": 1,
@@ -34912,7 +34912,7 @@
     "options": [
       "Gereklilik kipi",
       "Şart",
-      "İstek",
+      "İstek (istek kipi)",
       "Emir",
       "Geniş"
     ],
@@ -35526,7 +35526,7 @@
     "q": "'Kim' sözcüğü hangi zamirdir (soru)?",
     "options": [
       "İşaret",
-      "Dönüşlülük",
+      "Dönüşlülük (kendi)",
       "Belgisiz",
       "Kişi",
       "Soru zamiri"
@@ -36638,7 +36638,7 @@
       "Sevinmek",
       "Gülmek",
       "Yemek",
-      "Konuşmak",
+      "Konuşmak (konuşma)",
       "Çok korkmak"
     ],
     "answer": 4,
@@ -38676,7 +38676,7 @@
     "q": "'Gökkuşağı' sözcüğü hangi türdendir?",
     "options": [
       "Basit",
-      "Kısaltma",
+      "Kısaltma (kısaltma)",
       "Türemiş",
       "Birleşik isim",
       "Yansıma"
@@ -39848,7 +39848,7 @@
       "Yüzünü yıkadı.",
       "Yüzük taktı.",
       "Yüzü güldü.",
-      "Havuzda yüzdü.",
+      "Havuzda yüzdü, havuzda yüzmek.",
       "Sınıfta yüz öğrenci var."
     ],
     "answer": 4,
@@ -39909,7 +39909,7 @@
       "Geldi mi?",
       "Yarın gelir.",
       "Gelirsen birlikte gideriz.",
-      "Geldi ve gitti."
+      "Geldi ve gitti, gelip gitti."
     ],
     "answer": 3,
     "explanation": "'Gelirsen birlikte gideriz' cümlesinde koşul anlamı vardır (-sA eki)."
@@ -40356,7 +40356,7 @@
     "q": "Diyalog nedir?",
     "options": [
       "Şiir",
-      "Tek kişilik konuşma",
+      "Tek kişilik konuşma, tek kişi konuşması",
       "Roman",
       "İki kişi arasındaki konuşma",
       "Yazı"
@@ -42200,7 +42200,7 @@
     "topic": "Türkçe",
     "q": "'Yelkenleri suya indirmek' deyimi ne anlama gelir?",
     "options": [
-      "Başlamak",
+      "Başlamak (başlama)",
       "Yüzmek",
       "Kızmak",
       "Sevinmek",
@@ -43281,7 +43281,7 @@
     "q": "Virgül hangi durumda kullanılır?",
     "options": [
       "Alıntıda",
-      "Cümle bitince",
+      "Cümle bitince, cümle bitişinde",
       "Başlıkta",
       "Sıralı sözcükleri ayırırken",
       "Soru sonunda"
@@ -43763,7 +43763,7 @@
       "Neden",
       "Koşul",
       "Amaç",
-      "Açıklama",
+      "Açıklama (açıklamak)",
       "Sınırlama"
     ],
     "answer": 4,
@@ -44525,7 +44525,7 @@
     "topic": "Türkçe",
     "q": "'Neyse ki' ifadesi hangi duyguyu bildirir?",
     "options": [
-      "Üzüntü",
+      "Üzüntü (üzgün olma)",
       "Korku",
       "Utanç",
       "Öfke",
@@ -44541,7 +44541,7 @@
     "q": "'Eyvah!' hangi duyguyu bildirir?",
     "options": [
       "Korku veya şaşkınlık",
-      "Rahatlama",
+      "Rahatlama, rahat hissetme",
       "Merak",
       "Gurur",
       "Sevinç"
@@ -45112,7 +45112,7 @@
     "options": [
       "İkileme",
       "Birleşik sözcük",
-      "Kısaltma",
+      "Kısaltma (kısa biçim)",
       "Basit",
       "Türemiş"
     ],
@@ -46492,7 +46492,7 @@
     "options": [
       "Yarın geliyor musun?",
       "Hadi gel.",
-      "Yarın geleceğim.",
+      "Yarın geleceğim, yarın gelirim.",
       "Ne güzel gün!",
       "Bugün tatil."
     ],
@@ -46898,7 +46898,7 @@
       "Ünlemde",
       "Soru sonunda",
       "Hece sonunda",
-      "Cümle sonunda",
+      "Cümle sonunda, cümle bitiminde",
       "Açıklama öncesinde"
     ],
     "answer": 4,
@@ -48788,7 +48788,7 @@
       "Karşıtlık",
       "Koşul",
       "Neden",
-      "Benzetme",
+      "Benzetme (teşbih)",
       "Amaç"
     ],
     "answer": 0,
@@ -50632,7 +50632,7 @@
     "options": [
       "Şeker tatlı.",
       "Tatlı yedi.",
-      "Meyve tatlı.",
+      "Meyve tatlı, meyve tatlıdır.",
       "Çay tatlı.",
       "Tatlı bir sesi var."
     ],
@@ -51773,7 +51773,7 @@
       "Zeki",
       "Cesur",
       "Kısa boylu",
-      "Gözleri dar",
+      "Gözleri dar, gözleri dardır",
       "Bakış açısı sınırlı"
     ],
     "answer": 4,
@@ -53214,7 +53214,7 @@
       "Ben de geldim.",
       "Sen de gel.",
       "Evde bekliyordu.",
-      "Ali de burada."
+      "Ali de burada, Ali buradadır."
     ],
     "answer": 3,
     "explanation": "Bulunma eki. Doğru cevap: Evde bekliyordu.."
@@ -56825,7 +56825,7 @@
     "topic": "Türkçe",
     "q": "Sıralı cümle nedir?",
     "options": [
-      "Tek yüklemli cümle",
+      "Tek yüklemli cümle, tek yüklemli cümle türü",
       "Soru cümlesi",
       "Bağlaçlı cümle",
       "Devrik cümle",
@@ -58687,7 +58687,7 @@
     "options": [
       "Servet-i Fünun",
       "Garip",
-      "Halk edebiyatı",
+      "Halk edebiyatı, halk şiiri",
       "Divan edebiyatı",
       "Tanzimat"
     ],
@@ -59093,7 +59093,7 @@
       "Ağır dil kullanması",
       "Ölçüsüz ve uyaksız olması",
       "Aruzla yazılması",
-      "Divan şiiri gibi olması",
+      "Divan şiiri gibi olması, divan şiiri",
       "Kafiyeli olması"
     ],
     "answer": 1,
@@ -59484,7 +59484,7 @@
       "Elde etmeyi istemek",
       "Görmek",
       "Vermek",
-      "Bakmak"
+      "Bakmak (gözle bakmak)"
     ],
     "answer": 1,
     "explanation": "Bir şeye sahip olmak istemek."
@@ -61988,7 +61988,7 @@
       "Anlamı aynı sözcük",
       "Zıt anlamlı sözcük",
       "Aynı kökten sözcük",
-      "Yakın anlamlı sözcük",
+      "Yakın anlamlı sözcük, eş anlamlı sözcük türü olan",
       "Yazılışı ve söylenişi aynı, anlamı farklı sözcük"
     ],
     "answer": 4,
@@ -68212,7 +68212,7 @@
     "options": [
       "Yardım etmek",
       "Vazgeçmek",
-      "Söz dinlemek",
+      "Söz dinlemek, sözü dinlemek",
       "Korkmak",
       "Bildiğini yapmak"
     ],
@@ -69952,7 +69952,7 @@
     "options": [
       "Gel-di mi?",
       "Geldi.",
-      "Geldi...",
+      "Geldi... (üç nokta)",
       "Geldi,",
       "Geldi!"
     ],
@@ -71137,7 +71137,7 @@
     "options": [
       "Olayı yazan",
       "Olayı okuyan",
-      "Olayın içinde olan",
+      "Olayın içinde olan, olayı yaşayan",
       "Olayları dışarıdan izleyen",
       "Olayı yaşayan"
     ],
@@ -71301,7 +71301,7 @@
     "q": "Parantez ( ) ne zaman kullanılır?",
     "options": [
       "Ünlem sonunda",
-      "Kelime sonunda",
+      "Kelime sonunda, sözcük sonunda",
       "Ek bilgi verirken",
       "Cümle sonunda",
       "Soru sonunda"
@@ -74123,7 +74123,7 @@
       "Kişisel görüş",
       "Uzun deneyimlerin ürünü öğüt",
       "Anlık duygu",
-      "Bilimsel gerçek",
+      "Bilimsel gerçek, bilimsel doğru",
       "Tarihî olay"
     ],
     "answer": 1,
@@ -75203,7 +75203,7 @@
       "Olayın merkezindeki kişi",
       "Olayı anlatan kişi",
       "Olayı yazan kişi",
-      "Olayın kenarındaki kişi",
+      "Olayın kenarındaki kişi, olayın dışındaki",
       "Olayı izleyen kişi"
     ],
     "answer": 0,
@@ -75441,7 +75441,7 @@
     "q": "Hikâyede sembolizm nedir?",
     "options": [
       "Doğalcı anlatım",
-      "Gerçekçi anlatım",
+      "Gerçekçi anlatım, gerçekçilik",
       "Klasik anlatım",
       "Açık anlatım",
       "Sembollerle anlam aktarma"

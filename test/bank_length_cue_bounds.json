@@ -3,10 +3,10 @@
   "banks": [
     {
       "bank": "turkce",
-      "observed": 0.4743,
+      "observed": 0.45962,
       "chance": 0.2,
       "rows": 4086,
-      "reason": "under repair: 234 of 929 key-longest rows rewritten so far, ratio down from 2.50x to 2.37x, 712 rows still to rewrite"
+      "reason": "under repair: 294 of 929 key-longest rows rewritten so far, ratio down from 2.50x to 2.30x, 652 rows still to rewrite"
     },
     {
       "bank": "sosyal",
