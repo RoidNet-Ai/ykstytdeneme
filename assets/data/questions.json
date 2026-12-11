@@ -1102,7 +1102,7 @@
     "options": [
       "Anlamın bağlama göre değişebileceği",
       "Övgünün gereği",
-      "Ressamların tablolarının güzelliği",
+      "Ressamların tablolarının güzelliği, sanat eserleri",
       "Dökülen bardakların zararı",
       "Sözcüklerin yazımı"
     ],
@@ -1704,7 +1704,7 @@
       "Çocukluk her zaman güzeldir",
       "Fırsat gelmediğinde harekete geçmek gerekir",
       "Koşmak sağlığa yararlıdır",
-      "Rüzgâr her zaman beklenmelidir"
+      "Rüzgâr her zaman beklenmelidir, beklemek gerekir"
     ],
     "answer": 2,
     "explanation": "Yazar, rüzgâr gelmediğinde koşmak gerektiğini söyleyerek beklemek yerine harekete geçmeyi öne çıkarır."
@@ -2840,7 +2840,7 @@
     "topic": "Paragraf",
     "q": "İnsan, kendini anlatabildiği ölçüde anlaşılır. Duygularını ve düşüncelerini açık söyleyemeyen biri, çoğu zaman yanlış anlaşılır; bu yüzden anlatım becerisi geliştirilmesi gereken önemli bir yetenektir.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
     "options": [
-      "Konuşmak yerine susmak daha iyidir",
+      "Konuşmak yerine susmak daha iyidir, susmak yeğdir",
       "Herkes aynı düşünür",
       "Duygular saklanmalıdır",
       "Yanlış anlaşılmak istenmelidir",
@@ -2916,7 +2916,7 @@
     "q": "“Bu kitap, bir gençlik romanı olmasının ötesinde, bir dönemin toplumsal belgesidir.” cümlesinde yazar kitap için ne söylemektedir?",
     "options": [
       "Hiçbir değerinin bulunmadığını",
-      "Okunmayacak kadar sıkıcı olduğunu",
+      "Okunmayacak kadar sıkıcı olduğunu, hiç okunmaz",
       "Hem edebî hem tarihî değer taşıdığını",
       "Gereğinden çok kısa olduğunu",
       "Yalnızca gençlere uygun olduğunu"
@@ -3935,7 +3935,7 @@
     "topic": "Sözcük Türleri",
     "q": "Aşağıdaki cümlelerden hangisinde zarf-fiil vardır?",
     "options": [
-      "Koşacağız.",
+      "Koşacağız, gelecek zaman.",
       "Koşarak eve geldi.",
       "Koşuyorum.",
       "Koşmuştuk.",
@@ -5648,7 +5648,7 @@
       "Küçük birikimler büyük sonuç doğurur",
       "Göller su dolar",
       "Yağmur gerekli",
-      "Çabucak sonuç alınır",
+      "Çabucak sonuç alınır, hemen olur",
       "Su israfı iyidir"
     ],
     "answer": 0,
@@ -6053,7 +6053,7 @@
       "Yağmur yağınca eve gitti.",
       "Kapı kapandı.",
       "Eve gitti.",
-      "Çocuk oynuyor.",
+      "Çocuk oynuyor, basit cümle.",
       "Hava güzel."
     ],
     "answer": 0,
@@ -8032,7 +8032,7 @@
     "options": [
       "“Yarın gelirim,” dedi.",
       "“Yarın gelirim dedi.",
-      "Yarın “gelirim” dedi.",
+      "Yarın “gelirim” dedi, tırnak yeri yanlış.",
       "“Yarın gelirim.” dedi",
       "Yarın gelirim,” dedi"
     ],
@@ -10418,7 +10418,7 @@
       "Çok uzun olmalıdır",
       "Rastgele olmalıdır",
       "İlgisiz olmalıdır",
-      "Yalnızca bir sözcük olmalıdır",
+      "Yalnızca bir sözcük olmalıdır, tek kelime yeter",
       "Paragrafın konusunu yansıtmalıdır"
     ],
     "answer": 4,
@@ -11360,7 +11360,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Ve\" sözcüğü hangi türdendir?",
     "options": [
-      "Sıfat",
+      "Sıfat (ön ad)",
       "Zamir",
       "Zarf",
       "Edat",
@@ -11812,7 +11812,7 @@
     "options": [
       "Sadece zaman",
       "Sadece renk",
-      "Sadece hayvan",
+      "Sadece hayvan (kara hayvanı)",
       "Renk ve yer parçası",
       "Sadece sayı"
     ],
@@ -12155,7 +12155,7 @@
     "topic": "Anlatım",
     "q": "\"Yol\" sözcüğü hangi cümlede mecazdır?",
     "options": [
-      "Asfalt yol yenilendi.",
+      "Asfalt yol yenilendi, gerçek yol.",
       "Yol uzundu.",
       "Yolda yürüdük.",
       "Bu iş için yol göster.",
@@ -16987,7 +16987,7 @@
     "options": [
       "Neden",
       "Amaç",
-      "Karşıtlık",
+      "Karşıtlık, zıtlık bildirme",
       "Örnek",
       "Özet/sonuç"
     ],
@@ -20543,7 +20543,7 @@
       "Tırnak",
       "Ünlem",
       "Virgül",
-      "Soru işareti",
+      "Soru işareti (?)",
       "Nokta veya iki nokta"
     ],
     "answer": 4,
@@ -26165,7 +26165,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Evi\" sözcüğündeki \"-i\" eki iyelik olarak kimi gösterir?",
     "options": [
-      "2. çoğul",
+      "2. çoğul (siz)",
       "1. tekil",
       "1. çoğul",
       "3. tekil kişi",
@@ -26934,7 +26934,7 @@
       "Ek açıklama",
       "Emir",
       "Soru",
-      "Sıralama"
+      "Sıralama, sıraya koyma"
     ],
     "answer": 1,
     "explanation": "Parantez içine alınan bilgi, cümleyi bozmadan ek bir açıklama yapar."
@@ -28250,7 +28250,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Geldi\" fiili hangi kiptedir?",
     "options": [
-      "Dilek",
+      "Dilek (istek kipi)",
       "Bildirme (görülen geçmiş)",
       "Emir",
       "İstek",
@@ -29454,7 +29454,7 @@
       "Şiirsel",
       "Kişisel",
       "Duygusal",
-      "Yoruma dayalı"
+      "Yoruma dayalı, kişisel yorum"
     ],
     "answer": 0,
     "explanation": "Nesnel anlatım kişisel yorumdan bağımsızdır ve kanıtlanabilir."
@@ -30861,7 +30861,7 @@
     "q": "\"Yumuşak\" sözcüğü hangi cümlede mecaz anlamdadır?",
     "options": [
       "Yumuşak bir sesle konuştu.",
-      "Yumuşak toprak",
+      "Yumuşak toprak, elle dokununca yumuşak",
       "Yumuşak yastık",
       "Yumuşak peynir",
       "Yumuşak ekmek"
@@ -31431,7 +31431,7 @@
     "q": "Hangi sözcük bileşik sözcüktür?",
     "options": [
       "Evde",
-      "Kitaplar",
+      "Kitaplar (çoğul)",
       "Gözlük",
       "Güzel",
       "Karabiber"
@@ -31640,7 +31640,7 @@
     "topic": "Türkçe",
     "q": "'Dil dökmek' ne demektir?",
     "options": [
-      "Yalan söylemek",
+      "Yalan söylemek, yalan söyleyip kandırmak",
       "Kavga etmek",
       "Bağırmak",
       "Susmak",
@@ -31718,7 +31718,7 @@
       "Küçük birikimlerin büyük sonuç verdiğini",
       "Suyun önemini",
       "Sel baskınını",
-      "Gölün oluşumunu",
+      "Gölün oluşumunu, göl nasıl oluşur",
       "Yağmuru"
     ],
     "answer": 0,
@@ -31987,7 +31987,7 @@
     "options": [
       "Yalnız bitki",
       "Fiil",
-      "Yalnız içecek",
+      "Yalnız içecek anlamında",
       "Dere ve içecek anlamında",
       "Yalnız dere"
     ],
@@ -32045,7 +32045,7 @@
     "topic": "Türkçe",
     "q": "Hangisi bir 'soru cümlesi'dir?",
     "options": [
-      "Bu kitap güzel.",
+      "Bu kitap güzel, düz cümle.",
       "Kitap masada.",
       "Bu kitabı kim yazdı?",
       "Kitabı oku.",
@@ -32285,7 +32285,7 @@
     "topic": "Türkçe",
     "q": "'Ne ekersen onu biçersin' neyi anlatır?",
     "options": [
-      "Tohum fiyatını",
+      "Tohum fiyatını, tohumun pahalılığını",
       "Yaptığının karşılığını görürsün",
       "Ekmek sanatı",
       "Mevsimi",
@@ -32439,7 +32439,7 @@
       "İlk cümle",
       "Yazarın okuyucuya vermek istediği temel fikir",
       "Başlık",
-      "Yazarın yaşı"
+      "Yazarın yaşı, yazarın doğum yılı"
     ],
     "answer": 2,
     "explanation": "Paragrafta ana düşünce, yazarın okuyucuya vermek istediği temel fikirdir."
@@ -33052,7 +33052,7 @@
     "options": [
       "Peyami Safa",
       "Yakup Kadri",
-      "Ömer Seyfettin",
+      "Ömer Seyfettin (1884-1920)",
       "Reşat Nuri",
       "Halide Edib Adıvar"
     ],
@@ -33335,7 +33335,7 @@
     "topic": "Türkçe",
     "q": "Sıralı cümle hangisidir?",
     "options": [
-      "Gelince konuştu.",
+      "Gelince konuştu, tek cümle.",
       "Geldi, oturdu, konuştu.",
       "Yağmur yağıyor.",
       "Hava soğuk.",
@@ -33862,7 +33862,7 @@
     "options": [
       "Nasıl?",
       "Nereden? Kimden?",
-      "Nereye?",
+      "Nereye? (yönelme)",
       "Kim?",
       "Neyi?"
     ],
@@ -33953,7 +33953,7 @@
       "-sin",
       "-de",
       "-i",
-      "-ler",
+      "-ler (çoğul eki)",
       "-en (sıfat-fiil eki)"
     ],
     "answer": 4,
@@ -34175,7 +34175,7 @@
     "topic": "Türkçe",
     "q": "'Kürk Mantolu Madonna' kimin eseridir?",
     "options": [
-      "Halide Edip",
+      "Halide Edip (Adıvar)",
       "Yakup Kadri",
       "Reşat Nuri",
       "Peyami Safa",
@@ -34537,7 +34537,7 @@
     "options": [
       "Uyum",
       "Abartma",
-      "Konuşturma",
+      "Konuşturma, cansız varlıkları konuşturma sanatı",
       "Karşıtlık",
       "Benzetilen ve benzetme edatı olmayan benzetme"
     ],
@@ -34973,7 +34973,7 @@
       "Ad",
       "Sıfat-fiil",
       "Edat",
-      "Zarf-fiil",
+      "Zarf-fiil, bağ-fiil",
       "İsim-fiil"
     ],
     "answer": 1,
@@ -35793,7 +35793,7 @@
     "id": "tr2387",
     "subject": "turkce",
     "topic": "Türkçe",
-    "q": "'Dün akşam hava çok soğuktu.' cümlesinin yüklemi hangisidir?",
+    "q": "'Dün akşam (zarf) hava çok soğuktu.' cümlesinin yüklemi hangisidir?",
     "options": [
       "çok",
       "dün",
@@ -36350,7 +36350,7 @@
     "topic": "Türkçe",
     "q": "Nesne hangi soruya cevap verir?",
     "options": [
-      "Ne zaman",
+      "Ne zaman (zaman sorusu)",
       "Nasıl",
       "Nerede",
       "Neyi, kimi",
@@ -39487,7 +39487,7 @@
     "options": [
       "-ıl / -in",
       "-ış",
-      "-dır",
+      "-dır (bildirme eki)",
       "-me",
       "-t"
     ],
@@ -41889,7 +41889,7 @@
       "Sabır zor",
       "Murat acele",
       "Dua et",
-      "Derviş fakir"
+      "Derviş fakir, derviş yoksul"
     ],
     "answer": 0,
     "explanation": "'Sabreden derviş muradına ermiş', sabırla amaca ulaşıldığını anlatır."
@@ -43580,7 +43580,7 @@
     "topic": "Türkçe",
     "q": "Hangi cümlede koşul vardır?",
     "options": [
-      "Çalıştı ve başardı.",
+      "Çalıştı ve başardı, ikisi de oldu.",
       "Çalışırsan başarırsın.",
       "Sınav bitti.",
       "Çalıştı.",
@@ -45009,7 +45009,7 @@
       "Eş anlamlı",
       "Birleşik",
       "Basit",
-      "Zıt anlamlı"
+      "Zıt anlamlı (karşıt)"
     ],
     "answer": 0,
     "explanation": "'Hırıl hırıl' ses yansımalı sözcüklerle kurulan yansıma ikilemedir."
@@ -45696,7 +45696,7 @@
     "q": "'Gitmemeli' hangi kiptedir?",
     "options": [
       "Şart",
-      "Dilek",
+      "Dilek (istek kipi)",
       "Emir",
       "İstek",
       "Gereklilik"
@@ -48429,7 +48429,7 @@
       "Taaşşuk-ı Talat ve Fitnat",
       "İntibah",
       "Cezmi",
-      "Araba Sevdası"
+      "Araba Sevdası (Recaizade)"
     ],
     "answer": 1,
     "explanation": "Şemsettin Sami yazdı."
@@ -49025,7 +49025,7 @@
     "topic": "Türkçe",
     "q": "'Komşu komşunun külüne muhtaçtır.' ne anlatır?",
     "options": [
-      "Komşuluk bitti",
+      "Komşuluk bitti, komşuluk kalmadı",
       "Soğuk olur",
       "İnsanlar birbirine ihtiyaç duyar",
       "Kül toplanır",
@@ -49221,7 +49221,7 @@
     "q": "Hangi cümle işteş fiil içerir?",
     "options": [
       "Çocuk koştu.",
-      "Çocuk yürüdü.",
+      "Çocuk yürüdü, tek kişi.",
       "Çocuk oturdu.",
       "Çocuklar kucaklaştı.",
       "Çocuk güldü."
@@ -50616,7 +50616,7 @@
     "q": "'Ağır' sözcüğü hangi cümlede mecaz anlamdadır?",
     "options": [
       "Kutu ağır.",
-      "Çanta ağır.",
+      "Çanta ağır, gerçek ağırlık.",
       "Yük ağır.",
       "Çuval ağır.",
       "Ağır bir hastalıktı."
@@ -51846,7 +51846,7 @@
     "q": "'Zahmetli' sözcüğü hangi anlamdadır?",
     "options": [
       "Güzel",
-      "Rahat",
+      "Rahat (zahmetsiz)",
       "Kısa",
       "Emek isteyen",
       "Yeni"
@@ -52117,7 +52117,7 @@
     "options": [
       "İkna etmeye çalışmak",
       "Küsmek",
-      "Hakaret etmek",
+      "Hakaret etmek, aşağılamak",
       "Sessiz kalmak",
       "Çok konuşmak"
     ],
@@ -52417,7 +52417,7 @@
     "options": [
       "Çocuklar kavga etti.",
       "Ali geldi.",
-      "Kapı açıldı.",
+      "Kapı açıldı, edilgen cümle.",
       "Çocuk koştu.",
       "Su içti."
     ],
@@ -52509,7 +52509,7 @@
       "Biçimsel",
       "Eş anlamlı",
       "Karşıt anlamlı",
-      "Pekiştirme"
+      "Pekiştirme, pekiştirmeli"
     ],
     "answer": 3,
     "explanation": "Karşıt sözcüklerle."
@@ -54007,7 +54007,7 @@
     "options": [
       "Yüze gitti.",
       "Yüzü kızardı.",
-      "Yüzünü yıkadı.",
+      "Yüzünü yıkadı, yüz organı.",
       "Yüzü güldü.",
       "Yüz öğrenci geldi."
     ],
@@ -59750,7 +59750,7 @@
     "topic": "Türkçe",
     "q": "'Kitap' sözcüğünde 'kitabı' biçiminde hangi ses olayı vardır?",
     "options": [
-      "Ünlü düşmesi",
+      "Ünlü düşmesi, ünlü kaybı",
       "Kaynaştırma",
       "Ünsüz yumuşaması",
       "Benzeşme",
@@ -60936,7 +60936,7 @@
     "q": "'İle' edatı hangi anlamı verir?",
     "options": [
       "Seçme",
-      "Karşıtlık",
+      "Karşıtlık, zıtlık bildirme",
       "Koşul",
       "Araç veya birliktelik",
       "Amaç"
@@ -70866,7 +70866,7 @@
     "q": "Klasisizm nedir?",
     "options": [
       "Kuralcı ve akılcı akım",
-      "Gerçekçi akım",
+      "Gerçekçi akım, realizm",
       "Romantik akım",
       "Doğalcı akım",
       "Duygusal akım"
@@ -71019,7 +71019,7 @@
       "İzlenimleri gösteren akım",
       "Gerçekleri gösteren akım",
       "Nesneleri parçalara ayıran akım",
-      "Nesneleri bütün gösteren akım"
+      "Nesneleri bütün gösteren akım, tek parça"
     ],
     "answer": 3,
     "explanation": "Geometrik şekiller."
@@ -71213,7 +71213,7 @@
       "Cümle sonunda",
       "Ünlem sonunda",
       "Soru sonunda",
-      "Kelime sonunda",
+      "Kelime sonunda, sözcük sonunda",
       "Virgülle ayrılmış ögeler arasında"
     ],
     "answer": 4,
@@ -71346,7 +71346,7 @@
     "q": "Eğik çizgi (/) ne zaman kullanılır?",
     "options": [
       "Soru sonunda",
-      "Kelime sonunda",
+      "Kelime sonunda, sözcük sonunda",
       "Alternatifleri ayırmak için",
       "Cümle sonunda",
       "Ünlem sonunda"
@@ -72203,7 +72203,7 @@
       "Mart ayı sıkıntılıdır.",
       "Mart soğuktur.",
       "Dertler vardır.",
-      "Aylar önemlidir.",
+      "Aylar önemlidir, her ay önemli.",
       "Mart güzeldir."
     ],
     "answer": 0,
@@ -72621,7 +72621,7 @@
     "q": "Gelecek zaman kipi hangi eklerle yapılır?",
     "options": [
       "-r, -ar",
-      "-se, -meli",
+      "-se, -meli (dilek-şart)",
       "-di, -miş",
       "-ecek, -acak",
       "-iyor"
@@ -72729,7 +72729,7 @@
       "Fiilin kökü",
       "Fiili yapan kişi",
       "Fiilin sorusu",
-      "Fiilin olumsuzu"
+      "Fiilin olumsuzu, olumsuzluk"
     ],
     "answer": 2,
     "explanation": "Birinci, ikinci, üçüncü."
@@ -74136,7 +74136,7 @@
     "q": "Deyim nedir?",
     "options": [
       "Bilimsel söz",
-      "Gerçek anlamlı söz",
+      "Gerçek anlamlı söz, düz anlamlı söz",
       "Tarihî söz",
       "Teknik söz",
       "Mecaz anlamlı kalıplaşmış söz"
@@ -74391,7 +74391,7 @@
     "q": "Şiir nedir?",
     "options": [
       "Teknik yazı",
-      "Bilimsel yazı",
+      "Bilimsel yazı, bilim dili",
       "Düz yazı",
       "Duygu ve hayalin ölçülü anlatımı",
       "Resmi yazı"
