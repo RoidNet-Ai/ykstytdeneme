@@ -44,7 +44,7 @@ jobs:
       - name: Analyze the capture walker
         run: |
           cp .github/ci/shots_test.dart test/_walker_analyze_test.dart
-          flutter analyze --no-fatal-warnings --no-fatal-infos test/_walker_analyze_test.dart
+          flutter analyze test/_walker_analyze_test.dart
           rm -f test/_walker_analyze_test.dart
       - run: flutter test --exclude-tags screenshots
       # The release guard in android/app/build.gradle.kts refuses the Google

@@ -29,6 +29,11 @@ dev_dependencies:
   crypto: ^3.0.8
   flutter_test:
     sdk: flutter
+  # The capture walker lives in .github/ci and imports this package. CI analyzes a
+  # copy of it, so the package has to be a real dev dependency: without it the
+  # analyzer reports the import as a missing target and the walker gate fails.
+  integration_test:
+    sdk: flutter
   flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
   roidnet_qa_guards:
