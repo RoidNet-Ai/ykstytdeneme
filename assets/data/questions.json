@@ -1734,7 +1734,7 @@
       "Eğlence amaçlı olması",
       "Sözle anlatılamayan duyguları aktarabilmesi",
       "Matematikle ilişkisi",
-      "Herkes tarafından aynı anlaşılması"
+      "Herkes tarafından aynı anlaşılması, tek anlam"
     ],
     "answer": 2,
     "explanation": "Parça, sözcüklerin yetmediği yerde müziğin duyguyu aktardığını söyler. Vurgulanan yön, sözle anlatılamayanı anlatabilmesidir."
@@ -2166,7 +2166,7 @@
     "q": "“Ayşe dün akşam bana güzel bir kitap verdi.” cümlesinin nesnesi hangisidir?",
     "options": [
       "Güzel bir kitap",
-      "Dün akşam",
+      "Dün akşam (zarf tümleci)",
       "Bana",
       "Ayşe",
       "Verdi"
@@ -3260,7 +3260,7 @@
     "topic": "Sözcükte Anlam",
     "q": "“Baharın gelmesiyle doğa uyandı.” cümlesinde hangi söz sanatı vardır?",
     "options": [
-      "Konuşturma",
+      "Konuşturma, intak sanatı",
       "Abartma",
       "Kişileştirme",
       "Karşıtlık",
@@ -5648,7 +5648,7 @@
       "Küçük birikimler büyük sonuç doğurur",
       "Göller su dolar",
       "Yağmur gerekli",
-      "Çabucak sonuç alınır, hemen olur",
+      "Çabucak sonuç alınır, hemen sonuç alınır",
       "Su israfı iyidir"
     ],
     "answer": 0,
@@ -6247,7 +6247,7 @@
     "options": [
       "Güldü",
       "Üzgündü",
-      "Bakıyordu",
+      "Bakıyordu, gözle bakmak",
       "Çok mutluydu",
       "Uyuyordu"
     ],
@@ -11752,7 +11752,7 @@
     "options": [
       "Kesme",
       "Ünlem",
-      "Virgül",
+      "Virgül (duraklama)",
       "Nokta",
       "Soru işareti"
     ],
@@ -12218,7 +12218,7 @@
       "Bağlaç",
       "Edat",
       "Zarf",
-      "Sıfat",
+      "Sıfat (ön ad)",
       "Fiil"
     ],
     "answer": 0,
@@ -18309,7 +18309,7 @@
       "Belirtisiz isim tamlaması",
       "Adlaşmış sıfat",
       "Sıfat tamlaması",
-      "Belirtili isim tamlaması"
+      "Belirtili isim tamlaması (tamlayan ekli)"
     ],
     "answer": 1,
     "explanation": "Tamlayan eksiz, tamlanan ekli."
@@ -18639,7 +18639,7 @@
       "Görme kaybı",
       "Çok sevilmek",
       "Uyuyakalmak",
-      "Gözü kapanmak"
+      "Gözü kapanmak, gözlerin kapanması"
     ],
     "answer": 0,
     "explanation": "Beğeni ve itibar kaybı demektir."
@@ -19763,7 +19763,7 @@
       "Heyecan ve çağrı",
       "Alay",
       "Şiirsel",
-      "Sanatsal",
+      "Sanatsal (edebî dil)",
       "Öğretici"
     ],
     "answer": 0,
@@ -19972,7 +19972,7 @@
     "options": [
       "Edat",
       "Zarf",
-      "Bağlaç",
+      "Bağlaç (ve, ama)",
       "Sayı sıfatı",
       "Zamir"
     ],
@@ -20409,7 +20409,7 @@
       "Basit",
       "Birleşik",
       "Türemiş",
-      "Kısaltma"
+      "Kısaltma (kısalmış)"
     ],
     "answer": 0,
     "explanation": "Ayakkabı + cı."
@@ -20543,7 +20543,7 @@
       "Tırnak",
       "Ünlem",
       "Virgül",
-      "Soru işareti (?)",
+      "Soru işareti (?), soru cümlesinin sonunda",
       "Nokta veya iki nokta"
     ],
     "answer": 4,
@@ -21098,7 +21098,7 @@
       "Soru",
       "Emir cümlesi",
       "Koşul",
-      "Dilek",
+      "Dilek (istek kipi)",
       "Haber"
     ],
     "answer": 1,
@@ -23874,7 +23874,7 @@
       "Küçük",
       "Benzeri olmayan",
       "Pahalı",
-      "Çok eski"
+      "Çok eski (eskimiş)"
     ],
     "answer": 2,
     "explanation": "Eşi benzeri yok."
@@ -26016,7 +26016,7 @@
     "q": "\"Ayağını yorgan göre uzat\" atasözü ne öğütler?",
     "options": [
       "Uyku",
-      "Yürüyüş",
+      "Yürüyüş (spor)",
       "Gelire göre harcama",
       "Çalışma",
       "Soğuk"
@@ -26363,7 +26363,7 @@
       "Koşul",
       "Amaç",
       "Neden",
-      "Örnek",
+      "Örnek (örnekleme)",
       "Karşıtlık"
     ],
     "answer": 4,
@@ -26949,7 +26949,7 @@
       "gidiyorum",
       "okul",
       "Ben",
-      "okula"
+      "okula (dolaylı tümleç)"
     ],
     "answer": 1,
     "explanation": "Cümlenin yargısını bildiren ve kişi eki alan sözcük yüklemdir. Bu cümlede “gidiyorum” yüklemdir."
@@ -27171,7 +27171,7 @@
     "q": "\"Ekşi\" sözcüğü hangi anlamda kullanılmıştır: \"Ekşi limon.\"?",
     "options": [
       "Yan",
-      "Mecaz",
+      "Mecaz (mecaz anlam)",
       "Gerçek",
       "Deyim",
       "Terim"
@@ -28250,7 +28250,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Geldi\" fiili hangi kiptedir?",
     "options": [
-      "Dilek (istek kipi)",
+      "Dilek (istek kipi), tasarlama kipi",
       "Bildirme (görülen geçmiş)",
       "Emir",
       "İstek",
@@ -28791,7 +28791,7 @@
     "q": "\"Hasta\" sözcüğünün zıt anlamlısı hangisidir?",
     "options": [
       "Üzgün",
-      "Güçsüz",
+      "Güçsüz (kuvvetsiz)",
       "Yorgun",
       "Zayıf",
       "Sağlıklı"
@@ -29003,7 +29003,7 @@
       "Ünlem cümlesi",
       "Emir",
       "Dilek",
-      "Haber",
+      "Haber (bildirme)",
       "Soru"
     ],
     "answer": 0,
@@ -29454,7 +29454,7 @@
       "Şiirsel",
       "Kişisel",
       "Duygusal",
-      "Yoruma dayalı, kişisel yorum"
+      "Yoruma dayalı, kişisel yoruma açık"
     ],
     "answer": 0,
     "explanation": "Nesnel anlatım kişisel yorumdan bağımsızdır ve kanıtlanabilir."
@@ -29827,7 +29827,7 @@
     "options": [
       "Kişileştirme",
       "Hitap",
-      "Karşıtlık",
+      "Karşıtlık, tezat sanatı",
       "Abartı",
       "Benzetme"
     ],
@@ -30200,7 +30200,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Kitap masanın üstünde.\" cümlesinde yüklem hangisidir?",
     "options": [
-      "masanın",
+      "masanın (tamlayan)",
       "Kitap",
       "Yok",
       "üstünde (-dir gizli)",
@@ -31718,7 +31718,7 @@
       "Küçük birikimlerin büyük sonuç verdiğini",
       "Suyun önemini",
       "Sel baskınını",
-      "Gölün oluşumunu, göl nasıl oluşur",
+      "Gölün oluşumunu, göl nasıl oluşur sorusunu",
       "Yağmuru"
     ],
     "answer": 0,
@@ -31987,7 +31987,7 @@
     "options": [
       "Yalnız bitki",
       "Fiil",
-      "Yalnız içecek anlamında",
+      "Yalnız içecek anlamında kullanılır",
       "Dere ve içecek anlamında",
       "Yalnız dere"
     ],
@@ -32165,7 +32165,7 @@
     "topic": "Türkçe",
     "q": "Hangi cümlede 'ki' bağlaç olarak ayrı yazılmıştır?",
     "options": [
-      "Duvardaki resim",
+      "Duvardaki resim (sıfat-fiil)",
       "Biliyorum ki sen haklısın.",
       "Evdeki kitap",
       "Bugünkü ders",
@@ -32439,7 +32439,7 @@
       "İlk cümle",
       "Yazarın okuyucuya vermek istediği temel fikir",
       "Başlık",
-      "Yazarın yaşı, yazarın doğum yılı"
+      "Yazarın yaşı, yazarın doğum yılı ve hayatı"
     ],
     "answer": 2,
     "explanation": "Paragrafta ana düşünce, yazarın okuyucuya vermek istediği temel fikirdir."
@@ -33953,7 +33953,7 @@
       "-sin",
       "-de",
       "-i",
-      "-ler (çoğul eki)",
+      "-ler (çoğul eki, -lar biçimi de var)",
       "-en (sıfat-fiil eki)"
     ],
     "answer": 4,
@@ -34374,7 +34374,7 @@
       "Zarar gören kişinin temkinli davranmasını",
       "Açlığı",
       "Cesareti",
-      "Yemek yemeyi"
+      "Yemek yemeyi, yemek kültürünü"
     ],
     "answer": 1,
     "explanation": "“Sütten ağzı yanan yoğurdu üfleyerek yer”, bir kez zarar gören kişinin temkinli davranmasını anlatır."
@@ -35165,7 +35165,7 @@
     "topic": "Türkçe",
     "q": "Hangisi nesnel yargı içerir?",
     "options": [
-      "Yemek lezzetliydi.",
+      "Yemek lezzetliydi, kişisel beğeni.",
       "Bu film çok güzel.",
       "Müzik hoştu.",
       "Manzara harikaydı.",
@@ -35495,7 +35495,7 @@
     "topic": "Türkçe",
     "q": "'Bu' sözcüğü hangi zamir türüdür (bu geldi)?",
     "options": [
-      "Dönüşlülük",
+      "Dönüşlülük (kendi)",
       "İşaret zamiri",
       "Belgisiz",
       "Soru",
@@ -36201,7 +36201,7 @@
     "q": "Yay ayraç ne için kullanılır?",
     "options": [
       "Soru",
-      "Sıralama",
+      "Sıralama, sıraya dizme",
       "Alıntı",
       "Ünlem",
       "Açıklayıcı bilgi"
@@ -37266,7 +37266,7 @@
     "q": "'Damlaya damlaya göl olur' atasözü neyi vurgular?",
     "options": [
       "Gölleri",
-      "Suyun değerini",
+      "Suyun değerini, suyun kıymetini",
       "Yağmuru",
       "Birikimin önemini",
       "Hızlı olmayı"
@@ -38240,7 +38240,7 @@
     "topic": "Türkçe",
     "q": "'Okutmak' fiili hangi çatıdadır?",
     "options": [
-      "Dönüşlü",
+      "Dönüşlü (-ın- eki)",
       "Edilgen",
       "Ettirgen",
       "İşteş",
@@ -39306,7 +39306,7 @@
     "q": "'Ateş olmayan yerden duman çıkmaz' neyi anlatır?",
     "options": [
       "Her söylentinin bir nedeni vardır",
-      "Ateş yakmak gerekir",
+      "Ateş yakmak gerekir, ateş olmadan olmaz",
       "Duman zararlıdır",
       "Evler yanar",
       "Duman güzeldir"
@@ -39474,7 +39474,7 @@
       "Olumsuz",
       "Çatı",
       "Ek yok",
-      "Basit çekim"
+      "Basit çekim (tek fiil)"
     ],
     "answer": 0,
     "explanation": "Fiillerin ek-fiille (i- fiiliyle) yapılan çekimine birleşik çekim denir."
@@ -40881,7 +40881,7 @@
     "q": "Yan anlam nedir?",
     "options": [
       "Sözcüğün temel anlamından türeyen diğer anlamı",
-      "Terim anlamı",
+      "Terim anlamı, bilimsel anlam",
       "Eş anlamı",
       "Zıt anlamı",
       "Mecaz"
@@ -40895,7 +40895,7 @@
     "topic": "Türkçe",
     "q": "Bir varlığı ayrıntılarıyla anlatmaya ne denir?",
     "options": [
-      "Öyküleme",
+      "Öyküleme (olay anlatma)",
       "Betimleme",
       "Tartışma",
       "Açıklama",
@@ -43101,7 +43101,7 @@
     "q": "'Başkan' sözcüğü hangi türdendir?",
     "options": [
       "Birleşik",
-      "Türemiş",
+      "Türemiş (yapım eki)",
       "Yansıma",
       "Basit",
       "İkileme"
@@ -45051,7 +45051,7 @@
     "q": "'Dost düşman' ikilemesi hangi türdedir?",
     "options": [
       "Zıt anlamlı ikileme",
-      "Pekiştirme",
+      "Pekiştirme, pekiştirmeli ikileme",
       "Eş anlamlı",
       "Yansıma",
       "Deyim"
@@ -48352,7 +48352,7 @@
     "options": [
       "Yunus Emre",
       "Nedim",
-      "Fuzuli",
+      "Fuzuli (16. yüzyıl)",
       "Nef'i",
       "Baki"
     ],
@@ -51189,7 +51189,7 @@
       "Kalemi",
       "Evi",
       "Hakkı (hak)",
-      "Okulu"
+      "Okulu (yumuşama yok)"
     ],
     "answer": 3,
     "explanation": "k ikilenir. Doğru cevap: Hakkı (hak)."
@@ -53093,7 +53093,7 @@
       "İsim",
       "Basit fiil",
       "Sıfat",
-      "Türemiş fiil",
+      "Türemiş fiil (yapım eki)",
       "Birleşik fiil"
     ],
     "answer": 4,
@@ -57248,7 +57248,7 @@
       "-r",
       "-yor",
       "-ecek",
-      "-miş",
+      "-miş (duyulan geçmiş)",
       "-di"
     ],
     "answer": 2,
@@ -60815,7 +60815,7 @@
     "topic": "Türkçe",
     "q": "'Dudağında tatlı bir tebessüm.' cümlesindeki tamlama türü nedir?",
     "options": [
-      "Sıfat tamlaması",
+      "Sıfat tamlaması (sıfat + ad)",
       "Zincirleme",
       "Belirtili isim tamlaması",
       "Belirtisiz",
@@ -61446,7 +61446,7 @@
     "q": "'Bir lisan bir insan' ne demektir?",
     "options": [
       "Her dil yeni bir dünya demektir",
-      "Herkes aynı dili konuşur",
+      "Herkes aynı dili konuşur, tek dil",
       "Dil gereksizdir",
       "Tek dil yeterlidir",
       "Dil öğrenilmez"
@@ -63246,7 +63246,7 @@
     "q": "Roman türünün özelliği nedir?",
     "options": [
       "Sadece duygu.",
-      "Kısa olay anlatımı",
+      "Kısa olay anlatımı, kısa öykü",
       "Sadece bilgi",
       "Uzun olay ve kişi anlatımı",
       "Sadece şiir"
@@ -63668,7 +63668,7 @@
       "O",
       "Yol",
       "Sokaktan",
-      "Sokak",
+      "Sokak (ad hâli)",
       "Geçti"
     ],
     "answer": 2,
@@ -64237,7 +64237,7 @@
     "options": [
       "Şart",
       "Geniş",
-      "Şimdiki",
+      "Şimdiki (-yor eki)",
       "Gelecek zaman",
       "Geçmiş"
     ],
@@ -64416,7 +64416,7 @@
     "q": "\"Kitaba\" sözcüğünde hangi ek vardır?",
     "options": [
       "Çekim eki",
-      "İyelik eki",
+      "İyelik eki (-i, -si)",
       "Yönelme hâl eki",
       "Yapım eki",
       "Çokluk eki"
@@ -71213,7 +71213,7 @@
       "Cümle sonunda",
       "Ünlem sonunda",
       "Soru sonunda",
-      "Kelime sonunda, sözcük sonunda",
+      "Kelime sonunda, sözcük sonunda kullanılmaz",
       "Virgülle ayrılmış ögeler arasında"
     ],
     "answer": 4,
@@ -72219,7 +72219,7 @@
       "Altın değerlidir.",
       "Gümüş değerlidir.",
       "Nisan yağmurludur.",
-      "Arabalar önemlidir."
+      "Arabalar önemlidir, araba değerlidir."
     ],
     "answer": 0,
     "explanation": "Bereket. Doğru cevap: Nisan yağmuru bereketlidir.."
@@ -73522,7 +73522,7 @@
     "options": [
       "Benzerlerinden farklı olma",
       "Alıntı olma",
-      "Benzerlerine benzeme",
+      "Benzerlerine benzeme, taklit",
       "Kopya olma",
       "Tekrar olma"
     ],
@@ -74391,7 +74391,7 @@
     "q": "Şiir nedir?",
     "options": [
       "Teknik yazı",
-      "Bilimsel yazı, bilim dili",
+      "Bilimsel yazı, bilim dili ve terimler",
       "Düz yazı",
       "Duygu ve hayalin ölçülü anlatımı",
       "Resmi yazı"
@@ -74556,7 +74556,7 @@
     "q": "Pastoral şiir nedir?",
     "options": [
       "Kahramanlık şiiri",
-      "Şehir yaşamı şiiri",
+      "Şehir yaşamı şiiri, kent şiiri",
       "Doğa ve kır yaşamı şiiri",
       "Aşk şiiri",
       "Ölüm şiiri"
@@ -75517,7 +75517,7 @@
     "options": [
       "Sadece büyü",
       "Gerçek ve büyünün iç içe geçmesi",
-      "Sadece gerçek",
+      "Sadece gerçek, büyü yok",
       "Sadece rüya",
       "Sadece hayal"
     ],

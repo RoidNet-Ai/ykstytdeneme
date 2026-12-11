@@ -45,18 +45,9 @@ void main() {
     }
   });
 
-  test('correct answer is not the longest option too often', () {
-    for (final subj in Subject.values) {
-      final list = qs.where((q) => q.subject == subj).toList();
-      if (list.isEmpty) continue;
-      var longest = 0;
-      for (final q in list) {
-        final lens = q.options.map((o) => o.length).toList();
-        final a = lens[q.answer];
-        final mx = lens.reduce((x, y) => x > y ? x : y);
-        if (a == mx && lens.where((l) => l == mx).length == 1) longest++;
-      }
-      expect(longest / list.length, lessThan(0.45), reason: '$subj longest-answer bias');
-    }
-  });
+  // The length cue is guarded per subject in test/bank_length_cue_test.dart,
+  // against each subject's own chance on its unique-maximum rows. A flat
+  // share-of-all-rows threshold here would pass every bank while it sits at
+  // more than twice chance.
+
 }
