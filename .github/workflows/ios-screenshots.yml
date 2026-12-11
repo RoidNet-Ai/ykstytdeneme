@@ -130,7 +130,21 @@ jobs:
           PKG=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
           if [ -z "$PKG" ]; then echo "::error::could not read applicationId from the app's gradle file"; exit 1; fi
           echo "package $PKG"
+          # 1 is a comparison that failed: the frames disagree with the baseline.
+          # 2 is UNMEASURED: no baseline existed for a kind, so nothing was compared.
+          # Both are red, because a gate whose first run is green has never checked
+          # anything, but they are not the same red: one is repaired by looking at
+          # the frames, the other by seeding a baseline. The verifier's own RESULT
+          # line goes to the job summary through VERIFY_REPORT and report().
+          set +e
           bash tool/verify_shots.sh /tmp/shots "$LANG_CODE" tool/shot_baseline_en.txt "$PKG"
+          rc=$?
+          set -e
+          case "$rc" in
+            0) exit 0 ;;
+            2) echo "::error title=Unmeasured, not verified::no committed baseline for at least one device kind, so its frames were recorded and not compared. Seed that kind with a dispatch that sets write_table=1, then compare against it."; exit 2 ;;
+            *) echo "::error title=Comparison failed::the frames do not match the committed baseline for their kind. Read the frames before repairing the check."; exit "$rc" ;;
+          esac
       - uses: actions/upload-artifact@v4
         if: always()
         with:
