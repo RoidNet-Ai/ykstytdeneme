@@ -53,42 +53,27 @@ workflows:
               # set on disk decides and the runner is ended as soon as the walker
               # says its frames are flushed. Same contract as the GH workflow, see
               # tool/capture_contract.md rule 5.
-              capture_run() {
-                local log="$DIR.log" pid
-                : > "$log"
-                # A total-time stopwatch is always either too short for a cold
-                # build or too long to catch a hang: the Xcode build inside this
-                # same invocation is silent for about 322s on its own. The guard
-                # watches output instead, and its 66 (stall) and 67 (ceiling) stay
-                # distinct from the child's own status.
-                STALL_SECONDS=600 CEILING_SECONDS=3600 tool/stall_guard.sh \
-                  flutter test integration_test/shots_test.dart -d "$UDID" \
-                  --dart-define=SHOT_DIR="$DIR" \
-                  --dart-define=SHOT_LANG="$LANG_CODE" \
-                  --dart-define=FIREBASE_ENABLED=false > "$log" 2>&1 &
-                pid=$!
-                while kill -0 "$pid" 2>/dev/null; do
-                  if grep -q "FLUSH ok" "$log"; then
-                    sleep 10
-                    kill -9 "$pid" 2>/dev/null || true
-                    pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
-                    break
-                  fi
-                  sleep 5
-                done
-                wait "$pid" 2>/dev/null || true
-                xcrun simctl terminate "$UDID" "$PKG_ID" 2>/dev/null || true
-                tail -40 "$log" || true
-              }
+              # The capture step runs capture_run.sh and nothing else. That script
+              # ends the runner on the walker's own "FLUSH ok frames=N" line, which
+              # is the only signal that says the frames are the capture: exit 0 is a
+              # flushed set, 3 is a stall, 4 is the ceiling, 1 is a runner that ended
+              # without flushing. It also clears the shots directory per attempt, so
+              # an earlier attempt's manifest cannot read as a finished set.
+              # tool/stall_guard.sh is deliberately NOT used here: it is the guard for
+              # long commands with nothing to wait for, and two silence rules on one
+              # child would let whichever fires first decide the outcome. Its 66
+              # cannot tell a finished capture from a broken one, which is the whole
+              # reason capture_run.sh exists.
               attempt=0
               while [ "$attempt" -lt 2 ]; do
                 attempt=$((attempt + 1))
-                # A manifest from an earlier attempt would read as a finished set
-                # the moment the runner starts, so each attempt starts empty.
                 rm -rf "$DIR"; mkdir -p "$DIR"
-                capture_run
-                if capture_done "$DIR"; then break; fi
-                echo "::warning::capture attempt $attempt of 2 produced no complete set for $kind $LANG_CODE"
+                STALL_SECONDS=600 CEILING_SECONDS=3600 \
+                  bash tool/capture_run.sh "$DIR" "$UDID" "$LANG_CODE" integration_test/shots_test.dart || rc=$?
+                rc=${rc:-0}
+                if [ "$rc" -eq 0 ]; then break; fi
+                echo "::warning::capture attempt $attempt of 2 ended with status $rc for $kind $LANG_CODE"
+                rc=0
                 sleep 15
               done
               if ! capture_done "$DIR"; then
