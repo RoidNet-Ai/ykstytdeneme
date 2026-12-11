@@ -1,0 +1,67 @@
+workflows:
+  ios-screenshots:
+    name: iOS simulator screenshots
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      flutter: stable
+      xcode: latest
+      vars:
+        # Arabic only: this run answers whether a fresh capture renders Arabic.
+        SHOT_LOCALES: "ar"
+        SHOT_DEVICES: "both"
+    scripts:
+      - name: Prepare test
+        script: |
+          set -e
+          mkdir -p integration_test
+          cp .github/ci/shots_test.dart integration_test/shots_test.dart
+          flutter pub get
+          flutter pub add 'dev:integration_test:{"sdk":"flutter"}' || true
+          flutter pub get
+      - name: Block ad hosts
+        script: |
+          sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n127.0.0.1 api.revenuecat.com\n" >> /etc/hosts' || echo "ad hosts not blocked; continuing"
+      - name: Capture
+        script: |
+          set -e
+          SHOTS="$CM_BUILD_DIR/build/shots"
+          rm -rf "$SHOTS"; mkdir -p "$SHOTS"
+          PHONE=$(xcrun simctl list devices available | grep -E "iPhone [0-9]+ Pro Max" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
+          PAD=$(xcrun simctl list devices available | grep -E "iPad Pro 13" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
+          echo "phone=$PHONE pad=$PAD locales=$SHOT_LOCALES devices=$SHOT_DEVICES"
+          for LANG_CODE in $SHOT_LOCALES; do
+            case "$LANG_CODE" in ar) LOC=ar_SA;; tr) LOC=tr_TR;; *) LOC=en_US;; esac
+            for entry in "phone:$PHONE" "pad:$PAD"; do
+              kind=${entry%%:*}; UDID=${entry#*:}
+              if [ "$SHOT_DEVICES" != "both" ] && [ "$SHOT_DEVICES" != "$kind" ]; then continue; fi
+              echo "== $kind $LANG_CODE $UDID"
+              xcrun simctl boot "$UDID" || true
+              sleep 25
+              perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array "$LANG_CODE" || true
+              perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLocale -string "$LOC" || true
+              xcrun simctl shutdown "$UDID" || true
+              sleep 5
+              xcrun simctl boot "$UDID" || true
+              sleep 40
+              DIR="$SHOTS/${kind}_${LANG_CODE}"
+              # This repo has no scripts/capture_done.sh, so the verifier is the gate:
+              # a short set fails the build in the Verify step below.
+              perl -e "alarm 1500; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" \
+                --dart-define=SHOT_DIR="$DIR" \
+                --dart-define=SHOT_LANG="$LANG_CODE" \
+                --dart-define=FIREBASE_ENABLED=false || echo "::warning::flutter test exited non-zero for $kind $LANG_CODE; the verifier decides"
+              echo "== $kind $LANG_CODE wrote:"; ls -l "$DIR" 2>/dev/null || echo "no dir"
+              xcrun simctl shutdown "$UDID" || true
+            done
+          done
+          find "$SHOTS" -name '*.png' | sort
+      - name: Verify the capture produced shots
+        script: |
+          set -e
+          PKG=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
+          echo "package $PKG"
+          bash tool/verify_shots.sh "$CM_BUILD_DIR/build/shots" ar tool/shot_baseline_en.txt "$PKG"
+    artifacts:
+      - build/shots/**
+      - tool/shot_baseline_en.txt
