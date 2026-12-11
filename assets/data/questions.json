@@ -5979,7 +5979,7 @@
       "Yazarın okuyucuya vermek istediği temel düşünce",
       "Metnin ilk cümlesi",
       "Metindeki kahraman adı",
-      "Metindeki en uzun cümle, en uzun tümce"
+      "Metindeki en uzun cümle, en uzun tümce, en uzun cümlecik"
     ],
     "answer": 1,
     "explanation": "Ana düşünce metnin temel mesajıdır."
@@ -35439,7 +35439,7 @@
       "Cins",
       "Sıfat",
       "Topluluk ismi",
-      "Özel"
+      "Özel isim (kişi adı)"
     ],
     "answer": 3,
     "explanation": "'Sürü', aynı cins varlıkların topluluğunu bildirir; topluluk ismidir."
@@ -39740,7 +39740,7 @@
     "topic": "Türkçe",
     "q": "Fabl hangi türdendir?",
     "options": [
-      "Makale (gazete yazısı)",
+      "Makale (gazete yazısı), düşünce yazısı",
       "Mektup",
       "Şiir",
       "Roman",
@@ -43880,10 +43880,10 @@
     "topic": "Türkçe",
     "q": "'Gözlem' yöntemiyle yazılan metne örnek hangisidir?",
     "options": [
-      "Gezi yazısı (seyahat izlenimi)",
+      "Gezi yazısı",
       "Efsane",
       "Masal",
-      "Destan",
+      "Destan (koşuk destanı)",
       "Fabl"
     ],
     "answer": 0,
@@ -51069,7 +51069,7 @@
       "Büyütme",
       "Meslek",
       "Benzerlik, bildirme",
-      "Sahiplik, ait olma"
+      "Sahiplik, ait olma, iyelik"
     ],
     "answer": 3,
     "explanation": "Türkçe, çocukça."
