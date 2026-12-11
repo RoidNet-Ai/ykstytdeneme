@@ -88,6 +88,13 @@ def stable_ids(path, questions):
     What it proves: a question inserted or removed upstream cannot renumber the questions
     that already shipped, because an id follows the question's text, not its position.
     What it cannot prove: that the text is right, or that a fresh id is good content.
+
+    Why ids moved at all, recorded here so a later reader does not mistake it for a
+    content change: an id used to be the question's position in the bank text, so
+    inserting one question renumbered every question after it and the rebuild reported
+    each of them as rewritten. A rebuild that renumbers is a rebuild that lies about
+    what changed, and a bank it rewrites cannot be audited. Keying the id to the
+    committed question text is what makes a rebuild safe to run at all.
     """
     qs = _questions(questions)
     if not qs or not os.path.exists(path):
