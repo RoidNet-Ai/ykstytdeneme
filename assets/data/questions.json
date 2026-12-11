@@ -128436,7 +128436,7 @@
     "q": "Bilginin kaynağının akıl olduğunu savunan görüşe ne ad verilir?",
     "options": [
       "Duyumculuk",
-      "Deneycilik (empirizm)",
+      "Deneycilik (empirizm), deneycilik akımı",
       "Akılcılık (rasyonalizm)",
       "Şüphecilik",
       "Kuşkuculuk"
@@ -128829,7 +128829,7 @@
       "Paris",
       "Tokyo",
       "Greenwich (Londra)",
-      "New York"
+      "New York, New York şehri"
     ],
     "answer": 3,
     "explanation": "Başlangıç meridyeni olarak Greenwich’ten geçen meridyen kabul edilmiştir."
@@ -131196,7 +131196,7 @@
     "q": "Osmanlı Devleti’nde Orhan Bey döneminde kurulan ilk düzenli ordu birliği hangisidir?",
     "options": [
       "Yeniçeri Ocağı",
-      "Tımarlı sipahi",
+      "Tımarlı sipahi, tımarlı sipahi askeri",
       "Nizam-ı Cedid",
       "Yaya ve Müsellem",
       "Sekban"
@@ -132816,7 +132816,7 @@
     "q": "Anadolu’da ilk parayı basan uygarlık hangisidir?",
     "options": [
       "Frigler",
-      "Urartular",
+      "Urartular, Urartu Devleti",
       "Persler",
       "Lidyalılar",
       "Hititler"
@@ -133175,7 +133175,7 @@
     "topic": "Tarih",
     "q": "Sakarya Zaferi’nden sonra TBMM, Mustafa Kemal’e hangi unvanı ve rütbeyi vermiştir?",
     "options": [
-      "Cumhurbaşkanlığı ve Başbakanlık",
+      "Cumhurbaşkanlığı ve Başbakanlık, cumhurbaşkanlığı makamı",
       "Müşirlik ve Vezirlik",
       "Paşalık ve Beylik",
       "Halifelik ve Gazilik",
@@ -135066,7 +135066,7 @@
     "q": "Mantık biliminin kurucusu kabul edilen filozof kimdir?",
     "options": [
       "Aristoteles",
-      "Descartes",
+      "Descartes, Fransız filozof",
       "Platon",
       "Sokrates",
       "Thales"
@@ -137589,7 +137589,7 @@
       "Karahanlılar",
       "Avarlar",
       "Uygurlar",
-      "Göktürkler"
+      "Göktürkler, Göktürk Devleti"
     ],
     "answer": 1,
     "explanation": "Satuk Buğra Han."
@@ -137619,7 +137619,7 @@
       "Mohaç",
       "Kosova",
       "Varna",
-      "Preveze"
+      "Preveze, Preveze Deniz Savaşı"
     ],
     "answer": 0,
     "explanation": "1071 Malazgirt Savaşı'nda Selçuklular Bizans'ı yendi. Bu zaferle Anadolu'nun kapıları Türklere açıldı ve Türkleşme başladı."
@@ -137737,7 +137737,7 @@
     "options": [
       "Antarktika",
       "Afrika",
-      "Amerika",
+      "Amerika, Amerika kıtası",
       "Avrupa",
       "Asya"
     ],
@@ -138984,7 +138984,7 @@
       "Donanma",
       "Ordu",
       "Maliye",
-      "Ticaret"
+      "Ticaret, ticari konular ve ticaret"
     ],
     "answer": 0,
     "explanation": "Şeyhülislam, Osmanlı'da dinî ve hukuki konularda fetva veren en yüksek ilmiye görevlisidir."
@@ -139269,7 +139269,7 @@
       "Orhan",
       "Küçük Kaynarca sonrası",
       "Yavuz",
-      "Kanuni"
+      "Kanuni, Kanuni Sultan Süleyman"
     ],
     "answer": 2,
     "explanation": "1774 sonrası gerileme hızlanır."
@@ -140481,7 +140481,7 @@
     "q": "Yeniçeri Ocağı hangi padişah döneminde kurulmuştur?",
     "options": [
       "Yavuz",
-      "I. Murat",
+      "I. Murat, Osmanlı padişahı",
       "Kanuni",
       "Fatih",
       "Orhan Bey"
@@ -140964,7 +140964,7 @@
       "Kur'an-ı Kerim",
       "Veda",
       "İncil",
-      "Tevrat"
+      "Tevrat, Tevrat kitabı"
     ],
     "answer": 1,
     "explanation": "Müslümanların kitabı Kur'an'dır."
@@ -141830,7 +141830,7 @@
     "topic": "Felsefe",
     "q": "Toplum bilimi olan sosyoloji neyi inceler?",
     "options": [
-      "Bireysel zihni",
+      "Bireysel zihni, bireyin zihnini",
       "Yıldızları",
       "Toplumsal yaşamı",
       "Dili",
@@ -143843,7 +143843,7 @@
       "Kılıç Ali Paşa",
       "Barbaros Hayreddin Paşa",
       "Turgut Reis",
-      "Seydi Ali Reis",
+      "Seydi Ali Reis, Osmanlı denizcisi",
       "Piri Reis"
     ],
     "answer": 1,
@@ -144459,7 +144459,7 @@
       "Akdeniz",
       "Marmara",
       "Ege",
-      "Karadeniz"
+      "Karadeniz, Karadeniz Bölgesi"
     ],
     "answer": 0,
     "explanation": "İç Anadolu'da Konya Ovası kuraktır."
@@ -145611,7 +145611,7 @@
     "q": "Kelime-i şehadet neyi ifade eder?",
     "options": [
       "Hac tavafını",
-      "Kurban kesimini",
+      "Kurban kesimini, kurban kesme ibadetini yerine getirmeyi ve kurban kesmeyi",
       "Oruç niyetini",
       "Allah'ın birliğine ve Hz. Muhammed'in peygamberliğine tanıklığı",
       "Zekât hesabını"
@@ -145910,7 +145910,7 @@
     "topic": "Coğrafya",
     "q": "Süveyş Kanalı hangi iki denizi birleştirir?",
     "options": [
-      "Karadeniz ve Akdeniz",
+      "Karadeniz ve Akdeniz, Karadeniz ile Akdeniz",
       "Akdeniz ve Kızıldeniz",
       "Baltık ve Kuzey",
       "Ege ve Marmara",
@@ -147185,7 +147185,7 @@
     "topic": "Tarih",
     "q": "Orta Çağ hangi olayla başlar?",
     "options": [
-      "İstanbul'un fethi",
+      "İstanbul'un fethi, 1453 fethi",
       "Kolomb",
       "Reform",
       "Batı Roma'nın yıkılması",
@@ -147234,7 +147234,7 @@
       "Yazının icadı",
       "Tarım",
       "Ateş",
-      "Tekerlek"
+      "Tekerlek, tekerleğin icadı"
     ],
     "answer": 1,
     "explanation": "Yazıyla tarihi devirler başlar."
@@ -148074,7 +148074,7 @@
       "Üç tarafı sularla çevrili kara parçası",
       "Her yanı su",
       "Dağ sırası",
-      "Dört tarafı kara"
+      "Dört tarafı kara, dört yanı kara ile çevrili"
     ],
     "answer": 1,
     "explanation": "Üç yanı su ile çevrilidir."
@@ -149707,7 +149707,7 @@
     "options": [
       "Yağış çok azdır",
       "Çöl iklimidir",
-      "Kışlar çok sıcaktır",
+      "Kışlar çok sıcaktır, kışlar sıcak geçer",
       "Her mevsim yağışlıdır",
       "Yazlar kuraktır"
     ],
@@ -152754,7 +152754,7 @@
       "Deney yapmaları",
       "Vahiy kabul etmeleri",
       "Bilginin göreli olduğunu savunmaları",
-      "Mutlak doğru kabul etmeleri"
+      "Mutlak doğru kabul etmeleri, mutlak doğruyu kabul etmeleri"
     ],
     "answer": 3,
     "explanation": "Protagoras 'insan her şeyin ölçüsüdür' demiştir."
@@ -154117,7 +154117,7 @@
     "options": [
       "Faiz artmaz",
       "Gelir ve tüketim azalabilir",
-      "Fiyatlar her zaman düşer",
+      "Fiyatlar her zaman düşer, fiyatlar sürekli düşer",
       "Vergi kalkar",
       "Üretim her zaman artar"
     ],
@@ -154584,7 +154584,7 @@
       "Beyat",
       "Hicret",
       "Bedir",
-      "Fetih"
+      "Fetih, fetih olayı"
     ],
     "answer": 2,
     "explanation": "622 yılında gerçekleşti."
@@ -156113,7 +156113,7 @@
       "Ege",
       "İç Anadolu",
       "Güneydoğu Anadolu",
-      "Doğu Anadolu",
+      "Doğu Anadolu, Doğu Anadolu Bölgesi",
       "Akdeniz"
     ],
     "answer": 2,
@@ -156950,7 +156950,7 @@
     "topic": "Felsefe",
     "q": "Pragmatizm hakikati neye göre değerlendirir?",
     "options": [
-      "Duyulara",
+      "Duyulara, yalnızca duyulara",
       "Akla",
       "Vahye",
       "Sezgiye",
@@ -157689,7 +157689,7 @@
       "Aynı basıncı",
       "Aynı yağışı",
       "Aynı sıcaklıktaki yerleri",
-      "Aynı yüksekliği"
+      "Aynı yüksekliği, aynı yükseklikteki yerleri"
     ],
     "answer": 3,
     "explanation": "İzoterm eğrileri, aynı sıcaklık değerine sahip yerleri birleştirir."
@@ -158030,7 +158030,7 @@
     "topic": "Tarih",
     "q": "Mecelle neyi düzenleyen eserdir?",
     "options": [
-      "Denizcilik",
+      "Denizcilik, denizcilik hukuku",
       "Vergi",
       "Askeri",
       "Eğitim",
@@ -158122,7 +158122,7 @@
     "options": [
       "Yağışı",
       "Yaş ve cinsiyet dağılımını",
-      "Yer şekillerini",
+      "Yer şekillerini, yer şekillerinin dağılımını",
       "Ulaşımı",
       "İklimi"
     ],
@@ -158796,7 +158796,7 @@
     "q": "Mağaralar hangi tür arazide oluşur?",
     "options": [
       "Kalkerli (karstik)",
-      "Volkanik",
+      "Volkanik, volkanik oluşum",
       "Kumlu",
       "Bazalt",
       "Granit"
@@ -159545,7 +159545,7 @@
     "topic": "Tarih",
     "q": "Kur'an'ın ilk kez toplatılması hangi halife zamanında yapılmıştır?",
     "options": [
-      "Hz. Osman",
+      "Hz. Osman, üçüncü halife",
       "Hz. Ebubekir",
       "Hz. Ali",
       "Hz. Ömer",
@@ -159922,7 +159922,7 @@
     "options": [
       "Van",
       "Kars",
-      "Rize",
+      "Rize, Rize ili",
       "Muş",
       "Kütahya"
     ],
@@ -161165,7 +161165,7 @@
     "topic": "Coğrafya",
     "q": "Türkiye'de şeker pancarı en çok hangi bölgede yetişir?",
     "options": [
-      "Karadeniz",
+      "Karadeniz, Karadeniz Bölgesi",
       "Ege",
       "İç Anadolu",
       "Akdeniz",
@@ -162533,7 +162533,7 @@
       "Mantık",
       "Faydalılık",
       "Akıl",
-      "Güzellik",
+      "Güzellik, güzellik kavramı",
       "İnanç"
     ],
     "answer": 1,
@@ -163581,7 +163581,7 @@
     "q": "Osmanlı'da ilk matbaayı kim kurmuştur?",
     "options": [
       "Piri Reis",
-      "Evliya Çelebi",
+      "Evliya Çelebi, seyahatname yazarı",
       "İbrahim Müteferrika",
       "Naima",
       "Katip Çelebi"
@@ -165114,7 +165114,7 @@
       "Üçüncül",
       "Dördüncül",
       "Birincil",
-      "Hayvancılık"
+      "Hayvancılık, hayvancılık sektörü"
     ],
     "answer": 0,
     "explanation": "Sanayi, hammaddeyi işlediği için ikincil sektördendir."
@@ -166208,7 +166208,7 @@
       "Sınanacak geçici açıklama",
       "Gözlem",
       "Kuram",
-      "Kanıtlanmış yasa",
+      "Kanıtlanmış yasa, kanıtlanmış doğa yasası",
       "Dogma"
     ],
     "answer": 0,
@@ -166464,7 +166464,7 @@
       "Sıcaklık",
       "Ova",
       "Göl",
-      "Nehir"
+      "Nehir, akarsu"
     ],
     "answer": 1,
     "explanation": "Sıcaklık, bir iklim elemanıdır."
@@ -166641,7 +166641,7 @@
     "q": "Danişmendliler hangi bölgede kurulmuştur?",
     "options": [
       "Ege",
-      "Akdeniz",
+      "Akdeniz, Akdeniz Bölgesi",
       "Güney",
       "Orta Anadolu",
       "Doğu"
@@ -168861,7 +168861,7 @@
     "q": "Seyahatname kimin eseridir?",
     "options": [
       "Naima",
-      "Katip Çelebi",
+      "Katip Çelebi, Kâtip Çelebi",
       "Evliya Çelebi",
       "Peçevi",
       "Piri Reis"
@@ -171365,7 +171365,7 @@
     "topic": "Coğrafya",
     "q": "Kıtaların birbirinden ayrıldığını öne süren kuram hangisidir?",
     "options": [
-      "Tektonik",
+      "Tektonik, tektonik hareketler",
       "Gelgit",
       "Yörünge",
       "Kıtaların kayması",
@@ -171968,7 +171968,7 @@
       "Antik Yunan",
       "Roma",
       "Mısır",
-      "Hitit",
+      "Hitit, Hitit uygarlığı",
       "Pers"
     ],
     "answer": 0,
@@ -172387,7 +172387,7 @@
     "options": [
       "Din devleti",
       "Hukuk önünde eşitliği",
-      "Sınıf ayrımı",
+      "Sınıf ayrımı, sınıflar arası ayrım",
       "Soyluluk",
       "Ağalık"
     ],
@@ -173049,7 +173049,7 @@
       "Rusya",
       "Mısır",
       "Brezilya",
-      "Türkiye"
+      "Türkiye, Türkiye ülkesi"
     ],
     "answer": 3,
     "explanation": "Güney Amerika."
@@ -173181,7 +173181,7 @@
     "q": "İslam'da icma ne demektir?",
     "options": [
       "Ayet",
-      "Tek kişi görüşü",
+      "Tek kişi görüşü, tek bir kişinin görüşü",
       "Rüya",
       "Müçtehitlerin görüş birliği",
       "Hadis"
@@ -174967,7 +174967,7 @@
     "options": [
       "Küçültme oranı",
       "Nüfus",
-      "Yükselti",
+      "Yükselti, yükselti değeri",
       "Yön",
       "Renk"
     ],
@@ -177980,7 +177980,7 @@
     "topic": "Tarih",
     "q": "Türklerin İslamiyet'i topluca kabul ettiği ilk devlet hangisidir?",
     "options": [
-      "Göktürkler",
+      "Göktürkler, Göktürk Devleti",
       "Hunlar",
       "Uygurlar",
       "Avarlar",
@@ -179933,7 +179933,7 @@
       "Şiiri",
       "Öz bilgiyi",
       "Devleti",
-      "Ekonomiyi",
+      "Ekonomiyi, ekonomik konuları",
       "Maddeyi"
     ],
     "answer": 1,
@@ -181194,7 +181194,7 @@
       "Hume",
       "Kant",
       "Husserl",
-      "Locke"
+      "Locke, John Locke"
     ],
     "answer": 3,
     "explanation": "Olgulara dön."
@@ -183411,7 +183411,7 @@
     "q": "Kur'an'ı ilk kez mushaf halinde toplatan halife kimdir?",
     "options": [
       "Hz. Ömer",
-      "Hz. Muaviye",
+      "Hz. Muaviye, Emevi halifesi",
       "Hz. Ebubekir",
       "Hz. Osman",
       "Hz. Ali"
@@ -183920,7 +183920,7 @@
     "topic": "Felsefe",
     "q": "Sokrates'in kullandığı yönteme ne ad verilir?",
     "options": [
-      "Gözlem",
+      "Gözlem, gözlem yöntemi",
       "Dogma",
       "Deney",
       "Şüphe",
@@ -184266,7 +184266,7 @@
     "q": "Kutuplarda hangi iklim görülür?",
     "options": [
       "Muson",
-      "Ekvatoral",
+      "Ekvatoral, ekvatoral iklim",
       "Akdeniz",
       "Okyanus",
       "Kutup iklimi"
@@ -184955,7 +184955,7 @@
     "topic": "Tarih",
     "q": "Cumhuriyet'in ilk Meclis Başkanı kimdir?",
     "options": [
-      "Fevzi Çakmak",
+      "Fevzi Çakmak, Fevzi Çakmak Paşa",
       "İsmet İnönü",
       "Rauf Orbay",
       "Mustafa Kemal Atatürk",
@@ -185466,7 +185466,7 @@
     "q": "Fıtır sadakası ne zaman verilir?",
     "options": [
       "Kurbanda",
-      "Receb ayı",
+      "Receb ayı, receb ayının kendisi",
       "Ramazan Bayramı'ndan önce",
       "Cumada",
       "Hacda"
@@ -185949,7 +185949,7 @@
       "Konya",
       "Bursa",
       "Edirne",
-      "İznik"
+      "İznik, İznik şehri"
     ],
     "answer": 3,
     "explanation": "Fatih'e kadar."
@@ -186458,7 +186458,7 @@
       "Namaz kılmak",
       "Oruç tutmak",
       "Zekât vermek",
-      "Hacca gitmek",
+      "Hacca gitmek, hacca gitme",
       "Meleklere inanmak"
     ],
     "answer": 4,
@@ -187044,7 +187044,7 @@
       "Skolastik",
       "Estetik",
       "Tarihsel materyalizm",
-      "Septisizm"
+      "Septisizm, septisizm akımı"
     ],
     "answer": 3,
     "explanation": "Sınıf mücadelesi."
@@ -188138,7 +188138,7 @@
       "Hz. Ali",
       "Hz. Ömer",
       "Hz. Osman",
-      "Hz. Hasan",
+      "Hz. Hasan, Hz. Hasan dönemi",
       "Hz. Ebubekir"
     ],
     "answer": 4,
@@ -188362,7 +188362,7 @@
     "options": [
       "Kutuplar",
       "Muson",
-      "İç Anadolu",
+      "İç Anadolu, İç Anadolu Bölgesi",
       "Ekvatoral bölge",
       "Çöller"
     ],
@@ -189007,7 +189007,7 @@
     "options": [
       "İngiltere ve Fransa",
       "Almanya",
-      "Avusturya",
+      "Avusturya, Avusturya ülkesi",
       "Rusya",
       "İtalya"
     ],
@@ -191090,7 +191090,7 @@
     "topic": "Coğrafya",
     "q": "Meriç Nehri hangi iki ülke arasında sınır oluşturur?",
     "options": [
-      "Türkiye-Bulgaristan",
+      "Türkiye-Bulgaristan, Türkiye ve Bulgaristan",
       "Türkiye ve Yunanistan",
       "Türkiye-Gürcistan",
       "Türkiye-İran",
@@ -191109,7 +191109,7 @@
       "Akdeniz",
       "Marmara",
       "Hazar Denizi",
-      "Karadeniz"
+      "Karadeniz, Karadeniz Denizi"
     ],
     "answer": 3,
     "explanation": "Kura ile birleşir."
@@ -193746,7 +193746,7 @@
     "q": "Lozan'da hangi konuda uzun tartışma yaşandı?",
     "options": [
       "Anayasa",
-      "Ticaret",
+      "Ticaret, ticari ayrıcalıklar",
       "Yargı",
       "Boğazlar ve kapitülasyonlar",
       "Eğitim"
@@ -194227,7 +194227,7 @@
     "options": [
       "Tek ve kesin yanıtı yoktur",
       "Bellek işidir",
-      "Tek yanıtı vardır",
+      "Tek yanıtı vardır, tek bir yanıtı vardır",
       "Deneyle çözülür",
       "Sayıyla çözülür"
     ],
@@ -195339,7 +195339,7 @@
       "Vilhelm Thomsen",
       "Radloff",
       "Grönbech",
-      "Barthold"
+      "Barthold, Wilhelm Barthold"
     ],
     "answer": 1,
     "explanation": "1893'te çözmüştür."
@@ -197498,7 +197498,7 @@
       "Akıntı",
       "Yağmur",
       "Ay",
-      "Rüzgâr",
+      "Rüzgâr, rüzgâr etkisi ve rüzgâr",
       "Deniz altı depremleri"
     ],
     "answer": 4,
@@ -197559,7 +197559,7 @@
       "Atom",
       "Süre (durée)",
       "İdea",
-      "Kategori"
+      "Kategori, kategori kavramı"
     ],
     "answer": 2,
     "explanation": "Zaman felsefesi."
@@ -197753,7 +197753,7 @@
       "20. yüzyıl",
       "14. yüzyıl",
       "12. yüzyıl",
-      "19. yüzyıl",
+      "19. yüzyıl, on dokuzuncu yüzyıl",
       "16.-17. yüzyıl"
     ],
     "answer": 4,
@@ -198426,7 +198426,7 @@
     "q": "Türkiye II. Dünya Savaşı'nda hangi politikayı izlemiştir?",
     "options": [
       "İşgal",
-      "Tarafsız olmama",
+      "Tarafsız olmama, tarafsız kalmama",
       "İttifak",
       "Aktif tarafsızlık",
       "Savaşa girme"
@@ -198651,7 +198651,7 @@
     "q": "Aras Nehri hangi bölgededir?",
     "options": [
       "Akdeniz",
-      "Karadeniz",
+      "Karadeniz, Karadeniz Bölgesi",
       "Marmara",
       "Ege",
       "Doğu Anadolu"
@@ -198954,7 +198954,7 @@
       "Divan",
       "Nutuk",
       "İlyada ve Odysseia",
-      "Mesnevi"
+      "Mesnevi, Mesnevi eseri"
     ],
     "answer": 3,
     "explanation": "İyon kökenli."
@@ -199475,7 +199475,7 @@
     "topic": "Tarih",
     "q": "Osmanlı'da 1856 Islahat Fermanı hangi alanı güçlendirmiştir?",
     "options": [
-      "Din değiştirme",
+      "Din değiştirme, din değiştirme hakkı",
       "Ordu",
       "Eğitim",
       "Gayrimüslimlerin hakları",
@@ -199509,7 +199509,7 @@
       "Kuruluş",
       "Sağlık",
       "Maliye",
-      "Donanma"
+      "Donanma, deniz kuvvetleri ve donanma"
     ],
     "answer": 0,
     "explanation": "Aşiretlerden oluşurdu."
@@ -200049,7 +200049,7 @@
       "Şüphe",
       "Tanım",
       "Çıkarım yok",
-      "Özelden genele"
+      "Özelden genele, özelden genele gitme"
     ],
     "answer": 0,
     "explanation": "Tümdengelim, genel bir ilke ya da öncülden özel sonuçlara ulaşan akıl yürütme biçimidir (ör. kıyas)."
@@ -200317,7 +200317,7 @@
     "options": [
       "Kösedağ",
       "Ayn-ı Calut",
-      "Malazgirt",
+      "Malazgirt, Malazgirt Savaşı",
       "Katvan",
       "Kadeş"
     ],
@@ -200348,7 +200348,7 @@
       "Karahanlı",
       "Bizans",
       "Anadolu Selçuklu",
-      "Harezmşah",
+      "Harezmşah, Harezmşahlar",
       "Osmanlı"
     ],
     "answer": 2,
@@ -204203,7 +204203,7 @@
       "Hz. Hüseyin - Yezid",
       "Hz. Ali - Hz. Muaviye",
       "Hz. Ömer - Hz. Ali",
-      "Hz. Osman - Hz. Ali",
+      "Hz. Osman - Hz. Ali, Hz. Osman ile Hz. Ali",
       "Emevi - Abbasi"
     ],
     "answer": 1,
@@ -205029,7 +205029,7 @@
       "Bilerek yemek yiyince",
       "Yıkanınca",
       "Diş fırçalayınca",
-      "Unutarak yiyince"
+      "Unutarak yiyince, unutarak yemek yiyince"
     ],
     "answer": 1,
     "explanation": "Kasıtlı yeme içme bozar."
@@ -205072,7 +205072,7 @@
     "options": [
       "Asla tutamaz",
       "Sonra kaza edebilir",
-      "Sadece fidye verir",
+      "Sadece fidye verir, yalnızca fidye verir",
       "Kefaret öder",
       "Farzlığı düşer"
     ],
@@ -205341,7 +205341,7 @@
     "q": "Osmanlı'da miri toprak nedir?",
     "options": [
       "Vakıf arazisi",
-      "Kilise arazisi",
+      "Kilise arazisi, kilisenin arazisi",
       "Özel mülk",
       "Boş arazi",
       "Devlete ait toprak"
@@ -205974,7 +205974,7 @@
       "Deneyimlere dayalı ve sistemli değildir",
       "Sistemlidir",
       "Nesneldir",
-      "Deney düzenekleriyle elde edilir"
+      "Deney düzenekleriyle elde edilir, deneyle elde edilir"
     ],
     "answer": 1,
     "explanation": "Günlük yaşam bilgisi."
@@ -206601,7 +206601,7 @@
     "q": "Akdeniz iklimi hangi bölgelerde görülür?",
     "options": [
       "1923",
-      "Doğu Anadolu",
+      "Doğu Anadolu, Doğu Anadolu Bölgesi",
       "Akdeniz ve Ege kıyıları",
       "Karadeniz",
       "İç Anadolu"
@@ -206904,7 +206904,7 @@
       "Sard",
       "Hattuşaş",
       "Efes",
-      "1922"
+      "1922, 1922 yılı"
     ],
     "answer": 2,
     "explanation": "Hititlerin başkenti Hattuşaş'tır (Boğazköy, Çorum); çivi yazılı tabletleriyle bilinir."
@@ -209319,7 +209319,7 @@
       "Bazalt",
       "Tortul",
       "Granit",
-      "Magmatik"
+      "Magmatik, magmatik kayaç"
     ],
     "answer": 0,
     "explanation": "Kireç taşının başkalaşması."
@@ -211253,7 +211253,7 @@
       "Ege",
       "Karadeniz",
       "Doğu Anadolu",
-      "İç Anadolu",
+      "İç Anadolu, İç Anadolu Bölgesi",
       "Akdeniz"
     ],
     "answer": 2,
@@ -215484,7 +215484,7 @@
       "Doktor",
       "Medrese öğretmeni",
       "Yargıç",
-      "Komutan"
+      "Komutan, ordu komutanı"
     ],
     "answer": 2,
     "explanation": "Osmanlı'da müderris, medresede ders veren öğretim görevlisidir."
@@ -215769,7 +215769,7 @@
       "Sürekli rüzgâr",
       "Yıllık rüzgâr",
       "Günlük yerel rüzgâr",
-      "Mevsimlik rüzgâr"
+      "Mevsimlik rüzgâr, mevsimlik esen rüzgâr"
     ],
     "answer": 3,
     "explanation": "Deniz ve kara meltemi."
@@ -217554,7 +217554,7 @@
       "Devletin dini yönettiği devlet",
       "Dinsiz devlet",
       "Tek dinli devlet",
-      "Dinin devleti yönettiği devlet"
+      "Dinin devleti yönettiği devlet, dinin devleti yönettiği bir devlet"
     ],
     "answer": 0,
     "explanation": "Laik devlet, din ve devlet işlerinin birbirinden ayrıldığı, inanç özgürlüğünü güvenceye alan devlettir."
@@ -217820,7 +217820,7 @@
     "topic": "Tarih",
     "q": "Türkiye'nin II. Dünya Savaşı sonrası ilk dış örgüt üyeliği hangisidir?",
     "options": [
-      "Avrupa Konseyi",
+      "Avrupa Konseyi, Avrupa Konseyi üyeliği",
       "Varşova Paktı",
       "OECD",
       "NATO",
