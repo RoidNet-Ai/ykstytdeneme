@@ -128676,7 +128676,7 @@
     "q": "Matbaa (basımevi) Osmanlı’da ilk kez hangi dönemde kurulmuştur?",
     "options": [
       "Lale Devri (III. Ahmet)",
-      "II. Abdülhamit Dönemi",
+      "II. Abdülhamit Dönemi, II. Abdülhamit devri",
       "Kanuni Dönemi",
       "Fatih Dönemi",
       "Cumhuriyet Dönemi"
@@ -129548,7 +129548,7 @@
       "Abdülaziz",
       "II. Abdülhamit",
       "II. Mahmut",
-      "Mehmet Reşat",
+      "Mehmet Reşat, V. Mehmet Reşat",
       "Abdülmecit"
     ],
     "answer": 1,
@@ -130102,7 +130102,7 @@
     "options": [
       "23 Eylül",
       "21-22 Aralık",
-      "21 Haziran",
+      "21 Haziran, 21 Haziran tarihi",
       "21 Mart",
       "1 Ocak"
     ],
@@ -132065,7 +132065,7 @@
     "topic": "Coğrafya",
     "q": "Fiziki haritalarda mavi renk genellikle neyi gösterir?",
     "options": [
-      "Şehirleri",
+      "Şehirleri, şehir alanlarını",
       "Dağları",
       "Ovaları",
       "Çölleri",
@@ -134870,7 +134870,7 @@
     "topic": "Tarih",
     "q": "Sakarya Meydan Muharebesi'nden sonra Mustafa Kemal'e hangi unvan verildi?",
     "options": [
-      "Başbakan",
+      "Başbakan, başbakan unvanı",
       "Gazilik ve mareşallik",
       "Halife",
       "Hakan",
@@ -135728,7 +135728,7 @@
       "Efsaneler",
       "Yalnız örf",
       "Adetler",
-      "Yalnız akıl",
+      "Yalnız akıl, yalnızca akıl",
       "Kur'an ve Sünnet"
     ],
     "answer": 4,
@@ -136359,7 +136359,7 @@
       "Hz. Nuh",
       "Hz. İshak ve Hz. İsmail",
       "Hz. Musa",
-      "Hz. Muhammed"
+      "Hz. Muhammed, son peygamber"
     ],
     "answer": 2,
     "explanation": "İbrahim kalıt ataydır."
@@ -136372,7 +136372,7 @@
     "options": [
       "Hz. İbrahim",
       "Hz. Yunus",
-      "Hz. Yusuf",
+      "Hz. Yusuf, Hz. Yusuf peygamber",
       "Hz. Musa",
       "Hz. Nuh"
     ],
@@ -138832,7 +138832,7 @@
     "options": [
       "İnsan merkezli düşünce (hümanizm)",
       "Skolastik",
-      "Mutlak din",
+      "Mutlak din, mutlak din anlayışının kendisi",
       "Mitoloji",
       "Feodalite"
     ],
@@ -139134,7 +139134,7 @@
       "Asya",
       "Afrika",
       "Güney Amerika",
-      "Avustralya"
+      "Avustralya, Avustralya kıtası"
     ],
     "answer": 3,
     "explanation": "Batı kıyısı boyunca uzanır."
@@ -141338,7 +141338,7 @@
       "Edebiyat",
       "Tıp",
       "Haritacılık",
-      "Mimarlık",
+      "Mimarlık, mimarlık bilimi",
       "Müzik"
     ],
     "answer": 2,
@@ -141425,7 +141425,7 @@
     "topic": "Tarih",
     "q": "Hacı Bektaş Veli hangi ilimizle anılır?",
     "options": [
-      "Erzurum",
+      "Erzurum, Erzurum ili",
       "Sivas",
       "Bursa",
       "Konya",
@@ -141969,7 +141969,7 @@
       "42° - 48° K",
       "36° - 42° Kuzey",
       "30° - 36° K",
-      "20° - 26° K"
+      "20° - 26° K, 20 ile 26 kuzey enlemleri"
     ],
     "answer": 2,
     "explanation": "36° ile 42° kuzey enlemleri arasındadır."
@@ -142899,7 +142899,7 @@
       "Hicri 5",
       "Hicri 2",
       "Hicri 1",
-      "Hicri 10"
+      "Hicri 10, hicri 10. yıl"
     ],
     "answer": 0,
     "explanation": "Mekke Hicri 8'de fethedildi."
@@ -143334,7 +143334,7 @@
       "Mardin",
       "Şırnak",
       "Siirt",
-      "Batman"
+      "Batman, Batman ili"
     ],
     "answer": 0,
     "explanation": "Gaziantep büyük bir şehirdir."
@@ -146616,7 +146616,7 @@
     "q": "İslamiyet'in doğduğu coğrafya neresidir?",
     "options": [
       "Balkanlar",
-      "Orta Asya",
+      "Orta Asya, Orta Asya bölgesi",
       "Arabistan Yarımadası",
       "Anadolu",
       "Kafkasya"
@@ -147068,7 +147068,7 @@
       "Mukaddime",
       "El-Kânun fi't-Tıb",
       "Siyasetname",
-      "Kitabü'ş-Şifa",
+      "Kitabü'ş-Şifa, Kitabü'ş-Şifa eseri",
       "İhyâ"
     ],
     "answer": 1,
@@ -147819,7 +147819,7 @@
       "Yükselme",
       "Kuruluş",
       "Tanzimat",
-      "Meşrutiyet"
+      "Meşrutiyet, meşrutiyet dönemi"
     ],
     "answer": 0,
     "explanation": "Anadolu'da çıkan isyanlardır."
@@ -149780,7 +149780,7 @@
     "topic": "Tarih",
     "q": "Orta Asya'da kurulan ilk Türk devleti olarak bilinen devlet hangisidir?",
     "options": [
-      "Göktürk Devleti",
+      "Göktürk Devleti, Göktürk Kağanlığı",
       "Karahanlılar",
       "Gazneliler",
       "Uygur Devleti",
@@ -150320,7 +150320,7 @@
     "topic": "Tarih",
     "q": "1921 Anayasası'na ne ad verilir?",
     "options": [
-      "Sened-i İttifak",
+      "Sened-i İttifak, Sened-i İttifak belgesi",
       "Teşkilat-ı Esasiye",
       "Kanun-i Esasi",
       "Islahat",
@@ -152004,7 +152004,7 @@
       "Sofizm",
       "Kritisizm (eleştiricilik)",
       "Septisizm",
-      "Pragmatizm"
+      "Pragmatizm, faydacılık akımı"
     ],
     "answer": 2,
     "explanation": "Kant aklın sınırlarını eleştirdi."
@@ -152783,7 +152783,7 @@
       "Cumhuriyet Bayramı",
       "Zafer Bayramı",
       "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
-      "Ulusal Egemenlik ve Çocuk Bayramı",
+      "Ulusal Egemenlik ve Çocuk Bayramı, 23 Nisan bayramı",
       "Çanakkale Zaferi"
     ],
     "answer": 2,
@@ -153245,7 +153245,7 @@
     "topic": "Tarih",
     "q": "Kutadgu Bilig eseri hangi devlet döneminde yazılmıştır?",
     "options": [
-      "Selçuklular",
+      "Selçuklular, Selçuklu Devleti",
       "Uygurlar",
       "Gazneliler",
       "Osmanlılar",
@@ -153279,7 +153279,7 @@
       "Yunus Emre",
       "Ahmet Yesevi",
       "Edip Ahmet Yükneki",
-      "Kaşgarlı Mahmut"
+      "Kaşgarlı Mahmut, Kaşgarlı Mahmud"
     ],
     "answer": 3,
     "explanation": "Karahanlılar dönemi eserdir."
@@ -154132,7 +154132,7 @@
     "options": [
       "Kuşku (şüphe) yöntemi",
       "Taklit",
-      "Deney yöntemi",
+      "Deney yöntemi, deney yoluyla",
       "Vahiy",
       "Gözlem"
     ],
@@ -156172,7 +156172,7 @@
     "options": [
       "Otlatma",
       "Ağaçlandırma",
-      "Maden açmak",
+      "Maden açmak, maden ocağı açmak",
       "Yol yapmak",
       "Yangın"
     ],
@@ -156456,7 +156456,7 @@
     "q": "Bilimsel yöntemde hipotez neyi ifade eder?",
     "options": [
       "Dogmayı",
-      "Mutlak bilgiyi",
+      "Mutlak bilgiyi, mutlak bilginin kendisini",
       "Efsaneyi",
       "Kesin doğruyu",
       "Sınanabilir geçici açıklamayı"
@@ -156503,7 +156503,7 @@
       "Atlas",
       "Güney",
       "Pasifik",
-      "Arktik",
+      "Arktik, Arktik Okyanusu",
       "Hint"
     ],
     "answer": 2,
@@ -156789,7 +156789,7 @@
       "Hititler ve Mısır",
       "Roma ve Kartaca",
       "Persler ve Yunan",
-      "Hititler ve Asur"
+      "Hititler ve Asur, Hititler ile Asurlular"
     ],
     "answer": 1,
     "explanation": "Bilinen ilk yazılı antlaşma."
@@ -157595,7 +157595,7 @@
     "topic": "Coğrafya",
     "q": "Bir haritada ölçek ne gösterir?",
     "options": [
-      "Yüksekliği",
+      "Yüksekliği, arazinin yükseklik değerini ve yüksekliği",
       "Gerçek uzaklığın haritadaki küçülme oranını",
       "Nüfusu",
       "Yönü",
@@ -158064,7 +158064,7 @@
       "Gelenek",
       "Yaş",
       "Tutarlılık",
-      "Çoğunluk"
+      "Çoğunluk, çoğunluk görüşü"
     ],
     "answer": 3,
     "explanation": "Tutarlılık ölçütü."
@@ -159502,7 +159502,7 @@
     "options": [
       "Ekvator",
       "Orta kuşak",
-      "Dönenceler",
+      "Dönenceler, dönence kuşağı",
       "Akdeniz",
       "Kutup kuşağı"
     ],
@@ -159714,7 +159714,7 @@
       "Vali",
       "Müderris",
       "Müftü",
-      "Nazır"
+      "Nazır, nazır unvanı"
     ],
     "answer": 2,
     "explanation": "Osmanlı medreselerinde ders veren öğretmene müderris denir."
@@ -161213,7 +161213,7 @@
       "Ergani",
       "Soma",
       "Sivas Divriği",
-      "Seydişehir",
+      "Seydişehir, Konya'nın ilçesi",
       "Zonguldak"
     ],
     "answer": 2,
@@ -161602,7 +161602,7 @@
     "options": [
       "Şam",
       "Kudüs",
-      "Mekke",
+      "Mekke, Mekke şehri",
       "Medine",
       "Taif"
     ],
@@ -162080,7 +162080,7 @@
     "topic": "Coğrafya",
     "q": "Karadeniz ikliminde yağışlar nasıldır?",
     "options": [
-      "Yazın kurak",
+      "Yazın kurak, yazın kurak olması",
       "Çok az",
       "Yalnız yaz",
       "Her mevsim yağışlı",
@@ -162892,7 +162892,7 @@
     "options": [
       "İyonlar",
       "Asurlular (Kültepe)",
-      "Lidyalılar",
+      "Lidyalılar, Lidya Devleti",
       "Hititler",
       "Frigler"
     ],
@@ -163299,7 +163299,7 @@
       "Buzulla",
       "Akarsu biriktirmesiyle",
       "Volkanla",
-      "Rüzgarla"
+      "Rüzgarla, rüzgar etkisiyle"
     ],
     "answer": 2,
     "explanation": "Denize kavuşan."
@@ -164317,7 +164317,7 @@
     "options": [
       "Bağdat",
       "Buhara",
-      "Tebriz",
+      "Tebriz, Tebriz şehri",
       "Konya",
       "Semerkant"
     ],
@@ -164724,7 +164724,7 @@
       "Mısır",
       "İran",
       "Hindistan",
-      "Anadolu"
+      "Anadolu, Anadolu toprakları"
     ],
     "answer": 3,
     "explanation": "Babür Devleti Hindistan'da kurulmuştur."
@@ -165816,7 +165816,7 @@
     "q": "Ozon tabakası hangi atmosfer katmanındadır?",
     "options": [
       "Termosfer",
-      "Troposfer",
+      "Troposfer, troposfer katı",
       "Mezosfer",
       "Ekzosfer",
       "Stratosfer"
@@ -167213,7 +167213,7 @@
       "Hristiyanlık",
       "Hinduizm",
       "Budizm",
-      "Musevilik",
+      "Musevilik, Musevi dini",
       "İslam"
     ],
     "answer": 0,
@@ -171384,7 +171384,7 @@
       "Deprem ve volkanizma",
       "Gelgit",
       "Yağış",
-      "Buzlanma"
+      "Buzlanma, buzul etkisi"
     ],
     "answer": 1,
     "explanation": "Levha sınırlarında deprem ve volkanizma en çok görülür."
@@ -172250,7 +172250,7 @@
     "topic": "Coğrafya",
     "q": "Hindistan'ın başkenti neresidir?",
     "options": [
-      "Bangalore",
+      "Bangalore, Bangalore şehri",
       "Mumbai",
       "Yeni Delhi",
       "Chennai",
@@ -172986,7 +172986,7 @@
     "q": "Bering Boğazı hangi iki kıtayı ayırır?",
     "options": [
       "Amerikalar",
-      "Avrupa ve Afrika",
+      "Avrupa ve Afrika, Avrupa ile Afrika",
       "Asya ve Kuzey Amerika",
       "Asya ve Avrupa",
       "Afrika ve Asya"
@@ -173722,7 +173722,7 @@
     "options": [
       "Hint",
       "Güney",
-      "Arktik",
+      "Arktik, Arktik Okyanusu'nun kendisi",
       "Büyük Okyanus (Pasifik)",
       "Atlas"
     ],
@@ -174908,7 +174908,7 @@
       "Çölde",
       "Ovada",
       "Dağın rüzgâr alan yamacında",
-      "Rüzgâr altı yamacında",
+      "Rüzgâr altı yamacında, rüzgâr almayan yamaçta",
       "Gölde"
     ],
     "answer": 2,
@@ -175042,7 +175042,7 @@
     "options": [
       "Duygu",
       "Deney",
-      "Görecelik",
+      "Görecelik, görecelik görüşünü savunmaktır",
       "Kesin bilginin mümkün olduğunu savunma",
       "Şüphe"
     ],
@@ -176255,7 +176255,7 @@
     "topic": "Tarih",
     "q": "Eyyubi Devleti'nin kurucusu kimdir?",
     "options": [
-      "Nureddin Zengi",
+      "Nureddin Zengi, Zengi hanedanı",
       "Selahaddin Eyyubi",
       "Timur",
       "Alp Arslan",
@@ -177532,7 +177532,7 @@
     "options": [
       "Ekvatoral",
       "Karasal",
-      "Akdeniz",
+      "Akdeniz, Akdeniz iklimi",
       "Muson",
       "Tundra"
     ],
@@ -179228,7 +179228,7 @@
       "Ticaret",
       "Denizcilik",
       "Toprak yönetimi ve askerlik",
-      "Vergi muafiyeti",
+      "Vergi muafiyeti, vergiden muafiyet",
       "Din eğitimi"
     ],
     "answer": 2,
@@ -181010,7 +181010,7 @@
     "topic": "Tarih",
     "q": "Truman Doktrini hangi ülkelere yardım amacıyla ilan edilmiştir?",
     "options": [
-      "Almanya ve Japonya",
+      "Almanya ve Japonya, Almanya ile Japonya",
       "Türkiye ve Yunanistan",
       "İngiltere ve ABD",
       "Mısır ve Suriye",
@@ -182693,7 +182693,7 @@
       "Dili",
       "Dini",
       "Ahlakı",
-      "Sanatı",
+      "Sanatı, sanatın kendisini ve sanatı",
       "Bilimin yöntem ve sınırlarını"
     ],
     "answer": 4,
@@ -183155,7 +183155,7 @@
     "topic": "Tarih",
     "q": "Preveze Deniz Savaşı'nda Osmanlı donanmasını kim yönetmiştir?",
     "options": [
-      "Seydi Ali Reis",
+      "Seydi Ali Reis, Osmanlı denizcisi",
       "Barbaros Hayrettin Paşa",
       "Kemal Reis",
       "Turgut Reis",
@@ -183459,7 +183459,7 @@
       "Kazasker",
       "Müderris",
       "Şeyhülislam",
-      "Sadrazam"
+      "Sadrazam, sadrazam unvanı"
     ],
     "answer": 3,
     "explanation": "İlmiye sınıfı."
@@ -183786,7 +183786,7 @@
     "q": "Pamuk en çok hangi bölgelerde yetiştirilir?",
     "options": [
       "Karadeniz",
-      "Doğu Anadolu",
+      "Doğu Anadolu, Doğu Anadolu Bölgesi",
       "İç Anadolu",
       "Ege ve Çukurova",
       "Marmara"
@@ -184205,7 +184205,7 @@
     "topic": "Coğrafya",
     "q": "Panama Kanalı hangi okyanusları birbirine bağlar?",
     "options": [
-      "Arktik ve Atlas",
+      "Arktik ve Atlas, Arktik ile Atlas okyanusları",
       "Güney ve Hint",
       "Hint ve Atlas",
       "Atlas ve Büyük Okyanus",
@@ -184343,7 +184343,7 @@
       "Atom",
       "Değişim",
       "Sayı",
-      "Hava",
+      "Hava, hava olayı",
       "Su"
     ],
     "answer": 1,
@@ -184614,7 +184614,7 @@
       "Mısır",
       "Makedonya",
       "Pers",
-      "Sparta"
+      "Sparta, Sparta şehri"
     ],
     "answer": 2,
     "explanation": "M.Ö. 4. yüzyıl."
@@ -184808,7 +184808,7 @@
       "Greenwich",
       "Ekvator",
       "Yengeç Dönencesi",
-      "Oğlak Dönencesi",
+      "Oğlak Dönencesi, Oğlak dönencesi çizgisi",
       "Kutup Dairesi"
     ],
     "answer": 2,
@@ -184851,7 +184851,7 @@
     "q": "Bilimsel bilginin özelliği hangisidir?",
     "options": [
       "Test edilebilir olması",
-      "Mutlaka kutsal olması",
+      "Mutlaka kutsal olması, kutsal olması şartı",
       "Değişmemesi",
       "Kişisel olması",
       "Kesin dogma olması"
@@ -185076,7 +185076,7 @@
     "q": "Atatürk'ün babasının adı nedir?",
     "options": [
       "Osman",
-      "Mehmet",
+      "Mehmet, Mehmet Efendi",
       "Hasan",
       "Ali Rıza",
       "Ahmet"
@@ -185195,7 +185195,7 @@
     "topic": "Coğrafya",
     "q": "Türkiye'de kıyısı olmayan bölgeler hangileridir?",
     "options": [
-      "Marmara, Ege, Akdeniz",
+      "Marmara, Ege, Akdeniz, Marmara ve Ege bölgeleri",
       "Karadeniz, Ege",
       "Akdeniz, Ege",
       "İç Anadolu, Doğu Anadolu, Güneydoğu Anadolu",
@@ -186039,7 +186039,7 @@
       "Ticaret",
       "Şiir",
       "Hukuk düzenlemeleri",
-      "Savaşlar"
+      "Savaşlar, savaşlar ve çatışmalar"
     ],
     "answer": 3,
     "explanation": "I. Süleyman'a 'Kanuni' lakabı, hukuk alanında yaptığı kapsamlı düzenlemeler (kanunnameler) nedeniyle verilmiştir."
@@ -187925,7 +187925,7 @@
     "topic": "Coğrafya",
     "q": "Türkiye'de en çok krom nerede çıkar?",
     "options": [
-      "Zonguldak",
+      "Zonguldak, Zonguldak ili",
       "Samsun",
       "Elazığ ve Muğla",
       "Edirne",
@@ -188214,7 +188214,7 @@
       "Manu",
       "Roma",
       "Solon",
-      "Kutadgu"
+      "Kutadgu, Kutadgu Bilig"
     ],
     "answer": 0,
     "explanation": "Babil kralı hazırlamıştır."
@@ -189474,7 +189474,7 @@
       "Ruh",
       "Sınıf mücadelesi",
       "Akıl",
-      "Atom"
+      "Atom, atom kavramı"
     ],
     "answer": 2,
     "explanation": "Tarihsel materyalizm."
@@ -189863,7 +189863,7 @@
       "Pasarofça",
       "Yaş",
       "Karlofça",
-      "Zitvatorok",
+      "Zitvatorok, Zitvatorok Antlaşması",
       "Küçük Kaynarca"
     ],
     "answer": 4,
@@ -191708,7 +191708,7 @@
       "Vergi",
       "Eğlence",
       "Hayır ve kamu hizmeti",
-      "Ticaret",
+      "Ticaret, ticari kazanç elde etme",
       "Savaş"
     ],
     "answer": 2,
@@ -193551,7 +193551,7 @@
     "q": "Havza Genelgesi hangi konuyu ele aldı?",
     "options": [
       "Vergi",
-      "Anayasa",
+      "Anayasa, anayasanın ilan edilmesi",
       "Eğitim",
       "Mitingler ve işgale tepki",
       "Sağlık"
@@ -194181,7 +194181,7 @@
     "q": "Sezgi nedir?",
     "options": [
       "Doğrudan kavrama",
-      "Akıl yürütme",
+      "Akıl yürütme, akıl yürütme yolu",
       "Deney",
       "Taklit",
       "Gözlem"
@@ -194904,7 +194904,7 @@
       "Akıncı",
       "Sipahi",
       "Azap",
-      "Yeniçeri"
+      "Yeniçeri, yeniçeri ocağı"
     ],
     "answer": 0,
     "explanation": "Orhan Bey zamanında kuruldu."
@@ -197798,7 +197798,7 @@
       "Viyana",
       "Bağdat Seferi",
       "Mohaç",
-      "Mısır Seferi",
+      "Mısır Seferi, Mısır'a sefer",
       "Rodos"
     ],
     "answer": 1,
@@ -198845,7 +198845,7 @@
     "topic": "Tarih",
     "q": "Milano Fermanı ile hangi din serbest bırakılmıştır?",
     "options": [
-      "Zerdüştlük",
+      "Zerdüştlük, Zerdüşt dini",
       "İslam",
       "Hristiyanlık",
       "Budizm",
@@ -199464,7 +199464,7 @@
       "Kırım Savaşı",
       "93 Harbi",
       "Yunan",
-      "I. Dünya"
+      "I. Dünya, I. Dünya Savaşı"
     ],
     "answer": 1,
     "explanation": "Paris Antlaşması (1856), Kırım Savaşı sonunda imzalanmıştır; Osmanlı Avrupa devletleri arasında sayılmış, Karadeniz gayri askerî olmuştur."
@@ -199809,7 +199809,7 @@
       "Rüzgâr",
       "Buzul",
       "Kalsiyum karbonat çökelmesi",
-      "Volkanizma"
+      "Volkanizma, volkanik oluşumdur"
     ],
     "answer": 3,
     "explanation": "Pamukkale travertenleri, termal sulardaki kalsiyum karbonatın çökelmesiyle oluşur; Denizli'dedir."
@@ -200423,7 +200423,7 @@
       "Edirne",
       "Koyunhisar",
       "Ankara",
-      "Kosova",
+      "Kosova, Kosova Savaşı",
       "İznik"
     ],
     "answer": 1,
@@ -200901,7 +200901,7 @@
     "q": "Orhun Yazıtları adına hangi yönetici diktirmiştir?",
     "options": [
       "Mete Han",
-      "Alparslan",
+      "Alparslan, Selçuklu sultanı",
       "Timur",
       "Attila",
       "Bilge Kağan"
@@ -201638,7 +201638,7 @@
       "Vezir-i azam",
       "Defterdar",
       "Nişancı",
-      "Şeyhülislam",
+      "Şeyhülislam, şeyhülislam unvanı",
       "Kazasker"
     ],
     "answer": 0,
@@ -204428,7 +204428,7 @@
       "Kurak ve sıcak",
       "Her mevsim sıcak ve yağışlı",
       "Ilıman",
-      "Sadece yaz yağışlı",
+      "Sadece yaz yağışlı, yalnızca yazın yağışlı",
       "Soğuk ve kurak"
     ],
     "answer": 1,
@@ -204803,7 +204803,7 @@
       "Dil nedir",
       "Bilgi nedir",
       "Tanrı ve dinin mahiyeti",
-      "Devlet nedir",
+      "Devlet nedir, devletin ne olduğu",
       "Sanat nedir"
     ],
     "answer": 2,
@@ -206482,7 +206482,7 @@
     "options": [
       "Gizli ibadet",
       "Samimi ibadet",
-      "Nafile ibadet",
+      "Nafile ibadet, nafile namaz",
       "Toplu ibadet",
       "Gösteriş için ibadet etmek"
     ],
@@ -207834,7 +207834,7 @@
       "Harran",
       "Konya Ovası",
       "Trakya",
-      "Çukurova"
+      "Çukurova, Çukurova Ovası"
     ],
     "answer": 2,
     "explanation": "İç Anadolu'dadır."
@@ -214700,7 +214700,7 @@
     "topic": "Tarih",
     "q": "Çok partili hayata ilk geçiş denemesi hangisidir?",
     "options": [
-      "Serbest Cumhuriyet Fırkası",
+      "Serbest Cumhuriyet Fırkası, Serbest Cumhuriyet Fırkası'nın adı",
       "Terakkiperver Cumhuriyet Fırkası",
       "Demokrat Parti",
       "Millet Partisi",
@@ -214958,7 +214958,7 @@
       "Van Gölü",
       "Tuz Gölü",
       "Beyşehir Gölü",
-      "Eğirdir Gölü",
+      "Eğirdir Gölü, Eğirdir Gölü'nün adı",
       "İznik Gölü"
     ],
     "answer": 2,
@@ -215286,7 +215286,7 @@
     "q": "İç göç nedir?",
     "options": [
       "Ülke içinde yer değiştirme",
-      "Şehirlerarası göç",
+      "Şehirlerarası göç, şehirler arası göç",
       "Yurtdışından göç",
       "Kıtalararası göç",
       "Ülke dışına göç"
@@ -215408,7 +215408,7 @@
       "Yargı meclisi",
       "Dini meclis",
       "Askeri meclis",
-      "Karar meclisi",
+      "Karar meclisi, karar veren meclis",
       "Danışma meclisi"
     ],
     "answer": 4,
@@ -215527,7 +215527,7 @@
     "options": [
       "Adalet bakanı",
       "Maliye bakanı",
-      "İçişleri bakanı",
+      "İçişleri bakanı, içişleri bakanlığı",
       "Dışişleri bakanı",
       "Eğitim bakanı"
     ],
@@ -216262,7 +216262,7 @@
     "options": [
       "Pozitivizm",
       "Varoluşçuluk",
-      "Rasyonalizm",
+      "Rasyonalizm, akılcılık akımı",
       "Empirizm",
       "Pragmatizm"
     ],
@@ -216515,7 +216515,7 @@
     "topic": "Coğrafya",
     "q": "Plato nedir?",
     "options": [
-      "Alçak düzlük",
+      "Alçak düzlük, alçak düzlük alan",
       "Dağ",
       "Yüksek düzlük",
       "Vadi",
