@@ -365,6 +365,49 @@ bool resultsShown(WidgetTester t) {
   return false;
 }
 
+// Where the navigation stack stands: how many routes are stacked, and which one is
+// on top. Both, because neither alone is arrival. Depth alone misses a replace, which
+// keeps the depth and swaps the screen. canPop alone is wrong at depth two: standing
+// on a pushed screen, every push is canPop-true before and after the tap, so a correct
+// tap read as no navigation.
+//
+// This walker names no screen from a tap, so it uses neither; the predicate lives here
+// because test/walker_stack_test.dart holds the shared arrival rule to its cases
+// against whichever walker the repo carries.
+class StackTop {
+  const StackTop(this.depth, this.top);
+  final int depth;
+  final String top;
+  @override
+  String toString() => 'depth $depth, top $top';
+}
+
+// The pages-based navigator's stack, or null when this navigator does not use the
+// pages API. Null is not "no navigation": it means arrival cannot be judged here.
+StackTop? stackTop(WidgetTester t) {
+  final f = find.byType(Navigator);
+  if (f.evaluate().isEmpty) return null;
+  try {
+    final pages = t.state<NavigatorState>(f.first).widget.pages;
+    if (pages.isEmpty) return null;
+    final last = pages.last;
+    final name = last.name == null ? '' : ':${last.name}';
+    final key = last.key == null ? '' : '#${last.key}';
+    return StackTop(pages.length, '${last.runtimeType}$name$key');
+  } catch (_) {
+    return null;
+  }
+}
+
+// Which arrival fact fired, or null when neither did. Pure, so the test suite can
+// hold the cases.
+String? arrivalReason(StackTop? before, StackTop? after) {
+  if (before == null || after == null) return null;
+  if (after.depth > before.depth) return 'depth ${before.depth} -> ${after.depth}';
+  if (after.top != before.top) return 'the top of the stack changed to ${after.top}';
+  return null;
+}
+
 void main() {
   final b = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('store shots', (t) async {
