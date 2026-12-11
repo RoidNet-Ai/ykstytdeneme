@@ -15,6 +15,17 @@ workflows:
         # per-attempt ceiling multiplies, and the step ends up bounded only by
         # max_build_duration. Every attempt gets what is left of this.
         STEP_BUDGET_SECONDS: "3000"
+    cache:
+      # Every run re-resolved and re-downloaded these: Prepare runs flutter pub get
+      # twice and the iOS build re-fetches its pod specs. These are the paths
+      # Codemagic documents as effective for a Flutter iOS workflow.
+      # $HOME/Library/Developer/Xcode/DerivedData is deliberately absent: Codemagic's
+      # caching docs state that caching it does not speed up iOS builds, so the Swift
+      # package checkout that lives inside it is not something a cache can reach.
+      cache_paths:
+        - $FLUTTER_ROOT/.pub-cache
+        - $HOME/.pub-cache
+        - $HOME/Library/Caches/CocoaPods
     scripts:
       - name: Prepare test
         script: |
@@ -47,14 +58,30 @@ workflows:
               kind=${entry%%:*}; UDID=${entry#*:}
               if [ "$SHOT_DEVICES" != "both" ] && [ "$SHOT_DEVICES" != "$kind" ]; then continue; fi
               echo "== $kind $LANG_CODE $UDID"
+              # The locale only has to be in place when SpringBoard starts, so it is
+              # written to the device's own preferences before the boot instead of to
+              # a booted device that then has to be shut down and booted again. The old
+              # order was boot, 25s, write, shutdown, 5s, boot, 40s, per device.
+              SIMPLIST="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences/.GlobalPreferences"
+              defaults write "$SIMPLIST" AppleLanguages -array "$LANG_CODE" || true
+              defaults write "$SIMPLIST" AppleLocale -string "$LOC" || true
               xcrun simctl boot "$UDID" || true
-              sleep 25
-              perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array "$LANG_CODE" || true
-              perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLocale -string "$LOC" || true
-              xcrun simctl shutdown "$UDID" || true
-              sleep 5
-              xcrun simctl boot "$UDID" || true
-              sleep 40
+              xcrun simctl bootstatus "$UDID" -b || sleep 25
+              # A plist written into the wrong container boots in the wrong language,
+              # and every frame would be wrong with nothing to say so. The readback is
+              # the check, not a nicety: a mismatch falls back to the old
+              # write-shutdown-boot cycle rather than capturing in the wrong language.
+              GOT_LANG=$(xcrun simctl spawn "$UDID" defaults read -g AppleLanguages 2>/dev/null | tr -d ' \n"()' || true)
+              GOT_LOC=$(xcrun simctl spawn "$UDID" defaults read -g AppleLocale 2>/dev/null | tr -d ' \n' || true)
+              if [ "$GOT_LANG" != "$LANG_CODE" ] || [ "$GOT_LOC" != "$LOC" ]; then
+                echo "::warning::the pre-boot locale write did not take (got '$GOT_LANG'/'$GOT_LOC', wanted '$LANG_CODE'/'$LOC'); falling back to write-shutdown-boot"
+                perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array "$LANG_CODE" || true
+                perl -e 'alarm 90; exec @ARGV' xcrun simctl spawn "$UDID" defaults write -g AppleLocale -string "$LOC" || true
+                xcrun simctl shutdown "$UDID" || true
+                sleep 5
+                xcrun simctl boot "$UDID" || true
+                xcrun simctl bootstatus "$UDID" -b || sleep 40
+              fi
               DIR="$SHOTS/${kind}_${LANG_CODE}"
               # The runner's own teardown is what hangs on this project, so the
               # set on disk decides and the runner is ended as soon as the walker
