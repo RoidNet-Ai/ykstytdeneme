@@ -257,7 +257,11 @@ bool resultsShown(WidgetTester t) {
     final w = e.widget as Text;
     final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
     for (final k in _resultTitles) {
-      if (s.contains(k)) return true;
+      // The whole text, not a substring: the quiz's own button says "See the
+      // result" and "عرض النتيجة", so a contains() test called the last question
+      // the result page and the set shipped a question under the result's name.
+      // The result page's title is the bare word, so the word is what is matched.
+      if (s == k) return true;
     }
   }
   return false;

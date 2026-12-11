@@ -55,7 +55,7 @@ class StatsPage extends StatelessWidget {
                 child: StatTile(
                   value: store.answered == 0
                       ? '–'
-                      : '%${(store.accuracy * 100).round()}',
+                      : S(AppScope.of(context).lang).f('yuzde', {'p': '${(store.accuracy * 100).round()}'}),
                   label: S(AppScope.of(context).lang).t('dogru_orani_k'),
                   icon: Icons.check_circle_rounded,
                   color: AppColors.success(context),

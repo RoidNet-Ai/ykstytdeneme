@@ -585,6 +585,7 @@ const kEn = <String, String>{
 };
 /// The lines that carry a number or a name: same keys, with {placeholders}.
 const kTrFmt = <String, String>{
+  'yuzde': '%{p}',
   'her_gun_saat': 'Her gün {t}',
   'paylas_metni':
       '{app}: TYT Türkçe, Matematik, Sosyal ve Fen soruları, açıklamalı çözümler ve deneme. {url}',
@@ -638,6 +639,7 @@ const kTrFmt = <String, String>{
 };
 
 const kArFmt = <String, String>{
+  'yuzde': '{p}%',
   'her_gun_saat': 'كل يوم الساعة {t}',
   'paylas_metni':
       '{app}: أسئلة اللغة التركية والرياضيات والاجتماعيات والعلوم لامتحان TYT، مع حلول مشروحة واختبارات تجريبية. {url}',
@@ -693,6 +695,7 @@ const kArFmt = <String, String>{
 };
 
 const kEnFmt = <String, String>{
+  'yuzde': '{p}%',
   'her_gun_saat': 'Every day at {t}',
   'paylas_metni':
       '{app}: TYT Turkish, Mathematics, Social Sciences and Science questions, explained solutions and mock exams. {url}',

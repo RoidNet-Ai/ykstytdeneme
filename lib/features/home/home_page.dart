@@ -68,7 +68,7 @@ class HomePage extends StatelessWidget {
                 child: StatTile(
                   value: store.answered == 0
                       ? '–'
-                      : '%${(store.accuracy * 100).round()}',
+                      : _tx(context).f('yuzde', {'p': '${(store.accuracy * 100).round()}'}),
                   label: _tx(context).t('dogru_orani'),
                   icon: Icons.track_changes_rounded,
                   color: AppColors.success(context),
