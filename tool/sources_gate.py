@@ -63,6 +63,12 @@ def main(app):
     print('OK %s: names all %d cited CFR sections (%d distractor strings ignored)' % (app, len(cited), skipped))
     return 0
 
+# A checker that checks nothing must never say green: no app argument is a
+# misinvocation, not a pass, and it exits 2 so it cannot be read as one.
+if len(sys.argv) < 2:
+    print('FAIL: no app given, so nothing was checked')
+    sys.exit(2)
+
 rc = 0
 for a in sys.argv[1:]:
     rc |= main(a)
