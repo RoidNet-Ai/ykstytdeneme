@@ -101165,7 +101165,7 @@
     "topic": "Denklemler",
     "q": "7x + 8 = 29 denkleminde x kaçtır?",
     "options": [
-      "3",
+      "3 ((29−8) ÷ 7)",
       "5",
       "21",
       "2",
@@ -101289,7 +101289,7 @@
       "270",
       "60",
       "31",
-      "30"
+      "30 (300 ÷ 10)"
     ],
     "answer": 4,
     "explanation": "Yüzde hesabında sayı ile oranın çarpımı 100'e bölünür: 300 · 10 / 100 = 3000 / 100 = 30."
@@ -101304,7 +101304,7 @@
       "5",
       "7",
       "8",
-      "6"
+      "6 ((50−8) ÷ 7)"
     ],
     "answer": 4,
     "explanation": "7x + 8 = 50 denkleminde önce 8 sağ tarafa geçer: 7x = 50 − 8 = 42. Sonra iki taraf 7 ile bölünür: x = 42 / 7 = 6."
@@ -101646,7 +101646,7 @@
     "q": "Kenarları 34 cm ve 6 cm olan dikdörtgenin çevresi kaç cm’dir?",
     "options": [
       "204",
-      "80",
+      "80 (2·(34+6))",
       "84",
       "40",
       "78"
@@ -101738,7 +101738,7 @@
       "27",
       "162",
       "36",
-      "18",
+      "18 (EKOK)",
       "9"
     ],
     "answer": 3,
@@ -101769,7 +101769,7 @@
       "262",
       "50",
       "1260",
-      "252"
+      "252 (C(10,5))"
     ],
     "answer": 4,
     "explanation": "Ekip seçiminde sıra önemli olmadığı için kombinasyon kullanılır: C(10, 5) = 10! / (5! · 5!) = 252."
@@ -101902,7 +101902,7 @@
     "options": [
       "22",
       "48",
-      "44",
+      "44 (2·(a+b))",
       "112",
       "42"
     ],
@@ -101934,7 +101934,7 @@
       "1440",
       "780",
       "20",
-      "720"
+      "720 (1200·3 ÷ 5)"
     ],
     "answer": 4,
     "explanation": "Yüzde hesabında sayı ile oranın çarpımı 100'e bölünür: 1200 · 60 / 100 = 72000 / 100 = 720."
@@ -101947,7 +101947,7 @@
     "options": [
       "20",
       "18",
-      "19",
+      "19 ((163−11) ÷ 8)",
       "152",
       "21"
     ],
@@ -101993,7 +101993,7 @@
       "64",
       "90",
       "144",
-      "72",
+      "72 (EKOK)",
       "2"
     ],
     "answer": 3,
@@ -102068,7 +102068,7 @@
       "66",
       "14",
       "187",
-      "33",
+      "33 (220·3 ÷ 20)",
       "48"
     ],
     "answer": 3,
@@ -102143,7 +102143,7 @@
       "1566",
       "810",
       "754",
-      "783",
+      "783 (27·29, ortak bölen yok)",
       "1"
     ],
     "answer": 3,
@@ -102171,7 +102171,7 @@
     "q": "Kenarları 12 cm ve 11 cm olan dikdörtgenin çevresi kaç cm’dir?",
     "options": [
       "132",
-      "46",
+      "46 (2·(12+11))",
       "44",
       "50",
       "23"
@@ -102185,7 +102185,7 @@
     "topic": "Kombinasyon",
     "q": "8 kişilik bir gruptan 3 kişilik bir ekip kaç farklı şekilde seçilir?",
     "options": [
-      "56",
+      "56 (C(8,3))",
       "53",
       "24",
       "168",
@@ -102203,7 +102203,7 @@
       "3",
       "7",
       "12",
-      "6",
+      "6 (1+2+3)",
       "9"
     ],
     "answer": 3,
@@ -102335,7 +102335,7 @@
     "topic": "Geometri",
     "q": "Kenar uzunlukları 12 cm ve 8 cm olan dikdörtgenin alanı kaç cm²’dir?",
     "options": [
-      "96",
+      "96 (12·8)",
       "40",
       "20",
       "88",
@@ -102352,7 +102352,7 @@
     "options": [
       "330",
       "72",
-      "74",
+      "74 (2·(22+15))",
       "78",
       "37"
     ],
@@ -102472,7 +102472,7 @@
     "options": [
       "1040",
       "136",
-      "132",
+      "132 (2·(40+26))",
       "130",
       "66"
     ],
@@ -102605,7 +102605,7 @@
     "topic": "Geometri",
     "q": "Kenarları 40 cm ve 40 cm olan dikdörtgenin çevresi kaç cm’dir?",
     "options": [
-      "160",
+      "160 (2·(40+40))",
       "164",
       "1600",
       "158",
@@ -102712,7 +102712,7 @@
     "options": [
       "23",
       "44",
-      "46",
+      "46 (2·(a+b))",
       "50",
       "120"
     ],
@@ -102755,7 +102755,7 @@
     "topic": "Yüzde Problemleri",
     "q": "100 sayısının %50’i kaçtır?",
     "options": [
-      "50",
+      "50 (100 ÷ 2)",
       "2",
       "51",
       "60",
@@ -102832,7 +102832,7 @@
     "options": [
       "667",
       "1380",
-      "690",
+      "690 (30·23, ortak bölen yok)",
       "720",
       "1"
     ],
@@ -102860,7 +102860,7 @@
     "topic": "Geometri",
     "q": "Kenarları 38 cm ve 34 cm olan dikdörtgenin çevresi kaç cm’dir?",
     "options": [
-      "144",
+      "144 (2·(38+34))",
       "142",
       "1292",
       "148",
@@ -102909,7 +102909,7 @@
       "18",
       "22",
       "171",
-      "19"
+      "19 ((187−16) ÷ 9)"
     ],
     "answer": 4,
     "explanation": "9x + 16 = 187 denkleminde önce 16 sağ tarafa geçer: 9x = 187 − 16 = 171. Sonra iki taraf 9 ile bölünür: x = 171 / 9 = 19."
@@ -102950,7 +102950,7 @@
     "topic": "EBOB-EKOK",
     "q": "4 ile 13 sayılarının en küçük ortak katı (EKOK) kaçtır?",
     "options": [
-      "52",
+      "52 (4·13)",
       "56",
       "39",
       "104",
@@ -103055,7 +103055,7 @@
     "topic": "EBOB-EKOK",
     "q": "18 ile 112 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
     "options": [
-      "2",
+      "2 (EBOB)",
       "1",
       "18",
       "3",
@@ -103070,7 +103070,7 @@
     "topic": "EBOB-EKOK",
     "q": "4 ile 34 sayılarının en küçük ortak katı (EKOK) kaçtır?",
     "options": [
-      "68",
+      "68 (4·17)",
       "72",
       "34",
       "136",
@@ -103176,7 +103176,7 @@
     "q": "13 ile 4 sayılarının en küçük ortak katı (EKOK) kaçtır?",
     "options": [
       "48",
-      "52",
+      "52 (13·4)",
       "104",
       "1",
       "65"
@@ -103206,7 +103206,7 @@
     "q": "Kenarları 28 cm ve 6 cm olan dikdörtgenin çevresi kaç cm’dir?",
     "options": [
       "72",
-      "68",
+      "68 (2·(28+6))",
       "34",
       "168",
       "66"
@@ -103254,7 +103254,7 @@
       "126",
       "19",
       "17",
-      "18"
+      "18 ((133−7) ÷ 7)"
     ],
     "answer": 4,
     "explanation": "7x + 7 = 133 denkleminde önce 7 sağ tarafa geçer: 7x = 133 − 7 = 126. Sonra iki taraf 7 ile bölünür: x = 126 / 7 = 18."
