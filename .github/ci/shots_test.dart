@@ -201,7 +201,11 @@ Offset? labelTap(WidgetTester t, List<String> labels) {
   for (final e in find.byType(Text).evaluate()) {
     final w = e.widget as Text;
     final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim().toLowerCase();
-    if (s.isEmpty || !labels.any((k) => s.contains(k))) continue;
+    // The whole label, never a substring: the quiz's own button says "See the
+    // result", so a substring search found a control that was not the one asked
+    // for and named a question as the result page. Where two controls can share
+    // a word, the label given here has to be the full one.
+    if (s.isEmpty || !labels.any((k) => s == k)) continue;
     try {
       final c = t.getCenter(find.byElementPredicate((x) => x == e));
       if (c.dy < size.height * 0.1 || c.dy > size.height * 0.92) continue;
@@ -501,10 +505,12 @@ void main() {
       // was there all along.
       Offset? start;
       for (var look = 0; look < 4 && start == null; look++) {
+        // The control's own label in each language, whole: "10 karışık soru çöz",
+        // "Solve 10 mixed questions", "حل 10 أسئلة مختلطة".
         start = labelTap(t, const [
-          'kar\u0131\u015f\u0131k soru',
-          'mixed question',
-          '\u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
+          '10 kar\u0131\u015f\u0131k soru \u00e7\u00f6z',
+          'solve 10 mixed questions',
+          '\u062d\u0644 10 \u0623\u0633\u0626\u0644\u0629 \u0645\u062e\u062a\u0644\u0637\u0629',
         ]);
         if (start != null) break;
         final sc = find.byType(Scrollable);

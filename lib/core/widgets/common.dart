@@ -2,11 +2,19 @@ import 'package:material_ui/material_ui.dart';
 
 /// Section heading used on every screen.
 class SectionTitle extends StatelessWidget {
-  const SectionTitle(this.text, {super.key});
+  const SectionTitle(this.text, {super.key, this.pageTitle});
   final String text;
 
+  /// The title the screen already shows above this section. A header that says
+  /// the same words twice reads as a screen nobody looked at, and the repeat is
+  /// invisible in review because the two strings live in different files, so the
+  /// comparison happens here instead of at each call site.
+  final String? pageTitle;
+
   @override
-  Widget build(BuildContext context) => Padding(
+  Widget build(BuildContext context) {
+    if (pageTitle != null && pageTitle == text) return const SizedBox.shrink();
+    return Padding(
         padding: const EdgeInsets.fromLTRB(4, 20, 4, 10),
         child: Text(
           text,
@@ -16,6 +24,7 @@ class SectionTitle extends StatelessWidget {
               ?.copyWith(fontWeight: FontWeight.w800),
         ),
       );
+  }
 }
 
 /// Linear progress with a fixed rounded look.

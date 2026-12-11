@@ -103,9 +103,22 @@ screen the whole time. The capture imports the library the app imports, and when
 an app re-hosts a widget library the capture imports that one too. A type finder
 that matches nothing fails the capture, so a wrong import is loud, not silent.
 
+## 10. A finder matches a whole label, never a substring of one
+
+A finder that asks "does any text contain this word" is true of the data and
+false about the app: the quiz's own button says "See the result" and the result
+page's title is "Result", so a substring search called the tenth question the
+result page and the set shipped a question under the result's name. The same
+shape found a control by its approximate wording and photographed a screen that
+was not the one named. Match the whole label, trimmed and case-folded, and where
+two controls can share a word, give the full label of the one meant. If the exact
+label cannot be found the finder fails the capture; it never falls back to a
+substring and never skips the screen.
+
 ## Where each rule lives
 
 - Rules 1-5: the walker, `.github/ci/shots_test.dart`.
 - Rules 5-7: the guard, `tool/verify_shots.sh`, plus the workflow's capture step.
 - Rule 8: `tool/keys_gate.py`.
 - Rule 9: the walker's imports, `.github/ci/shots_test.dart`.
+- Rule 10: the finders, `.github/ci/shots_test.dart`.

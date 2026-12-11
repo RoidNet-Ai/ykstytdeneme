@@ -169,7 +169,10 @@ class TopicList extends StatelessWidget {
             },
           ),
         ),
-        SectionTitle(S(AppScope.of(context).lang).t('konular')),
+        SectionTitle(
+          S(AppScope.of(context).lang).t('konular'),
+          pageTitle: S(AppScope.of(context).lang).t('konular'),
+        ),
         for (final topic in topics) ...[
           _TopicRow(
             subject: subject,
