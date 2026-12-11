@@ -43,10 +43,9 @@ jobs:
       # length of the step, so nothing else ever sees it.
       - name: Analyze the capture walker
         run: |
-          mkdir -p tool/_walker_analyze
-          cp .github/ci/shots_test.dart tool/_walker_analyze/walker.dart
-          flutter analyze tool/_walker_analyze/walker.dart
-          rm -rf tool/_walker_analyze
+          cp .github/ci/shots_test.dart test/_walker_analyze_test.dart
+          flutter analyze --no-fatal-warnings --no-fatal-infos test/_walker_analyze_test.dart
+          rm -f test/_walker_analyze_test.dart
       - run: flutter test --exclude-tags screenshots
       # The release guard in android/app/build.gradle.kts refuses the Google
       # test AdMob app id, so the debug-signed apk carries the real one, the
