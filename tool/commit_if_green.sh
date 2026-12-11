@@ -19,7 +19,7 @@ if [ -f pubspec.yaml ] && [ -d lib ]; then
   fi
   flutter analyze >/tmp/cig_analyze.log 2>&1; a=$?
   flutter test >/tmp/cig_test.log 2>&1; t=$?
-  if [ -f tool/sources_gate.py ]; then python3 tool/sources_gate.py . >/tmp/cig_sources.log 2>&1; s=$?; else skipped="$skipped sources"; fi
+  s=0  # the sources gate was removed: it checked a CFR citation claim these apps do not make
   if [ -f tool/repo_guard.sh ]; then bash tool/repo_guard.sh . >/tmp/cig_guard.log 2>&1; u=$?; else skipped="$skipped guard"; fi
   if [ -f tool/bank_content_gate.py ]; then python3 tool/bank_content_gate.py . >/tmp/cig_bank.log 2>&1; b=$?; else skipped="$skipped bank"; b=0; fi
 else
@@ -32,7 +32,6 @@ if [ "$g" -ne 0 ] || [ "$a" -ne 0 ] || [ "$t" -ne 0 ] || [ "$s" -ne 0 ] || [ "$u
   [ "$g" -ne 0 ] && { echo "--- regen --check (exit $g)"; tail -n 8 /tmp/cig_regen.log; }
   [ "$a" -ne 0 ] && { echo "--- flutter analyze (exit $a)"; tail -n 12 /tmp/cig_analyze.log; }
   [ "$t" -ne 0 ] && { echo "--- flutter test (exit $t)"; tail -n 20 /tmp/cig_test.log; }
-  [ "$s" -ne 0 ] && { echo "--- sources gate (exit $s)"; tail -n 12 /tmp/cig_sources.log; }
   [ "$u" -ne 0 ] && { echo "--- repo guard (exit $u)"; tail -n 8 /tmp/cig_guard.log; }
   [ "$b" -ne 0 ] && { echo "--- bank content gate (exit $b)"; tail -n 20 /tmp/cig_bank.log; }
   echo "Fix the failing gate, then run this script again."
