@@ -846,7 +846,7 @@
     "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması vardır?",
     "options": [
       "el → eli",
-      "göz → gözü",
+      "göz → gözü, göz kelimesi",
       "kitap → kitabı",
       "kol → kolu",
       "ev → evi"
@@ -968,7 +968,7 @@
       "Kasabanın ortasında yer almaktadır.",
       "Çocuklar için bir oyun alanıdır.",
       "Kasaba dışından gelenlere göre değer taşımaktadır.",
-      "Halk tarafından sahiplenilmektedir.",
+      "Halk tarafından sahiplenilmektedir, halk sahiplenir.",
       "Yaşlılara gölge sağlamaktadır."
     ],
     "answer": 2,
@@ -1597,7 +1597,7 @@
     "options": [
       "Biliyorum ki sen başaracaksın.",
       "Sende ki kalem benimdir.",
-      "Dünki toplantı uzun sürdü.",
+      "Dünki toplantı uzun sürdü, toplantı uzundu.",
       "Evde ki sesler azaldı.",
       "Masa daki kitap yeni."
     ],
@@ -2092,7 +2092,7 @@
     "options": [
       "Gözden düşmek",
       "Kulak asmak",
-      "Dilini tutmak",
+      "Dilini tutmak, dilini tut",
       "Havalara uçmak",
       "Ayak diremek"
     ],
@@ -2138,7 +2138,7 @@
       "Fark etmenin gereksiz olduğunu",
       "Hiçbir şey anlaşılmadığını",
       "Çok erken davranıldığını",
-      "Hiç fark edilmemesi gerektiğini",
+      "Hiç fark edilmemesi gerektiğini, fark edilmemesi",
       "Geç de olsa yapılmasının iyi olduğunu"
     ],
     "answer": 4,
@@ -3579,7 +3579,7 @@
       "Çalışırsan sınavı kazanırsın.",
       "Sınavı kazanmak için gece gündüz çalıştı.",
       "Sınavı kazandı ve çok sevindi.",
-      "Hava soğuduğu için içeri girdik."
+      "Hava soğuduğu için içeri girdik, içeri girdik."
     ],
     "answer": 2,
     "explanation": "İlk cümlede çalışmanın amacı sınavı kazanmaktır. Diğerleri neden, koşul, art arda olay ve zaman bildirir."
@@ -3758,7 +3758,7 @@
       "Sesli konuşmak iyidir.",
       "Alkış tutmak herkese yakışır.",
       "İş birliğiyle işler daha iyi yürür.",
-      "Her işi tek başına yapmak gerekir.",
+      "Her işi tek başına yapmak gerekir, tek başına",
       "Eller dikkatle kullanılmalıdır."
     ],
     "answer": 2,
@@ -4086,7 +4086,7 @@
     "q": "“Üzüm üzüme baka baka kararır.” atasözünün anlamı aşağıdakilerden hangisidir?",
     "options": [
       "Üzümler güneşte olgunlaşır.",
-      "Herkes aynı işi yapmalıdır.",
+      "Herkes aynı işi yapmalıdır, herkes aynı işi",
       "İnsan çevresindekilerden etkilenir.",
       "Renkler zamanla değişir.",
       "Bağ bakımı önemlidir."
@@ -4178,7 +4178,7 @@
       "Okulun bahçesi",
       "Güzel ev",
       "Büyük bahçe",
-      "Kırmızı elma",
+      "Kırmızı elma, kırmızı elmalar",
       "Yüksek dağ"
     ],
     "answer": 0,
@@ -6519,7 +6519,7 @@
       "Zaman değerli",
       "Tohum pahalı",
       "Davranışlarımızın sonucuyla karşılaşırız",
-      "Çiftçilik zordur"
+      "Çiftçilik zordur, çiftçilik çok zor bir iştir."
     ],
     "answer": 3,
     "explanation": "Yaptığımızın karşılığını alırız."
@@ -6714,7 +6714,7 @@
       "Ettirgenlik eki",
       "Dönüşlülük",
       "Çoğul",
-      "Edilgenlik"
+      "Edilgenlik, edilgen çatı"
     ],
     "answer": 1,
     "explanation": "Başkasına uyutma."
@@ -7042,7 +7042,7 @@
     "options": [
       "Yapım",
       "İlgi (tamlayan) eki",
-      "Bulunma",
+      "Bulunma (bulunma hâli)",
       "Çıkma",
       "Yönelme"
     ],
@@ -7101,7 +7101,7 @@
     "q": "“Burnundan kıl aldırmamak” ne demektir?",
     "options": [
       "Hasta olmak",
-      "Berber olmak",
+      "Berber olmak, berber",
       "Çok korkmak",
       "Uyumak",
       "Çok kibirli olmak"
@@ -7598,7 +7598,7 @@
       "Zamir",
       "Edat",
       "Sıfat",
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "Yansıma"
     ],
     "answer": 4,
@@ -7836,7 +7836,7 @@
     "q": "“Hangi kitap?” sözünde “hangi” hangi türdedir?",
     "options": [
       "Zarf",
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "Soru sıfatı",
       "Edat",
       "Zamir"
@@ -8213,7 +8213,7 @@
       "Abartma",
       "Kişileştirme",
       "Mübalağa",
-      "Karşıtlık",
+      "Karşıtlık (karşıtlık)",
       "Benzetme"
     ],
     "answer": 1,
@@ -9650,7 +9650,7 @@
     "topic": "Noktalama",
     "q": "Cümle sonunda hangi işaret görev bildirir?",
     "options": [
-      "Noktalı virgül",
+      "Noktalı virgül, noktalı",
       "Nokta, soru ve ünlem",
       "Virgül",
       "Parantez",
@@ -10595,7 +10595,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Bu kitap güzel.\" cümlesinde \"bu\" sözcüğü nedir?",
     "options": [
-      "Kişi zamiri",
+      "Kişi zamiri, kişi adılı",
       "Zarf",
       "İşaret sıfatı",
       "Bağlaç",
@@ -11303,7 +11303,7 @@
       "Okuyalım",
       "Okudum",
       "Okuyan öğrenci",
-      "Okuyacağım",
+      "Okuyacağım, okuyacağım.",
       "Okumak"
     ],
     "answer": 2,
@@ -11991,7 +11991,7 @@
     "q": "\"Yıkandı\" fiilinde -n eki hangi çatıyı yapar?",
     "options": [
       "Etken",
-      "Ettirgen",
+      "Ettirgen (ettirgen çatı)",
       "İşteş",
       "Dönüşlü çatı",
       "Edilgen"
@@ -12081,7 +12081,7 @@
     "q": "\"Taş\" sözcüğü hangi anlamda mecaz olarak kullanılmıştır?",
     "options": [
       "Taş duvar",
-      "Taş merdiven",
+      "Taş merdiven, taş merdivenler",
       "Taş gibi adam",
       "Taş ev",
       "Taş yol"
@@ -13778,7 +13778,7 @@
       "Seslenme/uyarı için",
       "Sıralama",
       "Alıntı",
-      "Açıklama",
+      "Açıklama (açıklama yapmak) (açıklama)",
       "Soru"
     ],
     "answer": 0,
@@ -15832,7 +15832,7 @@
     "options": [
       "Ankara",
       "dağ",
-      "şehir",
+      "şehir (şehir adı)",
       "göl",
       "nehir"
     ],
@@ -16957,7 +16957,7 @@
     "options": [
       "Yazım kuralını",
       "Konuyu değiştirir",
-      "Düşünceyi kaldırır",
+      "Düşünceyi kaldırır, düşünceyi kaldırma",
       "Noktalamayı",
       "Düşünceyi somutlaştırır"
     ],
@@ -17048,7 +17048,7 @@
       "Ekleme",
       "Karşıtlık",
       "Neden",
-      "Sıralama",
+      "Sıralama, sıraya koyma",
       "Koşul"
     ],
     "answer": 1,
@@ -17856,7 +17856,7 @@
     "q": "Bir paragrafta ana düşünce nedir?",
     "options": [
       "Yazarın okuyucuya vermek istediği temel mesaj",
-      "Paragraftaki son sözcük",
+      "Paragraftaki son sözcük, paragrafın son sözcüğü",
       "Yazarın adı",
       "Paragraftaki ilk cümle",
       "Paragrafın uzunluğu"
@@ -18864,7 +18864,7 @@
       "Soru sormak",
       "Unvan belirtmek",
       "Birbirine yakın anlamlı cümleleri ayırmak",
-      "Cümleyi bitirmek"
+      "Cümleyi bitirmek, cümleyi bitirmek amacıyla"
     ],
     "answer": 3,
     "explanation": "Cümle içinde daha uzun duraklama sağlar."
@@ -19508,7 +19508,7 @@
       "Çanta çok ağırdı.",
       "Demir ağırdır.",
       "Ağır bir hastalık geçirdi.",
-      "Ağır bavulu kaldırdı.",
+      "Ağır bavulu kaldırdı, bavulu kaldırdı.",
       "Ağır kutuyu taşıdı."
     ],
     "answer": 2,
@@ -19867,7 +19867,7 @@
     "options": [
       "Zarf",
       "Sıfat",
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "İşaret zamiri",
       "Edat"
     ],
@@ -20632,7 +20632,7 @@
     "options": [
       "Kapı çalındı.",
       "Bu iş yeni fırsatlara kapı açtı.",
-      "Kapı açık kalmıştı.",
+      "Kapı açık kalmıştı, kapı açık kalmış.",
       "Kapı kilitliydi.",
       "Kapıyı kapattı."
     ],
@@ -20663,7 +20663,7 @@
       "Ekmeği çiğnedi.",
       "Sıcak ekmek yedi.",
       "Ekmek kavgası veriyor.",
-      "Fırından ekmek aldı.",
+      "Fırından ekmek aldı, fırından aldı.",
       "Ekmeği kesti."
     ],
     "answer": 2,
@@ -22853,7 +22853,7 @@
       "Koşul",
       "Dilek",
       "Emir",
-      "Ünlem",
+      "Ünlem (ünlem cümlesi)",
       "Soru cümlesi"
     ],
     "answer": 4,
@@ -24653,7 +24653,7 @@
       "Çocuk aslan gibi güçlü.",
       "Aslan uyudu.",
       "Çocuk geldi.",
-      "Güç kuvvettir.",
+      "Güç kuvvettir, güç kuvvet.",
       "Çocuk güçlü."
     ],
     "answer": 0,
@@ -25163,7 +25163,7 @@
       "Kızmak",
       "Önemsememek",
       "Dinlemek",
-      "Doldurmak",
+      "Doldurmak, doldurma",
       "Çalışmak"
     ],
     "answer": 1,
@@ -26661,7 +26661,7 @@
     "q": "\"Tez canlı\" sözü ne anlama gelir?",
     "options": [
       "Yavaş",
-      "Tembel",
+      "Tembel (tembellik)",
       "Hasta",
       "Sakin",
       "Sabırsız"
@@ -26872,7 +26872,7 @@
     "options": [
       "Taşa yazılmış yazı",
       "Mektup",
-      "Gazete",
+      "Gazete (gazete kâğıdı)",
       "Defter",
       "Kitap"
     ],
@@ -27444,7 +27444,7 @@
       "Edilgen",
       "İşteş",
       "Ettirgen",
-      "Dönüşlü"
+      "Dönüşlü (dönüşlü çatı)"
     ],
     "answer": 3,
     "explanation": "“Yazdırdı” fiilindeki -dır eki, işin başkasına yaptırıldığını bildirir. Bu çatı ettirgendir."
@@ -28299,7 +28299,7 @@
       "Gereklilik",
       "Dilek",
       "Emir",
-      "İstek"
+      "İstek (istek kipi)"
     ],
     "answer": 1,
     "explanation": "“Gelmeli” fiilindeki -meli eki işin yapılmasının gerekli olduğunu bildirir. Kip gereklilik kipidir."
@@ -30578,7 +30578,7 @@
       "-ya",
       "-ım",
       "-um",
-      "-oku",
+      "-oku (-oku eki)",
       "-acak"
     ],
     "answer": 4,
@@ -31177,7 +31177,7 @@
     "options": [
       "Bulunma",
       "İlgi hali",
-      "Belirtme",
+      "Belirtme (belirtme hâli)",
       "Yönelme",
       "Ayrılma"
     ],
@@ -31417,7 +31417,7 @@
     "options": [
       "Kitap → kitabı",
       "Kol → kolu",
-      "Göz → gözü",
+      "Göz → gözü, göz kelimesi",
       "Ev → evi",
       "Dal → dalı"
     ],
@@ -32120,7 +32120,7 @@
     "topic": "Türkçe",
     "q": "Virgül (,) hangi durumda kullanılır?",
     "options": [
-      "Cümleyi bitirmek için",
+      "Cümleyi bitirmek için, cümleyi bitirmek için",
       "Tarih yazmak için",
       "Alıntı yapmak için",
       "Sıralı eş görevli sözcükleri ayırmak için",
@@ -32225,7 +32225,7 @@
     "topic": "Türkçe",
     "q": "'Dost acı söyler' atasözü ne demektir?",
     "options": [
-      "Dostlar kavga eder",
+      "Dostlar kavga eder, dostlar kavga",
       "Dost yalan söyler",
       "Dost kırıcıdır",
       "Acı yemek iyidir",
@@ -32527,7 +32527,7 @@
     "options": [
       "Önemsemek",
       "Bağırmak",
-      "Duymamak",
+      "Duymamak, duymama",
       "Asmak",
       "Uyumak"
     ],
@@ -32645,7 +32645,7 @@
     "topic": "Türkçe",
     "q": "'Evde' sözcüğündeki 'de' eki nedir?",
     "options": [
-      "Tamlayan",
+      "Tamlayan (tamlayan hâli)",
       "Çıkma",
       "Belirtme",
       "Yönelme",
@@ -33564,7 +33564,7 @@
       "Sıfat",
       "Kurallı",
       "Zincirleme isim tamlaması",
-      "Belirtili"
+      "Belirtili, belirtili tamlama"
     ],
     "answer": 3,
     "explanation": "“Evin kapısının rengi” tamlamasında tamlayan, tamlanan zinciri uzatılmıştır; zincirleme isim tamlamasıdır."
@@ -33965,7 +33965,7 @@
     "topic": "Türkçe",
     "q": "'Gülerek' sözcüğü hangi ek almıştır?",
     "options": [
-      "-ler",
+      "-ler (-ler eki, çoğul) (-ler eki)",
       "-de",
       "-me",
       "-en",
@@ -34808,7 +34808,7 @@
       "Yalın",
       "Yönelme",
       "Bulunma (-de) hali",
-      "Belirtme",
+      "Belirtme (belirtme hâli)",
       "Ayrılma"
     ],
     "answer": 2,
@@ -35317,7 +35317,7 @@
     "options": [
       "Birlikte çalışmak",
       "Kavga",
-      "Tokalaşmak",
+      "Tokalaşmak, tokalaşma",
       "Dans etmek",
       "Bırakmak"
     ],
@@ -35481,7 +35481,7 @@
     "q": "'Ben' sözcüğü hangi türdür?",
     "options": [
       "Soru",
-      "Belgisiz",
+      "Belgisiz, belgisiz zamir",
       "Sıfat",
       "Kişi zamiri",
       "İşaret"
@@ -36292,7 +36292,7 @@
     "options": [
       "Duygu ve seslenme bildirir",
       "Fiil",
-      "İsim yerine geçer",
+      "İsim yerine geçer, ismin yerine",
       "Sayı",
       "Nitelik"
     ],
@@ -36849,7 +36849,7 @@
       "Orta",
       "Az",
       "Tek",
-      "Küçük"
+      "Küçük (küçük olan)"
     ],
     "answer": 0,
     "explanation": "'Dünyalar kadar', çok fazla anlamındadır."
@@ -38694,7 +38694,7 @@
       "Yansıma",
       "Birleştirme",
       "Ek alma",
-      "Kısaltma"
+      "Kısaltma (kısa biçim)"
     ],
     "answer": 2,
     "explanation": "Bilgi + say + ar."
@@ -39279,7 +39279,7 @@
       "İnsanlar çevresinden etkilenir",
       "Üzüm yenir",
       "Zaman geçer",
-      "Meyve olgunlaşır"
+      "Meyve olgunlaşır, meyve olgun olur"
     ],
     "answer": 1,
     "explanation": "'Üzüm üzüme baka baka kararır', insanların birlikte olduğu kişilerden etkilendiğini anlatır."
@@ -39517,7 +39517,7 @@
     "options": [
       "-n",
       "-ış",
-      "-me",
+      "-me (-me eki)",
       "-dır / -t",
       "-ıl"
     ],
@@ -40656,7 +40656,7 @@
     "q": "'Okursunuz' fiilinde kişi eki nedir?",
     "options": [
       "-sun",
-      "-sın",
+      "-sın (-sın eki, 2. tekil) (-sın eki)",
       "-ur",
       "-sunuz (2. çoğul)",
       "-uz"
@@ -40793,7 +40793,7 @@
       "Zarf",
       "Belirtili isim tamlaması",
       "Sıfat",
-      "Belirtisiz",
+      "Belirtisiz, belirtisiz tamlama",
       "Fiil"
     ],
     "answer": 1,
@@ -41795,7 +41795,7 @@
     "topic": "Türkçe",
     "q": "'Ak koyun kara koyun belli olur' atasözü neyi anlatır?",
     "options": [
-      "Hayvan alırken dikkat",
+      "Hayvan alırken dikkat, hayvan al",
       "Zor anda gerçek yüz görülür",
       "Yün pahalıdır",
       "Sürü büyür",
@@ -42968,7 +42968,7 @@
       "Emir",
       "Gelecek",
       "Hikâye (öğrenilen geçmişin geçmişi)",
-      "Rivayet",
+      "Rivayet (rivayet bileşik zamanı, -mıştı)",
       "Şart"
     ],
     "answer": 2,
@@ -43822,7 +43822,7 @@
     "options": [
       "Ekleme",
       "Koşul",
-      "Karşıtlık",
+      "Karşıtlık (karşıtlık)",
       "Sonuç",
       "Örnek vermek"
     ],
@@ -44332,7 +44332,7 @@
     "options": [
       "Sıfat",
       "Edat",
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "Yer zarfı",
       "Zamir"
     ],
@@ -44617,7 +44617,7 @@
     "options": [
       "Şart",
       "İstek",
-      "Geniş zaman",
+      "Geniş zaman, geniş zaman kipi",
       "Emir (3. kişi)",
       "Gereklilik"
     ],
@@ -45125,7 +45125,7 @@
     "topic": "Türkçe",
     "q": "'Kuşburnu' sözcüğü hangi türdendir?",
     "options": [
-      "Kısaltma",
+      "Kısaltma (kısa biçim)",
       "Basit",
       "Birleşik sözcük",
       "İkileme",
@@ -46298,7 +46298,7 @@
       "Türemiş",
       "Basit",
       "Birleşik sözcük",
-      "Kısaltma",
+      "Kısaltma (kısa biçim)",
       "Deyim"
     ],
     "answer": 2,
@@ -48651,7 +48651,7 @@
     "q": "Anı (hatıra) türünün özelliği nedir?",
     "options": [
       "Hayal ürünüdür",
-      "Tarihî olayı yorumlar",
+      "Tarihî olayı yorumlar, tarihî olay",
       "Mizahtır",
       "Hayvan anlatır",
       "Yazarın yaşadıklarını anlatır"
@@ -48950,7 +48950,7 @@
     "topic": "Türkçe",
     "q": "'Ak akçe kara gün içindir.' atasözü ne anlatır?",
     "options": [
-      "Karanlık gün",
+      "Karanlık gün, karanlık günler için",
       "Ticaret",
       "Zor günler için para biriktirmek",
       "Beyaz para",
@@ -50075,7 +50075,7 @@
     "topic": "Türkçe",
     "q": "'Gönlü zengin' deyimi ne anlama gelir?",
     "options": [
-      "Parası çok",
+      "Parası çok, parası çoktur",
       "Cömert, geniş yürekli",
       "Akıllı",
       "Evi büyük",
@@ -50315,7 +50315,7 @@
     "topic": "Türkçe",
     "q": "'En güzel' sözünde 'en' hangi türdendir?",
     "options": [
-      "Bağlaç",
+      "Bağlaç (bağlaç türü) (bağlaç)",
       "Pekiştirme zarfı",
       "Zamir",
       "Sıfat",
@@ -50873,7 +50873,7 @@
       "Kızmak",
       "Acele etmek",
       "Çalışmamak",
-      "Yavaşlamak",
+      "Yavaşlamak, yavaş gitmek",
       "Dinlenmek"
     ],
     "answer": 1,
@@ -53918,7 +53918,7 @@
       "Sözcüğü cümleye uyarlar",
       "Yeni sözcük yapar",
       "Kökü değiştirir",
-      "Anlamı tersine çevirir",
+      "Anlamı tersine çevirir, tersine",
       "Sözcüğü siler"
     ],
     "answer": 0,
@@ -55026,7 +55026,7 @@
     "q": "Bir paragraftaki ana düşünce nerede bulunabilir?",
     "options": [
       "Başta, ortada veya sonda",
-      "Yalnız ortada",
+      "Yalnız ortada, yalnızca ortada",
       "Yalnız sonda",
       "Yok",
       "Yalnız başta"
@@ -55163,7 +55163,7 @@
       "Edat",
       "Yalnız zamir",
       "Yalnız isim",
-      "Yalnız bağlaç",
+      "Yalnız bağlaç, yalnızca bağlaç",
       "Fiil, sıfat veya zarfı"
     ],
     "answer": 4,
@@ -56782,7 +56782,7 @@
     "options": [
       "Yüklem",
       "Tümleç",
-      "Zarf tümleci",
+      "Zarf tümleci, zarf tümleci olur",
       "Özne",
       "Belirtili nesne"
     ],
@@ -58596,7 +58596,7 @@
     "q": "Polisiye romana örnek özellik hangisidir?",
     "options": [
       "Suç ve çözüm odaklı olması",
-      "Gezi yazısı olması",
+      "Gezi yazısı olması, gezi yazısı",
       "Tarih anlatması",
       "Şiirsel olması",
       "Aşk konulu olması"
@@ -58701,7 +58701,7 @@
     "q": "Kaside hangi amaçla yazılır?",
     "options": [
       "Aşk",
-      "Özlem",
+      "Özlem (özlem duyma)",
       "Doğa",
       "Dua",
       "Övgü ve yergi"
@@ -59288,7 +59288,7 @@
       "Bilgi verici metinlerde",
       "Masallarda",
       "Hikayelerde",
-      "Destanlarda",
+      "Destanlarda, destan içinde",
       "Şiirlerde"
     ],
     "answer": 0,
@@ -59888,7 +59888,7 @@
       "Sessiz",
       "Yapım eki",
       "Çekim eki",
-      "Kök harfi",
+      "Kök harfi, kök harfi olur",
       "Kaynaştırma harfi"
     ],
     "answer": 4,
@@ -61387,7 +61387,7 @@
     "options": [
       "Tanımlama",
       "İki kavram arasındaki benzerlik ve farkları gösterme",
-      "Örneklendirme",
+      "Örneklendirme, örnek verme yoluyla, örnekler vererek, örnek, örnek verme yoluyla, örnekler vererek",
       "Öyküleme",
       "Betimleme"
     ],
@@ -62586,7 +62586,7 @@
     "q": "Aşağıdaki cümlelerin hangisinde sıfat fiil vardır?",
     "options": [
       "Kitap okumuşum.",
-      "Kitap okuyacağım.",
+      "Kitap okuyacağım, okuyacağım.",
       "Kitap okurum.",
       "Okuduğum kitap kalındı.",
       "Kitap okudum."
@@ -63591,7 +63591,7 @@
     "q": "Memduh Şevket Esendal'ın ünlü romanı hangisidir?",
     "options": [
       "Ayaşlı ile Kiracıları",
-      "Vassaf Bey",
+      "Vassaf Bey adlı bir roman",
       "Koca Konak",
       "Yaban",
       "Miras"
@@ -65064,7 +65064,7 @@
       "Vurgu için",
       "Özne için",
       "Açıklama yapmak için",
-      "Sıralama için"
+      "Sıralama için, sıralama amacıyla"
     ],
     "answer": 3,
     "explanation": "Kendisinden sonra açıklama gelir."
@@ -65557,7 +65557,7 @@
     "options": [
       "Zaman kazandırır",
       "Metni uzatır",
-      "Konuyu değiştirir",
+      "Konuyu değiştirir, konu değiştirir",
       "Yer kaplar",
       "Cümleleri birbirine bağlar"
     ],
@@ -69114,7 +69114,7 @@
       "Hava karardı, yağmur yağacak.",
       "Hava güzeldi.",
       "Yağmur yağdı.",
-      "Hava karardı."
+      "Hava karardı, hava karardı ve karardı"
     ],
     "answer": 1,
     "explanation": "Sonuca ulaşılır."
@@ -72128,7 +72128,7 @@
       "Boşuna uğraşmak.",
       "İşe yaramaz iş.",
       "Mayalamak.",
-      "Göle maya atmak.",
+      "Göle maya atmak, göle maya",
       "Sonuçsuz iş yapmak."
     ],
     "answer": 4,
@@ -72680,7 +72680,7 @@
     "topic": "Türkçe",
     "q": "Gereklilik kipi hangi eklerle yapılır?",
     "options": [
-      "-di, -mış",
+      "-di, -mış, -di eki",
       "-meli, -malı",
       "-iyor",
       "-ecek",
@@ -74244,7 +74244,7 @@
       "Ömürlük yazı",
       "Günü gününe yazılan yazı",
       "Yıllık yazı",
-      "Haftalık yazı"
+      "Haftalık yazı, haftalık olan"
     ],
     "answer": 2,
     "explanation": "Tarih atılır."
@@ -74588,7 +74588,7 @@
       "İşin bitmediği fiil",
       "İşin tekrarlandığı fiil",
       "İşi yapanın belirsiz olduğu fiil",
-      "İşi yapanın belli olduğu fiil",
+      "İşi yapanın belli olduğu fiil, yapan belli",
       "İşin yapılmadığı fiil"
     ],
     "answer": 2,
@@ -74886,7 +74886,7 @@
     "q": "Cümlede çelişki nedir?",
     "options": [
       "Aynı yargılar",
-      "Birbiriyle uyuşan yargılar",
+      "Birbiriyle uyuşan yargılar, uyuşan",
       "Farklı yargılar",
       "Benzer yargılar",
       "Birbiriyle uyuşmayan yargılar"
@@ -75171,7 +75171,7 @@
     "q": "Hikâyede olay örgüsü nedir?",
     "options": [
       "Mekânın tasviri",
-      "Kişilerin tanıtılması",
+      "Kişilerin tanıtılması, kişiler tanıtılır",
       "Olayların birbirine bağlanması",
       "Zamanın belirtilmesi",
       "Anlatıcının seçimi"
@@ -75353,7 +75353,7 @@
       "Sonun belirsiz bırakılması",
       "Sonun kapalı bırakılması",
       "Sonun açık bırakılması",
-      "Sonun mutsuz bırakılması",
+      "Sonun mutsuz bırakılması, mutsuz son",
       "Sonun mutlu bırakılması"
     ],
     "answer": 0,
