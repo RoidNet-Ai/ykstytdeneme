@@ -29,7 +29,8 @@ workflows:
           rm -rf "$SHOTS"; mkdir -p "$SHOTS"
           PHONE=$(xcrun simctl list devices available | grep -E "iPhone [0-9]+ Pro Max" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
           PAD=$(xcrun simctl list devices available | grep -E "iPad Pro 13" | tail -1 | sed -E 's/^ *(.*) \(([0-9A-F-]{36})\).*/\2/')
-          echo "phone=$PHONE pad=$PAD locales=$SHOT_LOCALES devices=$SHOT_DEVICES"
+          PKG_ID=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
+          echo "phone=$PHONE pad=$PAD locales=$SHOT_LOCALES devices=$SHOT_DEVICES pkg=$PKG_ID"
           # The capture rule is one script, shared by every repo and pinned by its
           # sha256 in test/capture_rule_test.dart. Do not inline a copy here.
           . scripts/capture_done.sh
@@ -48,20 +49,47 @@ workflows:
               xcrun simctl boot "$UDID" || true
               sleep 40
               DIR="$SHOTS/${kind}_${LANG_CODE}"
+              # The runner's own teardown is what hangs on this project, so the
+              # set on disk decides and the runner is ended as soon as the walker
+              # says its frames are flushed. Same contract as the GH workflow, see
+              # tool/capture_contract.md rule 5.
+              capture_run() {
+                local log="$DIR.log" pid waited=0
+                : > "$log"
+                perl -e "alarm $CAPTURE_ALARM_SECONDS; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" \
+                  --dart-define=SHOT_DIR="$DIR" \
+                  --dart-define=SHOT_LANG="$LANG_CODE" \
+                  --dart-define=FIREBASE_ENABLED=false > "$log" 2>&1 &
+                pid=$!
+                while kill -0 "$pid" 2>/dev/null; do
+                  if grep -q "FLUSH ok" "$log"; then
+                    sleep 10
+                    kill -9 "$pid" 2>/dev/null || true
+                    pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
+                    break
+                  fi
+                  if [ "$waited" -ge "$CAPTURE_ALARM_SECONDS" ]; then
+                    echo "::warning::the capture hit its ${CAPTURE_ALARM_SECONDS}s limit without flushing"
+                    kill -9 "$pid" 2>/dev/null || true
+                    pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
+                    break
+                  fi
+                  sleep 5
+                  waited=$((waited + 5))
+                done
+                wait "$pid" 2>/dev/null || true
+                xcrun simctl terminate "$UDID" "$PKG_ID" 2>/dev/null || true
+                tail -40 "$log" || true
+              }
               attempt=0
               while [ "$attempt" -lt 2 ]; do
                 attempt=$((attempt + 1))
-                if perl -e "alarm $CAPTURE_ALARM_SECONDS; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" \
-                  --dart-define=SHOT_DIR="$DIR" \
-                  --dart-define=SHOT_LANG="$LANG_CODE" \
-                  --dart-define=FIREBASE_ENABLED=false; then
-                  break
-                fi
-                if capture_done "$DIR"; then
-                  echo "::warning::flutter test exited non-zero for $kind $LANG_CODE after a complete capture; keeping the set the walker wrote"
-                  break
-                fi
-                echo "::warning::capture attempt $attempt of 2 failed for $kind $LANG_CODE"
+                # A manifest from an earlier attempt would read as a finished set
+                # the moment the runner starts, so each attempt starts empty.
+                rm -rf "$DIR"; mkdir -p "$DIR"
+                capture_run
+                if capture_done "$DIR"; then break; fi
+                echo "::warning::capture attempt $attempt of 2 produced no complete set for $kind $LANG_CODE"
                 sleep 15
               done
               if ! capture_done "$DIR"; then
