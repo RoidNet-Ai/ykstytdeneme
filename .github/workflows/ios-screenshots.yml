@@ -10,6 +10,12 @@ on:
       device:
         description: both, phone or pad
         default: both
+      write_table:
+        description: "0 or 1. 1 records this run's frames as the screen table for
+          its device kind, which is how a kind is seeded. Leave it 0 for a run that
+          compares: a comparison whose baseline is written by the thing it compares
+          is not a comparison."
+        default: "0"
 jobs:
   shots:
     runs-on: macos-latest
@@ -116,6 +122,10 @@ jobs:
           VERIFY_REPORT: tool/verify_report.txt
           CAPTURE_OUTCOME: ${{ steps.capture.outcome }}
           OPTIONAL_IDS: "cta detail answer results"
+          # Empty when the input is not set, and the verifier reads an empty or
+          # absent WRITE_TABLE as 0, so a dispatch that ignores this input records
+          # nothing.
+          WRITE_TABLE: ${{ github.event.inputs.write_table }}
         run: |
           PKG=$(grep -hoE 'applicationId[[:space:]]*=?[[:space:]]*"[^"]+"' android/app/build.gradle android/app/build.gradle.kts 2>/dev/null | head -1 | sed -E 's/.*"([^"]+)".*/\1/')
           if [ -z "$PKG" ]; then echo "::error::could not read applicationId from the app's gradle file"; exit 1; fi
