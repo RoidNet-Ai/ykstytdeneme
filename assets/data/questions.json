@@ -234,7 +234,7 @@
       "Hafif düzeyde olduğunda odaklanmayı artırabilir.",
       "Hiç hissedilmemesi gerekir.",
       "Her durumda başarıyı düşürür.",
-      "Yalnızca öğrencilerde görülür."
+      "Yalnızca öğrencilerde görülür, yalnızca öğrenci olur"
     ],
     "answer": 1,
     "explanation": "Metinde “hafif bir heyecan odaklanmayı artırabilir” denir. Diğer seçenekler metinle çelişir veya metinde yer almaz."
@@ -1823,7 +1823,7 @@
       "Sürekli yolculuk yapan kişileri",
       "Uzun yolları tercih edenleri",
       "Başarıyı bitmiş bir durum olarak görmeyi",
-      "Başarısız olan insanların hâlini",
+      "Başarısız olan insanların hâlini, başarısızlar",
       "Varış noktasında yaşayanları"
     ],
     "answer": 2,
@@ -2333,7 +2333,7 @@
       "Yarın sınav var.",
       "Bu akşam eve gitmeyeceğiz.",
       "Kitabı okudum.",
-      "Bu akşam eve gideceğiz.",
+      "Bu akşam eve gideceğiz, eve gideceğiz.",
       "Okula gidiyoruz."
     ],
     "answer": 1,
@@ -2784,7 +2784,7 @@
       "Örnekleme",
       "Amaç-sonuç",
       "Karşılaştırma",
-      "Neden-sonuç"
+      "Neden-sonuç, neden sonuç"
     ],
     "answer": 3,
     "explanation": "“-den daha” kalıbı iki kişiyi hızlıları açısından kıyaslar."
@@ -4970,7 +4970,7 @@
     "topic": "Dil Bilgisi",
     "q": "Aşağıdakilerden hangisi fiilimsi (eylemsi) içerir?",
     "options": [
-      "Çocuk ağladı.",
+      "Çocuk ağladı, çocuk ağlıyor.",
       "O geldi.",
       "Hava güzel.",
       "Ali evde.",
@@ -6128,7 +6128,7 @@
       "Soru zamiri",
       "Belgisiz zamir",
       "Kişi zamiri",
-      "İşaret zamiri",
+      "İşaret zamiri, işaret",
       "Sıfat"
     ],
     "answer": 1,
@@ -8289,7 +8289,7 @@
       "Ali sordu.",
       "Ali okudu.",
       "Ali geldi.",
-      "Ali eve gitti."
+      "Ali eve gitti, Ali gitti."
     ],
     "answer": 0,
     "explanation": "Aktarma vardır."
@@ -8799,7 +8799,7 @@
       "Coğrafya",
       "Tarih",
       "Ders (ahlak) verme",
-      "Matematik"
+      "Matematik (matematik)"
     ],
     "answer": 3,
     "explanation": "Fabllarda hayvanlar insan gibi konuşur ve davranır. Amaç, okura bir ders (ahlak) vermektir."
@@ -9474,7 +9474,7 @@
       "Kişi",
       "Soru",
       "İşaret",
-      "Belgisiz"
+      "Belgisiz, belgisiz zamir"
     ],
     "answer": 0,
     "explanation": "Kendi, kendisi."
@@ -10208,7 +10208,7 @@
       "Kaybolmak",
       "Değerini kaybetmek",
       "Uyumak",
-      "Hasta olmak",
+      "Hasta olmak, hastalanmak",
       "Ağlamak"
     ],
     "answer": 1,
@@ -13523,7 +13523,7 @@
       "Oyun oynamak",
       "Daha iyisi her zaman vardır",
       "El yıkamak",
-      "Tek başına başarmak",
+      "Tek başına başarmak, tek başına",
       "Eli güçlü olmak"
     ],
     "answer": 1,
@@ -16419,7 +16419,7 @@
       "Geniş zaman",
       "Şimdiki zaman",
       "Gelecek zaman",
-      "Görülen geçmiş zaman"
+      "Görülen geçmiş zaman, görülen geçmiş"
     ],
     "answer": 0,
     "explanation": "-mış öğrenilen geçmişi bildirir."
@@ -17225,7 +17225,7 @@
     "topic": "Türkçe",
     "q": "\"Parabol\" sözcüğü hangi alanın terimidir?",
     "options": [
-      "Hukuk",
+      "Hukuk (hukuk dersi)",
       "Matematik",
       "Müzik",
       "Spor",
@@ -18952,7 +18952,7 @@
     "options": [
       "Edat",
       "Bağlaç",
-      "Sıfat",
+      "Sıfat (ön ad)",
       "Zamir",
       "Zarf"
     ],
@@ -20271,7 +20271,7 @@
     "q": "'Gelecek' sözcüğünün eş anlamlısı hangisidir?",
     "options": [
       "Şimdi",
-      "Geçmiş",
+      "Geçmiş (geçmiş zaman)",
       "İstikbal",
       "An",
       "Dün"
@@ -21969,7 +21969,7 @@
       "yok",
       "Ayşe'yi",
       "çok",
-      "Mehmet"
+      "Mehmet (Mehmet adı)"
     ],
     "answer": 2,
     "explanation": "Belirtili nesnedir."
@@ -24727,7 +24727,7 @@
     "options": [
       "Nokta",
       "Tırnak",
-      "Soru işareti",
+      "Soru işareti (? işareti)",
       "Ünlem",
       "Noktalı virgül"
     ],
@@ -25389,7 +25389,7 @@
       "Mecaz",
       "Temel anlam",
       "Deyim",
-      "Yan anlam"
+      "Yan anlam, yan anlam"
     ],
     "answer": 2,
     "explanation": "Bir sözcüğün kök anlamı, onun akla ilk gelen temel anlamıdır."
@@ -25401,7 +25401,7 @@
     "q": "Anlatımda \"betimleme\" nedir?",
     "options": [
       "Sayma",
-      "Olay anlatma",
+      "Olay anlatma, olay anlatma biçimi",
       "Sorma",
       "Öğüt verme",
       "Varlığı özellikleriyle anlatma"
@@ -25642,7 +25642,7 @@
     "options": [
       "Bağlaç",
       "Zarf",
-      "Sıfat",
+      "Sıfat (ön ad)",
       "Zamir",
       "Edat"
     ],
@@ -25808,7 +25808,7 @@
       "Neden",
       "Yer",
       "Pişmanlık/dilek",
-      "Kesinlik",
+      "Kesinlik, kesin olma",
       "Zaman"
     ],
     "answer": 2,
@@ -28508,7 +28508,7 @@
       "Kaçmak",
       "Üstün gelmek",
       "Yürümek",
-      "Kilo vermek",
+      "Kilo vermek, kilo kaybı",
       "Uyumak"
     ],
     "answer": 1,
@@ -28553,7 +28553,7 @@
       "Uyumak",
       "Koşmak",
       "Çevreye uyum sağlamak",
-      "Dans etmek",
+      "Dans etmek, dans etmek fiili",
       "Kaçmak"
     ],
     "answer": 2,
@@ -30068,7 +30068,7 @@
       "Hakikat",
       "Hayal",
       "Yalan",
-      "Masal",
+      "Masal (masal)",
       "Rüya"
     ],
     "answer": 0,
@@ -30144,7 +30144,7 @@
       "Göreli",
       "Tam",
       "Net",
-      "Açık"
+      "Açık (açık olan)"
     ],
     "answer": 1,
     "explanation": "“Mutlak” sözcüğünün zıt anlamlısı “göreli”dir."
@@ -30504,7 +30504,7 @@
       "Kaçmak",
       "Hatır almak",
       "Üzmek",
-      "Kırmak"
+      "Kırmak (kırma)"
     ],
     "answer": 2,
     "explanation": "“Gönlünü yapmak”, hatır almak, gönül almak demektir."
@@ -31071,7 +31071,7 @@
     "q": "\"Karanlık\" sözcüğünün zıt anlamlısı hangisidir?",
     "options": [
       "Gece",
-      "Sessiz",
+      "Sessiz (sessizlik)",
       "Aydınlık",
       "Soğuk",
       "Siyah"
@@ -33816,7 +33816,7 @@
     "q": "Nesneyi bulmak için hangi soru sorulur?",
     "options": [
       "Neyi? Kimi?",
-      "Ne zaman?",
+      "Ne zaman? (zaman sorusu)",
       "Nasıl?",
       "Nereye?",
       "Kim?"
@@ -33834,7 +33834,7 @@
       "Nasıl?",
       "Kim?",
       "Nereye? Kime?",
-      "Nerede?"
+      "Nerede? (bulunma sorusu)"
     ],
     "answer": 3,
     "explanation": "Dolaylı tümleç."
@@ -34265,7 +34265,7 @@
     "topic": "Türkçe",
     "q": "Servet-i Fünun şairlerinden biri kimdir?",
     "options": [
-      "Yahya Kemal",
+      "Yahya Kemal (şair)",
       "Ziya Paşa",
       "Şinasi",
       "Namık Kemal",
@@ -34355,7 +34355,7 @@
     "topic": "Türkçe",
     "q": "'Komşu komşunun külüne muhtaçtır' sözü neyi anlatır?",
     "options": [
-      "Yalnızlığı",
+      "Yalnızlığı, yalnız kalmanın hâli",
       "Bahçeyi",
       "Yangını",
       "Yardımlaşmanın gerekliliğini",
@@ -35677,7 +35677,7 @@
     "options": [
       "Ağır",
       "Beyaz",
-      "Sağlam",
+      "Sağlam (sağlam olan)",
       "Sapasağlam",
       "Yavaş"
     ],
@@ -37702,7 +37702,7 @@
     "options": [
       "Birleşik cümle",
       "Sıralı cümle",
-      "Ünlem cümlesi",
+      "Ünlem cümlesi, ünlem",
       "Basit cümle",
       "Bağlı cümle"
     ],
@@ -38947,7 +38947,7 @@
     "options": [
       "Resimle",
       "Noktalama",
-      "Yalnız başlık",
+      "Yalnız başlık, yalnızca başlık",
       "Ölçü, uyak ve redifle",
       "Yalnız konu"
     ],
@@ -43431,7 +43431,7 @@
     "q": "'Kapıyı' sözcüğü hangi hâl ekini almıştır?",
     "options": [
       "Bulunma",
-      "Tamlayan",
+      "Tamlayan (tamlayan hâli)",
       "Ayrılma",
       "Yönelme",
       "Belirtme hâli"
@@ -44064,7 +44064,7 @@
       "Beyitli şiir",
       "Ölçü ve uyak kuralına bağlı olmayan şiir",
       "Dörtlüklü şiir",
-      "Aruz ölçülü şiir"
+      "Aruz ölçülü şiir, aruz ölçüsüyle yazılmış şiir"
     ],
     "answer": 2,
     "explanation": "Serbest şiir, ölçü ve uyak kurallarına bağlı olmadan yazılan şiirdir."
@@ -44978,7 +44978,7 @@
       "-m",
       "-e",
       "-im",
-      "-l",
+      "-l (-l eki)",
       "-i"
     ],
     "answer": 2,
@@ -45846,7 +45846,7 @@
     "q": "'Annem için aldım.' cümlesinde 'için' neyi bildirir?",
     "options": [
       "Durum",
-      "Neden",
+      "Neden (neden bildiren) (neden)",
       "Amaç veya yarar",
       "Yer",
       "Zaman"
@@ -47482,7 +47482,7 @@
     "options": [
       "çocuk bahçesi",
       "masa lambası",
-      "kırmızı kitap",
+      "kırmızı kitap, kırmızı olan",
       "okul çantası",
       "Ali'nin kitabı"
     ],
@@ -48068,7 +48068,7 @@
       "Kısa şiir",
       "Kafiyeli beyitlerle yazılan uzun şiir",
       "Destan",
-      "Bir şiir bölümü",
+      "Bir şiir bölümü, şiirin bir bölümü olur",
       "Halk türküsü"
     ],
     "answer": 1,
@@ -51411,7 +51411,7 @@
     "q": "Hangisi çoğul eki almış cins isimdir?",
     "options": [
       "Ankara",
-      "kalabalık",
+      "kalabalık (kalabalık)",
       "öğrenciler",
       "sevgi",
       "Ali"
@@ -54744,7 +54744,7 @@
       "Birleşik fiil",
       "İsim",
       "Sıfat",
-      "Türemiş fiil"
+      "Türemiş fiil, türemiş"
     ],
     "answer": 1,
     "explanation": "Kayıp + olmak."
@@ -55133,7 +55133,7 @@
       "Sayı",
       "Belgisiz sıfat",
       "İşaret",
-      "Niteleme",
+      "Niteleme (niteleme sıfatı)",
       "Soru"
     ],
     "answer": 1,
@@ -57174,7 +57174,7 @@
       "Görmek",
       "Uyumak",
       "Koşmak",
-      "Ağlamak"
+      "Ağlamak (ağlama, ağlar)"
     ],
     "answer": 0,
     "explanation": "Yolunu gözlemek."
@@ -57741,7 +57741,7 @@
     "q": "'Kürk Mantolu Madonna' romanının yazarı kimdir?",
     "options": [
       "Peyami Safa",
-      "Orhan Kemal",
+      "Orhan Kemal (romancı)",
       "Yaşar Kemal",
       "Sabahattin Ali",
       "Sait Faik"
@@ -58103,7 +58103,7 @@
       "Kiril",
       "Arap alfabesi",
       "Latin",
-      "Göktürk",
+      "Göktürk (Göktürk alfabesi)",
       "Yunan"
     ],
     "answer": 1,
@@ -58118,7 +58118,7 @@
       "Kiril",
       "Uygur",
       "Latin alfabesi",
-      "Göktürk",
+      "Göktürk (Göktürk alfabesi)",
       "Yunan"
     ],
     "answer": 2,
@@ -58958,7 +58958,7 @@
       "Sanat toplum içindir",
       "Sanat millet içindir",
       "Sanat şahsi ve muhteremdir",
-      "Sanat devlet içindir",
+      "Sanat devlet içindir, devlet içindir",
       "Sanat para içindir"
     ],
     "answer": 2,
@@ -61567,7 +61567,7 @@
     "options": [
       "Umursamamayı",
       "Ölümü",
-      "Canın değerini",
+      "Canın değerini, canın kıymetini",
       "Umudun sürdüğünü",
       "Kesmeyi"
     ],
@@ -61940,7 +61940,7 @@
     "topic": "Türkçe",
     "q": "Cümlede vurgu hangi ögenin söylenişiyle değişebilir?",
     "options": [
-      "Hece sayısı",
+      "Hece sayısı, hece sayısı",
       "Yazım",
       "Noktalama",
       "Harf sayısı",
@@ -63216,7 +63216,7 @@
     "q": "Aruz ölçüsü nedir?",
     "options": [
       "Durak düzeni",
-      "Hece sayısı eşitliği",
+      "Hece sayısı eşitliği, hece sayısı",
       "Kafiye düzeni",
       "Uzun ve kısa hecelerin düzeni",
       "Dize sayısı."
@@ -64250,7 +64250,7 @@
     "topic": "Fiilde Kip",
     "q": "\"Gelir.\" cümlesinde hangi zaman vardır?",
     "options": [
-      "Şimdiki",
+      "Şimdiki (-yor eki)",
       "Şart",
       "Geçmiş",
       "Gelecek",
@@ -64761,7 +64761,7 @@
     "q": "\"Ağaçlar ağlıyordu.\" cümlesinde hangi söz sanatı vardır?",
     "options": [
       "Kişileştirme",
-      "Konuşturma",
+      "Konuşturma, intak sanatı",
       "Benzetme",
       "Kinaye",
       "Abartma"
@@ -65137,7 +65137,7 @@
     "options": [
       "Özne için",
       "Açıklama için",
-      "Sıralama için",
+      "Sıralama için, sıralama amacıyla kullanılır, sıralama, sıralama amacıyla kullanılır",
       "Vurgu için",
       "Özel adın tamlama eki aldığını göstermek için"
     ],
@@ -69758,7 +69758,7 @@
       "Ses",
       "Siz",
       "Kitap",
-      "Söz",
+      "Söz (sözcük)",
       "Saz"
     ],
     "answer": 2,
@@ -70538,7 +70538,7 @@
       "Orhan Veli, Melih Cevdet, Oktay Rifat",
       "İlhan Berk, Edip Cansever, Cemal Süreya",
       "Ziya Paşa, Şinasi, Namık Kemal",
-      "Ahmet Hamdi, Sabahattin Ali, Sait Faik",
+      "Ahmet Hamdi, Sabahattin Ali, Sait Faik, şairler",
       "Nazım Hikmet, Necip Fazıl, Yahya Kemal"
     ],
     "answer": 1,
@@ -70971,7 +70971,7 @@
     "q": "Sürrealizm nedir?",
     "options": [
       "Duyguları yansıtan akım",
-      "İzlenimleri yansıtan akım",
+      "İzlenimleri yansıtan akım, izlenim",
       "Bilinçaltını yansıtan akım",
       "Gerçekleri yansıtan akım",
       "Bilinci yansıtan akım"
@@ -71045,7 +71045,7 @@
     "topic": "Türkçe",
     "q": "Hikâyede düğüm nedir?",
     "options": [
-      "Olayın başlangıcı",
+      "Olayın başlangıcı, olayın başı",
       "Olayın sonu",
       "Olayın ortası",
       "Olayın karmaşıklaştığı bölüm",
@@ -74033,7 +74033,7 @@
       "Bilimsel anlatı",
       "Gerçek olay anlatısı",
       "Olağanüstü ögeler içeren halk anlatısı",
-      "Tarihî olay anlatısı",
+      "Tarihî olay anlatısı, tarihî olay anlatımı",
       "Dini anlatı"
     ],
     "answer": 2,
@@ -75005,7 +75005,7 @@
     "topic": "Türkçe",
     "q": "Cümlede duygu nasıl bulunur?",
     "options": [
-      "Yazarın düşündükleri sorulur.",
+      "Yazarın düşündükleri sorulur, düşünceleri",
       "Yazarın işittikleri sorulur.",
       "Yazarın hissettikleri sorulur.",
       "Yazarın bildikleri sorulur.",
