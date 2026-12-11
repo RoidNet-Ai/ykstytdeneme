@@ -35793,12 +35793,12 @@
     "id": "tr2387",
     "subject": "turkce",
     "topic": "Türkçe",
-    "q": "'Dün akşam (zarf) hava çok soğuktu.' cümlesinin yüklemi hangisidir?",
+    "q": "'Dün akşam hava çok soğuktu.' cümlesinin yüklemi hangisidir?",
     "options": [
       "çok",
       "dün",
       "hava",
-      "akşam",
+      "akşam (zaman zarfı)",
       "soğuktu"
     ],
     "answer": 4,
