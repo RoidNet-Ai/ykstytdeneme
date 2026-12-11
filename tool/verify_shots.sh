@@ -37,6 +37,16 @@ MIN_SHOTS=${MIN_SHOTS:-5}
 MIN_DISTINCT=${MIN_DISTINCT:-5}
 MIN_SCREENS=${MIN_SCREENS:-5}
 TOLERANCE=${TOLERANCE:-1}
+# Surfaces whose pixels carry content a hash must not be allowed to drift on:
+# an answer frame that changed verdict is one frame, and a tolerance of one
+# absorbs exactly that. These ids fail at zero.
+CONTENT_IDS=${CONTENT_IDS:-"answer"}
+is_content() { case " $CONTENT_IDS " in *" $1 "*) return 0 ;; esac; return 1; }
+# A comparison whose baseline is written by the thing it compares is not a
+# comparison. This run may read the table. It may move the baseline only when
+# WRITE_TABLE=1 is passed explicitly, and never in the same invocation that
+# compares against it.
+WRITE_TABLE=${WRITE_TABLE:-0}
 
 # Required screens are the ones every walker reaches on every app, so losing one is
 # a regression. Optional ones depend on what the screen offers (a call-to-action
@@ -122,6 +132,18 @@ BASE_ONCE=$(mktemp)
 
 verify_manifest() {
 
+# Which device kind this set came from: phone_en -> phone, pad_ar -> pad. The
+# table is keyed by id AND kind, because one table cannot serve two layouts: a pad
+# frame is 928x1238 and a phone frame 727x1580, so the pad hash can never equal
+# the phone hash for the same screen and a single table refused every pad set for
+# a reason that had nothing to do with the frames.
+KIND=$(basename "$(dirname "$MANIFEST")")
+case "$KIND" in
+  *_$LANG_CODE) KIND=${KIND%_$LANG_CODE} ;;
+  *_en|*_ar|*_tr) KIND=${KIND%_*} ;;
+esac
+[ -n "$KIND" ] || KIND=phone
+
 # A screen this device's layout cannot honestly produce is recorded in the
 # manifest as not applicable, with the reason, rather than left out silently.
 # Only reasons this guard knows are accepted, a screen cannot be both
@@ -196,7 +218,7 @@ VROWS=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk 'NF>=2' | grep -c . || true)
 if [ "$LANG_CODE" = "en" ] && [ "${VROWS:-0}" -eq 0 ]; then
   # The first English run defines the table, so there is nothing to check its ids
   # against yet. Every later run is checked, including other English runs.
-  echo "no committed screen table yet; this English run defines it"
+  echo "no committed screen table yet for $KIND; this English run defines it"
 else
   KNOWN=$( { grep -v '^#' "$VOCAB" | awk 'NF{print $1}'; for o in $OPTIONAL_IDS; do echo "$o"; done; } | norm_id | sort -u)
   UNKNOWN=$(comm -23 <(echo "$IDS" | norm_id | sort -u) <(echo "$KNOWN"))
@@ -241,7 +263,11 @@ if [ "$LANG_CODE" = "en" ]; then
   # A table with no rows is a first run. One that names another app is refused
   # even when it is empty, so a table copied from another app cannot be reused.
   [ -z "$VPKG0" ] || [ "$VPKG0" = "$PKG" ] || die "$VOCAB belongs to $VPKG0, not $PKG"
-  if [ -f "$VOCAB" ] && [ "${VROWS:-0}" -gt 0 ]; then
+  # Rows for THIS kind. A run that captures a phone and a pad verifies the first
+  # kind, writes its rows, and then meets a table with no rows for the second kind:
+  # that is this kind's first run, not a set of frames whose hashes went missing.
+  KROWS=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF && (NF<3 || $3==K)' | wc -l | tr -d ' ')
+  if [ -f "$VOCAB" ] && [ "${KROWS:-0}" -gt 0 ]; then
     EMIS=0
     OPT_NEW=0
     while read -r f id; do
@@ -252,7 +278,9 @@ if [ "$LANG_CODE" = "en" ]; then
       # are collected.
       case "$f" in -) continue ;; esac
       base=${id%%#*}
-      want=$(grep -v '^#' "$VOCAB" | awk -v I="$base" '$1==I{print $2; exit}')
+      # A row without a third column predates the per-kind table and matches any
+      # kind; a row with one matches only its own.
+      want=$(grep -v '^#' "$VOCAB" | awk -v I="$base" -v K="$KIND" 'NF && $1==I && (NF<3 || $3==K){print $2; exit}')
       if [ -z "$want" ]; then
         # The table names the tab family once, so a tab the app grew is looked up
         # through its family instead of being refused as a screen this app cannot
@@ -271,7 +299,12 @@ if [ "$LANG_CODE" = "en" ]; then
         continue
       fi
       have=$(awk -v F="$(basename "$f")" '$2==F{print $1; exit}' "$TMP/map.txt")
-      [ "$have" = "$want" ] || EMIS=$((EMIS+1))
+      if [ "$have" != "$want" ]; then
+        if is_content "$base"; then
+          die "content frame $base no longer matches the table for $KIND ($have against $want); a content surface gets no tolerance"
+        fi
+        EMIS=$((EMIS+1))
+      fi
     done < "$MANIFEST"
     echo "English frames whose id does not match the committed screen table: $EMIS (tolerance $TOLERANCE); optional screens new to the table: $OPT_NEW"
     [ "$EMIS" -le "$TOLERANCE" ] || die "$EMIS English frames do not match the screen table for the id they claim; the manifest is shuffled or mislabelled"
@@ -283,35 +316,57 @@ if [ "$LANG_CODE" = "en" ]; then
   # Only the required screens are held to this: an optional screen that this run
   # did not reach is not a regression, and the table records what the run walked.
   REQRE=$(echo "$REQUIRED_IDS" | tr ' ' '|')
-  OLDREQ=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk 'NF{print $1}' | norm_id | sort -u | grep -E "^($REQRE)$" || true)
+  OLDREQ=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF && (NF<3 || $3==K){print $1}' | norm_id | sort -u | grep -E "^($REQRE)$" || true)
   if [ -n "$OLDREQ" ]; then
     GONE=$(comm -23 <(echo "$OLDREQ") <(echo "$IDS" | norm_id | sort -u) | tr '\n' ' ')
     for na in $NA_IDS; do GONE=$(echo ${GONE:-} | tr ' ' '\n' | grep -vx "$na" | tr '\n' ' '); done
     [ -z "$(echo ${GONE:-} | tr -d ' ')" ] || die "the capture no longer walks required screens the table records: $GONE; a walker regression must not shrink the table"
   fi
-  if [ -s "$BASE_ONCE" ]; then
-    echo "the first capture set already wrote $BASELINE and $VOCAB; leaving them alone"
+  # Each device kind writes its own rows, once. A run that captures a phone and a
+  # pad therefore records both, and a later run of either kind is compared against
+  # its own rows instead of the other layout's.
+  if [ "$WRITE_TABLE" != "1" ]; then
+    echo "comparison only: WRITE_TABLE is not 1, so this run recorded no $KIND rows; dispatch a run with WRITE_TABLE=1 to move the table"
+  elif [ -s "$BASE_ONCE.$KIND" ]; then
+    echo "the $KIND set already wrote its rows to $BASELINE and $VOCAB; leaving them alone"
   else
-  : > "$BASE_ONCE"
+  : > "$BASE_ONCE.$KIND"
+  if [ ! -s "$BASELINE" ]; then
   {
     echo "# Coarse 16x16 hashes of the English capture frames."
     echo "# package: $PKG"
     echo "# Written by tool/verify_shots.sh. Commit it so a non-English pass can be checked."
-    awk '{print $1}' "$TMP/map.txt" | sort -u
   } > "$BASELINE"
+  fi
+  awk '{print $1}' "$TMP/map.txt" | sort -u >> "$BASELINE"
+  # A later run of the same kind must not grow the file: keep the header and one
+  # row per hash.
+  { grep '^#' "$BASELINE" || true; grep -v '^#' "$BASELINE" | sort -u; } > "$TMP/b.new" \
+    && mv "$TMP/b.new" "$BASELINE"
+  if [ ! -s "$VOCAB" ]; then
   {
-    echo "# Screens this capture walks, with the coarse hash each one produces."
+    echo "# Screens this capture walks, with the coarse hash each one produces and the"
+    echo "# device kind it came from."
     echo "# package: $PKG"
     echo "# Written by tool/verify_shots.sh on an English run. English manifests are checked"
-    echo "# against it. Translated frames are not: different text and a mirrored layout change"
-    echo "# the pixels, so a comparison with this table would refuse every translated pass."
+    echo "# against the rows for their own kind. Translated frames are not: different text"
+    echo "# and a mirrored layout change the pixels, so a comparison with this table would"
+    echo "# refuse every translated pass."
+  } > "$VOCAB"
+  fi
+  { grep '^#' "$VOCAB" || true
+    grep -v '^#' "$VOCAB" | awk -v K="$KIND" 'NF && !(NF>=3 && $3==K)'
+  } > "$TMP/v.keep" && mv "$TMP/v.keep" "$VOCAB"
+  {
     while read -r f id; do
       [ -n "${id:-}" ] || continue
       h=$(awk -v F="$(basename "$f")" '$2==F{print $1; exit}' "$TMP/map.txt")
-      [ -n "$h" ] && echo "${id%%#*} $h"
+      [ -n "$h" ] && echo "${id%%#*} $h $KIND"
     done < "$MANIFEST" | sort -u
-  } > "$VOCAB"
-  echo "wrote $BASELINE ($(grep -vc '^#' "$BASELINE") hashes) and $VOCAB"
+  } >> "$VOCAB"
+  { grep '^#' "$VOCAB" || true; grep -v '^#' "$VOCAB" | sort -u; } > "$TMP/v.new" \
+    && mv "$TMP/v.new" "$VOCAB"
+  echo "wrote $KIND rows to $BASELINE ($(grep -vc '^#' "$BASELINE") hashes) and $VOCAB"
   fi
   return 0
 fi
