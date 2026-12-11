@@ -37,14 +37,31 @@
 # self-exit inside the test body, which turned a complete capture into "0 tests
 # passed": the instrument was describing something other than the capture.
 #
-# The stall rule
-# --------------
+# The stall rule, and when it is armed
+# ------------------------------------
 # Every screen prints a line, so a runner that has printed nothing new for
 # STALL_SECONDS is not walking. A total-time cap cannot do this job: it is either
 # shorter than a cold build (which is how a 900-second alarm killed four of eight
 # shots on a real pass) or too long to catch a hang. The ceiling is a backstop
 # far above any honest run, and it prints a different line and a different status
 # so the two failures never share one code.
+#
+# The silence rule is armed by the walker's first frame line and not before.
+# Before the first "SHOT n <screen>", silence is compiling, and a fixed number
+# there is a stopwatch wearing a stall detector's clothes: it is right for the
+# machine it was measured on and wrong for an uncached one, and when it is wrong
+# it reports a stall on a build that was working. Only the ceiling bounds the
+# build.
+#
+# The number, measured rather than picked: in a real cold-build log (kpssales,
+# build 6b1b25db3fd575f61bd3da0a) the longest honest silence is
+# "Running Xcode build..." to "Xcode build done. 321.8s" - 322 seconds with
+# nothing in between. The Swift Package fetch is not silent, it prints one
+# "Fetching from <repo>..." line per package (18 of them), so it keeps the log
+# moving. STALL_SECONDS=600 against a 322-second worst honest silence is margin,
+# not a round number somebody liked: do not raise it for safety or lower it for
+# speed without re-measuring, because after the first frame the five minutes are
+# what catches a walk that has stopped.
 #
 # Exit status describes the capture:
 #   0  the walker flushed; the frames are on disk
@@ -53,12 +70,14 @@
 #   4  killed: the hard ceiling was reached without a flush
 #   2  usage error
 #
-# The selftest, `--selftest`, proves four cases and prints one line when they all
+# The selftest, `--selftest`, proves five cases and prints one line when they all
 # hold: (1) a stub that flushes and then hangs in its teardown is ended on the
-# flush and returns 0; (2) a stub that prints one line and goes silent is killed
-# by the stall rule and returns 3; (3) a stub that dies without flushing returns
-# 1; (4) a stale frame and manifest from an earlier attempt do not survive the
-# start of the next one.
+# flush and returns 0; (2) a stub that prints a frame and goes silent is killed by
+# the stall rule and returns 3; (3) a stub that dies without flushing returns 1;
+# (4) a stale frame and manifest from an earlier attempt do not survive the start
+# of the next one; (5) a stub that is silent from the start and never prints a
+# frame is ended by the ceiling and returns 4, because the silence rule is not
+# armed until a frame has been written.
 #
 # Env: STALL_SECONDS (default 300), CEILING_SECONDS (default 2400),
 #      CAPTURE_CMD (default "flutter test"; selftest sets "bash").
@@ -95,6 +114,7 @@ capture_run() {
   start=$(date +%s)
   last_change=$start
   last_size=0
+  armed=0
   while kill -0 "$pid" 2>/dev/null; do
     sleep 5
     now=$(date +%s)
@@ -112,7 +132,14 @@ capture_run() {
       last_size=$size
       last_change=$now
     fi
-    if [ $((now - last_change)) -ge "$STALL_SECONDS" ]; then
+    # Armed by the walker's first frame line. Before it, silence is the build and
+    # only the ceiling applies; a stall reported during a working build throws
+    # away a run that had not started walking yet.
+    if [ "$armed" -eq 0 ] && grep -qE '(^| )SHOT [0-9]+ ' "$log"; then
+      armed=1
+      last_change=$now
+    fi
+    if [ "$armed" -eq 1 ] && [ $((now - last_change)) -ge "$STALL_SECONDS" ]; then
       echo "capture_run: no new output for ${STALL_SECONDS}s, so the walk is not walking; killing the runner" >&2
       kill -9 "$pid" 2>/dev/null || true
       pkill -9 -f "$test" 2>/dev/null || true
@@ -156,7 +183,10 @@ _selftest() {
   [ "$code" -eq 0 ] || { echo "selftest: a flushed walk returned $code, wanted 0"; rc=1; }
   grep -q "the frames are the capture" "$tmp/a.out" || { echo "selftest: no flush verdict"; rc=1; }
 
-  # 2. A walk that prints one line and stops: the stall rule, not the ceiling.
+  # 2. A walk that prints a frame and then stops: the stall rule, not the
+  # ceiling. The "SHOT 1 main" line is what arms the rule, so do not remove it
+  # while tidying this case - without it the stub is indistinguishable from a
+  # build that has not started walking and this would prove case 5 instead.
   stub="$tmp/stall.sh"
   printf '%s\n' '#!/bin/bash' 'echo "SHOT 1 main"' 'sleep 600' > "$stub"
   chmod +x "$stub"
@@ -181,6 +211,17 @@ _selftest() {
   CAPTURE_CMD=bash STALL_SECONDS=10 CEILING_SECONDS=120 \
     capture_run "$tmp/d" fake-udid en "$stub" > "$tmp/d.out" 2>&1
   [ -f "$tmp/d/01.png" ] && { echo "selftest: an earlier attempt's frames survived"; rc=1; }
+
+  # 5. A run that never prints a frame is a build, not a stalled walk: the
+  # silence rule is unarmed until the first SHOT line, so the ceiling ends it.
+  stub="$tmp/quiet.sh"
+  printf '%s\n' '#!/bin/bash' 'sleep 600' > "$stub"
+  chmod +x "$stub"
+  CAPTURE_CMD=bash STALL_SECONDS=5 CEILING_SECONDS=15 \
+    capture_run "$tmp/e" fake-udid en "$stub" > "$tmp/e.out" 2>&1
+  code=$?
+  [ "$code" -eq 4 ] || { echo "selftest: a run that never printed a frame returned $code, wanted 4 (the ceiling)"; rc=1; }
+  grep -q "ceiling reached without a flush" "$tmp/e.out" || { echo "selftest: no ceiling line for a silent build"; rc=1; }
 
   rm -rf "$tmp"
   [ "$rc" -eq 0 ] && echo "capture_run.sh selftest ok"
