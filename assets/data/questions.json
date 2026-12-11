@@ -206738,11 +206738,11 @@
       "Edirne",
       "Kırklareli",
       "Tekirdağ",
-      "661-750",
+      "Kocaeli",
       "Çanakkale"
     ],
     "answer": 0,
-    "explanation": "Türkiye'nin en batı ili Edirne'dir; Meriç havzası Trakya'da yer alır."
+    "explanation": "Türkiye'nin en batı ili Edirne'dir; Meriç havzası Trakya'da yer alır. Kocaeli, Kırklareli, Tekirdağ ve Çanakkale Edirne'den doğudadır."
   },
   {
     "id": "sb5242",
@@ -211061,8 +211061,8 @@
       "Tansu Çiller",
       "Türkan Akyol"
     ],
-    "answer": 1,
-    "explanation": "Yaygın bilgi kaynaklarına göre Türkiye'nin ilk kadın üniversite rektörü Türkan Saylan'dır; tıp profesörü ve ÇYDD kurucusudur."
+    "answer": 4,
+    "explanation": "Türkiye'nin ilk kadın üniversite rektörü Türkan Akyol'dur: 1981'de Ankara Üniversitesi rektörü oldu, ardından ilk kadın bakan olarak görev yaptı. Türkan Saylan tıp profesörü ve ÇYDD kurucusudur, rektörlük yapmamıştır."
   },
   {
     "id": "sb5530",
