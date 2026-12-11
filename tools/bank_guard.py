@@ -18,6 +18,7 @@ decisions a person makes in the committed bank, not a builder makes by overwriti
 """
 import json
 import os
+import re
 import sys
 
 TEXT_KEYS = ('q', 'question', 'text', 'prompt')
@@ -73,3 +74,54 @@ def guard(path, built):
     lines.append('  The bank was not written. A shipped question is what a student has seen: '
                  'either make the builder emit it, or give the built question a new id.')
     raise SystemExit('\n'.join(lines))
+
+def _split_id(i):
+    m = re.match(r'^(.*?)([0-9]+)$', i or '')
+    return (m.group(1), m.group(2)) if m else (i or 'q', '')
+
+
+def stable_ids(path, questions):
+    """Give each built question the id the committed bank already uses for that exact
+    question text. A question the bank does not have keeps a fresh id above the highest
+    number that bank uses for its prefix. Ids are never reused for different text.
+
+    What it proves: a question inserted or removed upstream cannot renumber the questions
+    that already shipped, because an id follows the question's text, not its position.
+    What it cannot prove: that the text is right, or that a fresh id is good content.
+    """
+    qs = _questions(questions)
+    if not qs or not os.path.exists(path):
+        return qs
+    with open(path, encoding='utf-8') as f:
+        committed = _questions(json.load(f))
+    prior = {}
+    used = set()
+    for q in committed:
+        i = str(_pick(q, ID_KEYS))
+        used.add(i)
+        prior.setdefault(_pick(q, TEXT_KEYS), []).append(i)
+    for q in qs:
+        t = _pick(q, TEXT_KEYS)
+        cands = prior.get(t)
+        if cands:
+            q['id'] = cands.pop(0)
+            continue
+        prefix, digits = _split_id(str(_pick(q, ID_KEYS)))
+        nums = [int(d) for i in used for p, d in [_split_id(i)] if p == prefix and d]
+        n = (max(nums) if nums else 0) + 1
+        while f'{prefix}{n}' in used:
+            n += 1
+        q['id'] = f'{prefix}{n}'
+        used.add(q['id'])
+    # A shipped question the build no longer emits is kept, not dropped: the bank is what
+    # a student has seen. It is named on stderr so a removal upstream is visible in the
+    # build log rather than silently deleting a question.
+    claimed = {str(_pick(q, ID_KEYS)) for q in qs}
+    kept = [q for q in committed if str(_pick(q, ID_KEYS)) not in claimed
+            and _pick(q, TEXT_KEYS) not in {_pick(x, TEXT_KEYS) for x in qs}]
+    if kept:
+        print('bank_guard: preserving %d shipped question(s) the build no longer emits: %s'
+              % (len(kept), ', '.join(str(_pick(q, ID_KEYS)) for q in kept[:SHOW])
+                 + (' ...' if len(kept) > SHOW else '')), file=sys.stderr)
+        qs.extend(kept)
+    return qs
