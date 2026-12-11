@@ -1070,7 +1070,7 @@
     "topic": "Paragraf",
     "q": "Bir toplantıda en çok konuşan kişi, çoğu zaman en çok söz söyleyen değildir. Gerçekten değerli olan, kısa ve yerinde söylenmiş birkaç cümledir. Uzun konuşmak çoğunlukla düşünmeden konuşmanın göstergesidir.\n\nBu parçada yazarın ulaşmak istediği sonuç aşağıdakilerden hangisidir?",
     "options": [
-      "Çok konuşan kişi daha değerli sayılır.",
+      "Çok konuşan kişi daha değerli sayılır, süre değer katar.",
       "Kısa konuşan herkes bilgili sayılır.",
       "Toplantılarda hiç konuşulmamalıdır.",
       "Toplantıların uzun sürmesi gerekir.",
@@ -1494,7 +1494,7 @@
       "Ünlem",
       "Soru",
       "Emir",
-      "Olumlu"
+      "Olumlu (olumlu cümle)"
     ],
     "answer": 0,
     "explanation": "“-meyeceğim” eki cümleyi olumsuz yapar."
@@ -3606,7 +3606,7 @@
     "q": "Aşağıdaki sözcüklerden hangisi türemiş sözcüktür?",
     "options": [
       "Kapı",
-      "Pencere",
+      "Pencere (pencere sözcüğü)",
       "Okul",
       "Defter",
       "Çalışkan"
@@ -4040,7 +4040,7 @@
     "topic": "Sözcükte Anlam",
     "q": "“İçini dökmek” deyiminin anlamı aşağıdakilerden hangisidir?",
     "options": [
-      "Sinirlenip bağırmak",
+      "Sinirlenip bağırmak, bağırıp çağırmak",
       "Su içmek",
       "Derdini anlatıp rahatlamak",
       "Eşyaları boşaltmak",
@@ -5123,7 +5123,7 @@
       "Kişi kendi ortamında değerlidir",
       "Yük taşınmaz",
       "Taşlar kıymetlidir",
-      "Yer değiştirmek zordur",
+      "Yer değiştirmek zordur, yer değişimi zor",
       "Taşlar ağırdır"
     ],
     "answer": 0,
@@ -5165,7 +5165,7 @@
     "topic": "Anlatım",
     "q": "“Kitaplar susuz bir bilgedir.” cümlesinde hangi söz sanatı vardır?",
     "options": [
-      "Konuşturma",
+      "Konuşturma, intak sanatı",
       "Karşıtlık",
       "Zıtlık",
       "Abartma",
@@ -6202,7 +6202,7 @@
     "options": [
       "Kişileştirme",
       "Abartma",
-      "Konuşturma",
+      "Konuşturma, intak sanatı",
       "Benzetme",
       "Karşıtlık"
     ],
@@ -7190,7 +7190,7 @@
     "topic": "Noktalama",
     "q": "Cümlede duygu ve heyecan bildiren sözden sonra ne konur?",
     "options": [
-      "Soru işareti",
+      "Soru işareti (? işareti)",
       "Ünlem işareti",
       "Nokta",
       "Virgül",
@@ -7926,7 +7926,7 @@
     "q": "“Ne okudu ne de yazdı.” cümlesinde ilişki nedir?",
     "options": [
       "Olumsuzluk toplama",
-      "Karşıtlık",
+      "Karşıtlık (karşıt anlam)",
       "Neden",
       "Amaç",
       "Koşul"
@@ -8003,7 +8003,7 @@
       "Koşul",
       "Neden-sonuç",
       "Ekleme",
-      "Amaç-sonuç",
+      "Amaç-sonuç (amaç bildirir)",
       "Karşıtlık"
     ],
     "answer": 1,
@@ -8197,7 +8197,7 @@
     "options": [
       "Benzetme",
       "Kişileştirme",
-      "Konuşturma",
+      "Konuşturma, intak",
       "Abartma",
       "Karşıtlık"
     ],
@@ -11469,7 +11469,7 @@
       "Dönüşlülük zamiri",
       "Kişi zamiri",
       "İşaret zamiri",
-      "Belgisiz zamir"
+      "Belgisiz zamir, belirsizlik"
     ],
     "answer": 1,
     "explanation": "Eylemin kişiye döndüğünü gösterir."
@@ -13794,7 +13794,7 @@
       "Duygu/vurgu",
       "Alıntı",
       "Soru",
-      "Sıralama"
+      "Sıralama, sıraya koyma"
     ],
     "answer": 1,
     "explanation": "Duygu bildirir."
@@ -17094,7 +17094,7 @@
       "Zaman",
       "Koşul",
       "Neden-sonuç",
-      "Karşıtlık"
+      "Karşıtlık (karşıtlık)"
     ],
     "answer": 3,
     "explanation": "Neden bildirir."
@@ -17153,7 +17153,7 @@
       "Karşıtlık",
       "Neden",
       "Amaç",
-      "Ekleme",
+      "Ekleme (ekleme)",
       "Koşul"
     ],
     "answer": 0,
@@ -19521,7 +19521,7 @@
     "q": "'Sıcak' sözcüğü hangi cümlede mecaz anlamdadır?",
     "options": [
       "Sıcak bir karşılama yaptılar.",
-      "Sıcak ekmeği aldı.",
+      "Sıcak ekmeği aldı, ekmek sıcaktı.",
       "Sıcak çay içti.",
       "Sıcak su aktı.",
       "Hava çok sıcaktı."
@@ -21305,7 +21305,7 @@
     "topic": "Sözcük Türü",
     "q": "'Okuyan' sözcüğü 'Okuyan çocuk' tamlamasında hangi türdendir?",
     "options": [
-      "İsim-fiil",
+      "İsim-fiil (ad eylemsi)",
       "Zarf-fiil",
       "İsim",
       "Sıfat-fiil",
@@ -23064,7 +23064,7 @@
       "Koklamak",
       "Uyumak",
       "Gülmek",
-      "Hapşırmak"
+      "Hapşırmak (hapşırık)"
     ],
     "answer": 0,
     "explanation": "Küçümsemek anlamındadır."
@@ -23857,7 +23857,7 @@
     "options": [
       "Ev",
       "Elim",
-      "Hanım",
+      "Hanım (hanım sözcüğü)",
       "Eli",
       "Hanımeli"
     ],
@@ -24502,7 +24502,7 @@
     "options": [
       "a, e, ı, i",
       "f, s, t, k, ç, ş, h, p",
-      "b, c, d, g",
+      "b, c, d, g (yumuşak ünsüzler)",
       "l, m, n, r",
       "ö, ü, o, u"
     ],
@@ -25148,7 +25148,7 @@
       "Uykulu",
       "Çok sevinçli",
       "Çok üzgün",
-      "Çok sinirli",
+      "Çok sinirli, sinirlenmiş",
       "Çok yorgun"
     ],
     "answer": 1,
@@ -26016,7 +26016,7 @@
     "q": "\"Ayağını yorgan göre uzat\" atasözü ne öğütler?",
     "options": [
       "Uyku",
-      "Yürüyüş (spor)",
+      "Yürüyüş (spor, yürüyüş yapmak)",
       "Gelire göre harcama",
       "Çalışma",
       "Soğuk"
@@ -26526,7 +26526,7 @@
     "q": "\"Yapılan iş güzel.\" cümlesinde \"yapılan\" nedir?",
     "options": [
       "Edat",
-      "Zarf-fiil",
+      "Zarf-fiil (ulaç)",
       "İsim-fiil",
       "Zamir",
       "Sıfat-fiil"
@@ -29375,7 +29375,7 @@
     "topic": "Anlam",
     "q": "Paragrafta yardımcı düşünce nedir?",
     "options": [
-      "Dipnot",
+      "Dipnot (sayfa altı notu, dipnot)",
       "Başlık",
       "Sonuç",
       "Ana düşünceyi destekleyen ifade",
@@ -29407,7 +29407,7 @@
     "options": [
       "İkna etmek",
       "Süslemek",
-      "Eğlendirmek",
+      "Eğlendirmek, eğlence",
       "Şaşırtmak",
       "Bilgi vermek"
     ],
@@ -29645,7 +29645,7 @@
     "topic": "Noktalama",
     "q": "Cümlede açıklama yapılacaksa kullanılan işaret hangisidir?",
     "options": [
-      "Virgül",
+      "Virgül (duraklama)",
       "Ünlem",
       "Nokta",
       "Soru",
@@ -30200,7 +30200,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Kitap masanın üstünde.\" cümlesinde yüklem hangisidir?",
     "options": [
-      "masanın (tamlayan)",
+      "masanın (tamlayan, -ın eki)",
       "Kitap",
       "Yok",
       "üstünde (-dir gizli)",
@@ -31595,7 +31595,7 @@
     "topic": "Türkçe",
     "q": "'Dört gözle beklemek' deyimi ne anlama gelir?",
     "options": [
-      "Dikkatle bakmak",
+      "Dikkatle bakmak, gözle takip",
       "Uyumak",
       "Unutmak",
       "Kızmak",
@@ -32439,7 +32439,7 @@
       "İlk cümle",
       "Yazarın okuyucuya vermek istediği temel fikir",
       "Başlık",
-      "Yazarın yaşı, yazarın doğum yılı ve hayatı"
+      "Yazarın yaşı, yazarın doğum yılı ve hayatı ile eserleri"
     ],
     "answer": 2,
     "explanation": "Paragrafta ana düşünce, yazarın okuyucuya vermek istediği temel fikirdir."
@@ -34374,7 +34374,7 @@
       "Zarar gören kişinin temkinli davranmasını",
       "Açlığı",
       "Cesareti",
-      "Yemek yemeyi, yemek kültürünü"
+      "Yemek yemeyi, yemek kültürünü ve sofra adabını"
     ],
     "answer": 1,
     "explanation": "“Sütten ağzı yanan yoğurdu üfleyerek yer”, bir kez zarar gören kişinin temkinli davranmasını anlatır."
@@ -34492,7 +34492,7 @@
     "options": [
       "Başlık",
       "Ana düşünceyi destekleyen fikirler",
-      "Yazarın adı",
+      "Yazarın adı, yazarın ismi ve soyadı bilgisi",
       "Sonuç",
       "Ana fikir"
     ],
@@ -34655,7 +34655,7 @@
     "topic": "Türkçe",
     "q": "'Okuyucu' sözcüğündeki '-cu' eki ne anlam katar?",
     "options": [
-      "Çokluk",
+      "Çokluk (çoğul eki)",
       "Yapan kişi",
       "Zaman",
       "Durum",
@@ -35183,7 +35183,7 @@
       "Hece",
       "Betimleme",
       "Kök",
-      "Ünlü",
+      "Ünlü (ünlü harf)",
       "Ek"
     ],
     "answer": 1,
@@ -35258,7 +35258,7 @@
       "Ağır",
       "Yavaş",
       "Sakin",
-      "Tembel",
+      "Tembel (tembellik)",
       "Süratli"
     ],
     "answer": 4,
@@ -40881,7 +40881,7 @@
     "q": "Yan anlam nedir?",
     "options": [
       "Sözcüğün temel anlamından türeyen diğer anlamı",
-      "Terim anlamı, bilimsel anlam",
+      "Terim anlamı, bilimsel anlam ve bilim dili terimi",
       "Eş anlamı",
       "Zıt anlamı",
       "Mecaz"
@@ -42262,7 +42262,7 @@
     "options": [
       "Saç kesmek",
       "Acele etmek",
-      "Kavga etmek",
+      "Kavga etmek, kavga çıkarmak",
       "Çok titiz davranmak",
       "Bölmek"
     ],
@@ -42279,7 +42279,7 @@
       "Yıkanmak gerekir",
       "Her işin bir bedeli vardır",
       "Hamam sıcaktır",
-      "Terlemek hastalıktır"
+      "Terlemek hastalıktır, terlemek kötüdür"
     ],
     "answer": 2,
     "explanation": "Sonuca katlanılır."
@@ -42293,7 +42293,7 @@
       "El çırpmak",
       "Ses yapmak",
       "Birlik gücü artırır",
-      "Tek kişi yeter",
+      "Tek kişi yeter, tek başına olur",
       "Alkış"
     ],
     "answer": 2,
@@ -42321,7 +42321,7 @@
     "q": "'Komşu komşunun külüne muhtaçtır' atasözü neyi anlatır?",
     "options": [
       "Kül değerli",
-      "Mutfak küçük",
+      "Mutfak küçük, mutfak dar ve kullanışsız",
       "Komşu kötü",
       "İnsanlar birbirine ihtiyaç duyar",
       "Ateş gerekli"
@@ -46476,7 +46476,7 @@
     "q": "Virgül aşağıdakilerden hangisinde kullanılır?",
     "options": [
       "Cümle sonunda",
-      "Alıntı sonunda",
+      "Alıntı sonunda, alıntıdan sonra",
       "Başlık sonunda",
       "Soru sonunda",
       "Sıralı sözcükler arasında"
@@ -47930,7 +47930,7 @@
     "topic": "Türkçe",
     "q": "Bir metinde 'konu' nedir?",
     "options": [
-      "Verilmek istenen ders",
+      "Verilmek istenen ders, ana fikir",
       "Noktalama",
       "Cümle sayısı",
       "Üzerinde konuşulan şey",
@@ -49929,7 +49929,7 @@
       "Abartma",
       "Tezat",
       "Çağrışım",
-      "Benzetme"
+      "Benzetme (teşbih sanatı)"
     ],
     "answer": 0,
     "explanation": "Teşhis. Doğru cevap: Kişileştirme."
@@ -51579,7 +51579,7 @@
       "Geniş",
       "Emir",
       "Duyulan geçmişin hikâyesi",
-      "Şimdiki zaman"
+      "Şimdiki zaman (-yor eki, şimdiki)"
     ],
     "answer": 3,
     "explanation": "-miş + idi. Doğru cevap: Duyulan geçmişin hikâyesi."
@@ -53048,7 +53048,7 @@
       "Sıfat",
       "Özel isim",
       "Topluluk ismi",
-      "Somut tekil",
+      "Somut tekil (tekil ad)",
       "Soyut isim"
     ],
     "answer": 2,
@@ -55175,7 +55175,7 @@
     "topic": "Türkçe",
     "q": "'Çok güzel konuştu.' cümlesinde 'çok' neyi niteler?",
     "options": [
-      "Yükleme",
+      "Yükleme (yüklem olur)",
       "Zarf olan güzel'i",
       "Bağlacı",
       "Özneyi",
@@ -55569,7 +55569,7 @@
       "Dili",
       "Yazarı",
       "Uzunluk ve kapsam",
-      "Konusu"
+      "Konusu (konu, tema)"
     ],
     "answer": 3,
     "explanation": "Roman daha geniştir."
@@ -58089,7 +58089,7 @@
       "İlk Türk alfabesi",
       "Latin alfabesi",
       "Kiril alfabesi",
-      "Uygur sonrası"
+      "Uygur sonrası alfabe"
     ],
     "answer": 1,
     "explanation": "Orhun yazıtları."
@@ -59675,7 +59675,7 @@
     "topic": "Türkçe",
     "q": "'Akıl' sözcüğünde 'aklı' biçiminde hangi ses olayı vardır?",
     "options": [
-      "Kaynaştırma",
+      "Kaynaştırma (kaynaştırma)",
       "Ünlü düşmesi",
       "Benzeşme",
       "Ulama",
@@ -63187,7 +63187,7 @@
     "options": [
       "Şiirin konusu",
       "Dizelerin hece veya durak bakımından düzeni",
-      "Şiirin uzunluğu",
+      "Şiirin uzunluğu, dize sayısı ve kıta sayısı bilgisi",
       "Şiirin başlığı.",
       "Şiirin dili"
     ],
@@ -69054,7 +69054,7 @@
       "Ali okula gitti.",
       "Ali uzundur.",
       "Ahmet kısadır.",
-      "Ali ve Ahmet arkadaştır."
+      "Ali ve Ahmet arkadaştır, arkadaş olmak"
     ],
     "answer": 0,
     "explanation": "İki öge karşılaştırılmış."
@@ -70957,7 +70957,7 @@
     "options": [
       "İç dünyayı abartılı yansıtan akım",
       "Kuralları yansıtan akım",
-      "Dış dünyayı yansıtan akım",
+      "Dış dünyayı yansıtan akım, dış gerçeklik",
       "İzlenimleri yansıtan akım",
       "Gerçekleri yansıtan akım"
     ],
@@ -72230,7 +72230,7 @@
     "topic": "Türkçe",
     "q": "'Ocak ayı karı, şubat ayı boranı' atasözünün anlamı nedir?",
     "options": [
-      "Şubat soğuktur.",
+      "Şubat soğuktur, şubat ayazdır.",
       "Kar yağar.",
       "Kış serttir.",
       "Kış ayları serttir.",
@@ -72292,7 +72292,7 @@
     "options": [
       "Uzun süredir olmayan şeyi yapmak.",
       "Bacak kırmak.",
-      "İmkânsızı başarmak.",
+      "İmkânsızı başarmak, imkânsızı yapmak.",
       "Zor iş yapmak.",
       "Şeytanı kırmak."
     ],
@@ -73792,7 +73792,7 @@
     "options": [
       "Yazarına bakılır.",
       "Kısalığına bakılır.",
-      "Uzunluğuna bakılır.",
+      "Uzunluğuna bakılır, uzunluk ölçülür.",
       "Söz varlığına bakılır.",
       "Tarihine bakılır."
     ],
@@ -74077,7 +74077,7 @@
     "options": [
       "Şiir",
       "Roman",
-      "Sadece nesir anlatı",
+      "Sadece nesir anlatı, düz yazıyla",
       "Sadece nazım anlatı",
       "Nazım ve nesir karışık anlatı"
     ],
@@ -75517,7 +75517,7 @@
     "options": [
       "Sadece büyü",
       "Gerçek ve büyünün iç içe geçmesi",
-      "Sadece gerçek, büyü yok",
+      "Sadece gerçek, büyü ve hayal hiç yok",
       "Sadece rüya",
       "Sadece hayal"
     ],
