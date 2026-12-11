@@ -59,6 +59,13 @@ So: never end the walk with `exit()`. Return normally and let the runner report
 the test. If a run's frames are complete and the step is still red, the exit code
 is the bug to fix, not something to retry around.
 
+The capture step ends the test runner itself as soon as the walker prints
+`FLUSH ok frames=N`: everything after that print is the runner terminating the
+app, and on this project that teardown hangs. One pass printed "1 test passed"
+and sat until the job was cancelled; another had the app exit first, so the
+runner's terminate found nothing to terminate and stalled the same way. The
+flushed frames are the capture, and a run that never flushes is a failed capture.
+
 ## 6. A failed capture is not a set
 
 A failure exits non-zero; the workflow retries once, and a second failure exits

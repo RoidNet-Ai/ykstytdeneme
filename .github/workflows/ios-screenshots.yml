@@ -53,16 +53,46 @@ jobs:
             # The capture rule is one script, shared by every repo and pinned by
             # its sha256 in test/capture_rule_test.dart. Do not inline a copy here.
             . scripts/capture_done.sh
+            # The runner's own teardown is what hangs on this project: one pass
+            # printed "1 test passed" and sat until the job was cancelled, and
+            # another had the app exit first, so the runner's terminate found
+            # nothing to terminate and stalled the same way. So the set on disk
+            # decides, and the runner is ended as soon as the walker says its
+            # frames are flushed. capture_done still decides whether a run counts.
+            capture_run() {
+              local log=/tmp/capture_${kind}.log pid waited=0
+              : > "$log"
+              flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR="$SHOTS" --dart-define=SHOT_LANG=${LANG_CODE} > "$log" 2>&1 &
+              pid=$!
+              while kill -0 "$pid" 2>/dev/null; do
+                if grep -q "FLUSH ok" "$log"; then
+                  sleep 10
+                  kill -9 "$pid" 2>/dev/null || true
+                  pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
+                  break
+                fi
+                if [ "$waited" -ge "$CAPTURE_ALARM_SECONDS" ]; then
+                  echo "::warning::the capture hit its ${CAPTURE_ALARM_SECONDS}s limit without flushing"
+                  kill -9 "$pid" 2>/dev/null || true
+                  pkill -9 -f "integration_test/shots_test.dart" 2>/dev/null || true
+                  break
+                fi
+                sleep 5
+                waited=$((waited + 5))
+              done
+              wait "$pid" 2>/dev/null || true
+              xcrun simctl terminate "$UDID" com.roidnet.ykstytdeneme 2>/dev/null || true
+              tail -40 "$log"
+            }
             attempt=0
             while [ "$attempt" -lt 2 ]; do
               attempt=$((attempt + 1))
-              if perl -e "alarm $CAPTURE_ALARM_SECONDS; exec @ARGV" flutter test integration_test/shots_test.dart -d "$UDID" --dart-define=SHOT_DIR="$SHOTS" --dart-define=SHOT_LANG=${LANG_CODE}; then
-                break
-              fi
-              if capture_done "$SHOTS"; then
-                echo "::warning::flutter test exited non-zero for $kind after a complete capture; keeping the set the walker wrote"
-                break
-              fi
+              # A manifest from an earlier attempt would read as a finished set the
+              # moment the runner starts, so each attempt begins from an empty
+              # directory.
+              rm -rf "$SHOTS"
+              capture_run
+              capture_done "$SHOTS" && break
               echo "::warning::capture attempt $attempt of 2 failed for $kind"
               sleep 15
             done

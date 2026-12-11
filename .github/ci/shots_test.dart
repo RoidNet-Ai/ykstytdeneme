@@ -570,17 +570,14 @@ void main() {
           'name ${missing.length} missing or empty files: ${missing.join(", ")}');
     }
     debugPrint('FLUSH ok frames=$n');
-    // The runner reports the test when this body returns, and then waits for the
-    // app to close. On this project that wait does not end: the ar pass printed
-    // "1 test passed" and then sat for minutes until the step was killed, which
-    // the workflow read as a failed capture, retried on a simulator that still
-    // had the old app on it, and never reached the pad. So the process is ended
-    // deliberately a few seconds after the report: long enough for the runner to
-    // have the result, short enough that it cannot stall the step.
-    //
-    // Exiting inside the body instead is what made a complete capture print
-    // "0 tests passed. No tests were found." and exit 1: the isolate died before
-    // the runner had the result. A capture's exit code describes the capture.
-    Timer(const Duration(seconds: 3), () => exit(0));
+    // The runner reports the test when this body returns, and then terminates the
+    // app itself. On this project that teardown is what hangs: with no exit the
+    // ar pass printed "1 test passed" and then sat until the step was killed, and
+    // with a three-second exit(0) the runner's terminate landed after the app was
+    // already gone ("found nothing to terminate") and the step hung for the rest
+    // of the job. Neither belongs in the walk. The capture step starts this test
+    // and ends it as soon as the log says the frames are flushed, so the body
+    // just returns and lets the frames speak. A capture's exit code describes the
+    // capture, not the runner's teardown.
   });
 }
