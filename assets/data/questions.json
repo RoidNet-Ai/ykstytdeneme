@@ -1657,7 +1657,7 @@
     "options": [
       "Ben “yarın” gelirim.",
       "“Ali” okula gitti.",
-      "Kitap, “masanın” üstündeydi.",
+      "Kitap, “masanın” üstündeydi, kitap masada.",
       "Öğretmen, “Yarın sınav var.” dedi.",
       "Bugün hava “soğuk”."
     ],
@@ -1865,7 +1865,7 @@
     "topic": "Paragraf",
     "q": "Araştırmalar, uykusuz geçen bir gecenin ardından dikkat ve belleğin belirgin biçimde zayıfladığını gösteriyor. Bu nedenle sınav öncesi sabaha kadar çalışmak, çoğu zaman beklenen sonucu vermez.\n\nBu parçadan hangisine ulaşılabilir?",
     "options": [
-      "Sınav öncesinde hiç çalışılmamalıdır",
+      "Sınav öncesinde hiç çalışılmamalıdır, çalışma yok",
       "Dikkat yalnızca sabah yüksektir",
       "Yeterli uyku, sınav başarısını olumlu etkiler",
       "Bellek yaşla birlikte güçlenir",
@@ -2511,7 +2511,7 @@
     "q": "“Rüzgâr, sokak boyunca bütün yaprakları kovaladı.” cümlesinde hangi söz sanatı vardır?",
     "options": [
       "Benzetme",
-      "Konuşturma",
+      "Konuşturma, intak sanatı",
       "Abartma",
       "Kişileştirme",
       "Zıtlık"
@@ -8018,7 +8018,7 @@
       "Açıklama ve aktarma",
       "Ünlem",
       "Sıralama",
-      "Seslenme",
+      "Seslenme, sesleniş, seslenme, sesleniş",
       "Soru"
     ],
     "answer": 0,
@@ -9336,7 +9336,7 @@
     "q": "“Gitmek istedi ama gidemedi.” cümlesinde ilişki nedir?",
     "options": [
       "Amaç",
-      "Ekleme",
+      "Ekleme (ekleme)",
       "Karşıtlık",
       "Koşul",
       "Neden"
@@ -10178,7 +10178,7 @@
       "Erken kalkmayı",
       "Gelirine göre harcama yapmayı",
       "Yatağı toplamayı",
-      "Misafir ağırlamayı",
+      "Misafir ağırlamayı, misafir ağırlamak",
       "Çok çalışmayı"
     ],
     "answer": 1,
@@ -10222,7 +10222,7 @@
     "options": [
       "Duymamak",
       "Dikkatle dinlemek",
-      "Fısıldamak",
+      "Fısıldamak, fısıltıyla konuşmak",
       "Bağırmak",
       "Sağır olmak"
     ],
@@ -11317,7 +11317,7 @@
     "options": [
       "Edat",
       "Sıfat-fiil",
-      "Zarf-fiil",
+      "Zarf-fiil (ulaç)",
       "İsim-fiil",
       "Zamir"
     ],
@@ -13088,7 +13088,7 @@
       "Duygu ve seslenme",
       "Soru",
       "Alıntı",
-      "Açıklama",
+      "Açıklama (açıklama)",
       "Sıralama"
     ],
     "answer": 0,
@@ -14105,7 +14105,7 @@
     "topic": "Türkçe",
     "q": "\"Çocuk, parka koştu.\" cümlesinde öge dizilişi nasıldır?",
     "options": [
-      "Özne - zarf tümleci - nesne",
+      "Özne - zarf tümleci - nesne - yüklem",
       "Yüklem - özne - nesne",
       "Nesne - özne - yüklem",
       "Özne - dolaylı tümleç - yüklem",
@@ -15128,7 +15128,7 @@
       "Uzun olmasına",
       "Metnin tamamını kapsamasına",
       "Süslü olmasına",
-      "Yabancı sözcük içermesine",
+      "Yabancı sözcük içermesine, yabancı sözcük",
       "Yalnızca ilk cümleye"
     ],
     "answer": 1,
@@ -17271,7 +17271,7 @@
     "q": "\"Al\" sözcüğü hangi cümlede renk anlamındadır?",
     "options": [
       "Al bir elbise giydi.",
-      "Sana bir şey al.",
+      "Sana bir şey al, sana al.",
       "Pazardan al.",
       "Eline al.",
       "Kitabı al."
@@ -17871,7 +17871,7 @@
     "q": "Konu ile ana düşünce arasındaki fark nedir?",
     "options": [
       "Konu yazarın adıdır",
-      "Ana düşünce başlıktır",
+      "Ana düşünce başlıktır, başlık ana düşünce yerine geçer sanılır, konu, başlık ana düşünce yerine geçer sanılır",
       "Konu daha uzundur",
       "Konu hakkında ne anlatıldığı, ana düşünce ise ne söylendiğidir",
       "İkisi aynıdır"
@@ -19205,7 +19205,7 @@
     "topic": "Sözcükte Anlam",
     "q": "'Üzüm üzüme baka baka kararır' atasözü ne anlatır?",
     "options": [
-      "Üzüm yetiştirilmeli",
+      "Üzüm yetiştirilmeli, üzüm ekilmeli",
       "Hızlı olunmalı",
       "İnsanlar çevresinden etkilenir",
       "Bağ bozulmalı",
@@ -20105,7 +20105,7 @@
     "topic": "Anlam",
     "q": "'Gözü dönmek' deyimi ne anlama gelir?",
     "options": [
-      "Çok sevinmek",
+      "Çok sevinmek, çok sevinçli olmak",
       "Hasta olmak",
       "Uyumak",
       "Şaşırmak",
@@ -20227,7 +20227,7 @@
     "options": [
       "Kurgu",
       "Hakikat",
-      "Hayal",
+      "Hayal (hayal ürünü)",
       "Rüya",
       "Yalan"
     ],
@@ -22700,7 +22700,7 @@
     "topic": "Sözcük Türü",
     "q": "'Birçoğu geldi.' cümlesinde 'birçoğu' hangi türdendir?",
     "options": [
-      "Bağlaç",
+      "Bağlaç (bağlaç)",
       "Sıfat",
       "Zarf",
       "Belgisiz zamir",
@@ -23465,7 +23465,7 @@
     "topic": "Anlam",
     "q": "\"Gözyaşı\" sözcüğü hangi türdedir?",
     "options": [
-      "Kısaltma",
+      "Kısaltma (kısa biçim)",
       "Türemiş",
       "Birleşik sözcük",
       "Yansıma",
@@ -26138,7 +26138,7 @@
       "1. tekil",
       "3. tekil",
       "2. çoğul",
-      "2. tekil",
+      "2. tekil (sen)",
       "1. çoğul kişi"
     ],
     "answer": 4,
@@ -26495,7 +26495,7 @@
     "topic": "Dil Bilgisi",
     "q": "\"Yaşlı\" sözcüğü \"Yaşlılar geldi.\" cümlesinde nedir?",
     "options": [
-      "Sıfat",
+      "Sıfat (ön ad, sıfat) (ön ad)",
       "Edat",
       "Adlaşmış sıfat",
       "Zarf",
@@ -26783,7 +26783,7 @@
       "Zıt",
       "Yansıma tekrar",
       "Terim",
-      "Sesteş",
+      "Sesteş (sesteş sözcük)",
       "Eş anlam"
     ],
     "answer": 1,
@@ -29303,7 +29303,7 @@
       "Ünsüz yumuşaması",
       "Türeme",
       "Kaynaşma",
-      "Ünlü düşmesi",
+      "Ünlü düşmesi, ünlü düşer",
       "Benzeşme"
     ],
     "answer": 0,
@@ -30470,7 +30470,7 @@
     "topic": "Anlam",
     "q": "\"Aklı başında\" deyimi ne anlama gelir?",
     "options": [
-      "Delirmiş",
+      "Delirmiş (deli)",
       "Uykulu",
       "Sinirli",
       "Üzgün",
@@ -32768,7 +32768,7 @@
       "Uyumak",
       "Bakmak",
       "Korkmak",
-      "Dikkat etmek",
+      "Dikkat etmek, dikkatli olmak",
       "Cesurca atılmak"
     ],
     "answer": 4,
@@ -32918,7 +32918,7 @@
       "İntak",
       "Teşbih",
       "Tezat",
-      "Mübalağa",
+      "Mübalağa (abartma)",
       "Aliterasyon"
     ],
     "answer": 4,
@@ -33020,7 +33020,7 @@
     "topic": "Türkçe",
     "q": "Türk edebiyatında ilk roman olarak kabul edilen eser hangisidir?",
     "options": [
-      "Sinekli Bakkal",
+      "Sinekli Bakkal adlı roman, roman adlı roman",
       "Taaşşuk-ı Talat ve Fitnat",
       "Aşk-ı Memnu",
       "Mai ve Siyah",
@@ -33279,7 +33279,7 @@
       "Çocuk koşuyor.",
       "Ev büyük.",
       "Hava güzel.",
-      "Gül kırmızı."
+      "Gül kırmızı, gül kırmızıdır."
     ],
     "answer": 1,
     "explanation": "“Çocuk koşuyor” cümlesinin yüklemi bir eylemdir; fiil cümlesidir."
@@ -34027,7 +34027,7 @@
     "options": [
       "Ama",
       "Oysa",
-      "Fakat",
+      "Fakat (fakat bağlacı, bağlaç) (fakat bağlacı)",
       "Hatta",
       "'Nedir', 'denir' gibi"
     ],
@@ -34731,7 +34731,7 @@
     "q": "Birleşik fiile örnek hangisidir?",
     "options": [
       "Yapmak",
-      "Gitmek",
+      "Gitmek (gitme)",
       "Yardım etmek",
       "Gelmek",
       "Olmak"
@@ -35664,7 +35664,7 @@
       "Ev",
       "Kalem",
       "Kitabı",
-      "Kitap"
+      "Kitap (kitap sözcüğü)"
     ],
     "answer": 3,
     "explanation": "'Kitabı' sözcüğünde 'p', ünlüyle başlayan ek gelince 'b'ye dönmüştür."
@@ -36683,7 +36683,7 @@
       "Hasta",
       "Fakir",
       "Güçlü",
-      "Mutlu",
+      "Mutlu (mutlu olan kişi) (mutlu olan)",
       "Kafası karışık, dertli"
     ],
     "answer": 4,
@@ -36923,7 +36923,7 @@
       "Ayrılma",
       "Belirtme",
       "Bulunma",
-      "Yönelme",
+      "Yönelme (yönelme hâli)",
       "İlgi"
     ],
     "answer": 1,
@@ -38408,7 +38408,7 @@
       "Ünlü daralması",
       "Ünsüz düşmesi",
       "Kaynaştırma ünsüzü (y)",
-      "Ünsüz yumuşaması",
+      "Ünsüz yumuşaması, yumuşama",
       "Ünlü düşmesi"
     ],
     "answer": 2,
@@ -38422,7 +38422,7 @@
     "options": [
       "Ünsüz benzeşmesi",
       "Ünlü daralması",
-      "Ünsüz yumuşaması",
+      "Ünsüz yumuşaması, yumuşama",
       "Kaynaştırma ünsüzü (s)",
       "Ünlü düşmesi"
     ],
@@ -39246,7 +39246,7 @@
     "q": "'Ağaç yaşken eğilir' atasözü neyi anlatır?",
     "options": [
       "Mevsimleri",
-      "Doğayı korumayı",
+      "Doğayı korumayı, doğayı korumak gerektiğini",
       "Ağaç dikmeyi",
       "Yaşlıları",
       "Eğitimin küçük yaşta verilmesi gerektiğini"
@@ -43610,7 +43610,7 @@
     "topic": "Türkçe",
     "q": "Hangi cümlede nesnel yargı vardır?",
     "options": [
-      "Su çok güzel.",
+      "Su çok güzel, su güzeldir.",
       "Su sıkıcı.",
       "Su tatlı.",
       "Su 100°C'de kaynar.",
@@ -46043,7 +46043,7 @@
       "Çok yorgun",
       "Çok kızgın",
       "Çok yakında",
-      "Çok uzakta",
+      "Çok uzakta, uzak yer",
       "Çok cimri"
     ],
     "answer": 2,
@@ -47962,7 +47962,7 @@
     "options": [
       "Uyak (kafiye)",
       "Dize",
-      "Redif",
+      "Redif (uyak sonrası)",
       "Ölçü",
       "Bent"
     ],
@@ -48216,7 +48216,7 @@
     "q": "Destan hangi tür edebî ürünlerdendir?",
     "options": [
       "Komedi",
-      "Dinî şiir",
+      "Dinî şiir, dinî şiir türü",
       "Aşk şiiri",
       "Deneme",
       "Kahramanlık anlatısı"
@@ -49535,7 +49535,7 @@
     "topic": "Türkçe",
     "q": "'Evde kaldı.' cümlesinde 'evde' hangi hâldedir?",
     "options": [
-      "Tamlayan",
+      "Tamlayan (tamlayan hâli)",
       "Ayrılma",
       "Belirtme",
       "Bulunma hâli",
@@ -50796,7 +50796,7 @@
     "q": "'İpe un sermek' ne anlama gelir?",
     "options": [
       "Oyun",
-      "Yemek yapmak",
+      "Yemek yapmak, yemek pişirmek",
       "Ev işi",
       "Çamaşır",
       "Bahane bulmak"
@@ -52805,7 +52805,7 @@
     "topic": "Türkçe",
     "q": "Hangi sözcük çoğuldur?",
     "options": [
-      "Çocukça",
+      "Çocukça (çocuk gibi)",
       "Çocuğu",
       "Çocuğa",
       "Çocuk",
@@ -54503,7 +54503,7 @@
       "Soğuktan titredi.",
       "Evde oturdu.",
       "Dün geldi.",
-      "Sessizce girdi.",
+      "Sessizce girdi, sessiz girdi.",
       "Hızla koştu."
     ],
     "answer": 0,
@@ -55342,7 +55342,7 @@
     "options": [
       "Soru zarfı",
       "Edat",
-      "Sıfat",
+      "Sıfat (ön ad)",
       "İsim",
       "Fiil"
     ],
@@ -57187,7 +57187,7 @@
     "options": [
       "Korkak olmak",
       "Çok kibirli olmak",
-      "İnatçı olmak",
+      "İnatçı olmak, inat etmek",
       "Tembel olmak",
       "Cimri olmak"
     ],
@@ -58145,7 +58145,7 @@
     "topic": "Türkçe",
     "q": "Anlatım bozukluğu hangi cümlede vardır?",
     "options": [
-      "Sınavda başarılı oldu.",
+      "Sınavda başarılı oldu, başarılı oldu.",
       "Sınavda başarılı olmayı başardı.",
       "Sınavı verdi.",
       "Sınavı kazandı.",
@@ -60860,7 +60860,7 @@
     "topic": "Türkçe",
     "q": "'Okulun bahçe kapısı' tamlaması hangi türdür?",
     "options": [
-      "Belirtisiz",
+      "Belirtisiz, belirtisiz tamlama",
       "Sıfat",
       "Belirtili",
       "Takısız",
@@ -60954,7 +60954,7 @@
       "Koşul",
       "Araç",
       "Amaç",
-      "Karşıtlık"
+      "Karşıtlık (karşıtlık)"
     ],
     "answer": 0,
     "explanation": "Akşama kadar çalıştı."
@@ -61134,7 +61134,7 @@
       "Hayal ürünü",
       "Günlük",
       "Serbest yazı",
-      "Şiirsel anlatım"
+      "Şiirsel anlatım, şiirsel anlatım biçimi"
     ],
     "answer": 0,
     "explanation": "Gazete yazısıdır."
@@ -61374,7 +61374,7 @@
       "Karşılaştırma",
       "Tanımlama",
       "Düşünceyi örneklerle somutlaştırma",
-      "Tanık gösterme"
+      "Tanık gösterme, tanık gösterme yoluyla"
     ],
     "answer": 3,
     "explanation": "Anlaşılmayı kolaylaştırır."
@@ -61641,7 +61641,7 @@
     "q": "'El elden üstündür' atasözü neyi anlatır?",
     "options": [
       "Yardımlaşmayı",
-      "Ellerin gücünü",
+      "Ellerin gücünü, ellerin gücüdür",
       "Her zaman daha iyisi vardır",
       "Üstün olmayı",
       "Rekabeti"
@@ -63307,7 +63307,7 @@
     "options": [
       "Kişinin kendi hayatını anlatması",
       "Hayal ürünü",
-      "Kurgusal olay örgüsü.",
+      "Kurgusal olay örgüsü, kurgusal olay",
       "Sadece bilgi verme.",
       "Başkasının hayatı"
     ],
@@ -68647,7 +68647,7 @@
     "options": [
       "Geldi bahar ayları.",
       "Kitap okudu.",
-      "Güzel bir gün.",
+      "Güzel bir gün, güzel gün.",
       "Eve gitti.",
       "Bahar geldi."
     ],
@@ -70987,7 +70987,7 @@
     "options": [
       "Kuralcı akım",
       "Klasik akım",
-      "Gerçekçi akım",
+      "Gerçekçi akım, gerçekçilik akımı",
       "Hiçbir kuralı tanımayan akım",
       "Doğalcı akım"
     ],
@@ -71033,7 +71033,7 @@
       "Olayın sonu",
       "Olayın başlangıcı",
       "Olayın çözümü",
-      "Olayın doruğu",
+      "Olayın doruğu, olayın zirvesi",
       "Olayın ortası"
     ],
     "answer": 1,
@@ -71841,7 +71841,7 @@
     "q": "'Sürüden ayrılanı kurt kapar' atasözünün anlamı nedir?",
     "options": [
       "Ayrılmak kötüdür.",
-      "Kurtlar tehlikelidir.",
+      "Kurtlar tehlikelidir, kurtlar tehlikeli.",
       "Koyunlar korkaktır.",
       "Sürüler önemlidir.",
       "Topluluktan ayrılmamak gerekir."
@@ -71859,7 +71859,7 @@
       "Zor günler gelir.",
       "Para önemlidir.",
       "Akçe beyazdır.",
-      "Kara günler kötüdür."
+      "Kara günler kötüdür, kara gün kötüdür."
     ],
     "answer": 0,
     "explanation": "Zor günler için tasarruf."
@@ -71903,7 +71903,7 @@
       "Köyler görünür.",
       "Açık olan şey açıklama istemez.",
       "Görmek önemlidir.",
-      "Kılavuzlar gereksizdir.",
+      "Kılavuzlar gereksizdir, kılavuz gerekmez.",
       "Açıklama gereksizdir."
     ],
     "answer": 1,
@@ -72142,7 +72142,7 @@
     "options": [
       "Boş işle uğraşmak.",
       "Su dövmek.",
-      "Havan kullanmak.",
+      "Havan kullanmak, hava atmak.",
       "İşe yaramaz iş.",
       "Boşuna uğraşmak."
     ],
@@ -73507,7 +73507,7 @@
     "options": [
       "Kısa cümleler",
       "Uzun cümleler",
-      "Okumayı zorlaştıran özellik",
+      "Okumayı zorlaştıran özellik, okumayı zorlaştırır",
       "Karmaşık cümleler",
       "Okumayı kolaylaştıran özellik"
     ],
