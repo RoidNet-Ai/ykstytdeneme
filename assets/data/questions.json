@@ -63396,7 +63396,7 @@
     "q": "Tanzimat edebiyatı hangi yılda başlamıştır?",
     "options": [
       "1908",
-      "Serbest ölçü",
+      "1876",
       "1839",
       "1923",
       "1896"
@@ -63410,7 +63410,7 @@
     "topic": "Edebiyat",
     "q": "Servet-i Fünun edebiyatı hangi yılda başlamıştır?",
     "options": [
-      "Koşarak geldi.",
+      "1876",
       "1908",
       "1839",
       "1896",
@@ -63504,7 +63504,7 @@
       "1950",
       "1960",
       "1941",
-      "Düşünce kanıtlama"
+      "1933"
     ],
     "answer": 3,
     "explanation": "Doğru cevap işaretlenen seçenektir."
@@ -207111,7 +207111,7 @@
     "q": "Miryokefalon Savaşı hangi yılda yapılmıştır?",
     "options": [
       "1040",
-      "Tuğrul Bey",
+      "1096",
       "1176",
       "1243",
       "1071"
@@ -207264,7 +207264,7 @@
       "1913",
       "1912",
       "1911",
-      "Her mevsim yağış"
+      "1908"
     ],
     "answer": 3,
     "explanation": "Trablusgarp Savaşı 1911'de İtalya'nın Libya'yı işgaliyle başlamıştır; 1912 Uşi Antlaşması ile son bulmuştur."
@@ -207306,7 +207306,7 @@
     "q": "Cumhuriyet hangi yılda ilan edilmiştir?",
     "options": [
       "1923",
-      "Büyük Selçuklu-Bizans",
+      "1919",
       "1920",
       "1922",
       "1924"
@@ -207365,7 +207365,7 @@
     "topic": "Cumhuriyet Tarihi",
     "q": "TBMM hangi yılda açılmıştır?",
     "options": [
-      "Iğdır",
+      "1918",
       "1920",
       "1921",
       "1919",
