@@ -219861,7 +219861,7 @@
     "q": "Periyodik tabloda atom numarası 1 olan element hangisidir?",
     "options": [
       "Hidrojen",
-      "Oksijen",
+      "Oksijen, oksijen gazı",
       "Karbon",
       "Helyum",
       "Lityum"
@@ -220625,7 +220625,7 @@
     "topic": "Fizik",
     "q": "Basınç için aşağıdakilerden hangisi doğrudur?",
     "options": [
-      "Basınç skalerdir ve alandan bağımsızdır",
+      "Basınç skalerdir ve alandan bağımsızdır, basınç alandan bağımsız bir skaler büyüklüktür",
       "Alan büyüdükçe basınç artar",
       "Basıncın birimi joule’dür",
       "Kuvvet sabitken yüzey alanı küçüldükçe basınç artar",
@@ -220942,7 +220942,7 @@
     "options": [
       "Havada",
       "Suda",
-      "Elmasta",
+      "Elmasta, elmas içinde",
       "Camda",
       "Boşlukta"
     ],
@@ -221334,7 +221334,7 @@
       "Hücre zarı",
       "Mitokondri",
       "Hücre çeperi",
-      "Sitoplazma"
+      "Sitoplazma, sitoplazma sıvısı"
     ],
     "answer": 3,
     "explanation": "Bitki hücrelerinde zarın dışında selülozdan yapılmış hücre çeperi bulunur."
@@ -221484,7 +221484,7 @@
       "Dalak",
       "Mide",
       "Karaciğer",
-      "Pankreas"
+      "Pankreas, pankreas bezi"
     ],
     "answer": 3,
     "explanation": "Safra karaciğerde üretilir, safra kesesinde depolanır ve yağların sindirimine yardım eder."
@@ -222504,7 +222504,7 @@
       "A Rh−",
       "AB Rh+",
       "A Rh+",
-      "0 Rh−"
+      "0 Rh−, sıfır Rh negatif"
     ],
     "answer": 2,
     "explanation": "AB Rh+ kan grubunun alyuvarında anti-A, anti-B ve anti-Rh antikoru olmadığından her gruptan kan alabilir."
@@ -224934,7 +224934,7 @@
       "Koful",
       "Lizozom",
       "Golgi",
-      "Ribozom"
+      "Ribozom, ribozom organeli"
     ],
     "answer": 0,
     "explanation": "Mitokondride hücre solunumuyla ATP üretilir."
@@ -228262,7 +228262,7 @@
     "options": [
       "Toprak",
       "Böcekler ve rüzgar",
-      "Yağmur kar",
+      "Yağmur kar, yağmur ve kar",
       "Mineral",
       "Işık"
     ],
@@ -228863,7 +228863,7 @@
       "Elektriği sese",
       "Isıyı sese",
       "Elektriği ışığa",
-      "Işığı elektriğe",
+      "Işığı elektriğe, ışığı elektriğe çevirme",
       "Ses enerjisini elektrik enerjisine"
     ],
     "answer": 4,
@@ -228939,7 +228939,7 @@
       "Nişasta",
       "Glikojen",
       "Maltoz",
-      "Selüloz"
+      "Selüloz, selüloz molekülü"
     ],
     "answer": 2,
     "explanation": "Hayvanlarda depo şekeri glikojendir."
@@ -229973,7 +229973,7 @@
       "Elektromıknatıs",
       "Termometre",
       "Barometre",
-      "Dinamometre",
+      "Dinamometre, dinamometre aleti",
       "Ampermetre"
     ],
     "answer": 0,
@@ -230435,7 +230435,7 @@
     "topic": "Biyoloji",
     "q": "Kıkırdak doku nerede bulunur?",
     "options": [
-      "Böbrek",
+      "Böbrek, böbrek organı",
       "Beyin",
       "Kalp",
       "Deri",
@@ -232042,7 +232042,7 @@
     "options": [
       "Kabuk",
       "Fay",
-      "Dış merkez",
+      "Dış merkez, dış merkez noktası",
       "Odak (iç merkez)",
       "Kıyı"
     ],
@@ -237594,7 +237594,7 @@
       "Biyosfer",
       "Popülasyon",
       "Komünite",
-      "Ekosistem"
+      "Ekosistem, ekosistem düzeyi"
     ],
     "answer": 2,
     "explanation": "Aynı tür bireyler popülasyon oluşturur."
@@ -241959,7 +241959,7 @@
       "Madde taşımak ve sentez",
       "Hücre bölünmesi",
       "Enerji üretmek",
-      "Işığı algılamak"
+      "Işığı algılamak, ışığı algılama"
     ],
     "answer": 1,
     "explanation": "ER hücre içi taşıma ağıdır."
@@ -242392,7 +242392,7 @@
     "options": [
       "Asetik asit",
       "Karbonik asit",
-      "Sülfürik asit",
+      "Sülfürik asit, sülfürik asit çözeltisi",
       "Hidroklorik asit",
       "Nitrik asit"
     ],
@@ -242767,7 +242767,7 @@
     "options": [
       "Serçe",
       "Balık",
-      "Köpek",
+      "Köpek, köpek türü",
       "Kurbağa",
       "Kedi"
     ],
@@ -250536,7 +250536,7 @@
     "q": "Serbest düşen cismin ivmesi neye eşittir?",
     "options": [
       "Kütlesine",
-      "Ağırlığına",
+      "Ağırlığına, ağırlık değerine",
       "Sıfıra",
       "Hızına",
       "Yer çekimi ivmesine"
@@ -254000,7 +254000,7 @@
     "topic": "Biyoloji",
     "q": "AB kan grubunda plazmada hangi antikor bulunur?",
     "options": [
-      "Anti-A ve Anti-B",
+      "Anti-A ve Anti-B, anti-A ile anti-B",
       "Anti-Rh",
       "Anti-A",
       "Hiçbiri (anti-A ve anti-B yok)",
@@ -254480,7 +254480,7 @@
     "topic": "Fizik",
     "q": "Akım geçen telin çevresinde ne oluşur?",
     "options": [
-      "Yer çekimi",
+      "Yer çekimi, yer çekimi kuvveti",
       "Ses",
       "Işık",
       "Basınç",
@@ -254705,7 +254705,7 @@
     "topic": "Fizik",
     "q": "Q = m.c.ΔT bağıntısı neyi verir?",
     "options": [
-      "Basıncı",
+      "Basıncı, basınç değerini ve basıncı",
       "Akımı",
       "Gücü",
       "Alınan veya verilen ısıyı",
@@ -256074,7 +256074,7 @@
       "Direnç olmadan yolun kısalması",
       "Pilin tükenmesi",
       "Devrenin açılması",
-      "Akımın sıfır olması"
+      "Akımın sıfır olması, akımın sıfıra inmesi"
     ],
     "answer": 1,
     "explanation": "Kısa devre, akımın direnç göstermeyen kısa bir yoldan akmasıdır. Devreden çok büyük akım geçer."
@@ -256221,7 +256221,7 @@
     "q": "Yatay atışta cismin düşey hareketi nasıldır?",
     "options": [
       "Yavaşlayan",
-      "Sabit hızlı",
+      "Sabit hızlı, sabit hızla hareket",
       "Durgun",
       "Serbest düşme",
       "Düzgün"
@@ -256327,7 +256327,7 @@
     "options": [
       "Kuvvetten kazanç",
       "Yoldan kazanç",
-      "Enerji kazancı",
+      "Enerji kazancı, enerji kazandırmaz",
       "Zaman kazancı",
       "İş kazancı"
     ],
@@ -256703,7 +256703,7 @@
       "Azot",
       "Karbonmonoksit",
       "Oksijen",
-      "Karbondioksit",
+      "Karbondioksit, karbondioksit gazı",
       "Helyum"
     ],
     "answer": 1,
@@ -257855,7 +257855,7 @@
     "topic": "Biyoloji",
     "q": "Evrensel kan alıcı grup hangisidir?",
     "options": [
-      "0 Rh-",
+      "0 Rh-, sıfır Rh negatif",
       "A",
       "AB Rh+",
       "B",
@@ -259656,7 +259656,7 @@
     "q": "Paralel bağlı dirençlerde gerilim nasıldır?",
     "options": [
       "Her kolda aynıdır",
-      "Sıfırdır",
+      "Sıfırdır, her zaman sıfırdır",
       "Bölünür",
       "Artar",
       "Azalır"
@@ -261321,7 +261321,7 @@
     "q": "Koku alma hücreleri nerede bulunur?",
     "options": [
       "Dilde",
-      "Akciğerde",
+      "Akciğerde, akciğer içinde",
       "Burun boşluğunda",
       "Boğazda",
       "Beyinde"
@@ -261593,7 +261593,7 @@
       "Elektron katman sayısına",
       "Proton",
       "Kütle",
-      "Değerlik",
+      "Değerlik, değerlik elektronları",
       "Nötron"
     ],
     "answer": 0,
@@ -261894,7 +261894,7 @@
       "Girişim",
       "Yansıma",
       "Dağılma",
-      "Kırılma"
+      "Kırılma, kırılma olayı"
     ],
     "answer": 0,
     "explanation": "Gölge, ışığın doğrusal yayılması nedeniyle oluşur."
@@ -263137,7 +263137,7 @@
     "options": [
       "Kas dokusu",
       "Sinir",
-      "Epitel",
+      "Epitel, epitel doku",
       "Bağ",
       "Kan"
     ],
@@ -265566,7 +265566,7 @@
     "q": "Altın neden mücevherde kullanılır?",
     "options": [
       "Hafif",
-      "Çok sert",
+      "Çok sert, çok sert bir malzeme",
       "Renksiz",
       "Ucuz",
       "Paslanmaz ve işlenebilir"
@@ -266019,7 +266019,7 @@
       "Mutasyon",
       "İki sperm",
       "Bir sperm",
-      "İki zigot"
+      "İki zigot, iki ayrı zigotun oluşması"
     ],
     "answer": 0,
     "explanation": "Tek yumurta ikizleri, tek zigotun ikiye ayrılmasıyla oluşur."
@@ -266469,7 +266469,7 @@
       "Kaynatmadan",
       "Çözünen eklenerek",
       "Soğutarak",
-      "Karıştırarak"
+      "Karıştırarak, karıştırma yoluyla"
     ],
     "answer": 2,
     "explanation": "Çözünen madde eklendikçe derişim artar; su eklemek derişimi azaltır."
@@ -269633,7 +269633,7 @@
       "Yağ-su",
       "Katı çözünmüş çözelti",
       "Hava",
-      "Demir-kum",
+      "Demir-kum, demir ile kum",
       "Kum-su"
     ],
     "answer": 1,
@@ -270397,7 +270397,7 @@
     "options": [
       "Nükleotit",
       "Amino asit",
-      "Yağ asidi",
+      "Yağ asidi, yağ asidi zinciri",
       "Glikoz",
       "Gliserol"
     ],
@@ -270980,7 +270980,7 @@
     "topic": "Biyoloji",
     "q": "Plasentanın görevi nedir?",
     "options": [
-      "Hormon salgılamamak",
+      "Hormon salgılamamak, hormon salgılamama durumu",
       "Bebeği ısıtmak",
       "Kan yapmak",
       "Süt üretmek",
@@ -272196,7 +272196,7 @@
     "q": "Boşlukta tüy ve taş birlikte bırakılırsa ne olur?",
     "options": [
       "Taş önce",
-      "Taş yükselir",
+      "Taş yükselir, taş yukarı çıkar",
       "Düşmez",
       "Tüy önce",
       "Aynı anda düşer"
@@ -272376,7 +272376,7 @@
     "q": "Hayvanlarda sinir dokusu hangi görevi yapar?",
     "options": [
       "Uyarıları iletmek",
-      "Besin depolamak",
+      "Besin depolamak, besin depolama",
       "Destek",
       "Hormon yapmak",
       "Gaz taşımak"
@@ -275664,7 +275664,7 @@
       "Kitin tabaka",
       "Fosfolipit çift tabaka",
       "Selüloz tabaka",
-      "Nişasta tabaka"
+      "Nişasta tabaka, nişasta tabakası"
     ],
     "answer": 2,
     "explanation": "Akıcı mozaik model."
@@ -276021,7 +276021,7 @@
     "q": "Kovalent bağ nasıl oluşur?",
     "options": [
       "Elektron ortaklaşması",
-      "Çekirdek birleşmesi",
+      "Çekirdek birleşmesi, çekirdeklerin birleşmesi",
       "Nötron paylaşımı",
       "Proton aktarımı",
       "Elektron aktarımı"
@@ -276321,7 +276321,7 @@
     "q": "İnsanda kalbin sağ kulakçığına hangi kan gelir?",
     "options": [
       "Kirli kan (vücuttan)",
-      "Akciğer kanı",
+      "Akciğer kanı, akciğerdeki kan",
       "Lenf",
       "Temiz kan",
       "Safra"
@@ -279114,7 +279114,7 @@
       "Mantar",
       "Plasmodium (protozoa)",
       "Solucan",
-      "Bakteri"
+      "Bakteri, bakteri hücresi"
     ],
     "answer": 2,
     "explanation": "Anofel sivrisineği."
@@ -279245,7 +279245,7 @@
     "topic": "Biyoloji",
     "q": "Krebs döngüsü hücrenin neresinde gerçekleşir?",
     "options": [
-      "Sitoplazma",
+      "Sitoplazma, sitoplazmada",
       "Golgi",
       "Ribozom",
       "Mitokondri matriksinde",
@@ -279504,7 +279504,7 @@
       "N2",
       "H2",
       "He",
-      "O2"
+      "O2, oksijen"
     ],
     "answer": 0,
     "explanation": "CO2 kireç suyunu (kalsiyum hidroksit) bulandırır; CaCO3 çöker."
@@ -281585,7 +281585,7 @@
     "topic": "Fizik",
     "q": "Topraklama ne işe yarar?",
     "options": [
-      "Gerilimi artırır",
+      "Gerilimi artırır, gerilimi arttırır",
       "Fazla yükü toprağa aktarır",
       "Işık verir",
       "Akımı artırır",
@@ -281694,7 +281694,7 @@
       "Zamanla artar",
       "Sıfırlanır",
       "Önce azalır",
-      "Hemen azalır"
+      "Hemen azalır, hemen azalır ve düşer"
     ],
     "answer": 1,
     "explanation": "Besin bolluğu."
@@ -282834,7 +282834,7 @@
       "Bazik",
       "Yağlı",
       "Asidik",
-      "Tuzlu"
+      "Tuzlu, tuzlu olma"
     ],
     "answer": 3,
     "explanation": "pH 7'den küçükse çözelti asidiktir."
@@ -283462,7 +283462,7 @@
     "options": [
       "Frekans",
       "Genlik",
-      "Periyot",
+      "Periyot, periyot süresi",
       "Dalga boyu",
       "Hız"
     ],
@@ -283794,7 +283794,7 @@
       "Süspansiyon",
       "Alaşım",
       "Çözelti",
-      "Emülsiyon"
+      "Emülsiyon, emülsiyon karışım"
     ],
     "answer": 1,
     "explanation": "Katı-sıvı heterojen."
@@ -284484,7 +284484,7 @@
       "Guatr",
       "Raşitizm",
       "Gece körlüğü",
-      "Iskorbüt"
+      "Iskorbüt, iskorbüt hastalığı"
     ],
     "answer": 3,
     "explanation": "Görme bozukluğu."
@@ -284754,7 +284754,7 @@
       "AB Rh+",
       "B Rh−",
       "O Rh−",
-      "A Rh−"
+      "A Rh−, A Rh negatif"
     ],
     "answer": 1,
     "explanation": "AB Rh+ bireyin plazmasında anti-A, anti-B ve anti-Rh yoktur; herkesten kan alabilir."
@@ -284781,7 +284781,7 @@
     "q": "Hemofili hangi kalıtım türüne örnektir?",
     "options": [
       "Eşeye bağlı çekinik",
-      "Otozomal baskın",
+      "Otozomal baskın, otozomal dominant",
       "Mitokondriyal",
       "Poligenik",
       "Modifikasyon"
@@ -285485,7 +285485,7 @@
     "topic": "Kimya",
     "q": "Çözünürlük hangi etkenle artar?",
     "options": [
-      "Hacim",
+      "Hacim, hacim değeri ve hacim ölçüsü",
       "Işık",
       "Renk",
       "Sıcaklık (katılar için çoğunlukla)",
@@ -285549,7 +285549,7 @@
       "Kireç taşı ve kil",
       "Kum",
       "Alçı",
-      "Şeker"
+      "Şeker, şeker içeriği"
     ],
     "answer": 1,
     "explanation": "Çimento kireç taşı ve kilin pişirilip öğütülmesiyle yapılır."
@@ -286836,7 +286836,7 @@
     "q": "Mutualizm nedir?",
     "options": [
       "Hiç etkileşim yok",
-      "Birinin yararı diğerinin zararı",
+      "Birinin yararı diğerinin zararı, birinin yararına diğerinin zararına",
       "İkisinin zararı",
       "Yalnız birinin yararı",
       "İki canlının karşılıklı yarar sağlaması"
@@ -287076,7 +287076,7 @@
     "q": "Hal değişiminde sıcaklık neden sabit kalır?",
     "options": [
       "Isı hal değişimine harcanır",
-      "Sıcaklık ölçülemez",
+      "Sıcaklık ölçülemez, sıcaklık ölçülemez durumdadır",
       "Isı yok olur",
       "Basınç artar",
       "Kütle artar"
@@ -287573,7 +287573,7 @@
       "Yeşil",
       "Kırmızı",
       "Mavi-mor",
-      "Renksiz",
+      "Renksiz, renksiz görünür",
       "Sarı"
     ],
     "answer": 2,
@@ -287751,7 +287751,7 @@
     "q": "Büyüteç hangi merceği kullanır?",
     "options": [
       "Düzlem ayna",
-      "Iraksak mercek",
+      "Iraksak mercek, ıraksak mercek türü",
       "Prizma",
       "Yakınsak mercek",
       "Tümsek ayna"
@@ -288023,7 +288023,7 @@
       "–COOH",
       "–CHO",
       "–NH2",
-      "–CH3",
+      "–CH3, metil grubu",
       "–OH"
     ],
     "answer": 0,
@@ -288234,7 +288234,7 @@
       "Nörotransmitterler",
       "Enzimler",
       "Vitaminler",
-      "Antikorlar"
+      "Antikorlar, antikor molekülleri"
     ],
     "answer": 1,
     "explanation": "Sinapslarda nörotransmitter denen kimyasal taşıyıcılar uyarıyı iletir."
@@ -289553,7 +289553,7 @@
       "DNA'dan RNA",
       "RNA yıkımı",
       "Yağ sentezi",
-      "DNA eşlenmesi",
+      "DNA eşlenmesi, DNA'nın eşlenmesi",
       "mRNA'dan protein sentezi"
     ],
     "answer": 4,
@@ -290092,7 +290092,7 @@
     "options": [
       "Magnezyum oksit",
       "Kalsiyum karbonat",
-      "Kalsiyum klorür",
+      "Kalsiyum klorür, kalsiyum klorür tuzu",
       "Sodyum klorür",
       "Silisyum"
     ],
@@ -290286,7 +290286,7 @@
     "q": "Aa genotipli birey için hangisi doğrudur?",
     "options": [
       "Mutanttır",
-      "Homozigottur",
+      "Homozigottur, homozigot yapıdadır",
       "Saf döldür",
       "Heterozigottur",
       "Çekiniktir"
@@ -291188,7 +291188,7 @@
       "Işık",
       "Ses",
       "Boşluk",
-      "Katılar",
+      "Katılar, katı maddeler",
       "Sıvılar ve gazlar"
     ],
     "answer": 4,
@@ -291215,7 +291215,7 @@
     "topic": "Fizik",
     "q": "Arşimet prensibi neyi açıklar?",
     "options": [
-      "Basıncı",
+      "Basıncı, basınç kuvvetini",
       "Işığı",
       "Kaldırma kuvveti",
       "Sesi",
@@ -292535,7 +292535,7 @@
     "topic": "Fizik",
     "q": "Işığın bir ortamdan diğerine geçerken hızı neden değişir?",
     "options": [
-      "Yönü hep aynıdır",
+      "Yönü hep aynıdır, yönü her zaman aynıdır",
       "Ortamın yoğunluğu değişir",
       "Kütlesi değişir",
       "Rengi değişir",
@@ -294848,7 +294848,7 @@
       "İnce kenarlı (yakınsak)",
       "Prizma",
       "Silindirik",
-      "Kalın kenarlı",
+      "Kalın kenarlı, kalın kenarlı mercek",
       "Düz"
     ],
     "answer": 0,
@@ -295371,7 +295371,7 @@
     "q": "Sürdürülebilir kalkınma ne demektir?",
     "options": [
       "Hızlı üretim",
-      "Sınırsız büyüme",
+      "Sınırsız büyüme, sınırsız büyümeyi hedeflemek ve sınırsız büyüme",
       "Nüfus artırmak",
       "Gelecek nesillerin hakkını gözeterek kalkınmak",
       "Doğa tüketmek"
@@ -297982,7 +297982,7 @@
     "options": [
       "Y'ye bağlı",
       "X'e bağlı çekinik",
-      "Otozomal baskın",
+      "Otozomal baskın, otozomal dominant",
       "Eşeysiz",
       "Ortak baskın"
     ],
@@ -299274,7 +299274,7 @@
       "Basınç düşer",
       "Su artar",
       "Su azalır",
-      "Isı kaybolur"
+      "Isı kaybolur, ısı yok olur ve kaybolur"
     ],
     "answer": 0,
     "explanation": "Daha yüksek sıcaklıkta pişer."
@@ -299525,7 +299525,7 @@
     "topic": "Fizik",
     "q": "Su 4°C'de hangi özelliğe sahiptir?",
     "options": [
-      "En hafiftir",
+      "En hafiftir, en hafif hâldir",
       "Kaynar",
       "Donar",
       "Buharlaşır",
@@ -300219,7 +300219,7 @@
       "Asetik",
       "Sitrik asit",
       "Malik",
-      "Formik"
+      "Formik, formik asit"
     ],
     "answer": 2,
     "explanation": "Narenciyede vardır."
@@ -301958,7 +301958,7 @@
       "Manyetik",
       "Çekirdek",
       "Spini",
-      "Orbital şeklini",
+      "Orbital şeklini, orbitalin şeklini",
       "Ana enerji düzeyini"
     ],
     "answer": 4,
@@ -303455,7 +303455,7 @@
     "topic": "Fizik",
     "q": "Rüzgar türbini hangi enerjiyi elektriğe çevirir?",
     "options": [
-      "Kimyasalı",
+      "Kimyasalı, kimyasal enerjiyi",
       "Nükleeri",
       "Isıyı",
       "Kinetik enerjiyi",
@@ -303635,7 +303635,7 @@
     "topic": "Fizik",
     "q": "Gezegenlerin Güneş etrafında dönüş yönü nasıldır?",
     "options": [
-      "Her biri farklı",
+      "Her biri farklı, her biri farklı yönde",
       "Aynı yönde (saatin tersi)",
       "Hareketsiz",
       "Zıt",
@@ -304896,7 +304896,7 @@
     "q": "Tohumun çimlenmesi için gerekli koşul hangisidir?",
     "options": [
       "Gübre",
-      "Yalnız toprak",
+      "Yalnız toprak, yalnızca toprak yeter",
       "Su, oksijen ve uygun sıcaklık",
       "Karanlık",
       "Yalnız ışık"
@@ -305783,7 +305783,7 @@
       "Işıktan elektrik enerjisine",
       "Sesten elektriğe",
       "Elektrikten ısıya",
-      "Kimyasaldan ışığa",
+      "Kimyasaldan ışığa, kimyasaldan ışığa dönüşüm",
       "Isıdan harekete"
     ],
     "answer": 0,
@@ -308766,7 +308766,7 @@
     "q": "Mantar enfeksiyonuna örnek hangisidir?",
     "options": [
       "Verem",
-      "Tetanoz",
+      "Tetanoz, tetanoz hastalığı",
       "Pamukçuk",
       "Kolera",
       "Kuduz"
@@ -310419,7 +310419,7 @@
       "Deri solunumu",
       "Akciğer",
       "Trake",
-      "Solungaç"
+      "Solungaç, solungaç solunumu"
     ],
     "answer": 1,
     "explanation": "Nemli deri ile."
@@ -310760,7 +310760,7 @@
     "topic": "Fizik",
     "q": "Paraşütün amacı nedir?",
     "options": [
-      "Yerçekimini azaltmak",
+      "Yerçekimini azaltmak, yerçekimini azaltma",
       "Hızı artırmak",
       "Isıyı artırmak",
       "Ağırlığı artırmak",
@@ -313041,7 +313041,7 @@
     "q": "Planarya kopan parçasından yeni birey oluşturabilir. Bu hangi üreme türüdür?",
     "options": [
       "Eşeyli",
-      "Tomurcuklanma",
+      "Tomurcuklanma, tomurcuklanarak",
       "Bölünme",
       "Tohumla",
       "Yenilenme ile üreme"
@@ -313056,7 +313056,7 @@
     "q": "Patates hangi yolla üretilir?",
     "options": [
       "Yumru gövde ile",
-      "Döllenmeyle",
+      "Döllenmeyle, döllenme yoluyla",
       "Tomurcukla",
       "Tohumla",
       "Sporla"
@@ -315053,7 +315053,7 @@
       "Kimyasal enerji elektriğe",
       "Işık kimyasala",
       "Isı elektriğe",
-      "Elektrik kimyasala",
+      "Elektrik kimyasala, elektrikten kimyasala",
       "Kinetik kimyasala"
     ],
     "answer": 0,
@@ -316416,7 +316416,7 @@
     "q": "Kemanın sesi nasıl oluşur?",
     "options": [
       "Yayın telleri titreştirmesiyle",
-      "Hava sütunu",
+      "Hava sütunu, hava sütununun titreşimi",
       "Zar",
       "Perde",
       "Elektrik"
@@ -317120,7 +317120,7 @@
     "topic": "Elektrik",
     "q": "Elektrik motorunda hangi enerji dönüşümü olur?",
     "options": [
-      "Hareket → elektrik",
+      "Hareket → elektrik, hareketten elektriğe",
       "Isı → hareket",
       "Elektrik enerjisi → hareket enerjisi",
       "Hertz",
@@ -318006,7 +318006,7 @@
     "q": "Refleks nedir?",
     "options": [
       "Düşünerek hareket",
-      "Öğrenilmiş hareket",
+      "Öğrenilmiş hareket, öğrenilmiş davranış",
       "Yavaş hareket",
       "İstem dışı ani davranış",
       "İstemli hareket"
@@ -318248,7 +318248,7 @@
       "Gaz-gaz",
       "Sadece alaşımlar",
       "Sıvı-sıvı karışımları",
-      "Sadece çözeltiler",
+      "Sadece çözeltiler, yalnızca çözeltiler",
       "Katı-katı"
     ],
     "answer": 2,
@@ -319538,7 +319538,7 @@
       "Yön yoktur",
       "Rastgele",
       "Her iki yön",
-      "Negatif yüklerin yönü",
+      "Negatif yüklerin yönü, negatif yüklerin hareket yönü",
       "Pozitif yüklerin hareket yönü"
     ],
     "answer": 4,
@@ -319626,7 +319626,7 @@
     "q": "Kirşof'un gerilimler kanunu nedir?",
     "options": [
       "Enerji korunur",
-      "Gerilim korunur",
+      "Gerilim korunur, gerilim korunur ve kapalı devrede gerilim korunumludur",
       "Güç korunur",
       "Akım korunur",
       "Kapalı bir devrede gerilim düşümleri toplamı üreteç gerilimine eşittir"
@@ -320003,7 +320003,7 @@
       "Boşaltımı",
       "Solunumu",
       "Dolaşımı",
-      "Sindirimi",
+      "Sindirimi, sindirim işlevini",
       "Vücudu mikroplara karşı"
     ],
     "answer": 4,
@@ -320092,7 +320092,7 @@
     "options": [
       "Parazit",
       "Fotosentez yapabilen sucul canlılar",
-      "Heterotrof",
+      "Heterotrof, heterotrof canlıların kendisi",
       "Hareketli",
       "Karasal"
     ],
@@ -321005,7 +321005,7 @@
     "topic": "Biyoloji",
     "q": "Aşı takviminde tetanoz aşısı ne zaman yapılır?",
     "options": [
-      "Sadece yaralanmada",
+      "Sadece yaralanmada, yalnızca yaralanmada",
       "Sadece rutin",
       "Sadece yaşlılara",
       "Yaralanma sonrası ve rutin",
@@ -322089,7 +322089,7 @@
       "Böbrek",
       "Beyin",
       "Karaciğer",
-      "Akciğer"
+      "Akciğer, akciğer organı"
     ],
     "answer": 3,
     "explanation": "Safra üretir."
@@ -322610,7 +322610,7 @@
     "topic": "Fizik",
     "q": "Girişim nedir?",
     "options": [
-      "Dalganın sönümlenmesi",
+      "Dalganın sönümlenmesi, dalganın sönümlenip yok olması",
       "Dalganın yayılması",
       "Dalganın yansıması",
       "İki dalganın üst üste binmesi",
