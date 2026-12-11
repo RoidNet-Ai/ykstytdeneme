@@ -295,21 +295,30 @@ Future<OptionPick?> optionFinder(WidgetTester t, QuestionBank bank,
       }
     }
   }
+  // Resolve the tile by its widget at tap time, never by an Element captured
+  // before a scroll. The option list is lazy and the tiles carry no keys, so
+  // Flutter reuses an element for whichever option now sits in that slot: a
+  // captured element followed a scroll straight onto option A, and the run that
+  // was meant to answer 8 of 10 answered question 7 with A and finished 7/10.
+  // The letter is the only stable handle on a tile, so the finder is rebuilt from
+  // it and evaluated when the tap happens.
+  Finder tileFor(String l) => find.byWidgetPredicate(
+        (w) => w is OptionTile && w.letter == l,
+        description: 'option tile $l');
   var tiles = find.byType(OptionTile).evaluate().toList();
   if (tiles.isEmpty) return null;
+  final firstLetter = (tiles.first.widget as OptionTile).letter;
   if (match == null) {
     debugPrint('NOTE option: no bank question matches the stem on screen');
-    return OptionPick(find.byElementPredicate((x) => x == tiles.first), -1, -1);
+    return OptionPick(tileFor(firstLetter), Question.letters.indexOf(firstLetter), -1);
   }
   final correct = match.answer;
   final idx = right ? correct : (correct + 1) % Question.letters.length;
   final letter = Question.letters[idx];
   for (var look = 0; look < 3; look++) {
-    for (final e in tiles) {
-      if ((e.widget as OptionTile).letter == letter) {
-        return OptionPick(find.byElementPredicate((x) => x == e),
-            Question.letters.indexOf(letter), correct);
-      }
+    final f = tileFor(letter);
+    if (f.evaluate().isNotEmpty) {
+      return OptionPick(f, Question.letters.indexOf(letter), correct);
     }
     // The tile is not built yet because it sits below the fold. Scroll the quiz
     // and look again rather than tapping an option that is not the one meant.
@@ -317,11 +326,9 @@ Future<OptionPick?> optionFinder(WidgetTester t, QuestionBank bank,
     if (sc.evaluate().isEmpty) break;
     await t.drag(sc.last, const Offset(0, -260));
     await pumpFor(t, 800);
-    tiles = find.byType(OptionTile).evaluate().toList();
   }
   debugPrint('NOTE option: the $letter tile of ${match.id} is not on screen');
-  return OptionPick(find.byElementPredicate((x) => x == tiles.first),
-      Question.letters.indexOf((tiles.first.widget as OptionTile).letter), correct);
+  return OptionPick(tileFor(firstLetter), Question.letters.indexOf(firstLetter), correct);
 }
 
 // The quiz's Next button: a FilledButton in the bottom bar, so the lowest one.
