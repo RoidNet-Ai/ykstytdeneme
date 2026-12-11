@@ -1,5 +1,5 @@
 from bank_guard import guard, stable_ids  # refuse a build that would lose or rewrite a shipped question
-import json, random, sys
+import json, random, sys, os
 sys.path.insert(0, '.')
 from content_tr import TR
 from content_math import MATH
@@ -374,7 +374,14 @@ for _subj, (_uniq, _kl) in sorted(_cue(out).items()):
 if _fail:
     raise SystemExit('build_questions: refusing to write the bank: the length cue is outside the band in '
                      + ', '.join(_fail) + '. Repair the rows, do not widen the band.')
-guard('../assets/data/questions.json', out)
-json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
+# This build no longer writes the shipped bank. The shipped bank at
+# assets/data/questions.json is the source of truth and is verified by the gates; a
+# generator that cannot reproduce it must not be able to rewrite it. What this script
+# produces is a PROPOSAL, written to a scratch file outside assets/ so a new row can be
+# reviewed and added by hand.
+SCRATCH = os.environ.get('QUESTIONS_SCRATCH', '../build/proposed_questions.json')
+os.makedirs(os.path.dirname(SCRATCH), exist_ok=True)
+json.dump(out, open(SCRATCH, 'w'), ensure_ascii=False, indent=1)
+print(f'proposal written to {SCRATCH} - assets/data/questions.json was not touched')
 from collections import Counter
 print('fixed',_FIXED);print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
