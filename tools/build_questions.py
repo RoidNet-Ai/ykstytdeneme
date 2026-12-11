@@ -1,3 +1,4 @@
+from bank_guard import guard  # refuses a build that would lose a shipped question
 import json, random, sys
 sys.path.insert(0, '.')
 from content_tr import TR
@@ -338,6 +339,7 @@ ids = [q['id'] for q in out]; assert len(ids) == len(set(ids))
 for _q in out:
     if len(_q['explanation'].strip())<=12:
         _q['explanation']=_q['explanation'].strip()+' Doğru cevap: '+str(_q['options'][_q['answer']])+'.'
+guard('../assets/data/questions.json', out)
 json.dump(out, open('../assets/data/questions.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
 print('fixed',_FIXED);print('pruned',_AUDIT['removed']); print(len(out), Counter(q['subject'] for q in out), Counter(q['answer'] for q in out))
