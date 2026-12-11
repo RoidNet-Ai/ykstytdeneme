@@ -129,20 +129,43 @@ report "- tables and frames are in the run's artifacts"
 # looked at. Each set is checked in its own subshell, so one failing set cannot hide
 # the result for the others.
 BASE_ONCE=$(mktemp)
+UNVERIFIED=$(mktemp)
 
 verify_manifest() {
 
-# Which device kind this set came from: phone_en -> phone, pad_ar -> pad. The
-# table is keyed by id AND kind, because one table cannot serve two layouts: a pad
-# frame is 928x1238 and a phone frame 727x1580, so the pad hash can never equal
-# the phone hash for the same screen and a single table refused every pad set for
-# a reason that had nothing to do with the frames.
-KIND=$(basename "$(dirname "$MANIFEST")")
-case "$KIND" in
-  *_$LANG_CODE) KIND=${KIND%_$LANG_CODE} ;;
-  *_en|*_ar|*_tr) KIND=${KIND%_*} ;;
+# Which device kind this set came from. A directory name is a claim, and a claim is
+# not an identity: the kind comes from the walker when the walker says so ("# kind:"
+# in the manifest) and otherwise from the frames' own pixel size, which is the thing
+# that made one table impossible in the first place. Frames that disagree with each
+# other are refused, and so is a manifest whose kind contradicts the pixels.
+first_frame=$(awk '$1 != "-" && $1 !~ /^#/ && $1 !~ /(^|\/)live\//{print $1; exit}' "$MANIFEST")
+[ -n "$first_frame" ] || die "the manifest names no frame, so the device kind cannot be read"
+[ -f "$first_frame" ] || first_frame="$DIR/$first_frame"
+[ -f "$first_frame" ] || die "the first frame named in the manifest is not in the capture: $first_frame"
+SIZES=$(awk '$1 != "-" && $1 !~ /^#/ && $1 !~ /(^|\/)live\//{print $1}' "$MANIFEST" | while read -r f; do
+  [ -f "$f" ] || f="$DIR/$f"
+  sips -g pixelWidth -g pixelHeight "$f" 2>/dev/null | awk '/pixelWidth/{w=$2}/pixelHeight/{h=$2}END{if(w&&h)print w"x"h}'
+done | sort -u)
+SIZE_COUNT=$(echo "$SIZES" | grep -c . || true)
+[ "$SIZE_COUNT" -le 1 ] || die "the capture mixes frame sizes: $(echo "$SIZES" | tr '\n' ' '); one set is one device"
+PIXELS=$(echo "$SIZES" | head -1)
+case "$PIXELS" in
+  727x1580) KIND=phone ;;
+  928x1238) KIND=pad ;;
+  *) KIND=$PIXELS ;;
 esac
-[ -n "$KIND" ] || KIND=phone
+# A row with no kind column is not neutral, it is a wildcard: it would match every
+# kind and let a pad frame be compared against a phone hash. Legacy rows are refused
+# for matching, and the number of them is reported, because a silent ignore would be
+# as bad as the wildcard it replaces.
+LEGACY_ROWS=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk 'NF && NF<3' | wc -l | tr -d ' ')
+[ "${LEGACY_ROWS:-0}" -eq 0 ] || warn "$LEGACY_ROWS row(s) in $VOCAB name no device kind and are ignored: a row without a kind cannot be matched. Empty the table and let a WRITE_TABLE=1 run write it."
+KIND_IN_MANIFEST=$(sed -n 's/^# *kind: *//p' "$MANIFEST" | head -1)
+if [ -n "$KIND_IN_MANIFEST" ]; then
+  [ "$KIND_IN_MANIFEST" = "$KIND" ] || die "the manifest says kind $KIND_IN_MANIFEST and its frames are $PIXELS ($KIND); the walker and the pixels disagree"
+else
+  warn "the manifest does not name its device kind; using the frames' own size, $PIXELS -> $KIND"
+fi
 
 # A screen this device's layout cannot honestly produce is recorded in the
 # manifest as not applicable, with the reason, rather than left out silently.
@@ -168,7 +191,7 @@ FILES=()
 MISSING=0
 while read -r p id; do
   [ -n "${p:-}" ] || continue
-  case "$p" in -) continue ;; esac
+  case "$p" in -|\#*) continue ;; esac
   case "$p" in live/*|*/live/*) continue ;; esac
   if [ -f "$p" ]; then FILES+=("$p")
   elif [ -f "$DIR/$p" ]; then FILES+=("$DIR/$p")
@@ -184,7 +207,7 @@ DISTINCT=$(for f in "${FILES[@]}"; do shasum -a 256 "$f" | cut -d' ' -f1; done |
 echo "distinct images: $DISTINCT of $N"
 [ "$DISTINCT" -ge "$MIN_DISTINCT" ] || die "only $DISTINCT distinct images; the walker is stuck on one screen"
 
-IDS=$(awk '$1 != "-" && $1 !~ /(^|\/)live\// {print $2}' "$MANIFEST" | grep -v '^$' | cut -d'#' -f1 | sort -u)
+IDS=$(awk '$1 != "-" && $1 !~ /^#/ && $1 !~ /(^|\/)live\// {print $2}' "$MANIFEST" | grep -v '^$' | cut -d'#' -f1 | sort -u)
 COUNT=$(echo "$IDS" | grep -c . || true)
 echo "distinct screens in the manifest: $COUNT"
 [ "$COUNT" -ge "$MIN_SCREENS" ] || die "the walker recorded $COUNT distinct screens; at least $MIN_SCREENS are required"
@@ -244,6 +267,7 @@ IDMAP="$TMP/idmap.txt"
 : > "$IDMAP"
 while read -r f id; do
   [ -n "${id:-}" ] || continue
+  case "$f" in \#*) continue ;; esac
   base=${id%%#*}
   have=$(awk -v F="$(basename "$f")" '$2==F{print $1; exit}' "$TMP/map.txt")
   [ -n "$have" ] && echo "$have $base" >> "$IDMAP"
@@ -266,7 +290,10 @@ if [ "$LANG_CODE" = "en" ]; then
   # Rows for THIS kind. A run that captures a phone and a pad verifies the first
   # kind, writes its rows, and then meets a table with no rows for the second kind:
   # that is this kind's first run, not a set of frames whose hashes went missing.
-  KROWS=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF && (NF<3 || $3==K)' | wc -l | tr -d ' ')
+  KROWS=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF>=3 && $3==K' | wc -l | tr -d ' ')
+  # A first run for a kind is an unverified baseline, not a pass. Nothing compared
+  # here, so the set is reported UNMEASURED and the run cannot go green on it.
+  [ "${KROWS:-0}" -gt 0 ] || echo unverified >> "$UNVERIFIED"
   if [ -f "$VOCAB" ] && [ "${KROWS:-0}" -gt 0 ]; then
     EMIS=0
     OPT_NEW=0
@@ -276,11 +303,11 @@ if [ "$LANG_CODE" = "en" ]; then
       # cannot be a screen this run failed to record. Its line reads "- <id>#0
       # not-applicable:<why>" and is skipped here, as it already is when the frames
       # are collected.
-      case "$f" in -) continue ;; esac
+      case "$f" in -|\#*) continue ;; esac
       base=${id%%#*}
       # A row without a third column predates the per-kind table and matches any
       # kind; a row with one matches only its own.
-      want=$(grep -v '^#' "$VOCAB" | awk -v I="$base" -v K="$KIND" 'NF && $1==I && (NF<3 || $3==K){print $2; exit}')
+      want=$(grep -v '^#' "$VOCAB" | awk -v I="$base" -v K="$KIND" 'NF>=3 && $1==I && $3==K{print $2; exit}')
       if [ -z "$want" ]; then
         # The table names the tab family once, so a tab the app grew is looked up
         # through its family instead of being refused as a screen this app cannot
@@ -309,14 +336,15 @@ if [ "$LANG_CODE" = "en" ]; then
     echo "English frames whose id does not match the committed screen table: $EMIS (tolerance $TOLERANCE); optional screens new to the table: $OPT_NEW"
     [ "$EMIS" -le "$TOLERANCE" ] || die "$EMIS English frames do not match the screen table for the id they claim; the manifest is shuffled or mislabelled"
   else
-    echo "no committed screen table yet; nothing to compare this English manifest against"
+    echo "no committed rows for $KIND yet; nothing to compare this English manifest against"
+  echo unverified >> "$UNVERIFIED"
   fi
   # A walker that stops reaching a screen must not quietly redefine the app's
   # screen set: the table may grow, never shrink.
   # Only the required screens are held to this: an optional screen that this run
   # did not reach is not a regression, and the table records what the run walked.
   REQRE=$(echo "$REQUIRED_IDS" | tr ' ' '|')
-  OLDREQ=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF && (NF<3 || $3==K){print $1}' | norm_id | sort -u | grep -E "^($REQRE)$" || true)
+  OLDREQ=$(grep -v '^#' "$VOCAB" 2>/dev/null | awk -v K="$KIND" 'NF>=3 && $3==K{print $1}' | norm_id | sort -u | grep -E "^($REQRE)$" || true)
   if [ -n "$OLDREQ" ]; then
     GONE=$(comm -23 <(echo "$OLDREQ") <(echo "$IDS" | norm_id | sort -u) | tr '\n' ' ')
     for na in $NA_IDS; do GONE=$(echo ${GONE:-} | tr ' ' '\n' | grep -vx "$na" | tr '\n' ' '); done
@@ -355,11 +383,12 @@ if [ "$LANG_CODE" = "en" ]; then
   } > "$VOCAB"
   fi
   { grep '^#' "$VOCAB" || true
-    grep -v '^#' "$VOCAB" | awk -v K="$KIND" 'NF && !(NF>=3 && $3==K)'
+    grep -v '^#' "$VOCAB" | awk -v K="$KIND" 'NF && !($3==K)'
   } > "$TMP/v.keep" && mv "$TMP/v.keep" "$VOCAB"
   {
     while read -r f id; do
       [ -n "${id:-}" ] || continue
+      case "$f" in \#*) continue ;; esac
       h=$(awk -v F="$(basename "$f")" '$2==F{print $1; exit}' "$TMP/map.txt")
       [ -n "$h" ] && echo "${id%%#*} $h $KIND"
     done < "$MANIFEST" | sort -u
@@ -409,7 +438,7 @@ fi
 # mirrored layout change the pixels by construction, so every frame would
 # mismatch. What is left to check is that each frame names a different screen of
 # this app, and that the pass is really translated (the count above).
-DUP=$(awk '$1 !~ /(^|\/)live\// {print $2}' "$MANIFEST" | grep -v '^$' | sort | uniq -d | wc -l | tr -d ' ')
+DUP=$(awk '$1 !~ /^#/ && $1 !~ /(^|\/)live\// {print $2}' "$MANIFEST" | grep -v '^$' | sort | uniq -d | wc -l | tr -d ' ')
 echo "screen ids named more than once: $DUP"
 [ "$DUP" -eq 0 ] || die "$DUP screen ids appear more than once in the manifest; each frame must name a different screen"
 warn "a translated frame swapped between two ids is not caught here; catching that needs a per-language table"
@@ -424,5 +453,11 @@ for MANIFEST in $MANIFESTS; do
   ( verify_manifest ) || FAILED=$((FAILED + 1))
 done
 [ "$FAILED" -eq 0 ] || die "$FAILED of $SETS capture sets failed verification"
+if [ -s "$UNVERIFIED" ]; then
+  # A gate whose first run is green has never checked anything.
+  report "RESULT: UNMEASURED ($SETS capture sets, lang $LANG_CODE, package $PKG): at least one set had no committed baseline for its kind, so it was recorded and not verified. Seed the baseline with a capture dispatched with WRITE_TABLE=1, then compare against it."
+  echo "RESULT: UNMEASURED - at least one set had no baseline for its kind and was not verified"
+  exit 2
+fi
 echo "all $SETS capture sets verified"
 report "RESULT: PASS ($SETS capture sets, lang $LANG_CODE, package $PKG)"
