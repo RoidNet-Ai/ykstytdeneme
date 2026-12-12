@@ -1,7 +1,7 @@
 name: yks_tyt_deneme
 description: "YKS TYT hazırlık: Türkçe ve Matematik soru bankası, açıklamalı çözümler, mini deneme sınavları ve ilerleme takibi."
 publish_to: 'none'
-version: 1.0.0+2
+version: 1.0.3+17
 
 environment:
   sdk: ^3.14.0
