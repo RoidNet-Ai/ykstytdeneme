@@ -1,6 +1,8 @@
 name: AdMob state (read-only)
 on:
   workflow_dispatch:
+  push:
+    branches: [admob-state-readonly]
 jobs:
   state:
     runs-on: ubuntu-latest
