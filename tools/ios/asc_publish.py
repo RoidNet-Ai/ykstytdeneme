@@ -159,9 +159,16 @@ def sync_metadata(client, app, ver, dry_run):
                 if dry_run:
                     say('would', '%s %s -> %s' % (locale, name, attr))
                     continue
-                client.call('PATCH', '/v1/%s/%s' % (kind, loc['id']),
-                            {'data': {'type': kind, 'id': loc['id'],
-                                      'attributes': {attr: want}}})
+                try:
+                    client.call('PATCH', '/v1/%s/%s' % (kind, loc['id']),
+                                {'data': {'type': kind, 'id': loc['id'],
+                                          'attributes': {attr: want}}})
+                except RuntimeError as e:
+                    # Apple locks some fields while a build is attached
+                    # (whatsNew: "cannot be edited at this time"). One locked
+                    # field must not stop the text that can be written.
+                    say('locked', '%s %s: %s' % (locale, name, str(e)[-160:]))
+                    continue
                 say('updated', '%s %s' % (locale, name))
     if not changed:
         say('metadata', 'unchanged (every file already matches the store)')
