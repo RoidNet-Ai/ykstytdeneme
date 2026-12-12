@@ -116,8 +116,8 @@ def main():
             print("ADUNIT", unit.get("adUnitId", ""), unit.get("adFormat", ""),
                   repr(unit.get("displayName", "")), "appId=" + str(unit.get("appId", "")))
 
-        # Locate the requested app by package id or display name.
-        match = None
+        # Locate the requested app by package id or display name (all platforms).
+        matches = []
         for app in apps:
             linked = app.get("linkedAppInfo", {}) or {}
             manual = app.get("manualAppInfo", {}) or {}
@@ -126,11 +126,10 @@ def main():
                                             linked.get("displayName", ""),
                                             manual.get("displayName", "")))
             if PACKAGE in hay or PACKAGE.rsplit(".", 1)[-1] in hay.lower():
-                match = app
-                break
+                matches.append(app)
         print("TARGET_PACKAGE", PACKAGE)
-        print("TARGET_FOUND", bool(match))
-        if match:
+        print("TARGET_FOUND", bool(matches), "matches=" + str(len(matches)))
+        for match in matches:
             linked = match.get("linkedAppInfo", {}) or {}
             manual = match.get("manualAppInfo", {}) or {}
             print("TARGET_APP", match.get("appId", ""), match.get("platform", ""),
@@ -138,10 +137,10 @@ def main():
                   "linked=" + str(linked.get("platformAppId", "")),
                   "name=" + str(match.get("name", "")))
             own = [u for u in units if u.get("appId") == match.get("appId")]
-            print("TARGET_ADUNITS_COUNT", len(own))
+            print("TARGET_ADUNITS_COUNT", match.get("platform", ""), len(own))
             for unit in own:
-                print("TARGET_ADUNIT", unit.get("adUnitId", ""), unit.get("adFormat", ""),
-                      repr(unit.get("displayName", "")),
+                print("TARGET_ADUNIT", match.get("platform", ""), unit.get("adUnitId", ""),
+                      unit.get("adFormat", ""), repr(unit.get("displayName", "")),
                       "types=" + ",".join(unit.get("adTypes", []) or []))
     print("RESULT ok")
     return 0
