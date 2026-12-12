@@ -101,10 +101,11 @@ def main():
         if apps is None:
             return 1
         print("APPS_COUNT", len(apps))
-        for app in apps[:10]:
+        for app in apps:
             linked = app.get("linkedAppInfo", {}) or {}
+            manual = app.get("manualAppInfo", {}) or {}
             print("APP", app.get("appId", ""), app.get("platform", ""),
-                  repr(app.get("displayName", "")),
+                  repr(app.get("displayName", "") or manual.get("displayName", "")),
                   "linked=" + str(linked.get("platformAppId", "")))
 
         units = list_all("adUnits", "adUnits")
@@ -119,9 +120,11 @@ def main():
         match = None
         for app in apps:
             linked = app.get("linkedAppInfo", {}) or {}
+            manual = app.get("manualAppInfo", {}) or {}
             hay = " ".join(str(x) for x in (linked.get("platformAppId", ""),
                                             app.get("displayName", ""),
-                                            linked.get("displayName", "")))
+                                            linked.get("displayName", ""),
+                                            manual.get("displayName", "")))
             if PACKAGE in hay or PACKAGE.rsplit(".", 1)[-1] in hay.lower():
                 match = app
                 break
@@ -129,8 +132,9 @@ def main():
         print("TARGET_FOUND", bool(match))
         if match:
             linked = match.get("linkedAppInfo", {}) or {}
+            manual = match.get("manualAppInfo", {}) or {}
             print("TARGET_APP", match.get("appId", ""), match.get("platform", ""),
-                  repr(match.get("displayName", "")),
+                  repr(match.get("displayName", "") or manual.get("displayName", "")),
                   "linked=" + str(linked.get("platformAppId", "")),
                   "name=" + str(match.get("name", "")))
             own = [u for u in units if u.get("appId") == match.get("appId")]
