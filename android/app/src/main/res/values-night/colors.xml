@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-mode value of the same surface colour (Material 3 dark surface),
+         so a dark-mode phone does not get a white flash before the first frame. -->
+    <color name="splash_background">#121318</color>
+</resources>

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:material_ui/material_ui.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -28,13 +29,32 @@ Future<void> main() async {
     });
   }
 
-  ErrorWidget.builder = (details) => _BuildErrorCard(details);
+  // A build error is a bug report for us, not a screen for a student: the
+  // diagnostic card (exception text, stack, file paths) is for debug builds
+  // only. A shipped build shows the app's own colours and nothing else.
+  ErrorWidget.builder = (details) =>
+      kDebugMode ? _BuildErrorCard(details) : const _BuildErrorSilent();
   runApp(YksApp(store: store, bank: bank));
 }
 
-/// Replaces Flutter's grey box so a build failure shows its own cause and the
-/// first frames of the stack instead of hiding the exception behind a blank
-/// screen. Shipped on purpose: it turns the next grey screen into a report.
+/// What a shipped build shows when a widget fails to build: the app's own
+/// surface, no exception text, no stack, no file paths. The student sees a
+/// blank panel instead of a grey box or a crash report they cannot act on.
+class _BuildErrorSilent extends StatelessWidget {
+  const _BuildErrorSilent();
+
+  @override
+  Widget build(BuildContext context) {
+    return const Directionality(
+      textDirection: TextDirection.ltr,
+      child: ColoredBox(color: Color(0xFFFBF8FF)),
+    );
+  }
+}
+
+/// Debug-only: replaces Flutter's grey box with the cause and the first frames
+/// of the stack, so the next grey screen in development is a report. Never
+/// compiled into a release build's error path.
 class _BuildErrorCard extends StatelessWidget {
   const _BuildErrorCard(this.details);
   final FlutterErrorDetails details;

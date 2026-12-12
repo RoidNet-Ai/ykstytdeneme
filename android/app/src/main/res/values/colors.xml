@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The colour the window shows before Flutter draws. It is the app's own
+         surface colour, so the system splash, the launch window and the first
+         frame are one continuous start instead of a white flash between two
+         splash-looking screens. -->
+    <color name="splash_background">#FBF8FF</color>
+</resources>

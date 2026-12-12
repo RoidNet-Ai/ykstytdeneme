@@ -33,6 +33,10 @@ class ProService {
       (defaultTargetPlatform == TargetPlatform.android ||
           defaultTargetPlatform == TargetPlatform.iOS);
 
+  /// Local only: reads the entitlement this device last saw and returns. It is
+  /// safe to await before the first frame because it touches nothing but
+  /// SharedPreferences; the store is asked afterwards, in [refresh], which
+  /// startup never waits for.
   static Future<void> init() async {
     if (_initialized) return;
     _initialized = true;
@@ -40,20 +44,41 @@ class ProService {
       final prefs = await SharedPreferences.getInstance();
       proNotifier.value = prefs.getBool(IAPConfig.premiumStatusKey) ?? false;
       noAdsNotifier.value = prefs.getBool(IAPConfig.noAdsStatusKey) ?? false;
+      AdService.setPremiumCached(adsRemoved);
     } catch (_) {}
+    unawaited(refresh());
+  }
+
+  /// The store's own answer, asked for in the background and bounded by
+  /// [timeout]: a dead connection leaves the cached entitlement standing
+  /// instead of holding a splash screen. Nothing awaits this at startup.
+  static Future<void> refresh(
+      {Duration timeout = const Duration(seconds: 5)}) async {
     if (!_supported || AdService.isTestEnv) return;
-    final key = defaultTargetPlatform == TargetPlatform.iOS
-        ? IAPConfig.rcIosKey
-        : IAPConfig.rcAndroidKey;
-    if (key.isEmpty) return;
+    if (!IAPConfig.isConfigured) return;
     try {
-      await Purchases.configure(PurchasesConfiguration(key));
-      Purchases.addCustomerInfoUpdateListener((i) => unawaited(_update(i)));
-      await _update(await Purchases.getCustomerInfo());
+      await _ensureConfigured();
+      await _update(await Purchases.getCustomerInfo().timeout(timeout));
     } catch (_) {
-      // Best-effort at boot; the paywall retries on open.
+      // Offline, slow store, or no key: the cached value stands.
     }
   }
+
+  /// Configure RevenueCat once, whoever asks first. The paywall and a restore
+  /// wait on this, so a user who opens the paywall before the background
+  /// refresh has finished still gets real offerings.
+  static Future<void> _ensureConfigured() {
+    return _configured ??= () async {
+      final key = defaultTargetPlatform == TargetPlatform.iOS
+          ? IAPConfig.rcIosKey
+          : IAPConfig.rcAndroidKey;
+      if (key.isEmpty) return;
+      await Purchases.configure(PurchasesConfiguration(key));
+      Purchases.addCustomerInfoUpdateListener((i) => unawaited(_update(i)));
+    }();
+  }
+
+  static Future<void>? _configured;
 
   static Future<void> _update(CustomerInfo info) async {
     proNotifier.value =
@@ -87,6 +112,7 @@ class ProService {
     }
     if (!_supported || !IAPConfig.isConfigured) return null;
     try {
+      await _ensureConfigured();
       final o = await Purchases.getOfferings().timeout(storeTimeout);
       return id == IAPConfig.offeringDefault ? o.current : o.all[id];
     } catch (_) {
@@ -97,6 +123,7 @@ class ProService {
   /// Returns true when the purchase left the user with Pro or no-ads.
   static Future<bool> purchase(Package package) async {
     try {
+      await _ensureConfigured();
       final r = await Purchases.purchase(PurchaseParams.package(package));
       await _update(r.customerInfo);
     } catch (_) {}
@@ -106,6 +133,7 @@ class ProService {
   static Future<bool> restore() async {
     if (!_supported || !IAPConfig.isConfigured) return adsRemoved;
     try {
+      await _ensureConfigured();
       await _update(await Purchases.restorePurchases());
     } catch (_) {}
     return adsRemoved;
