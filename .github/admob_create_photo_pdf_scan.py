@@ -134,11 +134,7 @@ def main():
         print("REFERENCE none_found_using_fallbacks")
 
     def unit_name(platform, fmt):
-        if fmt in ref_units:
-            rn = ref_units[fmt].get("displayName", "")
-            if ref_name and ref_name in rn:
-                return rn.replace(ref_name, APP_NAME)[:80]
-        return ("%s %s %s" % (APP_NAME, platform.lower(), LABEL[fmt]))[:80]
+        return ("%s %s" % (APP_NAME, LABEL[fmt]))[:80]
 
     failures = []
     created_apps, created_units = [], []
@@ -152,7 +148,7 @@ def main():
             body = {"platform": platform,
                     "manualAppInfo": {"displayName": APP_NAME}}
             st, payload = http("POST",
-                               "https://admob.googleapis.com/v1/%s/apps" % acct,
+                               "https://admob.googleapis.com/v1beta/%s/apps" % acct,
                                data=body, headers=auth, json_body=True)
             print("APP_CREATE", platform, st, json.dumps(payload)[:400])
             if st not in (200, 201) or not payload.get("appId"):
@@ -177,7 +173,7 @@ def main():
             if fmt == "REWARDED" and ref_units.get(fmt, {}).get("rewardSettings"):
                 body["rewardSettings"] = ref_units[fmt]["rewardSettings"]
             st, payload = http("POST",
-                               "https://admob.googleapis.com/v1/%s/adUnits" % acct,
+                               "https://admob.googleapis.com/v1beta/%s/adUnits" % acct,
                                data=body, headers=auth, json_body=True)
             print("UNIT_CREATE", platform, fmt, st, json.dumps(payload)[:400])
             if st not in (200, 201) or not payload.get("adUnitId"):
