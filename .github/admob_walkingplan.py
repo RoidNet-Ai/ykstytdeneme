@@ -13,12 +13,14 @@ SUFFIX = "walkingplan"
 PACKAGE = "com.roidnet.walkingplan"
 PUBLISHER = "pub-1953373847953177"
 FORMATS = ["APP_OPEN", "REWARDED", "NATIVE", "INTERSTITIAL", "BANNER"]
-DEFAULT_AD_TYPES = {
-    "BANNER": ["RICH_MEDIA"],
-    "NATIVE": ["RICH_MEDIA"],
-    "INTERSTITIAL": ["RICH_MEDIA", "VIDEO"],
-    "REWARDED": ["VIDEO"],
-    "APP_OPEN": ["RICH_MEDIA", "VIDEO"],
+# Existing pattern (verified live): every unit has adTypes RICH_MEDIA+VIDEO.
+DEFAULT_AD_TYPES = {fmt: ["RICH_MEDIA", "VIDEO"] for fmt in FORMATS}
+UNIT_NAMES = {
+    "APP_OPEN": "App open",
+    "REWARDED": "Rewarded",
+    "NATIVE": "Native advanced",
+    "INTERSTITIAL": "Interstitial",
+    "BANNER": "Banner",
 }
 # Naming is set after the inspect run confirms Muhammad's existing pattern.
 APP_NAME = os.environ.get("ADMOB_APP_NAME", SUFFIX)
@@ -155,8 +157,7 @@ def main():
                 print("UNIT_EXISTS", platform, fmt, existing[fmt].get("adUnitId"),
                       repr(existing[fmt].get("displayName")))
                 continue
-            name = UNIT_NAME.format(suffix=SUFFIX, platform=platform.lower(),
-                                    format=fmt.lower().replace("_", " "))
+            name = UNIT_NAMES[fmt]
             body = {"appId": app_id, "displayName": name, "adFormat": fmt,
                     "adTypes": DEFAULT_AD_TYPES[fmt]}
             st, payload = http("POST", f"https://admob.googleapis.com/v1/{parent}/adUnits",
