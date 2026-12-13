@@ -82,6 +82,14 @@ def main():
             st, created = http("POST", f"https://admob.googleapis.com/v1beta/{acct}/apps",
                                headers=auth, data={"platform": platform,
                                "manualAppInfo": {"displayName": APP_NAME}})
+            if st == 403:
+                st2, created2 = http("POST", f"https://admob.googleapis.com/v1/{acct}/apps",
+                                   headers=auth, data={"platform": platform,
+                                   "manualAppInfo": {"displayName": APP_NAME}})
+                print("APP_CREATE_V1_FALLBACK", platform, st2,
+                      json.dumps(created2.get("error", {}))[:300] if st2 >= 400 else created2.get("appId", ""))
+                if st2 < 400:
+                    st, created = st2, created2
             print("APP_CREATE", platform, st, created.get("appId", ""),
                   json.dumps(created.get("error", {}))[:400] if st >= 400 else "")
             if st >= 400:
