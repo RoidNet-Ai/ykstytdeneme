@@ -83,7 +83,7 @@ def main():
             app = match[0]
             print("APP_EXISTS", platform, app.get("appId"), repr(display(app)))
         elif MODE == "apply":
-            st, app = http("POST", f"{base}/apps", headers=auth, data={
+            st, app = http("POST", f"https://admob.googleapis.com/v1beta/{acct}/apps", headers=auth, data={
                 "manualAppInfo": {"displayName": SLUG}, "platform": platform})
             print("APP_CREATE", platform, st, app.get("appId", ""), json.dumps(app)[:300] if st >= 300 else "")
             if st >= 300: return 1
@@ -99,7 +99,7 @@ def main():
                         "adFormat": fmt, "adTypes": ["RICH_MEDIA", "VIDEO"]}
                 if fmt == "REWARDED":
                     body["rewardSettings"] = {"rewardAmount": 1, "rewardType": "reward"}
-                st, unit = http("POST", f"{base}/adUnits", headers=auth, data=body)
+                st, unit = http("POST", f"https://admob.googleapis.com/v1beta/{acct}/adUnits", headers=auth, data=body)
                 print("UNIT_CREATE", platform, fmt, st, unit.get("adUnitId", ""),
                       json.dumps(unit)[:400] if st >= 300 else "")
                 if st >= 300: return 1
