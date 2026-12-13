@@ -45,6 +45,51 @@ def main():
     if status != 200 or "access_token" not in token:
         print("RESULT token_exchange_failed", token.get("error", "unknown")); return 1
     auth = {"Authorization": "Bearer " + token["access_token"]}
+    access = token["access_token"]
+
+    def mcp_call(tool, args):
+        # Official AdMob MCP read-write endpoint; REST create is allowlist-gated (403).
+        headers = {"Authorization": "Bearer " + access,
+                   "Accept": "application/json, text/event-stream",
+                   "Content-Type": "application/json"}
+        def rpc(method, params, rid):
+            req = urllib.request.Request("https://admob.googleapis.com/mcp/all",
+                data=json.dumps({"jsonrpc": "2.0", "id": rid, "method": method,
+                                 "params": params}).encode(),
+                method="POST", headers=headers)
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    raw = resp.read().decode(errors="replace"); st = resp.status
+            except urllib.error.HTTPError as exc:
+                raw = exc.read().decode(errors="replace"); st = exc.code
+            try:
+                return st, json.loads(raw)
+            except Exception:
+                out = None
+                for line in raw.splitlines():
+                    if line.startswith("data:"):
+                        try: out = json.loads(line[5:].strip())
+                        except Exception: pass
+                return st, out
+        rpc("initialize", {"protocolVersion": "2025-03-26", "capabilities": {},
+             "clientInfo": {"name": "roidnet-admob-provision", "version": "1.0"}}, 1)
+        req = urllib.request.Request("https://admob.googleapis.com/mcp/all",
+            data=json.dumps({"jsonrpc": "2.0", "method": "notifications/initialized"}).encode(),
+            method="POST", headers=headers)
+        try: urllib.request.urlopen(req, timeout=30).read()
+        except Exception: pass
+        st, data = rpc("tools/call", {"name": tool, "arguments": args}, 2)
+        print("MCP_CALL", tool, st, json.dumps(data)[:700] if data else None)
+        result = (data or {}).get("result") or {}
+        if (data or {}).get("error") or result.get("isError"):
+            return None
+        if result.get("structuredContent"):
+            return result["structuredContent"]
+        for item in result.get("content", []) or []:
+            if item.get("type") == "text":
+                try: return json.loads(item["text"])
+                except Exception: return {"text": item["text"]}
+        return result
     status, accounts = http("GET", "https://admob.googleapis.com/v1/accounts", headers=auth)
     if status != 200 or not accounts.get("account"):
         print("RESULT accounts_failed", status, json.dumps(accounts)[:300]); return 1
@@ -83,10 +128,10 @@ def main():
             app = match[0]
             print("APP_EXISTS", platform, app.get("appId"), repr(display(app)))
         elif MODE == "apply":
-            st, app = http("POST", f"https://admob.googleapis.com/v1beta/{acct}/apps", headers=auth, data={
-                "manualAppInfo": {"displayName": SLUG}, "platform": platform})
-            print("APP_CREATE", platform, st, app.get("appId", ""), json.dumps(app)[:300] if st >= 300 else "")
-            if st >= 300: return 1
+            app = mcp_call("create_app", {"parent": acct, "platform": platform,
+                                          "displayName": SLUG}) or {}
+            print("APP_CREATE", platform, app.get("appId", ""), json.dumps(app)[:300])
+            if not app.get("appId"): return 1
             apps.append(app)
         else:
             print("APP_MISSING", platform); continue
@@ -95,14 +140,14 @@ def main():
             if fmt in own:
                 print("UNIT_EXISTS", platform, fmt, own[fmt].get("adUnitId"), repr(own[fmt].get("displayName")))
             elif MODE == "apply":
-                body = {"appId": app.get("appId"), "displayName": name,
-                        "adFormat": fmt, "adTypes": ["RICH_MEDIA", "VIDEO"]}
+                body = {"parent": acct, "appId": app.get("appId"), "displayName": name,
+                        "format": fmt, "adTypes": ["RICH_MEDIA", "VIDEO"]}
                 if fmt == "REWARDED":
-                    body["rewardSettings"] = {"rewardAmount": 1, "rewardType": "reward"}
-                st, unit = http("POST", f"https://admob.googleapis.com/v1beta/{acct}/adUnits", headers=auth, data=body)
-                print("UNIT_CREATE", platform, fmt, st, unit.get("adUnitId", ""),
-                      json.dumps(unit)[:400] if st >= 300 else "")
-                if st >= 300: return 1
+                    body["rewardAmount"] = 1; body["rewardType"] = "reward"
+                unit = mcp_call("create_ad_unit", body) or {}
+                print("UNIT_CREATE", platform, fmt, unit.get("adUnitId", ""),
+                      json.dumps(unit)[:400])
+                if not unit.get("adUnitId"): return 1
                 units.append(unit)
             else:
                 print("UNIT_MISSING", platform, fmt)
