@@ -141,7 +141,7 @@ def main():
             print("APP_EXISTS", platform, match.get("appId"), repr(app_display(match)))
         else:
             body = {"platform": platform, "manualAppInfo": {"displayName": APP_NAME}}
-            st, payload = http("POST", f"https://admob.googleapis.com/v1/{parent}/apps",
+            st, payload = http("POST", f"https://admob.googleapis.com/v1beta/{parent}/apps",
                                data=body, headers=auth)
             print("APP_CREATE", platform, st, json.dumps(payload, ensure_ascii=False)[:500])
             if st not in (200, 201):
@@ -160,7 +160,7 @@ def main():
             name = UNIT_NAMES[fmt]
             body = {"appId": app_id, "displayName": name, "adFormat": fmt,
                     "adTypes": DEFAULT_AD_TYPES[fmt]}
-            st, payload = http("POST", f"https://admob.googleapis.com/v1/{parent}/adUnits",
+            st, payload = http("POST", f"https://admob.googleapis.com/v1beta/{parent}/adUnits",
                                data=body, headers=auth)
             print("UNIT_CREATE", platform, fmt, st, json.dumps(payload, ensure_ascii=False)[:500])
             if st not in (200, 201):
