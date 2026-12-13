@@ -63,6 +63,12 @@ def main():
         print("RESULT token_exchange_failed", token.get("error", "unknown"),
               str(token.get("error_description", ""))[:200])
         return 1
+    q = urllib.parse.urlencode({"access_token": token["access_token"]})
+    st, info = http("GET", "https://oauth2.googleapis.com/tokeninfo?" + q)
+    scopes = (info.get("scope") or token.get("scope") or "").split()
+    print("SCOPES", " ".join(scopes))
+    print("SCOPE_MONETIZATION",
+          "https://www.googleapis.com/auth/admob.monetization" in scopes)
     auth = {"Authorization": "Bearer " + token["access_token"]}
 
     status, accounts = http("GET", "https://admob.googleapis.com/v1/accounts", headers=auth)
