@@ -22,7 +22,7 @@ import 'package:yks_tyt_deneme/features/quiz/results_page.dart';
 /// Run: flutter test --tags screenshots   (writes to /tmp/yks_shots)
 
 /// The pass draws the language in SHOT_LANG (default tr) and writes to
-/// `build/store_shots/<lang>/`. The app reads its language from app_lang, so the
+/// `test/screenshots/<lang>/`, which is committed. The app reads its language from app_lang, so the
 /// seed carries it: without that key every pass draws the default language.
 const shotLang = String.fromEnvironment('SHOT_LANG', defaultValue: 'tr');
 const _knownLangs = ['tr', 'ar', 'en'];
@@ -90,7 +90,11 @@ Future<void> _shot(WidgetTester tester, GlobalKey key, String name) async {
   await tester.runAsync(() async {
     final image = await boundary.toImage(pixelRatio: 3);
     final data = await image.toByteData(format: ui.ImageByteFormat.png);
-    final dir = Directory('build/store_shots/$shotLang')..createSync(recursive: true);
+    // Tracked, not build/: the store art is composed from these frames, and
+    // art whose inputs are untracked cannot be regenerated from the commit
+    // that produced it.
+    final dir = Directory('test/screenshots/$shotLang')
+      ..createSync(recursive: true);
     await File('${dir.path}/$name.png').writeAsBytes(data!.buffer.asUint8List());
   });
 }

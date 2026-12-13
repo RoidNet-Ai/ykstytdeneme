@@ -15,7 +15,7 @@ caps={
 'ar':[('حل أسئلة الفقرة','اقرأ وفكر واختر الخيار الصحيح'),('اعرف سبب خطئك','شرح مختصر بعد كل إجابة'),('حل الرياضيات بالخطوات','الإجابة الصحيحة مع حل مختصر'),('اعرف صافيك بعد التجربة','الصحيح والخطأ والفارغ في شاشة واحدة'),('اختبار TYT تجريبي موقوت','اختبار مصغر مدته 35 دقيقة'),('ادرس حسب المادة والموضوع','التركية والاجتماعيات والرياضيات والعلوم'),('تابع صافيك وتقدمك','تجاربك الأخيرة مادة بمادة'),('عد تنازلي ليوم الامتحان','هدف يومي وسلسلة أيام')]}
 ft={'tr-TR':('YKS TYT Deneme','Açıklamalı sorular ve süreli denemeler'),'en-US':('YKS TYT Quiz & Mock Exams','Explained questions and timed mock exams'),'ar':('اختبارات YKS TYT','أسئلة بالشرح واختبارات تجريبية موقوتة')}
 for loc,raw in (('tr-TR','tr'),('en-US','en'),('ar','ar')):
-    S=f'{R}/build/store_shots/{raw}'
+    S=f'{R}/test/screenshots/{raw}'
     rtl=loc=='ar'; od=f'{R}/fastlane/metadata/android/{loc}/images'; os.makedirs(od+'/phoneScreenshots',exist_ok=True)
     for i,(f,(t,s)) in enumerate(zip(files,caps[loc]),1):
         frame(f'{S}/{f}.png',t,s,f'{od}/phoneScreenshots/{i:02d}.png',pal,ARB if rtl else LAT,ARR if rtl else LATR,rtl=rtl,lang='ar' if rtl else None,crop_top=0)
