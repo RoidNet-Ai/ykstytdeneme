@@ -71,7 +71,7 @@ def main():
             mine[platform]=found[0]
             print("APP_EXISTS",platform,found[0].get("appId"))
         else:
-            st,payload=http("POST",f"https://admob.googleapis.com/v1/{acct}/apps",
+            st,payload=http("POST",f"https://admob.googleapis.com/v1beta/{acct}/apps",
                 data={"platform":platform,"manualAppInfo":{"displayName":DISPLAY_NAME}},headers=auth)
             print("APP_CREATE",platform,st,json.dumps(payload)[:400])
             if st not in (200,201):
@@ -91,7 +91,7 @@ def main():
                 u=[x for x in own if x.get("adFormat")==fmt][0]
                 print("UNIT_EXISTS",platform,fmt,u.get("adUnitId"))
             else:
-                st,payload=http("POST",f"https://admob.googleapis.com/v1/{acct}/adUnits",
+                st,payload=http("POST",f"https://admob.googleapis.com/v1beta/{acct}/adUnits",
                     data={"appId":app_id,"displayName":name,"adFormat":fmt,
                           "adTypes":["RICH_MEDIA","VIDEO"]},headers=auth)
                 print("UNIT_CREATE",platform,fmt,st,json.dumps(payload)[:400])
