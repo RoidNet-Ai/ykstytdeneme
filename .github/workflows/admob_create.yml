@@ -1,0 +1,22 @@
+name: AdMob create app + units
+on:
+  workflow_dispatch:
+    inputs:
+      app_name:
+        description: AdMob manual app display name (repo suffix)
+        required: true
+        default: awscloudpractitioner
+permissions:
+  contents: read
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create AdMob app and usual units (idempotent)
+        env:
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+        run: python3 .github/admob_create.py "${{ inputs.app_name }}"
