@@ -19,15 +19,14 @@ from telethon import TelegramClient
 from telethon.sessions import StringSession
 
 
-def app_key(filename, caption):
-    text = f"{filename or ''} {caption or ''}".lower()
-    m = re.search(r"([a-z0-9]+(?:[._-][a-z0-9]+)*)[-_ ]?v?\d+\.\d+", text)
-    if m:
-        return m.group(1).strip("-_")
-    m = re.search(r"🚀\s*([a-z0-9._-]+)", caption or "")
+def app_key(filename, caption, mid):
+    m = re.search(r"🚀\s*([a-z0-9][a-z0-9._-]*)", caption or "", re.I)
     if m:
         return m.group(1).lower()
-    return (filename or "unknown").lower()
+    name = (filename or "").lower()
+    if name and not name.startswith(("app-release", "app-arm", "app-x86", "app_")):
+        return re.sub(r"[-_ ]?v?\d+\.\d+.*$", "", name.replace(".apk", ""))
+    return f"unknown-{mid}"
 
 
 async def main():
@@ -74,7 +73,7 @@ async def main():
         print("APK_COUNT", len(apks))
         groups = defaultdict(list)
         for mid, date, filename, caption in apks:
-            groups[app_key(filename, caption)].append((mid, date, filename, caption))
+            groups[app_key(filename, caption, mid)].append((mid, date, filename, caption))
         candidates = []
         for app in sorted(groups):
             items = sorted(groups[app], key=lambda x: x[0], reverse=True)
