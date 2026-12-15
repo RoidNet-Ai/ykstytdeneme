@@ -8,14 +8,14 @@ creds=service_account.Credentials.from_service_account_info(json.loads(os.enviro
     scopes=["https://www.googleapis.com/auth/androidpublisher"])
 creds.refresh(GReq()); h={"Authorization":f"Bearer {creds.token}"}
 base=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
-for path in ["/oneTimeProducts","/oneTimeProducts?pageSize=50"]:
-    rr=requests.get(base+path,headers=h,timeout=60)
-    print("PLAY GET",path,rr.status_code,rr.text[:3000])
-# RC package detail
-rh={"Authorization":f"Bearer {os.environ['REVENUECAT_DEV_KEY']}"}
-rb="https://api.revenuecat.com/v2/projects/proj887309d9"
-for path in ["/offerings/ofrng1ad60e619f/packages/pkge12f339e866",
-             "/products/prod1b925446b3"]:
-    rr=requests.get(rb+path,headers=rh,timeout=60)
-    print("RC GET",path,rr.status_code,rr.text[:1500])
-print("PROBE3_DONE")
+rr=requests.get(base+"/oneTimeProducts?pageSize=50",headers=h,timeout=60)
+print("PLAY oneTimeProducts",rr.status_code)
+for p in rr.json().get("oneTimeProducts",[]):
+    print("PLAY otp",p.get("productId"),"listings",[(l.get("languageCode"),l.get("title")) for l in p.get("listings",[])])
+    for po in p.get("purchaseOptions",[]):
+        regs=po.get("regionalPricingAndAvailabilityConfigs",[])
+        us=[r for r in regs if r.get("regionCode")=="US"]
+        print("PLAY otp option",po.get("purchaseOptionId"),po.get("state"),
+              "regions",len(regs),"US",json.dumps(us)[:400],
+              "newRegions",json.dumps(po.get("newRegionsConfig"))[:300])
+print("PROBE4_DONE")
