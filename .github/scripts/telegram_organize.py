@@ -61,7 +61,7 @@ async def main():
             print("RESULT ok")
             return 0
         apks = []
-        async for m in client.iter_messages(target, limit=500):
+        async for m in client.iter_messages(target, limit=5000):
             filename = None
             if m.document:
                 for attr in m.document.attributes:
