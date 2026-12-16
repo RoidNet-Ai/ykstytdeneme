@@ -300,17 +300,24 @@ jobs:
           FONT_XB = 'pink/assets/fonts/almarai/Almarai-ExtraBold.ttf'
           FONT_B = 'pink/assets/fonts/almarai/Almarai-Bold.ttf'
           def shape(text, rtl):
-              if not rtl: return text
-              import arabic_reshaper
-              from bidi.algorithm import get_display
-              return get_display(arabic_reshaper.reshape(text))
+              # Almarai has no Arabic presentation-form glyphs, so reshaper
+              # output renders as tofu. Draw raw Arabic via libraqm instead.
+              return text
+          def draw_text(d, xy, text, fnt, fill, anchor, rtl):
+              if rtl:
+                  d.text(xy, text, font=fnt, fill=fill, anchor=anchor,
+                         direction='rtl', language='ar')
+              else:
+                  d.text(xy, text, font=fnt, fill=fill, anchor=anchor)
           def font(path, size):
               return ImageFont.truetype(path, int(size))
           def fit_font(path, text, max_w, start):
               size = start
               while size > 20:
                   f = font(path, size)
-                  if f.getlength(text) <= max_w: return f
+                  try: w = f.getlength(text, direction='rtl', language='ar')
+                  except Exception: w = f.getlength(text)
+                  if w <= max_w: return f
                   size *= 0.94
               return font(path, size)
           def gradient(W, H, top=(22, 8, 24), mid=(61, 15, 43), bot=(122, 20, 66)):
@@ -396,10 +403,10 @@ jobs:
               img = deco(gradient(W, H), rtl)
               d = ImageDraw.Draw(img)
               tf = fit_font(FONT_XB, shape(title, rtl), W*0.90, W*0.078)
-              d.text((W/2, H*0.045), shape(title, rtl), font=tf, fill=(255, 255, 255), anchor='ma')
+              draw_text(d, (W/2, H*0.045), title, tf, (255, 255, 255), 'ma', rtl)
               sf = fit_font(FONT_B, shape(sub, rtl), W*0.88, W*0.038)
-              d.text((W/2, H*0.045 + tf.size*1.28), shape(sub, rtl), font=sf,
-                     fill=(255, 196, 216), anchor='ma')
+              draw_text(d, (W/2, H*0.045 + tf.size*1.28), sub, sf,
+                        (255, 196, 216), 'ma', rtl)
               dev_w = int(W * (0.70 if W > 1600 else 0.80))
               device(img, raw_screen(locale, name), W/2, H*0.175, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -423,15 +430,15 @@ jobs:
               img.paste(icon_r, (int(tx - icon_s if rtl else tx), int(H*0.14)), mask)
               d = ImageDraw.Draw(img)
               tf = fit_font(FONT_XB, shape(title, rtl), W*0.52, H*0.115)
-              d.text((tx, H*0.40), shape(title, rtl), font=tf, fill=(255, 255, 255), anchor=anchor)
+              draw_text(d, (tx, H*0.40), title, tf, (255, 255, 255), anchor, rtl)
               sf = fit_font(FONT_B, shape(sub, rtl), W*0.52, H*0.058)
-              d.text((tx, H*0.40 + tf.size*1.35), shape(sub, rtl), font=sf,
-                     fill=(255, 196, 216), anchor=anchor)
+              draw_text(d, (tx, H*0.40 + tf.size*1.35), sub, sf,
+                        (255, 196, 216), anchor, rtl)
               sf2 = fit_font(FONT_B, shape(sub2, rtl), W*0.52, H*0.046)
-              d.text((tx, H*0.40 + tf.size*1.35 + sf.size*1.5), shape(sub2, rtl), font=sf2,
-                     fill=(245, 245, 247), anchor=anchor)
-              dev_w = int(H * (0.52 if kind == 'header' else 0.46))
-              base_cx = W*0.24 if rtl else W*0.76
+              draw_text(d, (tx, H*0.40 + tf.size*1.35 + sf.size*1.5), sub2, sf2,
+                        (245, 245, 247), anchor, rtl)
+              dev_w = int(H * (0.52 if kind == 'header' else 0.42))
+              base_cx = W*0.27 if rtl else W*0.73
               device(img, raw_screen(locale, 'viewer'), base_cx - dev_w*0.62, H*0.16, dev_w)
               device(img, raw_screen(locale, 'home'), base_cx + dev_w*0.55, H*0.07, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
