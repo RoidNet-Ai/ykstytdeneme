@@ -415,6 +415,14 @@ jobs:
           state=target['attributes'].get('appStoreState')
           if state in ('WAITING_FOR_REVIEW','IN_REVIEW','PENDING_DEVELOPER_RELEASE','READY_FOR_SALE'):
               print('ALREADY',state); sys.exit(0)
+          for old in all_(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':50}):
+              print('OLD_SUBMISSION',old['id'],old['attributes'].get('state'),old['attributes'].get('submittedDate'))
+              if old['attributes'].get('state') not in ('COMPLETE','CANCELING'):
+                  try:
+                      call('PATCH',f"/v1/reviewSubmissions/{old['id']}",{'data':{'type':'reviewSubmissions','id':old['id'],'attributes':{'canceled':True}}})
+                      print('OLD_SUBMISSION canceled',old['id'])
+                  except SystemExit:
+                      print('OLD_SUBMISSION cancel failed',old['id'])
           sub=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})['data']
           print('SUBMISSION',sub['id'],sub['attributes'].get('state'))
           item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
