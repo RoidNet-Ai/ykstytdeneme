@@ -15,7 +15,7 @@ env:
   PINNED_CERT_ID: ZJCMV85R8V
 jobs:
   ios:
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
