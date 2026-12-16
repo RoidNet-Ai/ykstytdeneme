@@ -43,7 +43,8 @@ def info(a):
         "name": name,
         "manual": man.get("displayName") or "",
         "linked_name": lnk.get("displayName") or "",
-        "store_id": lnk.get("platformAppId") or "",
+        "store_id": lnk.get("appStoreId") or "",
+        "approval": a.get("appApprovalState") or "",
         "app_tail": (a.get("appId") or "")[-10:],
         "units": len(byapp.get(a["appId"], [])),
         "formats": dict(collections.Counter(u.get("adFormat") for u in byapp.get(a["appId"], []))),
@@ -59,12 +60,13 @@ print("AUDIT both_linked_and_manual", sum(1 for r in rows if r["has_linked"] and
       "manual_only", sum(1 for r in rows if r["has_manual"] and not r["has_linked"]),
       "neither", sum(1 for r in rows if not r["has_linked"] and not r["has_manual"]))
 appids = {a["appId"] for a in apps}
+print("AUDIT approval", dict(collections.Counter(r["approval"] for r in rows)))
 print("AUDIT orphan_units", sum(1 for u in units if u.get("appId") not in appids))
 
 for r in sorted(rows, key=lambda x: (x["platform"] or "", x["name"].lower())):
     print(f"APP_ROW {r['platform']} units={r['units']} tail={r['app_tail']} "
           f"name={r['name']!r} manual={r['manual']!r} linked_name={r['linked_name']!r} "
-          f"store_id={r['store_id']!r} formats={r['formats']}")
+          f"store_id={r['store_id']!r} approval={r['approval']} formats={r['formats']}")
 
 # Exact duplicate display name on same platform
 names = collections.Counter((r["platform"], norm(r["name"])) for r in rows if norm(r["name"]))
@@ -102,7 +104,7 @@ for r in rows:
     if any(k in hay for k in ("lkbs", "kbs", "kpss", "ekpss")):
         print(f"MATCH_K {r['platform']} units={r['units']} tail={r['app_tail']} "
               f"name={r['name']!r} manual={r['manual']!r} linked_name={r['linked_name']!r} "
-              f"store_id={r['store_id']!r} formats={r['formats']}")
+              f"store_id={r['store_id']!r} approval={r['approval']} formats={r['formats']}")
 
 for r in rows:
     if r["has_linked"] and r["units"] == 0:
