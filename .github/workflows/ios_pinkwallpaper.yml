@@ -15,7 +15,7 @@ env:
   PINNED_CERT_ID: ZJCMV85R8V
 jobs:
   ios:
-    runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.mode == 'apply' && 'macos-15' || 'ubuntu-latest' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
