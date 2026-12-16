@@ -1,0 +1,146 @@
+name: iOS pinkwallpaper assets (inspect/apply)
+
+# Apple store images for com.roidnet.pinkwallpaper only: screenshots per
+# locale/display type, product-page header and search-results placements,
+# asset library. inspect is read-only and downloads the current screenshots
+# as an artifact for visual review. It never builds an IPA and never submits
+# for review.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect or apply'
+        required: true
+        default: 'inspect'
+        type: choice
+        options: [inspect, apply]
+
+permissions: {contents: read}
+
+env:
+  BUNDLE_ID: com.roidnet.pinkwallpaper
+  ASC_KEY_ID: XNCL6YSP92
+  ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pinkwallpaper (public)
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/pinkwallpaper
+          path: pink
+      - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow arabic-reshaper python-bidi
+      - name: Install Arabic font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core > /dev/null
+      - name: ASC assets ${{ inputs.mode }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          cat > /tmp/pink_assets.py <<'PY'
+          import os, json, time, sys
+          import jwt, requests
+          API = 'https://api.appstoreconnect.apple.com'
+          BUNDLE = os.environ['BUNDLE_ID']; MODE = os.environ['MODE']
+          def tok():
+              now = int(time.time())
+              return jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now,
+                                 'exp': now + 900, 'aud': 'appstoreconnect-v1'},
+                                os.environ['ASC_KEY_P8'].strip(), algorithm='ES256',
+                                headers={'kid': os.environ['ASC_KEY_ID'], 'typ': 'JWT'})
+          def call(m, path, body=None, **params):
+              h = {'Authorization': 'Bearer ' + tok()}
+              if body is not None: h['Content-Type'] = 'application/json'
+              r = requests.request(m, API + path, headers=h, params=params,
+                                   data=None if body is None else json.dumps(body), timeout=120)
+              try: data = r.json()
+              except ValueError: data = {'raw': r.text[:500]}
+              return r.status_code, data
+          def all_(path, **params):
+              out, url, first = [], path, True
+              while url:
+                  if first:
+                      st, b = call('GET', url, **params); first = False
+                      if st >= 400:
+                          print('GET_FAIL', url, st, json.dumps(b)[:600], flush=True); return out
+                  else:
+                      b = requests.get(url, headers={'Authorization': 'Bearer ' + tok()}, timeout=120).json()
+                  out += b.get('data', []); url = (b.get('links') or {}).get('next')
+              return out
+          def shot_info(sh):
+              a = sh['attributes']; asset = a.get('imageAsset') or {}
+              return {'fileName': a.get('fileName'),
+                      'state': (a.get('assetDeliveryState') or {}).get('state'),
+                      'w': asset.get('width'), 'h': asset.get('height')}
+          app = all_('/v1/apps', **{'filter[bundleId]': BUNDLE, 'limit': 5})[0]
+          print('APP', app['id'], app['attributes'].get('name'), app['attributes'].get('primaryLocale'), flush=True)
+          versions = all_(f"/v1/apps/{app['id']}/appStoreVersions", **{'filter[platform]': 'IOS', 'limit': 50})
+          for v in versions:
+              a = v['attributes']
+              print('VERSION', a.get('versionString'), a.get('appStoreState'), 'releaseType', a.get('releaseType'), 'id', v['id'], flush=True)
+          open_v = next((v for v in versions if v['attributes'].get('appStoreState') != 'READY_FOR_SALE'), versions[0])
+          print('OPEN_VERSION', open_v['attributes'].get('versionString'), open_v['attributes'].get('appStoreState'), flush=True)
+          for v in versions[:2]:
+              locs = all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations", limit=50)
+              for l in sorted(locs, key=lambda x: x['attributes'].get('locale', '')):
+                  locale = l['attributes'].get('locale')
+                  sets = all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50)
+                  for s in sets:
+                      dt = s['attributes'].get('screenshotDisplayType')
+                      shots = all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots", limit=50)
+                      print('SHOTS', v['attributes'].get('versionString'), locale, dt, 'count', len(shots),
+                            json.dumps([shot_info(x) for x in shots]), flush=True)
+                      if v['id'] == open_v['id'] and MODE == 'inspect':
+                          d = f"assets_inspect/{locale}/{dt}"; os.makedirs(d, exist_ok=True)
+                          for i, sh in enumerate(shots, 1):
+                              asset = sh['attributes'].get('imageAsset') or {}
+                              tpl = asset.get('templateUrl')
+                              if not tpl: continue
+                              url = tpl.replace('{w}', str(asset.get('width'))).replace('{h}', str(asset.get('height'))).replace('{f}', 'png')
+                              data = requests.get(url, timeout=120).content
+                              open(f"{d}/{i:02d}.png", 'wb').write(data)
+                              print('DOWNLOADED', locale, dt, i, len(data), flush=True)
+                  st, pl = call('GET', f"/v1/appStoreVersionLocalizations/{l['id']}/placements",
+                                **{'limit': 200, 'include': 'image'})
+                  placements = pl.get('data', []) if st < 400 else []
+                  included = {x['id']: x for x in pl.get('included', [])} if st < 400 else {}
+                  for p in placements:
+                      rel = ((p.get('relationships') or {}).get('image') or {}).get('data') or {}
+                      im = included.get(rel.get('id'), {})
+                      ia = im.get('attributes') or {}
+                      print('PLACEMENT', v['attributes'].get('versionString'), locale,
+                            p['attributes'].get('placementType'), 'imageId', rel.get('id'),
+                            'file', ia.get('fileName'), 'state', ia.get('state'),
+                            'spec', ia.get('specId'), 'ref', ia.get('referenceName'), flush=True)
+                  if not placements:
+                      print('PLACEMENT', v['attributes'].get('versionString'), locale, 'NONE', 'status', st, flush=True)
+                  previews = all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appPreviewSets", limit=50)
+                  print('PREVIEW_SETS', v['attributes'].get('versionString'), locale,
+                        [p['attributes'].get('previewType') for p in previews], flush=True)
+          st, lib = call('GET', f"/v1/apps/{app['id']}/assetLibrary")
+          if st < 400 and lib.get('data'):
+              lib_id = lib['data']['id']
+              images = all_(f"/v1/appAssetLibraries/{lib_id}/images", limit=200)
+              print('LIBRARY', lib_id, 'images', len(images), flush=True)
+              for im in images:
+                  a = im['attributes']
+                  print('LIB_IMAGE', im['id'], a.get('category'), a.get('state'), a.get('fileName'),
+                        'spec', a.get('specId'), 'ref', a.get('referenceName'),
+                        'keys', sorted(a.keys()), flush=True)
+          else:
+              print('LIBRARY_FAIL', st, json.dumps(lib)[:600], flush=True)
+          if MODE == 'inspect':
+              print('INSPECT ONLY'); sys.exit(0)
+          print('APPLY_NOT_IMPLEMENTED_YET'); sys.exit(1)
+          PY
+          python3 /tmp/pink_assets.py
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.mode == 'inspect' }}
+        with:
+          name: pink-assets-inspect
+          path: assets_inspect/
+          if-no-files-found: warn
