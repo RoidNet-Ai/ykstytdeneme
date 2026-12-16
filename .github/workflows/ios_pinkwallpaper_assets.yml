@@ -426,12 +426,12 @@ jobs:
                                                      radius=int(icon_s*0.22), fill=255)
               img.paste(icon_r, (int(tx - icon_s if rtl else tx), int(H*0.14)), mask)
               d = ImageDraw.Draw(img)
-              tf = fit_font(FONT_XB, shape(title, rtl), W*0.52, H*0.115)
+              tf = fit_font(FONT_XB, shape(title, rtl), W*0.40, H*0.115)
               draw_text(d, (tx, H*0.40), title, tf, (255, 255, 255), anchor, rtl)
-              sf = fit_font(FONT_B, shape(sub, rtl), W*0.52, H*0.058)
+              sf = fit_font(FONT_B, shape(sub, rtl), W*0.40, H*0.058)
               draw_text(d, (tx, H*0.40 + tf.size*1.35), sub, sf,
                         (255, 196, 216), anchor, rtl)
-              sf2 = fit_font(FONT_B, shape(sub2, rtl), W*0.52, H*0.046)
+              sf2 = fit_font(FONT_B, shape(sub2, rtl), W*0.40, H*0.046)
               draw_text(d, (tx, H*0.40 + tf.size*1.35 + sf.size*1.5), sub2, sf2,
                         (245, 245, 247), anchor, rtl)
               dev_w = int(H * (0.52 if kind == 'header' else 0.42))
@@ -504,7 +504,7 @@ jobs:
                       if kind == 'search' or ref not in creative_by_ref:
                           # search layout changed (text overlap fix): upload fresh;
                           # header unchanged: reuse library copy, no duplicates
-                          ref = ref + ' v3' if kind == 'search' else ref
+                          ref = ref + ' v4' if kind == 'search' else ref
                           image_id = creative_by_ref.get(ref) or upload_creative_prep(
                               f'generated/{locale}/{kind}.png', ref)
                       else:
