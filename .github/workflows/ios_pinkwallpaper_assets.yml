@@ -28,7 +28,7 @@ env:
 
 jobs:
   capture:
-    if: ${{ inputs.mode == 'capture' || inputs.mode == 'apply' }}
+    if: ${{ inputs.mode == 'capture' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -178,22 +178,13 @@ jobs:
           if-no-files-found: error
 
   assets:
-    needs: [capture]
-    if: ${{ !cancelled() && (inputs.mode == 'inspect' || (inputs.mode == 'apply' && needs.capture.result == 'success')) }}
+    if: ${{ inputs.mode == 'inspect' || inputs.mode == 'apply' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Checkout pinkwallpaper (public)
-        uses: actions/checkout@v4
-        with:
-          repository: RoidNet-Projects/pinkwallpaper
-          path: pink
-      - uses: actions/download-artifact@v4
-        if: ${{ inputs.mode == 'apply' }}
-        with:
-          name: pink-raw-screens
-          path: raw
+      # pinkwallpaper repo is private: raw screens + fonts + icon are
+      # committed under store/pinkwallpaper/ (captured in the app repo).
       - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow arabic-reshaper python-bidi
       - name: ASC assets ${{ inputs.mode }}
         env:
@@ -303,8 +294,8 @@ jobs:
               print('INSPECT ONLY'); sys.exit(0)
           # ---------------- compose marketing images ----------------
           from PIL import Image, ImageDraw, ImageFilter, ImageFont
-          FONT_XB = 'pink/assets/fonts/almarai/Almarai-ExtraBold.ttf'
-          FONT_B = 'pink/assets/fonts/almarai/Almarai-Bold.ttf'
+          FONT_XB = 'store/pinkwallpaper/assets/Almarai-ExtraBold.ttf'
+          FONT_B = 'store/pinkwallpaper/assets/Almarai-Bold.ttf'
           def shape(text, rtl):
               # Almarai has no Arabic presentation-form glyphs, so reshaper
               # output renders as tofu. Draw raw Arabic via libraqm instead.
@@ -354,7 +345,7 @@ jobs:
                   d.polygon(pts, fill=(255, 92, 138, a))
               return Image.alpha_composite(img.convert('RGBA'), ov).convert('RGB')
           def raw_screen(locale, name):
-              im = Image.open(f'raw/{locale}/{name}.png').convert('RGB')
+              im = Image.open(f'store/pinkwallpaper/raw/{locale}/{name}.png').convert('RGB')
               # strip system status bar (top) and system nav bar (bottom)
               return im.crop((0, int(im.height*0.045), im.width, int(im.height*0.972)))
           def device(img, screen, cx, top, dev_w, radius_ratio=0.075):
@@ -421,7 +412,7 @@ jobs:
           def compose_wide(locale, W, H, out, kind):
               rtl = locale == 'ar-SA'
               img = deco(gradient(W, H), rtl)
-              icon = Image.open('pink/assets/icons/icon.png').convert('RGB')
+              icon = Image.open('store/pinkwallpaper/assets/icon.png').convert('RGB')
               title = 'خلفيات وردية' if rtl else 'Pink Wallpapers'
               sub = '662 خلفية جميلة عالية الجودة' if rtl else '662 aesthetic HD wallpapers'
               sub2 = 'العربية والإنجليزية • تعمل بدون إنترنت' if rtl else 'Arabic and English • Works offline'
