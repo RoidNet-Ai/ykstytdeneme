@@ -1,19 +1,23 @@
 name: iOS pinkwallpaper assets (inspect/apply)
 
-# Apple store images for com.roidnet.pinkwallpaper only: screenshots per
-# locale/display type, product-page header and search-results placements,
-# asset library. inspect is read-only and downloads the current screenshots
-# as an artifact for visual review. It never builds an IPA and never submits
-# for review.
+# Apple store images for com.roidnet.pinkwallpaper only.
+# inspect: read-only ASC state + download current screenshots as artifact.
+# capture: real in-app screens from an Android emulator (offline, so no ads),
+#          English + Arabic, uploaded as an artifact for visual review.
+# apply:   capture + compose framed marketing images (Omar style: big centered
+#          title, device frame, pretty pink background) + upload to ASC:
+#          10 screenshots per locale for iPhone 6.9 / 6.5 and iPad 13 inch,
+#          header 3840x1646 and search 3840x2560 placed per locale, then
+#          read-back verification. Never builds an IPA, never submits.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'inspect or apply'
+        description: 'inspect, capture or apply'
         required: true
         default: 'inspect'
         type: choice
-        options: [inspect, apply]
+        options: [inspect, capture, apply]
 
 permissions: {contents: read}
 
@@ -23,7 +27,8 @@ env:
   ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
 
 jobs:
-  assets:
+  capture:
+    if: ${{ inputs.mode == 'capture' || inputs.mode == 'apply' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -33,19 +38,164 @@ jobs:
         with:
           repository: RoidNet-Projects/pinkwallpaper
           path: pink
+      - uses: actions/setup-java@v4
+        with: {distribution: 'zulu', java-version: '17'}
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: '3.47.1', channel: 'stable', cache: true}
+      - name: Build debug APK (capture only, never uploaded to a store)
+        working-directory: pink
+        run: |
+          yes | flutter doctor --android-licenses > /dev/null 2>&1 || true
+          flutter pub get
+          flutter build apk --debug
+          cp build/app/outputs/flutter-apk/app-debug.apk ../app-debug.apk
+          ls -la ../app-debug.apk
+      - name: Write capture script
+        run: |
+          cat > capture.sh <<'EOS'
+          #!/bin/bash
+          set -u
+          PKG=com.roidnet.pinkwallpaper
+          OUT=raw; mkdir -p "$OUT/en-US" "$OUT/ar-SA"
+          adb wait-for-device
+          for i in $(seq 1 60); do
+            [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ] && break; sleep 5
+          done
+          adb shell wm dismiss-keyguard > /dev/null 2>&1 || true
+          adb shell input keyevent 82 > /dev/null 2>&1 || true
+          read -r W H <<< "$(adb shell wm size | sed 's/.*: //' | tr 'x' ' ')"
+          echo "SCREEN $W x $H"
+          for s in window_animation_scale transition_animation_scale animator_duration_scale; do
+            adb shell settings put global $s 0 > /dev/null 2>&1 || true
+          done
+          adb install -r app-debug.apk || { echo "INSTALL FAILED"; exit 1; }
+          # Offline: wallpapers are bundled; ads/consent must not cover screens.
+          adb shell cmd connectivity airplane-mode enable > /dev/null 2>&1 || true
+          adb shell svc wifi disable > /dev/null 2>&1 || true
+          adb shell svc data disable > /dev/null 2>&1 || true
+          shot() { adb exec-out screencap -p > "$OUT/$1.png" 2>/dev/null; echo "SHOT $1 $(stat -c%s "$OUT/$1.png" 2>/dev/null)"; }
+          dump() { adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1; }
+          tap_text() {
+            dump
+            XY=$(python3 - "$1" <<'PY'
+          import re, sys
+          label = sys.argv[1]
+          try: xml = open('raw/ui.xml', encoding='utf-8', errors='replace').read()
+          except Exception: xml = ''
+          for m in re.finditer(r'(?:text|content-desc)="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', xml):
+              if label in m.group(1):
+                  x1,y1,x2,y2 = map(int, m.groups()[1:]); print((x1+x2)//2, (y1+y2)//2); break
+          PY
+          )
+            if [ -n "$XY" ]; then echo "TAP_TEXT $1 at $XY"; adb shell input tap $XY; return 0; fi
+            echo "TAP_TEXT_NOT_FOUND $1"; return 1
+          }
+          tap_bottom() {
+            dump
+            XY=$(python3 - "$1" "$W" "$H" <<'PY'
+          import re, sys
+          idx, W, H = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
+          try: xml = open('raw/ui.xml', encoding='utf-8', errors='replace').read()
+          except Exception: xml = ''
+          nodes = []
+          for m in re.finditer(r'clickable="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', xml):
+              x1,y1,x2,y2 = map(int, m.groups())
+              if y1 > H*0.82 and (x2-x1) < W*0.45 and (y2-y1) < H*0.12:
+                  nodes.append(((x1+x2)//2, (y1+y2)//2))
+          nodes = sorted(set(nodes))
+          print('BOTTOM_NODES', nodes, file=sys.stderr)
+          if len(nodes) >= 3:
+              print(*nodes[idx])
+          else:
+              print(int(W*[0.17,0.5,0.83][idx]), int(H*0.945))
+          PY
+          )
+            echo "TAP_BOTTOM $1 at $XY"; adb shell input tap $XY
+          }
+          tap_xy() { echo "TAP $1 $2"; adb shell input tap "$1" "$2"; }
+          swipe_up() { adb shell input swipe $((W/2)) $((H*3/4)) $((W/2)) $((H/3)) 450; sleep 2; }
+          back() { adb shell input keyevent 4; sleep 2; }
+          launch() {
+            adb shell am force-stop $PKG > /dev/null 2>&1 || true
+            adb shell am start -W -n "$PKG/.MainActivity" | tail -3
+          }
+          run_locale() {
+            LOC=$1; SETLBL=$2; FAVLBL=$3; LANGLBL=$4; NEXTLANG=$5; GRIDX=$6; SWIPE_FROM=$7; SWIPE_TO=$8
+            launch; sleep 1; shot "$LOC/splash"; sleep 6; shot "$LOC/home"
+            tap_xy $GRIDX $((H*55/100)); sleep 3; shot "$LOC/viewer"
+            adb shell input swipe $SWIPE_FROM $((H/2)) $SWIPE_TO $((H/2)) 350; sleep 2; shot "$LOC/viewer2"
+            tap_text "$FAVLBL" || true; sleep 1
+            adb shell input swipe $SWIPE_FROM $((H/2)) $SWIPE_TO $((H/2)) 350; sleep 2
+            tap_text "$FAVLBL" || true; sleep 1
+            tap_text "$SETLBL" || true; sleep 2; shot "$LOC/sheet"
+            back; back; sleep 1
+            tap_bottom 1; sleep 3; shot "$LOC/favorites"; back; sleep 1
+            swipe_up; shot "$LOC/grid2"; swipe_up; shot "$LOC/grid3"
+            tap_bottom 2; sleep 3; shot "$LOC/settings"
+            swipe_up; shot "$LOC/settings2"
+            if ! tap_text "$LANGLBL"; then swipe_up; tap_text "$LANGLBL" || true; fi
+            sleep 2; shot "$LOC/language"
+            if [ -n "$NEXTLANG" ]; then tap_text "$NEXTLANG" || true; sleep 3; fi
+            dump; cp "$OUT/ui.xml" "$OUT/$LOC/final-ui.xml" 2>/dev/null || true
+          }
+          run_locale en-US "Set as Wallpaper" "Add to Favorites" "Language" "العربية" $((W*26/100)) $((W*82/100)) $((W*18/100))
+          run_locale ar-SA "تعيين كخلفية" "إضافة للمفضلة" "اللغة" "" $((W*74/100)) $((W*18/100)) $((W*82/100))
+          ls -la "$OUT/en-US" "$OUT/ar-SA"
+          EOS
+          chmod +x capture.sh
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Capture real screens on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          emulator-boot-timeout: 1200
+          target: google_apis
+          arch: x86_64
+          profile: pixel_5
+          disable-animations: true
+          emulator-options: >-
+            -no-snapshot -no-window -gpu swiftshader_indirect -noaudio
+            -no-boot-anim -camera-back none
+          script: bash capture.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pink-raw-screens
+          path: raw/
+          if-no-files-found: error
+
+  assets:
+    needs: [capture]
+    if: ${{ !cancelled() && (inputs.mode == 'inspect' || (inputs.mode == 'apply' && needs.capture.result == 'success')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pinkwallpaper (public)
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/pinkwallpaper
+          path: pink
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.mode == 'apply' }}
+        with:
+          name: pink-raw-screens
+          path: raw
       - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow arabic-reshaper python-bidi
-      - name: Install Arabic font
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core > /dev/null
       - name: ASC assets ${{ inputs.mode }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           MODE: ${{ inputs.mode }}
         run: |
           cat > /tmp/pink_assets.py <<'PY'
-          import os, json, time, sys
+          import os, json, time, sys, math
           import jwt, requests
           API = 'https://api.appstoreconnect.apple.com'
           BUNDLE = os.environ['BUNDLE_ID']; MODE = os.environ['MODE']
+          LOCALES = ['en-US', 'ar-SA']
           def tok():
               now = int(time.time())
               return jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now,
@@ -76,71 +226,375 @@ jobs:
               return {'fileName': a.get('fileName'),
                       'state': (a.get('assetDeliveryState') or {}).get('state'),
                       'w': asset.get('width'), 'h': asset.get('height')}
+          def state_summary(app, versions, download=False):
+              summary = {}
+              open_v = next((v for v in versions if v['attributes'].get('appStoreState') != 'READY_FOR_SALE'), versions[0])
+              for v in versions[:2]:
+                  vs = v['attributes'].get('versionString')
+                  summary[vs] = {'state': v['attributes'].get('appStoreState'),
+                                 'releaseType': v['attributes'].get('releaseType'), 'locales': {}}
+                  locs = all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations", limit=50)
+                  for l in sorted(locs, key=lambda x: x['attributes'].get('locale', '')):
+                      locale = l['attributes'].get('locale')
+                      entry = {'locId': l['id'], 'sets': {}, 'placements': {}}
+                      for s in all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50):
+                          dt = s['attributes'].get('screenshotDisplayType')
+                          shots = all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots", limit=50)
+                          entry['sets'][dt] = {'setId': s['id'], 'count': len(shots),
+                                               'shots': [shot_info(x) for x in shots],
+                                               'shotIds': [x['id'] for x in shots]}
+                          print('SHOTS', vs, locale, dt, 'count', len(shots),
+                                json.dumps(entry['sets'][dt]['shots']), flush=True)
+                          if download and v['id'] == open_v['id']:
+                              d = f"assets_inspect/{locale}/{dt}"; os.makedirs(d, exist_ok=True)
+                              for i, sh in enumerate(shots, 1):
+                                  asset = sh['attributes'].get('imageAsset') or {}
+                                  tpl = asset.get('templateUrl')
+                                  if not tpl: continue
+                                  url = tpl.replace('{w}', str(asset.get('width'))).replace('{h}', str(asset.get('height'))).replace('{f}', 'png')
+                                  open(f"{d}/{i:02d}.png", 'wb').write(requests.get(url, timeout=120).content)
+                      st, pl = call('GET', f"/v1/appStoreVersionLocalizations/{l['id']}/placements",
+                                    **{'limit': 200, 'include': 'image'})
+                      included = {x['id']: x for x in pl.get('included', [])} if st < 400 else {}
+                      for p in (pl.get('data', []) if st < 400 else []):
+                          t = p['attributes'].get('placementType')
+                          rel = ((p.get('relationships') or {}).get('image') or {}).get('data') or {}
+                          ia = (included.get(rel.get('id'), {}) or {}).get('attributes') or {}
+                          entry['placements'].setdefault(t, []).append(
+                              {'imageId': rel.get('id'), 'file': ia.get('fileName'),
+                               'state': ia.get('state'), 'ref': ia.get('referenceName')})
+                      print('PLACEMENTS', vs, locale, json.dumps(entry['placements']), flush=True)
+                      summary[vs]['locales'][locale] = entry
+              st, lib = call('GET', f"/v1/apps/{app['id']}/assetLibrary")
+              lib_id = lib['data']['id'] if st < 400 and lib.get('data') else None
+              images = all_(f"/v1/appAssetLibraries/{lib_id}/images", limit=200) if lib_id else []
+              cats = {}
+              for im in images:
+                  a = im['attributes']
+                  cats[(a.get('category'), a.get('state'))] = cats.get((a.get('category'), a.get('state')), 0) + 1
+                  if a.get('category') == 'CREATIVE_ASSETS':
+                      print('LIB_CREATIVE', im['id'], a.get('state'), a.get('fileName'),
+                            'spec', a.get('specId'), 'ref', a.get('referenceName'), flush=True)
+              print('LIBRARY', lib_id, 'images', len(images), cats, flush=True)
+              return open_v, summary, lib_id
           app = all_('/v1/apps', **{'filter[bundleId]': BUNDLE, 'limit': 5})[0]
           print('APP', app['id'], app['attributes'].get('name'), app['attributes'].get('primaryLocale'), flush=True)
           versions = all_(f"/v1/apps/{app['id']}/appStoreVersions", **{'filter[platform]': 'IOS', 'limit': 50})
           for v in versions:
               a = v['attributes']
-              print('VERSION', a.get('versionString'), a.get('appStoreState'), 'releaseType', a.get('releaseType'), 'id', v['id'], flush=True)
-          open_v = next((v for v in versions if v['attributes'].get('appStoreState') != 'READY_FOR_SALE'), versions[0])
-          print('OPEN_VERSION', open_v['attributes'].get('versionString'), open_v['attributes'].get('appStoreState'), flush=True)
-          for v in versions[:2]:
-              locs = all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations", limit=50)
-              for l in sorted(locs, key=lambda x: x['attributes'].get('locale', '')):
-                  locale = l['attributes'].get('locale')
-                  sets = all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50)
-                  for s in sets:
-                      dt = s['attributes'].get('screenshotDisplayType')
-                      shots = all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots", limit=50)
-                      print('SHOTS', v['attributes'].get('versionString'), locale, dt, 'count', len(shots),
-                            json.dumps([shot_info(x) for x in shots]), flush=True)
-                      if v['id'] == open_v['id'] and MODE == 'inspect':
-                          d = f"assets_inspect/{locale}/{dt}"; os.makedirs(d, exist_ok=True)
-                          for i, sh in enumerate(shots, 1):
-                              asset = sh['attributes'].get('imageAsset') or {}
-                              tpl = asset.get('templateUrl')
-                              if not tpl: continue
-                              url = tpl.replace('{w}', str(asset.get('width'))).replace('{h}', str(asset.get('height'))).replace('{f}', 'png')
-                              data = requests.get(url, timeout=120).content
-                              open(f"{d}/{i:02d}.png", 'wb').write(data)
-                              print('DOWNLOADED', locale, dt, i, len(data), flush=True)
-                  st, pl = call('GET', f"/v1/appStoreVersionLocalizations/{l['id']}/placements",
-                                **{'limit': 200, 'include': 'image'})
-                  placements = pl.get('data', []) if st < 400 else []
-                  included = {x['id']: x for x in pl.get('included', [])} if st < 400 else {}
-                  for p in placements:
-                      rel = ((p.get('relationships') or {}).get('image') or {}).get('data') or {}
-                      im = included.get(rel.get('id'), {})
-                      ia = im.get('attributes') or {}
-                      print('PLACEMENT', v['attributes'].get('versionString'), locale,
-                            p['attributes'].get('placementType'), 'imageId', rel.get('id'),
-                            'file', ia.get('fileName'), 'state', ia.get('state'),
-                            'spec', ia.get('specId'), 'ref', ia.get('referenceName'), flush=True)
-                  if not placements:
-                      print('PLACEMENT', v['attributes'].get('versionString'), locale, 'NONE', 'status', st, flush=True)
-                  previews = all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appPreviewSets", limit=50)
-                  print('PREVIEW_SETS', v['attributes'].get('versionString'), locale,
-                        [p['attributes'].get('previewType') for p in previews], flush=True)
-          st, lib = call('GET', f"/v1/apps/{app['id']}/assetLibrary")
-          if st < 400 and lib.get('data'):
-              lib_id = lib['data']['id']
-              images = all_(f"/v1/appAssetLibraries/{lib_id}/images", limit=200)
-              print('LIBRARY', lib_id, 'images', len(images), flush=True)
-              for im in images:
-                  a = im['attributes']
-                  print('LIB_IMAGE', im['id'], a.get('category'), a.get('state'), a.get('fileName'),
-                        'spec', a.get('specId'), 'ref', a.get('referenceName'),
-                        'keys', sorted(a.keys()), flush=True)
-          else:
-              print('LIBRARY_FAIL', st, json.dumps(lib)[:600], flush=True)
+              print('VERSION', a.get('versionString'), a.get('appStoreState'),
+                    'releaseType', a.get('releaseType'), 'id', v['id'], flush=True)
+          open_v, before, lib_id = state_summary(app, versions, download=(MODE == 'inspect'))
+          print('BEFORE', json.dumps({k: {'state': v['state'], 'locales': {
+              loc: {'sets': {dt: s['count'] for dt, s in e['sets'].items()},
+                    'placements': {t: len(x) for t, x in e['placements'].items()}}
+              for loc, e in v['locales'].items()}} for k, v in before.items()}), flush=True)
           if MODE == 'inspect':
               print('INSPECT ONLY'); sys.exit(0)
-          print('APPLY_NOT_IMPLEMENTED_YET'); sys.exit(1)
+          # ---------------- compose marketing images ----------------
+          from PIL import Image, ImageDraw, ImageFilter, ImageFont
+          FONT_XB = 'pink/assets/fonts/almarai/Almarai-ExtraBold.ttf'
+          FONT_B = 'pink/assets/fonts/almarai/Almarai-Bold.ttf'
+          def shape(text, rtl):
+              if not rtl: return text
+              import arabic_reshaper
+              from bidi.algorithm import get_display
+              return get_display(arabic_reshaper.reshape(text))
+          def font(path, size):
+              return ImageFont.truetype(path, int(size))
+          def fit_font(path, text, max_w, start):
+              size = start
+              while size > 20:
+                  f = font(path, size)
+                  if f.getlength(text) <= max_w: return f
+                  size *= 0.94
+              return font(path, size)
+          def gradient(W, H, top=(22, 8, 24), mid=(61, 15, 43), bot=(122, 20, 66)):
+              img = Image.new('RGB', (1, H))
+              for y in range(H):
+                  t = y / H
+                  c = tuple(int(top[i] + (mid[i]-top[i]) * (t*2)) for i in range(3)) if t < 0.5 else \
+                      tuple(int(mid[i] + (bot[i]-mid[i]) * ((t-0.5)*2)) for i in range(3))
+                  img.putpixel((0, y), c)
+              return img.resize((W, H))
+          def deco(img, rtl=False):
+              W, H = img.size
+              ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+              d = ImageDraw.Draw(ov)
+              for (cx, cy, r, a) in [(0.92, 0.06, 0.30, 46), (0.06, 0.30, 0.20, 34),
+                                     (0.96, 0.62, 0.16, 30), (0.04, 0.88, 0.24, 38)]:
+                  x = (1-cx if rtl else cx) * W; y = cy * H; rr = r * W
+                  d.ellipse([x-rr, y-rr, x+rr, y+rr], fill=(255, 45, 120, a))
+              for (cx, cy, s, a) in [(0.10, 0.10, 0.035, 120), (0.88, 0.20, 0.028, 100),
+                                     (0.14, 0.52, 0.024, 80), (0.90, 0.86, 0.04, 110)]:
+                  x = (1-cx if rtl else cx) * W; y = cy * H; ss = s * W
+                  pts = []
+                  for k in range(60):
+                      t = 2 * math.pi * k / 60
+                      hx = 16 * math.sin(t)**3
+                      hy = 13*math.cos(t) - 5*math.cos(2*t) - 2*math.cos(3*t) - math.cos(4*t)
+                      pts.append((x + hx*ss/16, y - hy*ss/16))
+                  d.polygon(pts, fill=(255, 92, 138, a))
+              return Image.alpha_composite(img.convert('RGBA'), ov).convert('RGB')
+          def raw_screen(locale, name):
+              im = Image.open(f'raw/{locale}/{name}.png').convert('RGB')
+              # strip system status bar (top) and system nav bar (bottom)
+              return im.crop((0, int(im.height*0.045), im.width, int(im.height*0.972)))
+          def device(img, screen, cx, top, dev_w, radius_ratio=0.075):
+              dev_h = int(dev_w * screen.height / screen.width)
+              border = max(8, int(dev_w * 0.012))
+              radius = int(dev_w * radius_ratio)
+              shadow = Image.new('RGBA', (dev_w + 90, dev_h + 90), (0, 0, 0, 0))
+              ImageDraw.Draw(shadow).rounded_rectangle(
+                  [45, 45, dev_w + 45, dev_h + 45], radius=radius + border, fill=(0, 0, 0, 150))
+              img.paste(shadow.filter(ImageFilter.GaussianBlur(28)),
+                        (int(cx - dev_w/2 - 45), int(top - 18)),
+                        shadow.filter(ImageFilter.GaussianBlur(28)))
+              frame = Image.new('RGB', (dev_w + 2*border, dev_h + 2*border), (12, 10, 14))
+              fmask = Image.new('L', frame.size, 0)
+              ImageDraw.Draw(fmask).rounded_rectangle([0, 0, frame.width, frame.height],
+                                                      radius=radius + border, fill=255)
+              img.paste(frame, (int(cx - frame.width/2), int(top - border)), fmask)
+              shot = screen.resize((dev_w, dev_h), Image.LANCZOS)
+              mask = Image.new('L', shot.size, 0)
+              ImageDraw.Draw(mask).rounded_rectangle([0, 0, dev_w, dev_h], radius=radius, fill=255)
+              img.paste(shot, (int(cx - dev_w/2), int(top)), mask)
+              return dev_h
+          CAPTIONS = {
+              'en-US': [
+                  ('home', '662 Pink Wallpapers', 'Aesthetic HD backgrounds for your phone'),
+                  ('viewer', 'Preview Full Screen', 'See every detail before you set it'),
+                  ('sheet', 'Set in One Tap', 'Home screen, lock screen, or both'),
+                  ('favorites', 'Your Favorites, Saved', 'Tap the heart to keep the ones you love'),
+                  ('grid2', '497 Free Wallpapers', 'Plenty to explore, no account needed'),
+                  ('viewer2', 'Swipe Through Styles', 'Hearts, flowers, glitter and more'),
+                  ('settings2', 'Arabic and English', 'Simple settings, made for you'),
+                  ('grid3', 'Looks for Every Mood', 'Soft, cute, bold and dreamy pink'),
+                  ('language', 'Choose Your Language', 'Arabic or English, switch anytime'),
+                  ('splash', 'Pink Wallpapers', 'Aesthetic HD, ready offline'),
+              ],
+              'ar-SA': [
+                  ('home', '662 خلفية وردية', 'خلفيات جميلة عالية الجودة لهاتفك'),
+                  ('viewer', 'معاينة بملء الشاشة', 'شاهد كل التفاصيل قبل التعيين'),
+                  ('sheet', 'عيّنها بلمسة واحدة', 'الشاشة الرئيسية أو القفل أو كلاهما'),
+                  ('favorites', 'مفضلتك محفوظة', 'اضغط القلب لحفظ ما يعجبك'),
+                  ('grid2', '497 خلفية مجانية', 'خيارات كثيرة، بدون حساب'),
+                  ('viewer2', 'تصفح بالسحب', 'قلوب وورود ولمسات لامعة وأكثر'),
+                  ('settings2', 'العربية والإنجليزية', 'إعدادات بسيطة وواضحة'),
+                  ('grid3', 'إطلالات لكل مزاج', 'ناعمة ولطيفة وجريئة وحالمة'),
+                  ('language', 'اختر لغتك', 'العربية أو الإنجليزية، بدّل في أي وقت'),
+                  ('splash', 'خلفيات وردية', 'جودة عالية، تعمل بدون إنترنت'),
+              ],
+          }
+          def compose_shot(locale, idx, W, H, out):
+              name, title, sub = CAPTIONS[locale][idx]
+              rtl = locale == 'ar-SA'
+              img = deco(gradient(W, H), rtl)
+              d = ImageDraw.Draw(img)
+              tf = fit_font(FONT_XB, shape(title, rtl), W*0.90, W*0.078)
+              d.text((W/2, H*0.045), shape(title, rtl), font=tf, fill=(255, 255, 255), anchor='ma')
+              sf = fit_font(FONT_B, shape(sub, rtl), W*0.88, W*0.038)
+              d.text((W/2, H*0.045 + tf.size*1.28), shape(sub, rtl), font=sf,
+                     fill=(255, 196, 216), anchor='ma')
+              dev_w = int(W * (0.70 if W > 1600 else 0.80))
+              device(img, raw_screen(locale, name), W/2, H*0.175, dev_w)
+              os.makedirs(os.path.dirname(out), exist_ok=True)
+              img.save(out, 'PNG')
+              print('COMPOSED', out, img.size, os.path.getsize(out), flush=True)
+          def compose_wide(locale, W, H, out, kind):
+              rtl = locale == 'ar-SA'
+              img = deco(gradient(W, H), rtl)
+              icon = Image.open('pink/assets/icons/icon.png').convert('RGB')
+              title = 'خلفيات وردية' if rtl else 'Pink Wallpapers'
+              sub = '662 خلفية جميلة عالية الجودة' if rtl else '662 aesthetic HD wallpapers'
+              sub2 = 'العربية والإنجليزية • تعمل بدون إنترنت' if rtl else 'Arabic and English • Works offline'
+              # text block on the start side, devices on the other side
+              tx = W*0.94 if rtl else W*0.06
+              anchor = 'ra' if rtl else 'la'
+              icon_s = int(H*0.20)
+              icon_r = icon.resize((icon_s, icon_s), Image.LANCZOS)
+              mask = Image.new('L', icon_r.size, 0)
+              ImageDraw.Draw(mask).rounded_rectangle([0, 0, icon_s, icon_s],
+                                                     radius=int(icon_s*0.22), fill=255)
+              img.paste(icon_r, (int(tx - icon_s if rtl else tx), int(H*0.14)), mask)
+              d = ImageDraw.Draw(img)
+              tf = fit_font(FONT_XB, shape(title, rtl), W*0.52, H*0.115)
+              d.text((tx, H*0.40), shape(title, rtl), font=tf, fill=(255, 255, 255), anchor=anchor)
+              sf = fit_font(FONT_B, shape(sub, rtl), W*0.52, H*0.058)
+              d.text((tx, H*0.40 + tf.size*1.35), shape(sub, rtl), font=sf,
+                     fill=(255, 196, 216), anchor=anchor)
+              sf2 = fit_font(FONT_B, shape(sub2, rtl), W*0.52, H*0.046)
+              d.text((tx, H*0.40 + tf.size*1.35 + sf.size*1.5), shape(sub2, rtl), font=sf2,
+                     fill=(245, 245, 247), anchor=anchor)
+              dev_w = int(H * (0.52 if kind == 'header' else 0.46))
+              base_cx = W*0.24 if rtl else W*0.76
+              device(img, raw_screen(locale, 'viewer'), base_cx - dev_w*0.62, H*0.16, dev_w)
+              device(img, raw_screen(locale, 'home'), base_cx + dev_w*0.55, H*0.07, dev_w)
+              os.makedirs(os.path.dirname(out), exist_ok=True)
+              img.save(out, 'PNG')
+              print('COMPOSED', out, img.size, os.path.getsize(out), flush=True)
+          SIZES = {'APP_IPHONE_69': (1320, 2868), 'APP_IPHONE_67': (1290, 2796),
+                   'APP_IPHONE_65': (1242, 2688), 'APP_IPAD_PRO_3GEN_129': (2064, 2752)}
+          for locale in LOCALES:
+              for dt, (W, H) in SIZES.items():
+                  for i in range(10):
+                      compose_shot(locale, i, W, H, f'generated/{locale}/{dt}/{i+1:02d}.png')
+              compose_wide(locale, 3840, 1646, f'generated/{locale}/header.png', 'header')
+              compose_wide(locale, 3840, 2560, f'generated/{locale}/search.png', 'search')
+          # ---------------- ASC writes ----------------
+          problems = []
+          vs = open_v['attributes'].get('versionString')
+          if vs == '1.0.2' and open_v['attributes'].get('appStoreState') in (
+                  'REJECTED', 'PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'METADATA_REJECTED'):
+              st, body = call('PATCH', f"/v1/appStoreVersions/{open_v['id']}",
+                              {'data': {'type': 'appStoreVersions', 'id': open_v['id'],
+                                        'attributes': {'versionString': '1.0.3', 'releaseType': 'MANUAL'}}})
+              print('RENAME 1.0.2->1.0.3 MANUAL', st, json.dumps(body)[:400], flush=True)
+              if st >= 400: problems.append('rename failed')
+              else: vs = '1.0.3'
+          entry_by_locale = before[open_v['attributes'].get('versionString')]['locales']
+          def upload_shot(set_id, path):
+              data = open(path, 'rb').read()
+              st, body = call('POST', '/v1/appScreenshots', {'data': {
+                  'type': 'appScreenshots',
+                  'attributes': {'fileName': os.path.basename(path), 'fileSize': len(data)},
+                  'relationships': {'appScreenshotSet': {'data': {'type': 'appScreenshotSets', 'id': set_id}}}}})
+              if st >= 400:
+                  print('SHOT_RESERVE_FAIL', path, st, json.dumps(body)[:800], flush=True); return False
+              shot_id = body['data']['id']
+              for op in body['data']['attributes'].get('uploadOperations', []):
+                  headers = {h['name']: h['value'] for h in op.get('requestHeaders', [])}
+                  r = requests.request(op['method'], op['url'], headers=headers,
+                                       data=data[op['offset']:op['offset']+op['length']], timeout=300)
+                  if r.status_code >= 400:
+                      print('SHOT_PART_FAIL', path, r.status_code, r.text[:300], flush=True); return False
+              st, body = call('PATCH', f'/v1/appScreenshots/{shot_id}', {'data': {
+                  'type': 'appScreenshots', 'id': shot_id, 'attributes': {'uploaded': True}}})
+              if st >= 400:
+                  print('SHOT_COMMIT_FAIL', path, st, json.dumps(body)[:800], flush=True); return False
+              return True
+          def ensure_set(locale, loc_id, dt):
+              existing = entry_by_locale[locale]['sets'].get(dt)
+              if existing: return existing['setId'], dt
+              st, body = call('POST', '/v1/appScreenshotSets', {'data': {
+                  'type': 'appScreenshotSets', 'attributes': {'screenshotDisplayType': dt},
+                  'relationships': {'appStoreVersionLocalization': {
+                      'data': {'type': 'appStoreVersionLocalizations', 'id': loc_id}}}}})
+              print('SET_CREATE', locale, dt, st, json.dumps(body)[:500], flush=True)
+              if st < 400: return body['data']['id'], dt
+              return None, dt
+          for locale in LOCALES:
+              loc_id = entry_by_locale[locale]['locId']
+              # iPhone 6.9 first (proof), fallback 6.7 if enum rejected
+              set69, dt69 = ensure_set(locale, loc_id, 'APP_IPHONE_69')
+              if not set69:
+                  set69, dt69 = ensure_set(locale, loc_id, 'APP_IPHONE_67')
+                  print('SET_69_FALLBACK', locale, dt69, flush=True)
+              plan = [(dt69, set69), ('APP_IPHONE_65', None), ('APP_IPAD_PRO_3GEN_129', None)]
+              for dt, set_id in plan:
+                  if set_id is None:
+                      set_id, _ = ensure_set(locale, loc_id, dt)
+                  if not set_id:
+                      problems.append(f'{locale} {dt} no set'); continue
+                  old = entry_by_locale[locale]['sets'].get(dt, {}).get('shotIds', [])
+                  for shot_id in old:
+                      st, body = call('DELETE', f'/v1/appScreenshots/{shot_id}')
+                      print('SHOT_DELETE_OLD', locale, dt, shot_id, st, flush=True)
+                  ok = 0
+                  for i in range(1, 11):
+                      if upload_shot(set_id, f'generated/{locale}/{dt}/{i:02d}.png'): ok += 1
+                      else: problems.append(f'{locale} {dt} upload {i:02d} failed')
+                  print('SET_UPLOADED', locale, dt, ok, '/10', flush=True)
+          def upload_creative(path, reference):
+              data = open(path, 'rb').read()
+              st, body = call('POST', '/v1/appAssetLibraryImages', {'data': {
+                  'type': 'appAssetLibraryImages',
+                  'attributes': {'fileName': os.path.basename(path), 'fileSize': len(data),
+                                 'category': 'CREATIVE_ASSETS', 'referenceName': reference},
+                  'relationships': {'assetLibrary': {'data': {'type': 'appAssetLibraries', 'id': lib_id}}}}})
+              print('CREATIVE_RESERVE', reference, st, flush=True)
+              if st >= 400:
+                  print(json.dumps(body)[:800], flush=True); return None
+              image_id = body['data']['id']
+              for op in body['data']['attributes'].get('uploadOperations', []):
+                  headers = {h['name']: h['value'] for h in op.get('requestHeaders', [])}
+                  r = requests.request(op['method'], op['url'], headers=headers,
+                                       data=data[op['offset']:op['offset']+op['length']], timeout=300)
+                  if r.status_code >= 400:
+                      print('CREATIVE_PART_FAIL', reference, r.status_code, r.text[:300], flush=True); return None
+              st, body = call('PATCH', f'/v1/appAssetLibraryImages/{image_id}', {'data': {
+                  'type': 'appAssetLibraryImages', 'id': image_id, 'attributes': {'uploaded': True}}})
+              print('CREATIVE_COMMIT', reference, st, flush=True)
+              for _ in range(30):
+                  st, body = call('GET', f'/v1/appAssetLibraryImages/{image_id}')
+                  a = body.get('data', {}).get('attributes', {})
+                  print('CREATIVE_STATE', reference, a.get('state'), 'spec', a.get('specId'),
+                        'details', a.get('stateDetails'), flush=True)
+                  if a.get('state') in ('PREPARE_FOR_SUBMISSION', 'APPROVED'): return image_id
+                  if a.get('state') == 'FAILED': return None
+                  time.sleep(10)
+              return image_id
+          for locale in LOCALES:
+              loc_id = entry_by_locale[locale]['locId']
+              existing = entry_by_locale[locale]['placements']
+              for kind, ptype in [('header', 'PRODUCT_PAGE_HEADER_ASSET'),
+                                  ('search', 'APP_STORE_SEARCH_RESULTS_ASSET')]:
+                  if existing.get(ptype):
+                      print('PLACEMENT_EXISTS', locale, ptype, existing[ptype], flush=True); continue
+                  image_id = upload_creative(f'generated/{locale}/{kind}.png',
+                                             f'pinkwallpaper {kind} {locale} 1.0.3')
+                  if not image_id:
+                      problems.append(f'{locale} {kind} creative upload failed'); continue
+                  st, body = call('POST', '/v1/appAssetLibraryPlacements', {'data': {
+                      'type': 'appAssetLibraryPlacements',
+                      'attributes': {'placementType': ptype},
+                      'relationships': {
+                          'image': {'data': {'type': 'appAssetLibraryImages', 'id': image_id}},
+                          'appStoreVersionLocalization': {
+                              'data': {'type': 'appStoreVersionLocalizations', 'id': loc_id}}}}})
+                  print('PLACE', locale, ptype, st, json.dumps(body)[:800], flush=True)
+                  if st >= 400: problems.append(f'{locale} {ptype} placement {st}')
+          # ---------------- read-back verification ----------------
+          for attempt in range(18):
+              versions2 = all_(f"/v1/apps/{app['id']}/appStoreVersions",
+                               **{'filter[platform]': 'IOS', 'limit': 50})
+              open2, after, _ = state_summary(app, versions2)
+              vs2 = open2['attributes'].get('versionString')
+              pending = 0; bad = []
+              for locale in LOCALES:
+                  e = after[vs2]['locales'].get(locale, {})
+                  for dt in ('APP_IPHONE_69', 'APP_IPHONE_67', 'APP_IPHONE_65', 'APP_IPAD_PRO_3GEN_129'):
+                      s = e.get('sets', {}).get(dt)
+                      if not s: continue
+                      if s['count'] != 10: bad.append(f"{locale} {dt} count {s['count']}")
+                      pending += sum(1 for x in s['shots'] if x['state'] != 'COMPLETE')
+                  for ptype in ('PRODUCT_PAGE_HEADER_ASSET', 'APP_STORE_SEARCH_RESULTS_ASSET'):
+                      if not e.get('placements', {}).get(ptype):
+                          bad.append(f'{locale} {ptype} missing')
+              print('VERIFY attempt', attempt, 'version', vs2,
+                    open2['attributes'].get('appStoreState'),
+                    open2['attributes'].get('releaseType'),
+                    'pendingDelivery', pending, 'bad', bad, flush=True)
+              if pending == 0:
+                  problems += bad; break
+              time.sleep(20)
+          print('AFTER', json.dumps({k: {'state': v['state'], 'locales': {
+              loc: {'sets': {dt: s['count'] for dt, s in e['sets'].items()},
+                    'placements': {t: len(x) for t, x in e['placements'].items()}}
+              for loc, e in v['locales'].items()}} for k, v in after.items()}), flush=True)
+          print('PROBLEMS', problems if problems else 'none', flush=True)
+          sys.exit(1 if problems else 0)
           PY
           python3 /tmp/pink_assets.py
       - uses: actions/upload-artifact@v4
-        if: ${{ inputs.mode == 'inspect' }}
+        if: ${{ always() && inputs.mode == 'inspect' }}
         with:
           name: pink-assets-inspect
           path: assets_inspect/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.mode == 'apply' }}
+        with:
+          name: pink-generated-assets
+          path: generated/
           if-no-files-found: warn
