@@ -121,6 +121,11 @@ jobs:
           target=[v for v in versions if v['attributes'].get('versionString')==VNAME]
           if target:
               print('VERSION exists',VNAME,target[0]['attributes'].get('appStoreState'),target[0]['id'])
+          elif [v for v in versions if v['attributes'].get('appStoreState') in ('REJECTED','PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','METADATA_REJECTED','INVALID_BINARY')]:
+              open_v=[v for v in versions if v['attributes'].get('appStoreState') in ('REJECTED','PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','METADATA_REJECTED','INVALID_BINARY')][0]
+              print('VERSION renaming open',open_v['attributes'].get('versionString'),open_v['attributes'].get('appStoreState'),'->',VNAME)
+              v=call('PATCH',f"/v1/appStoreVersions/{open_v['id']}",{'data':{'type':'appStoreVersions','id':open_v['id'],'attributes':{'versionString':VNAME,'releaseType':'MANUAL'}}})['data']
+              print('VERSION renamed',VNAME,v['id'],v['attributes'].get('appStoreState'))
           else:
               body={'data':{'type':'appStoreVersions','attributes':{'platform':'IOS','versionString':VNAME,'releaseType':'MANUAL'},
                 'relationships':{'app':{'data':{'type':'apps','id':app}}}}}
