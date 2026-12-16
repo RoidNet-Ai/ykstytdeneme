@@ -2,7 +2,7 @@ name: iOS pinkwallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, submit]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, submit, withdraw]}
       version_name: {description: 'Version name', required: false, default: '1.0.2'}
       build_number: {description: 'Build number', required: false, default: '9'}
 permissions: {contents: read}
@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Checkout pinkwallpaper (public)
+        if: ${{ inputs.mode == 'apply' }}
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/pinkwallpaper
@@ -99,6 +100,30 @@ jobs:
           print('PROFILES_TOTAL',len(profiles))
           if MODE=='state':
               print('STATE ONLY'); sys.exit(0)
+          if MODE=='withdraw':
+              # Cancel the in-review submission, then rename the open version to VNAME.
+              subs=all_(f'/v1/apps/{app}/reviewSubmissions',limit=50,**{'filter[platform]':'IOS'})
+              for sub in subs:
+                  print('SUBMISSION',sub['id'],sub['attributes'].get('state'),sub['attributes'].get('submittedDate'))
+                  if sub['attributes'].get('state') in ('WAITING_FOR_REVIEW','IN_REVIEW'):
+                      try:
+                          r=call('PATCH',f"/v1/reviewSubmissions/{sub['id']}",{'data':{'type':'reviewSubmissions','id':sub['id'],'attributes':{'canceled':True}}})
+                          print('CANCELED',sub['id'],(r.get('data') or {}).get('attributes',{}).get('state'))
+                      except SystemExit:
+                          print('CANCEL failed',sub['id'])
+              import time as _t
+              for _ in range(30):
+                  vs=all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':50})
+                  open_vs=[v for v in vs if v['attributes'].get('appStoreState') not in ('READY_FOR_SALE',)]
+                  print('OPEN',[(v['attributes'].get('versionString'),v['attributes'].get('appStoreState')) for v in open_vs])
+                  if open_vs and open_vs[0]['attributes'].get('appStoreState') in ('PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED','INVALID_BINARY'):
+                      v=open_vs[0]
+                      if v['attributes'].get('versionString')!=VNAME:
+                          v=call('PATCH',f"/v1/appStoreVersions/{v['id']}",{'data':{'type':'appStoreVersions','id':v['id'],'attributes':{'versionString':VNAME,'releaseType':'MANUAL'}}})['data']
+                      print('WITHDRAWN READBACK',v['attributes'].get('versionString'),v['attributes'].get('appStoreState'),v['attributes'].get('releaseType'))
+                      sys.exit(0)
+                  _t.sleep(20)
+              raise SystemExit('version did not become editable after cancel')
           # APPLY: ensure profile (create once, pinned cert only; never create/revoke certs)
           if not any(c['id']==os.environ['PINNED_CERT_ID'] for c in certs):
               raise SystemExit('pinned distribution certificate absent; stopping, not creating one')
@@ -341,7 +366,7 @@ jobs:
               desc=patch.get('description') or a.get('description') or ''
               if desc and 'roidnet.com/links/app-terms.html' not in desc:
                   patch['description']=desc.rstrip()+'\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
-              patch['whatsNew']='إصلاح حفظ الخلفية في المعرض وتحسين مكان الإعلان.' if locale.startswith('ar') else 'Fixed saving wallpapers to the gallery and improved ad placement.'
+              patch['whatsNew']='إصلاح انهيار التمرير على آيباد وحفظ الخلفية في المعرض، وتحسين مكان الإعلان.' if locale.startswith('ar') else 'Fixed the iPad home scrolling crash and saving wallpapers to the gallery, and improved ad placement.'
               call('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
               print('LOC patched',locale,sorted(patch))
               sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
