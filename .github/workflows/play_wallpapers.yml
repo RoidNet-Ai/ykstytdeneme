@@ -63,7 +63,7 @@ jobs:
           locales=[l.get('language') for l in listings] or ['en-US']
           notes=[]
           for lang in locales:
-              txt='إصلاح حفظ الخلفية في المعرض وتحسين مكان الإعلان.' if lang.startswith('ar') else 'Fixed saving wallpapers to the gallery and improved ad placement.'
+              txt='إصلاح تحميل الخلفيات وحفظها في المعرض وتحسين الأداء.' if lang.startswith('ar') else 'Fixed wallpaper loading and saving to the gallery, and improved performance.'
               notes.append({'language':lang,'text':txt})
           body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
