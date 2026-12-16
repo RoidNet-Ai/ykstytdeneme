@@ -435,7 +435,7 @@ jobs:
               draw_text(d, (tx, H*0.40 + tf.size*1.35 + sf.size*1.5), sub2, sf2,
                         (245, 245, 247), anchor, rtl)
               dev_w = int(H * (0.52 if kind == 'header' else 0.42))
-              base_cx = W*0.27 if rtl else W*0.73
+              base_cx = W*0.23 if rtl else W*0.77
               device(img, raw_screen(locale, 'viewer'), base_cx - dev_w*0.62, H*0.16, dev_w)
               device(img, raw_screen(locale, 'home'), base_cx + dev_w*0.55, H*0.07, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -488,6 +488,11 @@ jobs:
                       if a.get('state') == 'FAILED': return None
                       time.sleep(10)
                   return image_id
+              lib_images = all_(f"/v1/appAssetLibraries/{lib_id}/images", limit=200)
+              creative_by_ref = {im['attributes'].get('referenceName'): im['id']
+                                 for im in lib_images
+                                 if im['attributes'].get('category') == 'CREATIVE_ASSETS'}
+              print('CREATIVE_EXISTING', creative_by_ref, flush=True)
               for locale in LOCALES:
                   loc_id = entry_by_locale[locale]['locId']
                   existing = entry_by_locale[locale]['placements']
@@ -495,8 +500,16 @@ jobs:
                                       ('search', 'APP_STORE_SEARCH_RESULTS_ASSET')]:
                       if existing.get(ptype):
                           print('PLACEMENT_EXISTS', locale, ptype, existing[ptype], flush=True); continue
-                      image_id = upload_creative_prep(f'generated/{locale}/{kind}.png',
-                                                      f'pinkwallpaper {kind} {locale} prepared')
+                      ref = f'pinkwallpaper {kind} {locale} prepared'
+                      if kind == 'search' or ref not in creative_by_ref:
+                          # search layout changed (text overlap fix): upload fresh;
+                          # header unchanged: reuse library copy, no duplicates
+                          ref = ref + ' v2' if kind == 'search' else ref
+                          image_id = creative_by_ref.get(ref) or upload_creative_prep(
+                              f'generated/{locale}/{kind}.png', ref)
+                      else:
+                          image_id = creative_by_ref[ref]
+                          print('CREATIVE_REUSE', ref, image_id, flush=True)
                       if not image_id:
                           problems.append(f'{locale} {kind} creative upload failed'); continue
                       st, body = call('POST', '/v1/appAssetLibraryPlacements', {'data': {
