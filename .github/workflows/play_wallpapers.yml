@@ -1,0 +1,84 @@
+name: Play wallpapers (state/apply)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply]}
+      package: {description: 'Play package', required: true}
+      repo: {description: 'GitHub repo holding AAB release', required: false, default: ''}
+      tag: {description: 'Release tag holding AAB', required: false, default: ''}
+      version_name: {description: 'Version name', required: false, default: ''}
+      version_code: {description: 'Version code', required: false, default: ''}
+permissions: {contents: read}
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Download AAB
+        if: ${{ github.event.inputs.mode == 'apply' }}
+        run: |
+          mkdir -p aab
+          curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app-release.aab || curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app.aab
+          ls -la aab/
+      - name: Play API
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          MODE: ${{ github.event.inputs.mode }}
+          PKG: ${{ github.event.inputs.package }}
+          VNAME: ${{ github.event.inputs.version_name }}
+          VCODE: ${{ github.event.inputs.version_code }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          cat > play_wp.py <<'PY'
+          import json,os,sys,requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG=os.environ['PKG']; MODE=os.environ['MODE']
+          creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
+          H={'Authorization':f'Bearer {creds.token}'}; BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
+          def call(m,url,**kw):
+              r=requests.request(m,url,headers=H,timeout=300,**kw); print(m,url.split(PKG)[-1],r.status_code)
+              if r.status_code>=400: print(r.text[:2000])
+              return r
+          r=call('POST',f'{BASE}/edits'); assert r.status_code<400, 'cannot create edit'
+          edit=r.json()['id']; print('edit',edit)
+          listings=call('GET',f'{BASE}/edits/{edit}/listings').json().get('listings',[])
+          print('LOCALES',[l.get('language') for l in listings])
+          tracks=call('GET',f'{BASE}/edits/{edit}/tracks').json().get('tracks',[])
+          for t in tracks:
+              for rel in t.get('releases',[]): print('TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'))
+          bundles=call('GET',f'{BASE}/edits/{edit}/bundles').json().get('bundles',[])
+          print('BUNDLES',[b.get('versionCode') for b in bundles])
+          if MODE=='state':
+              call('DELETE',f'{BASE}/edits/{edit}'); print('STATE ONLY'); sys.exit(0)
+          code=int(os.environ['VCODE']); vname=os.environ['VNAME']
+          if code in [b.get('versionCode') for b in bundles]:
+              print('bundle already uploaded',code)
+          else:
+              fn=[f for f in os.listdir('aab') if f.endswith('.aab')][0]; data=open(f'aab/{fn}','rb').read(); print('AAB bytes',len(data))
+              up=requests.post(f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}/edits/{edit}/bundles?uploadType=media',headers={**H,'Content-Type':'application/octet-stream'},data=data,timeout=600)
+              print('UPLOAD',up.status_code,up.text[:500]); assert up.status_code<400; assert up.json()['versionCode']==code
+          locales=[l.get('language') for l in listings] or ['en-US']
+          notes=[]
+          for lang in locales:
+              txt='إصلاح حفظ الخلفية في المعرض وتحسين مكان الإعلان.' if lang.startswith('ar') else 'Fixed saving wallpapers to the gallery and improved ad placement.'
+              notes.append({'language':lang,'text':txt})
+          body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
+          r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
+          r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code)
+          r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false'); print('COMMIT_SEND_REVIEW',r.status_code,r.text[:500])
+          if r.status_code>=400:
+              # fallback: commit as not sent so upload is not lost, report clearly
+              r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_NOT_SENT_FALLBACK',r2.status_code,r2.text[:500]); assert r2.status_code<400
+              print('RESULT UPLOADED_NOT_SENT')
+          else:
+              print('RESULT SENT_FOR_REVIEW')
+          r=call('POST',f'{BASE}/edits'); edit2=r.json()['id']
+          tracks=call('GET',f'{BASE}/edits/{edit2}/tracks').json().get('tracks',[])
+          for t in tracks:
+              for rel in t.get('releases',[]): print('READBACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),rel.get('releaseNotes'))
+          call('DELETE',f'{BASE}/edits/{edit2}'); print('APPLY DONE')
+          PY
+          python3 play_wp.py
