@@ -17,7 +17,7 @@ on:
         required: true
         default: 'inspect'
         type: choice
-        options: [inspect, capture, apply]
+        options: [inspect, capture, apply, prepare]
 
 permissions: {contents: read}
 
@@ -178,7 +178,7 @@ jobs:
           if-no-files-found: error
 
   assets:
-    if: ${{ inputs.mode == 'inspect' || inputs.mode == 'apply' }}
+    if: ${{ inputs.mode == 'inspect' || inputs.mode == 'apply' || inputs.mode == 'prepare' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -449,6 +449,73 @@ jobs:
                       compose_shot(locale, i, W, H, f'generated/{locale}/{dt}/{i+1:02d}.png')
               compose_wide(locale, 3840, 1646, f'generated/{locale}/header.png', 'header')
               compose_wide(locale, 3840, 2560, f'generated/{locale}/search.png', 'search')
+          # ---------------- prepare (version in review) ----------------
+          # Compose everything, upload header/search creative assets to the
+          # Asset Library and try placement. Never deletes/uploads
+          # screenshots, never renames, never withdraws or submits: while
+          # WAITING_FOR_REVIEW Apple locks screenshot/placement changes
+          # (409), so assets stay ready in the library for the next
+          # editable version.
+          if MODE == 'prepare':
+              problems = []
+              entry_by_locale = before[open_v['attributes'].get('versionString')]['locales']
+              def upload_creative_prep(path, reference):
+                  data = open(path, 'rb').read()
+                  st, body = call('POST', '/v1/appAssetLibraryImages', {'data': {
+                      'type': 'appAssetLibraryImages',
+                      'attributes': {'fileName': os.path.basename(path), 'fileSize': len(data),
+                                     'category': 'CREATIVE_ASSETS', 'referenceName': reference},
+                      'relationships': {'assetLibrary': {'data': {'type': 'appAssetLibraries', 'id': lib_id}}}}})
+                  print('CREATIVE_RESERVE', reference, st, flush=True)
+                  if st >= 400:
+                      print(json.dumps(body)[:800], flush=True); return None
+                  image_id = body['data']['id']
+                  for op in body['data']['attributes'].get('uploadOperations', []):
+                      headers = {h['name']: h['value'] for h in op.get('requestHeaders', [])}
+                      r = requests.request(op['method'], op['url'], headers=headers,
+                                           data=data[op['offset']:op['offset']+op['length']], timeout=300)
+                      if r.status_code >= 400:
+                          print('CREATIVE_PART_FAIL', reference, r.status_code, r.text[:300], flush=True); return None
+                  st, body = call('PATCH', f'/v1/appAssetLibraryImages/{image_id}', {'data': {
+                      'type': 'appAssetLibraryImages', 'id': image_id, 'attributes': {'uploaded': True}}})
+                  print('CREATIVE_COMMIT', reference, st, flush=True)
+                  for _ in range(30):
+                      st, body = call('GET', f'/v1/appAssetLibraryImages/{image_id}')
+                      a = body.get('data', {}).get('attributes', {})
+                      print('CREATIVE_STATE', reference, a.get('state'), 'spec', a.get('specId'),
+                            'details', a.get('stateDetails'), flush=True)
+                      if a.get('state') in ('PREPARE_FOR_SUBMISSION', 'APPROVED'): return image_id
+                      if a.get('state') == 'FAILED': return None
+                      time.sleep(10)
+                  return image_id
+              for locale in LOCALES:
+                  loc_id = entry_by_locale[locale]['locId']
+                  existing = entry_by_locale[locale]['placements']
+                  for kind, ptype in [('header', 'PRODUCT_PAGE_HEADER_ASSET'),
+                                      ('search', 'APP_STORE_SEARCH_RESULTS_ASSET')]:
+                      if existing.get(ptype):
+                          print('PLACEMENT_EXISTS', locale, ptype, existing[ptype], flush=True); continue
+                      image_id = upload_creative_prep(f'generated/{locale}/{kind}.png',
+                                                      f'pinkwallpaper {kind} {locale} prepared')
+                      if not image_id:
+                          problems.append(f'{locale} {kind} creative upload failed'); continue
+                      st, body = call('POST', '/v1/appAssetLibraryPlacements', {'data': {
+                          'type': 'appAssetLibraryPlacements',
+                          'attributes': {'placementType': ptype},
+                          'relationships': {
+                              'image': {'data': {'type': 'appAssetLibraryImages', 'id': image_id}},
+                              'appStoreVersionLocalization': {
+                                  'data': {'type': 'appStoreVersionLocalizations', 'id': loc_id}}}}})
+                      print('PLACE_ATTEMPT', locale, ptype, st, json.dumps(body)[:800], flush=True)
+              versions2 = all_(f"/v1/apps/{app['id']}/appStoreVersions",
+                               **{'filter[platform]': 'IOS', 'limit': 50})
+              open2, after, _ = state_summary(app, versions2)
+              print('AFTER', json.dumps({k: {'state': v['state'], 'releaseType': v['releaseType'], 'locales': {
+                  loc: {'sets': {dt: s['count'] for dt, s in e['sets'].items()},
+                        'placements': {t: len(x) for t, x in e['placements'].items()}}
+                  for loc, e in v['locales'].items()}} for k, v in after.items()}), flush=True)
+              print('PROBLEMS', problems if problems else 'none', flush=True)
+              sys.exit(1 if problems else 0)
           # ---------------- ASC writes ----------------
           problems = []
           vs = open_v['attributes'].get('versionString')
@@ -601,7 +668,7 @@ jobs:
           path: assets_inspect/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && inputs.mode == 'apply' }}
+        if: ${{ always() && (inputs.mode == 'apply' || inputs.mode == 'prepare') }}
         with:
           name: pink-generated-assets
           path: generated/
