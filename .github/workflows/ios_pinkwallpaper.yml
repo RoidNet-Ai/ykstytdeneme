@@ -217,6 +217,11 @@ jobs:
         if: ${{ inputs.mode == 'apply' }}
         working-directory: pink
         run: |
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
           flutter pub get
           flutter build ipa --release --export-options-plist=ExportOptions.plist
           ls -la build/ios/ipa/
