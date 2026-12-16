@@ -148,7 +148,7 @@ jobs:
             if [ -n "$NEXTLANG" ]; then tap_text "$NEXTLANG" || true; sleep 3; fi
             dump; cp "$OUT/ui.xml" "$OUT/$LOC/final-ui.xml" 2>/dev/null || true
           }
-          run_locale en-US "Set as Wallpaper" "Add to Favorites" "Language" "العربية" $((W*26/100)) $((W*82/100)) $((W*18/100)) $((W*17/100)) $((W*83/100))
+          run_locale en-US "Set as Wallpaper" "Add to Favorites" "Language" "Arabic" $((W*26/100)) $((W*82/100)) $((W*18/100)) $((W*17/100)) $((W*83/100))
           run_locale ar-SA "تعيين كخلفية" "إضافة للمفضلة" "اللغة" "" $((W*74/100)) $((W*18/100)) $((W*82/100)) $((W*83/100)) $((W*17/100))
           ls -la "$OUT/en-US" "$OUT/ar-SA"
           EOS
