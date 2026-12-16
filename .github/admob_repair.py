@@ -34,6 +34,11 @@ for a in sorted(apps,key=lambda x:(name(x).lower(),x.get("platform",""))):
  print(f"APP {a.get('platform')} linked={bool(a.get('linkedAppInfo'))} units={len(fmts)} missing={miss} extra={sorted(set(extra))} name={name(a)!r} manual={(a.get('manualAppInfo',{}) or {}).get('displayName')!r} store={(a.get('linkedAppInfo',{}) or {}).get('displayName')!r}")
  if miss and len(fmts)>0:missing.append((a,miss))
 print("REPAIR missing_units_existing_apps",sum(len(m) for _,m in missing),"apps",len(missing))
+if MODE=="rename-probe":
+ u=next(x for x in units if x.get("displayName")=="Native")
+ print("PATCH_UNIT_SAME_NAME",http("PATCH",f"/v1beta/{u['name']}?updateMask=displayName",{"displayName":"Native"})[0])
+ a=next(x for x in apps if name(x)=="awscloudpractitioner")
+ print("PATCH_APP_SAME_NAME",http("PATCH",f"/v1beta/{a['name']}?updateMask=manualAppInfo.displayName",{"manualAppInfo":{"displayName":"awscloudpractitioner"}})[0])
 if MODE in ("probe","apply"):
  targets=missing[:1] if MODE=="probe" else missing
  created=0;failed=0
