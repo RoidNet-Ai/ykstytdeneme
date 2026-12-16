@@ -8,6 +8,7 @@ on:
       tag: {description: 'Release tag holding AAB', required: false, default: ''}
       version_name: {description: 'Version name', required: false, default: ''}
       version_code: {description: 'Version code', required: false, default: ''}
+      release_status: {description: 'Release status', required: false, default: 'draft', type: choice, options: [draft, completed]}
 permissions: {contents: read}
 jobs:
   play:
@@ -17,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install google-auth requests
       - name: Download AAB
-        if: ${{ github.event.inputs.mode == 'apply' }}
+        if: ${{ github.event.inputs.mode == 'apply' && github.event.inputs.tag != '' }}
         run: |
           mkdir -p aab
           curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app-release.aab || curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app.aab
@@ -29,6 +30,7 @@ jobs:
           PKG: ${{ github.event.inputs.package }}
           VNAME: ${{ github.event.inputs.version_name }}
           VCODE: ${{ github.event.inputs.version_code }}
+          RSTATUS: ${{ github.event.inputs.release_status }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
           cat > play_wp.py <<'PY'
@@ -63,9 +65,9 @@ jobs:
           locales=[l.get('language') for l in listings] or ['en-US']
           notes=[]
           for lang in locales:
-              txt='إصلاح تحميل الخلفيات وحفظها في المعرض وتحسين الأداء.' if lang.startswith('ar') else 'Fixed wallpaper loading and saving to the gallery, and improved performance.'
+              txt='🎉 تحديث جديد\n🖼️ إصلاح حفظ الخلفية في المعرض\n✅ تعيين الخلفية بلمسة واحدة\n⚡ تحميل أسرع وأداء أفضل\n📱 مكان الإعلان صار آمنًا ولا يغطي الصورة\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!' if lang.startswith('ar') else '🎉 New Update\n🖼️ Fixed saving wallpapers to the gallery\n✅ Set your wallpaper in one tap\n⚡ Faster loading and better performance\n📱 Ads no longer cover the image\n⭐ If you like the app, your rating supports us!'
               notes.append({'language':lang,'text':txt})
-          body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
+          body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':os.environ.get('RSTATUS') or 'draft','releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
           r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code)
           r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false'); print('COMMIT_SEND_REVIEW',r.status_code,r.text[:500])
