@@ -42,13 +42,13 @@ jobs:
         with: {distribution: 'zulu', java-version: '17'}
       - uses: subosito/flutter-action@v2
         with: {flutter-version: '3.47.1', channel: 'stable', cache: true}
-      - name: Build debug APK (capture only, never uploaded to a store)
+      - name: Build profile APK (capture only, never uploaded to a store; profile avoids debug overflow stripes)
         working-directory: pink
         run: |
           yes | flutter doctor --android-licenses > /dev/null 2>&1 || true
           flutter pub get
-          flutter build apk --debug
-          cp build/app/outputs/flutter-apk/app-debug.apk ../app-debug.apk
+          flutter build apk --profile
+          cp build/app/outputs/flutter-apk/app-profile.apk ../app-debug.apk
           ls -la ../app-debug.apk
       - name: Write capture script
         run: |
@@ -76,7 +76,8 @@ jobs:
           shot() { adb exec-out screencap -p > "$OUT/$1.png" 2>/dev/null; echo "SHOT $1 $(stat -c%s "$OUT/$1.png" 2>/dev/null)"; }
           dump() { adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1; }
           tap_text() {
-            dump
+            for attempt in 1 2 3; do
+            dump; sleep 1
             XY=$(python3 - "$1" <<'PY'
           import re, sys
           label = sys.argv[1]
@@ -88,7 +89,10 @@ jobs:
           PY
           )
             if [ -n "$XY" ]; then echo "TAP_TEXT $1 at $XY"; adb shell input tap $XY; return 0; fi
-            echo "TAP_TEXT_NOT_FOUND $1"; return 1
+            echo "TAP_TEXT_NOT_FOUND $1 attempt $attempt"
+            grep -oE 'content-desc="[^"]+"' "$OUT/ui.xml" | sort -u | head -30
+            sleep 2; done
+            return 1
           }
           tap_bottom() {
             dump
@@ -100,7 +104,7 @@ jobs:
           nodes = []
           for m in re.finditer(r'clickable="true"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', xml):
               x1,y1,x2,y2 = map(int, m.groups())
-              if y1 > H*0.82 and (x2-x1) < W*0.45 and (y2-y1) < H*0.12:
+              if y1 > H*0.90 and (x2-x1) < W*0.45 and (y2-y1) < H*0.12:
                   nodes.append(((x1+x2)//2, (y1+y2)//2))
           nodes = sorted(set(nodes))
           print('BOTTOM_NODES', nodes, file=sys.stderr)
@@ -120,26 +124,26 @@ jobs:
             adb shell am start -W -n "$PKG/.MainActivity" | tail -3
           }
           run_locale() {
-            LOC=$1; SETLBL=$2; FAVLBL=$3; LANGLBL=$4; NEXTLANG=$5; GRIDX=$6; SWIPE_FROM=$7; SWIPE_TO=$8
+            LOC=$1; SETLBL=$2; FAVLBL=$3; LANGLBL=$4; NEXTLANG=$5; GRIDX=$6; SWIPE_FROM=$7; SWIPE_TO=$8; SETX=$9; FAVX=${10}
             launch; sleep 1; shot "$LOC/splash"; sleep 6; shot "$LOC/home"
             tap_xy $GRIDX $((H*55/100)); sleep 3; shot "$LOC/viewer"
             adb shell input swipe $SWIPE_FROM $((H/2)) $SWIPE_TO $((H/2)) 350; sleep 2; shot "$LOC/viewer2"
-            tap_text "$FAVLBL" || true; sleep 1
+            tap_xy $FAVX $((H*918/1000)); sleep 1
             adb shell input swipe $SWIPE_FROM $((H/2)) $SWIPE_TO $((H/2)) 350; sleep 2
-            tap_text "$FAVLBL" || true; sleep 1
-            tap_text "$SETLBL" || true; sleep 2; shot "$LOC/sheet"
+            tap_xy $FAVX $((H*918/1000)); sleep 1
+            tap_xy $SETX $((H*918/1000)); sleep 2; shot "$LOC/sheet"
             back; back; sleep 1
             tap_bottom 1; sleep 3; shot "$LOC/favorites"; back; sleep 1
             swipe_up; shot "$LOC/grid2"; swipe_up; shot "$LOC/grid3"
             tap_bottom 2; sleep 3; shot "$LOC/settings"
-            swipe_up; shot "$LOC/settings2"
+            adb shell input swipe $((W/2)) $((H*70/100)) $((W/2)) $((H*45/100)) 450; sleep 2; shot "$LOC/settings2"
             if ! tap_text "$LANGLBL"; then swipe_up; tap_text "$LANGLBL" || true; fi
             sleep 2; shot "$LOC/language"
             if [ -n "$NEXTLANG" ]; then tap_text "$NEXTLANG" || true; sleep 3; fi
             dump; cp "$OUT/ui.xml" "$OUT/$LOC/final-ui.xml" 2>/dev/null || true
           }
-          run_locale en-US "Set as Wallpaper" "Add to Favorites" "Language" "العربية" $((W*26/100)) $((W*82/100)) $((W*18/100))
-          run_locale ar-SA "تعيين كخلفية" "إضافة للمفضلة" "اللغة" "" $((W*74/100)) $((W*18/100)) $((W*82/100))
+          run_locale en-US "Set as Wallpaper" "Add to Favorites" "Language" "العربية" $((W*26/100)) $((W*82/100)) $((W*18/100)) $((W*17/100)) $((W*83/100))
+          run_locale ar-SA "تعيين كخلفية" "إضافة للمفضلة" "اللغة" "" $((W*74/100)) $((W*18/100)) $((W*82/100)) $((W*83/100)) $((W*17/100))
           ls -la "$OUT/en-US" "$OUT/ar-SA"
           EOS
           chmod +x capture.sh
