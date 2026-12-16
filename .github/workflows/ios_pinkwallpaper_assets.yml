@@ -435,7 +435,7 @@ jobs:
               draw_text(d, (tx, H*0.40 + tf.size*1.35 + sf.size*1.5), sub2, sf2,
                         (245, 245, 247), anchor, rtl)
               dev_w = int(H * (0.52 if kind == 'header' else 0.42))
-              base_cx = W*0.23 if rtl else W*0.77
+              base_cx = W*0.21 if rtl else W*0.79
               device(img, raw_screen(locale, 'viewer'), base_cx - dev_w*0.62, H*0.16, dev_w)
               device(img, raw_screen(locale, 'home'), base_cx + dev_w*0.55, H*0.07, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -504,7 +504,7 @@ jobs:
                       if kind == 'search' or ref not in creative_by_ref:
                           # search layout changed (text overlap fix): upload fresh;
                           # header unchanged: reuse library copy, no duplicates
-                          ref = ref + ' v2' if kind == 'search' else ref
+                          ref = ref + ' v3' if kind == 'search' else ref
                           image_id = creative_by_ref.get(ref) or upload_creative_prep(
                               f'generated/{locale}/{kind}.png', ref)
                       else:
