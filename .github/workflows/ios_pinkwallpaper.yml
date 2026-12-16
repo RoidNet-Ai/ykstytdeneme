@@ -286,6 +286,49 @@ jobs:
               print('LOC patched',locale,sorted(patch))
               sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
               print('LOC shotSets',locale,[(s['attributes'].get('screenshotDisplayType')) for s in sets])
+          # copy screenshots from previous version if target locale has none
+          prev_loc_ids={}
+          if prev:
+              for l in all_(f"/v1/appStoreVersions/{prev[0]['id']}/appStoreVersionLocalizations",limit=50):
+                  prev_loc_ids[l['attributes']['locale']]=l['id']
+          for l in locs:
+              locale=l['attributes']['locale']
+              sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
+              have={s['attributes'].get('screenshotDisplayType') for s in sets}
+              if locale not in prev_loc_ids: continue
+              psets=all_(f"/v1/appStoreVersionLocalizations/{prev_loc_ids[locale]}/appScreenshotSets",limit=50)
+              for ps in psets:
+                  dt=ps['attributes'].get('screenshotDisplayType')
+                  if dt in have:
+                      print('SHOTS exist',locale,dt); continue
+                  shots=all_(f"/v1/appScreenshotSets/{ps['id']}/appScreenshots",limit=50)
+                  if not shots: continue
+                  ns=call('POST','/v1/appScreenshotSets',{'data':{'type':'appScreenshotSets','attributes':{'screenshotDisplayType':dt},'relationships':{'appStoreVersionLocalization':{'data':{'type':'appStoreVersionLocalizations','id':l['id']}}}}})['data']
+                  print('SHOTS set created',locale,dt,'from',len(shots))
+                  for sh in shots:
+                      a=sh['attributes']; asset=a.get('imageAsset') or {}
+                      tpl=asset.get('templateUrl'); w=asset.get('width'); h=asset.get('height')
+                      if not tpl: print('SHOTS no template',a.get('fileName')); continue
+                      url=tpl.replace('{w}',str(w)).replace('{h}',str(h)).replace('{f}','png')
+                      data=requests.get(url,timeout=120).content
+                      fn=a.get('fileName') or 'screenshot.png'
+                      if not fn.lower().endswith('.png'): fn=fn.rsplit('.',1)[0]+'.png'
+                      up=call('POST','/v1/appScreenshots',{'data':{'type':'appScreenshots','attributes':{'fileName':fn,'fileSize':len(data)},'relationships':{'appScreenshotSet':{'data':{'type':'appScreenshotSets','id':ns['id']}}}}})['data']
+                      for op in up['attributes'].get('uploadOperations',[]):
+                          chunk=data[op['offset']:op['offset']+op['length']]
+                          hdrs={x['name']:x['value'] for x in op.get('requestHeaders',[])}
+                          r=requests.request(op['method'],op['url'],headers=hdrs,data=chunk,timeout=300)
+                          print('SHOTS part',r.status_code)
+                          assert r.status_code<300
+                      call('PATCH',f"/v1/appScreenshots/{up['id']}",{'data':{'type':'appScreenshots','id':up['id'],'attributes':{'uploaded':True}}})
+                      print('SHOTS uploaded',locale,dt,fn,len(data))
+          # subscriptions state (print only)
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              try:
+                  subs=all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50)
+                  print('SUBS',[(x['attributes'].get('productId'),x['attributes'].get('state')) for x in subs])
+              except SystemExit:
+                  print('SUBS query failed')
           # copyright + manual release
           call('PATCH',f'/v1/appStoreVersions/{vid}',{'data':{'type':'appStoreVersions','id':vid,'attributes':{'copyright':'2026 RoidNet','releaseType':'MANUAL'}}})
           print('VERSION copyright/manual patched')
