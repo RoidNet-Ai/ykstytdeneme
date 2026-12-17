@@ -488,18 +488,32 @@ jobs:
           av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
           print('AVAILABILITY', bool(av), (av or {}).get('id'))
           # age rating: Apple now requires socialMedia attribute
-          try:
-              ard=call('GET',f'/v1/appStoreVersions/{vid}/ageRatingDeclaration').get('data') or {}
-              print('AGE_RATING',ard.get('id'),ard.get('attributes'))
-              if ard.get('id'):
-                  attrs=dict(ard.get('attributes') or {})
-                  if attrs.get('socialMedia') is None:
-                      attrs['socialMedia']=False
-                      call('PATCH',f"/v1/ageRatingDeclarations/{ard['id']}",{'data':{'type':'ageRatingDeclarations','id':ard['id'],'attributes':attrs}})
-                      ard2=call('GET',f'/v1/appStoreVersions/{vid}/ageRatingDeclaration').get('data') or {}
-                      print('AGE_RATING READBACK',ard2.get('attributes'))
-          except SystemExit:
-              print('AGE_RATING fix failed')
+          import requests as _rq2
+          def raw2(m,path,body=None):
+              h={'Authorization':'Bearer '+tok(),'Content-Type':'application/json'}
+              r=_rq2.request(m,API+path,headers=h,data=None if body is None else json.dumps(body),timeout=120)
+              print('AGE_RATING',m,path,r.status_code, r.text[:500] if r.status_code>=300 else '')
+              return r
+          ard_id=None; ard_attrs={}
+          for _p in [f'/v1/ageRatingDeclarations/{vid}']:
+              r=raw2('GET',_p)
+              if r.status_code<300:
+                  d=r.json().get('data') or {}; ard_id=d.get('id'); ard_attrs=d.get('attributes') or {}
+                  print('AGE_RATING found',ard_id,ard_attrs)
+          if not ard_id:
+              for info in all_(f'/v1/apps/{app}/appInfos',limit=20):
+                  r=raw2('GET',f"/v1/appInfos/{info['id']}/ageRatingDeclaration")
+                  if r.status_code<300:
+                      d=r.json().get('data') or {}; ard_id=d.get('id'); ard_attrs=d.get('attributes') or {}
+                      print('AGE_RATING via appInfo',info['id'],ard_id,ard_attrs)
+                      if ard_id: break
+          if ard_id and ard_attrs.get('socialMedia') is None:
+              r=raw2('PATCH',f'/v1/ageRatingDeclarations/{ard_id}',{'data':{'type':'ageRatingDeclarations','id':ard_id,'attributes':{'socialMedia':False}}})
+              if r.status_code>=300:
+                  attrs=dict(ard_attrs); attrs['socialMedia']=False
+                  raw2('PATCH',f'/v1/ageRatingDeclarations/{ard_id}',{'data':{'type':'ageRatingDeclarations','id':ard_id,'attributes':attrs}})
+              r=raw2('GET',f'/v1/ageRatingDeclarations/{ard_id}')
+              if r.status_code<300: print('AGE_RATING READBACK',(r.json().get('data') or {}).get('attributes'))
           # combined submission items: subscription group + subscriptions + IAPs ready to submit
           extra_items=[]
           for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
