@@ -1,0 +1,405 @@
+name: iOS islamic-wallpapers (host)
+
+# Host workflow for RoidNet-Projects/islamic-wallpapers (same pattern as
+# ios_pinkwallpaper.yml): the ASC/signing secrets live as RoidNet-Ai org
+# secrets and do not reach RoidNet-Projects, so this repo hosts the run and
+# checks out the app repo (temporarily public) to build and publish.
+# Signing is MANUAL, pinned to distribution certificate ZJCMV85R8V.
+# Never create/revoke certificates, never allowProvisioningUpdates.
+# Modes: state/verify = read-only ASC report (no app checkout needed);
+# apply = build IPA on macos-26 + publish metadata/screenshots/build +
+# assets/creative/availability/review-notes + submit inspect;
+# store = same store steps without rebuilding (build already uploaded);
+# submit = combined review submission, then read-back.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'state, apply, store, submit or verify'
+        required: true
+        default: 'state'
+        type: choice
+        options: [state, apply, store, submit, verify]
+      version_name:
+        description: 'App Store version'
+        required: false
+        default: '1.0.6'
+      build_number:
+        description: 'Build number (higher than any previous Apple build)'
+        required: false
+        default: '14'
+
+permissions: {contents: read}
+
+env:
+  BUNDLE_ID: com.roidnet.islamicwallpapers
+  PROFILE_NAME: com.roidnet.islamicwallpapers appstore ci
+  TEAM_ID: SPCFH8PB8L
+  ASC_KEY_ID: XNCL6YSP92
+  ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+  PINNED_CERT_ID: ZJCMV85R8V
+  VERSION: ${{ inputs.version_name }}
+  BUILD_NUMBER: ${{ inputs.build_number }}
+
+jobs:
+  ios:
+    runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout islamic-wallpapers (public during run)
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/islamic-wallpapers
+          path: app
+
+      - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow || pip3 install --quiet pyjwt cryptography requests pillow
+
+      - name: ASC state (read-only)
+        if: ${{ inputs.mode == 'state' || inputs.mode == 'verify' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cat > /tmp/asc_state_host.py <<'PY'
+          import os, json, time, sys
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'
+          BUNDLE=os.environ['BUNDLE_ID']
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params or None,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code,flush=True)
+              if r.status_code>=300:
+                  print(r.text[:1200]); return r.status_code,{}
+              return r.status_code,(r.json() if r.content else {})
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  if first:
+                      st,b=call('GET',url,**params); first=False
+                  else:
+                      b=requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          apps=all_('/v1/apps',**{'filter[bundleId]':BUNDLE,'limit':5})
+          print('APPS',[(a['id'],a['attributes'].get('name'),a['attributes'].get('bundleId'),a['attributes'].get('primaryLocale'),a['attributes'].get('contentRightsDeclaration')) for a in apps])
+          if not apps: raise SystemExit('no ASC app for '+BUNDLE)
+          app=apps[0]['id']
+          for info in all_(f'/v1/apps/{app}/appInfos',limit=10):
+              print('APPINFO',info['id'],info['attributes'])
+              for rel in ('primaryCategory','secondaryCategory'):
+                  st,d=call('GET',f"/v1/appInfos/{info['id']}/{rel}")
+                  print(' ',rel,(d.get('data') or {}).get('id'))
+              for loc in all_(f"/v1/appInfos/{info['id']}/appInfoLocalizations",limit=50):
+                  print(' APPINFO_LOC',loc['attributes'])
+              st,d=call('GET',f"/v1/appInfos/{info['id']}/ageRatingDeclaration")
+              print(' AGE_RATING',st,(d.get('data') or {}).get('attributes'))
+          versions=all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':50})
+          for v in versions:
+              a=v['attributes']
+              print('VERSION',a.get('versionString'),a.get('appStoreState'),a.get('appVersionState'),'releaseType',a.get('releaseType'),'copyright',repr(a.get('copyright')),'created',a.get('createdDate'),'id',v['id'])
+          builds=all_('/v1/builds',**{'filter[app]':app,'limit':50,'sort':'-uploadedDate'})
+          maxbuild=0
+          for b in builds:
+              pre=call('GET',f"/v1/builds/{b['id']}/preReleaseVersion")[1].get('data') or {}
+              print('BUILD',(pre.get('attributes') or {}).get('version'),b['attributes'].get('version'),b['attributes'].get('processingState'),b['attributes'].get('uploadedDate'),'expired',b['attributes'].get('expired'),'id',b['id'])
+              try: maxbuild=max(maxbuild,int(b['attributes'].get('version')))
+              except Exception: pass
+          print('MAX_BUILD_NUMBER',maxbuild)
+          for v in versions[:3]:
+              vs=v['attributes'].get('versionString')
+              bld=call('GET',f"/v1/appStoreVersions/{v['id']}/build")[1].get('data')
+              print('VERSION_BUILD',vs,(bld or {}).get('attributes',{}).get('version') if bld else None,(bld or {}).get('attributes',{}).get('processingState') if bld else None)
+              rd=call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")[1].get('data')
+              ra=(rd or {}).get('attributes') or {}
+              print('REVIEW_DETAIL',vs,'notesLen',len(ra.get('notes') or ''),'contact',ra.get('contactFirstName'),ra.get('contactEmail'),ra.get('contactPhone'),'demoRequired',ra.get('demoAccountRequired'))
+              for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                  a=l['attributes']; desc=a.get('description') or ''
+                  sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
+                  counts={}
+                  for s in sets:
+                      shots=all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots",limit=50)
+                      counts[s['attributes'].get('screenshotDisplayType')]=(len(shots),sorted({(x['attributes'].get('assetDeliveryState') or {}).get('state') for x in shots}),sorted({str((x['attributes'].get('imageAsset') or {}).get('width'))+'x'+str((x['attributes'].get('imageAsset') or {}).get('height')) for x in shots}))
+                  pls=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/placements",limit=50)
+                  print('LOC',vs,a.get('locale'),'descLen',len(desc),'terms','app-terms' in desc,'privacy','app-privacy' in desc,'whatsNewLen',len(a.get('whatsNew') or ''),'keywordsLen',len(a.get('keywords') or ''),'support',a.get('supportUrl'),'marketing',a.get('marketingUrl'),'promoLen',len(a.get('promotionalText') or ''),'shots',counts,'placements',sorted(p['attributes'].get('placementType') for p in pls))
+          st,d=call('GET',f'/v2/appAvailabilities/{app}')
+          av=d.get('data') or {}
+          print('AVAILABILITY',st,av.get('id'),av.get('attributes'))
+          if av.get('id'):
+              terr=all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",limit=200)
+              print('TERRITORIES total',len(terr),'available',sum(1 for x in terr if x['attributes'].get('available')))
+          st,d=call('GET',f'/v1/apps/{app}/appPriceSchedule',**{'include':'manualPrices,automaticPrices,baseTerritory'})
+          print('PRICE_SCHEDULE',st,(d.get('data') or {}).get('id'),[(i['type'],i['id']) for i in d.get('included',[])][:5])
+          for iap in all_(f'/v1/apps/{app}/inAppPurchasesV2',limit=50):
+              print('IAP',iap['attributes'].get('productId'),iap['attributes'].get('state'),iap['id'])
+              for iv in all_(f"/v2/inAppPurchases/{iap['id']}/versions",limit=20):
+                  print(' IAPVERSION',iv['id'],iv['attributes'])
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              print('SUBGROUP',g['id'],g['attributes'].get('referenceName'))
+              for gv in all_(f"/v1/subscriptionGroups/{g['id']}/versions",limit=20):
+                  print(' GROUPVERSION',gv['id'],gv['attributes'])
+              for x in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  print('SUB',x['attributes'].get('productId'),x['attributes'].get('state'),x['attributes'].get('subscriptionPeriod'),x['id'])
+                  for sv in all_(f"/v1/subscriptions/{x['id']}/versions",limit=20):
+                      print(' SUBVERSION',sv['id'],sv['attributes'])
+          for sub in all_(f'/v1/apps/{app}/reviewSubmissions',limit=50,**{'filter[platform]':'IOS'}):
+              items=all_(f"/v1/reviewSubmissions/{sub['id']}/items",limit=50)
+              print('REVIEW_SUBMISSION',sub['id'],sub['attributes'].get('state'),sub['attributes'].get('submittedDate'),'items',[(i['id'],i['attributes'].get('state')) for i in items])
+          certs=all_('/v1/certificates',limit=100)
+          print('PINNED_CERT_PRESENT',any(c['id']==os.environ['PINNED_CERT_ID'] for c in certs))
+          profiles=all_('/v1/profiles',limit=200,**{'filter[profileType]':'IOS_APP_STORE'})
+          mine=[p for p in profiles if p['attributes'].get('name')==os.environ['PROFILE_NAME']]
+          print('PROFILE_MINE',[(p['id'],p['attributes'].get('profileState'),p['attributes'].get('expirationDate')) for p in mine])
+          print('STATE DONE')
+          PY
+          python3 /tmp/asc_state_host.py
+
+      # ---------- apply: build ----------
+      - uses: subosito/flutter-action@v2
+        if: ${{ inputs.mode == 'apply' }}
+        with: {channel: stable, cache: true}
+
+      - name: Select Xcode 26
+        if: ${{ inputs.mode == 'apply' }}
+        run: |
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Install pinned distribution certificate and profile (never create/revoke certs)
+        if: ${{ inputs.mode == 'apply' }}
+        env:
+          KEY_A: ${{ secrets.IOS_KEY_A }}
+          KEY_B: ${{ secrets.IOS_KEY_B }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          test -n "$KEY_A" && test -n "$KEY_B" || { echo "::error::IOS_KEY_A/B secrets absent; stopping, no certificate will be created"; exit 1; }
+          test -n "$ASC_KEY_P8" || { echo "::error::ASC_KEY_P8 secret absent"; exit 1; }
+          python3 - <<'PY'
+          import os,base64,time
+          import jwt,requests
+          from cryptography import x509
+          PINNED_CERT_ID=os.environ['PINNED_CERT_ID']
+          now=int(time.time())
+          key=os.environ["ASC_KEY_P8"].strip()
+          if "BEGIN PRIVATE KEY" not in key:
+              try: key=base64.b64decode(key).decode()
+              except Exception: key=key.replace("\\n","\n")
+          tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+          API="https://api.appstoreconnect.apple.com"
+          r=requests.get(API+"/v1/certificates/"+PINNED_CERT_ID,headers=H,timeout=60)
+          assert r.status_code==200, ("pinned certificate read failed",r.status_code)
+          cert=r.json()["data"]; attrs=cert["attributes"]
+          assert attrs.get("certificateType") in ("DISTRIBUTION","IOS_DISTRIBUTION"), attrs.get("certificateType")
+          content=attrs.get("certificateContent"); assert content, "pinned certificate content missing"
+          der=base64.b64decode(content)
+          cert_obj=x509.load_der_x509_certificate(der)
+          a=(os.environ["KEY_A"]+os.environ["KEY_B"]).strip()
+          p=int.from_bytes(base64.urlsafe_b64decode(a+"="*(-len(a)%4)),"big")
+          assert cert_obj.public_key().public_numbers().n % p == 0, "IOS_KEY_A/B do not belong to the pinned certificate"
+          open(os.environ["RUNNER_TEMP"]+"/cert.der","wb").write(der)
+          print("pinned certificate reused:",cert["id"],attrs.get("certificateType"),"expires",attrs.get("expirationDate"))
+          bids=requests.get(API+"/v1/bundleIds",headers=H,params={"filter[identifier]":os.environ["BUNDLE_ID"],"limit":10},timeout=60).json()["data"]
+          assert bids, "bundle id not registered"
+          bid=bids[0]["id"]
+          profs=requests.get(API+"/v1/profiles",headers=H,params={"filter[profileType]":"IOS_APP_STORE","filter[profileState]":"ACTIVE","limit":200,"include":"bundleId"},timeout=60).json()
+          prof=None
+          for pr in profs.get("data",[]):
+              rel=((pr.get("relationships") or {}).get("bundleId") or {}).get("data") or {}
+              if rel.get("id")==bid and pr["attributes"].get("name")==os.environ["PROFILE_NAME"]:
+                  prof=pr; break
+          if not prof:
+              body={"data":{"type":"profiles","attributes":{"name":os.environ["PROFILE_NAME"],"profileType":"IOS_APP_STORE"},"relationships":{"bundleId":{"data":{"type":"bundleIds","id":bid}},"certificates":{"data":[{"type":"certificates","id":cert["id"]}]}}}}
+              rr=requests.post(API+"/v1/profiles",headers=H,json=body,timeout=60)
+              print("create profile (once, reused after):",rr.status_code)
+              assert rr.status_code in (200,201), rr.text[:300]
+              prof=rr.json()["data"]
+          open(os.environ["RUNNER_TEMP"]+"/p.mobileprovision","wb").write(base64.b64decode(prof["attributes"]["profileContent"]))
+          print("profile ready:",prof["id"],os.environ["PROFILE_NAME"])
+          PY
+          P12_PASSWORD=$(openssl rand -hex 16)
+          echo "::add-mask::$P12_PASSWORD"
+          python3 - <<'PY'
+          import os,base64
+          from cryptography import x509
+          from cryptography.hazmat.primitives import serialization as S
+          from cryptography.hazmat.primitives.asymmetric import rsa
+          t=os.environ["RUNNER_TEMP"]
+          der=open(t+"/cert.der","rb").read()
+          cert_obj=x509.load_der_x509_certificate(der)
+          open(t+"/cert.pem","wb").write(cert_obj.public_bytes(S.Encoding.PEM))
+          N=cert_obj.public_key().public_numbers().n
+          a=(os.environ["KEY_A"]+os.environ["KEY_B"]).strip()
+          p=int.from_bytes(base64.urlsafe_b64decode(a+"="*(-len(a)%4)),"big")
+          assert N%p==0
+          q=N//p; e=65537
+          d=pow(e,-1,(p-1)*(q-1))
+          k=rsa.RSAPrivateNumbers(p,q,d,d%(p-1),d%(q-1),pow(q,-1,p),rsa.RSAPublicNumbers(e,N)).private_key()
+          open(t+"/key.pem","wb").write(k.private_bytes(S.Encoding.PEM,S.PrivateFormat.TraditionalOpenSSL,S.NoEncryption()))
+          PY
+          /usr/bin/openssl pkcs12 -export -inkey "$RUNNER_TEMP/key.pem" -in "$RUNNER_TEMP/cert.pem" -out "$RUNNER_TEMP/dist.p12" -passout pass:"$P12_PASSWORD"
+          rm -f "$RUNNER_TEMP/key.pem"
+          KC="$RUNNER_TEMP/build.keychain-db"
+          security create-keychain -p ci "$KC"
+          security set-keychain-settings -lut 21600 "$KC"
+          security unlock-keychain -p ci "$KC"
+          security import "$RUNNER_TEMP/dist.p12" -k "$KC" -P "$P12_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k ci "$KC"
+          security list-keychains -d user -s "$KC" login.keychain-db
+          mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+          UUID=$(security cms -D -i "$RUNNER_TEMP/p.mobileprovision" | plutil -extract UUID raw -)
+          cp "$RUNNER_TEMP/p.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$UUID.mobileprovision"
+          security find-identity -v -p codesigning "$KC"
+
+      - name: Manual signing settings (pinned certificate)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          python3 - <<'PY'
+          import re,os
+          p="ios/Runner.xcodeproj/project.pbxproj"
+          s=open(p).read()
+          b=os.environ["BUNDLE_ID"]; t=os.environ["TEAM_ID"]; n=os.environ["PROFILE_NAME"]
+          def fix(m):
+              blk=m.group(0)
+              if "PRODUCT_BUNDLE_IDENTIFIER = %s;"%b not in blk: return blk
+              blk=re.sub(r'\n\s*(CODE_SIGN_STYLE|DEVELOPMENT_TEAM|PROVISIONING_PROFILE_SPECIFIER|"?CODE_SIGN_IDENTITY(\[sdk=iphoneos\*\])?"?) = [^;]*;','',blk)
+              add='\n\t\t\t\tCODE_SIGN_STYLE = Manual;\n\t\t\t\tDEVELOPMENT_TEAM = %s;\n\t\t\t\tPROVISIONING_PROFILE_SPECIFIER = "%s";\n\t\t\t\t"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";'%(t,n)
+              return blk.replace("buildSettings = {","buildSettings = {"+add,1)
+          s2=re.sub(r'buildSettings = \{.*?\n\t\t\t\};',fix,s,flags=re.S)
+          assert s2.count("CODE_SIGN_STYLE = Manual;")>=3, "manual signing patch did not apply"
+          open(p,"w").write(s2)
+          print("manual signing set on Runner configs")
+          PY
+          cat > ExportOptions.plist <<PL
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+          <key>method</key><string>app-store-connect</string>
+          <key>teamID</key><string>$TEAM_ID</string>
+          <key>signingStyle</key><string>manual</string>
+          <key>signingCertificate</key><string>iPhone Distribution</string>
+          <key>provisioningProfiles</key><dict><key>$BUNDLE_ID</key><string>$PROFILE_NAME</string></dict>
+          <key>uploadSymbols</key><true/>
+          <key>manageAppVersionAndBuildNumber</key><false/>
+          <key>destination</key><string>export</string>
+          </dict></plist>
+          PL
+
+      - name: Build IPA (archive + export, manual signing)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter build ios --release --no-codesign --build-name="$VERSION" --build-number="$BUILD_NUMBER"
+          sed -i '' "s|^FLUTTER_BUILD_NAME=.*|FLUTTER_BUILD_NAME=$VERSION|" ios/Flutter/Generated.xcconfig
+          sed -i '' "s|^FLUTTER_BUILD_NUMBER=.*|FLUTTER_BUILD_NUMBER=$BUILD_NUMBER|" ios/Flutter/Generated.xcconfig
+          grep -E '^FLUTTER_BUILD_(NAME|NUMBER)=' ios/Flutter/Generated.xcconfig
+          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Runner.xcarchive" archive
+          mkdir -p build/ios/ipa
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Runner.xcarchive" -exportPath build/ios/ipa -exportOptionsPlist ExportOptions.plist
+          ls -la build/ios/ipa
+          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          test -n "$IPA" || { echo "::error::no .ipa exported"; exit 1; }
+          rm -rf "$RUNNER_TEMP/ipa_check" && mkdir -p "$RUNNER_TEMP/ipa_check"
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa_check"
+          APP=$(ls -d "$RUNNER_TEMP"/ipa_check/Payload/*.app | head -1)
+          echo "app: $APP"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")" = "$BUNDLE_ID"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "$VERSION"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = "$BUILD_NUMBER"
+          codesign -dv "$APP" 2>&1 | grep -E 'Authority|TeamIdentifier|Identifier' || true
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.mode == 'apply' }}
+        with: {name: islamicwallpapers-ipa, path: app/build/ios/ipa/*.ipa, retention-days: 7}
+
+      # ---------- apply/store: publish + store completeness ----------
+      - name: Publish metadata, screenshots and build (apply)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          python3 tools/ios/asc_publish.py --ipa "$IPA" --short-version "$VERSION" --build-number "$BUILD_NUMBER"
+
+      - name: Publish metadata and screenshots, attach existing build (store)
+        if: ${{ inputs.mode == 'store' }}
+        working-directory: app
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python3 tools/ios/asc_publish.py --skip-build --short-version "$VERSION" --build-number "$BUILD_NUMBER"
+          cat > /tmp/asc_attach.py <<'PY'
+          import os, json, time
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params or None,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code,flush=True)
+              if r.status_code>=300:
+                  print(r.text[:1500]); raise SystemExit('ASC %s %s -> %s'%(m,path,r.status_code))
+              return r.json() if r.content else {}
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  b=call('GET',url,**params) if first else requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  first=False; out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          app=all_('/v1/apps',**{'filter[bundleId]':os.environ['BUNDLE_ID'],'limit':5})[0]['id']
+          ver=[v for v in all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':50}) if v['attributes'].get('versionString')==os.environ['VERSION']][0]
+          build=None
+          for b in all_('/v1/builds',**{'filter[app]':app,'limit':50,'sort':'-uploadedDate'}):
+              if b['attributes'].get('version')!=os.environ['BUILD_NUMBER']: continue
+              pre=call('GET',f"/v1/builds/{b['id']}/preReleaseVersion").get('data') or {}
+              if (pre.get('attributes') or {}).get('version')==os.environ['VERSION']:
+                  build=b; break
+          if not build: raise SystemExit('build %s for %s not found in ASC'%(os.environ['BUILD_NUMBER'],os.environ['VERSION']))
+          print('BUILD',build['id'],build['attributes'].get('processingState'))
+          if build['attributes'].get('processingState')!='VALID': raise SystemExit('build not VALID')
+          call('PATCH',f"/v1/appStoreVersions/{ver['id']}/relationships/build",{'data':{'type':'builds','id':build['id']}})
+          print('BUILD ATTACHED',os.environ['BUILD_NUMBER'],build['id'])
+          PY
+          python3 /tmp/asc_attach.py
+
+      - name: Store completeness (copyright/category/footer/creative/availability/notes)
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' }}
+        working-directory: app
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python3 tools/ios/asc_assets.py apply-metadata
+          python3 tools/ios/asc_assets.py apply-footer
+          python3 tools/ios/asc_creative_assets.py
+          python3 tools/ios/asc_availability.py apply
+          python3 tools/ios/asc_review_notes.py apply "$VERSION"
+          python3 tools/ios/asc_submit.py inspect "$VERSION"
+
+      # ---------- submit ----------
+      - name: Submit for review (combined) and read back
+        if: ${{ inputs.mode == 'submit' }}
+        working-directory: app
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python3 tools/ios/asc_submit.py inspect "$VERSION"
+          python3 tools/ios/asc_submit.py submit "$VERSION"
