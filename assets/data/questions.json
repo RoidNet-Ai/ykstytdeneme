@@ -219720,6 +219720,156 @@
     "explanation": "Her derece boylam 4 dakikadır."
   },
   {
+    "id": "sb6107",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Türkiye'nin ilk anayasası hangisidir?",
+    "options": [
+      "1982",
+      "1961",
+      "1924",
+      "1921 Teşkilat-ı Esasiye",
+      "1876"
+    ],
+    "answer": 3,
+    "explanation": "Cumhuriyet öncesi TBMM."
+  },
+  {
+    "id": "sb6108",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Türkiye Cumhuriyeti'nin ilk Millî Eğitim Bakanı kimdir?",
+    "options": [
+      "Ziya Gökalp",
+      "Hasan Ali Yücel",
+      "Hamdullah Suphi Tanrıöver",
+      "Mustafa Necati",
+      "Reşit Galip"
+    ],
+    "answer": 2,
+    "explanation": "Eğitim. Doğru cevap: Hamdullah Suphi Tanrıöver."
+  },
+  {
+    "id": "sb6109",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Rus Devleti'nde halkın çoğunluğunu oluşturan topluluk hangisidir?",
+    "options": [
+      "Keltler",
+      "Hunlar",
+      "Slavlar",
+      "Franklar",
+      "Cermenler"
+    ],
+    "answer": 2,
+    "explanation": "Kiev Rus'unun halkı ağırlıklı olarak Doğu Slavlarından oluşuyordu."
+  },
+  {
+    "id": "sb6110",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "İlk Türk-İslam devletlerinden Gazneliler'in kurucusu kimdir?",
+    "options": [
+      "Sebüktekin",
+      "Mahmud",
+      "Satuk",
+      "Mesud",
+      "Alp Tigin"
+    ],
+    "answer": 4,
+    "explanation": "Alp Tigin 963'te Gazne'yi alarak devletin temelini attı."
+  },
+  {
+    "id": "sb6111",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Atina'da demokrasiyi geliştiren kimdir?",
+    "options": [
+      "Platon",
+      "Perikles",
+      "Solon",
+      "Kleisthenes",
+      "İskender"
+    ],
+    "answer": 3,
+    "explanation": "MÖ 6. yy. Doğru cevap: Kleisthenes."
+  },
+  {
+    "id": "sb6112",
+    "subject": "sosyal",
+    "topic": "Din",
+    "q": "Arefe günü hangi ibadetle ilgilidir?",
+    "options": [
+      "Hac (vakfe)",
+      "Oruç",
+      "Zekat",
+      "Namaz",
+      "Fitre"
+    ],
+    "answer": 0,
+    "explanation": "Arafat. Doğru cevap: Hac (vakfe)."
+  },
+  {
+    "id": "sb6113",
+    "subject": "sosyal",
+    "topic": "Felsefe",
+    "q": "'Mutluluk erdemli yaşamdır' diyen filozof kimdir?",
+    "options": [
+      "Descartes",
+      "Aristoteles",
+      "Sokrates",
+      "Epikür",
+      "Platon"
+    ],
+    "answer": 1,
+    "explanation": "Eudaimonia. Doğru cevap: Aristoteles."
+  },
+  {
+    "id": "sb6114",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "İlk yazılı kanunları hazırlayan Mezopotamya kralı kimdir?",
+    "options": [
+      "Nabukadnezar",
+      "Ramses",
+      "Tutankamon",
+      "Hammurabi",
+      "Kiros"
+    ],
+    "answer": 3,
+    "explanation": "Babil. Doğru cevap: Hammurabi."
+  },
+  {
+    "id": "sb6115",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Cumhuriyet'in ilk anayasası hangisidir?",
+    "options": [
+      "1876 Kanun-ı Esasi",
+      "1921 Anayasası",
+      "1961 Anayasası",
+      "1924 Anayasası",
+      "1982 Anayasası"
+    ],
+    "answer": 3,
+    "explanation": "1921 Teşkilat-ı Esasiye'den sonra."
+  },
+  {
+    "id": "sb6116",
+    "subject": "sosyal",
+    "topic": "Tarih",
+    "q": "Türkiye'nin ilk kadın pilotu kimdir?",
+    "options": [
+      "Halide Edib",
+      "Bedriye Tahir",
+      "Sabiha Gökçen",
+      "Afet İnan",
+      "Behice Boran"
+    ],
+    "answer": 2,
+    "explanation": "1936. Doğru cevap: Sabiha Gökçen."
+  },
+  {
     "id": "fn001",
     "subject": "fen",
     "topic": "Fizik",
@@ -330448,6 +330598,21 @@
     ],
     "answer": 4,
     "explanation": "Ortalama hız = toplam yol / toplam süre."
+  },
+  {
+    "id": "fn7383",
+    "subject": "fen",
+    "topic": "Kimya",
+    "q": "Elementlerin atom numarasına göre dizildiği tabloyu kim geliştirmiştir?",
+    "options": [
+      "Dalton",
+      "Mendeleyev (ve Moseley)",
+      "Rutherford",
+      "Bohr",
+      "Lavoisier"
+    ],
+    "answer": 1,
+    "explanation": "Periyodik. Doğru cevap: Mendeleyev (ve Moseley)."
   },
   {
     "id": "fg001",

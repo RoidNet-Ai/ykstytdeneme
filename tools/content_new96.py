@@ -67,7 +67,6 @@ SOS_N96 = [
 ("Coğrafya","Kumullar neyin biriktirmesidir?","Rüzgarın",["Akarsu","Buzul","Dalga","Deprem"],"Rüzgar."),
 ("Coğrafya","Buzul vadisi hangi şekle benzer?","U",["V","Z","S","O"],"U vadi."),
 ("Coğrafya","Akarsu vadisi hangi şekle benzer?","V",["U","Z","S","O"],"V vadi."),
-("Coğrafya","Dünya'nın katmanlarından en dıştakine ne denir?","Yer kabuğu",["Manto","Çekirdek","Atmosfer","Su küre"],"Kabuk."),
 ("Coğrafya","Mantonun altında hangi katman bulunur?","Çekirdek",["Kabuk","Atmosfer","Su küre","Hava"],"İç."),
 ("Coğrafya","Atmosferin en alt tabakası hangisidir?","Troposfer",["Stratosfer","Mezosfer","Termosfer","Ekzosfer"],"Hava olayları."),
 ("Coğrafya","Ozon tabakası hangi atmosfer katmanındadır?","Stratosfer",["Troposfer","Mezosfer","Termosfer","Ekzosfer"],"UV tutar."),

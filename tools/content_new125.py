@@ -152,7 +152,6 @@ TR_N125 = [
 ("Türkçe","Hikâye türünde olayın başladığı bölüme ne ad verilir?","Serim",["Düğüm","Çözüm","Sonuç","Giriş sözcüğü"],"Başlangıç."),
 ("Türkçe","Hikâyede çatışmanın yoğunlaştığı bölüm hangisidir?","Düğüm",["Serim","Çözüm","Önsöz","Sonsöz"],"Gerilim."),
 ("Türkçe","Hikâyede çatışmanın çözüldüğü bölüm hangisidir?","Çözüm",["Serim","Düğüm","Giriş","Önsöz"],"Sonuç."),
-("Türkçe","Şiirde dize sayısı 2 olan birliğe ne denir?","Beyit",["Dörtlük","Üçlük","Kıta","Bent yalnız"],"İkilik."),
 ("Türkçe","Şiirde dize sayısı 4 olan birliğe ne denir?","Dörtlük",["Beyit","Üçlük","İkilik","Bent yalnız"],"Dört dize."),
 ("Türkçe","Şiirde ses benzerliğine ne ad verilir?","Uyak",["Ölçü","Redif","Nazım","Aliterasyon yalnız"],"Dize sonları."),
 ("Türkçe","Şiirde hece sayısına ölçü ne denir?","Hece ölçüsü",["Aruz","Serbest ölçü","Uyak","Redif"],"Milli ölçü."),

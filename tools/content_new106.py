@@ -108,7 +108,6 @@ TR_N106 = [
 ("Türkçe","'Pencere' sözcüğü hangi dilden geçmiştir?","Farsça",["Arapça","Fransızca","Rumca","İtalyanca"],"Alıntı."),
 ("Türkçe","'Pantolon' sözcüğü hangi dilden geçmiştir?","Fransızca",["Arapça","Farsça","Rumca","Almanca"],"Alıntı."),
 ("Türkçe","'Çarşı' sözcüğü hangi dilden geçmiştir?","Farsça",["Arapça","Fransızca","İtalyanca","Yunanca"],"Alıntı."),
-("Türkçe","'Masa' sözcüğü hangi dilden Türkçeye geçmiştir?","Latince/Yunanca kaynaklı alıntı",["Farsça","Arapça","Fransızca","Rusça yalnız"],"Alıntı."),
 ("Türkçe","Türkçe sözcük hangisidir?","Göz",["Kitap","Pencere","Dünya","Pantolon"],"Öz Türkçe."),
 ("Türkçe","Türkçe sözcük hangisidir?","Dağ",["Mektep","Kâğıt","Çarşı","Gazete"],"Öz Türkçe."),
 ("Türkçe","'Ankara' hangi tür addır?","Özel isim",["Cins ismi","Topluluk","Sıfat","Zamir"],"Tek varlık."),

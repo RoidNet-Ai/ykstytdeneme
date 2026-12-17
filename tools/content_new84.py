@@ -89,7 +89,7 @@ SOS_N84 = [
 ("Tarih","Roma'nın kurucusu olarak anılan efsanevi kişi kimdir?","Romulus",["Sezar","Augustus","Neron","Hannibal"],"Efsane."),
 ("Tarih","Roma'da imparatorluğun ilk imparatoru kimdir?","Augustus",["Sezar","Neron","Hannibal","Konstantin"],"MÖ 27."),
 ("Tarih","Hıristiyanlığı serbest bırakan Milano Fermanı'nı hangi imparator çıkarmıştır?","Konstantin",["Neron","Augustus","Sezar","Justinyen"],"313."),
-("Tarih","Rus devletinin kurucusu sayılan topluluk hangisidir?","Slavlar",["Franklar","Cermenler","Hunlar","Keltler"],"Slav."),
+("Tarih","Rus Devleti'nde halkın çoğunluğunu oluşturan topluluk hangisidir?","Slavlar",["Franklar","Cermenler","Hunlar","Keltler"],"Kiev Rus'unun halkı ağırlıklı olarak Doğu Slavlarından oluşuyordu."),
 ("Tarih","Magna Carta hangi ülkede imzalanmıştır?","İngiltere",["Fransa","Almanya","İtalya","İspanya"],"1215."),
 ("Tarih","Coğrafi Keşiflerin sonuçlarından biri hangisidir?","Sömürgeciliğin gelişmesi",["Feodalizmin güçlenmesi","Ticaret azalması","Nüfus azalması","Kilisenin güçlenmesi"],"Yeni yollar."),
 ("Tarih","Babıâli Baskını hangi yıl yapılmıştır?","1913",["1908","1909","1911","1914"],"İttihatçılar."),

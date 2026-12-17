@@ -99,7 +99,6 @@ SOS_N109 = [
 ("Felsefe","Bilgi türlerinden duyu bilgisi neyle edinilir?","Duyu organlarıyla",["Akılla","Vahiyle","Sezgiyle","Rüyayla"],"Deneyim."),
 ("Din","Hz. Muhammed'e ilk vahiy kaç yaşında gelmiştir?","40",["25","30","50","63"],"Hira."),
 ("Din","Kur'an kaç yıl içinde indirilmiştir?","Yaklaşık 23",["10","40","15","63"],"Vahiy süresi."),
-("Din","İslam'da ilk Müslüman erkek kimdir?","Hz. Ebubekir (genel kabul farklıdır)",["Hz. Ömer","Hz. Osman","Hz. Hamza","Hz. Bilal"],"Tartışmalı."),
 ]
 TR_N109 = [
 ("Türkçe","'Ne mutlu Türküm diyene' sözü kime aittir?","Atatürk",["Namık Kemal","Mehmet Akif","Ziya Gökalp","Yunus Emre"],"10. Yıl Nutku."),

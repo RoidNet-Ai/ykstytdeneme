@@ -39,7 +39,6 @@ FEN_N122 = [
 ("Fizik","100 N'luk ağırlık 2 m kaldırılırsa iş kaç J'dir?","200",["50","102","98","20"],"F·h."),
 ("Fizik","Hız-zaman grafiğinde yatay doğru nasıl hareketi gösterir?","Sabit hızlı",["İvmeli","Yavaşlayan","Durgun","Salınım"],"Eğim sıfır."),
 ("Fizik","Konum-zaman grafiğinde yatay doğru ne gösterir?","Cismin durduğunu",["Sabit hız","Artan hız","İvme","Salınım"],"Konum sabit."),
-("Fizik","Bir cisim 4 s'de 20 m/s hıza ivmesiz ise ivmesi nedir (v0=0)?","5 m/s²",["80","0,2","16","24"],"Δv/Δt."),
 ("Fizik","0'dan 30 m/s'ye 6 s'de çıkan aracın ivmesi nedir?","5 m/s²",["180","0,2","24","36"],"Δv/Δt."),
 ("Fizik","Sabit ivmeli harekette hız formülü hangisidir (v0=0)?","v = a·t",["v = a/t","v = t/a","v = a+t","v = a−t"],"Hız."),
 ("Fizik","Sabit ivmeli harekette yol formülü (v0=0) hangisidir?","x = ½at²",["x = at","x = a/t","x = t²/a","x = a+t"],"Yol."),

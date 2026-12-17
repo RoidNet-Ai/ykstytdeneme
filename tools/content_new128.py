@@ -106,7 +106,6 @@ TR_N128 = [
 ("Türkçe","Yay ayraç ne için kullanılır?","Açıklama eklemek",["Cümleyi bitirmek","Soru sormak","Sıralamak","Seslenmek"],"Ek bilgi."),
 ("Türkçe","Kısa çizgi hangi durumda kullanılır?","Satır sonunda sözcük bölünürken",["Cümle sonunda","Soru sonunda","Başlık altında","Alıntıda"],"Heceleme."),
 ("Türkçe","Hangi sözcük doğru yazılmıştır?","Pazartesi",["Pazar tesi","Pazar-tesi","Pazartesi'","Pazartessi"],"Bitişik."),
-("Türkçe","'Kasım' sözcüğü hangi türdendir?","Özel isim",["Cins isim","Sıfat","Zamir","Zarf"],"Ay adı."),
 ("Türkçe","'Kedi' sözcüğü hangi türdendir?","Cins isim",["Özel isim","Sıfat","Zamir","Zarf"],"Tek tek değil tür."),
 ("Türkçe","'Kalabalık' sözcüğü hangi türdendir?","Topluluk ismi",["Özel isim","Cins isim","Sıfat","Zarf"],"Çok kişi."),
 ("Türkçe","'Güzel' sözcüğü hangi türdendir (güzel kız)?","Sıfat",["Zarf","Zamir","Edat","Bağlaç"],"İsmi niteler."),

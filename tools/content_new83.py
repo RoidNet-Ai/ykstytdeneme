@@ -112,7 +112,6 @@ TR_N83 = [
 ("Dil Bilgisi","\"Evde\" sözcüğündeki \"-de\" eki nedir?","Bulunma hali eki",["Çıkma","Yönelme","Belirtme","İlgi"],"-de."),
 ("Dil Bilgisi","Çekim ekleri sözcüğün neyini değiştirmez?","Anlamını (türünü)",["Biçimini","Yazılışını","Hecesini","Sesini"],"Çekim ekleri anlam değiştirmez."),
 ("Dil Bilgisi","Yapım ekleri sözcüğe ne yapar?","Yeni sözcük türetir",["Çoğul yapar","Hal bildirir","İyelik bildirir","Kip bildirir"],"Türetme."),
-("Dil Bilgisi","\"Başkan\" sözcüğü nasıl oluşmuştur?","Birleşme (baş + kan)",["Türeme","Kısaltma","Yansıma","Kalıp"],"İki kök."),
 ("Dil Bilgisi","\"Gözlük\" sözcüğü türemiş midir?","Evet",["Hayır","Birleşiktir","Yansımadır","Kısaltmadır"],"Göz + -lük."),
 ("Dil Bilgisi","\"Yaşlı\" sözcüğünde hangi ek vardır?","-lı",["-ş","-aş","-yaş","-ı"],"Yaş + -lı."),
 ("Dil Bilgisi","Hangisinde yapım eki yoktur?","Evler",["Evcil","Evli","Evsiz","Evlik"],"-ler çekim ekidir."),

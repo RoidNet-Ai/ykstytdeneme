@@ -44,7 +44,6 @@ FEN_N136 = [
 ("Kimya","Karbonun atom numarası kaçtır?","6",["4","8","12","14"],"6 proton."),
 ("Kimya","Oksijenin atom numarası kaçtır?","8",["6","7","16","10"],"8 proton."),
 ("Kimya","Azotun atom numarası kaçtır?","7",["6","8","14","5"],"7 proton."),
-("Kimya","Elementleri atom numarasına göre sıralayan tabloyu kim geliştirmiştir (ilk düzenli tablo)?","Mendeleyev",["Dalton","Bohr","Rutherford","Thomson"],"1869."),
 ("Kimya","Atomun çekirdeğinde bulunan yüksüz parçacık hangisidir?","Nötron",["Proton","Elektron","Pozitron","Foton"],"Yüksüzdür."),
 ("Fizik","Işığın boşluktaki hızı yaklaşık kaç km/s'dir?","300 000",["30 000","3 000","150 000","3 000 000"],"Yaklaşık 3x10^8 m/s."),
 ("Fizik","Ses hangi ortamda yayılamaz?","Boşlukta",["Havada","Suda","Çelikte","Tahtada"],"Maddesel ortam gerekir."),

@@ -182,7 +182,6 @@ SOS_N171 = [
 ('Tarih', 'Naima hangi alanda ünlüdür?', 'Tarih yazıcılığı', ['Coğrafya', 'Seyahat', 'Felsefe', 'Tıp'], 'Vakanüvis.'),
 ('Tarih', 'Koçi Bey hangi padişaha risale sundu?', 'IV. Murat', ['II. Osman', 'I. İbrahim', 'II. Mehmet', 'IV. Mehmet'], 'Islahat önerileri.'),
 ('Tarih', 'Genç Osman hangi olayla bilinir?', 'Hotin Seferi ve Yeniçeri İsyanı', ['Viyana Kuşatması', "Kıbrıs'ın fethi", 'Ankara Savaşı', 'Fetret Devri'], "1622'de öldürüldü."),
-('Tarih', 'IV. Murat hangi isyanı bastırdı?', "Bağdat'ı geri aldı", ['Yeniçeri İsyanı', 'Celali İsyanları', 'Şeyh Bedrettin', 'Babai İsyanı'], '1638.'),
 ('Tarih', "IV. Murat'ın Revan Seferi hangi yılda oldu?", '1635', ['1638', '1623', '1640', '1648'], 'Safevilerden alındı.'),
 ('Tarih', 'Kasr-ı Şirin Antlaşması hangi yılda imzalandı?', '1639', ['1638', '1635', '1640', '1648'], 'İran sınırı çizildi.'),
 ('Tarih', "Osmanlı'nın en geniş sınırları hangi dönemdedir?", 'Kanuni', ['Fatih', 'Yavuz', 'II. Selim', 'III. Murat'], '16. yüzyıl.'),

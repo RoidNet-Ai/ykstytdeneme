@@ -81,7 +81,7 @@ SOS_N94 = [
 ("Coğrafya","Göbeklitepe hangi ildedir?","Şanlıurfa",["Mardin","Diyarbakır","Gaziantep","Adıyaman"],"En eski tapınak."),
 ("Coğrafya","Truva Antik Kenti hangi ildedir?","Çanakkale",["İzmir","Balıkesir","Edirne","Bursa"],"Homeros."),
 ("Coğrafya","Sümela Manastırı hangi ildedir?","Trabzon",["Rize","Giresun","Ordu","Samsun"],"Maçka."),
-("Tarih","İlk Türk-İslam devletlerinden Gazneliler'in kurucusu kimdir?","Alptekin",["Mahmud","Sebüktekin","Mesud","Satuk"],"Alptigin."),
+("Tarih","İlk Türk-İslam devletlerinden Gazneliler'in kurucusu kimdir?","Alp Tigin",["Mahmud","Sebüktekin","Mesud","Satuk"],"Alp Tigin 963'te Gazne'yi alarak devletin temelini attı."),
 ("Tarih","Gazneli Mahmud hangi bölgeye seferler düzenlemiştir?","Hindistan",["Anadolu","Avrupa","Mısır","Çin"],"17 sefer."),
 ("Tarih","Harzemşahlar'ı yıkan devlet hangisidir?","Moğollar",["Selçuklular","Gazneliler","Karahanlılar","Memlükler"],"Cengiz."),
 ("Tarih","Memlükler hangi bölgede devlet kurmuştur?","Mısır",["Anadolu","İran","Hindistan","Irak"],"Kahire."),

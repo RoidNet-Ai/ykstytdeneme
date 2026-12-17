@@ -262,7 +262,6 @@ SOS_N173 = [
 ("Coğrafya","Dünyanın en büyük ikinci adası hangisidir?","Yeni Gine",["Borneo","Madagaskar","Sumatra","Grönland"],"Okyanusya'da."),
 ("Coğrafya","Dünyanın en büyük üçüncü adası hangisidir?","Borneo",["Madagaskar","Sumatra","Yeni Gine","Grönland"],"Asya'da."),
 ("Coğrafya","Dünyanın en büyük dördüncü adası hangisidir?","Madagaskar",["Sumatra","Yeni Gine","Borneo","Grönland"],"Afrika'da."),
-("Coğrafya","Dünyanın en büyük beşinci adası hangisidir?","Sumatra",["Madagaskar","Yeni Gine","Borneo","Grönland"],"Asya'da."),
 ]
 
 TR_N173 = []
