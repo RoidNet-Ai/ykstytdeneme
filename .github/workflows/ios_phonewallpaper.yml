@@ -301,6 +301,8 @@ jobs:
             echo "IPA $IPA"
             cd pw && python3 ../tools/ios/asc_publish.py --ipa "../$IPA" --short-version "$VNAME" --build-number "$VBUILD" --skip-metadata --skip-screenshots
             cd ..
+          elif [ "$MODE" = "metadata" ]; then
+            echo 'METADATA: skipping build attach'
           else
             cat > /tmp/asc_attach_pw.py <<'PY'
           import os, json, time, sys
