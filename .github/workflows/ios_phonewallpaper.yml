@@ -305,12 +305,14 @@ jobs:
           if [ "$MODE" = "apply" ] || [ "$MODE" = "build" ]; then
             IPA=$(ls pw/build/ios/ipa/*.ipa | head -1)
             echo "IPA $IPA"
-            cd pw && python3 ../tools/ios/asc_publish.py --ipa "../$IPA" --short-version "$VNAME" --build-number "$VBUILD" --skip-metadata --skip-screenshots
-            cd ..
-          elif [ "$MODE" = "metadata" ]; then
+            mkdir -p ~/.appstoreconnect/private_keys
+            printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8
+            xcrun altool --upload-app -f "$IPA" --type ios --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+          fi
+          if [ "$MODE" = "metadata" ]; then
             echo 'METADATA: skipping build attach'
           else
-            cat > /tmp/asc_attach_pw.py <<'PY'
+          cat > /tmp/asc_attach_pw.py <<'PY'
           import os, json, time, sys
           import jwt, requests
           API='https://api.appstoreconnect.apple.com'; BUNDLE=os.environ['BUNDLE_ID']
