@@ -355,7 +355,7 @@ jobs:
           import os, json, time, sys
           import jwt, requests
           API='https://api.appstoreconnect.apple.com'; BUNDLE=os.environ['BUNDLE_ID']
-          VNAME=os.environ['VNAME']
+          VNAME=os.environ['VNAME']; MODE=os.environ.get('MODE','submit')
           def tok():
               now=int(time.time())
               return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
@@ -556,7 +556,12 @@ jobs:
                               call('PATCH',f"/v1/subscriptionLocalizations/{l['id']}",{'data':{'type':'subscriptionLocalizations','id':l['id'],'attributes':{'description':SUBDESC[locale]}}})
                               print('SUB_LOC patched',s['attributes'].get('productId'),locale)
                           except SystemExit:
-                              print('SUB_LOC patch failed',s['attributes'].get('productId'),locale)
+                              print('SUB_LOC patch failed, trying create',s['attributes'].get('productId'),locale)
+                              try:
+                                  call('POST','/v1/subscriptionLocalizations',{'data':{'type':'subscriptionLocalizations','attributes':{'locale':locale,'name':l['attributes'].get('name'),'description':SUBDESC[locale]},'relationships':{'subscription':{'data':{'type':'subscriptions','id':s['id']}}}}})
+                                  print('SUB_LOC created',s['attributes'].get('productId'),locale)
+                              except SystemExit:
+                                  print('SUB_LOC create failed',s['attributes'].get('productId'),locale)
                   for rel in ('versions',):
                       try:
                           vs_=all_(f"/v1/subscriptions/{s['id']}/{rel}",limit=20)
