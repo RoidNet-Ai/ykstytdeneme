@@ -1,0 +1,97 @@
+name: Play phonewallpaper (state/apply)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply]}
+      repo: {description: 'owner/repo holding release assets', required: true, default: 'RoidNet-Projects/phonewallpaper'}
+      tag: {description: 'Release tag holding app-release.aab and icon-512.png', required: false, default: 'v2.0.14-1043'}
+permissions: {contents: read}
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Download release assets
+        if: ${{ inputs.mode == 'apply' }}
+        run: |
+          mkdir -p assets
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o assets/app-release.aab
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o assets/icon-512.png
+          ls -lh assets && sha256sum assets/*
+      - name: Play API phonewallpaper 2.0.14+1043
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          cat > play_phonewallpaper.py <<'PY'
+          import hashlib, json, os, sys, requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1043; VNAME='2.0.14'
+          creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
+          H={'Authorization':f'Bearer {creds.token}'}
+          BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
+          UP=f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}'
+          def call(m,url,**kw):
+              r=requests.request(m,url,headers=H,timeout=600,**kw)
+              print(m,url.split(PKG)[-1],r.status_code)
+              if r.status_code>=400: print(r.text[:2000])
+              return r
+          def state(edit,label):
+              listings=call('GET',f'{BASE}/edits/{edit}/listings').json().get('listings',[])
+              locales=[l.get('language') for l in listings]
+              print(label,'LOCALES',locales)
+              tracks=call('GET',f'{BASE}/edits/{edit}/tracks').json().get('tracks',[])
+              for t in tracks:
+                  for rel in t.get('releases',[]):
+                      print(label,'TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),'notes',len(rel.get('releaseNotes') or []))
+              bundles=call('GET',f'{BASE}/edits/{edit}/bundles').json().get('bundles',[])
+              print(label,'BUNDLES',[b.get('versionCode') for b in bundles])
+              for lang in locales:
+                  for typ in ['icon','featureGraphic','phoneScreenshots']:
+                      r=call('GET',f'{BASE}/edits/{edit}/listings/{lang}/{typ}')
+                      imgs=r.json().get('images',[]) if r.status_code<400 else []
+                      print(label,'IMAGES',lang,typ,len(imgs),[i.get('sha256') for i in imgs])
+              return locales,bundles
+          r=call('POST',f'{BASE}/edits',json={}); assert r.status_code<400
+          edit=r.json()['id']; print('edit',edit)
+          try:
+              locales,bundles=state(edit,'BEFORE')
+              if MODE=='state':
+                  print('STATE ONLY'); sys.exit(0)
+              if CODE not in [b.get('versionCode') for b in bundles]:
+                  data=open('assets/app-release.aab','rb').read(); print('AAB bytes',len(data),'sha256',hashlib.sha256(data).hexdigest())
+                  up=requests.post(f'{UP}/edits/{edit}/bundles?uploadType=media',headers={**H,'Content-Type':'application/octet-stream'},data=data,timeout=900)
+                  print('UPLOAD_BUNDLE',up.status_code,up.text[:500]); assert up.status_code<400 and up.json()['versionCode']==CODE
+              else:
+                  print('bundle already uploaded',CODE)
+              icon=open('assets/icon-512.png','rb').read(); icon_sha=hashlib.sha256(icon).hexdigest(); print('ICON bytes',len(icon),'sha256',icon_sha)
+              for lang in locales:
+                  r=call('DELETE',f'{BASE}/edits/{edit}/listings/{lang}/icon'); assert r.status_code<400, f'icon delete {lang}'
+                  up=requests.post(f'{UP}/edits/{edit}/listings/{lang}/icon?uploadType=media',headers={**H,'Content-Type':'image/png'},data=icon,timeout=300)
+                  print('UPLOAD_ICON',lang,up.status_code,up.text[:300]); assert up.status_code<400
+              ar='🚀 ما الجديد\n✨ 2878 خلفية وكل التصنيفات تحمل كاملة\n🖼️ إسلامي وورود وألوان وقلوب وحروف وطبيعة ودول\n⬇️ تحميل وحفظ وتعيين الخلفيات بثبات أكبر\n🎀 أسماء التصنيفات تظهر صح بالعربية والإنجليزية\n🛠️ تحسينات في الأداء وإصلاح أخطاء\n⭐ إذا أعجبتك الخلفيات، تقييمك يدعمنا!'
+              en="🚀 What's New\n✨ 2,878 wallpapers with every category loading in full\n🖼️ Islamic, flowers, colors, hearts, letters, nature and countries\n⬇️ Download, save and set wallpapers more reliably\n🎀 Category names now show correctly in Arabic and English\n🛠️ Performance improvements and bug fixes\n⭐ Loving the wallpapers? Your rating helps us grow!"
+              notes=[{'language':lang,'text':ar if lang.startswith('ar') else en} for lang in locales]
+              body={'track':'production','releases':[{'name':VNAME,'versionCodes':[str(CODE)],'status':'completed','releaseNotes':notes}]}
+              r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
+              r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:1000]); assert r.status_code<400
+              r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false')
+              print('COMMIT_SEND_REVIEW',r.status_code,r.text[:1000]); assert r.status_code<400, 'commit/send failed'
+              edit=None
+              print('RESULT SENT_FOR_REVIEW')
+          finally:
+              if edit:
+                  call('DELETE',f'{BASE}/edits/{edit}')
+          r=call('POST',f'{BASE}/edits',json={}); assert r.status_code<400
+          edit2=r.json()['id']
+          try:
+              state(edit2,'READBACK')
+          finally:
+              call('DELETE',f'{BASE}/edits/{edit2}')
+          print('APPLY DONE')
+          PY
+          python3 play_phonewallpaper.py
