@@ -112,8 +112,8 @@ sect("play_siblings",play_siblings)
 # ---------- App Store Connect ----------
 import jwt
 now=int(time.time())
-tok=jwt.encode({"iss":"b2ce6a35-e81a-49bf-8d70-71266b8ae739","iat":now,"exp":now+1500,"aud":"appstoreconnect-v1"},
-    os.environ["ASC_KEY_P8"],algorithm="ES256",headers={"kid":"XNCL6YSP92","typ":"JWT"})
+tok=jwt.encode({"iss":"b2ce6a35-e81a-49bf-8d70-71266b8ae739","iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},
+    os.environ["ASC_KEY_P8"].strip(),algorithm="ES256",headers={"kid":"XNCL6YSP92","typ":"JWT"})
 AH={"Authorization":"Bearer "+tok}
 AB="https://api.appstoreconnect.apple.com"
 def asc(path):
