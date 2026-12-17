@@ -2,7 +2,7 @@ name: iOS pinkwallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, submit, withdraw]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, apply, submit, withdraw]}
       version_name: {description: 'Version name', required: false, default: '1.0.2'}
       build_number: {description: 'Build number', required: false, default: '9'}
 permissions: {contents: read}
@@ -15,7 +15,7 @@ env:
   PINNED_CERT_ID: ZJCMV85R8V
 jobs:
   ios:
-    runs-on: ${{ inputs.mode == 'apply' && 'macos-15' || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -98,6 +98,40 @@ jobs:
           mine=[p for p in profiles if p['attributes'].get('name')==os.environ['PROFILE_NAME']]
           print('PROFILE_MINE',[(p['id'],p['attributes'].get('name'),p['attributes'].get('profileState'),p['attributes'].get('expirationDate')) for p in mine])
           print('PROFILES_TOTAL',len(profiles))
+          if MODE=='verify':
+              # Deep read-only verification of the version in review.
+              for v in versions[:2]:
+                  print('VDETAIL',v['attributes'].get('versionString'),v['attributes'].get('appStoreState'),'releaseType',v['attributes'].get('releaseType'),'copyright',v['attributes'].get('copyright'))
+                  for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                      a=l['attributes']; desc=a.get('description') or ''
+                      sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
+                      counts={}
+                      for s in sets:
+                          shots=all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots",limit=50)
+                          counts[s['attributes'].get('screenshotDisplayType')]=(len(shots),sorted({(x['attributes'].get('assetDeliveryState') or {}).get('state') for x in shots}))
+                      print('VLOC',v['attributes'].get('versionString'),a.get('locale'),'terms','roidnet.com/links/app-terms.html' in desc,'privacy','roidnet.com/links/app-privacy.html' in desc,'whatsNew',repr(a.get('whatsNew')),'shots',counts)
+                      try:
+                          pls=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appAssetLibraryPlacements",limit=100)
+                          from collections import Counter
+                          print('VPLACEMENTS',a.get('locale'),dict(Counter(p['attributes'].get('placementType') for p in pls)),sorted({p['attributes'].get('state') for p in pls}))
+                      except SystemExit:
+                          print('VPLACEMENTS query failed',a.get('locale'))
+              for sub in all_(f'/v1/apps/{app}/reviewSubmissions',limit=50,**{'filter[platform]':'IOS'}):
+                  items=all_(f"/v1/reviewSubmissions/{sub['id']}/items",limit=50)
+                  print('VSUBMISSION',sub['id'],sub['attributes'].get('state'),sub['attributes'].get('submittedDate'),'items',[(i['attributes'].get('state')) for i in items])
+              try:
+                  av=call('GET',f'/v2/appAvailabilities/{app}').get('data')
+                  print('VAVAIL',bool(av),(av or {}).get('attributes'))
+                  if av:
+                      terr=all_(f"/v2/appAvailabilities/{app}/territoryAvailabilities",limit=200)
+                      print('VTERRITORIES',len(terr),sorted({x['attributes'].get('available') for x in terr}))
+              except SystemExit:
+                  print('VAVAIL query failed')
+              for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+                  print('VSUBGROUP',g['id'],g['attributes'].get('referenceName'))
+                  for x in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                      print('VSUB',x['attributes'].get('productId'),x['attributes'].get('state'),x['attributes'].get('subscriptionPeriod'))
+              print('VERIFY ONLY'); sys.exit(0)
           if MODE=='state':
               print('STATE ONLY'); sys.exit(0)
           if MODE=='withdraw':
@@ -366,7 +400,7 @@ jobs:
               desc=patch.get('description') or a.get('description') or ''
               if desc and 'roidnet.com/links/app-terms.html' not in desc:
                   patch['description']=desc.rstrip()+'\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
-              patch['whatsNew']='إصلاح انهيار التمرير على آيباد وحفظ الخلفية في المعرض، وتحسين مكان الإعلان.' if locale.startswith('ar') else 'Fixed the iPad home scrolling crash and saving wallpapers to the gallery, and improved ad placement.'
+              patch['whatsNew']=('ما الجديد في الإصدار '+VNAME+'\n- إصلاح بطء فتح التطبيق\n- إصلاح حفظ الخلفية في المعرض\n- إصلاح انهيار التمرير على آيباد\n- تحسين مكان الإعلانات حتى لا تغطي الأزرار') if locale.startswith('ar') else ("What's New in Version "+VNAME+"\n- Fixed slow app start\n- Fixed saving wallpapers to the gallery\n- Fixed the iPad home scrolling crash\n- Improved ad placement so ads never cover buttons")
               call('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
               print('LOC patched',locale,sorted(patch))
               sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
@@ -421,7 +455,7 @@ jobs:
           notes=("Pink Wallpapers is a wallpaper app: browse pink wallpapers, preview, save to the photo gallery, and set as wallpaper. "
                  "Audience: anyone who likes pink wallpapers. No account or sign-in is needed; all main features are reachable from the home screen. "
                  "Free content is open immediately; premium (in-app purchase) removes ads and unlocks all wallpapers, reachable from the premium button in the app. "
-                 "External services: Google AdMob for ads (banner placed below the content, never over the wallpaper or buttons), Firebase Analytics, and Apple In-App Purchase. "
+                 "External services: Google AdMob for ads (banner placed below the content, never over the wallpaper or buttons; App Tracking Transparency prompt before personalized ads), Firebase Analytics, and Apple In-App Purchase. Subscriptions pinkwallpaper.mo (monthly) and pinkwallpaper.yr (yearly) each unlock the same premium: remove all ads and unlock all wallpapers. "
                  "No regional differences; the app works the same in all territories. No regulated industry content and no protected third-party material; wallpapers are provided by the developer. "
                  "This update fixes saving wallpapers to the gallery and improves ad placement.")
           rd=call('GET',f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
