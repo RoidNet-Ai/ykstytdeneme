@@ -64,15 +64,15 @@ def play_main():
     finally:
         st,d=play("DELETE",f"{PB}/edits/{eid}"); out["edit_delete"]=st
     # products
-    st,d=play("GET",PB+"/monetization/subscriptions?pageSize=100"); out["subscriptions"]={"status":st,"data":d}
+    st,d=play("GET",PB+"/subscriptions?pageSize=100"); out["subscriptions"]={"status":st,"data":d}
     subs=d.get("subscriptions",[]) if isinstance(d,dict) else []
     offers={}
     for s in subs:
         for bp in s.get("basePlans",[]):
-            st2,d2=play("GET",f"{PB}/monetization/subscriptions/{s['productId']}/basePlans/{bp['basePlanId']}/offers?pageSize=100")
+            st2,d2=play("GET",f"{PB}/subscriptions/{s['productId']}/basePlans/{bp['basePlanId']}/offers?pageSize=100")
             offers[s["productId"]+"/"+bp["basePlanId"]]={"status":st2,"data":d2}
     out["subscription_offers"]=offers
-    st,d=play("GET",PB+"/monetization/onetimeproducts?pageSize=100"); out["onetimeproducts"]={"status":st,"data":d}
+    st,d=play("GET",PB+"/onetimeproducts?pageSize=100"); out["onetimeproducts"]={"status":st,"data":d}
     st,d=play("GET",PB+"/inappproducts?maxResults=100"); out["inappproducts_legacy"]={"status":st,"data":d}
     # reviews paginate
     reviews=[]; token=None; pages=[]
@@ -136,7 +136,8 @@ def asc_main():
     out={}
     st,d=asc("/v1/apps?filter[bundleId]=com.roidnet.phonewallpaper")
     out["app_lookup"]={"status":st,"data":d}
-    app=d["data"][0]; aid=app["id"]; out["app_id"]=aid
+    print("ASC lookup",st,str(d)[:400],flush=True)
+    aid="6447482174"; out["app_id"]=aid
     out["app"]=asc(f"/v1/apps/{aid}")
     out["appInfos"]=asc_all(f"/v1/apps/{aid}/appInfos?include=primaryCategory,secondaryCategory,primarySubcategoryOne,primarySubcategoryTwo&limit=10")
     for inf in out["appInfos"]["data"]:
