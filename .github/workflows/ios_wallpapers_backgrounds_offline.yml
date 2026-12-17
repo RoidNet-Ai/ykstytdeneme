@@ -303,6 +303,7 @@ jobs:
           if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-version
+          flutter config --no-enable-swift-package-manager
           flutter pub get
           flutter build ipa --release --export-options-plist=ExportOptions.plist
           ls -la build/ios/ipa/
