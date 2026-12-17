@@ -631,3 +631,23 @@ jobs:
           print('READBACK version',v2['attributes'].get('versionString'),v2['attributes'].get('appStoreState'),v2['attributes'].get('releaseType'))
           PY
           if [ "$MODE" = "build" ]; then echo 'BUILD ONLY: uploaded+attached, not submitted'; else python3 /tmp/asc_submit_pw.py; fi
+
+  reupload:
+    if: ${{ inputs.mode == 'reupload' }}
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pw-ipa
+          run-id: 50030001570
+          github-token: ${{ github.token }}
+          path: ipa
+      - name: Re-upload same IPA via altool (diagnostic)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ls -la ipa
+          mkdir -p ~/.appstoreconnect/private_keys
+          printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8
+          xcrun altool --upload-app -f ipa/*.ipa --type ios --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
