@@ -29,8 +29,12 @@ on:
         description: 'Build number (higher than any previous Apple build)'
         required: false
         default: '14'
+      ipa_run_id:
+        description: 'store mode: apply run id to take the IPA artifact from'
+        required: false
+        default: ''
 
-permissions: {contents: read}
+permissions: {contents: read, actions: read}
 
 env:
   BUNDLE_ID: com.roidnet.islamicwallpapers
@@ -337,12 +341,26 @@ jobs:
           IPA=$(ls build/ios/ipa/*.ipa | head -1)
           python3 tools/ios/asc_publish.py --ipa "$IPA" --short-version "$VERSION" --build-number "$BUILD_NUMBER"
 
+      - name: Download IPA artifact from apply run (store)
+        if: ${{ inputs.mode == 'store' && inputs.ipa_run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: islamicwallpapers-ipa
+          path: app/build/ios/ipa
+          run-id: ${{ inputs.ipa_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Publish metadata and screenshots, attach existing build (store)
         if: ${{ inputs.mode == 'store' }}
         working-directory: app
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
+          IPA=$(ls build/ios/ipa/*.ipa 2>/dev/null | head -1)
+          if [ -n "$IPA" ]; then
+            python3 tools/ios/asc_publish.py --ipa "$IPA" --short-version "$VERSION" --build-number "$BUILD_NUMBER"
+            exit 0
+          fi
           python3 tools/ios/asc_publish.py --skip-build --short-version "$VERSION" --build-number "$BUILD_NUMBER"
           cat > /tmp/asc_attach.py <<'PY'
           import os, json, time
