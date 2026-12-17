@@ -39,7 +39,6 @@ FEN_N97 = [
 ("Biyoloji","Erkekte cinsiyet kromozomları nasıldır?","XY",["XX","XO","XXY","YY"],"Erkek."),
 ("Biyoloji","İnsanda kaç çift otozom vardır?","22",["23","44","46","21"],"22 çift + 1 çift cinsiyet."),
 ("Biyoloji","Kromozom sayısı 46 olan hücrede kaç kromatit vardır (replikasyon sonrası)?","92",["46","23","184","138"],"Her kromozom 2."),
-("Kimya","Elementlerin atom numarasına göre dizildiği tabloyu kim geliştirmiştir?","Mendeleyev (ve Moseley)",["Dalton","Bohr","Lavoisier","Rutherford"],"Periyodik."),
 ("Kimya","Periyodik tabloda kaç periyot vardır?","7",["8","6","9","10"],"Yedi."),
 ("Kimya","Periyodik tabloda kaç grup (sütun) vardır?","18",["8","16","20","7"],"18."),
 ("Kimya","Geçiş metalleri hangi gruptadır?","B grupları",["A grupları","8A","1A","7A"],"B."),

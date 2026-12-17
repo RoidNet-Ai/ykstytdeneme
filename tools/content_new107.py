@@ -58,7 +58,6 @@ FEN_N107 = [
 SOS_N107 = [
 ("Tarih","Tarih biliminde yazının bulunmasından önceki döneme ne denir?","Tarih öncesi",["Orta Çağ","Yeni Çağ","Yakın Çağ","İlk Çağ"],"Yazıdan önce."),
 ("Tarih","Yazının bulunması hangi uygarlığa atfedilir?","Sümerler",["Mısırlılar","Hititler","Lidyalılar","İyonlar"],"Çivi yazısı."),
-("Tarih","İlk yazılı kanunları hazırlayan Mezopotamya kralı kimdir?","Hammurabi",["Tutankamon","Ramses","Nabukadnezar","Kiros"],"Babil."),
 ("Tarih","Para ilk kez hangi uygarlık tarafından kullanılmıştır?","Lidyalılar",["Sümerler","Mısırlılar","Hititler","Persler"],"Anadolu."),
 ("Tarih","Troya hangi bölgede kurulmuştur?","Ege (Çanakkale)",["Akdeniz","Karadeniz","İç Anadolu","Doğu Anadolu"],"Homeros."),
 ("Tarih","Anadolu'da ilk yazılı antlaşma olan Kadeş Antlaşması hangi iki devlet arasındadır?","Hititler ve Mısır",["Persler ve Mısır","Hititler ve Persler","Sümerler ve Akadlar","Lidya ve Frigya"],"Barış."),

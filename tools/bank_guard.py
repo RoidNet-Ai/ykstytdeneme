@@ -75,6 +75,51 @@ def guard(path, built):
                  'either make the builder emit it, or give the built question a new id.')
     raise SystemExit('\n'.join(lines))
 
+def stable_options(path, questions):
+    """Give each built question the option order the committed bank already uses for that
+    question's text, when the build offers the same set of options.
+
+    What it proves: inserting a question cannot reorder the options a student already saw.
+    The builder seeds its shuffle from the question text, so a row keeps one order forever;
+    this makes the committed bank that order for every row it already holds, the way
+    stable_ids makes it the id. A row whose built options are not the bank's set is left
+    alone: that is a content difference for a person to settle, not an order to impose.
+    What it cannot prove: that the order is good, or that the option text is right.
+    """
+    qs = _questions(questions)
+    if not qs or not os.path.exists(path):
+        return qs
+    with open(path, encoding='utf-8') as f:
+        committed = _questions(json.load(f))
+    prior = {}
+    for q in committed:
+        prior.setdefault(_pick(q, TEXT_KEYS), []).append(q)
+    kept = 0
+    for q in qs:
+        cands = prior.get(_pick(q, TEXT_KEYS))
+        if not cands:
+            continue
+        # Pair a repeated question text the way stable_ids pairs it: the first built row
+        # with that text takes the first committed row with that text, so a bank that asks
+        # the same stem under two ids keeps each of them on its own order.
+        b = cands.pop(0)
+        bopts = b.get('options') if isinstance(b.get('options'), list) else b.get('choices')
+        oopts = q.get('options')
+        if not isinstance(bopts, list) or not isinstance(oopts, list):
+            continue
+        if sorted(map(str, bopts)) != sorted(map(str, oopts)):
+            continue
+        ai = b.get('answer')
+        if not isinstance(ai, int) or not 0 <= ai < len(bopts):
+            continue
+        key = bopts[ai]
+        q['options'] = list(bopts)
+        q['answer'] = q['options'].index(key)
+        kept += 1
+    print(f'bank_guard: {path}: kept the committed option order on {kept} question(s)')
+    return qs
+
+
 def _split_id(i):
     m = re.match(r'^(.*?)([0-9]+)$', i or '')
     return (m.group(1), m.group(2)) if m else (i or 'q', '')

@@ -219765,21 +219765,6 @@
     "explanation": "Kiev Rus'unun halkı ağırlıklı olarak Doğu Slavlarından oluşuyordu."
   },
   {
-    "id": "sb6110",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "İlk Türk-İslam devletlerinden Gazneliler'in kurucusu kimdir?",
-    "options": [
-      "Sebüktekin",
-      "Mahmud",
-      "Satuk",
-      "Mesud",
-      "Alp Tigin"
-    ],
-    "answer": 4,
-    "explanation": "Alp Tigin 963'te Gazne'yi alarak devletin temelini attı."
-  },
-  {
     "id": "sb6111",
     "subject": "sosyal",
     "topic": "Tarih",
@@ -219823,51 +219808,6 @@
     ],
     "answer": 1,
     "explanation": "Eudaimonia. Doğru cevap: Aristoteles."
-  },
-  {
-    "id": "sb6114",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "İlk yazılı kanunları hazırlayan Mezopotamya kralı kimdir?",
-    "options": [
-      "Nabukadnezar",
-      "Ramses",
-      "Tutankamon",
-      "Hammurabi",
-      "Kiros"
-    ],
-    "answer": 3,
-    "explanation": "Babil. Doğru cevap: Hammurabi."
-  },
-  {
-    "id": "sb6115",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "Cumhuriyet'in ilk anayasası hangisidir?",
-    "options": [
-      "1876 Kanun-ı Esasi",
-      "1921 Anayasası",
-      "1961 Anayasası",
-      "1924 Anayasası",
-      "1982 Anayasası"
-    ],
-    "answer": 3,
-    "explanation": "1921 Teşkilat-ı Esasiye'den sonra."
-  },
-  {
-    "id": "sb6116",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "Türkiye'nin ilk kadın pilotu kimdir?",
-    "options": [
-      "Halide Edib",
-      "Bedriye Tahir",
-      "Sabiha Gökçen",
-      "Afet İnan",
-      "Behice Boran"
-    ],
-    "answer": 2,
-    "explanation": "1936. Doğru cevap: Sabiha Gökçen."
   },
   {
     "id": "fn001",
@@ -330598,21 +330538,6 @@
     ],
     "answer": 4,
     "explanation": "Ortalama hız = toplam yol / toplam süre."
-  },
-  {
-    "id": "fn7383",
-    "subject": "fen",
-    "topic": "Kimya",
-    "q": "Elementlerin atom numarasına göre dizildiği tabloyu kim geliştirmiştir?",
-    "options": [
-      "Dalton",
-      "Mendeleyev (ve Moseley)",
-      "Rutherford",
-      "Bohr",
-      "Lavoisier"
-    ],
-    "answer": 1,
-    "explanation": "Periyodik. Doğru cevap: Mendeleyev (ve Moseley)."
   },
   {
     "id": "fg001",

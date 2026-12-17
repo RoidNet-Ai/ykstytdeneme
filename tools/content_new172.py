@@ -243,7 +243,6 @@ SOS_N172 = [
 ('Tarih', "Türkiye'nin ilk kadın valisi kimdir?", 'Lütfiye Erol', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '1991.'),
 ('Tarih', "Türkiye'nin ilk kadın büyükelçisi kimdir?", 'Filiz Dinçmen', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '1982.'),
 ('Tarih', "Türkiye'nin ilk kadın generali kimdir?", 'Özlem Yılmaz', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '2023.'),
-('Tarih', "Türkiye'nin ilk kadın pilotu kimdir?", 'Sabiha Gökçen', ['Bedriye Tahir', 'Behice Boran', 'Halide Edib', 'Afet İnan'], '1936.'),
 ('Tarih', "Türkiye'nin ilk kadın hakimi kimdir?", 'Suat Berk', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '1925.'),
 ('Tarih', "Türkiye'nin ilk kadın doktoru kimdir?", 'Safiye Ali', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '1922.'),
 ('Tarih', "Türkiye'nin ilk kadın mühendisi kimdir?", 'Sabiha Rıfat Gürayman', ['Türkan Akyol', 'Tansu Çiller', 'Süleyman Demirel', 'Bülent Ecevit'], '1927.'),

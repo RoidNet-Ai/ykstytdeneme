@@ -1,5 +1,11 @@
-from bank_guard import guard, stable_ids  # refuse a build that would lose or rewrite a shipped question
-import json, random, sys, os
+from bank_guard import guard, stable_ids, stable_options  # refuse a build that would lose or rewrite a shipped question
+import json, random, sys, os, hashlib
+
+
+def _seed(text, salt=""):
+    """Seed a row's shuffle from its own question text, never its position, so inserting a
+    question cannot change the option order of any other row."""
+    return int(hashlib.md5((salt + "\x1f" + text).encode("utf-8")).hexdigest()[:12], 16)
 sys.path.insert(0, '.')
 from content_tr import TR
 from content_math import MATH
@@ -319,7 +325,7 @@ out = []
 for i, (topic, stem, ok, wrong, expl) in enumerate(TR, 1):
     assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
     opts = [ok] + wrong
-    random.Random(i * 7919).shuffle(opts)
+    random.Random(_seed(stem, "tr")).shuffle(opts)
     out.append(dict(id=f"tr{i:03d}", subject="turkce", topic=topic, q=stem, options=opts, answer=opts.index(ok), explanation=expl))
 for i, (topic, stem, opts, val, expl) in enumerate(MATH, 1):
     assert val in opts, (stem, val, opts)
@@ -329,7 +335,7 @@ for key, pre, bank in (("sosyal","sb",_prune(_apply_fixes(_dedupe(SOS + SOS2 + S
     for i, (topic, stem, ok, wrong, expl) in enumerate(bank, 1):
         assert len(wrong) == 4 and ok not in wrong and len(set(wrong)) == 4, stem
         opts = [ok] + wrong
-        random.Random(i * 6151 + len(key)).shuffle(opts)
+        random.Random(_seed(stem, key)).shuffle(opts)
         out.append(dict(id=f"{pre}{i:03d}", subject=key, topic=topic, q=stem, options=opts, answer=opts.index(ok), explanation=expl))
 FB = _prune(FB, longcap=1)
 for i, (topic, stem, opts, val, expl) in enumerate(FB, 1):
@@ -340,6 +346,7 @@ for _q in out:
     if len(_q['explanation'].strip())<=12:
         _q['explanation']=_q['explanation'].strip()+' Doğru cevap: '+str(_q['options'][_q['answer']])+'.'
 out = stable_ids('../assets/data/questions.json', out)
+out = stable_options('../assets/data/questions.json', out)
 
 # ---- proposal first, then the measurement, then a flag ---------------------
 # The shipped bank at assets/data/questions.json is the source of truth and is verified

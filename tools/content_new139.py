@@ -78,7 +78,6 @@ SOS_N139 = [
 ("Tarih","Çok partili hayata geçiş hangi yıllarda olmuştur?","1945-1946",["1923-1924","1930-1931","1950-1951","1960-1961"],"Demokrat Parti."),
 ("Tarih","Türkiye'de ilk çok partili genel seçim hangi yıldır?","1950",["1946","1954","1960","1957"],"DP iktidar."),
 ("Tarih","Kıbrıs Barış Harekâtı hangi yıldır?","1974",["1960","1963","1980","1983"],"Temmuz-Ağustos."),
-("Tarih","Cumhuriyet'in ilk anayasası hangisidir?","1924 Anayasası",["1921 Anayasası","1961 Anayasası","1982 Anayasası","1876 Kanun-ı Esasi"],"1921 Teşkilat-ı Esasiye'den sonra."),
 ("Tarih","1921 Anayasası'nın adı nedir?","Teşkilat-ı Esasiye Kanunu",["Kanun-ı Esasi","Mecelle","Islahat","Sened"],"Kurtuluş Savaşı."),
 ("Coğrafya","Türkiye'de kıyı tipi ria tipi kıyılar hangi denizdedir?","Ege",["Karadeniz","Akdeniz yalnız","Hazar","Marmara yalnız"],"Girintili çıkıntılı."),
 ("Coğrafya","Boğazlar hangi iki denizi birbirine bağlar?","Karadeniz ve Marmara",["Ege ve Akdeniz","Akdeniz ve Karadeniz","Hazar ve Karadeniz","Kızıldeniz ve Akdeniz"],"İstanbul Boğazı."),
