@@ -17,8 +17,8 @@ jobs:
         if: ${{ inputs.mode == 'apply' }}
         run: |
           mkdir -p release-assets
-          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o release-release-assets/app-release.aab
-          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o release-release-assets/icon-512.png
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o release-assets/app-release.aab
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o release-assets/icon-512.png
           ls -lh release-assets && sha256sum release-assets/*
       - name: Play API phonewallpaper 2.0.14+1043
         env:
