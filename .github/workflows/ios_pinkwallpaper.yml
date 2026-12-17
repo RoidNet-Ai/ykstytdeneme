@@ -2,7 +2,7 @@ name: iOS pinkwallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, apply, submit, withdraw]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, fixmeta, apply, submit, withdraw]}
       version_name: {description: 'Version name', required: false, default: '1.0.2'}
       build_number: {description: 'Build number', required: false, default: '9'}
 permissions: {contents: read}
@@ -132,6 +132,27 @@ jobs:
                   for x in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
                       print('VSUB',x['attributes'].get('productId'),x['attributes'].get('state'),x['attributes'].get('subscriptionPeriod'))
               print('VERIFY ONLY'); sys.exit(0)
+          if MODE=='fixmeta':
+              # Try to add the Privacy link beside Terms in each locale
+              # description (and refresh whatsNew). Apple may lock metadata
+              # while WAITING_FOR_REVIEW (409); then it is prepared for the
+              # first editable moment after the review decision.
+              import requests as _rq
+              def raw(m,path,body=None):
+                  h={'Authorization':'Bearer '+tok(),'Content-Type':'application/json'}
+                  r=_rq.request(m,API+path,headers=h,data=None if body is None else json.dumps(body),timeout=120)
+                  print('FIXMETA',m,path.split('?')[0],r.status_code, r.text[:300] if r.status_code>=300 else '')
+                  return r
+              for v in versions[:1]:
+                  for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                      a=l['attributes']; desc=a.get('description') or ''; patch={}
+                      if 'roidnet.com/links/app-privacy.html' not in desc:
+                          patch['description']=desc.rstrip()+'\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
+                      if patch:
+                          raw('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
+                      l2=call('GET',f"/v1/appStoreVersionLocalizations/{l['id']}")['data']['attributes']
+                      print('FIXMETA READBACK',a.get('locale'),'terms','roidnet.com/links/app-terms.html' in (l2.get('description') or ''),'privacy','roidnet.com/links/app-privacy.html' in (l2.get('description') or ''))
+              print('FIXMETA DONE'); sys.exit(0)
           if MODE=='state':
               print('STATE ONLY'); sys.exit(0)
           if MODE=='withdraw':
