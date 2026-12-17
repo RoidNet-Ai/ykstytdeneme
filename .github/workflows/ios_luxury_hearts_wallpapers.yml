@@ -9,10 +9,11 @@ name: iOS luxury.hearts.wallpapers (state/apply/submit)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state, apply, submit or verify', required: true, default: 'state', type: choice, options: [state, apply, submit, verify]}
+      mode: {description: 'state, apply, submit or verify', required: true, default: 'state', type: choice, options: [state, apply, publish, submit, verify]}
       version_name: {description: 'Version name', required: false, default: '1.0.8'}
       build_number: {description: 'Build number (higher than every existing Apple build)', required: false, default: '17'}
-permissions: {contents: read}
+      artifact_run_id: {description: 'publish mode: host run id holding luxury-hearts-ipa artifact', required: false, default: '50026733561'}
+permissions: {contents: read, actions: read}
 concurrency: {group: ios-luxury-hearts-wallpapers, cancel-in-progress: false}
 env:
   BUNDLE_ID: com.roidnet.luxury.hearts.wallpapers
@@ -27,7 +28,7 @@ jobs:
     timeout-minutes: 150
     steps:
       - name: Checkout luxury.hearts.wallpapers (public during run)
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' || inputs.mode == 'publish' }}
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/luxury.hearts.wallpapers
@@ -322,8 +323,16 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.mode == 'apply' }}
         with: {name: luxury-hearts-ipa, path: luxury/build/ios/ipa/*.ipa, retention-days: 7}
+      - name: Download IPA artifact from earlier apply run
+        if: ${{ inputs.mode == 'publish' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: luxury-hearts-ipa
+          path: luxury/build/ios/ipa
+          run-id: ${{ inputs.artifact_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish metadata + upload/attach build (repo tools)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
@@ -331,13 +340,13 @@ jobs:
           IPA=$(ls build/ios/ipa/*.ipa | head -1)
           python3 tools/ios/asc_publish.py --ipa "$IPA" --short-version "${{ inputs.version_name }}" --build-number "${{ inputs.build_number }}" --skip-screenshots
       - name: Screenshots 10 per locale/size (repo tools)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 tools/ios/asc_shots.py --mode apply --limit 10 --locales en-US,ar-SA
       - name: Header and search creative assets (repo tools)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
@@ -351,19 +360,19 @@ jobs:
           done
           python3 tools/ios/asc_creative_assets.py --force
       - name: App Review Notes (repo tools)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 tools/ios/asc_review_notes.py apply "${{ inputs.version_name }}"
       - name: Availability 175 territories (repo tools)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 tools/ios/asc_availability.py apply
       - name: Submit inspect (blockers, no submit yet)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' }}
         working-directory: luxury
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
@@ -375,7 +384,7 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 tools/ios/asc_submit.py submit "${{ inputs.version_name }}"
       - name: Read-back verify
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'publish' || inputs.mode == 'submit' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 /tmp/asc_state_luxury.py
