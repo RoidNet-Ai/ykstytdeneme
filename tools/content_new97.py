@@ -98,7 +98,6 @@ SOS_N97 = [
 ("Din","Fitre hangi bayramda verilir?","Ramazan Bayramı",["Kurban","Mevlid","Kandil","Cuma"],"Bayramdan önce."),
 ("Din","Kurban hangi ibadet türündendir?","Malî ibadet",["Bedenî","Kalbî","Sosyal yok","Dil"],"Mal."),
 ("Din","Hac ibadeti hangi ayda yapılır?","Zilhicce",["Ramazan","Muharrem","Recep","Şaban"],"Hicri 12. ay."),
-("Din","Arefe günü hangi ibadetle ilgilidir?","Hac (vakfe)",["Oruç","Zekat","Namaz","Fitre"],"Arafat."),
 ]
 TR_N97 = [
 ("Anlam","\"Zorlu\" sözcüğünün eş anlamlısı hangisidir?","Çetin",["Kolay","Basit","Hafif","Rahat"],"Eş."),

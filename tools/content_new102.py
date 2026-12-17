@@ -98,7 +98,6 @@ SOS_N102 = [
 ("Felsefe","Mantıkta öncüllerden sonuca varma yöntemine ne denir?","Tümdengelim",["Tümevarım","Analoji","Gözlem","Deney"],"Dedüksiyon."),
 ("Felsefe","Tek tek örneklerden genellemeye varma yöntemine ne denir?","Tümevarım",["Tümdengelim","Analoji","Önerme","Çıkarım yalnız"],"Endüksiyon."),
 ("Felsefe","Bilimsel yöntemde hipotez neyi ifade eder?","Sınanacak geçici açıklamayı",["Kesin sonucu","Teoriyi","Gözlemi yalnız","Yasayı"],"Test edilir."),
-("Felsefe","'Mutluluk erdemli yaşamdır' diyen filozof kimdir?","Aristoteles",["Epikür","Platon","Sokrates","Descartes"],"Eudaimonia."),
 ("Din","Kâbe hangi şehirdedir?","Mekke",["Medine","Kudüs","Şam","Bağdat"],"Mescid-i Haram."),
 ("Din","İslam'da bayramlar kaç tanedir?","2",["1","3","4","5"],"Ramazan ve Kurban."),
 ("Din","Hz. İbrahim'in oğlu olan peygamber kimdir?","Hz. İsmail",["Hz. Musa","Hz. Nuh","Hz. Yusuf","Hz. Eyüp"],"Kâbe'yi birlikte inşa ettiler."),

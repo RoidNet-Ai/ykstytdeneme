@@ -75,7 +75,6 @@ SOS_N96 = [
 ("Coğrafya","Dolu hangi yağış türüdür?","Katı yağış",["Sıvı","Gaz","Çiğ","Kırağı"],"Buz."),
 ("Tarih","İskender hangi devleti yenerek Doğu'ya ilerlemiştir?","Pers",["Roma","Hitit","Mısır","Asur"],"Granikos."),
 ("Tarih","Büyük İskender'in öğretmeni kimdir?","Aristoteles",["Platon","Sokrates","Thales","Herakleitos"],"Filozof."),
-("Tarih","Atina'da demokrasiyi geliştiren kimdir?","Kleisthenes",["Perikles","İskender","Solon","Platon"],"MÖ 6. yy."),
 ("Tarih","Spartalıların bilinen özelliği nedir?","Askeri yaşam",["Ticaret","Sanat","Tarım","Denizcilik"],"Askeri."),
 ("Tarih","Marathon Savaşı hangi iki taraf arasındadır?","Yunan ve Pers",["Roma ve Kartaca","Türk ve Bizans","Mısır ve Hitit","Arap ve Pers"],"MÖ 490."),
 ("Tarih","Kartaca'ya karşı Roma'nın savaşları nelerdir?","Pön Savaşları",["Haçlı","Balkan","Kırım","Boğaz"],"Hannibal."),

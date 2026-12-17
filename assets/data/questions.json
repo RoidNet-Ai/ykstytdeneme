@@ -219720,21 +219720,6 @@
     "explanation": "Her derece boylam 4 dakikadır."
   },
   {
-    "id": "sb6107",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "Türkiye'nin ilk anayasası hangisidir?",
-    "options": [
-      "1982",
-      "1961",
-      "1924",
-      "1921 Teşkilat-ı Esasiye",
-      "1876"
-    ],
-    "answer": 3,
-    "explanation": "Cumhuriyet öncesi TBMM."
-  },
-  {
     "id": "sb6108",
     "subject": "sosyal",
     "topic": "Tarih",
@@ -219763,51 +219748,6 @@
     ],
     "answer": 2,
     "explanation": "Kiev Rus'unun halkı ağırlıklı olarak Doğu Slavlarından oluşuyordu."
-  },
-  {
-    "id": "sb6111",
-    "subject": "sosyal",
-    "topic": "Tarih",
-    "q": "Atina'da demokrasiyi geliştiren kimdir?",
-    "options": [
-      "Platon",
-      "Perikles",
-      "Solon",
-      "Kleisthenes",
-      "İskender"
-    ],
-    "answer": 3,
-    "explanation": "MÖ 6. yy. Doğru cevap: Kleisthenes."
-  },
-  {
-    "id": "sb6112",
-    "subject": "sosyal",
-    "topic": "Din",
-    "q": "Arefe günü hangi ibadetle ilgilidir?",
-    "options": [
-      "Hac (vakfe)",
-      "Oruç",
-      "Zekat",
-      "Namaz",
-      "Fitre"
-    ],
-    "answer": 0,
-    "explanation": "Arafat. Doğru cevap: Hac (vakfe)."
-  },
-  {
-    "id": "sb6113",
-    "subject": "sosyal",
-    "topic": "Felsefe",
-    "q": "'Mutluluk erdemli yaşamdır' diyen filozof kimdir?",
-    "options": [
-      "Descartes",
-      "Aristoteles",
-      "Sokrates",
-      "Epikür",
-      "Platon"
-    ],
-    "answer": 1,
-    "explanation": "Eudaimonia. Doğru cevap: Aristoteles."
   },
   {
     "id": "fn001",

@@ -78,7 +78,6 @@ SOS_N100 = [
 ("Tarih","Erzurum Kongresi hangi yıl toplanmıştır?","1919",["1920","1921","1922","1918"],"Doğu illeri kongre."),
 ("Tarih","Sivas Kongresi hangi yılda yapılmıştır?","1919",["1920","1923","1921","1922"],"Ulusal kongre."),
 ("Tarih","Misak-ı Millî hangi meclis tarafından kabul edilmiştir?","Osmanlı Mebusan Meclisi",["TBMM","Sivas Kongresi","Erzurum Kongresi","Amasya Toplantısı"],"1920."),
-("Tarih","Türkiye'nin ilk anayasası hangisidir?","1921 Teşkilat-ı Esasiye",["1924 Anayasası","1876 Kanun-i Esasi","1961 Anayasası","1982 Anayasası"],"Egemenlik milletindir."),
 ("Tarih","Soyadı Kanunu hangi yıl kabul edilmiştir?","1934",["1928","1925","1923","1938"],"Atatürk soyadı."),
 ("Tarih","Medeni Kanun hangi yıl kabul edilmiştir?","1926",["1924","1928","1934","1930"],"Aile hukuku."),
 ("Tarih","Tevhid-i Tedrisat Kanunu hangi yıldadır?","1924",["1923","1926","1928","1934"],"Eğitimin birleştirilmesi."),

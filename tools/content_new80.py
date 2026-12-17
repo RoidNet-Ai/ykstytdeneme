@@ -89,7 +89,6 @@ SOS_N80 = [
 ("Tarih","Evliya Çelebi hangi eseriyle tanınır?","Seyahatname",["Kitab-ı Bahriye","Divan","Mesnevi","Nutuk"],"Gezi kitabı."),
 ("Tarih","Osmanlı'da ilk matbaayı kuran kişi kimdir?","İbrahim Müteferrika",["Evliya Çelebi","Piri Reis","Katip Çelebi","Naima"],"1727."),
 ("Tarih","Birinci Dünya Savaşı'nda Osmanlı hangi ittifakta yer almıştır?","İttifak Devletleri",["İtilaf Devletleri","Bağlantısızlar","NATO","Varşova"],"Almanya yanında."),
-("Tarih","Türkiye'nin ilk anayasası hangisidir?","1921 Teşkilat-ı Esasiye",["1924","1961","1982","1876"],"Cumhuriyet öncesi TBMM."),
 ("Tarih","Hilafetin kaldırılmasıyla ilgili kanun hangi tarihtedir?","3 Mart 1924",["29 Ekim 1923","23 Nisan 1920","1 Kasım 1922","30 Ağustos 1922"],"Halifelik."),
 ("Felsefe","Pragmatizm hakikati neye göre değerlendirir?","Faydalı sonuçlarına",["Akla","Duyulara","Vahye","Sezgiye"],"Yarar."),
 ("Felsefe","Pozitivizmin kurucusu kimdir?","Auguste Comte",["Kant","Hegel","Marx","Descartes"],"Bilimci."),
