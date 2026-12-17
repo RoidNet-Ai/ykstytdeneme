@@ -2,10 +2,11 @@ name: iOS wallpapers.backgrounds.offline (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, apply, submit, withdraw]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, apply, store, submit, withdraw]}
       version_name: {description: 'Version name', required: false, default: '1.0.4'}
       build_number: {description: 'Build number', required: false, default: '9'}
-permissions: {contents: read}
+      artifact_run_id: {description: 'Apply run id holding offline-ipa artifact (store mode)', required: false, default: ''}
+permissions: {contents: read, actions: read}
 env:
   BUNDLE_ID: com.roidnet.wallpapers.backgrounds.offline
   PROFILE_NAME: com.roidnet.wallpapers.backgrounds.offline appstore ci
@@ -20,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Checkout wallpapers.backgrounds.offline (public)
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/wallpapers.backgrounds.offline
@@ -310,15 +311,23 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.mode == 'apply' }}
         with: {name: offline-ipa, path: offline/build/ios/ipa/*.ipa, retention-days: 7}
+      - name: Download IPA artifact (store mode, no rebuild)
+        if: ${{ inputs.mode == 'store' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: offline-ipa
+          path: offline/build/ios/ipa
+          run-id: ${{ inputs.artifact_run_id }}
+          github-token: ${{ github.token }}
       - name: Upload + attach build + metadata/whatsNew (offline tools)
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           VNAME: ${{ inputs.version_name }}
           VBUILD: ${{ inputs.build_number }}
           MODE: ${{ inputs.mode }}
         run: |
-          if [ "$MODE" = "apply" ]; then
+          if [ "$MODE" = "apply" ] || [ "$MODE" = "store" ]; then
             IPA=$(ls offline/build/ios/ipa/*.ipa | head -1)
             echo "IPA $IPA"
             cd offline && python3 tools/ios/asc_publish.py --ipa "../$IPA" --short-version "$VNAME" --build-number "$VBUILD" --skip-screenshots
@@ -326,7 +335,7 @@ jobs:
             cd offline && python3 tools/ios/asc_publish.py --skip-build --short-version "$VNAME" --build-number "$VBUILD" --skip-screenshots
           fi
       - name: Screenshots 10 + header/search + availability 175 + review notes
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           ASC_VERSION: ${{ inputs.version_name }}
@@ -338,7 +347,7 @@ jobs:
           python3 tools/ios/asc_availability.py apply
           python3 tools/ios/asc_review_notes.py apply "$VNAME"
       - name: Submit inspect (combined items audit)
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           VNAME: ${{ inputs.version_name }}
@@ -352,7 +361,7 @@ jobs:
         run: |
           cd offline && python3 tools/ios/asc_submit.py submit "$VNAME"
       - name: Verify read-back
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           ASC_VERSION: ${{ inputs.version_name }}
