@@ -2,7 +2,7 @@ name: iOS phonewallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, build, metadata, apply, submit, withdraw]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, build, metadata, apply, submit, withdraw, reupload]}
       version_name: {description: 'Version name', required: false, default: '2.0.13'}
       build_number: {description: 'Build number', required: false, default: '1041'}
 permissions: {contents: read}
