@@ -65,7 +65,7 @@ jobs:
           locales=[l.get('language') for l in listings] or ['en-US']
           notes=[]
           for lang in locales:
-              txt='🎉 تحديث جديد\n⚙️ إعدادات أنظف وأسهل\n🖼️ إصلاح حفظ الخلفية في المعرض\n✅ تعيين الخلفية بلمسة واحدة\n⚡ تحميل أسرع وأداء أفضل\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!' if lang.startswith('ar') else '🎉 New Update\n⚙️ Cleaner, simpler settings\n🖼️ Fixed saving wallpapers to the gallery\n✅ Set your wallpaper in one tap\n⚡ Faster loading and better performance\n⭐ If you like the app, your rating supports us!'
+              txt='🎉 تحديث جديد\n🖼️ رجعت كل الخلفيات في الشاشة الرئيسية\n🔍 تصفح أسهل بثلاثة أعمدة\n✅ حفظ وتعيين الخلفية بلمسة واحدة\n⚡ تحميل أسرع وأداء أفضل\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!' if lang.startswith('ar') else '🎉 New Update\n🖼️ All wallpapers are back on the home screen\n🔍 Easier browsing in three columns\n✅ Save and set your wallpaper in one tap\n⚡ Faster loading and better performance\n⭐ If you like the app, your rating supports us!'
               notes.append({'language':lang,'text':txt})
           body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':os.environ.get('RSTATUS') or 'draft','releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
