@@ -2,7 +2,7 @@ name: iOS phonewallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, submit, withdraw]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, build, metadata, apply, submit, withdraw]}
       version_name: {description: 'Version name', required: false, default: '2.0.13'}
       build_number: {description: 'Build number', required: false, default: '1041'}
 permissions: {contents: read}
@@ -15,12 +15,12 @@ env:
   PINNED_CERT_ID: ZJCMV85R8V
 jobs:
   ios:
-    runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
+    runs-on: ${{ (inputs.mode == 'apply' || inputs.mode == 'build') && 'macos-26' || 'ubuntu-latest' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Checkout phonewallpaper (public)
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/phonewallpaper-opnecode
@@ -133,8 +133,8 @@ jobs:
           print('DESC_AR', [l['attributes'].get('description') for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50) if l['attributes']['locale']=='ar-SA'])
           print('DESC_EN', [l['attributes'].get('description') for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50) if l['attributes']['locale']=='en-US'])
           print('KEYWORDS', [(l['attributes']['locale'],l['attributes'].get('keywords')) for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50)])
-          if MODE=='state':
-              print('STATE ONLY'); sys.exit(0)
+          if MODE in ('state','metadata','submit'):
+              print(MODE.upper()+' PREP SKIP'); sys.exit(0)
           if MODE=='withdraw':
               # Cancel the in-review submission, then rename the open version to VNAME.
               subs=all_(f'/v1/apps/{app}/reviewSubmissions',limit=50,**{'filter[platform]':'IOS'})
@@ -195,7 +195,7 @@ jobs:
           PY
           python3 /tmp/asc_pw.py
       - name: Install certificate and profile
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         env:
           KEY_A: ${{ secrets.IOS_KEY_A }}
           KEY_B: ${{ secrets.IOS_KEY_B }}
@@ -237,7 +237,7 @@ jobs:
           cp "$RUNNER_TEMP/pw.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$UUID.mobileprovision"
           security find-identity -v -p codesigning "$KC"
       - name: Manual signing settings
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         working-directory: pw
         run: |
           python3 - <<'PY'
@@ -271,10 +271,10 @@ jobs:
           sed -i '' "s/^version: .*/version: ${{ inputs.version_name }}+${{ inputs.build_number }}/" pubspec.yaml
           grep '^version:' pubspec.yaml
       - uses: subosito/flutter-action@v2
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         with: {channel: stable, cache: true}
       - name: Build IPA
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         working-directory: pw
         run: |
           ls /Applications | grep -i xcode || true
@@ -286,17 +286,17 @@ jobs:
           flutter build ipa --release --export-options-plist=ExportOptions.plist
           ls -la build/ios/ipa/
       - uses: actions/upload-artifact@v4
-        if: ${{ inputs.mode == 'apply' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         with: {name: pw-ipa, path: pw/build/ios/ipa/*.ipa, retention-days: 7}
       - name: Upload + attach build, fill whatsNew/review notes, submit
-        if: ${{ inputs.mode == 'apply' || inputs.mode == 'submit' }}
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' || inputs.mode == 'submit' || inputs.mode == 'metadata' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           VNAME: ${{ inputs.version_name }}
           VBUILD: ${{ inputs.build_number }}
           MODE: ${{ inputs.mode }}
         run: |
-          if [ "$MODE" = "apply" ]; then
+          if [ "$MODE" = "apply" ] || [ "$MODE" = "build" ]; then
             IPA=$(ls pw/build/ios/ipa/*.ipa | head -1)
             echo "IPA $IPA"
             cd pw && python3 ../tools/ios/asc_publish.py --ipa "../$IPA" --short-version "$VNAME" --build-number "$VBUILD" --skip-metadata --skip-screenshots
@@ -457,7 +457,7 @@ jobs:
                  "Audience: anyone who wants an elegant phone wallpaper. No account or sign-in is needed; all main features are reachable from the home screen. "
                  "Free wallpapers are open immediately. Some wallpapers are premium: tapping Save on a premium wallpaper without a subscription shows a message, and the Premium card in Settings offers the monthly subscription phonewallpaper.mo and the yearly subscription phonewallpaper.yr, which unlock all premium wallpapers. Restore Purchases is in Settings. "
                  "On iOS, Set Wallpaper saves the image to the photo library and the app tells the user to set it from Settings, because iOS does not let apps set the wallpaper directly. Photo library access is requested only when saving. "
-                 "External services: Firebase Analytics and Firebase Messaging for app analytics and notifications, Cloudinary image hosting for the wallpaper images, and Apple In-App Purchase. This build contains no third-party advertising SDK and shows no ads. The App Tracking Transparency prompt is shown on first launch for analytics measurement. "
+                 "External services: Firebase Analytics and Firebase Messaging for app analytics and notifications, Cloudinary image hosting for the wallpaper images, and Apple In-App Purchase. This build contains no third-party advertising SDK, shows no ads, and shows no App Tracking Transparency prompt. "
                  "No regional differences; the app works the same in all territories. No regulated industry content and no protected third-party material; wallpapers are provided by the developer. "
                  "This update fixes saving wallpapers to the photo library and improves startup stability.")
           rd=call('GET',f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
@@ -472,6 +472,107 @@ jobs:
           # availability ensure
           av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
           print('AVAILABILITY', bool(av), (av or {}).get('id'))
+          # ---- honest listing metadata (en-US + ar-SA) ----
+          META={
+           'en-US':{
+            'name':'Luxury Phone Wallpapers','subtitle':'Elegant lock screen art',
+            'keywords':'background,iphone,home,theme,design,photo,image,picture,abstract,nature,flower,gold,dark,beautiful',
+            'promotionalText':'Browse elegant wallpapers, preview them full screen, save to your photos, and keep your favorites in one place.',
+            'description':("Luxury Phone Wallpapers gives your phone an elegant new look with a simple, easy app in English and Arabic.\n\n"
+             "Browse wallpapers by category, open any wallpaper to preview it full screen or inside a phone frame, and save the ones you love to your photo library. Mark favorites with the heart so you can find them again quickly.\n\n"
+             "WHAT YOU CAN DO\n"
+             "- Browse wallpaper categories with clear, large cards\n"
+             "- Preview every wallpaper full screen before saving\n"
+             "- Save wallpapers to your photo library in one tap\n"
+             "- Set a saved image as your wallpaper from your photo library or Settings\n"
+             "- Keep a favorites list on your device\n"
+             "- Share a wallpaper with friends\n"
+             "- Switch between Arabic and English anytime\n\n"
+             "PREMIUM\n"
+             "Free wallpapers are open right away, with no account. A monthly or yearly Premium subscription unlocks all premium wallpapers. You can restore a previous purchase from Settings.\n\n"
+             "Simple design, large clear buttons, and a calm dark theme made for everyday use.\n\n"
+             "For support: info@roidnet.com\n"
+             "Terms of Use (EULA): https://roidnet.com/links/app-terms.html\n"
+             "Privacy Policy: https://roidnet.com/links/app-privacy.html")},
+           'ar-SA':{
+            'name':'خلفيات جوال فخمة','subtitle':'احفظ وعيّن خلفيتك',
+            'keywords':'خلفية,شاشة,قفل,صور,تصميم,طبيعة,ورد,ذهبي,داكن,ايفون,رئيسية,جميلة,هاتف,جديدة',
+            'promotionalText':'تصفح خلفيات أنيقة، عاينها بملء الشاشة، احفظها في صورك، واجمع مفضلتك في مكان واحد.',
+            'description':("تطبيق خلفيات جوال فخمة يمنح هاتفك مظهرا أنيقا جديدا، بتطبيق بسيط وسهل بالعربية والإنجليزية.\n\n"
+             "تصفح الخلفيات حسب القسم، وافتح أي خلفية لمعاينتها بملء الشاشة أو داخل إطار هاتف، واحفظ ما يعجبك في مكتبة الصور. ضع علامة القلب على مفضلتك لتجدها بسرعة في أي وقت.\n\n"
+             "ماذا يمكنك أن تفعل\n"
+             "- تصفح أقسام الخلفيات ببطاقات واضحة وكبيرة\n"
+             "- معاينة كل خلفية بملء الشاشة قبل الحفظ\n"
+             "- حفظ الخلفيات في مكتبة الصور بلمسة واحدة\n"
+             "- تعيين الصورة المحفوظة كخلفية من مكتبة الصور أو الإعدادات\n"
+             "- قائمة مفضلة محفوظة على جهازك\n"
+             "- مشاركة الخلفية مع الأصدقاء\n"
+             "- التبديل بين العربية والإنجليزية في أي وقت\n\n"
+             "الباقة المميزة\n"
+             "الخلفيات المجانية مفتوحة مباشرة وبدون حساب. الاشتراك المميز الشهري أو السنوي يفتح جميع الخلفيات المميزة، ويمكنك استعادة شراء سابق من الإعدادات.\n\n"
+             "تصميم بسيط وأزرار كبيرة واضحة ومظهر داكن هادئ للاستخدام اليومي.\n\n"
+             "للدعم والاستفسارات: info@roidnet.com\n"
+             "شروط الاستخدام: https://roidnet.com/links/app-terms.html\n"
+             "سياسة الخصوصية: https://roidnet.com/links/app-privacy.html")}}
+          for loc in locs:
+              locale=loc['attributes']['locale']
+              if locale in META:
+                  m=META[locale]
+                  patch={'description':m['description'],'keywords':m['keywords'][:100],
+                         'promotionalText':m['promotionalText'][:170],
+                         'supportUrl':'https://roidnet.com/','marketingUrl':'https://roidnet.com/'}
+                  call('PATCH',f"/v1/appStoreVersionLocalizations/{loc['id']}",{'data':{'type':'appStoreVersionLocalizations','id':loc['id'],'attributes':patch}})
+                  print('META patched',locale,'kwLen',len(patch['keywords']))
+          # appInfo localizations: name/subtitle/privacy url
+          for inf in all_(f'/v1/apps/{app}/appInfos',limit=10):
+              print('APPINFO',inf['id'],inf['attributes'].get('appStoreState'),inf['attributes'].get('state'))
+              for l in all_(f"/v1/appInfos/{inf['id']}/appInfoLocalizations",limit=50):
+                  locale=l['attributes']['locale']
+                  if locale in META:
+                      try:
+                          call('PATCH',f"/v1/appInfoLocalizations/{l['id']}",{'data':{'type':'appInfoLocalizations','id':l['id'],'attributes':{'name':META[locale]['name'],'subtitle':META[locale]['subtitle'],'privacyPolicyUrl':'https://roidnet.com/links/app-privacy.html'}}})
+                          print('APPINFO_LOC patched',locale,META[locale]['name'])
+                      except SystemExit:
+                          print('APPINFO_LOC patch failed (may be live info)',locale)
+              # categories: print current, set Lifestyle primary if editable
+              try:
+                  cats=call('GET','/v1/appCategories',limit=200).get('data',[])
+                  print('CATEGORIES',[(c['id'],c['attributes'].get('platforms')) for c in cats][:40])
+                  cur=call('GET',f"/v1/appInfos/{inf['id']}/primaryCategory").get('data')
+                  print('PRIMARY_CATEGORY',cur)
+              except SystemExit:
+                  print('CATEGORY read failed')
+          # subscription localization descriptions: honest premium wording
+          SUBDESC={'en-US':'Unlock all premium wallpapers','ar-SA':'فتح جميع الخلفيات المميزة'}
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  print('SUB',s['attributes'].get('productId'),s['attributes'].get('state'))
+                  for l in all_(f"/v1/subscriptions/{s['id']}/subscriptionLocalizations",limit=50):
+                      locale=l['attributes']['locale']
+                      if locale in SUBDESC and l['attributes'].get('description')!=SUBDESC[locale]:
+                          try:
+                              call('PATCH',f"/v1/subscriptionLocalizations/{l['id']}",{'data':{'type':'subscriptionLocalizations','id':l['id'],'attributes':{'description':SUBDESC[locale]}}})
+                              print('SUB_LOC patched',s['attributes'].get('productId'),locale)
+                          except SystemExit:
+                              print('SUB_LOC patch failed',s['attributes'].get('productId'),locale)
+                  for rel in ('versions',):
+                      try:
+                          vs_=all_(f"/v1/subscriptions/{s['id']}/{rel}",limit=20)
+                          print('SUB_VERSIONS',s['attributes'].get('productId'),[(x['id'],x['attributes'].get('state')) for x in vs_])
+                      except SystemExit:
+                          print('SUB_VERSIONS query failed',s['attributes'].get('productId'))
+              try:
+                  gvs=all_(f"/v1/subscriptionGroups/{g['id']}/versions",limit=20)
+                  print('SUB_GROUP_VERSIONS',[(x['id'],x['attributes'].get('state')) for x in gvs])
+              except SystemExit:
+                  print('SUB_GROUP_VERSIONS query failed')
+          # availability read-back (175 expected; already verified in state)
+          av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
+          if av:
+              tas=all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",limit=200)
+              print('TERRITORIES',len(tas),'available',sum(1 for x in tas if x['attributes'].get('available')))
+          if MODE=='metadata':
+              print('METADATA ONLY DONE'); sys.exit(0)
           # submit: create review submission, add version item, submit
           state=target['attributes'].get('appStoreState')
           if state in ('WAITING_FOR_REVIEW','IN_REVIEW','PENDING_DEVELOPER_RELEASE','READY_FOR_SALE'):
@@ -486,6 +587,27 @@ jobs:
                       print('OLD_SUBMISSION cancel failed',old['id'])
           sub=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})['data']
           print('SUBMISSION',sub['id'],sub['attributes'].get('state'))
+          # grouped: subscription group + subscription versions first (when editable), then version
+          def add_item(rel,typ,iid,label):
+              try:
+                  it=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},rel:{'data':{'type':typ,'id':iid}}}}})['data']
+                  print('ITEM',label,it['id'],it['attributes'].get('state')); return True
+              except SystemExit:
+                  print('ITEM add failed (continuing)',label); return False
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              try:
+                  for gv in all_(f"/v1/subscriptionGroups/{g['id']}/versions",limit=20):
+                      if gv['attributes'].get('state') not in ('APPROVED','READY_FOR_SALE'):
+                          add_item('subscriptionGroupVersion','subscriptionGroupVersions',gv['id'],'groupVersion '+str(gv['attributes'].get('state')))
+              except SystemExit:
+                  print('group versions query failed')
+              for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  try:
+                      for sv in all_(f"/v1/subscriptions/{s['id']}/versions",limit=20):
+                          if sv['attributes'].get('state') not in ('APPROVED','READY_FOR_SALE'):
+                              add_item('subscriptionVersion','subscriptionVersions',sv['id'],s['attributes'].get('productId')+' '+str(sv['attributes'].get('state')))
+                  except SystemExit:
+                      print('sub versions query failed',s['attributes'].get('productId'))
           item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
           print('ITEM',item['id'],item['attributes'].get('state'))
           call('PATCH',f"/v1/reviewSubmissions/{sub['id']}",{'data':{'type':'reviewSubmissions','id':sub['id'],'attributes':{'submitted':True}}})
@@ -493,4 +615,4 @@ jobs:
           v2=call('GET',f'/v1/appStoreVersions/{vid}')['data']
           print('READBACK version',v2['attributes'].get('versionString'),v2['attributes'].get('appStoreState'),v2['attributes'].get('releaseType'))
           PY
-          python3 /tmp/asc_submit_pw.py
+          if [ "$MODE" = "build" ]; then echo 'BUILD ONLY: uploaded+attached, not submitted'; else python3 /tmp/asc_submit_pw.py; fi
