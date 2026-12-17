@@ -16,10 +16,10 @@ jobs:
       - name: Download release assets
         if: ${{ inputs.mode == 'apply' }}
         run: |
-          mkdir -p assets
-          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o assets/app-release.aab
-          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o assets/icon-512.png
-          ls -lh assets && sha256sum assets/*
+          mkdir -p release-assets
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o release-release-assets/app-release.aab
+          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o release-release-assets/icon-512.png
+          ls -lh release-assets && sha256sum release-assets/*
       - name: Play API phonewallpaper 2.0.14+1043
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
@@ -63,12 +63,12 @@ jobs:
               if MODE=='state':
                   print('STATE ONLY'); sys.exit(0)
               if CODE not in [b.get('versionCode') for b in bundles]:
-                  data=open('assets/app-release.aab','rb').read(); print('AAB bytes',len(data),'sha256',hashlib.sha256(data).hexdigest())
+                  data=open('release-assets/app-release.aab','rb').read(); print('AAB bytes',len(data),'sha256',hashlib.sha256(data).hexdigest())
                   up=requests.post(f'{UP}/edits/{edit}/bundles?uploadType=media',headers={**H,'Content-Type':'application/octet-stream'},data=data,timeout=900)
                   print('UPLOAD_BUNDLE',up.status_code,up.text[:500]); assert up.status_code<400 and up.json()['versionCode']==CODE
               else:
                   print('bundle already uploaded',CODE)
-              icon=open('assets/icon-512.png','rb').read(); icon_sha=hashlib.sha256(icon).hexdigest(); print('ICON bytes',len(icon),'sha256',icon_sha)
+              icon=open('release-assets/icon-512.png','rb').read(); icon_sha=hashlib.sha256(icon).hexdigest(); print('ICON bytes',len(icon),'sha256',icon_sha)
               for lang in locales:
                   r=call('DELETE',f'{BASE}/edits/{edit}/listings/{lang}/icon'); assert r.status_code<400, f'icon delete {lang}'
                   up=requests.post(f'{UP}/edits/{edit}/listings/{lang}/icon?uploadType=media',headers={**H,'Content-Type':'image/png'},data=icon,timeout=300)
