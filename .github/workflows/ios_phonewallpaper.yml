@@ -98,6 +98,41 @@ jobs:
           mine=[p for p in profiles if p['attributes'].get('name')==os.environ['PROFILE_NAME']]
           print('PROFILE_MINE',[(p['id'],p['attributes'].get('name'),p['attributes'].get('profileState'),p['attributes'].get('expirationDate')) for p in mine])
           print('PROFILES_TOTAL',len(profiles))
+          # extra state: subs, appInfo, availability, shots counts, placements
+          def trycall(label,path,**params):
+              try:
+                  r=call('GET',path,**params); print(label,json.dumps(r.get('data'))[:2500]); return r
+              except SystemExit:
+                  print(label,'FAILED'); return {}
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              print('SUB_GROUP',g['id'],g['attributes'])
+              for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  print('SUB',s['id'],s['attributes'].get('productId'),s['attributes'].get('state'),s['attributes'].get('subscriptionPeriod'),s['attributes'].get('name'))
+                  trycall('SUB_LOCS',f"/v1/subscriptions/{s['id']}/subscriptionLocalizations",limit=50)
+                  trycall('SUB_PRICES',f"/v1/subscriptions/{s['id']}/prices",limit=50)
+          infos=all_(f'/v1/apps/{app}/appInfos',limit=10)
+          for inf in infos:
+              print('APPINFO',inf['id'],inf['attributes'])
+              for l in all_(f"/v1/appInfos/{inf['id']}/appInfoLocalizations",limit=50):
+                  print('APPINFO_LOC',l['attributes'])
+              trycall('APPINFO_CATEGORIES',f"/v1/appInfos/{inf['id']}",**{'include':'primaryCategory,secondaryCategory,primarySubcategoryOne,primarySubcategoryTwo'})
+              trycall('AGE_RATING',f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+          trycall('AVAIL_V2',f'/v1/apps/{app}/appAvailabilityV2',**{'include':'territoryAvailabilities'})
+          av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
+          if av:
+              tas=all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",limit=200)
+              print('TERRITORIES',len(tas),'available',sum(1 for x in tas if x['attributes'].get('available')))
+          v=versions[0]
+          for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+              locale=l['attributes']['locale']
+              for s in all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50):
+                  shots=all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots",limit=50)
+                  print('SHOTS',locale,s['attributes'].get('screenshotDisplayType'),len(shots),[(x['attributes'].get('imageAsset') or {}).get('width') for x in shots[:2]],[(x['attributes'].get('assetDeliveryState') or {}).get('state') for x in shots[:2]])
+              trycall('PLACEMENTS_'+locale,f"/v1/appStoreVersionLocalizations/{l['id']}/placements",limit=50)
+          trycall('ASSET_LIBRARY',f'/v1/apps/{app}/assetLibrary')
+          print('DESC_AR', [l['attributes'].get('description') for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50) if l['attributes']['locale']=='ar-SA'])
+          print('DESC_EN', [l['attributes'].get('description') for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50) if l['attributes']['locale']=='en-US'])
+          print('KEYWORDS', [(l['attributes']['locale'],l['attributes'].get('keywords')) for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50)])
           if MODE=='state':
               print('STATE ONLY'); sys.exit(0)
           if MODE=='withdraw':
