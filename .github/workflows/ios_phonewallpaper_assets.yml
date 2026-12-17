@@ -157,8 +157,8 @@ jobs:
       - name: Capture real screens on emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
-          emulator-boot-timeout: 1200
+          api-level: 34
+          emulator-boot-timeout: 600
           target: google_apis
           arch: x86_64
           profile: pixel_5
