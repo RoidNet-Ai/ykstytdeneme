@@ -504,7 +504,7 @@ jobs:
               filled=dict(attrs)
               for k,v in [('socialMedia',False),('socialMediaAgeRestricted',False),('datingAndRelationships',False),('sharedLocation',False)]:
                   if filled.get(k) is None: filled[k]=v
-              filled={k:v for k,v in filled.items() if v is not None}
+              filled={k:v for k,v in filled.items() if v is not None and k not in ('ageRatingOverride','koreaAgeRatingOverride','gracRatingClassificationNumber','developerAgeRatingInfoUrl','kidsAgeBand')}
               r=raw2('PATCH',f'/v1/ageRatingDeclarations/{ard_id}',{'data':{'type':'ageRatingDeclarations','id':ard_id,'attributes':filled}})
               r=raw2('GET',f"/v1/appInfos/{info['id']}/ageRatingDeclaration")
               if r.status_code<300: print('AGE_RATING READBACK',info['id'],(r.json().get('data') or {}).get('attributes'))
