@@ -70,7 +70,7 @@ jobs:
           done
           adb install -r app-debug.apk || { echo "INSTALL FAILED"; exit 1; }
           # Online: wallpaper images load from Cloudinary; no ads in this app.
-          shot() { adb exec-out screencap -p > "$OUT/$1.png" 2>/dev/null; echo "SHOT $1 $(stat -c%s "$OUT/$1.png" 2>/dev/null)"; }
+          shot() { for i in 1 2 3; do adb exec-out screencap -p > "$OUT/$1.png" 2>/dev/null; [ -s "$OUT/$1.png" ] && break; sleep 3; adb wait-for-device; done; echo "SHOT $1 $(stat -c%s "$OUT/$1.png" 2>/dev/null)"; }
           dump() { adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1; }
           tap_text() {
             for attempt in 1 2 3; do
@@ -127,17 +127,17 @@ jobs:
           }
           run_locale() {
             LOC=$1; SETLBL=$2; FAVLBL=$3; FAVTAB=$4; EXPLBL=$5; LANGLBL=$6; NEXTLANG=$7; GRIDX=$8
-            launch; sleep 2; shot "$LOC/splash"; sleep 9; shot "$LOC/home"
+            launch; sleep 2; shot "$LOC/splash"; sleep 18; shot "$LOC/home"
             tap_xy $GRIDX $((H*50/100)); sleep 4; shot "$LOC/viewer"
             dump; cp "$OUT/ui.xml" "$OUT/$LOC/viewer-ui.xml" 2>/dev/null || true
             tap_text "$FAVLBL" || tap_xy $((W*83/100)) $((H*93/100)); sleep 1
             tap_text "$SETLBL" || tap_xy $((W*17/100)) $((H*93/100)); sleep 2; shot "$LOC/sheet"
             back; sleep 1
-            tap_xy $((W*88/100)) $((H*6/100)); sleep 2; shot "$LOC/preview"
-            back; sleep 2
-            tap_text "$FAVTAB" || tap_xy $((W*62/100)) $((H*945/1000)); sleep 3; shot "$LOC/favorites"; back; sleep 2
-            tap_text "$EXPLBL" || tap_xy $((W*37/100)) $((H*945/1000)); sleep 3; shot "$LOC/explore"; back; sleep 2
-            swipe_up; shot "$LOC/grid2"
+            tap_xy $((W*86/100)) $((H*6/100)); sleep 2; shot "$LOC/preview"
+            tap_xy $((W*6/100)) $((H*6/100)); sleep 3; shot "$LOC/home"
+            tap_xy $((W*62/100)) $((H*94/100)); sleep 3; shot "$LOC/favorites"; back; sleep 2
+            tap_xy $((W*37/100)) $((H*94/100)); sleep 3; shot "$LOC/explore"; back; sleep 2
+            swipe_up; sleep 3; shot "$LOC/grid2"
             tap_xy $((W*87/100)) $((H*945/1000)); sleep 3; shot "$LOC/settings"
             if ! tap_text "$LANGLBL"; then swipe_up; tap_text "$LANGLBL" || true; fi
             sleep 2; shot "$LOC/language"
