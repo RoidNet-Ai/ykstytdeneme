@@ -189,14 +189,10 @@ def play_describe(subs, label="PLAY"):
 
 
 def play_convert(token, usd):
-    m = money(usd)
-    q = urllib.parse.urlencode({
-        "price.currencyCode": "USD", "price.units": m["units"],
-        "price.nanos": m["nanos"]})
     st, data = http(
-        "GET",
-        f"{PLAY_BASE}/applications/{PKG}/pricing:convertRegionPrices?{q}",
-        token)
+        "POST",
+        f"{PLAY_BASE}/applications/{PKG}/pricing:convertRegionPrices",
+        token, {"price": money(usd)})
     if st != 200:
         print("PLAY_CONVERT_FAILED", usd, st, json.dumps(data)[:300])
         return None
@@ -408,14 +404,15 @@ def asc_price_point(token, sid, usd):
     return None
 
 
-def asc_set_price(token, sid, usd, start_date=None):
+def asc_set_price(token, sid, usd, start_date=None, skip_usa=False):
     """Set USA price + equalizations. start_date None = immediate (new sub);
     a future date schedules a price change for an existing sub."""
     pp = asc_price_point(token, sid, usd)
     if not pp:
         return False
     attrs = {"startDate": start_date, "preserveCurrentPrice": False}
-    st, data = http("POST", f"{ASC_BASE}/v1/subscriptionPrices", token, {
+    st, data = (201, {}) if skip_usa else http(
+        "POST", f"{ASC_BASE}/v1/subscriptionPrices", token, {
         "data": {"type": "subscriptionPrices", "attributes": attrs,
                  "relationships": {
                      "subscription": {"data": {
@@ -424,18 +421,28 @@ def asc_set_price(token, sid, usd, start_date=None):
                          "type": "subscriptionPricePoints", "id": pp}},
                      "territory": {"data": {
                          "type": "territories", "id": "USA"}}}}})
-    print("ASC_PRICE_USA", sid, usd, "start", start_date, st,
+    print("ASC_PRICE_USA", sid, usd, "start", start_date,
+          "skip" if skip_usa else st,
           json.dumps(data)[:400] if st >= 400 else "ok")
     if st >= 400:
         return False
     st, data = http(
         "GET",
         f"{ASC_BASE}/v1/subscriptionPricePoints/{pp}/equalizations"
-        "?limit=200", token)
+        "?include=territory&limit=200", token)
     eq = data.get("data", [])
     failed = 0
     for e in eq:
-        terr = e["relationships"]["territory"]["data"]["id"]
+        terr = ((e.get("relationships", {}).get("territory", {})
+                 .get("data") or {}).get("id"))
+        if not terr:
+            # Territory can ride in attributes on some responses.
+            terr = e.get("attributes", {}).get("territory")
+        if not terr:
+            failed += 1
+            if failed <= 2:
+                print("ASC_PRICE_EQ_NO_TERRITORY", json.dumps(e)[:300])
+            continue
         st2, d2 = http("POST", f"{ASC_BASE}/v1/subscriptionPrices", token, {
             "data": {"type": "subscriptionPrices", "attributes": attrs,
                      "relationships": {
@@ -446,7 +453,7 @@ def asc_set_price(token, sid, usd, start_date=None):
                              "id": e["id"]}},
                          "territory": {"data": {
                              "type": "territories", "id": terr}}}}})
-        if st2 >= 400:
+        if st2 >= 400 and st2 != 409:
             failed += 1
             if failed <= 2:
                 print("ASC_PRICE_EQ_FAIL", terr, st2,
@@ -527,8 +534,11 @@ def asc_apply(token, aid):
         if created or usa is None:
             asc_set_price(token, sid, usd)
         elif usa != usd:
-            if any(price == usd for _d, price in future):
+            scheduled = [d for d, price in future if price == usd]
+            if scheduled:
                 print("ASC_PRICE_CHANGE_ALREADY_SCHEDULED", pid, future)
+                asc_set_price(token, sid, usd, start_date=scheduled[0],
+                              skip_usa=True)
             else:
                 # Price decrease to unify with Play: schedule from tomorrow;
                 # existing subscribers move at their next renewal after it.
