@@ -4,7 +4,7 @@ on:
     inputs:
       mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, listing-state, listing-apply]}
       repo: {description: 'owner/repo holding release assets', required: true, default: 'RoidNet-Projects/phonewallpaper'}
-      tag: {description: 'Release tag holding app-release.aab and icon-512.png', required: false, default: 'v2.0.14-1043'}
+      tag: {description: 'Release tag holding app-release.aab and icon-512.png', required: false, default: 'v2.0.15-1044'}
 permissions: {contents: read}
 jobs:
   play:
@@ -20,7 +20,7 @@ jobs:
           curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o release-assets/app-release.aab
           curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/icon-512.png" -o release-assets/icon-512.png
           ls -lh release-assets && sha256sum release-assets/*
-      - name: Play API phonewallpaper 2.0.14+1043
+      - name: Play API phonewallpaper 2.0.15+1044
         if: ${{ inputs.mode == 'state' || inputs.mode == 'apply' }}
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
@@ -31,7 +31,7 @@ jobs:
           import hashlib, json, os, sys, requests
           from google.oauth2 import service_account
           from google.auth.transport.requests import Request
-          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1043; VNAME='2.0.14'
+          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1044; VNAME='2.0.15'
           creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
           H={'Authorization':f'Bearer {creds.token}'}
           BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
@@ -108,7 +108,7 @@ jobs:
           import hashlib, json, os, re, sys, requests
           from google.oauth2 import service_account
           from google.auth.transport.requests import Request
-          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1043; VNAME='2.0.14'
+          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1044; VNAME='2.0.15'
           creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
           H={'Authorization':f'Bearer {creds.token}'}
           BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
@@ -153,8 +153,20 @@ jobs:
               return listings
           EN={'title':'Luxury Phone Wallpapers 4K','shortDescription':'Luxury wallpapers: Islamic, hearts, flowers, dark and nature backgrounds','fullDescription':'🌟 Luxury Phone Wallpapers 4K - Elegant Wallpapers for Your Phone\n\nGive your phone an elegant new look with luxury wallpapers in a simple, easy app in English and Arabic. Browse beautiful phone wallpapers by category, preview every wallpaper full screen, then download, save and set the one you love.\n\n✅ Islamic and Ramadan wallpapers\n✅ Hearts, roses and flowers wallpapers\n✅ Dark and black wallpapers for a calm screen\n✅ Nature, letters and countries wallpapers\n✅ Wallpapers by color, so you find your style fast\n\n🖼️ Wallpaper Categories for Every Taste\n\nExplore clear wallpaper categories with large cards: Islamic, Ramadan, mosques, hearts, flowers, colors, dark, letters, nature and countries. Open a category, scroll through the wallpapers, and tap any wallpaper to see it full screen or inside a phone frame before you save it.\n\n✅ Preview wallpapers full screen\n✅ See trending wallpapers other people love\n✅ Mark favorites with the heart\n✅ Share a wallpaper with friends\n\n⬇️ Download, Save and Set in Moments\n\nDownloading a wallpaper is simple: open it, tap download, save it to your gallery, and set it as your home screen or lock screen wallpaper. Your favorites stay in one place on your device, so you can change your wallpaper whenever you want a fresh look.\n\n✨ New Wallpapers with Updates\n\nNew wallpapers are added over time, and categories keep growing with app updates. Come back to discover fresh Islamic, hearts, flowers, dark and nature wallpapers for your phone.\n\n👑 Premium Wallpapers\n\nFree wallpapers are open right away, with no account. A monthly or yearly Premium subscription unlocks all premium wallpapers. You can restore a previous purchase from Settings.\n\n🎀 Simple and Beautiful\n\nLarge clear buttons, a calm dark theme, and Arabic and English in one app. Luxury Phone Wallpapers 4K is made for everyday use: find a wallpaper you love, download it, save it, and set it in moments.\n\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nTerms of Use: https://roidnet.com/links/app-terms.html\nFor support and inquiries: info@roidnet.com'}
           AR={'title':'خلفيات جوال فخمة: صور شاشة 4K','shortDescription':'خلفيات فخمة: إسلامية وقلوب وورد وخلفيات سوداء وطبيعة بجودة عالية','fullDescription':'🌟 خلفيات جوال فخمة - خلفيات أنيقة لهاتفك\n\nامنح هاتفك مظهرًا أنيقًا جديدًا مع خلفيات فخمة في تطبيق بسيط وسهل بالعربية والإنجليزية. تصفح خلفيات جوال جميلة حسب القسم، وعاين كل خلفية بملء الشاشة، ثم حمّلها واحفظها وعيّنها خلفية لهاتفك.\n\n✅ خلفيات إسلامية وخلفيات رمضان\n✅ خلفيات قلوب وورد وزهور\n✅ خلفيات سوداء وداكنة لشاشة هادئة\n✅ خلفيات طبيعة وحروف ودول\n✅ خلفيات حسب اللون لتجد ذوقك بسرعة\n\n🖼️ أقسام خلفيات لكل ذوق\n\nاستكشف أقسام خلفيات واضحة ببطاقات كبيرة: إسلامية، رمضان، مساجد، قلوب، ورد، ألوان، داكنة، حروف، طبيعة ودول. افتح أي قسم، مرّر بين الخلفيات، واضغط على أي خلفية لتراها بملء الشاشة أو داخل إطار هاتف قبل حفظها.\n\n✅ معاينة الخلفيات بملء الشاشة\n✅ خلفيات رائجة يحبها الناس\n✅ علامة القلب لحفظ المفضلة\n✅ مشاركة الخلفية مع الأصدقاء\n\n⬇️ حمّل واحفظ وعيّن في لحظات\n\nتحميل الخلفية بسيط: افتحها، اضغط تحميل، احفظها في معرض الصور، وعيّنها خلفية للشاشة الرئيسية أو شاشة القفل. مفضلتك تبقى في مكان واحد على جهازك، لتغيّر خلفيتك متى أردت مظهرًا جديدًا.\n\n✨ خلفيات جديدة مع التحديثات\n\nتُضاف خلفيات جديدة مع الوقت، وتكبر الأقسام مع تحديثات التطبيق. عد لتكتشف خلفيات إسلامية وقلوب وورد وخلفيات سوداء وطبيعة جديدة لهاتفك.\n\n👑 الخلفيات المميزة\n\nالخلفيات المجانية مفتوحة مباشرة وبدون حساب. الاشتراك المميز الشهري أو السنوي يفتح جميع الخلفيات المميزة، ويمكنك استعادة شراء سابق من الإعدادات.\n\n🎀 بسيط وجميل\n\nأزرار كبيرة واضحة ومظهر داكن هادئ، والعربية والإنجليزية في تطبيق واحد. خلفيات جوال فخمة مصمم للاستخدام اليومي: اعثر على خلفية تحبها، حمّلها، احفظها، وعيّنها في لحظات.\n\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nللدعم والاستفسارات: info@roidnet.com'}
-          NOTE_AR='🚀 ما الجديد\n✨ خلفيات فخمة بتصنيفات واضحة تحمل كاملة\n🖼️ إسلامي وورود وألوان وقلوب وحروف وطبيعة ودول\n⬇️ تحميل وحفظ وتعيين الخلفيات بثبات أكبر\n🎀 أسماء التصنيفات تظهر صح بالعربية والإنجليزية\n🛠️ تحسينات في الأداء وإصلاح أخطاء\n⭐ إذا أعجبتك الخلفيات، تقييمك يدعمنا!'
-          NOTE_EN="🚀 What's New\n✨ Luxury wallpapers with clear categories loading in full\n🖼️ Islamic, flowers, colors, hearts, letters, nature and countries\n⬇️ Download, save and set wallpapers more reliably\n🎀 Category names now show correctly in Arabic and English\n🛠️ Performance improvements and bug fixes\n⭐ Loving the wallpapers? Your rating helps us grow!"
+          NOTE_AR='🚀 ما الجديد
+👑 بريميوم يفتح كل الخلفيات المميزة ويزيل كل الإعلانات
+🎁 عرض خصم حقيقي عند إغلاق صفحة بريميوم
+🔁 استعادة الشراء من الإعدادات بسهولة
+⬇️ تحميل وحفظ وتعيين الخلفيات بثبات أكبر
+🛠️ تحسينات في الأداء وإصلاحات
+⭐ عجبتك الخلفيات؟ تقييمك يساعدنا نكبر!'
+          NOTE_EN="🚀 What's New
+👑 Premium opens all premium wallpapers and removes every ad
+🎁 A real discount offer when you close Premium
+🔁 Restore your purchase easily from Settings
+⬇️ Download, save and set wallpapers more reliably
+🛠️ Performance improvements and bug fixes
+⭐ Loving the wallpapers? Your rating helps us grow!"
           print('NOTE lens',len(NOTE_AR),len(NOTE_EN))
           r=call('POST',f'{BASE}/edits',json={}); assert r.status_code<400
           edit=r.json()['id']; print('edit',edit)
