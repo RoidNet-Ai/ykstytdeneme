@@ -48,8 +48,8 @@ PRODUCTS = {
                                    "$rc_annual"),
 }
 BENEFIT_PLAY = {
-    "en-US": "All Premium wallpapers open and every ad removed.",
-    "ar": "كل خلفيات بريميوم مفتوحة مع إزالة كل الإعلانات.",
+    "en-US": "All Premium open, ads removed.",
+    "ar": "كل بريميوم مفتوح، بلا إعلانات.",
 }
 BENEFIT_APPLE = {
     "en-US": "All Premium wallpapers open, every ad removed.",
