@@ -544,6 +544,23 @@ jobs:
                       if cur:
                           log("ASC iap found via v1 list", product_id, cur[0]["id"],
                               cur[0]["attributes"].get("state"))
+                  if cur and APPLY and "-" in str(cur[0]["id"]):
+                      # Legacy product with no V2 version (state CREATED, no price or
+                      # localizations in V2). Try creating a version; if that fails,
+                      # delete the never-submitted legacy product and recreate in V2.
+                      legacy = cur[0]["id"]
+                      st, d = call("POST", "/v2/inAppPurchaseVersions",
+                                   {"data": {"type": "inAppPurchaseVersions",
+                                             "relationships": {"inAppPurchase": {
+                                                 "data": {"type": "inAppPurchases", "id": legacy}}}}})
+                      log("ASC iap legacy version create", product_id, legacy, st,
+                          (d.get("data") or {}).get("id"))
+                      iaps = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
+                      cur = [x for x in iaps if x["attributes"].get("productId") == product_id]
+                      if not cur:
+                          st, d = call("DELETE", f"/v1/inAppPurchases/{legacy}")
+                          log("ASC iap legacy delete", product_id, legacy, st)
+                          cur = []
                   if cur:
                       iid = cur[0]["id"]
                       log("ASC iap exists", product_id, iid, cur[0]["attributes"].get("state"))
