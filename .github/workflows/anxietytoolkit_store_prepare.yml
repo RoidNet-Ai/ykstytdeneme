@@ -553,7 +553,7 @@ jobs:
                                    f"/v1/inAppPurchases/{legacy}/inAppPurchaseLocalizations",
                                    f"/v2/inAppPurchases/{legacy}",
                                    f"/v1/inAppPurchases/{legacy}/pricePoints"):
-                          stx, dx = call("GET", path, limit=20)
+                          stx, dx = call("GET", path)
                           log("ASC iap legacy diag", path, stx, json.dumps(dx)[:900])
                       st, d = call("POST", "/v1/inAppPurchaseVersions",
                                    {"data": {"type": "inAppPurchaseVersions",
@@ -1125,7 +1125,7 @@ jobs:
                       if "anxietytoolkit" in blob or "anxiety toolkit" in blob:
                           fmts = dict(collections.Counter(
                               u.get("adFormat") for u in byapp.get(a["appId"], [])))
-                          log(tag, "app", a.get("platform"), "tail", (a.get("appId") or "")[-10:],
+                          log(tag, "app", a.get("platform"), "appId", a.get("appId"), "tail", (a.get("appId") or "")[-10:],
                               "name", a.get("displayName") or man.get("displayName") or lnk.get("displayName"),
                               "manual", bool(man), "linked", bool(lnk),
                               "store_id", lnk.get("appStoreId"),
@@ -1133,7 +1133,7 @@ jobs:
                               "units", len(byapp.get(a["appId"], [])), "formats", fmts)
                           for u in byapp.get(a["appId"], []):
                               log(tag, "unit", a.get("platform"), u.get("adFormat"),
-                                  u.get("displayName"), "tail", (u.get("adUnitId") or "")[-10:])
+                                  u.get("displayName"), "adUnitId", u.get("adUnitId"))
                           mine.append(a)
                   log(tag, "anxietytoolkit apps", len(mine),
                       "units", sum(len(byapp.get(a["appId"], [])) for a in mine))
