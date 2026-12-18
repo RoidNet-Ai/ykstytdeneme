@@ -16,19 +16,19 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'state, capabilities, apply, store, submit or verify'
+        description: 'state, apply, store, submit, verify or cancel'
         required: true
         default: 'state'
         type: choice
-        options: [state, capabilities, apply, store, submit, verify]
+        options: [state, apply, store, submit, verify, cancel]
       version_name:
         description: 'App Store version'
         required: false
-        default: '1.0.7'
+        default: '1.0.6'
       build_number:
         description: 'Build number (higher than any previous Apple build)'
         required: false
-        default: '15'
+        default: '14'
       ipa_run_id:
         description: 'store mode: apply run id to take the IPA artifact from'
         required: false
@@ -59,6 +59,11 @@ jobs:
         with:
           repository: RoidNet-Projects/islamic-wallpapers
           path: app
+
+      - name: Validate PrivacyInfo and entitlements plists (guard)
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'store' || inputs.mode == 'submit' }}
+        working-directory: app
+        run: python3 tools/ios/validate_plists.py
 
       - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow || pip3 install --quiet pyjwt cryptography requests pillow
 
@@ -161,95 +166,9 @@ jobs:
           profiles=all_('/v1/profiles',limit=200,**{'filter[profileType]':'IOS_APP_STORE'})
           mine=[p for p in profiles if p['attributes'].get('name')==os.environ['PROFILE_NAME']]
           print('PROFILE_MINE',[(p['id'],p['attributes'].get('profileState'),p['attributes'].get('expirationDate')) for p in mine])
-          bids=all_('/v1/bundleIds',**{'filter[identifier]':BUNDLE,'limit':5})
-          for bid in bids:
-              caps=all_(f"/v1/bundleIds/{bid['id']}/bundleIdCapabilities",limit=50)
-              print('BUNDLE_CAPABILITIES',bid['id'],[(c['attributes'].get('capabilityType'),c['attributes'].get('settings')) for c in caps])
-          import base64 as _b64, plistlib as _pl, re as _re
-          for p in mine:
-              raw=_b64.b64decode(p['attributes'].get('profileContent') or '')
-              m=_re.search(rb'<\?xml.*?</plist>',raw,_re.S)
-              if m:
-                  prof=_pl.loads(m.group(0))
-                  print('PROFILE_ENTITLEMENTS',sorted((prof.get('Entitlements') or {}).keys()))
-                  print('PROFILE_APS', (prof.get('Entitlements') or {}).get('aps-environment'))
-                  print('PROFILE_IAP', (prof.get('Entitlements') or {}).get('com.apple.developer.in-app-purchase'))
           print('STATE DONE')
           PY
           python3 /tmp/asc_state_host.py
-
-      - name: Enable bundle capabilities and regenerate profile (pinned cert, no cert changes)
-        if: ${{ inputs.mode == 'capabilities' }}
-        env:
-          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-        run: |
-          cat > /tmp/asc_caps.py <<'PY'
-          import os, json, time, base64, plistlib, re
-          import jwt, requests
-          API='https://api.appstoreconnect.apple.com'
-          def tok():
-              now=int(time.time())
-              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
-          def call(m,path,body=None,**params):
-              h={'Authorization':'Bearer '+tok()}
-              if body is not None: h['Content-Type']='application/json'
-              r=requests.request(m,API+path,headers=h,params=params or None,data=None if body is None else json.dumps(body),timeout=120)
-              print(m,path.split('?')[0],r.status_code,flush=True)
-              if r.status_code>=300: print(r.text[:1500])
-              return r.status_code,(r.json() if r.content else {})
-          def all_(path,**params):
-              out=[]; url=path; first=True
-              while url:
-                  if first:
-                      st,b=call('GET',url,**params); first=False
-                  else:
-                      b=requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
-                  out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
-              return out
-          bids=all_('/v1/bundleIds',**{'filter[identifier]':os.environ['BUNDLE_ID'],'limit':5})
-          assert bids, 'bundle id not found'
-          bid=bids[0]['id']; print('BUNDLE_ID_RECORD',bid)
-          caps=all_(f'/v1/bundleIds/{bid}/bundleIdCapabilities',limit=50)
-          have={c['attributes'].get('capabilityType') for c in caps}
-          print('CAPABILITIES_BEFORE',sorted(have))
-          for want in ('PUSH_NOTIFICATIONS','IN_APP_PURCHASE'):
-              if want in have:
-                  print('CAPABILITY_ALREADY',want); continue
-              st,b=call('POST','/v1/bundleIdCapabilities',{'data':{'type':'bundleIdCapabilities','attributes':{'capabilityType':want},'relationships':{'bundleId':{'data':{'type':'bundleIds','id':bid}}}}})
-              print('CAPABILITY_ENABLE',want,st)
-              assert st in (200,201), (want,st)
-          caps=all_(f'/v1/bundleIds/{bid}/bundleIdCapabilities',limit=50)
-          print('CAPABILITIES_AFTER',sorted(c['attributes'].get('capabilityType') for c in caps))
-          # Regenerate the app-store profile so its entitlements include the
-          # capabilities. Same name, same pinned distribution certificate.
-          # No certificate is created or revoked.
-          profs=all_('/v1/profiles',limit=200,**{'filter[profileType]':'IOS_APP_STORE','include':'bundleId'})
-          mine=[]
-          for p in profs:
-              rel=((p.get('relationships') or {}).get('bundleId') or {}).get('data') or {}
-              if rel.get('id')==bid and p['attributes'].get('name')==os.environ['PROFILE_NAME']:
-                  mine.append(p)
-          for p in mine:
-              st,b=call('DELETE',f"/v1/profiles/{p['id']}")
-              print('PROFILE_DELETE',p['id'],st)
-              assert st in (200,204), st
-          body={'data':{'type':'profiles','attributes':{'name':os.environ['PROFILE_NAME'],'profileType':'IOS_APP_STORE'},'relationships':{'bundleId':{'data':{'type':'bundleIds','id':bid}},'certificates':{'data':[{'type':'certificates','id':os.environ['PINNED_CERT_ID']}]}}}}
-          st,b=call('POST','/v1/profiles',body)
-          print('PROFILE_CREATE',st)
-          assert st in (200,201), st
-          prof=b['data']
-          raw=base64.b64decode(prof['attributes']['profileContent'])
-          m=re.search(rb'<\?xml.*?</plist>',raw,re.S)
-          parsed=plistlib.loads(m.group(0))
-          ent=parsed.get('Entitlements') or {}
-          print('PROFILE_NEW',prof['id'],prof['attributes'].get('profileState'),prof['attributes'].get('expirationDate'))
-          print('PROFILE_ENTITLEMENTS',sorted(ent.keys()))
-          print('PROFILE_APS',ent.get('aps-environment'))
-          print('PROFILE_IAP',ent.get('com.apple.developer.in-app-purchase'))
-          assert ent.get('aps-environment')=='production', ent
-          print('CAPABILITIES DONE')
-          PY
-          python3 /tmp/asc_caps.py
 
       # ---------- apply: build ----------
       - uses: subosito/flutter-action@v2
@@ -386,32 +305,6 @@ jobs:
           </dict></plist>
           PL
 
-      - name: Validate PrivacyInfo and entitlements (fail closed)
-        if: ${{ inputs.mode == 'apply' }}
-        working-directory: app
-        run: |
-          plutil -lint ios/Runner/PrivacyInfo.xcprivacy
-          plutil -lint ios/Runner/Runner.entitlements
-          python3 - <<'PY'
-          import plistlib
-          with open('ios/Runner/PrivacyInfo.xcprivacy','rb') as fh: privacy=plistlib.load(fh)
-          for entry in privacy.get('NSPrivacyAccessedAPITypes',[]):
-              reasons=entry.get('NSPrivacyAccessedAPITypeReasons')
-              assert reasons, ('missing NSPrivacyAccessedAPITypeReasons',entry)
-              print('PRIVACY_API',entry.get('NSPrivacyAccessedAPIType'),reasons)
-          disk=[e for e in privacy.get('NSPrivacyAccessedAPITypes',[]) if e.get('NSPrivacyAccessedAPIType')=='NSPrivacyAccessedAPICategoryDiskSpace']
-          assert disk and disk[0].get('NSPrivacyAccessedAPITypeReasons')==['E174.1'], disk
-          print('PRIVACYINFO_VALID DiskSpace reasons E174.1')
-          with open('ios/Runner/Runner.entitlements','rb') as fh: ent=plistlib.load(fh)
-          print('ENTITLEMENTS_FILE',sorted(ent.keys()),ent)
-          assert ent, 'Runner.entitlements is empty'
-          pbx=open('ios/Runner.xcodeproj/project.pbxproj').read()
-          assert pbx.count('CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;')>=3, 'CODE_SIGN_ENTITLEMENTS missing on Runner configs'
-          assert 'allowProvisioningUpdates' not in pbx
-          print('ENTITLEMENTS_WIRED CODE_SIGN_ENTITLEMENTS x3, no allowProvisioningUpdates')
-          PY
-          grep -R "allowProvisioningUpdates" .github/workflows/ios-build.yml && exit 1 || echo "no allowProvisioningUpdates in ios-build.yml"
-
       - name: Build IPA (archive + export, manual signing)
         if: ${{ inputs.mode == 'apply' }}
         working-directory: app
@@ -438,12 +331,8 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "$VERSION"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = "$BUILD_NUMBER"
           codesign -dv "$APP" 2>&1 | grep -E 'Authority|TeamIdentifier|Identifier' || true
-          echo "--- signed entitlements ---"
-          codesign -d --entitlements :- "$APP" 2>/dev/null || codesign -d --entitlements - "$APP"
-          echo "--- PrivacyInfo inside app ---"
-          ls -la "$APP/PrivacyInfo.xcprivacy"
           plutil -lint "$APP/PrivacyInfo.xcprivacy"
-          plutil -p "$APP/PrivacyInfo.xcprivacy" | grep -A2 DiskSpace
+          test -f "$APP/PrivacyInfo.xcprivacy"
 
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.mode == 'apply' }}
@@ -539,3 +428,63 @@ jobs:
         run: |
           python3 tools/ios/asc_submit.py inspect "$VERSION"
           python3 tools/ios/asc_submit.py submit "$VERSION"
+
+      # ---------- cancel stuck submission ----------
+      - name: Cancel stuck review submission and wait for COMPLETE
+        if: ${{ inputs.mode == 'cancel' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cat > /tmp/asc_cancel.py <<'PY'
+          import os, json, time, sys
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              hd={'Authorization':'Bearer '+tok()}
+              if body is not None: hd['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=hd,params=params or None,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code,flush=True)
+              if r.status_code>=300: print(r.text[:1500])
+              return r.status_code,(r.json() if r.content else {})
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  if first: st,b=call('GET',url,**params); first=False
+                  else: b=requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          app=all_('/v1/apps',**{'filter[bundleId]':os.environ['BUNDLE_ID'],'limit':5})[0]['id']
+          print('APP',app)
+          for v in all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':20}):
+              a=v['attributes']
+              print('VERSION',a.get('versionString'),a.get('appStoreState'),a.get('appVersionState'),'releaseType',a.get('releaseType'),v['id'])
+          subs=all_(f'/v1/apps/{app}/reviewSubmissions',limit=50,**{'filter[platform]':'IOS'})
+          active=[s for s in subs if s['attributes'].get('state') not in ('COMPLETE',)]
+          for s in subs:
+              print('REVIEW_SUBMISSION',s['id'],s['attributes'])
+          if not active:
+              print('NO ACTIVE SUBMISSION TO CANCEL'); sys.exit(0)
+          for s in active:
+              st,d=call('PATCH',f"/v1/reviewSubmissions/{s['id']}",{'data':{'type':'reviewSubmissions','id':s['id'],'attributes':{'canceled':True}}})
+              print('CANCEL',s['id'],st,(d.get('data') or {}).get('attributes'))
+              if st>=300: sys.exit(1)
+          deadline=time.time()+1800
+          while time.time()<deadline:
+              states=[]
+              for s in active:
+                  st,d=call('GET',f"/v1/reviewSubmissions/{s['id']}")
+                  states.append((d.get('data') or {}).get('attributes',{}).get('state'))
+              print('SUBMISSION STATES',states,flush=True)
+              if all(x=='COMPLETE' for x in states): break
+              time.sleep(30)
+          else:
+              print('::error::submission did not reach COMPLETE in 30 min'); sys.exit(1)
+          for v in all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':20}):
+              a=v['attributes']
+              print('VERSION AFTER CANCEL',a.get('versionString'),a.get('appStoreState'),a.get('appVersionState'))
+          print('CANCEL DONE')
+          PY
+          python3 /tmp/asc_cancel.py
