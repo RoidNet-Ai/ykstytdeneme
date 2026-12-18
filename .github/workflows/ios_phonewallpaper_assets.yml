@@ -36,7 +36,7 @@ jobs:
       - name: Checkout phonewallpaper (public)
         uses: actions/checkout@v4
         with:
-          repository: RoidNet-Projects/phonewallpaper-opnecode
+          repository: RoidNet-Projects/phonewallpaper
           path: pw
       - uses: actions/setup-java@v4
         with: {distribution: 'zulu', java-version: '17'}
