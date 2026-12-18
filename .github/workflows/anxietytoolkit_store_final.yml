@@ -479,7 +479,7 @@ jobs:
                           ("priceSchedule_v2", f"/v2/inAppPurchases/{lid}/iapPriceSchedule"),
                           ("availability_v2", f"/v2/inAppPurchases/{lid}/inAppPurchaseAvailability"),
                           ("reviewShot_v2", f"/v2/inAppPurchases/{lid}/appStoreReviewScreenshot")]:
-                      st, d = attempt(label, "GET", path, limit=50)
+                      st, d = attempt(label, "GET", path, **({"limit": 50} if label in ("locs_v1","locs_v2","versions_v1","versions_v2","pricePoints_v1","pricePoints_v2") else {}))
                       if label in ("get_v1", "get_v2") and isinstance(d.get("data"), dict):
                           log("FINAL_LEGACY attrs", label, json.dumps(d["data"].get("attributes"))[:600])
                   note = "Unlocks lessons 32 to 88 and removes all ads, permanently. No subscription."
@@ -517,6 +517,20 @@ jobs:
                                                    "name": "Pro Lifetime Special Offer",
                                                    "description": "All 88 lessons, no ads, forever."},
                                     "relationships": {"inAppPurchase": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  attempt("loc_create_v1_inAppPurchaseV2_legacy", "POST", "/v1/inAppPurchaseLocalizations",
+                          {"data": {"type": "inAppPurchaseLocalizations",
+                                    "attributes": {"locale": "en-US",
+                                                   "name": "Pro Lifetime Special Offer",
+                                                   "description": "All 88 lessons, no ads, forever."},
+                                    "relationships": {"inAppPurchaseV2": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  attempt("loc_create_v2_inAppPurchaseV2_legacy", "POST", "/v2/inAppPurchaseLocalizations",
+                          {"data": {"type": "inAppPurchaseLocalizations",
+                                    "attributes": {"locale": "en-US",
+                                                   "name": "Pro Lifetime Special Offer",
+                                                   "description": "All 88 lessons, no ads, forever."},
+                                    "relationships": {"inAppPurchaseV2": {
                                         "data": {"type": "inAppPurchases", "id": lid}}}}})
                   # availability route
                   attempt("availability_create", "POST", "/v1/inAppPurchaseAvailabilities",
