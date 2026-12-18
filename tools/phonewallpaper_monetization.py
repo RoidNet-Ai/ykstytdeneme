@@ -676,11 +676,14 @@ def rc_describe(project, label="RC"):
             st3, attached = rc(
                 "GET", f"/projects/{pid}/packages/{pk['id']}/products"
                 "?limit=100")
+            def prod_ref(p):
+                inner = p.get("product") or p
+                return (inner.get("app_id"),
+                        inner.get("store_identifier") or p.get("product_id"))
             print(label, "PACKAGE", o.get("lookup_key"),
                   "current" if o.get("is_current") else "",
                   pk.get("lookup_key"), pk["id"], "products",
-                  [(p.get("app_id"), p.get("store_identifier"))
-                   for p in attached.get("items", [])])
+                  [prod_ref(p) for p in attached.get("items", [])])
     return apps, products, entitlements, offerings
 
 
