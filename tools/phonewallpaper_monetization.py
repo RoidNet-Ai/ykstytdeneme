@@ -266,7 +266,8 @@ def play_apply(token):
         st, data = http(
             "POST",
             f"{PLAY_BASE}/applications/{PKG}/subscriptions"
-            "?regionsVersion.version=2025/03", token, body)
+            f"?productId={pid}&regionsVersion.version=2025/03",
+            token, body)
         print("PLAY_SUB_CREATE", pid, st,
               json.dumps(data)[:400] if st >= 400 else "ok")
         if st < 400:
@@ -336,14 +337,17 @@ def asc_app(token):
 
 
 def asc_usa_price(token, sid):
-    st, prices = http(
-        "GET",
-        f"{ASC_BASE}/v1/subscriptions/{sid}/prices"
-        "?include=subscriptionPricePoint,territory&limit=200", token)
-    points = {i["id"]: i for i in prices.get("included", [])
-              if i["type"] == "subscriptionPricePoints"}
+    rows_data, points = [], {}
+    url = (f"{ASC_BASE}/v1/subscriptions/{sid}/prices"
+           "?include=subscriptionPricePoint,territory&limit=200")
+    while url:
+        st, prices = http("GET", url, token)
+        rows_data += prices.get("data", [])
+        points.update({i["id"]: i for i in prices.get("included", [])
+                       if i["type"] == "subscriptionPricePoints"})
+        url = (prices.get("links") or {}).get("next")
     usa, rows, future = None, 0, []
-    for pr in prices.get("data", []):
+    for pr in rows_data:
         rows += 1
         rel = pr.get("relationships", {})
         terr = (rel.get("territory", {}).get("data") or {}).get("id")
@@ -393,14 +397,22 @@ def asc_describe(token, aid, label="ASC"):
 
 
 def asc_price_point(token, sid, usd):
-    st, data = http(
-        "GET",
-        f"{ASC_BASE}/v1/subscriptions/{sid}/pricePoints"
-        "?filter[territory]=USA&limit=200", token)
-    for p in data.get("data", []):
-        if p["attributes"].get("customerPrice") == usd:
-            return p["id"]
-    print("ASC_PRICE_POINT_NOT_FOUND", sid, usd, st)
+    url = (f"{ASC_BASE}/v1/subscriptions/{sid}/pricePoints"
+           "?filter[territory]=USA&include=territory&limit=200")
+    while url:
+        st, data = http("GET", url, token)
+        for p in data.get("data", []):
+            terr = ((p.get("relationships", {}).get("territory", {})
+                     .get("data") or {}).get("id"))
+            if (p["attributes"].get("customerPrice") == usd
+                    and terr in (None, "USA")):
+                # A point whose territory is not USA is rejected by ASC
+                # with UNSUPPORTED_TERRITORY; only accept a verified USA
+                # point when territory data is present.
+                if terr == "USA":
+                    return p["id"]
+        url = (data.get("links") or {}).get("next")
+    print("ASC_PRICE_POINT_NOT_FOUND", sid, usd)
     return None
 
 
@@ -763,13 +775,18 @@ def rc_apply(play_base_plans):
         if off is None:
             st, data = rc("POST", f"/projects/{pid}/offerings", {
                 "lookup_key": lookup,
-                "display_name": lookup.title(),
-                "is_current": is_current})
+                "display_name": lookup.title()})
             print("RC_OFFERING_CREATE", lookup, st,
                   json.dumps(data)[:400] if st >= 400 else data.get("id"))
             if st >= 400:
                 continue
             off = data
+            if is_current and not off.get("is_current"):
+                st2, data2 = rc(
+                    "POST", f"/projects/{pid}/offerings/{off['id']}",
+                    {"is_current": True})
+                print("RC_OFFERING_SET_CURRENT", lookup, st2,
+                      json.dumps(data2)[:300] if st2 >= 400 else "ok")
         elif is_current and not off.get("is_current"):
             st, data = rc("POST", f"/projects/{pid}/offerings/{off['id']}",
                           {"is_current": True})
