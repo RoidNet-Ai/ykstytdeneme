@@ -16,7 +16,7 @@ env:
 jobs:
   ios:
     if: ${{ inputs.mode != 'reupload' }}
-    runs-on: ${{ (inputs.mode == 'apply' || inputs.mode == 'build') && 'macos-26' || 'ubuntu-latest' }}
+    runs-on: ${{ (inputs.mode == 'apply' || inputs.mode == 'build') && 'macos-15' || 'ubuntu-latest' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
