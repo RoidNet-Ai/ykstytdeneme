@@ -15,7 +15,7 @@ jobs:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
-          SBD_TEXTS: "{\"play\": {\"en-US\": {\"title\": \"Small Business Tax Deductions\", \"short\": \"152 write-offs with the cap, the math and the proof to keep.\", \"full\": \"Every write-off a small business can claim, with the number that caps it, the arithmetic worked out in dollars, and the proof that answers the question later.\\n\\nBuilt for freelancers, contractors and one-person businesses filing a Schedule C in the United States.\\n\\nWHAT IS INSIDE\\n\\n152 write-offs across 23 families, from mileage and the home office to depreciation, inventory, shipping and platform fees.\\n\\nEvery write-off in five short steps: what it covers, the cap, the worked numbers, what to keep, the mistake to avoid.\\n\\nTwo worked examples for every family, with the dollars shown.\\n\\nA whole return walked line by line: 94,800 of receipts through Schedule C and the handoff to Form 1040.\\n\\nA second return for a product business: stock, shipping and platform fees, from 114,000 of sales to 8,346 of profit.\\n\\nThree calculators: mileage at the published 2026 rates, the simplified home office, and a quarterly set-aside that splits self-employment tax from income tax.\\n\\nAn expense log with a CSV export for your accountant.\\n\\nA list of what does not hold up, and the honest alternative for each one.\\n\\nEnglish and Arabic, with Latin digits in both. Everything stays on your phone: no account, no upload.\\n\\nWHY THE NUMBERS MATTER\\n\\nA deduction is not a discount on your tax. It lowers the profit you are taxed on, so a 1,000 write-off at a 22% rate saves 220, not 1,000. The app shows that arithmetic on every entry, so you can see what a claim is worth before you spend an afternoon finding receipts.\\n\\nWHY ONE YEAR SHOWS TWO MILEAGE RATES\\n\\nThe IRS raised the business rate from 72.5 to 76 cents on 1 July 2026. The rate follows the month you drove, and the app says so wherever a rate appears.\\n\\nFOR THE JANUARY TO APRIL WINDOW\\n\\nJanuary: pick the year and open the mileage log.\\nFebruary: photograph receipts into the log by family.\\nMarch: work the families you have not claimed before, and check the caps.\\nApril: the quarterly estimate shows what to set aside before the deadline.\\n\\nIMPORTANT\\n\\nThis app is general guidance, not tax advice. Rules, caps and rates differ by country and change every year. Check the current figure with the IRS or your accountant before you file. Figures are US federal rules for the 2026 tax year.\\n\\nWHAT PRO UNLOCKS\\n✅ Every one of the 152 write-offs, in all 23 categories\\n✅ Remove all ads\\n✅ The full worked examples and records for every category\\n\\nFor support and inquiries: info@roidnet.com\\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\"}, \"ar\": {\"title\": \"خصومات المشاريع الصغيرة\", \"short\": \"152 خصماً، كل منها بحدّه وحسابه وإثباته.\", \"full\": \"كل خصم ضريبي يمكن لنشاط صغير أن يطالب به، مع الرقم الذي يحدّه، والحساب بالدولار، والإثبات الذي يجيب عن السؤال لاحقاً.\\n\\nمصمم للمستقلين وأصحاب النشاط الفردي الذين يقدمون إقرار Schedule C في الولايات المتحدة.\\n\\nما يوجد داخله\\n\\n152 خصماً في 23 عائلة، من المسافات والمكتب المنزلي إلى الاستهلاك والمخزون والشحن ورسوم المنصات.\\n\\nكل خصم في خمس خطوات قصيرة: ما يغطيه، والحد، والأرقام المحسوبة، وما تحفظه، والخطأ الذي تتجنبه.\\n\\nمثالان محلولان لكل عائلة بالأرقام.\\n\\nإقرار كامل بنداً ببند: من 94,800 إيراداً عبر Schedule C إلى Form 1040.\\n\\nوإقرار ثانٍ لنشاط منتج: مخزون وشحن ورسوم منصات، من 114,000 مبيعات إلى 8,346 ربحاً.\\n\\nثلاث حاسبات: المسافات بأسعار 2026، والمكتب المنزلي المبسط، ومبلغ الجنّب الربع سنوي الذي يفصل ضريبة العمل الحر عن ضريبة الدخل.\\n\\nسجل مصروفات مع تصدير CSV لمحاسبك.\\n\\nقائمة بما لا يصمد في التدقيق، والبديل الصادق لكل بند.\\n\\nالإنجليزية والعربية، بأرقام لاتينية في اللغتين. وكل شيء على هاتفك: بلا حساب وبلا رفع.\\n\\nلماذا تهم الأرقام\\n\\nالخصم ليس تخفيضاً على ضريبتك، بل يخفض الربح الذي تُفرض عليه الضريبة، فخصم 1000 بنسبة 22% يوفر 220 لا 1000. والتطبيق يعرض هذا الحساب على كل بند.\\n\\nلماذا تحمل السنة سعرين للمسافة\\n\\nرفعت مصلحة الضرائب الأمريكية السعر من 72.5 إلى 76 سنتاً في 1 يوليو 2026. والسعر يتبع الشهر الذي قدت فيه، ويقول التطبيق ذلك حيث يظهر أي سعر.\\n\\nلنافذة يناير إلى أبريل\\n\\nيناير: اختر السنة وافتح سجل المسافات.\\nفبراير: صوّر الإيصالات في السجل حسب العائلة.\\nمارس: اعمل على العائلات التي لم تطالب بها، وافحص الحدود.\\nأبريل: تقدير الربع يوضح ما تجنبه قبل الموعد.\\n\\nتنبيه\\n\\nهذا التطبيق إرشاد عام وليس استشارة ضريبية. تختلف القواعد والحدود والأسعار بين الدول وتتغير كل عام. تحقق من الرقم الحالي من مصلحة الضرائب أو محاسبك قبل التقديم. الأرقام للقواعد الفدرالية الأمريكية لسنة 2026.\\n\\nما يفتحه برو\\n✅ كل الخصومات (152) في الفئات (23) كلها\\n✅ إزالة جميع الإعلانات\\n✅ الأمثلة المحلولة الكاملة وسجلات كل فئة\\n\\nللدعم والاستفسارات: info@roidnet.com\\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\"}}, \"apple\": {\"en-US\": {\"name\": \"Small Business Tax Deductions\", \"subtitle\": \"Write-offs, caps and proof\", \"description\": \"152 write-offs, each with the cap that limits it, the arithmetic worked out in dollars, and the proof to keep.\\n\\nFive steps per write-off, one idea a screen.\\nTwo worked examples for every family, numbers included.\\nA full Schedule C walked line by line, and a second return for a product business.\\nMileage, home office and quarterly set-aside calculators.\\nAn expense log with CSV export.\\nEnglish and Arabic.\\n\\nGeneral guidance, not tax advice. Confirm current figures with a professional.\\n\\nWHAT PRO UNLOCKS\\n- Every one of the 152 write-offs, in all 23 categories\\n- Remove all ads\\n- The full worked examples and records for every category\\n\\nFree, you can read the first part of every category, all the guides, the calculators and the expense log. No account is needed.\\n\\nFor support: info@roidnet.com\\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\", \"keywords\": \"selfemployed,1099,schedulec,mileage,homeoffice,quarterly,expenses,receipts,freelancer,irs,ledger,gig\", \"promo\": \"Now 152 write-offs, each with its cap and a worked example, plus a whole return walked line by line.\"}, \"ar-SA\": {\"name\": \"خصومات المشاريع الصغيرة\", \"subtitle\": \"الخصم وحدّه وإثباته\", \"description\": \"152 خصماً، كل منها بحدّه وحسابه بالدولار وإثباته الذي تحفظه.\\n\\nخمس خطوات لكل خصم، فكرة واحدة في كل شاشة.\\nمثالان محلولان لكل عائلة بالأرقام.\\nإقرار كامل بنداً ببند، وإقرار ثانٍ لنشاط منتج.\\nحاسبات للمسافات والمكتب المنزلي ومبلغ الجنّب الربع سنوي.\\nسجل مصروفات مع تصدير CSV.\\nالإنجليزية والعربية.\\n\\nإرشاد عام وليس استشارة ضريبية. تحقق من الأرقام الحالية مع مختص.\\n\\nما يفتحه برو\\n- كل الخصومات (152) في الفئات (23) كلها\\n- إزالة جميع الإعلانات\\n- الأمثلة المحلولة الكاملة وسجلات كل فئة\\n\\nمجاناً يمكنك قراءة الجزء الأول من كل فئة، وكل الأدلة، والحاسبات، وسجل المصروفات. لا حاجة إلى حساب.\\n\\nللدعم والاستفسارات: info@roidnet.com\\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\", \"keywords\": \"مستقل,عملحر,1099,مسافات,مكتبمنزلي,مصروفات,فواتير,إقرار,ربعسنوي,محاسبة,دخل,سجل,إيصالات,استهلاك,مخزون\", \"promo\": \"الآن 152 خصماً، كل منها بحدّه ومثال محلول، مع إقرار كامل بنداً ببند.\"}}, \"review_notes\": \"Small Business Tax Deductions — App Review notes\\n\\nPURPOSE\\nA reference and calculator app that explains US federal small-business tax\\nwrite-offs in plain language. It holds 152 write-offs in 23 categories. Each\\nwrite-off is shown in five short steps: what it covers, the limit that caps\\nit, the arithmetic worked out in dollars, the proof to keep, and the common\\nmistake to avoid. It also walks two whole Schedule C returns line by line,\\noffers three calculators (mileage at the published 2026 rates, the\\nsimplified home office, and a quarterly set-aside estimate), an on-device\\nexpense log with CSV export, 22 longer guides, and a list of 11 claims a\\none-person business cannot deduct.\\n\\nAUDIENCE\\nFreelancers, contractors, gig workers and one-person businesses in the\\nUnited States who file Schedule C, in English or Arabic. The figures are US\\nfederal rules for the 2026 tax year. The app states clearly, in the app and\\nin the listing, that it is general guidance and not tax advice, and that the\\nuser should confirm current figures with the IRS or an accountant. It is not\\naffiliated with the IRS or any government agency, and it does not file taxes,\\nlink bank accounts, scan receipts, or track location.\\n\\nNO ACCOUNT / HOW TO ACCESS EVERYTHING\\nThere is no sign-in, no account, and no demo credentials are needed. Every\\nfeature opens on first launch. All content is bundled in the app and works\\noffline; the expense log and settings stay on the device only.\\n\\nFREE AND PAID CONTENT\\nFree: the first 35% of the write-offs in every category, all 22 guides, all\\nthree calculators, the expense log, and both worked returns. A locked\\nwrite-off can also be opened one at a time by watching a rewarded ad.\\nPaid (Pro): all 152 write-offs in all 23 categories and removal of all ads.\\nTo see the paywall, tap any locked write-off (shown with a lock) or the Pro\\nentry in Settings. Closing the first paywall shows a second, discounted\\noffer with its own real products and prices; closing that returns to the\\nhome screen. Restore Purchase is on the paywall and in Settings.\\n\\nIN-APP PURCHASES (all unlock the same Pro entitlement)\\n- com.roidnet.smallbusinessdeductions.pro_yearly — auto-renewable\\n  subscription, 1 year, USD 29.99. Unlocks all 152 write-offs and removes\\n  all ads while active.\\n- com.roidnet.smallbusinessdeductions.pro_yearly_discount — auto-renewable\\n  subscription, 1 year, USD 19.99, shown only on the discount offer after\\n  the first paywall is closed. Same unlock as pro_yearly.\\n- com.roidnet.smallbusinessdeductions.pro_lifetime — non-consumable,\\n  USD 59.99. Same unlock, permanently.\\n- com.roidnet.smallbusinessdeductions.pro_lifetime_discount —\\n  non-consumable, USD 39.99, shown only on the discount offer. Same unlock,\\n  permanently.\\nPrices in other territories are Apple's converted equivalents. Subscription\\nterms and the privacy policy are linked on the paywall and in Settings.\\n\\nEXTERNAL SERVICES\\n- RevenueCat (purchases_flutter) manages the Pro entitlement and purchase\\n  validation. It uses an anonymous app user ID; we do not send it a name,\\n  email, or any account identifier, because the app has no accounts.\\n- Google AdMob (google_mobile_ads) serves banner, interstitial, app-open,\\n  native and rewarded ads to free users only; Pro removes all ads. The UMP\\n  consent form is shown where required, and the App Tracking Transparency\\n  prompt is requested before any tracking; if the user declines, ads are\\n  non-personalized. The privacy manifest declares Device ID, Advertising\\n  Data and Product Interaction for third-party advertising (tracking, not\\n  linked to identity) and Purchase History for app functionality (not\\n  linked, not tracking).\\n- No analytics, crash-reporting, or other third-party SDKs. No backend of\\n  ours receives user data; the expense log never leaves the device except\\n  when the user exports the CSV themselves through the share sheet.\\n\\nREGIONAL DIFFERENCES\\nThe same content and features are available in every territory and in both\\nlanguages (English and Arabic, Latin digits in both). The tax figures are US\\nfederal figures and are labeled as such; nothing is hidden or changed by\\nregion. Only store prices vary by territory.\"}"
+          SBD_TEXTS: "{\"play\": {\"en-US\": {\"title\": \"Small Business Tax Deductions\", \"short\": \"152 write-offs with the cap, the math and the proof to keep.\", \"full\": \"Every write-off a small business can claim, with the number that caps it, the arithmetic worked out in dollars, and the proof that answers the question later.\\n\\nBuilt for freelancers, contractors and one-person businesses filing a Schedule C in the United States.\\n\\nWHAT IS INSIDE\\n\\n152 write-offs across 23 families, from mileage and the home office to depreciation, inventory, shipping and platform fees.\\n\\nEvery write-off in five short steps: what it covers, the cap, the worked numbers, what to keep, the mistake to avoid.\\n\\nTwo worked examples for every family, with the dollars shown.\\n\\nA whole return walked line by line: 94,800 of receipts through Schedule C and the handoff to Form 1040.\\n\\nA second return for a product business: stock, shipping and platform fees, from 114,000 of sales to 8,346 of profit.\\n\\nThree calculators: mileage at the published 2026 rates, the simplified home office, and a quarterly set-aside that splits self-employment tax from income tax.\\n\\nAn expense log with a CSV export for your accountant.\\n\\nA list of what does not hold up, and the honest alternative for each one.\\n\\nEnglish and Arabic, with Latin digits in both. Everything stays on your phone: no account, no upload.\\n\\nWHY THE NUMBERS MATTER\\n\\nA deduction is not a discount on your tax. It lowers the profit you are taxed on, so a 1,000 write-off at a 22% rate saves 220, not 1,000. The app shows that arithmetic on every entry, so you can see what a claim is worth before you spend an afternoon finding receipts.\\n\\nWHY ONE YEAR SHOWS TWO MILEAGE RATES\\n\\nThe IRS raised the business rate from 72.5 to 76 cents on 1 July 2026. The rate follows the month you drove, and the app says so wherever a rate appears.\\n\\nFOR THE JANUARY TO APRIL WINDOW\\n\\nJanuary: pick the year and open the mileage log.\\nFebruary: photograph receipts into the log by family.\\nMarch: work the families you have not claimed before, and check the caps.\\nApril: the quarterly estimate shows what to set aside before the deadline.\\n\\nIMPORTANT\\n\\nThis app is general guidance, not tax advice. Rules, caps and rates differ by country and change every year. Check the current figure with the IRS or your accountant before you file. Figures are US federal rules for the 2026 tax year.\\n\\nWHAT PRO UNLOCKS\\n✅ Every one of the 152 write-offs, in all 23 categories\\n✅ Remove all ads\\n✅ The full worked examples and records for every category\\n\\nFor support and inquiries: info@roidnet.com\\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\"}, \"ar\": {\"title\": \"خصومات المشاريع الصغيرة\", \"short\": \"152 خصماً، كل منها بحدّه وحسابه وإثباته.\", \"full\": \"كل خصم ضريبي يمكن لنشاط صغير أن يطالب به، مع الرقم الذي يحدّه، والحساب بالدولار، والإثبات الذي يجيب عن السؤال لاحقاً.\\n\\nمصمم للمستقلين وأصحاب النشاط الفردي الذين يقدمون إقرار Schedule C في الولايات المتحدة.\\n\\nما يوجد داخله\\n\\n152 خصماً في 23 عائلة، من المسافات والمكتب المنزلي إلى الاستهلاك والمخزون والشحن ورسوم المنصات.\\n\\nكل خصم في خمس خطوات قصيرة: ما يغطيه، والحد، والأرقام المحسوبة، وما تحفظه، والخطأ الذي تتجنبه.\\n\\nمثالان محلولان لكل عائلة بالأرقام.\\n\\nإقرار كامل بنداً ببند: من 94,800 إيراداً عبر Schedule C إلى Form 1040.\\n\\nوإقرار ثانٍ لنشاط منتج: مخزون وشحن ورسوم منصات، من 114,000 مبيعات إلى 8,346 ربحاً.\\n\\nثلاث حاسبات: المسافات بأسعار 2026، والمكتب المنزلي المبسط، ومبلغ الجنّب الربع سنوي الذي يفصل ضريبة العمل الحر عن ضريبة الدخل.\\n\\nسجل مصروفات مع تصدير CSV لمحاسبك.\\n\\nقائمة بما لا يصمد في التدقيق، والبديل الصادق لكل بند.\\n\\nالإنجليزية والعربية، بأرقام لاتينية في اللغتين. وكل شيء على هاتفك: بلا حساب وبلا رفع.\\n\\nلماذا تهم الأرقام\\n\\nالخصم ليس تخفيضاً على ضريبتك، بل يخفض الربح الذي تُفرض عليه الضريبة، فخصم 1000 بنسبة 22% يوفر 220 لا 1000. والتطبيق يعرض هذا الحساب على كل بند.\\n\\nلماذا تحمل السنة سعرين للمسافة\\n\\nرفعت مصلحة الضرائب الأمريكية السعر من 72.5 إلى 76 سنتاً في 1 يوليو 2026. والسعر يتبع الشهر الذي قدت فيه، ويقول التطبيق ذلك حيث يظهر أي سعر.\\n\\nلنافذة يناير إلى أبريل\\n\\nيناير: اختر السنة وافتح سجل المسافات.\\nفبراير: صوّر الإيصالات في السجل حسب العائلة.\\nمارس: اعمل على العائلات التي لم تطالب بها، وافحص الحدود.\\nأبريل: تقدير الربع يوضح ما تجنبه قبل الموعد.\\n\\nتنبيه\\n\\nهذا التطبيق إرشاد عام وليس استشارة ضريبية. تختلف القواعد والحدود والأسعار بين الدول وتتغير كل عام. تحقق من الرقم الحالي من مصلحة الضرائب أو محاسبك قبل التقديم. الأرقام للقواعد الفدرالية الأمريكية لسنة 2026.\\n\\nما يفتحه برو\\n✅ كل الخصومات (152) في الفئات (23) كلها\\n✅ إزالة جميع الإعلانات\\n✅ الأمثلة المحلولة الكاملة وسجلات كل فئة\\n\\nللدعم والاستفسارات: info@roidnet.com\\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\"}}, \"apple\": {\"en-US\": {\"name\": \"Small Business Tax Deductions\", \"subtitle\": \"Write-offs, caps and proof\", \"description\": \"152 write-offs, each with the cap that limits it, the arithmetic worked out in dollars, and the proof to keep.\\n\\nFive steps per write-off, one idea a screen.\\nTwo worked examples for every family, numbers included.\\nA full Schedule C walked line by line, and a second return for a product business.\\nMileage, home office and quarterly set-aside calculators.\\nAn expense log with CSV export.\\nEnglish and Arabic.\\n\\nGeneral guidance, not tax advice. Confirm current figures with a professional.\\n\\nWHAT PRO UNLOCKS\\n- Every one of the 152 write-offs, in all 23 categories\\n- Remove all ads\\n- The full worked examples and records for every category\\n\\nFree, you can read the first part of every category, all the guides, the calculators and the expense log. No account is needed.\\n\\nFor support: info@roidnet.com\\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\", \"keywords\": \"selfemployed,1099,schedulec,mileage,homeoffice,quarterly,expenses,receipts,freelancer,irs,ledger,gig\", \"promo\": \"Now 152 write-offs, each with its cap and a worked example, plus a whole return walked line by line.\"}, \"ar-SA\": {\"name\": \"خصومات المشاريع الصغيرة\", \"subtitle\": \"الخصم وحدّه وإثباته\", \"description\": \"152 خصماً، كل منها بحدّه وحسابه بالدولار وإثباته الذي تحفظه.\\n\\nخمس خطوات لكل خصم، فكرة واحدة في كل شاشة.\\nمثالان محلولان لكل عائلة بالأرقام.\\nإقرار كامل بنداً ببند، وإقرار ثانٍ لنشاط منتج.\\nحاسبات للمسافات والمكتب المنزلي ومبلغ الجنّب الربع سنوي.\\nسجل مصروفات مع تصدير CSV.\\nالإنجليزية والعربية.\\n\\nإرشاد عام وليس استشارة ضريبية. تحقق من الأرقام الحالية مع مختص.\\n\\nما يفتحه برو\\n- كل الخصومات (152) في الفئات (23) كلها\\n- إزالة جميع الإعلانات\\n- الأمثلة المحلولة الكاملة وسجلات كل فئة\\n\\nمجاناً يمكنك قراءة الجزء الأول من كل فئة، وكل الأدلة، والحاسبات، وسجل المصروفات. لا حاجة إلى حساب.\\n\\nللدعم والاستفسارات: info@roidnet.com\\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\", \"keywords\": \"مستقل,عملحر,1099,مسافات,مكتبمنزلي,مصروفات,فواتير,إقرار,ربعسنوي,محاسبة,دخل,سجل,إيصالات,استهلاك,مخزون\", \"promo\": \"الآن 152 خصماً، كل منها بحدّه ومثال محلول، مع إقرار كامل بنداً ببند.\"}}, \"review_notes\": \"Small Business Tax Deductions — App Review notes\\n\\nPURPOSE\\nA reference and calculator app explaining US federal small-business tax\\nwrite-offs in plain language: 152 write-offs in 23 categories, each in five\\nshort steps (what it covers, the cap, the arithmetic in dollars, the proof\\nto keep, the common mistake), two whole Schedule C returns walked line by\\nline, three calculators (mileage at 2026 rates, simplified home office,\\nquarterly set-aside), an on-device expense log with CSV export, 22 guides,\\nand 11 claims a one-person business cannot deduct.\\n\\nAUDIENCE\\nFreelancers, contractors, gig workers and one-person businesses in the\\nUnited States who file Schedule C, in English or Arabic. The figures are US\\nfederal rules for the 2026 tax year. The app states clearly, in the app and\\nin the listing, that it is general guidance and not tax advice, and that the\\nuser should confirm current figures with the IRS or an accountant. It is not\\naffiliated with the IRS or any government agency, and it does not file taxes,\\nlink bank accounts, scan receipts, or track location.\\n\\nNO ACCOUNT / HOW TO ACCESS EVERYTHING\\nThere is no sign-in, no account, and no demo credentials are needed. Every\\nfeature opens on first launch. All content is bundled in the app and works\\noffline; the expense log and settings stay on the device only.\\n\\nFREE AND PAID CONTENT\\nFree: the first 35% of the write-offs in every category, all 22 guides, all\\nthree calculators, the expense log, and both worked returns. A locked\\nwrite-off can also be opened one at a time by watching a rewarded ad.\\nPaid (Pro): all 152 write-offs in all 23 categories and removal of all ads.\\nTo see the paywall, tap any locked write-off (shown with a lock) or the Pro\\nentry in Settings. Closing the first paywall shows a second, discounted\\noffer with its own real products and prices; closing that returns to the\\nhome screen. Restore Purchase is on the paywall and in Settings.\\n\\nIN-APP PURCHASES (all unlock the same Pro entitlement)\\n- com.roidnet.smallbusinessdeductions.pro_yearly — auto-renewable\\n  subscription, 1 year, USD 29.99. Unlocks all 152 write-offs and removes\\n  all ads while active.\\n- com.roidnet.smallbusinessdeductions.pro_yearly_discount — auto-renewable\\n  subscription, 1 year, USD 19.99, shown only on the discount offer after\\n  the first paywall is closed. Same unlock as pro_yearly.\\n- com.roidnet.smallbusinessdeductions.pro_lifetime — non-consumable,\\n  USD 59.99. Same unlock, permanently.\\n- com.roidnet.smallbusinessdeductions.pro_lifetime_discount —\\n  non-consumable, USD 39.99, shown only on the discount offer. Same unlock,\\n  permanently.\\nPrices in other territories are Apple's converted equivalents. Subscription\\nterms and the privacy policy are linked on the paywall and in Settings.\\n\\nEXTERNAL SERVICES\\n- RevenueCat (purchases_flutter) manages the Pro entitlement and purchase\\n  validation. It uses an anonymous app user ID; we do not send it a name,\\n  email, or any account identifier, because the app has no accounts.\\n- Google AdMob (google_mobile_ads) serves banner, interstitial, app-open,\\n  native and rewarded ads to free users only; Pro removes all ads. UMP\\n  consent is shown where required and the ATT prompt is requested before\\n  any tracking; declining gives non-personalized ads. The privacy manifest\\n  declares Device ID, Advertising Data and Product Interaction for\\n  third-party advertising (tracking, not linked) and Purchase History for\\n  app functionality (not linked, not tracking).\\n- No analytics, crash-reporting, or other third-party SDKs. No backend of\\n  ours receives user data; the expense log never leaves the device except\\n  when the user exports the CSV themselves through the share sheet.\\n\\nREGIONAL DIFFERENCES\\nThe same content and features are available in every territory and in both\\nlanguages (English and Arabic, Latin digits in both). The tax figures are US\\nfederal figures and are labeled as such; nothing is hidden or changed by\\nregion. Only store prices vary by territory.\"}"
         run: |
           cat > /tmp/sbd.py <<'SBD_EOF'
           import json, os, time, copy, traceback
@@ -89,9 +89,9 @@ jobs:
                   for l in d.get("listings", []):
                       l["title"] = ("Pro Yearly (Special Offer)" if l.get("languageCode") == "en-US"
                                     else "بريميوم سنوي (عرض خاص)")
-                      l["description"] = ("All 152 write-offs unlocked, all ads removed, for one year."
+                      l["description"] = ("All 152 write-offs, no ads, one year."
                                           if l.get("languageCode") == "en-US"
-                                          else "كل الخصومات مفتوحة وإزالة جميع الإعلانات لمدة سنة.")
+                                          else "كل الخصومات وإزالة الإعلانات لمدة سنة.")
                       l.pop("benefits", None)
                   bp = d["basePlans"][0]
                   bp["basePlanId"] = "yearly"
@@ -113,9 +113,9 @@ jobs:
                   for l in d.get("listings", []):
                       l["title"] = ("Pro Lifetime (Special Offer)" if l.get("languageCode") == "en-US"
                                     else "بريميوم مدى الحياة (عرض خاص)")
-                      l["description"] = ("All 152 write-offs unlocked and all ads removed, forever."
+                      l["description"] = ("All 152 write-offs, no ads, forever."
                                           if l.get("languageCode") == "en-US"
-                                          else "كل الخصومات مفتوحة وإزالة جميع الإعلانات مدى الحياة.")
+                                          else "كل الخصومات وإزالة الإعلانات مدى الحياة.")
                   po = d["purchaseOptions"][0]
                   po.pop("state", None)
                   for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
@@ -298,6 +298,7 @@ jobs:
                   call("POST", "/v1/appStoreReviewDetails",
                        {"data": {"type": "appStoreReviewDetails",
                                  "attributes": {"notes": notes, "demoAccountRequired": False,
+                                                "contactFirstName": "Muhammad", "contactLastName": "RoidNet",
                                                 "contactPhone": "+905510185488",
                                                 "contactEmail": "info@roidnet.com"},
                                  "relationships": {"appStoreVersion": {
@@ -392,6 +393,16 @@ jobs:
                                          "attributes": {"locale": loc, "name": name, "description": desc},
                                          "relationships": {"subscription": {
                                              "data": {"type": "subscriptions", "id": sid}}}}})
+                  # availability first (price points need a supported territory)
+                  st, d = call("GET", f"/v1/subscriptions/{sid}/subscriptionAvailability")
+                  if st >= 400 or not d.get("data"):
+                      call("POST", "/v1/subscriptionAvailabilities",
+                           {"data": {"type": "subscriptionAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {
+                                         "subscription": {"data": {"type": "subscriptions", "id": sid}},
+                                         "availableTerritories": {"data": [
+                                             {"type": "territories", "id": t} for t in territories]}}}})
                   # price
                   _, d = call("GET", f"/v1/subscriptions/{sid}/prices",
                               include="subscriptionPricePoint,territory", limit=200)
@@ -439,11 +450,11 @@ jobs:
                   return sid
           
               ensure_sub(f"{PKG}.pro_yearly", "Pro Yearly", 29.99,
-                         {"en-US": ("Pro Yearly", "All 152 write-offs unlocked, all ads removed, for one year."),
-                          "ar-SA": ("برو سنوي", "كل الخصومات مفتوحة وإزالة جميع الإعلانات لمدة سنة.")})
+                         {"en-US": ("Pro Yearly", "All 152 write-offs, no ads, one year."),
+                          "ar-SA": ("برو سنوي", "كل الخصومات وإزالة الإعلانات لمدة سنة.")})
               ensure_sub(f"{PKG}.pro_yearly_discount", "Pro Yearly Special Offer", 19.99,
-                         {"en-US": ("Pro Yearly Special Offer", "All 152 write-offs unlocked, all ads removed, for one year."),
-                          "ar-SA": ("برو سنوي عرض خاص", "كل الخصومات مفتوحة وإزالة جميع الإعلانات لمدة سنة.")})
+                         {"en-US": ("Pro Yearly Special Offer", "All 152 write-offs, no ads, one year."),
+                          "ar-SA": ("برو سنوي عرض خاص", "كل الخصومات وإزالة الإعلانات لمدة سنة.")})
           
               def iap_price_point(iap_id, target):
                   for base in ("/v2/inAppPurchases", "/v1/inAppPurchases"):
@@ -483,18 +494,23 @@ jobs:
                                {"data": {"type": "inAppPurchaseLocalizations", "id": have[loc]["id"],
                                          "attributes": {"name": name, "description": desc}}})
                       else:
-                          call("POST", "/v2/inAppPurchaseLocalizations",
-                               {"data": {"type": "inAppPurchaseLocalizations",
-                                         "attributes": {"locale": loc, "name": name, "description": desc},
-                                         "relationships": {"inAppPurchase": {
-                                             "data": {"type": "inAppPurchases", "id": iid}}}}})
+                          vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                          log("ASC iap versions", iid, [(v["id"], v["attributes"].get("state")) for v in vers])
+                          if vers:
+                              call("POST", "/v2/inAppPurchaseLocalizations",
+                                   {"data": {"type": "inAppPurchaseLocalizations",
+                                             "attributes": {"locale": loc, "name": name, "description": desc},
+                                             "relationships": {"version": {
+                                                 "data": {"type": "inAppPurchaseVersions", "id": vers[0]["id"]}}}}})
                   # price schedule
                   st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
-                               include="manualPrices,baseTerritory")
+                               include="manualPrices,manualPrices.inAppPurchasePricePoint,baseTerritory")
                   need = True
                   if st < 400 and d.get("data"):
-                      log("ASC iap price schedule exists", product_id, json.dumps(d)[:500])
-                      need = False
+                      prices = [x["attributes"].get("customerPrice") for x in d.get("included", [])
+                                if x.get("type") == "inAppPurchasePricePoints"]
+                      log("ASC iap price schedule exists", product_id, "customerPrices", prices)
+                      need = not any(abs(float(x) - target) < 0.001 for x in prices if x)
                   if need:
                       ppid = iap_price_point(iid, target)
                       if ppid:
@@ -523,11 +539,11 @@ jobs:
                   return iid
           
               ensure_iap(f"{PKG}.pro_lifetime", "Pro Lifetime", 59.99,
-                         {"en-US": ("Pro Lifetime", "All 152 write-offs unlocked and all ads removed, forever."),
-                          "ar-SA": ("برو مدى الحياة", "كل الخصومات مفتوحة وإزالة جميع الإعلانات مدى الحياة.")})
+                         {"en-US": ("Pro Lifetime", "All 152 write-offs, no ads, forever."),
+                          "ar-SA": ("برو مدى الحياة", "كل الخصومات وإزالة الإعلانات مدى الحياة.")})
               ensure_iap(f"{PKG}.pro_lifetime_discount", "Pro Lifetime Special Offer", 39.99,
-                         {"en-US": ("Pro Lifetime Special Offer", "All 152 write-offs unlocked and all ads removed, forever."),
-                          "ar-SA": ("برو مدى الحياة عرض خاص", "كل الخصومات مفتوحة وإزالة جميع الإعلانات مدى الحياة.")})
+                         {"en-US": ("Pro Lifetime Special Offer", "All 152 write-offs, no ads, forever."),
+                          "ar-SA": ("برو مدى الحياة عرض خاص", "كل الخصومات وإزالة الإعلانات مدى الحياة.")})
           
               # ---- read back ----
               _, d = call("GET", f"/v1/appStoreVersions/{VER}")
@@ -619,8 +635,8 @@ jobs:
           
               wanted = []
               if play_app:
-                  wanted += [(play_app["id"], "pro_yearly", "subscription"),
-                             (play_app["id"], "pro_yearly_discount", "subscription"),
+                  wanted += [(play_app["id"], "pro_yearly:yearly", "subscription"),
+                             (play_app["id"], "pro_yearly_discount:yearly", "subscription"),
                              (play_app["id"], "pro_lifetime", "non_consumable"),
                              (play_app["id"], "pro_lifetime_discount", "non_consumable")]
               if apple_app:
@@ -634,6 +650,14 @@ jobs:
               products = refresh_products()
               by_key = {(p.get("app_id"), p.get("store_identifier")): p for p in products}
               log("RC products before", [(p.get("store_identifier"), p.get("type")) for p in products])
+              for app_id, store_id, typ in wanted:
+                  cur = by_key.get((app_id, store_id))
+                  if cur and cur.get("type") not in (typ, "one_time" if typ == "non_consumable" else typ):
+                      log("RC wrong type", store_id, cur.get("type"), "want", typ)
+                      st, _ = call("DELETE", f"/v2/projects/{pid}/products/{cur['id']}")
+                      log("RC delete wrong-type product", store_id, st)
+                      if st < 400:
+                          by_key.pop((app_id, store_id), None)
               for app_id, store_id, typ in wanted:
                   if (app_id, store_id) not in by_key:
                       st, d = call("POST", f"/v2/projects/{pid}/products",
@@ -681,17 +705,25 @@ jobs:
                           continue
                       prod_ids = []
                       for app_id, store_id, _ in wanted:
-                          if store_id == base_id or store_id == f"{PKG}.{base_id}":
+                          if store_id in (base_id, f"{base_id}:yearly", f"{PKG}.{base_id}"):
                               if (app_id, store_id) in by_key:
                                   prod_ids.append(by_key[(app_id, store_id)]["id"])
-                      st, _ = call("POST",
-                                   f"/v2/projects/{pid}/offerings/{off['id']}/packages/{pkg['id']}/actions/attach_products",
-                                   {"products": [{"product_id": i, "eligibility_criteria": "all"}
-                                                 for i in prod_ids]})
-                      if st >= 400:
-                          call("POST",
-                               f"/v2/projects/{pid}/offerings/{off['id']}/packages/{pkg['id']}/actions/attach_products",
-                               {"products": [{"product_id": i} for i in prod_ids]})
+                      log("RC package raw", off_key, pkg_key, json.dumps(pkg)[:600], "prod_ids", prod_ids)
+                      attempts = [
+                          (f"/v2/projects/{pid}/offerings/{off['id']}/packages/{pkg['id']}/actions/attach_products",
+                           {"products": [{"product_id": i, "eligibility_criteria": "all"} for i in prod_ids]}),
+                          (f"/v2/projects/{pid}/packages/{pkg['id']}/actions/attach_products",
+                           {"products": [{"product_id": i, "eligibility_criteria": "all"} for i in prod_ids]}),
+                          (f"/v2/projects/{pid}/offerings/{off['id']}/packages/{pkg['id']}/products",
+                           {"products": [{"product_id": i, "eligibility_criteria": "all"} for i in prod_ids]}),
+                          (f"/v2/projects/{pid}/offerings/{off['id']}/packages/{pkg['id']}/actions/attach_products",
+                           {"product_ids": prod_ids}),
+                      ]
+                      for url, body in attempts:
+                          st, _ = call("POST", url, body)
+                          log("RC attach attempt", url, st)
+                          if st < 400:
+                              break
               # read back
               offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
               for o in offerings:
