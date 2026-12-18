@@ -242,8 +242,7 @@ def play_apply(token):
             st, data = http(
                 "PATCH",
                 f"{PLAY_BASE}/applications/{PKG}/subscriptions/{pid}"
-                "?updateMask=listings,basePlans"
-                "&regionsVersion.version=2025/03", token, body)
+                "?updateMask=listings,basePlans", token, body)
             print("PLAY_SUB_PATCH", pid, st,
                   json.dumps(data)[:400] if st >= 400 else "ok")
             continue
@@ -266,7 +265,7 @@ def play_apply(token):
         st, data = http(
             "POST",
             f"{PLAY_BASE}/applications/{PKG}/subscriptions"
-            f"?productId={pid}&regionsVersion.version=2025/03",
+            f"?productId={pid}",
             token, body)
         print("PLAY_SUB_CREATE", pid, st,
               json.dumps(data)[:400] if st >= 400 else "ok")
@@ -542,6 +541,28 @@ def asc_apply(token, aid):
                                            "id": sid}}}}})
                 print("ASC_SUB_LOC", pid, locale, st,
                       json.dumps(data)[:300] if st >= 400 else "ok")
+        # A new subscription has no territory availability until it is
+        # created; without it every price is UNSUPPORTED_TERRITORY.
+        st, avail = http(
+            "GET",
+            f"{ASC_BASE}/v1/subscriptions/{sid}/subscriptionAvailability",
+            token)
+        if st >= 400 or not avail.get("data"):
+            terrs = asc_all(token, "/v1/territories?limit=200")
+            st, data = http(
+                "POST", f"{ASC_BASE}/v1/subscriptionAvailabilities",
+                token,
+                {"data": {"type": "subscriptionAvailabilities",
+                          "attributes": {
+                              "availableInNewTerritories": True},
+                          "relationships": {
+                              "subscription": {"data": {
+                                  "type": "subscriptions", "id": sid}},
+                              "availableTerritories": {"data": [
+                                  {"type": "territories", "id": t["id"]}
+                                  for t in terrs]}}}})
+            print("ASC_AVAILABILITY", pid, st, "territories", len(terrs),
+                  json.dumps(data)[:400] if st >= 400 else "ok")
         usa, _rows, future = asc_usa_price(token, sid)
         if created or usa is None:
             asc_set_price(token, sid, usd)
@@ -805,7 +826,7 @@ def rc_apply(play_base_plans):
                     f"/projects/{pid}/offerings/{off['id']}/packages",
                     {"lookup_key": pkg_key,
                      "display_name": pkg_key.replace("$rc_", "").title(),
-                     "position": position})
+                     "position": position + 1})
                 print("RC_PACKAGE_CREATE", lookup, pkg_key, st,
                       json.dumps(data)[:400] if st >= 400
                       else data.get("id"))
