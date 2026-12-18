@@ -24,7 +24,7 @@ VENDOR = "91129713"
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 END = date.today() - timedelta(days=1)
-START = END - timedelta(days=6)
+START = END - timedelta(days=89)  # last 90 complete days
 PERIOD = (str(START), str(END))
 NOW = int(time.time() * 1000)
 norm = lambda s: re.sub(r"[^a-z0-9]+", "", (s or "").lower())
@@ -75,10 +75,10 @@ def admob():
             if not page: return rows
     apps, units = listall("apps", "apps"), listall("adUnits", "adUnits")
     byapp = collections.Counter(u.get("appId") for u in units)
-    # earnings report, APP dimension, last 7 complete days, USD
+    # earnings report, DATE+APP, last 90 complete days, USD; 7/30/90 windows
     def dt(x): return dict(year=x.year, month=x.month, day=x.day)
     spec = dict(dateRange={"startDate": dt(START), "endDate": dt(END)},
-                dimensions=["APP"], metrics=["ESTIMATED_EARNINGS", "IMPRESSIONS", "CLICKS"],
+                dimensions=["DATE", "APP"], metrics=["ESTIMATED_EARNINGS", "IMPRESSIONS", "CLICKS"],
                 localizationSettings={"currencyCode": "USD", "languageCode": "en-US"})
     s, stream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate",
                      H, {"reportSpec": spec})
@@ -88,11 +88,22 @@ def admob():
             row = item.get("row") if isinstance(item, dict) else None
             if not row: continue
             aid = row["dimensionValues"]["APP"]["value"]
+            dv = row["dimensionValues"]["DATE"]["value"]
+            day = date(int(dv[:4]), int(dv[4:6]), int(dv[6:]))
             v = row["metricValues"]
-            earn[aid] = dict(amount=int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6,
-                             impressions=int(v["IMPRESSIONS"]["integerValue"]),
-                             clicks=int(v["CLICKS"]["integerValue"]))
+            e = earn.setdefault(aid, dict(amount=0.0, impressions=0, clicks=0,
+                windows={str(w): dict(amount=0.0, impressions=0, clicks=0) for w in (7, 30, 90)},
+                daily={}))
+            amt = int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6
+            imp = int(v["IMPRESSIONS"]["integerValue"]); clk = int(v["CLICKS"]["integerValue"])
+            e["amount"] += amt; e["impressions"] += imp; e["clicks"] += clk
+            e["daily"][str(day)] = e["daily"].get(str(day), 0.0) + amt
+            for w in (7, 30, 90):
+                if day > END - timedelta(days=w):
+                    ww = e["windows"][str(w)]
+                    ww["amount"] += amt; ww["impressions"] += imp; ww["clicks"] += clk
     notes["admob_apps"] = len(apps); notes["admob_earn_rows"] = len(earn)
+    for e in earn.values(): e["daily"] = [dict(date=k, amount=v) for k, v in sorted(e["daily"].items())]
     for app_id, pkg in APPS:
         if app_id == "nooraniqaida.learnquran":
             out[app_id]["links"].append(dict(provider="admob", account_id=acc,
@@ -149,7 +160,8 @@ def apple():
     notes["apple_apps"] = len(apps)
     by_bundle = {a["attributes"]["bundleId"]: a for a in apps}
     sales = {}
-    for back in range(1, 8):
+    sales_days = []
+    for back in range(1, 91):
         day = END - timedelta(days=back - 1)
         q = urllib.parse.urlencode({"filter[frequency]": "DAILY",
             "filter[reportDate]": str(day), "filter[reportSubType]": "SUMMARY",
@@ -159,10 +171,18 @@ def apple():
             text = gzip.decompress(raw).decode("utf-8", "replace")
             for row in csv.DictReader(io.StringIO(text), delimiter="\t"):
                 aid = str(row.get("Apple Identifier") or "")
-                agg = sales.setdefault(aid, dict(units=0, proceeds=0.0, day=str(day)))
-                agg["units"] += int(float(row.get("Units") or 0))
-                agg["proceeds"] += float(row.get("Developer Proceeds") or 0) * int(float(row.get("Units") or 0))
-            notes["apple_sales_day"] = str(day); break
+                agg = sales.setdefault(aid, dict(units=0, proceeds=0.0, day=str(day),
+                    windows={str(w): dict(units=0, proceeds=0.0) for w in (7, 30, 90)}))
+                u = int(float(row.get("Units") or 0))
+                pr = float(row.get("Developer Proceeds") or 0) * u
+                agg["units"] += u; agg["proceeds"] += pr
+                for w in (7, 30, 90):
+                    if day > END - timedelta(days=w):
+                        agg["windows"][str(w)]["units"] += u
+                        agg["windows"][str(w)]["proceeds"] += pr
+            sales_days.append(str(day))
+    notes["apple_sales_days"] = len(sales_days)
+    notes["apple_sales_apps"] = len(sales)
     for app_id, pkg in APPS:
         a = by_bundle.get(pkg) or next((x for b, x in by_bundle.items()
                                         if norm(b) == norm(pkg)), None)
