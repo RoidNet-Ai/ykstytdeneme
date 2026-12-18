@@ -312,6 +312,7 @@ jobs:
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-version
           flutter pub get
+          (cd ios && pod install --repo-update)
           flutter build ipa --release --export-options-plist=ExportOptions.plist
           ls -la build/ios/ipa/
           IPA=$(ls build/ios/ipa/*.ipa | head -1)
