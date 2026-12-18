@@ -1,0 +1,778 @@
+name: Anxietytoolkit store final (prices 29.99/19.99, submit guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit | apply (prices+legacy+verify, NO review submission) | submit (ONLY after Muhammad tests new build and orders sending)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply, submit]
+      confirm:
+        description: submit only - type SEND_AFTER_MUHAMMAD_TEST
+        required: false
+        default: ""
+        type: string
+permissions:
+  contents: read
+jobs:
+  final:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/anxietytoolkit
+          path: app-src
+      - run: pip install --quiet google-auth requests pyjwt cryptography pillow
+      - name: Play + ASC + RevenueCat + AdMob final (prices 29.99/19.99)
+        env:
+          MODE: ${{ inputs.mode }}
+          CONFIRM: ${{ inputs.confirm }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          ANX_TEXTS: |
+            {
+             "play": {
+              "en-US": {
+               "title": "Anxiety Toolkit: Panic & Worry",
+               "short": "CBT tools for panic and worry: breathing, grounding, thought records.",
+               "full": "Anxiety Toolkit is a set of CBT skills for panic and worry, in one place, ready before you need them.\n\nThe practices are free, always. A paywall in front of a breathing exercise would be indefensible, so every tool that helps in the moment stays open: breathing, grounding, the thought record, the worry window, the panic log and the exposure ladder.\n\n✅ Seven breathing patterns with the circle and the count: long exhale, box breathing, gentle 3-3, coherent 5-5, 4-7-8, long out 4-8, and humming out.\n✅ 5-4-3-2-1 grounding, one sense at a time, with a field for each thing.\n✅ A thought record: what happened, the thought, the evidence for and against, and a fairer sentence.\n✅ A worry window: fifteen minutes a day for everything you are carrying, with one next step for what can be acted on.\n✅ A panic log, so a terrifying hour becomes a pattern you can read.\n✅ An exposure ladder: the thing you avoid, broken into steps, with how much fear you expected and what actually happened.\n✅ Four more written tools: a body scan, a safety-behavior audit, a values compass, and an uncertainty experiment.\n✅ 88 lessons in eight stages, with practical examples: what anxiety is doing, the body first, the thoughts, the mind's habits, doing the things, panic itself, the patterns that keep it going, and living with it.\n✅ A one-tap daily check-in that counts days without panic. A count, not a streak: a bad day does not erase the good ones.\n\nEverything stays on your phone. No account, no sign-in, no server copy, and it works offline.\n\nOne payment unlocks lessons 32 to 88 and removes every ad. No subscription, nothing renews.\n\nThis app teaches self-help skills. It is not therapy, it does not diagnose anything, and it does not replace care from a doctor or a therapist. If you have thoughts of harming yourself, are in crisis, or feel unsafe, contact your local emergency number or a crisis line now.\n\nWHAT PRO UNLOCKS\n✅ Lessons 32 to 88, all 57 remaining lessons\n✅ Remove all ads\n✅ One payment only. No subscription, nothing renews\n\nFree, every practice stays open and the first 31 lessons are free. A locked lesson can also be opened one at a time by watching a rewarded ad.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+               "release_notes": "🎉 Our First Release\n\n✅ Seven breathing patterns with the circle and the count\n✅ 5-4-3-2-1 grounding, a thought record, a worry window and a panic log\n✅ Eleven written CBT tools you fill in yourself\n✅ 88 CBT lessons for panic and worry, 31 of them free\n✅ Every in-the-moment practice stays free, and the app works offline\n⭐ Enjoying the app? Your rating helps us grow!"
+              },
+              "ar": {
+               "title": "عدة القلق: الهلع والخوف",
+               "short": "أدوات معرفية سلوكية لنوبة الهلع والقلق: تنفس وتأريض وسجل أفكار.",
+               "full": "عدة القلق مجموعة مهارات معرفية سلوكية للهلع والقلق، في مكان واحد، جاهزة قبل أن تحتاجها.\n\nالتمارين مجانية دائمًا. لا يصح وضع دفع أمام تمرين تنفس، فكل أداة تساعد في اللحظة تبقى مفتوحة: التنفس، والتأريض، وسجل الأفكار، وموعد القلق، وسجل الهلع، وسلّم التعرّض.\n\n✅ سبعة أنماط تنفس مع الدائرة والعدّ: زفير طويل، وتنفس المربع، وتنفّس هادئ 3-3، ومتناسق 5-5، و4-7-8، وزفير طويل 4-8، والهمهمة مع الزفير.\n✅ تأريض 5-4-3-2-1، حاسة واحدة في كل مرة، مع حقل لكل شيء.\n✅ سجل أفكار: ما حدث، والفكرة، وما يدعمها وما يعارضها، وجملة أعدل.\n✅ موعد قلق: خمس عشرة دقيقة يوميًا لكل ما تحمله، مع خطوة تالية واحدة لما يمكن التصرف فيه.\n✅ سجل هلع، حتى تتحول ساعة مرعبة إلى نمط يمكنك قراءته.\n✅ سلّم تعرّض: الشيء الذي تتجنبه، مقسّمًا إلى درجات، مع مقدار الخوف المتوقع وما حدث فعلًا.\n✅ أربع أدوات مكتوبة أخرى: مسح الجسم، ومراجعة سلوكيات الأمان، وبوصلة القيم، وتجربة اللايقين.\n✅ 88 درسًا في ثماني مراحل مع أمثلة عملية: ما يفعله القلق، والجسم أولًا، والأفكار، وعادات الذهن، وفعل الأشياء، والهلع نفسه، والأنماط التي تُبقيه، والعيش معه.\n✅ تسجيل يومي بضغطة واحدة يعدّ الأيام بلا هلع. عدد لا سلسلة: اليوم السيئ لا يمحو الأيام الجيدة.\n\nكل شيء يبقى على هاتفك. لا حساب ولا تسجيل دخول ولا نسخة على خادم، ويعمل دون إنترنت.\n\nودفعة واحدة تفتح الدروس من 32 إلى 88 وتزيل كل الإعلانات. لا اشتراك ولا تجديد.\n\nيعلّم هذا التطبيق مهارات مساعدة ذاتية. وهو ليس علاجًا نفسيًا، ولا يشخّص أي حالة، ولا يُغني عن رعاية طبيب أو معالج. وإن جاءتك أفكار بإيذاء نفسك، أو كنت في أزمة، أو شعرت بأنك غير آمن، فاتصل برقم الطوارئ في بلدك أو بخط أزمات الآن.\n\nما يفتحه برو\n✅ الدروس من 32 إلى 88، كل الدروس الباقية وعددها 57\n✅ إزالة جميع الإعلانات\n✅ دفعة واحدة فقط. لا اشتراك ولا تجديد\n\nمجانًا تبقى كل التمارين مفتوحة، وأول 31 درسًا مجانية. ويمكن أيضًا فتح درس مقفل واحد في كل مرة بمشاهدة إعلان مكافأة.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+               "release_notes": "🎉 إصدارنا الأول\n\n✅ سبعة أنماط تنفس مع الدائرة والعدّ\n✅ تأريض 5-4-3-2-1، وسجل أفكار، وموعد قلق، وسجل هلع\n✅ إحدى عشرة أداة معرفية سلوكية تكتبها بنفسك\n✅ 88 درسًا عن القلق والهلع، 31 منها مجانية\n✅ كل تمرين للحظة الصعبة يبقى مجانيًا، والتطبيق يعمل بلا إنترنت\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!"
+              }
+             },
+             "apple": {
+              "en-US": {
+               "name": "Anxiety Toolkit: Panic & Worry",
+               "subtitle": "CBT breathing and grounding",
+               "description": "Anxiety Toolkit is a set of CBT skills for panic and worry, ready before you need them.\n\nTHE PRACTICES ARE ALWAYS FREE\nBreathing with a circle and a count, 5-4-3-2-1 grounding, a thought record, a worry window, a panic log and an exposure ladder. No paywall in front of help.\n\nGUIDED BREATHING\nSeven patterns with a circle and a count: long exhale, box breathing, gentle 3-3, coherent 5-5, 4-7-8, long out 4-8, and humming out.\n\nTHE THOUGHTS, ON PAPER\nWhat happened, the thought, the evidence for and against, and a fairer sentence. Plus a body scan, a safety-behavior audit, a values compass and an uncertainty experiment.\n\n88 LESSONS, EIGHT STAGES\nWith practical examples: what anxiety is doing, the body first, the thoughts, the mind's habits, doing the things, panic itself, the patterns that keep it going, and living with it.\n\nCOUNTED, NOT SCORED\nA one-tap check-in counts days without panic. A bad day does not erase the good ones.\n\nON YOUR PHONE ONLY\nNo account, no server copy. Works offline.\n\nOne payment unlocks lessons 32 to 88 and removes every ad. No subscription.\n\nSelf-help only: not therapy, not a diagnosis, not a replacement for a doctor or therapist. In a crisis, contact your local emergency number or a crisis line.\n\nWHAT PRO UNLOCKS\n- Lessons 32 to 88, all 57 remaining lessons\n- Remove all ads\n- One payment only. No subscription, nothing renews\n\nFree, every practice stays open and the first 31 lessons are free. A locked lesson can also be opened one at a time by watching a rewarded ad.\n\nFor support: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+               "keywords": "attack,thought,record,exposure,ladder,calm,stress,relax,fear,phobia,worrying,overthinking,sleep,mind",
+               "promo": "Breathing, grounding, thought records, a worry window, a panic log and an exposure ladder. Every practice stays free. 31 free CBT lessons.",
+               "whats_new": "Our first release.\n\n- 7 guided breathing patterns with a circle and a count\n- 5-4-3-2-1 grounding, a thought record, a worry window and a panic log\n- 11 written CBT tools you fill in yourself\n- 88 CBT lessons for panic and worry, 31 of them free\n- Every practice stays free, and the app works offline"
+              },
+              "ar-SA": {
+               "name": "عدة القلق: الهلع والخوف",
+               "subtitle": "تنفس وتأريض وسجل أفكار",
+               "description": "عدة القلق مجموعة مهارات معرفية سلوكية للهلع والقلق، جاهزة قبل أن تحتاجها.\n\nالتمارين مجانية دائمًا\nتنفس بدائرة وعدّ، وتأريض 5-4-3-2-1، وسجل أفكار، وموعد قلق، وسجل هلع، وسلّم تعرّض. لا دفع أمام المساعدة.\n\nتنفّس موجّه\nسبعة أنماط بدائرة وعدّ: زفير طويل، وتنفس المربع، وتنفّس هادئ 3-3، ومتناسق 5-5، و4-7-8، وزفير طويل 4-8، والهمهمة مع الزفير.\n\nالأفكار على ورق\nما حدث، والفكرة، وما يدعمها وما يعارضها، وجملة أعدل. ومعها مسح الجسم، ومراجعة سلوكيات الأمان، وبوصلة القيم، وتجربة اللايقين.\n\n88 درسًا في ثماني مراحل\nنحو أربعة أشهر بدرس في اليوم: ما يفعله القلق، والجسم أولًا، والأفكار، وعادات الذهن، وفعل الأشياء، والهلع نفسه، والأنماط التي تُبقيه، والعيش معه.\n\nعدد لا نقاط\nتسجيل بضغطة يعدّ الأيام بلا هلع. اليوم السيئ لا يمحو الأيام الجيدة.\n\nعلى هاتفك فقط\nلا حساب ولا نسخة على خادم. ويعمل دون إنترنت.\n\nودفعة واحدة تفتح الدروس من 32 إلى 88 وتزيل كل الإعلانات. بلا اشتراك.\n\nمساعدة ذاتية فقط: ليست علاجًا ولا تشخيصًا ولا بديلًا عن طبيب أو معالج. في الأزمة اتصل برقم الطوارئ أو بخط أزمات.\n\nما يفتحه برو\n- الدروس من 32 إلى 88، كل الدروس الباقية وعددها 57\n- إزالة جميع الإعلانات\n- دفعة واحدة فقط. لا اشتراك ولا تجديد\n\nمجانًا تبقى كل التمارين مفتوحة، وأول 31 درسًا مجانية. ويمكن أيضًا فتح درس مقفل واحد في كل مرة بمشاهدة إعلان مكافأة.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+               "keywords": "نوبة,رهاب,توتر,استرخاء,هدوء,وسواس,تفكير,نوم,دروس,مهارات,معرفي,سلوكي,موعد,سلّم,تمرين,يومي,ذاتي,أمان",
+               "promo": "تنفس وتأريض وسجل أفكار وموعد قلق وسجل هلع وسلّم تعرّض. كل تمرين مجاني. 31 درسًا معرفيًا سلوكيًا مجانيًا لنوبة الهلع والقلق.",
+               "whats_new": "إصدارنا الأول.\n\n- سبعة أنماط تنفس موجّه مع الدائرة والعدّ\n- تأريض 5-4-3-2-1، وسجل أفكار، وموعد قلق، وسجل هلع\n- 11 أداة معرفية سلوكية تكتبها بنفسك\n- 88 درسًا عن القلق والهلع، 31 منها مجانية\n- كل تمرين يبقى مجانيًا، والتطبيق يعمل بلا إنترنت"
+              }
+             },
+             "review_notes": "Anxiety Toolkit: Panic & Worry - App Review notes\n\nPURPOSE\nSelf-help CBT skills for panic and worry in plain language: 7 guided\nbreathing patterns, 5-4-3-2-1 grounding, a thought record, a worry window,\na panic log, an exposure ladder, 4 more written tools (11 written tools in\nall), a daily check-in, and 88 lessons in 8 stages in English and Arabic\n(Latin digits in both).\n\nAUDIENCE AND SAFETY POSITION\nAdults who want practical self-help skills for panic and worry. This is\nnot therapy, not a diagnosis, not a medical device, and not a replacement\nfor a doctor or therapist. The app says so in the listing, in onboarding\nand in a disclaimer page, and it shows when to get medical help and tells\na user in crisis to contact the local emergency number or a crisis line.\nIt makes no treatment or cure claim and is not affiliated with any clinic,\nhealth service or government agency.\n\nNO ACCOUNT / HOW TO ACCESS EVERYTHING\nNo sign-in, no account, no demo credentials. Everything opens on first\nlaunch and all content is bundled and works offline. Entries the user\nwrites (thought records, panic log, ladder) stay on the device only and\ncan be edited and deleted in the app.\n\nFREE AND PAID CONTENT\nEvery in-the-moment practice is always free: breathing, grounding, thought\nrecord, worry window, panic log and exposure ladder. The first 31 of the\n88 lessons are free; a locked lesson can be opened one at a time by\nwatching a rewarded ad. Pro unlocks lessons 32 to 88 and removes all ads.\nTo see the paywall, tap a locked lesson or the Pro entry in Settings.\nClosing the first paywall shows a discount offer with its own real\nproduct and price; closing that returns home. Restore Purchase is on the\npaywall and in Settings.\n\nIN-APP PURCHASES (both unlock the same Pro entitlement, no subscription)\n- com.roidnet.anxietytoolkit.pro_lifetime - non-consumable, USD 29.99.\n  Unlocks lessons 32 to 88 and removes all ads, permanently.\n- com.roidnet.anxietytoolkit.pro_lifetime_discount - non-consumable,\n  USD 19.99, shown only on the discount offer after the first paywall is\n  closed. Same unlock, permanently.\nOther territories use Apple's converted equivalent prices. Terms and the\nprivacy policy are linked on the paywall and in Settings.\n\nEXTERNAL SERVICES\n- RevenueCat (purchases_flutter) manages the Pro entitlement with an\n  anonymous app user ID. No name, email or account ID is sent; the app\n  has no accounts.\n- Google AdMob (google_mobile_ads) serves banner, interstitial, app-open,\n  native (labelled Ad) and rewarded ads to free users only; Pro removes\n  all ads. UMP consent is shown where required and the ATT prompt is\n  requested before any tracking; declining gives non-personalized ads.\n  PrivacyInfo.xcprivacy declares Device ID, Advertising Data and Product\n  Interaction for third-party advertising (tracking, not linked) and\n  Purchase History for app functionality (not linked, not tracking).\n- No analytics, crash-reporting or other third-party SDKs, and no backend\n  of ours receives user data.\n\nREGIONAL DIFFERENCES AND DISTINCTNESS\nThe same content and features in every territory and both languages; only\nstore prices vary. This app is distinct from our other apps: its own\npanic-and-worry CBT content, bell icon, plum-and-apricot identity and\npractice-first home screen. Release is manual after approval."
+            }
+        run: |
+          cat > /tmp/anx_final.py <<'ANX_EOF'
+          import copy, hashlib, json, os, re, time, traceback
+          import requests
+
+          MODE = os.environ.get("MODE", "audit")  # audit | apply | submit
+          APPLY = MODE in ("apply", "submit")
+          SUBMIT = MODE == "submit"
+          TEXTS = json.loads(os.environ["ANX_TEXTS"])
+          PKG = "com.roidnet.anxietytoolkit"
+          APP = "6848824947"
+          LEGACY = "f7963915-bc32-4966-a64f-bbbc12e346d2"
+          SRC = os.environ.get("APP_SRC", "app-src")
+          PRIVACY = "https://roidnet.com/links/app-privacy.html"
+          SITE = "https://roidnet.com/"
+          EMAIL = "info@roidnet.com"
+          PHONE = "+905510185488"
+          TARGETS_PLAY = {"pro_lifetime": 29.99, "pro_lifetime_discount": 19.99}
+          TARGETS_APPLE = {f"{PKG}.pro_lifetime": 29.99, f"{PKG}.pro_lifetime_discount": 19.99}
+
+          def log(*a):
+              print(*a, flush=True)
+
+          log("FINAL_MODE", MODE, "submit_guard_ok",
+              os.environ.get("CONFIRM", "") == "SEND_AFTER_MUHAMMAD_TEST" if SUBMIT else "n/a")
+          if SUBMIT and os.environ.get("CONFIRM", "") != "SEND_AFTER_MUHAMMAD_TEST":
+              raise SystemExit("SUBMIT BLOCKED: CONFIRM must be SEND_AFTER_MUHAMMAD_TEST "
+                               "(only after Muhammad tests the new build and orders sending)")
+
+          # ================= GOOGLE PLAY =================
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import AuthorizedSession
+              with open("/tmp/play-sa.json", "w") as fh:
+                  fh.write(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_file(
+                  "/tmp/play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              s = AuthorizedSession(creds)
+              B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+
+              def money(p):
+                  return float(p.get("units", 0)) + (p.get("nanos", 0) / 1e9) if p else None
+
+              def scale_price(p, f):
+                  v = money(p) * f
+                  cur = p["currencyCode"]
+                  v = (round(v) - 0.01 if v >= 10 else round(v, 2)) if cur in ("USD", "EUR") else round(v)
+                  u = int(v); n = int(round((v - u) * 1e9))
+                  q = {"currencyCode": cur, "units": str(u)}
+                  if n: q["nanos"] = n
+                  return q
+
+              def region_price(otp, region):
+                  for rc in otp["purchaseOptions"][0].get("regionalPricingAndAvailabilityConfigs", []):
+                      if rc.get("regionCode") == region and rc.get("price"):
+                          return f"{money(rc['price'])} {rc['price'].get('currencyCode')}"
+
+              def describe(tag, pid, x):
+                  if not x:
+                      log(tag, pid, "MISSING"); return
+                  po = x["purchaseOptions"][0]
+                  samples = {r: region_price(x, r) for r in ("US", "DE", "GB", "TR", "SA", "AE", "EG", "IN")}
+                  log(tag, pid, "state", po.get("state"), "regions",
+                      len(po.get("regionalPricingAndAvailabilityConfigs", [])),
+                      "samples", samples,
+                      "listings", [(l.get("languageCode"), l.get("title")) for l in x.get("listings", [])])
+
+              def get_otp(pid):
+                  r = s.get(f"{B}/oneTimeProducts/{pid}")
+                  log("FINAL_PLAY GET otp", pid, r.status_code)
+                  return r.json() if r.ok else None
+
+              before = {pid: get_otp(pid) for pid in TARGETS_PLAY}
+              for pid, x in before.items():
+                  describe("FINAL_PLAY_BEFORE", pid, x)
+
+              if APPLY:
+                  for pid, target in TARGETS_PLAY.items():
+                      x = before[pid]
+                      if not x:
+                          log("FINAL_PLAY_SKIP missing", pid); continue
+                      cur = None
+                      for rc in x["purchaseOptions"][0].get("regionalPricingAndAvailabilityConfigs", []):
+                          if rc.get("regionCode") == "US":
+                              cur = money(rc["price"])
+                      if cur is not None and abs(cur - target) < 0.001:
+                          log("FINAL_PLAY price already", pid, cur); continue
+                      f = target / cur
+                      d = copy.deepcopy(x)
+                      po = d["purchaseOptions"][0]; po.pop("state", None)
+                      for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
+                          if rc.get("price"): rc["price"] = scale_price(rc["price"], f)
+                      n = po.get("newRegionsConfig") or {}
+                      for k in ("usdPrice", "eurPrice"):
+                          if n.get(k): n[k] = scale_price(n[k], f)
+                      rv = (d.get("regionsVersion") or {}).get("version", "2026/01")
+                      r = s.post(f"{B}/oneTimeProducts:batchUpdate", json={"requests": [
+                          {"oneTimeProduct": d, "updateMask": "purchaseOptions",
+                           "regionsVersion": {"version": rv}, "allowMissing": False,
+                           "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+                      log("FINAL_PLAY PRICE UPDATE", pid, cur, "->", target, r.status_code,
+                          r.text[:500] if not r.ok else "")
+
+              def read_edit(tag):
+                  r = s.post(f"{B}/edits", json={})
+                  log(tag, "edit create", r.status_code)
+                  if not r.ok: return None
+                  eid = r.json()["id"]
+                  rr = s.get(f"{B}/edits/{eid}/listings")
+                  for l in rr.json().get("listings", []):
+                      full = l.get("fullDescription") or ""
+                      log(tag, "listing", l.get("language"), repr(l.get("title")),
+                          "shortLen", len(l.get("shortDescription") or ""), "fullLen", len(full),
+                          "terms", "app-terms" in full, "privacy", "app-privacy" in full)
+                  rr = s.get(f"{B}/edits/{eid}/details")
+                  log(tag, "details", rr.status_code, json.dumps(rr.json())[:300])
+                  for loc in ("en-US", "ar"):
+                      for itype in ("icon", "featureGraphic", "phoneScreenshots",
+                                    "sevenInchScreenshots", "tenInchScreenshots"):
+                          rr = s.get(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                          log(tag, "images", loc, itype, rr.status_code,
+                              len(rr.json().get("images", [])) if rr.ok else rr.text[:200])
+                  rr = s.get(f"{B}/edits/{eid}/tracks")
+                  for tr in rr.json().get("tracks", []):
+                      for rel in tr.get("releases", []):
+                          log(tag, "track", tr.get("track"), rel.get("status"),
+                              rel.get("versionCodes"), rel.get("name"),
+                              [(n.get("language"), len(n.get("text") or ""))
+                               for n in rel.get("releaseNotes", [])])
+                  return eid
+
+              if not SUBMIT:
+                  # Preparation only: never commit an edit now. A commit would send
+                  # listing/image changes for review before Muhammad tests the build
+                  # (changesNotSentForReview=true already returned 400 for this app).
+                  eid = read_edit("FINAL_PLAY_AUDIT")
+                  if eid:
+                      r = s.delete(f"{B}/edits/{eid}")
+                      log("FINAL_PLAY audit edit deleted, nothing committed", r.status_code)
+              else:
+                  r = s.post(f"{B}/edits", json={})
+                  log("FINAL_PLAY submit edit create", r.status_code)
+                  eid = r.json()["id"]
+                  for loc in ("en-US", "ar"):
+                      t = TEXTS["play"][loc]
+                      rr = s.put(f"{B}/edits/{eid}/listings/{loc}", json={
+                          "language": loc, "title": t["title"],
+                          "shortDescription": t["short"], "fullDescription": t["full"]})
+                      log("FINAL_PLAY listing PUT", loc, rr.status_code, rr.text[:300] if not rr.ok else "")
+                  rr = s.put(f"{B}/edits/{eid}/details", json={
+                      "defaultLanguage": "en-US", "contactEmail": EMAIL,
+                      "contactPhone": PHONE, "contactWebsite": SITE})
+                  log("FINAL_PLAY details PUT", rr.status_code, rr.text[:300] if not rr.ok else "")
+                  for loc in ("en-US", "ar"):
+                      base = f"{SRC}/fastlane/metadata/android/{loc}/images"
+                      plan = [("icon", [f"{base}/icon.png"]),
+                              ("featureGraphic", [f"{base}/featureGraphic.png"]),
+                              ("phoneScreenshots", [f"{base}/phoneScreenshots/{i:02d}.png"
+                                                    for i in range(1, 9)])]
+                      for itype, files in plan:
+                          rr = s.delete(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                          log("FINAL_PLAY images DELETE", loc, itype, rr.status_code)
+                          for path in files:
+                              rr = s.post(f"{UP}/edits/{eid}/listings/{loc}/{itype}?uploadType=media",
+                                          data=open(path, "rb").read(),
+                                          headers={"Content-Type": "image/png"})
+                              log("FINAL_PLAY image UPLOAD", loc, itype, os.path.basename(path),
+                                  rr.status_code, rr.text[:250] if not rr.ok else "")
+                  # production release from the internal build Muhammad tested
+                  rr = s.get(f"{B}/edits/{eid}/tracks/internal")
+                  codes = []
+                  if rr.ok:
+                      for rel in rr.json().get("releases", []):
+                          codes += rel.get("versionCodes", [])
+                  log("FINAL_PLAY internal codes for production", codes)
+                  if codes:
+                      track = {"track": "production", "releases": [{
+                          "status": "completed", "versionCodes": codes,
+                          "releaseNotes": [
+                              {"language": "en-US", "text": TEXTS["play"]["en-US"]["release_notes"]},
+                              {"language": "ar", "text": TEXTS["play"]["ar"]["release_notes"]}]}]}
+                      rr = s.put(f"{B}/edits/{eid}/tracks/production", json=track)
+                      log("FINAL_PLAY production PUT", rr.status_code, rr.text[:400] if not rr.ok else "")
+                  rr = s.post(f"{B}/edits/{eid}:commit")
+                  log("FINAL_PLAY COMMIT (sends for review)", rr.status_code,
+                      rr.text[:600] if not rr.ok else "")
+                  if not rr.ok:
+                      s.delete(f"{B}/edits/{eid}")
+                      log("FINAL_PLAY edit deleted after failed commit")
+
+              for pid in TARGETS_PLAY:
+                  describe("FINAL_PLAY_AFTER", pid, get_otp(pid))
+              if SUBMIT:
+                  eid = read_edit("FINAL_PLAY_AFTER_SUBMIT")
+                  if eid: s.delete(f"{B}/edits/{eid}")
+
+          # ================= APPLE ASC =================
+          def asc():
+              import jwt
+              API = "https://api.appstoreconnect.apple.com"
+              def tok():
+                  now = int(time.time())
+                  return jwt.encode({"iss": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                                     "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+                                    os.environ["ASC_KEY_P8"].strip(), algorithm="ES256",
+                                    headers={"kid": "XNCL6YSP92", "typ": "JWT"})
+              def call(m, path, body=None, **params):
+                  h = {"Authorization": "Bearer " + tok()}
+                  if body is not None: h["Content-Type"] = "application/json"
+                  r = requests.request(m, API + path, headers=h, params=params,
+                                       data=None if body is None else json.dumps(body), timeout=180)
+                  try:
+                      d = r.json() if r.content else {}
+                  except Exception:
+                      d = {"raw": r.text[:400]}
+                  log("FINAL_ASC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      errs = d.get("errors") or [{}]
+                      log("FINAL_ASC_ERR", json.dumps(errs)[:800])
+                  return r.status_code, d
+              def attempt(label, m, path, body=None, **params):
+                  st, d = call(m, path, body, **params)
+                  errs = d.get("errors") or []
+                  log("FINAL_LEGACY_ATTEMPT", label, m, path, st,
+                      [(e.get("code"), e.get("title"), (e.get("detail") or "")[:220]) for e in errs],
+                      "data_id", (d.get("data") or {}).get("id") if isinstance(d.get("data"), dict) else
+                      (len(d["data"]) if isinstance(d.get("data"), list) else None))
+                  return st, d
+              def getall(path, **params):
+                  out, url, first = [], path, True
+                  while url:
+                      if first:
+                          _, d = call("GET", url, **params); first = False
+                      else:
+                          rr = requests.get(url, headers={"Authorization": "Bearer " + tok()}, timeout=180)
+                          d = rr.json() if rr.status_code == 200 else {}
+                      out += d.get("data", []) if isinstance(d.get("data"), list) else []
+                      url = (d.get("links") or {}).get("next")
+                  return out
+              def upload_parts(ops, data):
+                  for op in ops or []:
+                      headers = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                      chunk = data[op["offset"]:op["offset"] + op["length"]]
+                      r = requests.request(op["method"], op["url"], data=chunk, headers=headers, timeout=300)
+                      log("FINAL_ASC upload part", r.status_code, len(chunk))
+                      if r.status_code >= 300:
+                          raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+
+              versions = getall(f"/v1/apps/{APP}/appStoreVersions",
+                                **{"filter[platform]": "IOS", "limit": 50})
+              for v in versions:
+                  a = v["attributes"]
+                  log("FINAL_ASC version", v["id"], a.get("versionString"), a.get("appStoreState"),
+                      "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              ver = next((v for v in versions if v["attributes"].get("versionString") == "1.0"),
+                         versions[0] if versions else None)
+              VER = ver["id"]
+              territories = [t["id"] for t in getall("/v1/territories", limit=200)]
+              log("FINAL_ASC territories", len(territories))
+              _, d = call("GET", f"/v1/apps/{APP}/appAvailabilityV2")
+              if d.get("data"):
+                  tas = getall(f"/v2/appAvailabilities/{d['data']['id']}/territoryAvailabilities", limit=200)
+                  log("FINAL_ASC availability territories", len(tas),
+                      "available", sum(1 for x in tas if x["attributes"].get("available")))
+              builds = getall("/v1/builds", **{"filter[app]": APP, "limit": 20})
+              log("FINAL_ASC builds", [(b["attributes"].get("version"),
+                                        b["attributes"].get("processingState")) for b in builds])
+
+              def iap_price_point(iap_id, target):
+                  pts = getall(f"/v2/inAppPurchases/{iap_id}/pricePoints",
+                               **{"filter[territory]": "USA", "limit": 200})
+                  for p in pts:
+                      if abs(float(p["attributes"].get("customerPrice") or -1) - target) < 0.001:
+                          return p["id"], len(pts)
+                  log("FINAL_ASC price point NOT FOUND", iap_id, target, "points", len(pts))
+                  return None, len(pts)
+
+              def current_prices(iid):
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
+                               include="manualPrices,baseTerritory")
+                  prices = []
+                  if d.get("data"):
+                      stp, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                     include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"]
+                  return st, prices
+
+              def complete_v2(iid, product_id, ref_name, target, names):
+                  """Fill note/localizations/availability/price/review screenshot on a V2 IAP."""
+                  call("PATCH", f"/v2/inAppPurchases/{iid}",
+                       {"data": {"type": "inAppPurchases", "id": iid,
+                                 "attributes": {"name": ref_name, "familySharable": False,
+                                                "reviewNote": "Unlocks lessons 32 to 88 and removes all ads, permanently. No subscription."}}})
+                  vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                  log("FINAL_ASC iap versions", product_id,
+                      [(v["id"], v["attributes"].get("state")) for v in vers])
+                  locs = getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)
+                  have = {l["attributes"].get("locale"): l for l in locs}
+                  for loc, (name, desc) in names.items():
+                      if loc in have:
+                          call("PATCH", f"/v2/inAppPurchaseLocalizations/{have[loc]['id']}",
+                               {"data": {"type": "inAppPurchaseLocalizations", "id": have[loc]["id"],
+                                         "attributes": {"name": name, "description": desc}}})
+                      elif vers:
+                          call("POST", "/v2/inAppPurchaseLocalizations",
+                               {"data": {"type": "inAppPurchaseLocalizations",
+                                         "attributes": {"locale": loc, "name": name, "description": desc},
+                                         "relationships": {"version": {
+                                             "data": {"type": "inAppPurchaseVersions", "id": vers[0]["id"]}}}}})
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability")
+                  if st >= 400 or not d.get("data"):
+                      call("POST", "/v1/inAppPurchaseAvailabilities",
+                           {"data": {"type": "inAppPurchaseAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {
+                                         "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                         "availableTerritories": {"data": [
+                                             {"type": "territories", "id": t} for t in territories]}}}})
+                  st, prices = current_prices(iid)
+                  log("FINAL_ASC iap prices before", product_id, prices, "target", target)
+                  if not any(p and abs(float(p) - target) < 0.001 for p in prices):
+                      ppid, _ = iap_price_point(iid, target)
+                      if ppid:
+                          call("POST", "/v1/inAppPurchasePriceSchedules",
+                               {"data": {"type": "inAppPurchasePriceSchedules",
+                                         "relationships": {
+                                             "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                             "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                             "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
+                                "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                                              "attributes": {"startDate": None},
+                                              "relationships": {
+                                                  "inAppPurchasePricePoint": {"data": {
+                                                      "type": "inAppPurchasePricePoints", "id": ppid}},
+                                                  "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
+                  if not (st < 400 and d.get("data")):
+                      path = f"{SRC}/fastlane/screenshots/en-US/designed-1179x2556/01.png"
+                      raw = open(path, "rb").read()
+                      st, d = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                                   {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                             "attributes": {"fileName": "01.png", "fileSize": len(raw)},
+                                             "relationships": {"inAppPurchaseV2": {
+                                                 "data": {"type": "inAppPurchases", "id": iid}}}}})
+                      if st < 400:
+                          shot = d["data"]
+                          upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                          call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",
+                               {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots", "id": shot["id"],
+                                         "attributes": {"uploaded": True,
+                                                        "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+
+              NAMES = {
+                  f"{PKG}.pro_lifetime": ("Pro Lifetime",
+                      {"en-US": ("Pro Lifetime", "All 88 lessons, no ads, forever."),
+                       "ar-SA": ("برو مدى الحياة", "كل الدروس وإزالة الإعلانات مدى الحياة.")}),
+                  f"{PKG}.pro_lifetime_discount": ("Pro Lifetime Special Offer",
+                      {"en-US": ("Pro Lifetime Special Offer", "All 88 lessons, no ads, forever."),
+                       "ar-SA": ("برو مدى الحياة عرض خاص", "كل الدروس وإزالة الإعلانات مدى الحياة.")}),
+              }
+
+              def list_iaps(tag):
+                  v2 = getall(f"/v1/apps/{APP}/inAppPurchasesV2", limit=50)
+                  v1 = getall(f"/v1/apps/{APP}/inAppPurchases", limit=50)
+                  log(tag, "V2", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state")) for x in v2])
+                  log(tag, "V1", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state")) for x in v1])
+                  return v2, v1
+
+              v2, v1 = list_iaps("FINAL_ASC_BEFORE_IAPS")
+              main = next((x for x in v2 if x["attributes"].get("productId") == f"{PKG}.pro_lifetime"), None)
+              disc_v2 = next((x for x in v2
+                              if x["attributes"].get("productId") == f"{PKG}.pro_lifetime_discount"), None)
+              disc_v1 = next((x for x in v1
+                              if x["attributes"].get("productId") == f"{PKG}.pro_lifetime_discount"), None)
+              log("FINAL_ASC main", main and main["id"], main and main["attributes"].get("state"),
+                  "discount_v2", disc_v2 and disc_v2["id"],
+                  "discount_v1", disc_v1 and disc_v1["id"],
+                  disc_v1 and disc_v1["attributes"].get("state"))
+
+              if APPLY and main:
+                  ref, names = NAMES[f"{PKG}.pro_lifetime"]
+                  complete_v2(main["id"], f"{PKG}.pro_lifetime", ref, 29.99, names)
+
+              if APPLY and disc_v2:
+                  ref, names = NAMES[f"{PKG}.pro_lifetime_discount"]
+                  complete_v2(disc_v2["id"], f"{PKG}.pro_lifetime_discount", ref, 19.99, names)
+              elif APPLY:
+                  # ---- legacy CREATED discount product: every legitimate API route ----
+                  lid = disc_v1["id"] if disc_v1 else LEGACY
+                  log("FINAL_LEGACY id", lid, "productId", f"{PKG}.pro_lifetime_discount")
+                  for label, path in [
+                          ("get_v1", f"/v1/inAppPurchases/{lid}"),
+                          ("get_v2", f"/v2/inAppPurchases/{lid}"),
+                          ("locs_v1", f"/v1/inAppPurchases/{lid}/inAppPurchaseLocalizations"),
+                          ("locs_v2", f"/v2/inAppPurchases/{lid}/inAppPurchaseLocalizations"),
+                          ("versions_v1", f"/v1/inAppPurchases/{lid}/versions"),
+                          ("versions_v2", f"/v2/inAppPurchases/{lid}/versions"),
+                          ("pricePoints_v1", f"/v1/inAppPurchases/{lid}/pricePoints"),
+                          ("pricePoints_v2", f"/v2/inAppPurchases/{lid}/pricePoints"),
+                          ("priceSchedule_v2", f"/v2/inAppPurchases/{lid}/iapPriceSchedule"),
+                          ("availability_v2", f"/v2/inAppPurchases/{lid}/inAppPurchaseAvailability"),
+                          ("reviewShot_v2", f"/v2/inAppPurchases/{lid}/appStoreReviewScreenshot")]:
+                      st, d = attempt(label, "GET", path, limit=50)
+                      if label in ("get_v1", "get_v2") and isinstance(d.get("data"), dict):
+                          log("FINAL_LEGACY attrs", label, json.dumps(d["data"].get("attributes"))[:600])
+                  note = "Unlocks lessons 32 to 88 and removes all ads, permanently. No subscription."
+                  attempt("patch_v2_note", "PATCH", f"/v2/inAppPurchases/{lid}",
+                          {"data": {"type": "inAppPurchases", "id": lid,
+                                    "attributes": {"name": "Pro Lifetime Special Offer",
+                                                   "familySharable": False, "reviewNote": note}}})
+                  attempt("patch_v1_note", "PATCH", f"/v1/inAppPurchases/{lid}",
+                          {"data": {"type": "inAppPurchases", "id": lid,
+                                    "attributes": {"name": "Pro Lifetime Special Offer",
+                                                   "reviewNote": note}}})
+                  attempt("version_create_v1", "POST", "/v1/inAppPurchaseVersions",
+                          {"data": {"type": "inAppPurchaseVersions",
+                                    "relationships": {"inAppPurchase": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  attempt("version_create_v2_rel_inAppPurchase", "POST", "/v2/inAppPurchaseVersions",
+                          {"data": {"type": "inAppPurchaseVersions",
+                                    "relationships": {"inAppPurchase": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  attempt("version_create_v2_rel_inAppPurchaseV2", "POST", "/v2/inAppPurchaseVersions",
+                          {"data": {"type": "inAppPurchaseVersions",
+                                    "relationships": {"inAppPurchaseV2": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  # localization routes
+                  attempt("loc_create_v2_version_legacy", "POST", "/v2/inAppPurchaseLocalizations",
+                          {"data": {"type": "inAppPurchaseLocalizations",
+                                    "attributes": {"locale": "en-US",
+                                                   "name": "Pro Lifetime Special Offer",
+                                                   "description": "All 88 lessons, no ads, forever."},
+                                    "relationships": {"version": {
+                                        "data": {"type": "inAppPurchaseVersions", "id": lid}}}}})
+                  attempt("loc_create_v1_inAppPurchase", "POST", "/v1/inAppPurchaseLocalizations",
+                          {"data": {"type": "inAppPurchaseLocalizations",
+                                    "attributes": {"locale": "en-US",
+                                                   "name": "Pro Lifetime Special Offer",
+                                                   "description": "All 88 lessons, no ads, forever."},
+                                    "relationships": {"inAppPurchase": {
+                                        "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  # availability route
+                  attempt("availability_create", "POST", "/v1/inAppPurchaseAvailabilities",
+                          {"data": {"type": "inAppPurchaseAvailabilities",
+                                    "attributes": {"availableInNewTerritories": True},
+                                    "relationships": {
+                                        "inAppPurchase": {"data": {"type": "inAppPurchases", "id": lid}},
+                                        "availableTerritories": {"data": [
+                                            {"type": "territories", "id": t} for t in territories]}}}})
+                  # price route (needs a price point belonging to the legacy product)
+                  ppid, npts = iap_price_point(lid, 19.99)
+                  log("FINAL_LEGACY pricePoint 19.99", ppid, "points", npts)
+                  if ppid:
+                      attempt("price_schedule_create", "POST", "/v1/inAppPurchasePriceSchedules",
+                              {"data": {"type": "inAppPurchasePriceSchedules",
+                                        "relationships": {
+                                            "inAppPurchase": {"data": {"type": "inAppPurchases", "id": lid}},
+                                            "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                            "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
+                               "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                                             "attributes": {"startDate": None},
+                                             "relationships": {
+                                                 "inAppPurchasePricePoint": {"data": {
+                                                     "type": "inAppPurchasePricePoints", "id": ppid}},
+                                                 "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+                  # review screenshot route
+                  path = f"{SRC}/fastlane/screenshots/en-US/designed-1179x2556/01.png"
+                  raw = open(path, "rb").read()
+                  st, d = attempt("review_shot_create", "POST",
+                                  "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                                  {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                            "attributes": {"fileName": "01.png", "fileSize": len(raw)},
+                                            "relationships": {"inAppPurchaseV2": {
+                                                "data": {"type": "inAppPurchases", "id": lid}}}}})
+                  if st < 400:
+                      shot = d["data"]
+                      upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                      call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",
+                           {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots", "id": shot["id"],
+                                     "attributes": {"uploaded": True,
+                                                    "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                  # did any route above materialize a V2 version?
+                  v2b, v1b = list_iaps("FINAL_LEGACY_AFTER_ROUTES")
+                  disc_v2 = next((x for x in v2b
+                                  if x["attributes"].get("productId") == f"{PKG}.pro_lifetime_discount"), None)
+                  if disc_v2:
+                      ref, names = NAMES[f"{PKG}.pro_lifetime_discount"]
+                      complete_v2(disc_v2["id"], f"{PKG}.pro_lifetime_discount", ref, 19.99, names)
+                  else:
+                      attempt("create_v2_duplicate", "POST", "/v2/inAppPurchases",
+                              {"data": {"type": "inAppPurchases",
+                                        "attributes": {"name": "Pro Lifetime Special Offer",
+                                                       "productId": f"{PKG}.pro_lifetime_discount",
+                                                       "inAppPurchaseType": "NON_CONSUMABLE",
+                                                       "familySharable": False, "reviewNote": note},
+                                        "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                      st2, _ = attempt("delete_v2", "DELETE", f"/v2/inAppPurchases/{lid}")
+                      st1, _ = (None, None)
+                      if st2 >= 400:
+                          st1, _ = attempt("delete_v1", "DELETE", f"/v1/inAppPurchases/{lid}")
+                      if (st2 is not None and st2 < 400) or (st1 is not None and st1 < 400):
+                          log("FINAL_LEGACY deleted, recreating V2 same productId")
+                          st, d = call("POST", "/v2/inAppPurchases",
+                                       {"data": {"type": "inAppPurchases",
+                                                 "attributes": {"name": "Pro Lifetime Special Offer",
+                                                                "productId": f"{PKG}.pro_lifetime_discount",
+                                                                "inAppPurchaseType": "NON_CONSUMABLE",
+                                                                "familySharable": False, "reviewNote": note},
+                                                 "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                          if st < 400:
+                              ref, names = NAMES[f"{PKG}.pro_lifetime_discount"]
+                              complete_v2(d["data"]["id"], f"{PKG}.pro_lifetime_discount", ref, 19.99, names)
+
+              # review notes: new prices only, preserve everything else live
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              detail = d.get("data")
+              if detail:
+                  cur = detail["attributes"]
+                  notes = cur.get("notes") or ""
+                  log("FINAL_ASC review notes price lines before",
+                      re.findall(r".{0,40}USD [0-9.]+.{0,20}", notes))
+                  if APPLY:
+                      new = notes.replace("USD 49.99", "USD 29.99").replace(
+                          "USD 29.99, shown only on the discount", "USD 19.99, shown only on the discount")
+                      # the line above only fires if discount line still says 29.99 after
+                      # main replacement when it originally said 29.99; guard double-edit:
+                      if "USD 49.99" not in notes and "USD 19.99" in notes:
+                          new = notes
+                      if new != notes:
+                          attrs = {k: cur.get(k) for k in
+                                   ("contactFirstName", "contactLastName", "contactPhone",
+                                    "contactEmail", "demoAccountRequired") if cur.get(k) is not None}
+                          attrs["notes"] = new
+                          call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}",
+                               {"data": {"type": "appStoreReviewDetails", "id": detail["id"],
+                                         "attributes": attrs}})
+                      else:
+                          log("FINAL_ASC review notes already new prices or no USD lines")
+
+              if SUBMIT:
+                  # attach latest VALID build if none attached
+                  st, d = call("GET", f"/v1/appStoreVersions/{VER}/build")
+                  if not d.get("data"):
+                      valid = [b for b in builds if b["attributes"].get("processingState") == "VALID"]
+                      if valid:
+                          call("PATCH", f"/v1/appStoreVersions/{VER}/relationships/build",
+                               {"data": {"type": "builds", "id": valid[0]["id"]}})
+                  st, d = call("POST", "/v1/reviewSubmissions",
+                               {"data": {"type": "reviewSubmissions",
+                                         "attributes": {"platform": "IOS"},
+                                         "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                  if st < 400:
+                      sub_id = d["data"]["id"]
+                      call("POST", "/v1/reviewSubmissionItems",
+                           {"data": {"type": "reviewSubmissionItems",
+                                     "relationships": {
+                                         "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
+                                         "appStoreVersion": {"data": {"type": "appStoreVersions", "id": VER}}}}})
+                      v2c, _ = list_iaps("FINAL_ASC_SUBMIT_IAPS")
+                      for x in v2c:
+                          if x["attributes"].get("state") == "READY_TO_SUBMIT":
+                              call("POST", "/v1/reviewSubmissionItems",
+                                   {"data": {"type": "reviewSubmissionItems",
+                                             "relationships": {
+                                                 "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
+                                                 "inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": x["id"]}}}}})
+                      call("PATCH", f"/v1/reviewSubmissions/{sub_id}",
+                           {"data": {"type": "reviewSubmissions", "id": sub_id,
+                                     "attributes": {"submitted": True}}})
+                      log("FINAL_ASC review submission sent", sub_id)
+
+              # ---- read back ----
+              v2, v1 = list_iaps("FINAL_ASC_AFTER_IAPS")
+              for x in v2:
+                  at = x["attributes"]
+                  locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
+                  st, prices = current_prices(x["id"])
+                  st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
+                  st3, d3 = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
+                  log("FINAL_ASC_AFTER iap", at.get("productId"), x["id"], at.get("state"),
+                      "locs", [(l["attributes"].get("locale"), l["attributes"].get("name")) for l in locs],
+                      "prices", prices, "availability", st2, bool(d2.get("data")),
+                      "reviewShot", st3, bool(d3.get("data")), "reviewNote", bool(at.get("reviewNote")))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}")
+              a = d["data"]["attributes"]
+              log("FINAL_ASC_AFTER version", a.get("versionString"), a.get("appStoreState"),
+                  "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd = (d.get("data") or {}).get("attributes") or {}
+              log("FINAL_ASC_AFTER review notesLen", len(rd.get("notes") or ""),
+                  "price lines", re.findall(r".{0,40}USD [0-9.]+.{0,20}", rd.get("notes") or ""))
+              vlocs = {l["attributes"].get("locale"): l["id"] for l in
+                       getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
+              for loc, loc_id in sorted(vlocs.items()):
+                  for st_ in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50):
+                      shots = getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots", limit=50)
+                      states = [(sh["attributes"].get("assetDeliveryState") or {}).get("state") for sh in shots]
+                      log("FINAL_ASC_AFTER set", loc, st_["attributes"].get("screenshotDisplayType"),
+                          "count", len(shots), "complete", sum(1 for x in states if x == "COMPLETE"))
+                  pls = getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements", limit=50)
+                  counts = {}
+                  for p in pls:
+                      counts[p["attributes"].get("placementType")] = \
+                          counts.get(p["attributes"].get("placementType"), 0) + 1
+                  log("FINAL_ASC_AFTER placements", loc, counts)
+
+          # ================= REVENUECAT (verify only; prices live in stores) =================
+          def revenuecat():
+              key = os.environ.get("REVENUECAT_DEV_KEY", "").strip()
+              if not key:
+                  log("FINAL_RC_NO_KEY"); return
+              H = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+              B = "https://api.revenuecat.com"
+              pid = "projebbf858b"
+              def call(m, path):
+                  r = requests.request(m, B + path, headers=H, timeout=90)
+                  log("FINAL_RC", m, path, r.status_code)
+                  if r.status_code >= 400: log("FINAL_RC_ERR", r.text[:400])
+                  return r.status_code, (r.json() if r.content else {})
+              def items(path):
+                  out, url = [], path
+                  while url:
+                      st, d = call("GET", url)
+                      if st >= 400: break
+                      out += d.get("items", []); url = d.get("next_page")
+                  return out
+              apps = items(f"/v2/projects/{pid}/apps?limit=100")
+              for a in apps:
+                  flags = {f"{s}.{k}": v for s in ("play_store", "app_store")
+                            for k, v in (a.get(s) or {}).items() if isinstance(v, bool)}
+                  log("FINAL_RC app", a["id"], a.get("type"), a.get("name"), flags,
+                      (a.get("play_store") or {}).get("package_name"),
+                      (a.get("app_store") or {}).get("bundle_id"))
+              products = items(f"/v2/projects/{pid}/products?limit=100")
+              log("FINAL_RC products", [(p.get("store_identifier"), p.get("type"), p["id"]) for p in products])
+              ents = items(f"/v2/projects/{pid}/entitlements?limit=100")
+              for e in ents:
+                  eps = items(f"/v2/projects/{pid}/entitlements/{e['id']}/products?limit=100")
+                  log("FINAL_RC entitlement", e.get("lookup_key"),
+                      [(x.get("store_identifier"), x.get("type")) for x in eps])
+              prod_by_id = {p["id"]: p.get("store_identifier") for p in products}
+              for o in items(f"/v2/projects/{pid}/offerings?limit=100"):
+                  for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                      attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log("FINAL_RC offering", o.get("lookup_key"), "current", o.get("is_current"),
+                          "package", x.get("lookup_key"),
+                          [prod_by_id.get((pp.get("product") or {}).get("id")) or
+                           (pp.get("product") or {}).get("store_identifier") for pp in attached])
+
+          # ================= ADMOB (verify only; surplus pair untouched) =================
+          def admob():
+              import urllib.parse, urllib.request, collections
+              cid = os.environ.get("ADMOB_CLIENT_ID", "")
+              if not cid:
+                  log("FINAL_ADMOB_NO_SECRETS"); return
+              data = urllib.parse.urlencode({
+                  "client_id": cid, "client_secret": os.environ["ADMOB_CLIENT_SECRET"],
+                  "refresh_token": os.environ["ADMOB_REFRESH_TOKEN"],
+                  "grant_type": "refresh_token"}).encode()
+              tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data))["access_token"]
+              def req(path):
+                  r = requests.get("https://admob.googleapis.com" + path,
+                                   headers={"Authorization": "Bearer " + tok}, timeout=90)
+                  log("FINAL_ADMOB GET", path.split("?")[0], r.status_code)
+                  return r.json() if r.ok else {}
+              acc = req("/v1/accounts")["account"][0]["name"]
+              def listall(kind, key):
+                  out, page = [], ""
+                  while True:
+                      q = "?pageSize=1000" + (("&pageToken=" + urllib.parse.quote(page)) if page else "")
+                      dd = req(f"/v1/{acc}/{kind}{q}")
+                      out += dd.get(key, []); page = dd.get("nextPageToken", "")
+                      if not page: return out
+              apps = listall("apps", "apps"); units = listall("adUnits", "adUnits")
+              byapp = collections.defaultdict(list)
+              for u in units: byapp[u.get("appId")].append(u)
+              log("FINAL_ADMOB totals apps", len(apps), "units", len(units))
+              kept = {"2140091790": "ANDROID_KEPT", "1510335164": "IOS_KEPT",
+                      "6758792411": "ANDROID_SURPLUS_RESERVED_FOR_RENAME_DO_NOT_USE",
+                      "5843282098": "IOS_SURPLUS_RESERVED_FOR_RENAME_DO_NOT_USE"}
+              for a in apps:
+                  tail = (a.get("appId") or "")[-10:]
+                  if tail in kept or "anxietytoolkit" in json.dumps(a).lower():
+                      fmts = dict(collections.Counter(u.get("adFormat") for u in byapp.get(a["appId"], [])))
+                      log("FINAL_ADMOB", kept.get(tail, "OTHER_ANXIETY"), a.get("platform"),
+                          "tail", tail, "name", a.get("displayName"),
+                          "manual", bool(a.get("manualAppInfo")), "linked", bool(a.get("linkedAppInfo")),
+                          "approval", a.get("appApprovalState"),
+                          "units", len(byapp.get(a["appId"], [])), "formats", fmts)
+
+          for name, fn in (("PLAY", play), ("ASC", asc), ("RC", revenuecat), ("ADMOB", admob)):
+              log(f"===== FINAL {name} =====")
+              try:
+                  fn()
+              except Exception:
+                  log(f"FINAL_{name}_EXCEPTION"); traceback.print_exc()
+          log("FINAL_DONE", MODE)
+          ANX_EOF
+          python3 /tmp/anx_final.py
