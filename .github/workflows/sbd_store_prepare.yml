@@ -497,7 +497,7 @@ jobs:
                           vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
                           log("ASC iap versions", iid, [(v["id"], v["attributes"].get("state")) for v in vers])
                           if not vers:
-                              st, vd = call("POST", "/v2/inAppPurchaseVersions",
+                              st, vd = call("POST", "/v1/inAppPurchaseVersions",
                                             {"data": {"type": "inAppPurchaseVersions",
                                                       "relationships": {"inAppPurchase": {
                                                           "data": {"type": "inAppPurchases", "id": iid}}}}})
@@ -517,9 +517,15 @@ jobs:
                   if st < 400 and d.get("data"):
                       prices = []
                       for mp in [x for x in d.get("included", []) if x.get("type") == "inAppPurchasePrices"]:
-                          _, pp = call("GET", f"/v1/inAppPurchasePrices/{mp['id']}/inAppPurchasePricePoint")
-                          if pp.get("data"):
-                              prices.append(pp["data"]["attributes"].get("customerPrice"))
+                          rel = ((mp.get("relationships") or {}).get("inAppPurchasePricePoint") or {}).get("data") or {}
+                          log("ASC iap manualPrice", mp["id"], "pricePointId", rel.get("id"),
+                              "attrs", mp.get("attributes"))
+                          if rel.get("id"):
+                              for base in ("/v1/inAppPurchasePricePoints", "/v2/inAppPurchasePricePoints"):
+                                  st2, pp = call("GET", f"{base}/{rel['id']}")
+                                  if st2 < 400 and pp.get("data"):
+                                      prices.append(pp["data"]["attributes"].get("customerPrice"))
+                                      break
                       log("ASC iap price schedule exists", product_id, "customerPrices", prices)
                       need = not any(abs(float(x) - target) < 0.001 for x in prices if x)
                   if need:
@@ -593,7 +599,22 @@ jobs:
                                       p["attributes"].get("startDate")))
                   log("ASC_AFTER sub", at.get("productId"), at.get("state"), "USA", usa,
                       "prices", len(d.get("data", [])))
+              for x in getall(f"/v1/subscriptionGroups/{GROUP}/subscriptions", limit=50):
+                  st, d = call("GET", f"/v1/subscriptions/{x['id']}/appStoreReviewScreenshot")
+                  log("ASC_AFTER sub reviewScreenshot", x["attributes"].get("productId"), st,
+                      bool(d.get("data")))
+                  locs = getall(f"/v1/subscriptions/{x['id']}/subscriptionLocalizations", limit=50)
+                  log("ASC_AFTER sub locs", x["attributes"].get("productId"),
+                      [(l["attributes"].get("locale"), l["attributes"].get("name"),
+                        l["attributes"].get("state")) for l in locs])
               for x in getall(f"/v1/apps/{APP}/inAppPurchasesV2", limit=50):
+                  st, d = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
+                  log("ASC_AFTER iap reviewScreenshot", x["attributes"].get("productId"), st,
+                      bool(d.get("data")))
+                  locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
+                  log("ASC_AFTER iap locs", x["attributes"].get("productId"),
+                      [(l["attributes"].get("locale"), l["attributes"].get("name"),
+                        l["attributes"].get("state")) for l in locs])
                   at = x["attributes"]
                   st, d = call("GET", f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule",
                                include="manualPrices,baseTerritory")
