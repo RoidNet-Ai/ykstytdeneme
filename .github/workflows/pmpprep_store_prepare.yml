@@ -1,0 +1,551 @@
+name: Pmpprep store prepare (no submission)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit (read-only) or apply (prepare, no review submission)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests pyjwt cryptography pillow
+      - name: Play + ASC prepare (no review submission, no image upload)
+        env:
+          MODE: ${{ inputs.mode }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PMP_TEXTS: |
+            {
+             "play": {
+              "en-US": {
+               "title": "PMP Board: Exam Prep 2027",
+               "short": "Your PMP project board: 2,000 situational questions and a full 180 mock.",
+               "full": "PMP Board: Exam Prep 2027 - your project board to exam day\n\nStudy for the PMP certification exam the way you run a project. This app turns your study plan into a project board: a Gantt timeline for each domain, a today line, an exam-day milestone, and kanban columns for what is to do, doing and done.\n\n📌 A BOARD, NOT JUST A QUESTION LIST\n✅ Gantt study timeline: one bar per domain, with your progress on each bar\n✅ Kanban strip: To do, Doing and Done, with free, locked and daily counts\n✅ Domain task cards with a colour stripe, like work packages on a board\n✅ Readiness and pass-chance estimates from your accuracy and coverage. They are estimates to guide study, not a promise or a prediction\n\n📌 2,000 ORIGINAL SITUATIONAL QUESTIONS\n✅ People: 559 questions on leading teams, conflict, coaching and stakeholders\n✅ Process: 681 questions on scope, schedule, cost, quality, risk, procurement and integration\n✅ Business Environment: 386 questions on compliance, benefits, governance and change\n✅ Agile and Hybrid: 374 questions on Scrum, servant leadership, tailoring and flow\n✅ Every question has a clear explanation and a domain reference. The newest 513 also explain why each option is best or weaker\n\n📌 FULL MOCK EXAMS\n✅ Full mock: 180 questions in 240 minutes, weighted People 33%, Process 41% and Business Environment 26%, with agile and hybrid questions inside the paper\n✅ Mixed paper: 50 timed questions from all domains\n✅ Domain papers: 20 timed questions for one domain at a time\n✅ Answers stay hidden until the end, like the real exam, and your exam history shows your trend\n\n📌 PRACTICE THAT FINDS WEAK SPOTS\n✅ Practice one domain at a time, or mix all domains\n✅ Missed questions come back until you answer them correctly twice in a row\n✅ Challenge and diagnostic modes focus on your weak areas (Pro)\n✅ Short study guide for each domain, search, bookmarks and per-domain stats\n✅ Daily goal, streak and reminders keep the plan moving\n\n📌 SIMPLE AND PRIVATE\n✅ App screens in English, Arabic and Spanish. Questions and explanations are in English, like the exam\n✅ Works offline. No account. Your progress stays on your device\n✅ Contains ads. Pro removes all ads\n\n📌 FREE AND PRO\nFree: 400 of 2,000 questions open (100 People, 100 Process, 100 Business Environment and 100 Agile and Hybrid), plus 1 timed mock a day from the free questions. Watch a rewarded ad to unlock 10 more questions in one domain. Pro unlocks all 2,000 questions, challenge and diagnostic modes and unlimited mocks, and removes all ads.\n\n📌 IMPORTANT DISCLAIMER\nThis is an independent study app. It is not affiliated with, sponsored by, or endorsed by the Project Management Institute, Inc. (PMI). PMP and PMBOK are registered marks of PMI. All questions are original practice material written for this app and aligned to the public PMP Exam Content Outline. They are not official or real exam questions.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nFor support and inquiries: info@roidnet.com",
+               "release_notes": "🗂️ PMP Board: Exam Prep 2027\n✅ Study on a project board: Gantt timeline, kanban columns and an exam-day milestone\n✅ 2,000 original situational questions with explanations\n✅ 513 questions explain why each option is best or weaker\n✅ Full mock: 180 questions in 240 minutes\n✅ 400 free questions and 1 free timed mock a day\n⭐ If the board helps your plan, a rating helps other candidates find it."
+              },
+              "ar": {
+               "title": "لوحة PMP لاختبار 2027",
+               "short": "لوحة مشروعك لاختبار PMP: 2,000 سؤال مواقف ومحاكاة كاملة من 180 سؤالًا.",
+               "full": "📌 لوحة PMP لاختبار 2027 - لوحة مشروعك حتى يوم الاختبار\n\n📌 ادرس لاختبار شهادة PMP كما تدير مشروعًا. يحول هذا التطبيق خطة دراستك إلى لوحة مشروع: خط زمني جانت لكل مجال، وخط لليوم، وعلامة إنجاز ليوم الاختبار، وأعمدة كانبان لما هو للبدء وقيد التنفيذ وتم.\n\n📌 لوحة مشروع، لا قائمة أسئلة فقط\n✅ خط زمني جانت للدراسة: شريط لكل مجال، وتقدمك ظاهر على كل شريط\n✅ شريط كانبان: للبدء، قيد التنفيذ، تم، مع أعداد المجاني والمقفل واليومي\n✅ بطاقات مهام للمجالات بشريط ملون، مثل حزم عمل على لوحة\n✅ تقدير للجاهزية وفرصة النجاح من دقتك ومقدار ما غطيته. هو تقدير يساعدك على الدراسة، وليس وعدًا ولا توقعًا مؤكدًا\n\n📌 2,000 سؤال مواقف أصلي\n✅ الأشخاص: 404 أسئلة عن قيادة الفرق والنزاعات والتدريب وأصحاب المصلحة\n✅ العمليات: 477 سؤالًا عن النطاق والجدول والتكلفة والجودة والمخاطر والمشتريات والتكامل\n✅ بيئة الأعمال: 266 سؤالًا عن الامتثال والمنافع والحوكمة والتغيير\n✅ أجايل والهجين: 344 سؤالًا عن سكرم والقيادة الخادمة والتكييف وتدفق العمل\n✅ كل سؤال له شرح واضح ومرجع إلى المجال. والأسئلة الجديدة 513 تشرح لماذا كل خيار هو الأفضل أو الأضعف\n\n📌 محاكاة كاملة للاختبار\n✅ محاكاة كاملة: 180 سؤالًا في 240 دقيقة، بأوزان الأشخاص 33% والعمليات 41% وبيئة الأعمال 26%، وأسئلة أجايل والهجين داخل الورقة\n✅ ورقة مختلطة: 50 سؤالًا موقوتًا من كل المجالات\n✅ أوراق المجالات: 20 سؤالًا موقوتًا لمجال واحد في كل مرة\n✅ تبقى الإجابات مخفية حتى النهاية، مثل الاختبار الحقيقي، وسجل اختباراتك يظهر اتجاهك\n\n📌 تدريب يكشف نقاط الضعف\n✅ تدرب على مجال واحد، أو امزج كل المجالات\n✅ الأسئلة الخاطئة تعود حتى تجيب عنها صحيحة مرتين متتاليتين\n✅ وضعا التحدي والتشخيص يركزان على نقاط ضعفك (برو)\n✅ دليل دراسة قصير لكل مجال، وبحث، وأسئلة محفوظة، وإحصاءات لكل مجال\n✅ هدف يومي وسلسلة أيام وتذكيرات تبقي الخطة تتحرك\n\n📌 بسيط وخاص\n✅ شاشات التطبيق بالإنجليزية والعربية والإسبانية. الأسئلة والشروح بالإنجليزية، مثل الاختبار\n✅ يعمل دون اتصال. لا حاجة لأي حساب. تقدمك يبقى على جهازك\n✅ يحتوي على إعلانات. برو يزيل كل الإعلانات\n\n📌 المجاني وبرو\nمجاني: 400 سؤالًا مفتوحًا من 2,000 (100 للأشخاص و100 للعمليات و100 لبيئة الأعمال و100 لأجايل والهجين)، ومحاكاة موقوتة واحدة يوميًا من الأسئلة المجانية. شاهد إعلانًا مكافئًا لفتح 10 أسئلة إضافية في مجال واحد. برو يفتح كل الأسئلة 2,000 ووضعي التحدي والتشخيص ومحاكاة غير محدودة، ويزيل كل الإعلانات.\n\n📌 إخلاء مسؤولية مهم\n📌 هذا تطبيق دراسة مستقل. وهو غير تابع لمعهد إدارة المشاريع PMI ولا يرعاه المعهد ولا يعتمده. PMP وPMBOK علامتان مسجلتان لمعهد PMI. كل الأسئلة مادة تدريبية أصلية مكتوبة لهذا التطبيق ومنسجمة مع مخطط محتوى اختبار PMP العام. وهي ليست أسئلة رسمية ولا أسئلة الاختبار الحقيقي.\n\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\nللدعم والاستفسارات: info@roidnet.com",
+               "release_notes": "🗂️ لوحة PMP لاختبار 2027\n✅ ادرس على لوحة مشروع: خط زمني جانت وأعمدة كانبان وعلامة إنجاز ليوم الاختبار\n✅ 2,000 سؤال مواقف أصلي مع الشروح\n✅ 513 سؤالًا يشرح لماذا كل خيار هو الأفضل أو الأضعف\n✅ محاكاة كاملة: 180 سؤالًا في 240 دقيقة\n✅ 400 سؤالًا مجانيًا ومحاكاة موقوتة مجانية واحدة يوميًا\n⭐ إذا ساعدتك اللوحة في خطتك، فتقييمك يساعد مرشحين آخرين على العثور عليها."
+              },
+              "es-ES": {
+               "title": "PMP Board: Exam Prep 2027",
+               "short": "Tu tablero PMP: 2,000 preguntas situacionales y simulacro de 180.",
+               "full": "PMP Board: Exam Prep 2027 - tu tablero de proyecto hasta el día del examen\n\nEstudía para el examen de certificación PMP como gestiónas un proyecto. La app convierte tu plan en un tablero: línea de tiempo Gantt por dominio, línea de hoy, hito del día del examen y columnas kanban por hacer, en curso y hecho.\n\n📌 UN TABLERO, NO SOLO UNA LISTA\n✅ Linea Gantt: una barra por dominio con tu progreso\n✅ Kanban: por hacer, en curso y hecho, con conteos gratis y bloqueados\n✅ Tarjetas de dominio con franja de color, como paquetes de trabajo\n✅ Estimaciones de preparacion según precisión y cobertura. Son guías de estudio, no una promesa ni una prediccion\n\n📌 2,000 PREGUNTAS SITUACIONALES ORIGINALES\n✅ Personas: 559 preguntas de liderazgo, conflicto, coaching y partes interesadas\n✅ Procesos: 681 preguntas de alcance, cronograma, costo, calidad, riesgo y adquisiciones\n✅ Entorno de negocio: 386 preguntas de cumplimiento, beneficios, gobernanza y cambio\n✅ Agile e híbrido: 374 preguntas de Scrum, liderazgo servicial, adaptación y flujo\n✅ Cada pregunta tiene explicación y referencia al dominio. Las 513 más nuevas explican por que cada opcion es la mejor o más débil\n\n📌 SIMULACROS COMPLETOS\n✅ Simulacro completo: 180 preguntas en 240 minutos, Personas 33%, Procesos 41% y Entorno de negocio 26%, con preguntas agile e híbridas\n✅ Prueba mixta: 50 preguntas con tiempo de todos los dominios\n✅ Pruebas por dominio: 20 preguntas con tiempo\n✅ Respuestás ocultas hasta el final, como el examen real, con historial de tendencia\n\n📌 PRACTICA QUE ENCUENTRA DEBILIDADES\n✅ Practica un dominio o mezcla todos\n✅ Las falladas vuelven hasta acertarlas dos veces seguidas\n✅ Modos desafío y díagnostico según tus errores (Pro)\n✅ Guia breve por dominio, búsqueda, guardadas y estádísticas\n✅ Meta díaria, racha y recordatorios\n\n📌 SIMPLE Y PRIVADO\n✅ Pantallas en español, inglés y árabe. Preguntas y explicaciónes en inglés, como el examen\n✅ Funciona sin conexión. Sin cuenta. Tu progreso queda en tu dispositivo\n✅ Contiene anuncios. Pro elimina todos los anuncios\n\n📌 GRATIS Y PRO\nGratis: 400 de 2,000 preguntas abiertas (100 Personas, 100 Procesos, 100 Entorno de negocio y 100 Agile e híbrido), más 1 simulacro con tiempo al día desde las preguntas gratis. Mira un anuncio recompensado para abrir 10 más en un dominio. Pro abre las 2,000 preguntas, desafío y díagnostico, simulacros ilimitados, y elimina todos los anuncios.\n\n📌 AVISO IMPORTANTE\nEsta es una app de estudio independiente. No está afiliada, patrocinada ni respaldada por el Project Management Institute, Inc. (PMI). PMP y PMBOK son marcas registradas de PMI. Todas las preguntas son material de práctica original alíneado con el PMP Exam Content Outline público. No son preguntas oficiales ni reales del examen.\n\nTérminos de uso (EULA): https://roidnet.com/links/app-terms.html\nPrivacidad: https://roidnet.com/links/app-privacy.html\nSoporte: info@roidnet.com",
+               "release_notes": "✅ 2,000 preguntas situacionales originales con explicaciónes\n✅ 513 preguntas explican por que cada opcion es la mejor o más débil\n✅ Simulacro completo: 180 preguntas en 240 minutos\n✅ 400 preguntas gratis y 1 simulacro con tiempo gratis al día\n✅ Tablero Gantt y kanban hasta el día del examen"
+              }
+             },
+             "apple": {
+              "en-US": {
+               "name": "PMP Board: Exam Prep 2027",
+               "subtitle": "Gantt plan, 180 mock test",
+               "description": "PMP Board: Exam Prep 2027 - your project board to exam day\n\nStudy for the PMP certification exam the way you run a project. This app turns your study plan into a project board: a Gantt timeline for each domain, a today line, an exam-day milestone, and kanban columns for what is to do, doing and done.\n\nA BOARD, NOT JUST A QUESTION LIST\n- Gantt study timeline: one bar per domain, with your progress on each bar\n- Kanban strip: To do, Doing and Done, with free, locked and daily counts\n- Domain task cards with a colour stripe, like work packages on a board\n- Readiness and pass-chance estimates from your accuracy and coverage. They are estimates to guide study, not a promise or a prediction\n\n2,000 ORIGINAL SITUATIONAL QUESTIONS\n- People: 559 questions on leading teams, conflict, coaching and stakeholders\n- Process: 681 questions on scope, schedule, cost, quality, risk, procurement and integration\n- Business Environment: 386 questions on compliance, benefits, governance and change\n- Agile and Hybrid: 374 questions on Scrum, servant leadership, tailoring and flow\n- Every question has a clear explanation and a domain reference. The newest 513 also explain why each option is best or weaker\n\nFULL MOCK EXAMS\n- Full mock: 180 questions in 240 minutes, weighted People 33%, Process 41% and Business Environment 26%, with agile and hybrid questions inside the paper\n- Mixed paper: 50 timed questions from all domains\n- Domain papers: 20 timed questions for one domain at a time\n- Answers stay hidden until the end, like the real exam, and your exam history shows your trend\n\nPRACTICE THAT FINDS WEAK SPOTS\n- Practice one domain at a time, or mix all domains\n- Missed questions come back until you answer them correctly twice in a row\n- Challenge and diagnostic modes focus on your weak areas (Pro)\n- Short study guide for each domain, search, bookmarks and per-domain stats\n- Daily goal, streak and reminders keep the plan moving\n\nSIMPLE AND PRIVATE\n- App screens in English, Arabic and Spanish. Questions and explanations are in English, like the exam\n- Works offline. No account. Your progress stays on your device\n- Contains ads. Pro removes all ads\n\nFREE AND PRO\nFree: 400 of 2,000 questions open (100 People, 100 Process, 100 Business Environment and 100 Agile and Hybrid), plus 1 timed mock a day from the free questions. Watch a rewarded ad to unlock 10 more questions in one domain. Pro unlocks all 2,000 questions, challenge and diagnostic modes and unlimited mocks, and removes all ads.\n\nIMPORTANT DISCLAIMER\nThis is an independent study app. It is not affiliated with, sponsored by, or endorsed by the Project Management Institute, Inc. (PMI). PMP and PMBOK are registered marks of PMI. All questions are original practice material written for this app and aligned to the public PMP Exam Content Outline. They are not official or real exam questions.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html\nFor support and inquiries: info@roidnet.com",
+               "keywords": "project,management,agile,scrum,hybrid,situational,certification,study,questions,risk,sprint,kanban",
+               "promo": "Plan PMP study like a project: Gantt timeline, kanban board, 2,000 original situational questions and a full 180-question mock.",
+               "whats_new": "PMP Board: Exam Prep 2027\n- Study on a project board: Gantt timeline, kanban columns and an exam-day milestone\n- 2,000 original situational questions with explanations\n- 513 questions explain why each option is best or weaker\n- Full mock: 180 questions in 240 minutes\n- 400 free questions and 1 free timed mock a day"
+              },
+              "ar-SA": {
+               "name": "لوحة PMP لاختبار 2027",
+               "subtitle": "خطة جانت ومحاكاة 180 سؤال",
+               "description": "لوحة PMP لاختبار 2027 - لوحة مشروعك حتى يوم الاختبار\n\nادرس لاختبار شهادة PMP كما تدير مشروعًا. يحول هذا التطبيق خطة دراستك إلى لوحة مشروع: خط زمني جانت لكل مجال، وخط لليوم، وعلامة إنجاز ليوم الاختبار، وأعمدة كانبان لما هو للبدء وقيد التنفيذ وتم.\n\nلوحة مشروع، لا قائمة أسئلة فقط\n- خط زمني جانت للدراسة: شريط لكل مجال، وتقدمك ظاهر على كل شريط\n- شريط كانبان: للبدء، قيد التنفيذ، تم، مع أعداد المجاني والمقفل واليومي\n- بطاقات مهام للمجالات بشريط ملون، مثل حزم عمل على لوحة\n- تقدير للجاهزية وفرصة النجاح من دقتك ومقدار ما غطيته. هو تقدير يساعدك على الدراسة، وليس وعدًا ولا توقعًا مؤكدًا\n\n2,000 سؤال مواقف أصلي\n- الأشخاص: 404 أسئلة عن قيادة الفرق والنزاعات والتدريب وأصحاب المصلحة\n- العمليات: 477 سؤالًا عن النطاق والجدول والتكلفة والجودة والمخاطر والمشتريات والتكامل\n- بيئة الأعمال: 266 سؤالًا عن الامتثال والمنافع والحوكمة والتغيير\n- أجايل والهجين: 344 سؤالًا عن سكرم والقيادة الخادمة والتكييف وتدفق العمل\n- كل سؤال له شرح واضح ومرجع إلى المجال. والأسئلة الجديدة 513 تشرح لماذا كل خيار هو الأفضل أو الأضعف\n\nمحاكاة كاملة للاختبار\n- محاكاة كاملة: 180 سؤالًا في 240 دقيقة، بأوزان الأشخاص 33% والعمليات 41% وبيئة الأعمال 26%، وأسئلة أجايل والهجين داخل الورقة\n- ورقة مختلطة: 50 سؤالًا موقوتًا من كل المجالات\n- أوراق المجالات: 20 سؤالًا موقوتًا لمجال واحد في كل مرة\n- تبقى الإجابات مخفية حتى النهاية، مثل الاختبار الحقيقي، وسجل اختباراتك يظهر اتجاهك\n\nتدريب يكشف نقاط الضعف\n- تدرب على مجال واحد، أو امزج كل المجالات\n- الأسئلة الخاطئة تعود حتى تجيب عنها صحيحة مرتين متتاليتين\n- وضعا التحدي والتشخيص يركزان على نقاط ضعفك (برو)\n- دليل دراسة قصير لكل مجال، وبحث، وأسئلة محفوظة، وإحصاءات لكل مجال\n- هدف يومي وسلسلة أيام وتذكيرات تبقي الخطة تتحرك\n\nبسيط وخاص\n- شاشات التطبيق بالإنجليزية والعربية والإسبانية. الأسئلة والشروح بالإنجليزية، مثل الاختبار\n- يعمل دون اتصال. لا حاجة لأي حساب. تقدمك يبقى على جهازك\n- يحتوي على إعلانات. برو يزيل كل الإعلانات\n\nالمجاني وبرو\nمجاني: 400 سؤالًا مفتوحًا من 2,000 (100 للأشخاص و100 للعمليات و100 لبيئة الأعمال و100 لأجايل والهجين)، ومحاكاة موقوتة واحدة يوميًا من الأسئلة المجانية. شاهد إعلانًا مكافئًا لفتح 10 أسئلة إضافية في مجال واحد. برو يفتح كل الأسئلة 2,000 ووضعي التحدي والتشخيص ومحاكاة غير محدودة، ويزيل كل الإعلانات.\n\nإخلاء مسؤولية مهم\nهذا تطبيق دراسة مستقل. وهو غير تابع لمعهد إدارة المشاريع PMI ولا يرعاه المعهد ولا يعتمده. PMP وPMBOK علامتان مسجلتان لمعهد PMI. كل الأسئلة مادة تدريبية أصلية مكتوبة لهذا التطبيق ومنسجمة مع مخطط محتوى اختبار PMP العام. وهي ليست أسئلة رسمية ولا أسئلة الاختبار الحقيقي.\n\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html\nللدعم والاستفسارات: info@roidnet.com",
+               "keywords": "إدارة,مشاريع,أجايل,سكرم,هجين,شهادة,تدريب,أسئلة,مواقف,مخاطر,كانبان,قيادة,فرق,جدول,تكلفة,جودة",
+               "promo": "خطط لدراسة PMP مثل مشروع: خط زمني جانت ولوحة كانبان و2,000 سؤال مواقف أصلي ومحاكاة كاملة من 180 سؤالًا.",
+               "whats_new": "لوحة PMP لاختبار 2027\n- ادرس على لوحة مشروع: خط زمني جانت وأعمدة كانبان وعلامة إنجاز ليوم الاختبار\n- 2,000 سؤال مواقف أصلي مع الشروح\n- 513 سؤالًا يشرح لماذا كل خيار هو الأفضل أو الأضعف\n- محاكاة كاملة: 180 سؤالًا في 240 دقيقة\n- 400 سؤالًا مجانيًا ومحاكاة موقوتة مجانية واحدة يوميًا"
+              },
+              "es-MX": {
+               "name": "PMP Board: Exam Prep 2027",
+               "subtitle": "Plan Gantt, simulacro 180",
+               "description": "PMP Board: Exam Prep 2027 - tu tablero de proyecto hasta el día del examen\n\nEstudía para el examen de certificación PMP como gestiónas un proyecto. La app convierte tu plan en un tablero: línea de tiempo Gantt por dominio, línea de hoy, hito del día del examen y columnas kanban por hacer, en curso y hecho.\n\nUN TABLERO, NO SOLO UNA LISTA\n- Linea Gantt: una barra por dominio con tu progreso\n- Kanban: por hacer, en curso y hecho, con conteos gratis y bloqueados\n- Tarjetas de dominio con franja de color, como paquetes de trabajo\n- Estimaciones de preparacion según precisión y cobertura. Son guías de estudio, no una promesa ni una prediccion\n\n2,000 PREGUNTAS SITUACIONALES ORIGINALES\n- Personas: 559 preguntas de liderazgo, conflicto, coaching y partes interesadas\n- Procesos: 681 preguntas de alcance, cronograma, costo, calidad, riesgo y adquisiciones\n- Entorno de negocio: 386 preguntas de cumplimiento, beneficios, gobernanza y cambio\n- Agile e híbrido: 374 preguntas de Scrum, liderazgo servicial, adaptación y flujo\n- Cada pregunta tiene explicación y referencia al dominio. Las 513 más nuevas explican por que cada opcion es la mejor o más débil\n\nSIMULACROS COMPLETOS\n- Simulacro completo: 180 preguntas en 240 minutos, Personas 33%, Procesos 41% y Entorno de negocio 26%, con preguntas agile e híbridas\n- Prueba mixta: 50 preguntas con tiempo de todos los dominios\n- Pruebas por dominio: 20 preguntas con tiempo\n- Respuestás ocultas hasta el final, como el examen real, con historial de tendencia\n\nPRACTICA QUE ENCUENTRA DEBILIDADES\n- Practica un dominio o mezcla todos\n- Las falladas vuelven hasta acertarlas dos veces seguidas\n- Modos desafío y díagnostico según tus errores (Pro)\n- Guia breve por dominio, búsqueda, guardadas y estádísticas\n- Meta díaria, racha y recordatorios\n\nSIMPLE Y PRIVADO\n- Pantallas en español, inglés y árabe. Preguntas y explicaciónes en inglés, como el examen\n- Funciona sin conexión. Sin cuenta. Tu progreso queda en tu dispositivo\n- Contiene anuncios. Pro elimina todos los anuncios\n\nGRATIS Y PRO\nGratis: 400 de 2,000 preguntas abiertas (100 Personas, 100 Procesos, 100 Entorno de negocio y 100 Agile e híbrido), más 1 simulacro con tiempo al día desde las preguntas gratis. Mira un anuncio recompensado para abrir 10 más en un dominio. Pro abre las 2,000 preguntas, desafío y díagnostico, simulacros ilimitados, y elimina todos los anuncios.\n\nAVISO IMPORTANTE\nEsta es una app de estudio independiente. No está afiliada, patrocinada ni respaldada por el Project Management Institute, Inc. (PMI). PMP y PMBOK son marcas registradas de PMI. Todas las preguntas son material de práctica original alíneado con el PMP Exam Content Outline público. No son preguntas oficiales ni reales del examen.\n\nTérminos de uso (EULA): https://roidnet.com/links/app-terms.html\nPrivacidad: https://roidnet.com/links/app-privacy.html\nSoporte: info@roidnet.com",
+               "keywords": "proyectos,gestión,agile,scrum,híbrido,situacional,certificación,estudio,preguntas,riesgo,kanban",
+               "promo": "Planifica tu PMP como un proyecto: Gantt, kanban, 2,000 preguntas situacionales originales y simulacro completo de 180.",
+               "whats_new": "- 2,000 preguntas situacionales originales con explicaciónes\n- 513 preguntas explican por que cada opcion es la mejor o más débil\n- Simulacro completo: 180 preguntas en 240 minutos\n- 400 preguntas gratis y 1 simulacro con tiempo gratis al día"
+              }
+             },
+             "review_notes": "PMP Board: Exam Prep 2027 - App Review Notes\n\nDistinct identity (Guideline 4.3): this is the PMP project-board app.\nThe home screen is a project board, not a generic question menu: a\ndark indigo Gantt study timeline (one bar per PMP domain, amber today\nline, milestone diamond for exam day), a kanban strip (To do / Doing /\nDone), and domain task cards with a colour stripe. Tabs are Board /\nTasks / Exam / Review / Stats. The icon is the same Gantt chart with\nthe amber critical path and milestone diamond, and the first\nscreenshot shows the board. Content is PMP-specific and original:\n2,000 situational questions (People 559, Process 681, Business\nEnvironment 386, Agile and Hybrid 374), each with an explanation and\nan Exam Content Outline reference; the newest 513 also explain why\neach of the four options is best or weaker, plus a full 180-question mock\nweighted People 33% / Process 41% / Business Environment 26%.\n\nPurpose and audience: offline practice for adults preparing for the\nPMP certification exam, aligned to the public PMP Exam Content\nOutline (People, Process, Business Environment, plus Agile and Hybrid\npractice).\n\nNot affiliated: independent study app, not affiliated with, sponsored\nby, or endorsed by the Project Management Institute (PMI). PMP and\nPMBOK are registered marks of PMI. Questions are original practice\nmaterial, not official or real exam questions. Disclaimer is shown in\nonboarding, in Settings, and in the store description in every locale.\n\nAccess: no account, no login, no demo credentials. First launch:\nonboarding (study track, focus domains, daily goal), disclaimer, then\none paywall (close with the X to reach the discount offer, close again\nto reach the Board home). Free tier: 400 questions open (35% per\ndomain, cap 100: People 100, Process 100, Business Environment 100,\nAgile and Hybrid 100), 1 timed mock a day from the free pool, and the\nfull 180-question mock shape. Locked questions show a lock sheet with\ntwo ways through: Pro, or a rewarded ad unlocking 10 more in that\ndomain.\n\nPaid content: Pro unlocks all 2,000 questions, challenge and\ndiagnostic modes, unlimited mocks, and removes all ads.\n- pro_weekly / pro_monthly / pro_yearly: auto-renewing subscriptions,\n  unlock Pro while active.\n- pro_yearly_discount: discounted yearly subscription shown after the\n  first paywall is closed.\n- pro_lifetime: one-time non-consumable, Pro forever.\n- pro_lifetime_discount: discounted lifetime shown on the discount\n  offer.\nRestore Purchases is on the paywall and in Settings.\n\nExternal services: RevenueCat (purchases/entitlement), Google AdMob\n(banner, interstitial, app-open, native, rewarded; UMP consent in\nEEA/UK; ATT prompt on iOS before the ads SDK starts, non-personalized\nads when not authorized). No backend, no analytics account, progress\nis stored only on the device. WhatsApp button in Settings opens a chat\nwith the developer; no phone number is displayed.\n\nRegional differences: none in content. UI in English, Arabic (RTL) and\nSpanish; questions and explanations are in English in every locale,\nand the listings say so. Prices are localized by the store.\n\nPRODUCTS (exact store IDs, same Pro entitlement)\n- com.roidnet.pmpprep.pro_weekly - auto-renewing subscription.\n- com.roidnet.pmpprep.pro_monthly - auto-renewing subscription.\n- com.roidnet.pmpprep.pro_yearly - auto-renewing subscription.\n- com.roidnet.pmpprep.pro_yearly_discount - discounted yearly\n  subscription shown only after the first paywall is closed.\n- com.roidnet.pmpprep.pro_lifetime - non-consumable, Pro forever.\n- com.roidnet.pmpprep.pro_lifetime_discount - discounted lifetime\n  shown on the discount offer.\nEvery product unlocks the same Pro: all 2,000 questions, challenge\nand diagnostic modes, unlimited mocks, and removal of all ads.\nPrices are shown in the app from the store before purchase.\nTerms of Use (EULA) and the Privacy Policy are linked on the\npaywall and in Settings. Release is manual after approval.\n"
+            }
+        run: |
+          cat > /tmp/pmp.py <<'PMP_EOF'
+          import copy, hashlib, json, os, time, traceback
+          import requests
+
+          MODE = os.environ.get("MODE", "audit")  # audit | apply
+          APPLY = MODE == "apply"
+          TEXTS = json.loads(os.environ["PMP_TEXTS"])
+          PKG = "com.roidnet.pmpprep"
+          APP = ""
+          SRC = os.environ.get("APP_SRC", "app-src")
+          PRIVACY = "https://roidnet.com/links/app-privacy.html"
+          TERMS = "https://roidnet.com/links/app-terms.html"
+          SITE = "https://roidnet.com/"
+          EMAIL = "info@roidnet.com"
+          PHONE = "+905510185488"
+
+          def log(*a):
+              print(*a, flush=True)
+
+          log("PMP_MODE", MODE)
+
+          # ================= GOOGLE PLAY =================
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import AuthorizedSession
+              with open("/tmp/play-sa.json", "w") as fh:
+                  fh.write(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_file(
+                  "/tmp/play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              s = AuthorizedSession(creds)
+              B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+
+              def money(p):
+                  return float(p.get("units", 0)) + (p.get("nanos", 0) / 1e9) if p else None
+
+              def scale_price(p, f):
+                  v = money(p) * f
+                  cur = p["currencyCode"]
+                  v = (round(v) - 0.01 if v >= 10 else round(v, 2)) if cur in ("USD", "EUR") else round(v)
+                  u = int(v); n = int(round((v - u) * 1e9))
+                  q = {"currencyCode": cur, "units": str(u)}
+                  if n: q["nanos"] = n
+                  return q
+
+              def us_price(otp):
+                  for rc in otp["purchaseOptions"][0].get("regionalPricingAndAvailabilityConfigs", []):
+                      if rc.get("regionCode") == "US":
+                          return money(rc["price"])
+
+              def get_otp(pid):
+                  r = s.get(f"{B}/oneTimeProducts/{pid}")
+                  log("PLAY GET otp", pid, r.status_code)
+                  return r.json() if r.ok else None
+
+              def describe_otp(tag, pid, x):
+                  if not x:
+                      log(tag, pid, "MISSING"); return
+                  po = x["purchaseOptions"][0]
+                  log(tag, pid, "US", us_price(x), "option", po.get("purchaseOptionId"),
+                      po.get("state"), "regions",
+                      len(po.get("regionalPricingAndAvailabilityConfigs", [])),
+                      "listings", [(l.get("languageCode"), l.get("title")) for l in x.get("listings", [])])
+
+              # products handled by the products front; audit only below
+              # --- edit: listings + details + images + internal release notes ---
+              def read_edit(tag):
+                  r = s.post(f"{B}/edits", json={})
+                  log(tag, "edit create", r.status_code)
+                  if not r.ok:
+                      return None
+                  eid = r.json()["id"]
+                  rr = s.get(f"{B}/edits/{eid}/listings")
+                  for l in rr.json().get("listings", []):
+                      full = l.get("fullDescription") or ""
+                      log(tag, "listing", l.get("language"), repr(l.get("title")),
+                          "shortLen", len(l.get("shortDescription") or ""), "fullLen", len(full),
+                          "terms", "app-terms" in full, "privacy", "app-privacy" in full,
+                          "support", EMAIL in full)
+                  rr = s.get(f"{B}/edits/{eid}/details")
+                  log(tag, "details", rr.status_code, json.dumps(rr.json())[:400])
+                  for loc in ("en-US", "ar", "es-ES"):
+                      for itype in ("icon", "featureGraphic", "phoneScreenshots",
+                                    "sevenInchScreenshots", "tenInchScreenshots"):
+                          rr = s.get(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                          imgs = rr.json().get("images", []) if rr.ok else []
+                          log(tag, "images", loc, itype, rr.status_code, len(imgs))
+                  rr = s.get(f"{B}/edits/{eid}/tracks")
+                  for tr in rr.json().get("tracks", []):
+                      for rel in tr.get("releases", []):
+                          log(tag, "track", tr.get("track"), "status", rel.get("status"),
+                              "versionCodes", rel.get("versionCodes"), "name", rel.get("name"),
+                              "notes", [(n.get("language"), len(n.get("text") or ""))
+                                        for n in rel.get("releaseNotes", [])])
+                  return eid
+
+              if not APPLY:
+                  eid = read_edit("PLAY_AUDIT")
+                  if eid: s.delete(f"{B}/edits/{eid}")
+              else:
+                  r = s.post(f"{B}/edits", json={})
+                  log("PLAY edit create", r.status_code)
+                  if r.ok:
+                      eid = r.json()["id"]
+                      for loc in ("en-US", "ar", "es-ES"):
+                          t = TEXTS["play"][loc]
+                          rr = s.put(f"{B}/edits/{eid}/listings/{loc}", json={
+                              "language": loc, "title": t["title"],
+                              "shortDescription": t["short"], "fullDescription": t["full"]})
+                          log("PLAY listing PUT", loc, rr.status_code, rr.text[:300] if not rr.ok else "")
+                      rr = s.put(f"{B}/edits/{eid}/details", json={
+                          "defaultLanguage": "en-US", "contactEmail": EMAIL,
+                          "contactPhone": PHONE, "contactWebsite": SITE})
+                      log("PLAY details PUT", rr.status_code, rr.text[:300] if not rr.ok else "")
+                      # images: Omar set pending visual review; never upload stale sets
+                      # internal track release notes only (preserve status/codes)
+                      rr = s.get(f"{B}/edits/{eid}/tracks/internal")
+                      log("PLAY internal track GET", rr.status_code, rr.text[:300] if not rr.ok else "")
+                      if rr.ok and rr.json().get("releases"):
+                          track = rr.json()
+                          for rel in track["releases"]:
+                              rel["releaseNotes"] = [
+                                  {"language": "en-US", "text": TEXTS["play"]["en-US"]["release_notes"]},
+                                  {"language": "ar", "text": TEXTS["play"]["ar"]["release_notes"]},
+                                  {"language": "es-ES", "text": TEXTS["play"]["es-ES"]["release_notes"]}]
+                          rr = s.put(f"{B}/edits/{eid}/tracks/internal", json=track)
+                          log("PLAY internal notes PUT", rr.status_code, rr.text[:400] if not rr.ok else "")
+                      rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true")
+                      log("PLAY edit commit changesNotSentForReview=true", rr.status_code,
+                          rr.text[:500] if not rr.ok else "")
+                      if not rr.ok:
+                          s.delete(f"{B}/edits/{eid}")
+                          log("PLAY edit deleted after failed commit (nothing sent)")
+
+              # read back products (audit only) + edit
+              for kind in ("subscriptions", "oneTimeProducts"):
+                  rr = s.get(f"{B}/{kind}?pageSize=50")
+                  items = rr.json().get(kind, []) if rr.ok else []
+                  log("PLAY_AFTER", kind, rr.status_code, [x.get("productId") for x in items])
+              eid = read_edit("PLAY_AFTER")
+              if eid: s.delete(f"{B}/edits/{eid}")
+
+          # ================= APPLE ASC =================
+          def asc():
+              import jwt
+              API = "https://api.appstoreconnect.apple.com"
+              def tok():
+                  now = int(time.time())
+                  return jwt.encode({"iss": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                                     "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+                                    os.environ["ASC_KEY_P8"].strip(), algorithm="ES256",
+                                    headers={"kid": "XNCL6YSP92", "typ": "JWT"})
+              def call(m, path, body=None, **params):
+                  h = {"Authorization": "Bearer " + tok()}
+                  if body is not None: h["Content-Type"] = "application/json"
+                  r = requests.request(m, API + path, headers=h, params=params,
+                                       data=None if body is None else json.dumps(body), timeout=180)
+                  d = r.json() if r.content else {}
+                  log("ASC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("ASC_ERR", json.dumps(d)[:700])
+                  return r.status_code, d
+              def getall(path, **params):
+                  out, url, first = [], path, True
+                  while url:
+                      if first:
+                          _, d = call("GET", url, **params); first = False
+                      else:
+                          rr = requests.get(url, headers={"Authorization": "Bearer " + tok()}, timeout=180)
+                          d = rr.json() if rr.status_code == 200 else {}
+                      out += d.get("data", []) if isinstance(d.get("data"), list) else []
+                      url = (d.get("links") or {}).get("next")
+                  return out
+              def upload_parts(ops, data):
+                  for op in ops or []:
+                      headers = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                      chunk = data[op["offset"]:op["offset"] + op["length"]]
+                      r = requests.request(op["method"], op["url"], data=chunk,
+                                           headers=headers, timeout=300)
+                      log("ASC upload part", r.status_code, len(chunk))
+                      if r.status_code >= 300:
+                          raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+
+              apps = getall("/v1/apps", **{"filter[bundleId]": PKG, "limit": 5})
+              app_id = apps[0]["id"] if apps else APP
+              log("ASC app", app_id, "expected", APP,
+                  "contentRights", apps[0]["attributes"].get("contentRightsDeclaration") if apps else None)
+              versions = getall(f"/v1/apps/{app_id}/appStoreVersions",
+                                **{"filter[platform]": "IOS", "limit": 50})
+              for v in versions:
+                  a = v["attributes"]
+                  log("ASC version", v["id"], a.get("versionString"), a.get("appStoreState"),
+                      "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              ver = next((v for v in versions if v["attributes"].get("versionString") == "1.0"),
+                         versions[0] if versions else None)
+              VER = ver["id"]
+              builds = getall("/v1/builds", **{"filter[app]": app_id, "limit": 20})
+              log("ASC builds on version", len(builds),
+                  [(b["attributes"].get("version"), b["attributes"].get("processingState")) for b in builds])
+              territories = [t["id"] for t in getall("/v1/territories", limit=200)]
+              log("ASC territories", len(territories))
+
+              infos = getall(f"/v1/apps/{app_id}/appInfos", limit=10)
+              for inf in infos:
+                  log("ASC appInfo", inf["id"], inf["attributes"].get("appStoreState"),
+                      json.dumps(inf.get("relationships") or {})[:400])
+              vlocs0 = getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)
+              for l in vlocs0:
+                  a = l["attributes"]
+                  log("ASC_BEFORE vloc", a.get("locale"), "descLen", len(a.get("description") or ""),
+                      "kw", repr(a.get("keywords")), "support", a.get("supportUrl"),
+                      "marketing", a.get("marketingUrl"), "promoLen", len(a.get("promotionalText") or ""),
+                      "whatsNewLen", len(a.get("whatsNew") or ""))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd0 = (d.get("data") or {}).get("attributes") or {}
+              log("ASC_BEFORE reviewDetail", bool(d.get("data")), "notesLen", len(rd0.get("notes") or ""),
+                  "demoRequired", rd0.get("demoAccountRequired"))
+              _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+              log("ASC_BEFORE availability", bool(d.get("data")),
+                  (d.get("data") or {}).get("id"))
+              iaps0 = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
+              for x in iaps0:
+                  log("ASC_BEFORE iap", x["id"], x["attributes"].get("productId"),
+                      x["attributes"].get("state"), x["attributes"].get("inAppPurchaseType"))
+
+              subs0 = getall(f"/v1/apps/{app_id}/subscriptionGroups", limit=50)
+              for g in subs0:
+                  log("ASC_BEFORE subGroup", g["id"], g["attributes"].get("referenceName"))
+                  for x in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions", limit=50):
+                      log("ASC_BEFORE subscription", x["id"], x["attributes"].get("productId"),
+                          x["attributes"].get("state"))
+              if APPLY:
+                  call("PATCH", f"/v1/appStoreVersions/{VER}",
+                       {"data": {"type": "appStoreVersions", "id": VER,
+                                 "attributes": {"copyright": "2026 RoidNet", "releaseType": "MANUAL"}}})
+                  call("PATCH", f"/v1/apps/{app_id}",
+                       {"data": {"type": "apps", "id": app_id,
+                                 "attributes": {"contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}})
+                  for inf in infos:
+                      call("PATCH", f"/v1/appInfos/{inf['id']}",
+                           {"data": {"type": "appInfos", "id": inf["id"], "relationships": {
+                               "primaryCategory": {"data": {"type": "appCategories", "id": "EDUCATION"}},
+                               "secondaryCategory": {"data": {"type": "appCategories", "id": "BUSINESS"}}}}})
+                      # age rating: all None / false
+                      st, d = call("GET", f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+                      decl = d.get("data")
+                      if decl:
+                          log("ASC ageRating before", json.dumps(decl["attributes"])[:600])
+                          # Truthful answers: ads yes, health/wellness topics yes,
+                          # mild medical information (self-help, disclaimer, when to
+                          # get medical help), everything else none/false.
+                          want = {"advertising": True, "healthOrWellnessTopics": False,
+                                  "medicalOrTreatmentInformation": "NONE",
+                                  "ageAssurance": False, "gambling": False, "lootBox": False,
+                                  "messagingAndChat": False, "parentalControls": False,
+                                  "sharedLocation": False, "socialMedia": False,
+                                  "socialMediaAgeRestricted": False,
+                                  "unrestrictedWebAccess": False, "userGeneratedContent": False}
+                          enum_none = ("alcoholTobaccoOrDrugUseOrReferences", "contests",
+                                       "datingAndRelationships", "gamblingSimulated",
+                                       "gunsOrOtherWeapons", "horrorOrFearThemes",
+                                       "matureOrSuggestiveThemes", "profanityOrCrudeHumor",
+                                       "sexualContentGraphicAndNudity", "sexualContentOrNudity",
+                                       "violenceCartoonOrFantasy", "violenceRealistic",
+                                       "violenceRealisticProlongedGraphicOrSadistic")
+                          for k in enum_none:
+                              want[k] = "NONE"
+                          attrs = {k: v for k, v in want.items() if k in decl["attributes"]}
+                          log("ASC ageRating patch attrs", attrs)
+                          for attempt in range(12):
+                              st, d = call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}",
+                                           {"data": {"type": "ageRatingDeclarations", "id": decl["id"],
+                                                     "attributes": attrs}})
+                              if st < 400:
+                                  break
+                              err = (d.get("errors") or [{}])[0]
+                              detail = err.get("detail") or ""
+                              import re as _re
+                              m = _re.search(r"attribute '([^']+)'\. Expected a (BOOLEAN|STRING)", detail)
+                              if not m:
+                                  break
+                              k, want_type = m.group(1), m.group(2)
+                              attrs[k] = False if want_type == "BOOLEAN" else "NONE"
+                              log("ASC ageRating type fix", k, want_type, attempt)
+                      locs = getall(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50)
+                      have = {l["attributes"].get("locale"): l for l in locs}
+                      for loc, t in TEXTS["apple"].items():
+                          attrs = {"name": t["name"], "subtitle": t["subtitle"],
+                                   "privacyPolicyUrl": PRIVACY}
+                          if loc in have:
+                              call("PATCH", f"/v1/appInfoLocalizations/{have[loc]['id']}",
+                                   {"data": {"type": "appInfoLocalizations", "id": have[loc]["id"],
+                                             "attributes": attrs}})
+                          else:
+                              call("POST", "/v1/appInfoLocalizations",
+                                   {"data": {"type": "appInfoLocalizations",
+                                             "attributes": dict(attrs, locale=loc),
+                                             "relationships": {"appInfo": {
+                                                 "data": {"type": "appInfos", "id": inf["id"]}}}}})
+                  vlocs = {l["attributes"].get("locale"): l for l in
+                           getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
+                  for loc, t in TEXTS["apple"].items():
+                      # whatsNew cannot be edited on a first 1.0 version (ASC 409
+                      # STATE_ERROR); the prepared text stays in the repo/report.
+                      attrs = {"description": t["description"], "keywords": t["keywords"],
+                               "promotionalText": t["promo"],
+                               "supportUrl": SITE, "marketingUrl": SITE}
+                      if loc in vlocs:
+                          call("PATCH", f"/v1/appStoreVersionLocalizations/{vlocs[loc]['id']}",
+                               {"data": {"type": "appStoreVersionLocalizations",
+                                         "id": vlocs[loc]["id"], "attributes": attrs}})
+                      else:
+                          call("POST", "/v1/appStoreVersionLocalizations",
+                               {"data": {"type": "appStoreVersionLocalizations",
+                                         "attributes": dict(attrs, locale=loc),
+                                         "relationships": {"appStoreVersion": {
+                                             "data": {"type": "appStoreVersions", "id": VER}}}}})
+                  # review detail
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  detail = d.get("data")
+                  contact = {"contactFirstName": "Muhammad", "contactLastName": "RoidNet",
+                             "contactPhone": PHONE, "contactEmail": EMAIL}
+                  if detail:
+                      cur = detail["attributes"]
+                      for k in contact:
+                          if cur.get(k):
+                              contact[k] = cur[k]
+                      call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}",
+                           {"data": {"type": "appStoreReviewDetails", "id": detail["id"],
+                                     "attributes": dict(contact, notes=TEXTS["review_notes"],
+                                                        demoAccountRequired=False)}})
+                  else:
+                      call("POST", "/v1/appStoreReviewDetails",
+                           {"data": {"type": "appStoreReviewDetails",
+                                     "attributes": dict(contact, notes=TEXTS["review_notes"],
+                                                        demoAccountRequired=False),
+                                     "relationships": {"appStoreVersion": {
+                                         "data": {"type": "appStoreVersions", "id": VER}}}}})
+                  # availability all territories
+                  _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+                  if not d.get("data"):
+                      inc, rel = [], []
+                      for i, t in enumerate(territories):
+                          tid = "${" + f"t{i}" + "}"
+                          inc.append({"type": "territoryAvailabilities", "id": tid,
+                                      "attributes": {"available": True, "preOrderEnabled": False},
+                                      "relationships": {"territory": {"data": {"type": "territories", "id": t}}}})
+                          rel.append({"type": "territoryAvailabilities", "id": tid})
+                      call("POST", "/v2/appAvailabilities",
+                           {"data": {"type": "appAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {"app": {"data": {"type": "apps", "id": app_id}},
+                                                       "territoryAvailabilities": {"data": rel}}},
+                            "included": inc})
+                  # free app price schedule
+                  st, d = call("GET", f"/v1/apps/{app_id}/appPriceSchedule")
+                  if st >= 400 or not d.get("data"):
+                      pts = getall(f"/v1/apps/{app_id}/appPricePoints",
+                                   **{"filter[territory]": "USA", "limit": 200})
+                      free = [p for p in pts if str(p["attributes"].get("customerPrice")) in ("0", "0.0", "0.00")]
+                      log("ASC app price points USA", len(pts), "free", len(free))
+                      if free:
+                          call("POST", "/v1/appPriceSchedules",
+                               {"data": {"type": "appPriceSchedules",
+                                         "relationships": {
+                                             "app": {"data": {"type": "apps", "id": app_id}},
+                                             "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                             "manualPrices": {"data": [{"type": "appPrices", "id": "${price1}"}]}}},
+                                "included": [{"type": "appPrices", "id": "${price1}",
+                                              "attributes": {"startDate": None},
+                                              "relationships": {
+                                                  "appPricePoint": {"data": {"type": "appPricePoints", "id": free[0]["id"]}},
+                                                  "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+
+              # ---- IAPs ----
+              def sets_readback(tag):
+                  summary = {}
+                  for loc, loc_id in sorted(vlocs.items()):
+                      for st_ in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50):
+                          dt = st_["attributes"].get("screenshotDisplayType")
+                          shots = getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots", limit=50)
+                          states = [(sh["attributes"].get("assetDeliveryState") or {}).get("state")
+                                    for sh in shots]
+                          dims = sorted({(sh["attributes"].get("imageAsset") or {}).get("width"),
+                                         } for sh in shots)
+                          summary[(loc, dt)] = (len(shots), states)
+                          log(tag, "set", loc, dt, st_["id"], "count", len(shots), "states", states)
+                      pls = getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements", limit=50)
+                      log(tag, "placements", loc,
+                          [(p["attributes"].get("placementType"), p["id"]) for p in pls])
+                  return summary
+
+              sets_readback("ASC_SETS")
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}")
+              a = d["data"]["attributes"]
+              log("ASC_AFTER version", a.get("versionString"), a.get("appStoreState"),
+                  "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              for inf in getall(f"/v1/apps/{app_id}/appInfos", limit=10,
+                                include="primaryCategory,secondaryCategory"):
+                  cats = {}
+                  for k in ("primaryCategory", "secondaryCategory"):
+                      cats[k] = ((inf.get("relationships") or {}).get(k) or {}).get("data")
+                  log("ASC_AFTER appInfo", inf["id"], "categories", cats)
+                  st, d = call("GET", f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+                  if d.get("data"):
+                      log("ASC_AFTER ageRating", json.dumps(d["data"]["attributes"])[:600])
+                  for l in getall(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50):
+                      at = l["attributes"]
+                      log("ASC_AFTER infoLoc", at.get("locale"), repr(at.get("name")),
+                          repr(at.get("subtitle")), at.get("privacyPolicyUrl"))
+              for l in getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50):
+                  at = l["attributes"]
+                  log("ASC_AFTER vloc", at.get("locale"), "descLen", len(at.get("description") or ""),
+                      "terms", "app-terms" in (at.get("description") or ""),
+                      "privacy", "app-privacy" in (at.get("description") or ""),
+                      "kwLen", len(at.get("keywords") or ""), repr(at.get("keywords")),
+                      "support", at.get("supportUrl"), "marketing", at.get("marketingUrl"),
+                      "promoLen", len(at.get("promotionalText") or ""),
+                      "whatsNewLen", len(at.get("whatsNew") or ""))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd = (d.get("data") or {}).get("attributes") or {}
+              log("ASC_AFTER review notesLen", len(rd.get("notes") or ""),
+                  "demoRequired", rd.get("demoAccountRequired"),
+                  "contactEmail", rd.get("contactEmail"))
+              _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+              if d.get("data"):
+                  tas = getall(f"/v2/appAvailabilities/{d['data']['id']}/territoryAvailabilities", limit=200)
+                  log("ASC_AFTER availability", d["data"]["id"], "territories", len(tas),
+                      "available", sum(1 for x in tas if x["attributes"].get("available")))
+              else:
+                  log("ASC_AFTER availability NONE")
+              st, d = call("GET", f"/v1/apps/{app_id}/appPriceSchedule",
+                           include="manualPrices,baseTerritory")
+              log("ASC_AFTER appPriceSchedule", st,
+                  [x["attributes"].get("customerPrice") for x in d.get("included", [])
+                   if x.get("type") == "appPricePoints"])
+              if d.get("data"):
+                  stp, dp = call("GET", f"/v1/appPriceSchedules/{d['data']['id']}/manualPrices",
+                                 include="appPricePoint,territory", limit=50)
+                  log("ASC_AFTER app manualPrices", stp,
+                      [x["attributes"].get("customerPrice") for x in dp.get("included", [])
+                       if x.get("type") == "appPricePoints"],
+                      "schedule", json.dumps(d.get("data"))[:500])
+              for x in getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50):
+                  at = x["attributes"]
+                  locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
+                  st, d = call("GET", f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule",
+                               include="manualPrices,baseTerritory")
+                  prices = [i["attributes"].get("customerPrice") for i in d.get("included", [])
+                            if i.get("type") == "inAppPurchasePricePoints"]
+                  if d.get("data"):
+                      stp, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                     include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"] or prices
+                      log("ASC_AFTER iap manualPrices", stp, prices)
+                  st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
+                  st3, d3 = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
+                  log("ASC_AFTER iap", at.get("productId"), x["id"], at.get("state"),
+                      "locs", [(l["attributes"].get("locale"), l["attributes"].get("name"))
+                               for l in locs],
+                      "prices", prices, "availability", st2, bool(d2.get("data")),
+                      "reviewShot", st3, bool(d3.get("data")),
+                      "reviewNote", bool(at.get("reviewNote")))
+
+
+          for name, fn in (("PLAY", play), ("ASC", asc)):
+              log(f"===== {name} =====")
+              try:
+                  fn()
+              except Exception:
+                  log(f"{name}_EXCEPTION")
+                  traceback.print_exc()
+          log("PMP_STORE_PREPARE_DONE", MODE)
+          PMP_EOF
+          python3 /tmp/pmp.py
