@@ -1,0 +1,237 @@
+name: Audit anxietytoolkit (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests pyjwt cryptography
+      - name: Play + ASC read-only audit
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          cat > /tmp/audit.py <<'PY'
+          import json, os, time
+          import requests, jwt
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG = 'com.roidnet.anxietytoolkit'
+
+          print('===== GOOGLE PLAY =====')
+          creds = service_account.Credentials.from_service_account_file(
+              'play-sa.json', scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          creds.refresh(Request())
+          H = {'Authorization': f'Bearer {creds.token}'}
+          B = f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
+          def pc(m, path, **kw):
+              r = requests.request(m, B + path, headers=H, timeout=120, **kw)
+              print('PLAY', m, path, r.status_code)
+              if r.status_code >= 400:
+                  print('PLAY_ERR', r.text[:800])
+              return r
+          r = pc('POST', '/edits', json={})
+          if r.status_code == 200:
+              eid = r.json()['id']
+              d = pc('GET', f'/edits/{eid}/details')
+              if d.status_code == 200:
+                  j = d.json()
+                  print('DETAILS defaultLanguage=', j.get('defaultLanguage'),
+                        'contactEmail=', j.get('contactEmail'),
+                        'contactWebsite=', j.get('contactWebsite'),
+                        'contactPhone=', j.get('contactPhone'))
+              listings = pc('GET', f'/edits/{eid}/listings').json().get('listings', []) \
+                  if True else []
+              print('LISTINGS_COUNT', len(listings))
+              for l in listings:
+                  print('LISTING', l.get('language'), repr(l.get('title')),
+                        'shortLen', len(l.get('shortDescription') or ''),
+                        'fullLen', len(l.get('fullDescription') or ''),
+                        'video', bool(l.get('video')))
+                  for typ in ['icon', 'featureGraphic', 'phoneScreenshots',
+                              'sevenInchScreenshots', 'tenInchScreenshots', 'tvBanner']:
+                      rr = requests.get(f'{B}/edits/{eid}/listings/{l["language"]}/{typ}',
+                                        headers=H, timeout=60)
+                      imgs = rr.json().get('images', []) if rr.status_code == 200 else []
+                      print('IMAGES', l['language'], typ, rr.status_code, len(imgs))
+              tracks = pc('GET', f'/edits/{eid}/tracks').json().get('tracks', [])
+              print('TRACKS_COUNT', len(tracks))
+              for t in tracks:
+                  for rel in t.get('releases', []):
+                      print('TRACK', t.get('track'), rel.get('status'),
+                            rel.get('versionCodes'), repr(rel.get('name')),
+                            'notes', [(n.get('language'), len(n.get('text') or ''))
+                                      for n in rel.get('releaseNotes', [])],
+                            'userFraction', rel.get('userFraction'))
+                  if not t.get('releases'):
+                      print('TRACK_EMPTY', t.get('track'))
+              bundles = pc('GET', f'/edits/{eid}/bundles').json().get('bundles', [])
+              print('BUNDLES', [(b.get('versionCode'), b.get('sha256', '')[:12]) for b in bundles])
+              apks = pc('GET', f'/edits/{eid}/apks').json().get('apks', [])
+              print('APKS', [a.get('versionCode') for a in apks])
+              pc('DELETE', f'/edits/{eid}')
+              print('EDIT_DELETED read-only')
+          def money(p):
+              if not p: return None
+              return f"{p.get('currencyCode')} {p.get('units')}.{int(p.get('nanos') or 0)//10000000:02d}"
+          subs = pc('GET', '/subscriptions')
+          if subs.status_code == 200:
+              ss = subs.json().get('subscriptions', [])
+              print('SUBS_COUNT', len(ss))
+              for x in ss:
+                  print('SUB', x.get('productId'), 'listings',
+                        [(l.get('languageCode'), l.get('title')) for l in x.get('listings', [])])
+                  for b in x.get('basePlans', []):
+                      regs = b.get('regionalConfigs') or []
+                      pick = {c.get('regionCode'): money(c.get('price')) for c in regs
+                              if c.get('regionCode') in ('US', 'TR', 'EG', 'SA', 'AE')}
+                      print(' BASEPLAN', b.get('basePlanId'), b.get('state'),
+                            'period', (b.get('autoRenewingBasePlanType') or {}).get('billingPeriodDuration')
+                            or b.get('prepaidBasePlanType'),
+                            'regions', len(regs), pick)
+                  for o in x.get('offers', []):
+                      print(' OFFER', o.get('offerId'), o.get('basePlanId'), o.get('state'))
+          otp = pc('GET', '/oneTimeProducts')
+          if otp.status_code == 200:
+              oo = otp.json().get('oneTimeProducts', [])
+              print('OTP_COUNT', len(oo))
+              for x in oo:
+                  print('OTP', x.get('productId'), 'listings',
+                        [(l.get('languageCode'), l.get('title')) for l in x.get('listings', [])])
+                  for o in x.get('purchaseOptions', []):
+                      regs = o.get('regionalPricingAndAvailabilityConfigs') or []
+                      pick = {c.get('regionCode'): money(c.get('price')) for c in regs
+                              if c.get('regionCode') in ('US', 'TR', 'EG', 'SA', 'AE')}
+                      print(' PURCHASE_OPTION', o.get('purchaseOptionId'), o.get('state'),
+                            'regions', len(regs), pick)
+          legacy = pc('GET', '/inappproducts')
+          if legacy.status_code == 200:
+              print('LEGACY_IAP', [(i.get('sku'), i.get('status'), i.get('purchaseType'))
+                                   for i in legacy.json().get('inappproduct', [])])
+
+          print('===== APPLE ASC =====')
+          API = 'https://api.appstoreconnect.apple.com'
+          def tok():
+              now = int(time.time())
+              return jwt.encode({'iss': 'b2ce6a35-e81a-49bf-8d70-71266b8ae739',
+                                 'iat': now, 'exp': now + 900, 'aud': 'appstoreconnect-v1'},
+                                os.environ['ASC_KEY_P8'].strip(), algorithm='ES256',
+                                headers={'kid': 'XNCL6YSP92', 'typ': 'JWT'})
+          def ac(path, **params):
+              r = requests.get(API + path, headers={'Authorization': 'Bearer ' + tok()},
+                               params=params, timeout=120)
+              print('ASC GET', path, r.status_code)
+              if r.status_code >= 400:
+                  print('ASC_ERR', r.text[:600])
+                  return {}
+              return r.json()
+          def all_(path, **params):
+              out, url, first = [], path, True
+              while url:
+                  if first:
+                      b = ac(url, **params); first = False
+                  else:
+                      rr = requests.get(url, headers={'Authorization': 'Bearer ' + tok()}, timeout=120)
+                      b = rr.json() if rr.status_code == 200 else {}
+                  out += b.get('data', []) if isinstance(b.get('data'), list) else []
+                  url = (b.get('links') or {}).get('next')
+              return out
+          apps = all_('/v1/apps', **{'filter[bundleId]': PKG, 'limit': 5})
+          print('ASC_APPS_COUNT', len(apps))
+          for a in apps:
+              print('ASC_APP', a['id'], a['attributes'].get('name'),
+                    a['attributes'].get('bundleId'), a['attributes'].get('sku'),
+                    a['attributes'].get('primaryLocale'))
+          bids = all_('/v1/bundleIds', **{'filter[identifier]': PKG, 'limit': 5})
+          print('BUNDLE_IDS', [(b['id'], b['attributes'].get('identifier'),
+                                b['attributes'].get('platform')) for b in bids])
+          if apps:
+              app = apps[0]['id']
+              for inf in all_(f'/v1/apps/{app}/appInfos', limit=10):
+                  print('APPINFO', inf['id'], inf['attributes'])
+                  for l in all_(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50):
+                      at = l['attributes']
+                      print('APPINFO_LOC', at.get('locale'), repr(at.get('name')),
+                            repr(at.get('subtitle')), 'privacy', at.get('privacyPolicyUrl'))
+              versions = all_(f'/v1/apps/{app}/appStoreVersions',
+                              **{'filter[platform]': 'IOS', 'limit': 50})
+              print('VERSIONS_COUNT', len(versions))
+              for v in versions:
+                  at = v['attributes']
+                  print('VERSION', v['id'], at.get('versionString'), at.get('appStoreState'),
+                        'releaseType', at.get('releaseType'), 'copyright', repr(at.get('copyright')),
+                        'created', at.get('createdDate'))
+                  bld = ac(f"/v1/appStoreVersions/{v['id']}/build").get('data')
+                  print(' VERSION_BUILD', (bld or {}).get('attributes', {}).get('version') if bld else None)
+                  rd = ac(f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail").get('data')
+                  print(' REVIEW_DETAIL', json.dumps((rd or {}).get('attributes'))[:600] if rd else None)
+                  for l in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations", limit=50):
+                      at2 = l['attributes']
+                      print(' LOC', at2.get('locale'), 'descLen', len(at2.get('description') or ''),
+                            'whatsNewLen', len(at2.get('whatsNew') or ''),
+                            'keywords', repr(at2.get('keywords')),
+                            'support', at2.get('supportUrl'), 'marketing', at2.get('marketingUrl'),
+                            'promoLen', len(at2.get('promotionalText') or ''))
+                      for s in all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50):
+                          shots = all_(f"/v1/appScreenshotSets/{s['id']}/appScreenshots", limit=50)
+                          print('  SHOTS', at2.get('locale'),
+                                s['attributes'].get('screenshotDisplayType'), len(shots))
+                      pl = ac(f"/v1/appStoreVersionLocalizations/{l['id']}/placements", limit=200)
+                      print('  PLACEMENTS', at2.get('locale'),
+                            [(p['attributes'].get('placementType')) for p in pl.get('data', [])])
+              builds = all_('/v1/builds', **{'filter[app]': app, 'limit': 20, 'sort': '-uploadedDate'})
+              print('BUILDS_COUNT', len(builds))
+              for b in builds[:10]:
+                  pre = ac(f"/v1/builds/{b['id']}/preReleaseVersion").get('data') or {}
+                  print('BUILD', (pre.get('attributes') or {}).get('version'),
+                        b['attributes'].get('version'), b['attributes'].get('processingState'),
+                        b['attributes'].get('uploadedDate'), 'expired', b['attributes'].get('expired'))
+              iaps = all_(f'/v1/apps/{app}/inAppPurchasesV2', limit=50)
+              print('IAPS_COUNT', len(iaps))
+              for i in iaps:
+                  at = i['attributes']
+                  print('IAP', i['id'], at.get('productId'), at.get('state'),
+                        at.get('inAppPurchaseType'), repr(at.get('name')))
+                  sched = ac(f"/v1/inAppPurchases/{i['id']}/iapPriceSchedule",
+                             include='manualPrices,baseTerritory')
+                  print(' IAP_PRICE_SCHED', json.dumps(sched)[:1200])
+              groups = all_(f'/v1/apps/{app}/subscriptionGroups', limit=20)
+              print('SUB_GROUPS_COUNT', len(groups))
+              for g in groups:
+                  print('SUB_GROUP', g['id'], g['attributes'])
+                  for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions", limit=50):
+                      at = s['attributes']
+                      print('SUB', s['id'], at.get('productId'), at.get('state'),
+                            at.get('subscriptionPeriod'), repr(at.get('name')))
+                      pr = ac(f"/v1/subscriptions/{s['id']}/prices",
+                              include='subscriptionPricePoint,territory', limit=200)
+                      inc = {x['id']: x for x in pr.get('included', [])}
+                      usa = []
+                      for p in pr.get('data', []):
+                          rel = p.get('relationships') or {}
+                          terr = ((rel.get('territory') or {}).get('data') or {}).get('id')
+                          if terr in ('USA', 'TUR', 'EGY', 'SAU'):
+                              pp = inc.get(((rel.get('subscriptionPricePoint') or {}).get('data') or {}).get('id'), {})
+                              usa.append((terr, (pp.get('attributes') or {}).get('customerPrice'),
+                                          p['attributes'].get('startDate')))
+                      print(' SUB_PRICES count', len(pr.get('data', [])), usa)
+              av = ac(f'/v1/apps/{app}/appAvailabilityV2').get('data')
+              print('AVAILABILITY', av['id'] if av else None)
+              if av:
+                  tas = all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities", limit=200)
+                  print('TERRITORIES', len(tas), 'available',
+                        sum(1 for x in tas if x['attributes'].get('available')))
+          print('AUDIT_DONE')
+          PY
+          python3 /tmp/audit.py
+      - name: AdMob read-only state
+        env:
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+        run: python3 .github/admob_state.py com.roidnet.anxietytoolkit
