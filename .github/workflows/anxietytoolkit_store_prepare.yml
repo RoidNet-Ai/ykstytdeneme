@@ -549,6 +549,12 @@ jobs:
                       # localizations in V2). Try creating a version; if that fails,
                       # delete the never-submitted legacy product and recreate in V2.
                       legacy = cur[0]["id"]
+                      for path in (f"/v1/inAppPurchases/{legacy}",
+                                   f"/v1/inAppPurchases/{legacy}/inAppPurchaseLocalizations",
+                                   f"/v2/inAppPurchases/{legacy}",
+                                   f"/v1/inAppPurchases/{legacy}/pricePoints"):
+                          stx, dx = call("GET", path, limit=20)
+                          log("ASC iap legacy diag", path, stx, json.dumps(dx)[:900])
                       st, d = call("POST", "/v1/inAppPurchaseVersions",
                                    {"data": {"type": "inAppPurchaseVersions",
                                              "relationships": {"inAppPurchase": {
