@@ -24,11 +24,11 @@ on:
       version_name:
         description: 'App Store version'
         required: false
-        default: '1.0.6'
+        default: '1.0.7'
       build_number:
         description: 'Build number (higher than any previous Apple build)'
         required: false
-        default: '14'
+        default: '15'
       ipa_run_id:
         description: 'store mode: apply run id to take the IPA artifact from'
         required: false
@@ -161,6 +161,19 @@ jobs:
           profiles=all_('/v1/profiles',limit=200,**{'filter[profileType]':'IOS_APP_STORE'})
           mine=[p for p in profiles if p['attributes'].get('name')==os.environ['PROFILE_NAME']]
           print('PROFILE_MINE',[(p['id'],p['attributes'].get('profileState'),p['attributes'].get('expirationDate')) for p in mine])
+          bids=all_('/v1/bundleIds',**{'filter[identifier]':BUNDLE,'limit':5})
+          for bid in bids:
+              caps=all_(f"/v1/bundleIds/{bid['id']}/bundleIdCapabilities",limit=50)
+              print('BUNDLE_CAPABILITIES',bid['id'],[(c['attributes'].get('capabilityType'),c['attributes'].get('settings')) for c in caps])
+          import base64 as _b64, plistlib as _pl, re as _re
+          for p in mine:
+              raw=_b64.b64decode(p['attributes'].get('profileContent') or '')
+              m=_re.search(rb'<\?xml.*?</plist>',raw,_re.S)
+              if m:
+                  prof=_pl.loads(m.group(0))
+                  print('PROFILE_ENTITLEMENTS',sorted((prof.get('Entitlements') or {}).keys()))
+                  print('PROFILE_APS', (prof.get('Entitlements') or {}).get('aps-environment'))
+                  print('PROFILE_IAP', (prof.get('Entitlements') or {}).get('com.apple.developer.in-app-purchase'))
           print('STATE DONE')
           PY
           python3 /tmp/asc_state_host.py
@@ -300,6 +313,32 @@ jobs:
           </dict></plist>
           PL
 
+      - name: Validate PrivacyInfo and entitlements (fail closed)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          plutil -lint ios/Runner/PrivacyInfo.xcprivacy
+          plutil -lint ios/Runner/Runner.entitlements
+          python3 - <<'PY'
+          import plistlib
+          with open('ios/Runner/PrivacyInfo.xcprivacy','rb') as fh: privacy=plistlib.load(fh)
+          for entry in privacy.get('NSPrivacyAccessedAPITypes',[]):
+              reasons=entry.get('NSPrivacyAccessedAPITypeReasons')
+              assert reasons, ('missing NSPrivacyAccessedAPITypeReasons',entry)
+              print('PRIVACY_API',entry.get('NSPrivacyAccessedAPIType'),reasons)
+          disk=[e for e in privacy.get('NSPrivacyAccessedAPITypes',[]) if e.get('NSPrivacyAccessedAPIType')=='NSPrivacyAccessedAPICategoryDiskSpace']
+          assert disk and disk[0].get('NSPrivacyAccessedAPITypeReasons')==['E174.1'], disk
+          print('PRIVACYINFO_VALID DiskSpace reasons E174.1')
+          with open('ios/Runner/Runner.entitlements','rb') as fh: ent=plistlib.load(fh)
+          print('ENTITLEMENTS_FILE',sorted(ent.keys()),ent)
+          assert ent, 'Runner.entitlements is empty'
+          pbx=open('ios/Runner.xcodeproj/project.pbxproj').read()
+          assert pbx.count('CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;')>=3, 'CODE_SIGN_ENTITLEMENTS missing on Runner configs'
+          assert 'allowProvisioningUpdates' not in pbx
+          print('ENTITLEMENTS_WIRED CODE_SIGN_ENTITLEMENTS x3, no allowProvisioningUpdates')
+          PY
+          grep -R "allowProvisioningUpdates" .github/workflows/ios-build.yml && exit 1 || echo "no allowProvisioningUpdates in ios-build.yml"
+
       - name: Build IPA (archive + export, manual signing)
         if: ${{ inputs.mode == 'apply' }}
         working-directory: app
@@ -326,6 +365,12 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "$VERSION"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = "$BUILD_NUMBER"
           codesign -dv "$APP" 2>&1 | grep -E 'Authority|TeamIdentifier|Identifier' || true
+          echo "--- signed entitlements ---"
+          codesign -d --entitlements :- "$APP" 2>/dev/null || codesign -d --entitlements - "$APP"
+          echo "--- PrivacyInfo inside app ---"
+          ls -la "$APP/PrivacyInfo.xcprivacy"
+          plutil -lint "$APP/PrivacyInfo.xcprivacy"
+          plutil -p "$APP/PrivacyInfo.xcprivacy" | grep -A2 DiskSpace
 
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.mode == 'apply' }}
