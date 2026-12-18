@@ -575,10 +575,10 @@ jobs:
                       if locale in META:
                           m=META[locale]
                           try:
-                              call('PATCH',f"/v1/appStoreVersionLocalizations/{loc['id']}",{'data':{'type':'appStoreVersionLocalizations','id':loc['id'],'attributes':{'description':m['description'],'promotionalText':m['promotionalText'][:170]}}})
-                              print('LIVE_PATCH ok',locale)
+                              call('PATCH',f"/v1/appStoreVersionLocalizations/{loc['id']}",{'data':{'type':'appStoreVersionLocalizations','id':loc['id'],'attributes':{'promotionalText':m['promotionalText'][:170]}}})
+                              print('LIVE_PROMO_PATCH ok',locale)
                           except SystemExit:
-                              print('LIVE_PATCH failed',locale)
+                              print('LIVE_PROMO_PATCH failed',locale)
                   break
           # independent read-back: draft + live localizations, appInfo, screenshot counts
           for v in versions[:2]:
