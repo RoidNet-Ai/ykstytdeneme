@@ -205,6 +205,8 @@ def play_apply(token):
         conv = play_convert(token, usd)
         if not conv:
             continue
+        regions_version = (conv.get("regionVersion") or {}).get("version")
+        print("PLAY_REGIONS_VERSION", pid, regions_version)
         regional = conv.get("convertedRegionPrices", {})
         eur = (conv.get("convertedOtherRegionsPrice", {})
                .get("eurPrice", money(usd)))
@@ -242,7 +244,9 @@ def play_apply(token):
             st, data = http(
                 "PATCH",
                 f"{PLAY_BASE}/applications/{PKG}/subscriptions/{pid}"
-                "?updateMask=listings,basePlans", token, body)
+                "?updateMask=listings,basePlans"
+                f"&regionsVersion.version={regions_version}",
+                token, body)
             print("PLAY_SUB_PATCH", pid, st,
                   json.dumps(data)[:400] if st >= 400 else "ok")
             continue
@@ -265,7 +269,8 @@ def play_apply(token):
         st, data = http(
             "POST",
             f"{PLAY_BASE}/applications/{PKG}/subscriptions"
-            f"?productId={pid}",
+            f"?productId={pid}"
+            f"&regionsVersion.version={regions_version}",
             token, body)
         print("PLAY_SUB_CREATE", pid, st,
               json.dumps(data)[:400] if st >= 400 else "ok")
@@ -569,9 +574,11 @@ def asc_apply(token, aid):
         elif usa != usd:
             scheduled = [d for d, price in future if price == usd]
             if scheduled:
-                print("ASC_PRICE_CHANGE_ALREADY_SCHEDULED", pid, future)
-                asc_set_price(token, sid, usd, start_date=scheduled[0],
-                              skip_usa=True)
+                print("ASC_PRICE_CHANGE_ALREADY_SCHEDULED", pid, future,
+                      "rows", _rows)
+                if _rows < 300:
+                    asc_set_price(token, sid, usd,
+                                  start_date=scheduled[0], skip_usa=True)
             else:
                 # Price decrease to unify with Play: schedule from tomorrow;
                 # existing subscribers move at their next renewal after it.
