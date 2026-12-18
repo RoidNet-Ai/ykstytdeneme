@@ -496,6 +496,14 @@ jobs:
                       else:
                           vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
                           log("ASC iap versions", iid, [(v["id"], v["attributes"].get("state")) for v in vers])
+                          if not vers:
+                              st, vd = call("POST", "/v2/inAppPurchaseVersions",
+                                            {"data": {"type": "inAppPurchaseVersions",
+                                                      "relationships": {"inAppPurchase": {
+                                                          "data": {"type": "inAppPurchases", "id": iid}}}}})
+                              log("ASC iap version create", st)
+                              if st < 400 and vd.get("data"):
+                                  vers = [vd["data"]]
                           if vers:
                               call("POST", "/v2/inAppPurchaseLocalizations",
                                    {"data": {"type": "inAppPurchaseLocalizations",
@@ -504,11 +512,14 @@ jobs:
                                                  "data": {"type": "inAppPurchaseVersions", "id": vers[0]["id"]}}}}})
                   # price schedule
                   st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
-                               include="manualPrices,manualPrices.inAppPurchasePricePoint,baseTerritory")
+                               include="manualPrices,baseTerritory")
                   need = True
                   if st < 400 and d.get("data"):
-                      prices = [x["attributes"].get("customerPrice") for x in d.get("included", [])
-                                if x.get("type") == "inAppPurchasePricePoints"]
+                      prices = []
+                      for mp in [x for x in d.get("included", []) if x.get("type") == "inAppPurchasePrices"]:
+                          _, pp = call("GET", f"/v1/inAppPurchasePrices/{mp['id']}/inAppPurchasePricePoint")
+                          if pp.get("data"):
+                              prices.append(pp["data"]["attributes"].get("customerPrice"))
                       log("ASC iap price schedule exists", product_id, "customerPrices", prices)
                       need = not any(abs(float(x) - target) < 0.001 for x in prices if x)
                   if need:
@@ -728,6 +739,10 @@ jobs:
               offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
               for o in offerings:
                   pkgs = items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100")
+                  for x in pkgs:
+                      pps = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log("RC_AFTER package products", o.get("lookup_key"), x.get("lookup_key"),
+                          [(y.get("store_identifier") or y.get("product_id") or y.get("id")) for y in pps])
                   log("RC_AFTER offering", o.get("lookup_key"), "current", o.get("is_current"),
                       [(x.get("lookup_key"),
                         [pp.get("product_id") or pp.get("id") for pp in (x.get("products") or {}).get("items", [])]
