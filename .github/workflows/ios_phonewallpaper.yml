@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, build, metadata, apply, submit, withdraw, reupload]}
-      version_name: {description: 'Version name', required: false, default: '2.0.13'}
-      build_number: {description: 'Build number', required: false, default: '1041'}
+      version_name: {description: 'Version name', required: false, default: '2.0.15'}
+      build_number: {description: 'Build number', required: false, default: '1044'}
 permissions: {contents: read}
 env:
   BUNDLE_ID: com.roidnet.phonewallpaper
@@ -24,7 +24,7 @@ jobs:
         if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         uses: actions/checkout@v4
         with:
-          repository: RoidNet-Projects/phonewallpaper-opnecode
+          repository: RoidNet-Projects/phonewallpaper
           path: pw
       - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests
       - name: ASC state / ensure version+profile
@@ -277,6 +277,28 @@ jobs:
           # version from inputs
           sed -i '' "s/^version: .*/version: ${{ inputs.version_name }}+${{ inputs.build_number }}/" pubspec.yaml
           grep '^version:' pubspec.yaml
+      - name: Guard iOS source (PrivacyInfo/manual signing)
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
+        working-directory: pw
+        run: |
+          python3 - <<'PY'
+          import plistlib,sys
+          for f in ['ios/Runner/PrivacyInfo.xcprivacy','ios/Runner/Runner.entitlements','ios/Runner/Info.plist','ios/Runner/GoogleService-Info.plist']:
+              plistlib.load(open(f,'rb')); print('plist ok',f)
+          pbx=open('ios/Runner.xcodeproj/project.pbxproj').read()
+          checks={
+           'no Automatic signing':'CODE_SIGN_STYLE = Automatic' not in pbx,
+           'manual signing':'CODE_SIGN_STYLE = Manual' in pbx,
+           'pinned profile':'com.roidnet.phonewallpaper appstore ci' in pbx,
+           'entitlements linked':'CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;' in pbx,
+           'PrivacyInfo in Resources':'PrivacyInfo.xcprivacy in Resources' in pbx,
+           'GoogleService in Resources':'GoogleService-Info.plist in Resources' in pbx,
+           'iOS 15 target':'IPHONEOS_DEPLOYMENT_TARGET = 15.0;' in pbx,
+          }
+          print(checks)
+          if not all(checks.values()): sys.exit('iOS source guard failed')
+          PY
+          ! grep -R "allowProvisioningUpdates" .github ios || { echo 'automatic signing flag found'; exit 1; }
       - uses: subosito/flutter-action@v2
         if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         with: {channel: stable, cache: true}
@@ -292,6 +314,12 @@ jobs:
           flutter pub get
           flutter build ipa --release --export-options-plist=ExportOptions.plist
           ls -la build/ios/ipa/
+          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          unzip -l "$IPA" | grep -E 'Payload/Runner.app/(PrivacyInfo.xcprivacy|GoogleService-Info.plist|Info.plist)$'
+          rm -rf /tmp/pw-ipa && mkdir /tmp/pw-ipa && unzip -q "$IPA" -d /tmp/pw-ipa
+          plutil -lint /tmp/pw-ipa/Payload/Runner.app/PrivacyInfo.xcprivacy
+          plutil -p /tmp/pw-ipa/Payload/Runner.app/Info.plist | grep -E 'CFBundleDisplayName|CFBundleShortVersionString|CFBundleVersion'
+          codesign -d --entitlements :- /tmp/pw-ipa/Payload/Runner.app 2>/dev/null | head -40 || true
       - uses: actions/upload-artifact@v4
         if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         with: {name: pw-ipa, path: pw/build/ios/ipa/*.ipa, retention-days: 7}
@@ -412,7 +440,7 @@ jobs:
               desc=patch.get('description') or a.get('description') or ''
               if desc and 'roidnet.com/links/app-terms.html' not in desc:
                   patch['description']=desc.rstrip()+'\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
-              patch['whatsNew']='- إصلاح حفظ الخلفية في المعرض وتعيينها\n- تحسين الثبات وسرعة فتح التطبيق\n- إصلاحات عامة وتحسين الأداء' if locale.startswith('ar') else '- Fixed saving wallpapers to your photo library\n- Faster, more stable app startup\n- General fixes and performance improvements'
+              patch['whatsNew']='- إصلاح حفظ الخلفية ومشاركتها\n- اشتراك مميز أوضح مع عرض خصم حقيقي واستعادة الشراء\n- تحسين الثبات والأداء' if locale.startswith('ar') else '- Fixed wallpaper saving and sharing\n- Clearer Premium subscription with a real discount offer and restore\n- Stability and performance improvements'
               call('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
               print('LOC patched',locale,sorted(patch))
               sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
@@ -464,13 +492,12 @@ jobs:
           call('PATCH',f'/v1/appStoreVersions/{vid}',{'data':{'type':'appStoreVersions','id':vid,'attributes':{'copyright':'2026 RoidNet','releaseType':'MANUAL'}}})
           print('VERSION copyright/manual patched')
           # review notes
-          notes=("Luxury Phone Wallpapers 4K is a wallpaper app in English and Arabic: browse wallpapers by category, preview a wallpaper full screen or in a phone frame, save it to the photo library, share it, and mark favorites. "
-                 "Audience: anyone who wants an elegant phone wallpaper. No account or sign-in is needed; all main features are reachable from the home screen. "
-                 "Free wallpapers are open immediately. Some wallpapers are premium: tapping Save on a premium wallpaper without a subscription shows a message, and the Premium card in Settings offers the monthly subscription phonewallpaper.mo and the yearly subscription phonewallpaper.yr, which unlock all premium wallpapers. Restore Purchases is in Settings. "
-                 "On iOS, Set Wallpaper saves the image to the photo library and the app tells the user to set it from Settings, because iOS does not let apps set the wallpaper directly. Photo library access is requested only when saving. "
-                 "External services: Firebase Analytics and Firebase Messaging for app analytics and notifications, Cloudinary image hosting for the wallpaper images, and Apple In-App Purchase. This build contains no third-party advertising SDK, shows no ads, and shows no App Tracking Transparency prompt. "
-                 "No regional differences; the app works the same in all territories. No regulated industry content and no protected third-party material; wallpapers are provided by the developer. "
-                 "This update fixes saving wallpapers to the photo library and improves startup stability.")
+          notes=("Luxury Phone Wallpapers 4K is a wallpaper app in English and Arabic. Browse categories, preview a wallpaper full screen or in a phone frame, save it to Photos, share it, and keep favorites. Audience: anyone who wants an elegant phone wallpaper. No account or sign-in is needed.\n\n"
+                 "Free wallpapers open immediately. Premium wallpapers are marked and locked for non-subscribers. Open Settings > Premium, or tap a premium wallpaper, to see the paywall. Closing the first paywall shows the real discount offer; closing the discount offer returns to the app. Restore Purchases is in Settings.\n\n"
+                 "Subscriptions in the Premium Access group: phonewallpaper.mo monthly USD 1.99, phonewallpaper.yr yearly USD 14.99, phonewallpaper.mo.discount monthly USD 0.99, and phonewallpaper.yr.discount yearly USD 9.99. Each unlocks all premium wallpapers and removes ads while active. RevenueCat verifies entitlement, renewal, expiry and restore. A rewarded ad can temporarily unlock one selected premium wallpaper; it does not grant Premium.\n\n"
+                 "Ads: Google AdMob banner, interstitial, app-open, native and rewarded ads may appear for free users. App Tracking Transparency is requested before personalized advertising; if the user declines, ads are non-personalized. Premium removes ads.\n\n"
+                 "On iOS, Save writes the image to Photos after permission. iOS does not allow apps to set wallpaper directly, so the app tells the user to choose the saved image in Settings or Photos.\n\n"
+                 "External services: Cloudflare hosts the wallpaper catalog/images and download/favorite counters for trending; Firebase Analytics and Crashlytics; Google AdMob; RevenueCat and Apple In-App Purchase. No regional feature differences. No regulated content and no protected third-party material; wallpapers are provided by the developer. This is a general phone-wallpaper app, distinct from the developer's themed wallpaper apps by its broad categories, Arabic/English interface, favorites, trending and premium catalog.")
           rd=call('GET',f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
           if rd:
               attrs=dict(rd['attributes']); attrs['notes']=notes
@@ -552,6 +579,49 @@ jobs:
                   print('SUB_GROUP_VERSIONS',[(x['id'],x['attributes'].get('state')) for x in gvs])
               except SystemExit:
                   print('SUB_GROUP_VERSIONS query failed')
+          # Discount products: copy the existing approved monthly review screenshot if missing.
+          # This reuses an existing store asset; new store images remain Omar's task (musa #20).
+          def raw_call(m,path,body=None):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,data=None if body is None else json.dumps(body),timeout=120)
+              print('RAW',m,path,r.status_code)
+              if r.status_code>=300: print(r.text[:1200])
+              return r.status_code,(r.json() if r.content else {})
+          all_subs=[]
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              all_subs += all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50)
+          source_shot=None
+          for s_ in all_subs:
+              if s_['attributes'].get('productId')=='phonewallpaper.mo':
+                  _,d=raw_call('GET',f"/v1/subscriptions/{s_['id']}/appStoreReviewScreenshot")
+                  source_shot=d.get('data')
+          print('SOURCE_REVIEW_SHOT',bool(source_shot))
+          if source_shot:
+              asset=source_shot['attributes'].get('imageAsset') or {}
+              tpl=asset.get('templateUrl'); w=asset.get('width'); h=asset.get('height')
+              if tpl and w and h:
+                  data=requests.get(tpl.replace('{w}',str(w)).replace('{h}',str(h)).replace('{f}','png'),timeout=120).content
+                  for s_ in all_subs:
+                      pid=s_['attributes'].get('productId')
+                      _,d=raw_call('GET',f"/v1/subscriptions/{s_['id']}/appStoreReviewScreenshot")
+                      print('REVIEW_SHOT',pid,bool(d.get('data')),s_['attributes'].get('state'))
+                      if d.get('data'): continue
+                      st,d=raw_call('POST','/v1/subscriptionAppStoreReviewScreenshots',{'data':{'type':'subscriptionAppStoreReviewScreenshots','attributes':{'fileName':'premium-review.png','fileSize':len(data)},'relationships':{'subscription':{'data':{'type':'subscriptions','id':s_['id']}}}}})
+                      if st>=300: continue
+                      shot=d['data']
+                      for op in shot['attributes'].get('uploadOperations',[]):
+                          chunk=data[op['offset']:op['offset']+op['length']]
+                          hdrs={x['name']:x['value'] for x in op.get('requestHeaders',[])}
+                          r=requests.request(op['method'],op['url'],headers=hdrs,data=chunk,timeout=300)
+                          print('REVIEW_SHOT part',pid,r.status_code); assert r.status_code<300
+                      raw_call('PATCH',f"/v1/subscriptionAppStoreReviewScreenshots/{shot['id']}",{'data':{'type':'subscriptionAppStoreReviewScreenshots','id':shot['id'],'attributes':{'uploaded':True}}})
+                      _,d=raw_call('GET',f"/v1/subscriptions/{s_['id']}/appStoreReviewScreenshot")
+                      print('REVIEW_SHOT readback',pid,bool(d.get('data')))
+          # Final product/group/version read-back before submit
+          for s_ in all_subs:
+              fresh=call('GET',f"/v1/subscriptions/{s_['id']}")['data']
+              print('PRODUCT_FINAL',fresh['attributes'].get('productId'),fresh['attributes'].get('state'))
           # availability read-back (175 expected; already verified in state)
           av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
           if av:
