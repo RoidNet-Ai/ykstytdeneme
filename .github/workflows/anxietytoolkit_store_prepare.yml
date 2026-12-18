@@ -538,6 +538,12 @@ jobs:
               def ensure_iap(product_id, ref_name, target, names):
                   iaps = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
                   cur = [x for x in iaps if x["attributes"].get("productId") == product_id]
+                  if not cur:
+                      v1 = getall(f"/v1/apps/{app_id}/inAppPurchases", limit=50)
+                      cur = [x for x in v1 if x["attributes"].get("productId") == product_id]
+                      if cur:
+                          log("ASC iap found via v1 list", product_id, cur[0]["id"],
+                              cur[0]["attributes"].get("state"))
                   if cur:
                       iid = cur[0]["id"]
                       log("ASC iap exists", product_id, iid, cur[0]["attributes"].get("state"))
@@ -801,8 +807,12 @@ jobs:
               a = d["data"]["attributes"]
               log("ASC_AFTER version", a.get("versionString"), a.get("appStoreState"),
                   "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
-              for inf in getall(f"/v1/apps/{app_id}/appInfos", limit=10):
-                  log("ASC_AFTER appInfo", inf["id"], json.dumps(inf.get("relationships") or {})[:500])
+              for inf in getall(f"/v1/apps/{app_id}/appInfos", limit=10,
+                                include="primaryCategory,secondaryCategory"):
+                  cats = {}
+                  for k in ("primaryCategory", "secondaryCategory"):
+                      cats[k] = ((inf.get("relationships") or {}).get(k) or {}).get("data")
+                  log("ASC_AFTER appInfo", inf["id"], "categories", cats)
                   st, d = call("GET", f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
                   if d.get("data"):
                       log("ASC_AFTER ageRating", json.dumps(d["data"]["attributes"])[:600])
@@ -841,7 +851,8 @@ jobs:
                                  include="appPricePoint,territory", limit=50)
                   log("ASC_AFTER app manualPrices", stp,
                       [x["attributes"].get("customerPrice") for x in dp.get("included", [])
-                       if x.get("type") == "appPricePoints"])
+                       if x.get("type") == "appPricePoints"],
+                      "schedule", json.dumps(d.get("data"))[:500])
               for x in getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50):
                   at = x["attributes"]
                   locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
