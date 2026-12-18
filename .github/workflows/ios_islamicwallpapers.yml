@@ -16,11 +16,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'state, apply, store, submit or verify'
+        description: 'state, capabilities, apply, store, submit or verify'
         required: true
         default: 'state'
         type: choice
-        options: [state, apply, store, submit, verify]
+        options: [state, capabilities, apply, store, submit, verify]
       version_name:
         description: 'App Store version'
         required: false
@@ -177,6 +177,79 @@ jobs:
           print('STATE DONE')
           PY
           python3 /tmp/asc_state_host.py
+
+      - name: Enable bundle capabilities and regenerate profile (pinned cert, no cert changes)
+        if: ${{ inputs.mode == 'capabilities' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cat > /tmp/asc_caps.py <<'PY'
+          import os, json, time, base64, plistlib, re
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params or None,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code,flush=True)
+              if r.status_code>=300: print(r.text[:1500])
+              return r.status_code,(r.json() if r.content else {})
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  if first:
+                      st,b=call('GET',url,**params); first=False
+                  else:
+                      b=requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          bids=all_('/v1/bundleIds',**{'filter[identifier]':os.environ['BUNDLE_ID'],'limit':5})
+          assert bids, 'bundle id not found'
+          bid=bids[0]['id']; print('BUNDLE_ID_RECORD',bid)
+          caps=all_(f'/v1/bundleIds/{bid}/bundleIdCapabilities',limit=50)
+          have={c['attributes'].get('capabilityType') for c in caps}
+          print('CAPABILITIES_BEFORE',sorted(have))
+          for want in ('PUSH_NOTIFICATIONS','IN_APP_PURCHASE'):
+              if want in have:
+                  print('CAPABILITY_ALREADY',want); continue
+              st,b=call('POST','/v1/bundleIdCapabilities',{'data':{'type':'bundleIdCapabilities','attributes':{'capabilityType':want},'relationships':{'bundleId':{'data':{'type':'bundleIds','id':bid}}}}})
+              print('CAPABILITY_ENABLE',want,st)
+              assert st in (200,201), (want,st)
+          caps=all_(f'/v1/bundleIds/{bid}/bundleIdCapabilities',limit=50)
+          print('CAPABILITIES_AFTER',sorted(c['attributes'].get('capabilityType') for c in caps))
+          # Regenerate the app-store profile so its entitlements include the
+          # capabilities. Same name, same pinned distribution certificate.
+          # No certificate is created or revoked.
+          profs=all_('/v1/profiles',limit=200,**{'filter[profileType]':'IOS_APP_STORE','include':'bundleId'})
+          mine=[]
+          for p in profs:
+              rel=((p.get('relationships') or {}).get('bundleId') or {}).get('data') or {}
+              if rel.get('id')==bid and p['attributes'].get('name')==os.environ['PROFILE_NAME']:
+                  mine.append(p)
+          for p in mine:
+              st,b=call('DELETE',f"/v1/profiles/{p['id']}")
+              print('PROFILE_DELETE',p['id'],st)
+              assert st in (200,204), st
+          body={'data':{'type':'profiles','attributes':{'name':os.environ['PROFILE_NAME'],'profileType':'IOS_APP_STORE'},'relationships':{'bundleId':{'data':{'type':'bundleIds','id':bid}},'certificates':{'data':[{'type':'certificates','id':os.environ['PINNED_CERT_ID']}]}}}}
+          st,b=call('POST','/v1/profiles',body)
+          print('PROFILE_CREATE',st)
+          assert st in (200,201), st
+          prof=b['data']
+          raw=base64.b64decode(prof['attributes']['profileContent'])
+          m=re.search(rb'<\?xml.*?</plist>',raw,re.S)
+          parsed=plistlib.loads(m.group(0))
+          ent=parsed.get('Entitlements') or {}
+          print('PROFILE_NEW',prof['id'],prof['attributes'].get('profileState'),prof['attributes'].get('expirationDate'))
+          print('PROFILE_ENTITLEMENTS',sorted(ent.keys()))
+          print('PROFILE_APS',ent.get('aps-environment'))
+          print('PROFILE_IAP',ent.get('com.apple.developer.in-app-purchase'))
+          assert ent.get('aps-environment')=='production', ent
+          print('CAPABILITIES DONE')
+          PY
+          python3 /tmp/asc_caps.py
 
       # ---------- apply: build ----------
       - uses: subosito/flutter-action@v2
