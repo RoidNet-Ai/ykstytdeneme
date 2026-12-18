@@ -353,7 +353,7 @@ jobs:
               ver = next((v for v in versions if v["attributes"].get("versionString") == "1.0"),
                          versions[0] if versions else None)
               VER = ver["id"]
-              builds = getall(f"/v1/appStoreVersions/{VER}/builds", limit=20)
+              builds = getall("/v1/builds", **{"filter[app]": app_id, "limit": 20})
               log("ASC builds on version", len(builds),
                   [(b["attributes"].get("version"), b["attributes"].get("processingState")) for b in builds])
               territories = [t["id"] for t in getall("/v1/territories", limit=200)]
@@ -399,12 +399,27 @@ jobs:
                       decl = d.get("data")
                       if decl:
                           log("ASC ageRating before", json.dumps(decl["attributes"])[:600])
-                          attrs = {}
-                          for k, v in decl["attributes"].items():
-                              if isinstance(v, bool):
-                                  attrs[k] = False
-                              elif isinstance(v, str) and v in ("NONE", "INFREQUENT_OR_MILD", "FREQUENT_OR_INTENSE"):
-                                  attrs[k] = "NONE"
+                          # Truthful answers: ads yes, health/wellness topics yes,
+                          # mild medical information (self-help, disclaimer, when to
+                          # get medical help), everything else none/false.
+                          want = {"advertising": True, "healthOrWellnessTopics": True,
+                                  "medicalOrTreatmentInformation": "INFREQUENT_OR_MILD",
+                                  "ageAssurance": False, "gambling": False, "lootBox": False,
+                                  "messagingAndChat": False, "parentalControls": False,
+                                  "sharedLocation": False, "socialMedia": False,
+                                  "socialMediaAgeRestricted": False,
+                                  "unrestrictedWebAccess": False, "userGeneratedContent": False}
+                          enum_none = ("alcoholTobaccoOrDrugUseOrReferences", "contests",
+                                       "datingAndRelationships", "gamblingSimulated",
+                                       "gunsOrOtherWeapons", "horrorOrFearThemes",
+                                       "matureOrSuggestiveThemes", "profanityOrCrudeHumor",
+                                       "sexualContentGraphicAndNudity", "sexualContentOrNudity",
+                                       "violenceCartoonOrFantasy", "violenceRealistic",
+                                       "violenceRealisticProlongedGraphicOrSadistic")
+                          for k in enum_none:
+                              want[k] = "NONE"
+                          attrs = {k: v for k, v in want.items() if k in decl["attributes"]}
+                          log("ASC ageRating patch attrs", attrs)
                           if attrs:
                               call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}",
                                    {"data": {"type": "ageRatingDeclarations", "id": decl["id"],
@@ -565,7 +580,7 @@ jobs:
                                                  {"type": "territories", "id": t} for t in territories]}}}})
                       # price schedule
                       st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
-                                   include="manualPrices,manualPrices.inAppPurchasePricePoint,baseTerritory")
+                                   include="manualPrices,baseTerritory")
                       need = True
                       if st < 400 and d.get("data"):
                           prices = [x["attributes"].get("customerPrice") for x in d.get("included", [])
@@ -796,7 +811,7 @@ jobs:
               else:
                   log("ASC_AFTER availability NONE")
               st, d = call("GET", f"/v1/apps/{app_id}/appPriceSchedule",
-                           include="manualPrices,manualPrices.appPricePoint,baseTerritory")
+                           include="manualPrices,baseTerritory")
               log("ASC_AFTER appPriceSchedule", st,
                   [x["attributes"].get("customerPrice") for x in d.get("included", [])
                    if x.get("type") == "appPricePoints"])
@@ -804,7 +819,7 @@ jobs:
                   at = x["attributes"]
                   locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
                   st, d = call("GET", f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule",
-                               include="manualPrices,manualPrices.inAppPurchasePricePoint,baseTerritory")
+                               include="manualPrices,baseTerritory")
                   prices = [i["attributes"].get("customerPrice") for i in d.get("included", [])
                             if i.get("type") == "inAppPurchasePricePoints"]
                   st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
@@ -981,9 +996,11 @@ jobs:
                   detail = []
                   for x in pkgs:
                       attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log("RC_AFTER package products raw", o.get("lookup_key"), x.get("lookup_key"),
+                          json.dumps(attached)[:800])
                       detail.append((x.get("lookup_key"), x["id"],
-                                     [prod_by_id.get(pp.get("product_id") or pp.get("id"),
-                                                     pp.get("product_id") or pp.get("id"))
+                                     [prod_by_id.get((pp.get("product") or {}).get("id") or pp.get("product_id") or pp.get("id"),
+                                                     (pp.get("product") or {}).get("store_identifier") or pp.get("store_identifier") or pp.get("product_id") or pp.get("id"))
                                       for pp in attached]))
                   log("RC_AFTER offering", o.get("lookup_key"), o["id"],
                       "current", o.get("is_current"), detail)
@@ -1050,9 +1067,11 @@ jobs:
                   return mine
               mine = snapshot("ADMOB_BEFORE")
               if APPLY:
+                  seen_platforms = set()
                   for a in mine:
-                      if a.get("linkedAppInfo"):
+                      if a.get("linkedAppInfo") or a.get("platform") in seen_platforms:
                           continue
+                      seen_platforms.add(a.get("platform"))
                       store_id = PKG if a.get("platform") == "ANDROID" else APP
                       # AdMob API: try to set linkedAppInfo; expected rejection is the
                       # documented ACTION_REQUIRED evidence (linking is console-only).
