@@ -235,3 +235,69 @@ jobs:
           ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
           ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
         run: python3 .github/admob_state.py com.roidnet.smallbusinessdeductions
+      - name: ASC extra checks + releaseType MANUAL fix (read-back)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cat > /tmp/audit2.py <<'PY'
+          import json, os, time
+          import requests, jwt
+          API = 'https://api.appstoreconnect.apple.com'
+          APP = '6848825555'
+          VER = '820fb449-ea9e-4000-b798-d377ef7c95cb'
+          def tok():
+              now = int(time.time())
+              return jwt.encode({'iss': 'b2ce6a35-e81a-49bf-8d70-71266b8ae739',
+                                 'iat': now, 'exp': now + 900, 'aud': 'appstoreconnect-v1'},
+                                os.environ['ASC_KEY_P8'].strip(), algorithm='ES256',
+                                headers={'kid': 'XNCL6YSP92', 'typ': 'JWT'})
+          def call(m, path, body=None, **params):
+              h = {'Authorization': 'Bearer ' + tok()}
+              if body is not None: h['Content-Type'] = 'application/json'
+              r = requests.request(m, API + path, headers=h, params=params,
+                                   data=None if body is None else json.dumps(body), timeout=120)
+              print(m, path, r.status_code)
+              if r.status_code >= 400: print('ERR', r.text[:500])
+              return r.status_code, (r.json() if r.content else {})
+          # description links
+          _, locs = call('GET', f'/v1/appStoreVersions/{VER}/appStoreVersionLocalizations', limit=50)
+          for l in locs.get('data', []):
+              d = l['attributes'].get('description') or ''
+              print('DESC_LINKS', l['attributes'].get('locale'),
+                    'terms', 'app-terms' in d, 'privacy', 'app-privacy' in d)
+          # product localizations
+          _, x = call('GET', '/v1/subscriptions/6848828864/subscriptionLocalizations', limit=50)
+          print('SUB_LOCS', [(i['attributes'].get('locale'), i['attributes'].get('name'),
+                              i['attributes'].get('state')) for i in x.get('data', [])])
+          _, x = call('GET', '/v1/subscriptionGroups/22720228/subscriptionGroupLocalizations', limit=50)
+          print('GROUP_LOCS', [(i['attributes'].get('locale'), i['attributes'].get('name'))
+                               for i in x.get('data', [])])
+          _, x = call('GET', '/v2/inAppPurchases/6848828936/inAppPurchaseLocalizations', limit=50)
+          print('IAP_LOCS', [(i['attributes'].get('locale'), i['attributes'].get('name'),
+                              i['attributes'].get('state')) for i in x.get('data', [])])
+          _, x = call('GET', f'/v1/apps/{APP}', include='appPriceSchedule,primaryCategory' if False else None)
+          print('APP_ATTRS', json.dumps((x.get('data') or {}).get('attributes'))[:500])
+          _, x = call('GET', f'/v1/apps/{APP}/appPriceSchedule', include='baseTerritory,manualPrices')
+          print('APP_PRICE_SCHED', json.dumps(x)[:800])
+          _, infos = call('GET', f'/v1/apps/{APP}/appInfos', limit=5)
+          for inf in infos.get('data', []):
+              _, x = call('GET', f"/v1/appInfos/{inf['id']}",
+                          include='primaryCategory,secondaryCategory,ageRatingDeclaration')
+              print('APPINFO_INC', json.dumps(x.get('included'))[:900])
+              _, x = call('GET', f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+              print('AGE_RATING', json.dumps((x.get('data') or {}).get('attributes'))[:600])
+          # fix: releaseType MANUAL (standing rule; app not submitted)
+          _, v = call('GET', f'/v1/appStoreVersions/{VER}')
+          print('RELEASE_TYPE_BEFORE', v['data']['attributes'].get('releaseType'))
+          if v['data']['attributes'].get('releaseType') != 'MANUAL':
+              st, _ = call('PATCH', f'/v1/appStoreVersions/{VER}',
+                           {'data': {'type': 'appStoreVersions', 'id': VER,
+                                     'attributes': {'releaseType': 'MANUAL'}}})
+              print('PATCH_RELEASE_TYPE', st)
+          _, v = call('GET', f'/v1/appStoreVersions/{VER}')
+          print('RELEASE_TYPE_AFTER', v['data']['attributes'].get('releaseType'),
+                'state', v['data']['attributes'].get('appStoreState'),
+                'copyright', v['data']['attributes'].get('copyright'))
+          print('AUDIT2_DONE')
+          PY
+          python3 /tmp/audit2.py
