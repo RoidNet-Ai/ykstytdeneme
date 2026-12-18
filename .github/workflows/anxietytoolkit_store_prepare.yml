@@ -420,10 +420,21 @@ jobs:
                               want[k] = "NONE"
                           attrs = {k: v for k, v in want.items() if k in decl["attributes"]}
                           log("ASC ageRating patch attrs", attrs)
-                          if attrs:
-                              call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}",
-                                   {"data": {"type": "ageRatingDeclarations", "id": decl["id"],
-                                             "attributes": attrs}})
+                          for attempt in range(12):
+                              st, d = call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}",
+                                           {"data": {"type": "ageRatingDeclarations", "id": decl["id"],
+                                                     "attributes": attrs}})
+                              if st < 400:
+                                  break
+                              err = (d.get("errors") or [{}])[0]
+                              detail = err.get("detail") or ""
+                              import re as _re
+                              m = _re.search(r"attribute '([^']+)'\. Expected a (BOOLEAN|STRING)", detail)
+                              if not m:
+                                  break
+                              k, want_type = m.group(1), m.group(2)
+                              attrs[k] = False if want_type == "BOOLEAN" else "NONE"
+                              log("ASC ageRating type fix", k, want_type, attempt)
                       locs = getall(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50)
                       have = {l["attributes"].get("locale"): l for l in locs}
                       for loc, t in TEXTS["apple"].items():
@@ -442,8 +453,10 @@ jobs:
                   vlocs = {l["attributes"].get("locale"): l for l in
                            getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
                   for loc, t in TEXTS["apple"].items():
+                      # whatsNew cannot be edited on a first 1.0 version (ASC 409
+                      # STATE_ERROR); the prepared text stays in the repo/report.
                       attrs = {"description": t["description"], "keywords": t["keywords"],
-                               "promotionalText": t["promo"], "whatsNew": t["whats_new"],
+                               "promotionalText": t["promo"],
                                "supportUrl": SITE, "marketingUrl": SITE}
                       if loc in vlocs:
                           call("PATCH", f"/v1/appStoreVersionLocalizations/{vlocs[loc]['id']}",
@@ -539,6 +552,14 @@ jobs:
                                                             "reviewNote": "Unlocks lessons 32 to 88 and removes all ads, permanently. No subscription."},
                                              "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}})
                       if st >= 400:
+                          for path in (f"/v1/apps/{app_id}/inAppPurchases",
+                                       f"/v2/inAppPurchases?filter[productId]={product_id}"):
+                              st2, d2 = call("GET", path, limit=50)
+                              log("ASC iap duplicate diag", path, st2,
+                                  [(x["id"], x["attributes"].get("productId"),
+                                    x["attributes"].get("state"))
+                                   for x in d2.get("data", [])] if isinstance(d2.get("data"), list)
+                                  else json.dumps(d2)[:400])
                           return None
                       iid = d["data"]["id"]
                       log("ASC iap created", product_id, iid)
@@ -815,6 +836,12 @@ jobs:
               log("ASC_AFTER appPriceSchedule", st,
                   [x["attributes"].get("customerPrice") for x in d.get("included", [])
                    if x.get("type") == "appPricePoints"])
+              if d.get("data"):
+                  stp, dp = call("GET", f"/v1/appPriceSchedules/{d['data']['id']}/manualPrices",
+                                 include="appPricePoint,territory", limit=50)
+                  log("ASC_AFTER app manualPrices", stp,
+                      [x["attributes"].get("customerPrice") for x in dp.get("included", [])
+                       if x.get("type") == "appPricePoints"])
               for x in getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50):
                   at = x["attributes"]
                   locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
@@ -822,6 +849,12 @@ jobs:
                                include="manualPrices,baseTerritory")
                   prices = [i["attributes"].get("customerPrice") for i in d.get("included", [])
                             if i.get("type") == "inAppPurchasePricePoints"]
+                  if d.get("data"):
+                      stp, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                     include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"] or prices
+                      log("ASC_AFTER iap manualPrices", stp, prices)
                   st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
                   st3, d3 = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
                   log("ASC_AFTER iap", at.get("productId"), x["id"], at.get("state"),
@@ -843,7 +876,10 @@ jobs:
                   log("RC", m, path, r.status_code)
                   if r.status_code >= 400:
                       log("RC_ERR", r.text[:500])
-                  return r.status_code, (r.json() if r.content else {})
+                  try:
+                      return r.status_code, (r.json() if r.content else {})
+                  except Exception:
+                      return r.status_code, {"raw": r.text[:300]}
               def items(path):
                   out, url = [], path
                   while url:
@@ -1024,7 +1060,10 @@ jobs:
                   log("ADMOB", m, path, r.status_code)
                   if r.status_code >= 400:
                       log("ADMOB_ERR", r.text[:500])
-                  return r.status_code, (r.json() if r.content else {})
+                  try:
+                      return r.status_code, (r.json() if r.content else {})
+                  except Exception:
+                      return r.status_code, {"raw": r.text[:300]}
               _, d = req("GET", "/v1/accounts")
               acc = d["account"][0]["name"]
               log("ADMOB account", acc)
