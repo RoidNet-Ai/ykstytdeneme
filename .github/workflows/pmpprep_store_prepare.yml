@@ -210,7 +210,7 @@ jobs:
               # read back products (audit only) + edit
               for kind in ("subscriptions", "oneTimeProducts"):
                   rr = s.get(f"{B}/{kind}?pageSize=50")
-                  items = rr.json().get(kind, []) if rr.ok else []
+                  items = (rr.json().get(kind, []) if rr.content else []) if rr.ok else []
                   log("PLAY_AFTER", kind, rr.status_code, [x.get("productId") for x in items])
               eid = read_edit("PLAY_AFTER")
               if eid: s.delete(f"{B}/edits/{eid}")
@@ -448,6 +448,8 @@ jobs:
                                                   "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
 
               # ---- IAPs ----
+              vlocs = {l["attributes"].get("locale"): l["id"] for l in
+                       getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
               def sets_readback(tag):
                   summary = {}
                   for loc, loc_id in sorted(vlocs.items()):
