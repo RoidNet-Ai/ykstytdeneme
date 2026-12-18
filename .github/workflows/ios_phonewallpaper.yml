@@ -464,7 +464,7 @@ jobs:
           call('PATCH',f'/v1/appStoreVersions/{vid}',{'data':{'type':'appStoreVersions','id':vid,'attributes':{'copyright':'2026 RoidNet','releaseType':'MANUAL'}}})
           print('VERSION copyright/manual patched')
           # review notes
-          notes=("Luxury Phone Wallpapers is a wallpaper app in English and Arabic: browse wallpapers by category, preview a wallpaper full screen or in a phone frame, save it to the photo library, share it, and mark favorites. "
+          notes=("Luxury Phone Wallpapers 4K is a wallpaper app in English and Arabic: browse wallpapers by category, preview a wallpaper full screen or in a phone frame, save it to the photo library, share it, and mark favorites. "
                  "Audience: anyone who wants an elegant phone wallpaper. No account or sign-in is needed; all main features are reachable from the home screen. "
                  "Free wallpapers are open immediately. Some wallpapers are premium: tapping Save on a premium wallpaper without a subscription shows a message, and the Premium card in Settings offers the monthly subscription phonewallpaper.mo and the yearly subscription phonewallpaper.yr, which unlock all premium wallpapers. Restore Purchases is in Settings. "
                  "On iOS, Set Wallpaper saves the image to the photo library and the app tells the user to set it from Settings, because iOS does not let apps set the wallpaper directly. Photo library access is requested only when saving. "
@@ -486,45 +486,15 @@ jobs:
           # ---- honest listing metadata (en-US + ar-SA) ----
           META={
            'en-US':{
-            'name':'Luxury Phone Wallpapers','subtitle':'Elegant lock screen art',
-            'keywords':'background,iphone,home,theme,design,photo,image,picture,abstract,nature,flower,gold,dark,beautiful',
-            'promotionalText':'Browse elegant wallpapers, preview them full screen, save to your photos, and keep your favorites in one place.',
-            'description':("Luxury Phone Wallpapers gives your phone an elegant new look with a simple, easy app in English and Arabic.\n\n"
-             "Browse wallpapers by category, open any wallpaper to preview it full screen or inside a phone frame, and save the ones you love to your photo library. Mark favorites with the heart so you can find them again quickly.\n\n"
-             "WHAT YOU CAN DO\n"
-             "- Browse wallpaper categories with clear, large cards\n"
-             "- Preview every wallpaper full screen before saving\n"
-             "- Save wallpapers to your photo library in one tap\n"
-             "- Set a saved image as your wallpaper from your photo library or Settings\n"
-             "- Keep a favorites list on your device\n"
-             "- Share a wallpaper with friends\n"
-             "- Switch between Arabic and English anytime\n\n"
-             "PREMIUM\n"
-             "Free wallpapers are open right away, with no account. A monthly or yearly Premium subscription unlocks all premium wallpapers. You can restore a previous purchase from Settings.\n\n"
-             "Simple design, large clear buttons, and a calm dark theme made for everyday use.\n\n"
-             "For support: info@roidnet.com\n"
-             "Terms of Use (EULA): https://roidnet.com/links/app-terms.html\n"
-             "Privacy Policy: https://roidnet.com/links/app-privacy.html")},
+            'name':'Luxury Phone Wallpapers 4K','subtitle':'Elegant lock screen art',
+            'keywords':'background,iphone,islamic,hearts,ramadan,flowers,rose,dark,black,gold,nature,theme,home,photo,pink',
+            'promotionalText':'Browse Islamic, hearts, flowers, dark and nature wallpapers. Preview, download, save and set your favorite in moments.',
+            'description':'Luxury Phone Wallpapers 4K gives your phone an elegant new look with a simple, easy app in English and Arabic.\n\nBrowse wallpapers by category, open any wallpaper to preview it full screen or inside a phone frame, then download and save the ones you love to your photo library. Mark favorites with the heart so you can find them again quickly.\n\nCATEGORIES FOR EVERY TASTE\n- Islamic and Ramadan wallpapers, including mosques\n- Hearts, roses and flowers wallpapers\n- Dark and black wallpapers for a calm screen\n- Nature, letters and countries wallpapers\n- Wallpapers by color, so you find your style fast\n- Trending wallpapers other people love\n\nWHAT YOU CAN DO\n- Browse wallpaper categories with clear, large cards\n- Preview every wallpaper full screen before saving\n- Download wallpapers and save them to your photo library in one tap\n- Set a saved image as your wallpaper from your photo library or Settings\n- Keep a favorites list on your device\n- Share a wallpaper with friends\n- Switch between Arabic and English anytime\n\nNEW WALLPAPERS WITH UPDATES\nNew wallpapers are added over time, and categories keep growing with app updates. Come back to discover fresh wallpapers for your phone.\n\nPREMIUM\nFree wallpapers are open right away, with no account. A monthly or yearly Premium subscription unlocks all premium wallpapers. You can restore a previous purchase from Settings.\n\nSimple design, large clear buttons, and a calm dark theme made for everyday use.\n\nFor support: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'},
            'ar-SA':{
             'name':'خلفيات جوال فخمة','subtitle':'احفظ وعيّن خلفيتك',
-            'keywords':'خلفية,شاشة,قفل,صور,تصميم,طبيعة,ورد,ذهبي,داكن,ايفون,رئيسية,جميلة,هاتف,جديدة',
-            'promotionalText':'تصفح خلفيات أنيقة، عاينها بملء الشاشة، احفظها في صورك، واجمع مفضلتك في مكان واحد.',
-            'description':("تطبيق خلفيات جوال فخمة يمنح هاتفك مظهرا أنيقا جديدا، بتطبيق بسيط وسهل بالعربية والإنجليزية.\n\n"
-             "تصفح الخلفيات حسب القسم، وافتح أي خلفية لمعاينتها بملء الشاشة أو داخل إطار هاتف، واحفظ ما يعجبك في مكتبة الصور. ضع علامة القلب على مفضلتك لتجدها بسرعة في أي وقت.\n\n"
-             "ماذا يمكنك أن تفعل\n"
-             "- تصفح أقسام الخلفيات ببطاقات واضحة وكبيرة\n"
-             "- معاينة كل خلفية بملء الشاشة قبل الحفظ\n"
-             "- حفظ الخلفيات في مكتبة الصور بلمسة واحدة\n"
-             "- تعيين الصورة المحفوظة كخلفية من مكتبة الصور أو الإعدادات\n"
-             "- قائمة مفضلة محفوظة على جهازك\n"
-             "- مشاركة الخلفية مع الأصدقاء\n"
-             "- التبديل بين العربية والإنجليزية في أي وقت\n\n"
-             "الباقة المميزة\n"
-             "الخلفيات المجانية مفتوحة مباشرة وبدون حساب. الاشتراك المميز الشهري أو السنوي يفتح جميع الخلفيات المميزة، ويمكنك استعادة شراء سابق من الإعدادات.\n\n"
-             "تصميم بسيط وأزرار كبيرة واضحة ومظهر داكن هادئ للاستخدام اليومي.\n\n"
-             "للدعم والاستفسارات: info@roidnet.com\n"
-             "شروط الاستخدام: https://roidnet.com/links/app-terms.html\n"
-             "سياسة الخصوصية: https://roidnet.com/links/app-privacy.html")}}
+            'keywords':'إسلامية,رمضان,مساجد,قرآن,قلوب,ورد,سوداء,ذهبي,طبيعة,حروف,ألوان,دول,شاشة,قفل,صور,هاتف,جديدة',
+            'promotionalText':'تصفح خلفيات إسلامية وقلوب وورد وخلفيات سوداء وطبيعة، عاينها وحمّلها واحفظها وعيّنها خلفية لهاتفك.',
+            'description':'تطبيق خلفيات جوال فخمة يمنح هاتفك مظهرًا أنيقًا جديدًا، بتطبيق بسيط وسهل بالعربية والإنجليزية.\n\nتصفح الخلفيات حسب القسم، وافتح أي خلفية لمعاينتها بملء الشاشة أو داخل إطار هاتف، ثم حمّل ما يعجبك واحفظه في مكتبة الصور. ضع علامة القلب على مفضلتك لتجدها بسرعة في أي وقت.\n\nأقسام لكل ذوق\n- خلفيات إسلامية وخلفيات رمضان ومساجد\n- خلفيات قلوب وورد وزهور\n- خلفيات سوداء وداكنة لشاشة هادئة\n- خلفيات طبيعة وحروف ودول\n- خلفيات حسب اللون لتجد ذوقك بسرعة\n- خلفيات رائجة يحبها الناس\n\nماذا يمكنك أن تفعل\n- تصفح أقسام الخلفيات ببطاقات واضحة وكبيرة\n- معاينة كل خلفية بملء الشاشة قبل الحفظ\n- تحميل الخلفيات وحفظها في مكتبة الصور بلمسة واحدة\n- تعيين الصورة المحفوظة كخلفية من مكتبة الصور أو الإعدادات\n- قائمة مفضلة محفوظة على جهازك\n- مشاركة الخلفية مع الأصدقاء\n- التبديل بين العربية والإنجليزية في أي وقت\n\nخلفيات جديدة مع التحديثات\nتُضاف خلفيات جديدة مع الوقت، وتكبر الأقسام مع تحديثات التطبيق. عد لتكتشف خلفيات جديدة لهاتفك.\n\nالباقة المميزة\nالخلفيات المجانية مفتوحة مباشرة وبدون حساب. الاشتراك المميز الشهري أو السنوي يفتح جميع الخلفيات المميزة، ويمكنك استعادة شراء سابق من الإعدادات.\n\nتصميم بسيط وأزرار كبيرة واضحة ومظهر داكن هادئ للاستخدام اليومي.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html'}}
           for loc in locs:
               locale=loc['attributes']['locale']
               if locale in META:
@@ -587,6 +557,42 @@ jobs:
           if av:
               tas=all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",limit=200)
               print('TERRITORIES',len(tas),'available',sum(1 for x in tas if x['attributes'].get('available')))
+          # delete misleading Watch screenshot sets from the draft version only
+          for loc in locs:
+              for st_ in all_(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets",limit=50):
+                  if st_['attributes'].get('screenshotDisplayType')=='APP_WATCH_ULTRA':
+                      try:
+                          call('DELETE',f"/v1/appScreenshotSets/{st_['id']}")
+                          print('WATCH_SET deleted draft',loc['attributes']['locale'],st_['id'])
+                      except SystemExit:
+                          print('WATCH_SET delete failed',loc['attributes']['locale'])
+          # patch LIVE version description/promotionalText where ASC allows (no name/keywords)
+          for v in versions:
+              if v['attributes'].get('appStoreState')=='READY_FOR_SALE' and v['id']!=vid:
+                  print('LIVE_VERSION',v['attributes'].get('versionString'),v['id'])
+                  for loc in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                      locale=loc['attributes']['locale']
+                      if locale in META:
+                          m=META[locale]
+                          try:
+                              call('PATCH',f"/v1/appStoreVersionLocalizations/{loc['id']}",{'data':{'type':'appStoreVersionLocalizations','id':loc['id'],'attributes':{'description':m['description'],'promotionalText':m['promotionalText'][:170],'supportUrl':'https://roidnet.com/','marketingUrl':'https://roidnet.com/'}}})
+                              print('LIVE_PATCH ok',locale)
+                          except SystemExit:
+                              print('LIVE_PATCH failed',locale)
+                  break
+          # independent read-back: draft + live localizations, appInfo, screenshot counts
+          for v in versions[:2]:
+              print('READBACK_VERSION',v['attributes'].get('versionString'),v['attributes'].get('appStoreState'),v['attributes'].get('releaseType'))
+              for loc in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                  a=loc['attributes']
+                  print('READBACK_LOC',v['attributes'].get('versionString'),a.get('locale'),'descLen',len(a.get('description') or ''),'promo',repr(a.get('promotionalText')),'keywords',repr(a.get('keywords')))
+                  print('READBACK_DESC_START',a.get('locale'),repr((a.get('description') or '')[:160]))
+                  for st_ in all_(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets",limit=50):
+                      shots=all_(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots",limit=50)
+                      print('READBACK_SHOTS',v['attributes'].get('versionString'),a.get('locale'),st_['attributes'].get('screenshotDisplayType'),len(shots),[(x['attributes'].get('assetDeliveryState') or {}).get('state') for x in shots])
+          for inf in all_(f'/v1/apps/{app}/appInfos',limit=10):
+              for l in all_(f"/v1/appInfos/{inf['id']}/appInfoLocalizations",limit=50):
+                  print('READBACK_APPINFO',inf['attributes'].get('appStoreState'),l['attributes'])
           if MODE=='metadata':
               print('METADATA ONLY DONE'); sys.exit(0)
           # submit: create review submission, add version item, submit
