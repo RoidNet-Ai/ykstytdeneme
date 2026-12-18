@@ -307,7 +307,7 @@ jobs:
               if not d.get("data"):
                   inc, rel = [], []
                   for i, t in enumerate(territories):
-                      tid = f"${{t{i}}}"
+                      tid = "${" + f"t{i}" + "}"
                       inc.append({"type": "territoryAvailabilities", "id": tid,
                                   "attributes": {"available": True, "preOrderEnabled": False},
                                   "relationships": {"territory": {"data": {"type": "territories", "id": t}}}})
