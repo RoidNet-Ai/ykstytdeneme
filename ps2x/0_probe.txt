@@ -1,0 +1,203 @@
+﻿2026-12-19T15:05:29.3211056Z Current runner version: '2.338.2'
+2026-12-19T15:05:29.3238538Z ##[group]Runner Image Provisioner
+2026-12-19T15:05:29.3239428Z Hosted Compute Agent
+2026-12-19T15:05:29.3240116Z Version: 20261207.648
+2026-12-19T15:05:29.3240784Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-19T15:05:29.3241606Z Build Date: 2026-12-07T12:11:09Z
+2026-12-19T15:05:29.3242482Z Worker ID: {482dfba6-2624-4c9d-901d-a5ae08e74387}
+2026-12-19T15:05:29.3243518Z Region: eastus
+2026-12-19T15:05:29.3244192Z Cloud: Azure
+2026-12-19T15:05:29.3244789Z ##[endgroup]
+2026-12-19T15:05:29.3246375Z ##[group]Operating System
+2026-12-19T15:05:29.3247102Z Ubuntu
+2026-12-19T15:05:29.3247648Z 26.04.1
+2026-12-19T15:05:29.3248260Z LTS
+2026-12-19T15:05:29.3248801Z ##[endgroup]
+2026-12-19T15:05:29.3249431Z ##[group]Runner Image
+2026-12-19T15:05:29.3250099Z Image: ubuntu-26.04
+2026-12-19T15:05:29.3250666Z Version: 20261214.36.1
+2026-12-19T15:05:29.3252044Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-19T15:05:29.3254228Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-19T15:05:29.3255219Z ##[endgroup]
+2026-12-19T15:05:29.3256401Z ##[group]GITHUB_TOKEN Permissions
+2026-12-19T15:05:29.3258569Z Contents: read
+2026-12-19T15:05:29.3259309Z Metadata: read
+2026-12-19T15:05:29.3259940Z ##[endgroup]
+2026-12-19T15:05:29.3261998Z Secret source: Actions
+2026-12-19T15:05:29.3263611Z Cache mode: write
+2026-12-19T15:05:29.3264706Z Prepare workflow directory
+2026-12-19T15:05:29.3594911Z Prepare all required actions
+2026-12-19T15:05:29.3663988Z Getting action download info
+2026-12-19T15:05:29.6339966Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-19T15:05:29.7733708Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-19T15:05:29.9575099Z Complete job name: probe
+2026-12-19T15:05:30.0462970Z ##[group]Run actions/checkout@v4
+2026-12-19T15:05:30.0464092Z with:
+2026-12-19T15:05:30.0464584Z   repository: RoidNet-Ai/ykstytdeneme
+2026-12-19T15:05:30.0468272Z   token: ***
+2026-12-19T15:05:30.0468732Z   ssh-strict: true
+2026-12-19T15:05:30.0469195Z   ssh-user: git
+2026-12-19T15:05:30.0469674Z   persist-credentials: true
+2026-12-19T15:05:30.0470191Z   clean: true
+2026-12-19T15:05:30.0470665Z   sparse-checkout-cone-mode: true
+2026-12-19T15:05:30.0471207Z   fetch-depth: 1
+2026-12-19T15:05:30.0471668Z   fetch-tags: false
+2026-12-19T15:05:30.0472134Z   show-progress: true
+2026-12-19T15:05:30.0472599Z   lfs: false
+2026-12-19T15:05:30.0473035Z   submodules: false
+2026-12-19T15:05:30.0473645Z   set-safe-directory: true
+2026-12-19T15:05:30.0474182Z   allow-unsafe-pr-checkout: false
+2026-12-19T15:05:30.0474963Z ##[endgroup]
+2026-12-19T15:05:30.1522073Z Syncing repository: RoidNet-Ai/ykstytdeneme
+2026-12-19T15:05:30.1524260Z ##[group]Getting Git version info
+2026-12-19T15:05:30.1525245Z Working directory is '/home/runner/work/ykstytdeneme/ykstytdeneme'
+2026-12-19T15:05:30.1526474Z [command]/usr/bin/git version
+2026-12-19T15:05:30.1536899Z git version 2.56.1
+2026-12-19T15:05:30.1561455Z ##[endgroup]
+2026-12-19T15:05:30.1577554Z Temporarily overriding HOME='/home/runner/work/_temp/afa58c3b-92a1-4f9b-8222-658ed40d19f0' before making global git config changes
+2026-12-19T15:05:30.1580570Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T15:05:30.1583692Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ykstytdeneme/ykstytdeneme
+2026-12-19T15:05:30.1643720Z Deleting the contents of '/home/runner/work/ykstytdeneme/ykstytdeneme'
+2026-12-19T15:05:30.1649057Z ##[group]Initializing the repository
+2026-12-19T15:05:30.1654438Z [command]/usr/bin/git init /home/runner/work/ykstytdeneme/ykstytdeneme
+2026-12-19T15:05:30.1810170Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T15:05:30.1812031Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T15:05:30.1814215Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T15:05:30.1815511Z hint: call:
+2026-12-19T15:05:30.1816545Z hint:
+2026-12-19T15:05:30.1817479Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T15:05:30.1818585Z hint:
+2026-12-19T15:05:30.1819653Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T15:05:30.1821250Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T15:05:30.1822522Z hint:
+2026-12-19T15:05:30.1823500Z hint: 	git branch -m <name>
+2026-12-19T15:05:30.1824392Z hint:
+2026-12-19T15:05:30.1825522Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T15:05:30.1840266Z Initialized empty Git repository in /home/runner/work/ykstytdeneme/ykstytdeneme/.git/
+2026-12-19T15:05:30.1853503Z [command]/usr/bin/git remote add origin https://github.com/RoidNet-Ai/ykstytdeneme
+2026-12-19T15:05:30.1919200Z ##[endgroup]
+2026-12-19T15:05:30.1920155Z ##[group]Disabling automatic garbage collection
+2026-12-19T15:05:30.1924225Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T15:05:30.1971241Z ##[endgroup]
+2026-12-19T15:05:30.1973492Z ##[group]Setting up auth
+2026-12-19T15:05:30.1978430Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T15:05:30.2015764Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T15:05:30.2483555Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T15:05:30.2520584Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T15:05:30.2795094Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T15:05:30.2829424Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T15:05:30.3123603Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T15:05:30.3169947Z ##[endgroup]
+2026-12-19T15:05:30.3170783Z ##[group]Fetching the repository
+2026-12-19T15:05:30.3184792Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ffadf122159c79018aa4ffd52bf8a43226d7a880:refs/remotes/origin/main
+2026-12-19T15:05:34.7839447Z From https://github.com/RoidNet-Ai/ykstytdeneme
+2026-12-19T15:05:34.7841638Z  * [new ref]         ffadf122159c79018aa4ffd52bf8a43226d7a880 -> origin/main
+2026-12-19T15:05:34.7846217Z ##[endgroup]
+2026-12-19T15:05:34.7847889Z ##[group]Determining the checkout info
+2026-12-19T15:05:34.7850225Z ##[endgroup]
+2026-12-19T15:05:34.7855965Z [command]/usr/bin/git sparse-checkout disable
+2026-12-19T15:05:34.7914424Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-19T15:05:34.7949664Z ##[group]Checking out the ref
+2026-12-19T15:05:34.7954033Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-19T15:05:35.4601519Z Switched to a new branch 'main'
+2026-12-19T15:05:35.4614049Z branch 'main' set up to track 'origin/main'.
+2026-12-19T15:05:35.4644667Z ##[endgroup]
+2026-12-19T15:05:35.4698686Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T15:05:35.4724083Z ffadf122159c79018aa4ffd52bf8a43226d7a880
+2026-12-19T15:05:35.4952519Z ##[group]Run pip install -q cryptography
+2026-12-19T15:05:35.4953359Z [36;1mpip install -q cryptography[0m
+2026-12-19T15:05:35.4994408Z shell: /usr/bin/bash -e {0}
+2026-12-19T15:05:35.4994813Z ##[endgroup]
+2026-12-19T15:05:36.6106062Z ##[group]Run python3 .github/omar2_play_sales.py
+2026-12-19T15:05:36.6106522Z [36;1mpython3 .github/omar2_play_sales.py[0m
+2026-12-19T15:05:36.6145518Z shell: /usr/bin/bash -e {0}
+2026-12-19T15:05:36.6145786Z env:
+2026-12-19T15:05:36.6146371Z   OMAR2_BOARD_KEY: ***
+2026-12-19T15:05:36.6155618Z   PLAY_SA_JSON: ***
+2026-12-19T15:05:36.6155863Z   PLAY_REPORTS_BUCKET: 
+2026-12-19T15:05:36.6156090Z ##[endgroup]
+2026-12-19T15:05:40.6618685Z buckets: {"pubsite_prod_4902784816999063741": 23888, "pubsite_prod_7938101893388220242": 1351}
+2026-12-19T15:05:40.6619567Z total objects: 25239
+2026-12-19T15:05:40.6620590Z sales-like objects: 61
+2026-12-19T15:05:40.6717148Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202403_1249456836707168-1.zip 612 2024-04-04T12:52:05.624Z
+2026-12-19T15:05:40.6718597Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202407_1249456836707168-2.zip 608 2024-08-05T17:15:42.088Z
+2026-12-19T15:05:40.6719971Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202411_1249456836707168-3.zip 601 2024-12-04T02:45:36.274Z
+2026-12-19T15:05:40.6721163Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202503_1249456836707168-4.zip 606 2025-04-04T17:23:54.206Z
+2026-12-19T15:05:40.6722364Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202504_1249456836707168-5.zip 607 2025-05-03T22:27:14.337Z
+2026-12-19T15:05:40.6724020Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202507_1249456836707168-6.zip 606 2025-08-14T14:52:10.126Z
+2026-12-19T15:05:40.6725195Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202510_1249456836707168-7.zip 616 2025-11-05T15:04:10.979Z
+2026-12-19T15:05:40.6726318Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202606_1249456836707168-8.zip 677 2026-07-04T20:57:40.624Z
+2026-12-19T15:05:40.6727415Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202607_1249456836707168-9.zip 852 2026-08-06T05:30:32.464Z
+2026-12-19T15:05:40.6728540Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202608_1249456836707168-10.zip 990 2026-09-04T11:54:24.823Z
+2026-12-19T15:05:40.6729654Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202609_1249456836707168-11.zip 1050 2026-10-04T06:52:29.629Z
+2026-12-19T15:05:40.6730945Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202610_1249456836707168-12.zip 986 2026-11-06T11:29:48.331Z
+2026-12-19T15:05:40.6732090Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202611_1249456836707168-13.zip 911 2026-12-03T19:46:05.499Z
+2026-12-19T15:05:40.6733830Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202608_country.csv 305 2026-12-18T17:00:13.107Z
+2026-12-19T15:05:40.6735862Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202609_country.csv 335 2026-12-18T17:00:02.570Z
+2026-12-19T15:05:40.6737892Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202610_country.csv 338 2026-12-18T17:00:23.662Z
+2026-12-19T15:05:40.6739936Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202611_country.csv 391 2026-12-18T17:00:44.734Z
+2026-12-19T15:05:40.6741969Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202612_country.csv 379 2026-12-18T17:00:34.180Z
+2026-12-19T15:05:40.6743983Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202606_country.csv 255 2026-12-18T16:59:30.960Z
+2026-12-19T15:05:40.6745249Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202607_country.csv 222 2026-12-18T16:59:20.455Z
+2026-12-19T15:05:40.6746934Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202608_country.csv 306 2026-12-18T16:59:41.517Z
+2026-12-19T15:05:40.6748315Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202609_country.csv 445 2026-12-18T16:59:09.910Z
+2026-12-19T15:05:40.6749533Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202610_country.csv 464 2026-12-18T16:59:52.041Z
+2026-12-19T15:05:40.6750732Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202611_country.csv 317 2026-12-18T16:58:59.396Z
+2026-12-19T15:05:40.6751921Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202610_country.csv 328 2026-12-18T16:58:48.886Z
+2026-12-19T15:05:40.6753396Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202611_country.csv 328 2026-12-18T16:58:27.890Z
+2026-12-19T15:05:40.6754673Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202612_country.csv 234 2026-12-18T16:58:38.349Z
+2026-12-19T15:05:40.6755613Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202403.zip 593 2024-04-04T23:57:01.893Z
+2026-12-19T15:05:40.6756227Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202407.zip 603 2024-08-05T00:12:02.427Z
+2026-12-19T15:05:40.6756836Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202411.zip 587 2024-12-05T00:45:23.930Z
+2026-12-19T15:05:40.6757438Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202503.zip 595 2025-04-05T00:20:53.634Z
+2026-12-19T15:05:40.6758032Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202504.zip 602 2025-05-05T00:23:11.216Z
+2026-12-19T15:05:40.6758629Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202507.zip 595 2025-08-04T23:03:45.059Z
+2026-12-19T15:05:40.6759230Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202510.zip 604 2025-11-05T00:25:48.276Z
+2026-12-19T15:05:40.6759826Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202606.zip 650 2026-07-05T00:16:40.757Z
+2026-12-19T15:05:40.6760421Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202607.zip 799 2026-08-05T02:19:11.305Z
+2026-12-19T15:05:40.6761029Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202608.zip 912 2026-09-04T20:43:15.889Z
+2026-12-19T15:05:40.6761625Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202609.zip 961 2026-10-05T01:31:33.470Z
+2026-12-19T15:05:40.6762221Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202610.zip 893 2026-11-05T00:14:06.559Z
+2026-12-19T15:05:40.6762827Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202611.zip 850 2026-12-04T22:36:16.754Z
+2026-12-19T15:05:40.6763763Z top-level prefixes: ['acquisition', 'earnings', 'financial-stats', 'reviews', 'sales', 'stats']
+2026-12-19T15:05:40.6764263Z wrote play-sales.enc.json rows: 6 files: 6
+2026-12-19T15:05:40.6908349Z ##[group]Run actions/upload-artifact@v4
+2026-12-19T15:05:40.6908668Z with:
+2026-12-19T15:05:40.6908871Z   name: play-sales
+2026-12-19T15:05:40.6909102Z   path: play-sales.enc.json
+2026-12-19T15:05:40.6909351Z   retention-days: 1
+2026-12-19T15:05:40.6909568Z   if-no-files-found: warn
+2026-12-19T15:05:40.6909817Z   compression-level: 6
+2026-12-19T15:05:40.6910069Z   overwrite: false
+2026-12-19T15:05:40.6910299Z   include-hidden-files: false
+2026-12-19T15:05:40.6910544Z ##[endgroup]
+2026-12-19T15:05:40.8580747Z (node:2365) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T15:05:40.8581605Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T15:05:40.8626464Z With the provided path, there will be 1 file uploaded
+2026-12-19T15:05:40.8637836Z Artifact name is valid!
+2026-12-19T15:05:40.8644580Z Root directory input is valid!
+2026-12-19T15:05:41.0614109Z Beginning upload of artifact content to blob storage
+2026-12-19T15:05:41.0811175Z (node:2365) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-19T15:05:41.1247127Z Uploaded bytes 5256
+2026-12-19T15:05:41.1417920Z Finished uploading artifact content to blob storage!
+2026-12-19T15:05:41.1418827Z SHA256 digest of uploaded artifact zip is f90c92c27362758a2490a2a5b2d2a1a16618929b28767647411376dc77fb773c
+2026-12-19T15:05:41.1420720Z Finalizing artifact upload
+2026-12-19T15:05:41.4910690Z Artifact play-sales.zip successfully finalized. Artifact ID 17315865467
+2026-12-19T15:05:41.4911795Z Artifact play-sales has been successfully uploaded! Final size is 5256 bytes. Artifact ID is 17315865467
+2026-12-19T15:05:41.4918033Z Artifact download URL: https://github.com/RoidNet-Ai/ykstytdeneme/actions/runs/50502626958/artifacts/17315865467
+2026-12-19T15:05:41.5141234Z Post job cleanup.
+2026-12-19T15:05:41.6001962Z [command]/usr/bin/git version
+2026-12-19T15:05:41.6046622Z git version 2.56.1
+2026-12-19T15:05:41.6087932Z Temporarily overriding HOME='/home/runner/work/_temp/8e004a80-efe1-43ee-9da4-89f405d4f1a0' before making global git config changes
+2026-12-19T15:05:41.6089415Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T15:05:41.6095112Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ykstytdeneme/ykstytdeneme
+2026-12-19T15:05:41.6136876Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T15:05:41.6174567Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T15:05:41.6478381Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T15:05:41.6522313Z http.https://github.com/.extraheader
+2026-12-19T15:05:41.6531814Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-19T15:05:41.6572012Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T15:05:41.6929324Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T15:05:41.6969844Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T15:05:41.7448202Z Cleaning up orphan processes
+2026-12-19T15:05:41.7841598Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

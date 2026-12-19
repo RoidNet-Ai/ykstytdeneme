@@ -70,8 +70,10 @@ for b, n, sz, up in sorted(cand, key=lambda x: x[3], reverse=True)[:6]:
         text = z.read(member).decode("utf-8-sig", "replace")
         rdr = csv.DictReader(io.StringIO(text))
         cols = [c.strip() for c in (rdr.fieldnames or [])]
-        cur = next((c for c in cols if "currency of proceeds" in c.lower()), None)
-        amt = next((c for c in cols if c.lower() in ("charged amount", "item price", "amount")), None)
+        cur = next((c for c in cols if "currency of proceeds" in c.lower()), None) \
+              or next((c for c in cols if "currency" in c.lower()), None)
+        amt = next((c for c in cols if c.lower() == "charged amount"), None) \
+              or next((c for c in cols if c.lower() == "item price"), None)
         date = next((c for c in cols if "charged date" in c.lower()), None)
         status = next((c for c in cols if "financial status" in c.lower()), None)
         n_rows = 0
@@ -84,6 +86,13 @@ for b, n, sz, up in sorted(cand, key=lambda x: x[3], reverse=True)[:6]:
             except Exception: continue
             c = (row.get(cur) or "?").strip() if cur else "?"
             out["totals"][c] = round(out["totals"].get(c, 0) + val, 2)
+            pkg = (row.get("Package ID") or "?").strip()
+            out.setdefault("by_pkg", {}).setdefault(pkg, {}).setdefault(c, 0)
+            out["by_pkg"][pkg][c] = round(out["by_pkg"][pkg][c] + val, 2)
+            if date and row.get(date):
+                mon = row[date][:7]
+                out.setdefault("by_month", {}).setdefault(mon, {}).setdefault(c, 0)
+                out["by_month"][mon][c] = round(out["by_month"][mon][c] + val, 2)
             n_rows += 1
             if date and row.get(date): out.setdefault("dates", []).append(row[date])
         out["rows"] += n_rows

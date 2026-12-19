@@ -1,0 +1,8 @@
+2026-12-19T15:05:22.0570000Z Evaluating probe.if
+2026-12-19T15:05:22.0570000Z Evaluating: success()
+2026-12-19T15:05:22.0570000Z Result: true
+2026-12-19T15:05:22.0560000Z Requested labels: ubuntu-latest
+2026-12-19T15:05:22.0560000Z Job defined at: RoidNet-Ai/ykstytdeneme/.github/workflows/omar2_play_sales.yml@refs/heads/main
+2026-12-19T15:05:22.0560000Z Waiting for a runner to pick up this job...
+2026-12-19T15:05:22.3940000Z Job is about to start running on the hosted runner: GitHub Actions 1000017633
+2026-12-19T15:05:22.3930000Z Job is waiting for a hosted runner to come online.

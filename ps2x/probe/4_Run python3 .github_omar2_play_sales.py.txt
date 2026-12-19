@@ -1,0 +1,53 @@
+﻿2026-12-19T15:05:36.6106038Z ##[group]Run python3 .github/omar2_play_sales.py
+2026-12-19T15:05:36.6106518Z [36;1mpython3 .github/omar2_play_sales.py[0m
+2026-12-19T15:05:36.6145509Z shell: /usr/bin/bash -e {0}
+2026-12-19T15:05:36.6145783Z env:
+2026-12-19T15:05:36.6146367Z   OMAR2_BOARD_KEY: ***
+2026-12-19T15:05:36.6155613Z   PLAY_SA_JSON: ***
+2026-12-19T15:05:36.6155860Z   PLAY_REPORTS_BUCKET: 
+2026-12-19T15:05:36.6156087Z ##[endgroup]
+2026-12-19T15:05:40.6618615Z buckets: {"pubsite_prod_4902784816999063741": 23888, "pubsite_prod_7938101893388220242": 1351}
+2026-12-19T15:05:40.6619560Z total objects: 25239
+2026-12-19T15:05:40.6620563Z sales-like objects: 61
+2026-12-19T15:05:40.6717094Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202403_1249456836707168-1.zip 612 2024-04-04T12:52:05.624Z
+2026-12-19T15:05:40.6718589Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202407_1249456836707168-2.zip 608 2024-08-05T17:15:42.088Z
+2026-12-19T15:05:40.6719887Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202411_1249456836707168-3.zip 601 2024-12-04T02:45:36.274Z
+2026-12-19T15:05:40.6721146Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202503_1249456836707168-4.zip 606 2025-04-04T17:23:54.206Z
+2026-12-19T15:05:40.6722357Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202504_1249456836707168-5.zip 607 2025-05-03T22:27:14.337Z
+2026-12-19T15:05:40.6724009Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202507_1249456836707168-6.zip 606 2025-08-14T14:52:10.126Z
+2026-12-19T15:05:40.6725188Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202510_1249456836707168-7.zip 616 2025-11-05T15:04:10.979Z
+2026-12-19T15:05:40.6726300Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202606_1249456836707168-8.zip 677 2026-07-04T20:57:40.624Z
+2026-12-19T15:05:40.6727408Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202607_1249456836707168-9.zip 852 2026-08-06T05:30:32.464Z
+2026-12-19T15:05:40.6728524Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202608_1249456836707168-10.zip 990 2026-09-04T11:54:24.823Z
+2026-12-19T15:05:40.6729647Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202609_1249456836707168-11.zip 1050 2026-10-04T06:52:29.629Z
+2026-12-19T15:05:40.6730938Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202610_1249456836707168-12.zip 986 2026-11-06T11:29:48.331Z
+2026-12-19T15:05:40.6732082Z   CAND pubsite_prod_4902784816999063741 earnings/earnings_202611_1249456836707168-13.zip 911 2026-12-03T19:46:05.499Z
+2026-12-19T15:05:40.6733822Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202608_country.csv 305 2026-12-18T17:00:13.107Z
+2026-12-19T15:05:40.6735855Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202609_country.csv 335 2026-12-18T17:00:02.570Z
+2026-12-19T15:05:40.6737879Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202610_country.csv 338 2026-12-18T17:00:23.662Z
+2026-12-19T15:05:40.6739928Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202611_country.csv 391 2026-12-18T17:00:44.734Z
+2026-12-19T15:05:40.6741962Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.islamicwallpapers_roidnet.wallpaper.monthly_202612_country.csv 379 2026-12-18T17:00:34.180Z
+2026-12-19T15:05:40.6743974Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202606_country.csv 255 2026-12-18T16:59:30.960Z
+2026-12-19T15:05:40.6745237Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202607_country.csv 222 2026-12-18T16:59:20.455Z
+2026-12-19T15:05:40.6746454Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202608_country.csv 306 2026-12-18T16:59:41.517Z
+2026-12-19T15:05:40.6748310Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202609_country.csv 445 2026-12-18T16:59:09.910Z
+2026-12-19T15:05:40.6749528Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202610_country.csv 464 2026-12-18T16:59:52.041Z
+2026-12-19T15:05:40.6750728Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.phonewallpaper_phonewallpaper.mo_202611_country.csv 317 2026-12-18T16:58:59.396Z
+2026-12-19T15:05:40.6751917Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202610_country.csv 328 2026-12-18T16:58:48.886Z
+2026-12-19T15:05:40.6753376Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202611_country.csv 328 2026-12-18T16:58:27.890Z
+2026-12-19T15:05:40.6754668Z   CAND pubsite_prod_4902784816999063741 financial-stats/subscriptions/subscriptions_com.roidnet.pinkwallpaper_pinkwallpaper.mo_202612_country.csv 234 2026-12-18T16:58:38.349Z
+2026-12-19T15:05:40.6755608Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202403.zip 593 2024-04-04T23:57:01.893Z
+2026-12-19T15:05:40.6756223Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202407.zip 603 2024-08-05T00:12:02.427Z
+2026-12-19T15:05:40.6756833Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202411.zip 587 2024-12-05T00:45:23.930Z
+2026-12-19T15:05:40.6757435Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202503.zip 595 2025-04-05T00:20:53.634Z
+2026-12-19T15:05:40.6758028Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202504.zip 602 2025-05-05T00:23:11.216Z
+2026-12-19T15:05:40.6758622Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202507.zip 595 2025-08-04T23:03:45.059Z
+2026-12-19T15:05:40.6759227Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202510.zip 604 2025-11-05T00:25:48.276Z
+2026-12-19T15:05:40.6759823Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202606.zip 650 2026-07-05T00:16:40.757Z
+2026-12-19T15:05:40.6760417Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202607.zip 799 2026-08-05T02:19:11.305Z
+2026-12-19T15:05:40.6761019Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202608.zip 912 2026-09-04T20:43:15.889Z
+2026-12-19T15:05:40.6761621Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202609.zip 961 2026-10-05T01:31:33.470Z
+2026-12-19T15:05:40.6762217Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202610.zip 893 2026-11-05T00:14:06.559Z
+2026-12-19T15:05:40.6762816Z   CAND pubsite_prod_4902784816999063741 sales/salesreport_202611.zip 850 2026-12-04T22:36:16.754Z
+2026-12-19T15:05:40.6763748Z top-level prefixes: ['acquisition', 'earnings', 'financial-stats', 'reviews', 'sales', 'stats']
+2026-12-19T15:05:40.6764259Z wrote play-sales.enc.json rows: 6 files: 6
