@@ -311,7 +311,7 @@ def apply_fixes():
             if (ph.get("otherRegionsConfig") or {}).get("free") is not None: return True
         return False
     if not any(has_free(o) and o.get("state") == "ACTIVE" for o in existing):
-        regions = [rc.get("regionCode") for rc in bp.get("regionalConfigs") or [] if rc.get("regionCode")]
+        regions = [rc.get("regionCode") for rc in bp.get("regionalConfigs") or [] if rc.get("regionCode") and rc.get("newSubscriberAvailability")]
         offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
                  "state": "DRAFT",
                  "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
