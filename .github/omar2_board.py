@@ -189,7 +189,35 @@ def admob_fetch():
     notes["admob_apps"] = len(apps)
     notes["admob_units"] = len(units)
     notes["admob_report_status"] = s
-    return dict(acc=acc, apps=apps, units=units, daily=daily), None
+    return dict(acc=acc, apps=apps, units=units, daily=daily, H=H), None
+
+
+def admob_platform_fetch(H, acc):
+    """Same period, split by PLATFORM: daily[platform][day] = [amount, impressions, clicks]."""
+    spec = dict(dateRange={"startDate": dict(year=START.year, month=START.month, day=START.day),
+                           "endDate": dict(year=END.year, month=END.month, day=END.day)},
+                dimensions=["DATE", "PLATFORM"],
+                metrics=["ESTIMATED_EARNINGS", "IMPRESSIONS", "CLICKS"],
+                localizationSettings={"currencyCode": "USD", "languageCode": "en-US"})
+    s, stream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate", H,
+                     {"reportSpec": spec})
+    daily = {}
+    if s != 200 or not isinstance(stream, list):
+        log(f"admob platform report status {s}")
+        return None
+    for item in stream:
+        row = (item or {}).get("row")
+        if not row:
+            continue
+        plat = row["dimensionValues"]["PLATFORM"]["value"]
+        dv = row["dimensionValues"]["DATE"]["value"]
+        day = f"{dv[:4]}-{dv[4:6]}-{dv[6:]}"
+        v = row["metricValues"]
+        cell = daily.setdefault(plat, {}).setdefault(day, [0.0, 0, 0])
+        cell[0] += int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6
+        cell[1] += int(v["IMPRESSIONS"]["integerValue"])
+        cell[2] += int(v["CLICKS"]["integerValue"])
+    return daily
 
 
 def admob_for(app, admob):
@@ -732,6 +760,16 @@ def main():
     admob, admob_reason = admob_fetch()
     notes["admob"] = "ok" if admob else admob_reason
     log(f"source admob: done ({notes['admob']})")
+    admob_platform = None
+    if admob and admob.get("H"):
+        try:
+            _pd = admob_platform_fetch(admob["H"], admob["acc"])
+            if _pd:
+                admob_platform = dict(window=[str(START), str(END)], daily=_pd,
+                                      platforms=sorted(_pd.keys()))
+            log("source admob platform: " + (", ".join(sorted(_pd.keys())) if _pd else "empty"))
+        except Exception as e:
+            log("admob platform split failed: " + repr(e)[:90])
     log("source apple: start")
     apple, apple_reason = apple_fetch()
     notes["apple"] = "ok" if apple else apple_reason
@@ -867,13 +905,67 @@ def main():
     except Exception as e:
         vrow("problems", "المشاكل المفتوحة", None, None, repr(e)[:80])
 
+    # AdMob per platform: re-read the same period with the PLATFORM dimension
+    try:
+        board_pl = (admob_platform or {}).get("daily") or {}
+        src_pl = admob_platform_fetch(admob["H"], admob["acc"]) if (admob and admob.get("H")) else None
+        for plat, label in (("Android", "إعلانات AdMob · أندرويد"), ("iOS", "إعلانات AdMob · آيفون")):
+            b = None
+            if board_pl.get(plat):
+                b = round(sum(float((c[0] if isinstance(c, list) else (c or 0)))
+                              for day, c in board_pl[plat].items() if PERIOD[0] <= day <= PERIOD[1]), 2)
+            sv = None
+            if src_pl and src_pl.get(plat):
+                sv = round(sum(float(c[0]) for day, c in src_pl[plat].items()
+                               if PERIOD[0] <= day <= PERIOD[1]), 2)
+            vrow("admob_" + plat.lower(), label, b, sv,
+                 "إعادة قراءة تقرير AdMob بتقسيم المنصة لنفس الفترة")
+    except Exception as e:
+        vrow("admob_platform", "إعلانات AdMob لكل منصة", None, None,
+             "تعذّرت إعادة القراءة: " + repr(e)[:80])
+
+    # Apple proceeds: re-read every daily sales report and compare day by day
+    try:
+        src_by_day, okd = {}, 0
+        if apple and apple.get("H"):
+            Hap = apple["H"]
+            for back in range(1, 91):
+                day = END - timedelta(days=back - 1)
+                q = urllib.parse.urlencode({"filter[frequency]": "DAILY", "filter[reportDate]": str(day),
+                                            "filter[reportSubType]": "SUMMARY", "filter[reportType]": "SALES",
+                                            "filter[vendorNumber]": VENDOR})
+                s2, raw2 = http("GET", f"{ASC}/salesReports?{q}", {**Hap, "Accept": "application/a-gzip"}, raw=True)
+                if s2 == 200 and raw2:
+                    try:
+                        text2 = gzip.decompress(raw2).decode("utf-8", "replace")
+                    except Exception:
+                        continue
+                    okd += 1
+                    tot2 = 0.0
+                    for row2 in csv.DictReader(io.StringIO(text2), delimiter="\t"):
+                        u2 = int(float(row2.get("Units") or 0))
+                        tot2 += float(row2.get("Developer Proceeds") or 0) * u2
+                    src_by_day[str(day)] = round(tot2, 4)
+        bd = {}
+        for rec in out:
+            for r in ((rec.get("apple") or {}).get("sales") or {}).get("daily") or []:
+                d = str(r.get("date") or "")
+                if d in src_by_day:
+                    bd[d] = bd.get(d, 0.0) + float(r.get("proceeds") or 0)
+        vrow("apple_proceeds", "إيراد آبل (الأيام المقروءة)", round(sum(bd.values()), 2) if bd else None,
+             round(sum(src_by_day.values()), 2) if src_by_day else None,
+             f"إعادة قراءة {okd} تقرير مبيعات يومي من App Store Connect")
+    except Exception as e:
+        vrow("apple_proceeds", "إيراد آبل", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
+
     ok = sum(1 for r in verify["rows"] if r["status"] == "ok")
     mm = sum(1 for r in verify["rows"] if r["status"] == "mismatch")
     un = sum(1 for r in verify["rows"] if r["status"] == "unverifiable")
     verify["summary"] = dict(ok=ok, mismatch=mm, unverifiable=un, total=len(verify["rows"]))
     log("verify summary " + json.dumps(verify["summary"]))
 
-    payload = dict(verify=verify, generated_at=NOW, period=PERIOD, notes=notes, apps=out)
+    payload = dict(verify=verify, admob_platform=admob_platform, generated_at=NOW,
+                   period=PERIOD, notes=notes, apps=out)
     raw = json.dumps(payload, ensure_ascii=False).encode()
     key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
