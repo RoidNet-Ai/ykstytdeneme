@@ -13,11 +13,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'inspect, capture or apply'
+        description: 'inspect, capture, apply, prepare or apply_committed (upload committed Omar set as-is)'
+      version_name:
+        description: 'Target App Store version for apply_committed'
+        required: false
+        default: '1.0.5'
         required: true
         default: 'inspect'
         type: choice
-        options: [inspect, capture, apply, prepare]
+        options: [inspect, capture, apply, prepare, apply_committed]
 
 permissions: {contents: read}
 
@@ -178,7 +182,7 @@ jobs:
           if-no-files-found: error
 
   assets:
-    if: ${{ inputs.mode == 'inspect' || inputs.mode == 'apply' || inputs.mode == 'prepare' }}
+    if: ${{ inputs.mode == 'inspect' || inputs.mode == 'apply' || inputs.mode == 'prepare' || inputs.mode == 'apply_committed' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -190,6 +194,7 @@ jobs:
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           MODE: ${{ inputs.mode }}
+          VERSION_NAME: ${{ inputs.version_name }}
         run: |
           cat > /tmp/pink_assets.py <<'PY'
           import os, json, time, sys, math
@@ -229,7 +234,8 @@ jobs:
                       'w': asset.get('width'), 'h': asset.get('height')}
           def state_summary(app, versions, download=False):
               summary = {}
-              open_v = next((v for v in versions if v['attributes'].get('appStoreState') != 'READY_FOR_SALE'), versions[0])
+              _target = os.environ.get('VERSION_NAME') or ''
+              open_v = next((v for v in versions if v['attributes'].get('versionString') == _target), None) or next((v for v in versions if v['attributes'].get('appStoreState') != 'READY_FOR_SALE'), versions[0])
               for v in versions[:2]:
                   vs = v['attributes'].get('versionString')
                   summary[vs] = {'state': v['attributes'].get('appStoreState'),
@@ -456,12 +462,24 @@ jobs:
               print('COMPOSED', out, img.size, os.path.getsize(out), flush=True)
           SIZES = {'APP_IPHONE_69': (1320, 2868), 'APP_IPHONE_67': (1290, 2796),
                    'APP_IPHONE_65': (1242, 2688), 'APP_IPAD_PRO_3GEN_129': (2064, 2752)}
-          for locale in LOCALES:
-              for dt, (W, H) in SIZES.items():
-                  for i in range(10):
-                      compose_shot(locale, i, W, H, f'generated/{locale}/{dt}/{i+1:02d}.png')
-              compose_wide(locale, 3840, 1646, f'generated/{locale}/header.png', 'header')
-              compose_wide(locale, 3840, 2560, f'generated/{locale}/search.png', 'search')
+          GEN = 'store/pinkwallpaper/generated' if MODE == 'apply_committed' else 'generated'
+          if MODE == 'apply_committed':
+              # Upload Omar's committed, visually approved set byte-for-byte.
+              missing = [f'{GEN}/{locale}/{dt}/{i+1:02d}.png' for locale in LOCALES
+                         for dt in SIZES for i in range(10)
+                         if not os.path.exists(f'{GEN}/{locale}/{dt}/{i+1:02d}.png')]
+              missing += [f'{GEN}/{locale}/{kind}.png' for locale in LOCALES
+                          for kind in ('header', 'search')
+                          if not os.path.exists(f'{GEN}/{locale}/{kind}.png')]
+              print('COMMITTED_SET missing', missing, flush=True)
+              if missing: sys.exit('committed set incomplete')
+          else:
+              for locale in LOCALES:
+                  for dt, (W, H) in SIZES.items():
+                      for i in range(10):
+                          compose_shot(locale, i, W, H, f'generated/{locale}/{dt}/{i+1:02d}.png')
+                  compose_wide(locale, 3840, 1646, f'generated/{locale}/header.png', 'header')
+                  compose_wide(locale, 3840, 2560, f'generated/{locale}/search.png', 'search')
           # ---------------- prepare (version in review) ----------------
           # Compose everything, upload header/search creative assets to the
           # Asset Library and try placement. Never deletes/uploads
@@ -592,6 +610,9 @@ jobs:
                   set69, dt69 = ensure_set(locale, loc_id, 'APP_IPHONE_67')
                   print('SET_69_FALLBACK', locale, dt69, flush=True)
               plan = [(dt69, set69), ('APP_IPHONE_65', None), ('APP_IPAD_PRO_3GEN_129', None)]
+              if MODE == 'apply_committed':
+                  plan = [('APP_IPHONE_69', None), ('APP_IPHONE_67', None),
+                          ('APP_IPHONE_65', None), ('APP_IPAD_PRO_3GEN_129', None)]
               for dt, set_id in plan:
                   if set_id is None:
                       set_id, _ = ensure_set(locale, loc_id, dt)
@@ -603,7 +624,7 @@ jobs:
                       print('SHOT_DELETE_OLD', locale, dt, shot_id, st, flush=True)
                   ok = 0
                   for i in range(1, 11):
-                      if upload_shot(set_id, f'generated/{locale}/{dt}/{i:02d}.png'): ok += 1
+                      if upload_shot(set_id, f'{GEN}/{locale}/{dt}/{i:02d}.png'): ok += 1
                       else: problems.append(f'{locale} {dt} upload {i:02d} failed')
                   print('SET_UPLOADED', locale, dt, ok, '/10', flush=True)
           def upload_creative(path, reference):
@@ -640,10 +661,16 @@ jobs:
               existing = entry_by_locale[locale]['placements']
               for kind, ptype in [('header', 'PRODUCT_PAGE_HEADER_ASSET'),
                                   ('search', 'APP_STORE_SEARCH_RESULTS_ASSET')]:
-                  if existing.get(ptype):
+                  if existing.get(ptype) and MODE != 'apply_committed':
                       print('PLACEMENT_EXISTS', locale, ptype, existing[ptype], flush=True); continue
-                  image_id = upload_creative(f'generated/{locale}/{kind}.png',
-                                             f'pinkwallpaper {kind} {locale} 1.0.3')
+                  if MODE == 'apply_committed':
+                      stp, pl = call('GET', f"/v1/appStoreVersionLocalizations/{loc_id}/placements", **{'limit': 200})
+                      for p in pl.get('data', []):
+                          if p['attributes'].get('placementType') == ptype:
+                              std, _b = call('DELETE', f"/v1/appAssetLibraryPlacements/{p['id']}")
+                              print('PLACEMENT_DELETE_OLD', locale, ptype, p['id'], std, flush=True)
+                  image_id = upload_creative(f'{GEN}/{locale}/{kind}.png',
+                                             f'pinkwallpaper {kind} {locale} 1.0.5 approved')
                   if not image_id:
                       problems.append(f'{locale} {kind} creative upload failed'); continue
                   st, body = call('POST', '/v1/appAssetLibraryPlacements', {'data': {
@@ -666,7 +693,9 @@ jobs:
                   e = after[vs2]['locales'].get(locale, {})
                   for dt in ('APP_IPHONE_69', 'APP_IPHONE_67', 'APP_IPHONE_65', 'APP_IPAD_PRO_3GEN_129'):
                       s = e.get('sets', {}).get(dt)
-                      if not s: continue
+                      if not s:
+                          if MODE == 'apply_committed': bad.append(f'{locale} {dt} set missing')
+                          continue
                       if s['count'] != 10: bad.append(f"{locale} {dt} count {s['count']}")
                       pending += sum(1 for x in s['shots'] if x['state'] != 'COMPLETE')
                   for ptype in ('PRODUCT_PAGE_HEADER_ASSET', 'APP_STORE_SEARCH_RESULTS_ASSET'):
