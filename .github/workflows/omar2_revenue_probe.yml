@@ -1,0 +1,24 @@
+name: Omar 2 revenue probe (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - env:
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+        run: python3 .github/omar2_revenue_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revenue-probe
+          path: revenue-probe.enc.json
+          retention-days: 1
