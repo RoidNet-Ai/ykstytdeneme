@@ -400,8 +400,11 @@ def welcome_intro():
     out = {"welcome_asc_id": wid}
     s, intro = http("GET", f"{ASC}/subscriptions/{wid}/introductoryOffers?limit=200&include=territory", H)
     out["welcome_intro_before"] = len((intro or {}).get("data") or [])
-    if out["welcome_intro_before"]:
-        return out
+    existing_terrs = set()
+    for x in (intro or {}).get("data") or []:
+        tid = ((((x.get("relationships") or {}).get("territory") or {}).get("data") or {}).get("id"))
+        if tid: existing_terrs.add(tid)
+    out["existing_territories"] = sorted(existing_terrs)
     s, yintro = http("GET", f"{ASC}/subscriptions/{yid}/introductoryOffers?limit=200&include=territory", H)
     terrs = []
     for x in (yintro or {}).get("data") or []:
@@ -420,7 +423,7 @@ def welcome_intro():
     out["welcome_price_territories"] = sorted(prices.keys())
     out["welcome_us_price"] = prices.get("USA")
     created = []
-    for tid in terrs:
+    for tid in [t for t in terrs if t not in existing_terrs]:
         target = prices.get(tid)
         if not target:
             created.append({"territory": tid, "skip": "no welcome price"}); continue
