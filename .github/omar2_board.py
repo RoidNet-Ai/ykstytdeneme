@@ -42,7 +42,7 @@ def http(method, url, headers=None, body=None, raw=False):
             data = body
     req = urllib.request.Request(url, data=data, method=method, headers=h)
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
+        with urllib.request.urlopen(req, timeout=45) as r:
             b = r.read()
             return r.status, (b if raw else json.loads(b or b"{}"))
     except urllib.error.HTTPError as e:
@@ -154,29 +154,10 @@ def admob_fetch():
             cell[0] += amt
             cell[1] += int(v["IMPRESSIONS"]["integerValue"])
             cell[2] += int(v["CLICKS"]["integerValue"])
-    # platform split: iOS ad money is real and must be visible, not pooled away
-    platform_daily = {}
-    pspec = dict(spec, dimensions=["DATE", "PLATFORM"])
-    ps, pstream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate", H,
-                       {"reportSpec": pspec})
-    if ps == 200 and isinstance(pstream, list):
-        for item in pstream:
-            row = (item or {}).get("row")
-            if not row:
-                continue
-            plat = row["dimensionValues"]["PLATFORM"]["value"]
-            dv = row["dimensionValues"]["DATE"]["value"]
-            day = f"{dv[:4]}-{dv[4:6]}-{dv[6:]}"
-            v = row["metricValues"]
-            cell = platform_daily.setdefault(plat, {}).setdefault(day, [0.0, 0, 0])
-            cell[0] += int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6
-            cell[1] += int(v["IMPRESSIONS"]["integerValue"])
-            cell[2] += int(v["CLICKS"]["integerValue"])
-    notes["admob_platform_status"] = ps
     notes["admob_apps"] = len(apps)
     notes["admob_units"] = len(units)
     notes["admob_report_status"] = s
-    return dict(acc=acc, apps=apps, units=units, daily=daily, platform_daily=platform_daily), None
+    return dict(acc=acc, apps=apps, units=units, daily=daily), None
 
 
 def admob_for(app, admob):
@@ -325,7 +306,7 @@ def apple_for(app, apple):
                     tpl = ((row.get("attributes") or {}).get("imageAsset") or {}).get("templateUrl")
                     if tpl:
                         urls.append(tpl.replace("{w}", "300").replace("{h}", "0")
-                                    .replace("{c}", "bb").replace("{f}", "png"))
+                                    .replace("{c}", "w").replace("{f}", "png"))
                 item["sets"].append(dict(type=stype, count=len(rows), shots=urls))
             out["locales"].append(item)
     s, iaps = http("GET", f"{ASC}/apps/{aid}/inAppPurchasesV2?limit=50"
@@ -735,10 +716,7 @@ def main():
         if i % 10 == 0:
             print(f"OMAR2_BOARD progress {i}/{len(apps)}", flush=True)
 
-    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out,
-                   admob_platform=dict(daily=(admob or {}).get("platform_daily") or {},
-                                       platforms=sorted(((admob or {}).get("platform_daily") or {}).keys()),
-                                       window=[PERIOD[0], PERIOD[1]]))
+    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out)
     raw = json.dumps(payload, ensure_ascii=False).encode()
     key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
