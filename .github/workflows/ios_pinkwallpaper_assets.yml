@@ -14,14 +14,14 @@ on:
     inputs:
       mode:
         description: 'inspect, capture, apply, prepare or apply_committed (upload committed Omar set as-is)'
-      version_name:
-        description: 'Target App Store version for apply_committed'
-        required: false
-        default: '1.0.5'
         required: true
         default: 'inspect'
         type: choice
         options: [inspect, capture, apply, prepare, apply_committed]
+      version_name:
+        description: 'Target App Store version for apply_committed'
+        required: false
+        default: '1.0.5'
 
 permissions: {contents: read}
 
