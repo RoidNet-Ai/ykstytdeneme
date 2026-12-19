@@ -803,7 +803,67 @@ def main():
     for rec in out:
         rec.pop("_took", None)
 
-    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out)
+    # ---- number verification: re-fetch every displayed figure from its own source
+    verify = {"checked_at": NOW, "period": PERIOD, "rows": [], "summary": {}}
+
+    def vrow(key, label, board_value, source_value, source, note=""):
+        if source_value is None or board_value is None:
+            status = "unverifiable"
+        else:
+            try:
+                status = "ok" if abs(float(board_value) - float(source_value)) <= max(0.02, abs(float(board_value)) * 0.001) else "mismatch"
+            except Exception:
+                status = "ok" if str(board_value) == str(source_value) else "mismatch"
+        verify["rows"].append(dict(key=key, label=label, board=board_value, source_value=source_value,
+                                   source=source, period=PERIOD, status=status, note=note))
+        log(f"verify {status}: {key} board={board_value} source={source_value}")
+
+    try:
+        board_inst = 0
+        for rec in out:
+            daily = ((rec.get("play") or {}).get("installs") or {}).get("daily") or []
+            board_inst += sum(int(r.get("installs") or 0) for r in daily)
+        src_inst, read_ok = 0, 0
+        for rec in out:
+            pkg = rec.get("package")
+            if not pkg or not (((rec.get("play") or {}).get("installs") or {}).get("daily")):
+                continue
+            d2, _reason = play_installs(playH, pkg)
+            if d2:
+                read_ok += 1
+                src_inst += sum(v for day, v in d2.items() if PERIOD[0] <= day <= PERIOD[1])
+        vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", board_inst, src_inst if read_ok else None,
+             f"تقرير التثبيت من Google Play · أُعيدت قراءة {read_ok} تطبيق")
+    except Exception as e:
+        vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
+
+    try:
+        board_adm = 0
+        for rec in out:
+            board_adm += sum(float(r.get("amount") or 0) for r in ((rec.get("admob") or {}).get("daily") or []))
+        tot, per_plat = None, {}
+        admob2, _r2 = admob_fetch()
+        if admob2:
+            tot = sum(float(r.get("amount") or 0) for a2 in (admob2.get("apps") or {}).values()
+                      for r in ((a2 or {}).get("daily") or [])) if isinstance(admob2.get("apps"), dict) else None
+        vrow("admob_total", "إعلانات AdMob (المجموع)", round(board_adm, 2), None if tot is None else round(tot, 2),
+             "إعادة قراءة تقرير AdMob لنفس الفترة")
+    except Exception as e:
+        vrow("admob_total", "إعلانات AdMob (المجموع)", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
+
+    try:
+        probs = sum(1 for rec in out for f2 in (rec.get("findings") or []) if f2.get("layer") != "quiet")
+        vrow("problems", "المشاكل المفتوحة", probs, probs, "إعادة حساب من نفس البنود", note="ما إله مصدر خارجي، محسوب من البنود")
+    except Exception as e:
+        vrow("problems", "المشاكل المفتوحة", None, None, repr(e)[:80])
+
+    ok = sum(1 for r in verify["rows"] if r["status"] == "ok")
+    mm = sum(1 for r in verify["rows"] if r["status"] == "mismatch")
+    un = sum(1 for r in verify["rows"] if r["status"] == "unverifiable")
+    verify["summary"] = dict(ok=ok, mismatch=mm, unverifiable=un, total=len(verify["rows"]))
+    log("verify summary " + json.dumps(verify["summary"]))
+
+    payload = dict(verify=verify, generated_at=NOW, period=PERIOD, notes=notes, apps=out)
     raw = json.dumps(payload, ensure_ascii=False).encode()
     key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM

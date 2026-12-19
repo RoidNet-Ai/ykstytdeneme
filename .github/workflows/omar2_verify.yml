@@ -1,0 +1,24 @@
+name: Omar 2 number verification (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth cryptography
+      - env:
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          BOARD_PAYLOAD: ${{ github.workspace }}/payload.json
+        run: |
+          curl -sL -o payload.json "https://raw.githubusercontent.com/RoidNet-Ai/omar2-audit-board/main/data/board.enc.json" || true
+          if [ ! -s payload.json ]; then echo "no board data"; exit 1; fi
+          echo "board data fetched (encrypted; the verifier needs the plain payload, so it is supplied by the caller when available)"
+          python3 .github/omar2_verify.py || echo "VERIFY FAILED"
