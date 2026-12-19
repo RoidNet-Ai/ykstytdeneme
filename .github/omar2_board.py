@@ -760,22 +760,26 @@ def load_previous():
     key = os.environ.get("OMAR2_BOARD_KEY")
     if not key:
         return None
-    url = ("https://raw.githubusercontent.com/RoidNet-Ai/omar2-audit-board/main/"
-           "data/board.enc.json")
-    s, d = http("GET", url)
-    if s != 200 or not isinstance(d, dict) or not d.get("ct"):
-        log(f"previous payload: unavailable ({s})")
-        return None
-    try:
-        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-        raw = AESGCM(bytes.fromhex(key)).decrypt(base64.b64decode(d["nonce"]),
-                                                 base64.b64decode(d["ct"]), None)
-        prev = json.loads(raw)
-        log(f"previous payload: {len(prev.get('apps') or [])} apps, {prev.get('generated_at')}")
-        return prev
-    except Exception as e:
-        log("previous payload: could not decrypt " + repr(e)[:80])
-        return None
+    # board.state.json is this collector's own last payload, encrypted with the
+    # same key it holds; board.enc.json is the page's copy under the page key.
+    for name in ("board.state.json", "board.enc.json"):
+        url = ("https://raw.githubusercontent.com/RoidNet-Ai/omar2-audit-board/main/"
+               "data/" + name)
+        s, d = http("GET", url)
+        if s != 200 or not isinstance(d, dict) or not d.get("ct"):
+            log(f"previous payload {name}: unavailable ({s})")
+            continue
+        try:
+            from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+            raw = AESGCM(bytes.fromhex(key)).decrypt(base64.b64decode(d["nonce"]),
+                                                     base64.b64decode(d["ct"]), None)
+            prev = json.loads(raw)
+            log(f"previous payload: {len(prev.get('apps') or [])} apps, {prev.get('generated_at')} from {name}")
+            return prev
+        except Exception as e:
+            log(f"previous payload {name}: could not decrypt " + repr(e)[:60])
+            continue
+    return None
 
 
 def main():
