@@ -1,0 +1,23 @@
+name: Omar 2 release state (read-only)
+# Reads every track and release for the packages whose Play page returns 404,
+# so we can tell "never shipped" from "pulled after being live".
+on:
+  push:
+    paths:
+      - '.github/omar2_release_state.py'
+      - '.github/omar2_release_404.txt'
+      - '.github/workflows/omar2_release_state.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth
+      - name: Read release state
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 .github/omar2_release_state.py
