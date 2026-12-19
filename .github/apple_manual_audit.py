@@ -415,7 +415,12 @@ def apply_safe(asc, rec, opts):
     # Category + content rights where never set (editable appInfo only)
     CATEGORY = {"asvabprep": "EDUCATION", "ielts": "EDUCATION", "nclexrn": "EDUCATION",
                 "realestateprep": "EDUCATION", "satprep": "EDUCATION",
-                "airesumebuilder.atscv": "BUSINESS"}
+                "airesumebuilder.atscv": "BUSINESS",
+                "smallbusinessdeductions": "FINANCE",
+                "collage.arabic": "PHOTO_AND_VIDEO",
+                "sleepresetcoach": "HEALTH_AND_FITNESS",
+                "visualschedule": "EDUCATION",
+                "freelancecontracts": "BUSINESS"}
     for info in infos:
         if info.get("state") in EDITABLE and not info.get("primary_category") \
                 and slug in CATEGORY:
@@ -756,8 +761,18 @@ def main():
     ap.add_argument("--fix-availability", action="store_true")
     ap.add_argument("--fix-waiting-release", action="store_true")
     ap.add_argument("--fix-live-age", action="store_true")
+    ap.add_argument("--slugs", default="", help="comma-separated worked slugs; empty=all")
     opts = ap.parse_args()
     apps = worked_apps()
+    if opts.slugs.strip():
+        wanted = [s.strip() for s in opts.slugs.split(",") if s.strip()]
+        known = {s for s, _ in apps}
+        unknown = [s for s in wanted if s not in known]
+        if unknown:
+            print(f"unknown/non-worked slugs refused: {unknown}")
+            return 1
+        apps = [(s, p) for s, p in apps if s in wanted]
+        print(f"scoped to {len(apps)} worked apps: {[s for s, _ in apps]}")
     worked = {pkg: slug for slug, pkg in apps}
     asc = ASC()
     records, excluded, partial = [], 0, False

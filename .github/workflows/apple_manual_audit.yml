@@ -26,6 +26,10 @@ on:
         description: attempt new age-rating answers on live apps
         required: false
         default: "false"
+      slugs:
+        description: comma-separated worked slugs to scope to (empty = all worked apps)
+        required: false
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -40,6 +44,7 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
           ARGS="--mode ${{ inputs.mode }}"
+          if [ -n "${{ inputs.slugs }}" ]; then ARGS="$ARGS --slugs ${{ inputs.slugs }}"; fi
           if [ "${{ inputs.fix_advertising }}" = "true" ]; then ARGS="$ARGS --fix-advertising"; fi
           if [ "${{ inputs.fix_encryption }}" = "true" ]; then ARGS="$ARGS --fix-encryption"; fi
           if [ "${{ inputs.fix_availability }}" = "true" ]; then ARGS="$ARGS --fix-availability"; fi
