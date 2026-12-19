@@ -315,8 +315,10 @@ def apply_fixes():
         offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
                  "state": "DRAFT",
                  "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
+                 "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions if r != "ET"],
+                 "otherRegionsConfig": {"newSubscriberAvailability": True},
                  "phases": [{"duration": "P1W", "recurrenceCount": 1,
-                             "regionalConfigs": [{"regionCode": "US", "free": {}}],
+                             "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions if r != "ET"],
                              "otherRegionsConfig": {"free": {}}}]}
         rv = (bp.get("regionsVersion") or {}).get("version") or "2022/02"
         out["play_regions_version"] = rv; out["play_bp_keys"] = sorted(bp.keys()); out["play_bp_regions_version_raw"] = bp.get("regionsVersion")
