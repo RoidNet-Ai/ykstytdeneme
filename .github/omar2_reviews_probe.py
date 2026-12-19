@@ -70,6 +70,8 @@ def asc_jwt():
 
 
 AH = {"Authorization": "Bearer " + asc_jwt()}
+st0, d0 = http(ASC + "/apps?limit=3&fields[apps]=name,bundleId", AH)
+print(f"ASC apps (new key) -> {st0} count={len((d0 or {}).get('data') or [])} err={(d0 or {}).get('error','')[:120]}")
 APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or
              "1541909539,6848825482,6849205419").split(",") if x.strip()]
 if not APPLE_IDS:
