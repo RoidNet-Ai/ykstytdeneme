@@ -775,6 +775,26 @@ def exam(slug):
 def probe(slug):
     asc = Asc()
     app_id = asc.guard(slug)
+    if slug in ("asvabprep", "ielts", "collage.arabic"):
+        groups = asc.all(f"/v1/apps/{app_id}/subscriptionGroups?limit=50")
+        for g in groups:
+            for s in asc.all(f"/v1/subscriptionGroups/{g['id']}"
+                             "/subscriptions?limit=50"):
+                print(" SUBATTR", s["attributes"])
+                vers = asc.all(f"/v1/subscriptions/{s['id']}/versions"
+                               "?limit=10")
+                for v in vers:
+                    print("  SUBVER", v["id"], v["attributes"])
+                st, shot = asc.call(
+                    "GET", f"/v1/subscriptions/{s['id']}"
+                           "/appStoreReviewScreenshot", quiet=True)
+                print("  SHOT", (shot.get("data") or {}).get("attributes"))
+        for x in asc.all(f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50"):
+            print(" IAPATTR", x["attributes"])
+            vers = asc.all(f"/v2/inAppPurchases/{x['id']}/versions?limit=10")
+            for v in vers:
+                print("  IAPVER", v["id"], v["attributes"])
+        return
     for path in (f"/v1/apps/{app_id}/inAppPurchases?limit=50",
                  f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50",
                  f"/v1/apps/{app_id}/subscriptionGroups?limit=50"
