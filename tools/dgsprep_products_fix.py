@@ -100,16 +100,21 @@ def sub_usa(sid):
         points.update({i["id"]: i for i in d.get("included", []) if i["type"] == "subscriptionPricePoints"})
         url = (d.get("links") or {}).get("next")
     usa, future = None, []
+    tur = None
     for pr in rows:
         rel = pr.get("relationships", {})
         terr = (rel.get("territory", {}).get("data") or {}).get("id")
+        if terr == "TUR":
+            pp = points.get((rel.get("subscriptionPricePoint", {}).get("data") or {}).get("id"), {})
+            if not (pr.get("attributes") or {}).get("startDate"):
+                tur = (pp.get("attributes") or {}).get("customerPrice")
         if terr == "USA":
             pp = points.get((rel.get("subscriptionPricePoint", {}).get("data") or {}).get("id"), {})
             price = (pp.get("attributes") or {}).get("customerPrice")
             start = (pr.get("attributes") or {}).get("startDate")
             if start: future.append((start, price))
             else: usa = price
-    return usa, len(rows), future
+    return usa, len(rows), future, tur
 
 def iap_prices(iid):
     st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule", include="manualPrices,baseTerritory")
@@ -143,7 +148,7 @@ def describe_apple(tag):
                      for l in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptionGroupLocalizations", limit=50)])
         for s in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions", limit=50):
             a = s["attributes"]; subs[a.get("productId")] = (g["id"], s)
-            usa, rows, future = sub_usa(s["id"])
+            usa, rows, future, tur = sub_usa(s["id"])
             locs = getall(f"/v1/subscriptions/{s['id']}/subscriptionLocalizations", limit=50)
             st2, av = call("GET", f"/v1/subscriptions/{s['id']}/subscriptionAvailability")
             terr_n = 0
@@ -151,13 +156,21 @@ def describe_apple(tag):
                 terr_n = len(getall(f"/v1/subscriptionAvailabilities/{av['data']['id']}/availableTerritories", limit=200))
             st3, shot = call("GET", f"/v1/subscriptions/{s['id']}/appStoreReviewScreenshot")
             log(tag, "sub", a.get("productId"), s["id"], a.get("state"), a.get("subscriptionPeriod"),
-                "USA", usa, "priceRows", rows, "future", future,
+                "USA", usa, "TUR", tur, "priceRows", rows, "future", future,
                 "locs", [(l["attributes"].get("locale"), l["attributes"].get("name"),
                           len(l["attributes"].get("description") or "")) for l in locs],
                 "terr", terr_n, "reviewShot", bool(shot.get("data")), "reviewNote", bool(a.get("reviewNote")))
     for suffix in ALL_IDS:
         if f"{PKG}.{suffix}" not in subs:
             log(tag, "sub MISSING", f"{PKG}.{suffix}")
+    # TUR price tiers near discount targets, from an existing yearly sub + lifetime iap
+    ysub = subs.get(f"{PKG}.pro_yearly")
+    if ysub:
+        pts = getall(f"/v1/subscriptions/{ysub[1]['id']}/pricePoints",
+                     **{"filter[territory]": "TUR", "limit": 200})
+        vals = sorted(float(p["attributes"]["customerPrice"]) for p in pts
+                      if p["attributes"].get("customerPrice"))
+        log(tag, "sub TUR tiers near 1000", [v for v in vals if 700 <= v <= 1600])
     iaps = {}
     for ver in ("inAppPurchasesV2", "inAppPurchases"):
         for x in getall(f"/v1/apps/{APPLE_APP}/{ver}", limit=50):
@@ -299,7 +312,7 @@ def complete_sub(sid, suffix, usd):
                                "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
                                                  "availableTerritories": {"data": [{"type": "territories", "id": t} for t in terrs]}}}})
         log("DGS_APPLY sub availability", suffix, st, len(terrs))
-    usa, rows, _ = sub_usa(sid)
+    usa, rows, _, _tur = sub_usa(sid)
     if usa is None and usd:
         set_sub_price(sid, f"{usd:.2f}")
     else:
