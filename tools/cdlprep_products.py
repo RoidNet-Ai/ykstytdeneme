@@ -337,6 +337,71 @@ def rc_describe(label="RC"):
     return matched
 
 
+def rc_apply():
+    """Proven gaps only: (1) RC iOS app missing ASC API key + vendor number,
+    (2) RC iOS access_90day product exists but is not attached to the pro
+    entitlement. No deletions, no package change (the default package sells
+    access_90day_nr on iOS, which is the non-renewing product in review),
+    no price change, no store submission."""
+    projects, _ = rc_all("/projects?limit=100")
+    project = next((p for p in projects
+                    if p["id"] == "proj46023a32"
+                    and "cdl" in (p.get("name") or "").lower()), None)
+    if project is None:
+        print("APPLY_ABORT project proj46023a32 not found by id+name")
+        return
+    pid = project["id"]
+    apps, _ = rc_all(f"/projects/{pid}/apps?limit=100")
+    ios = next((a for a in apps if a.get("type") == "app_store"
+                and (a.get("app_store") or {}).get("bundle_id") == PKG), None)
+    play = next((a for a in apps if a.get("type") == "play_store"
+                 and (a.get("play_store") or {}).get("package_name") == PKG), None)
+    if not ios or not play:
+        print("APPLY_ABORT identity apps missing", bool(ios), bool(play))
+        return
+    print("APPLY_IDENTITY_OK", pid, ios["id"], play["id"])
+    body = {"app_store": {
+        "bundle_id": PKG,
+        "app_store_connect_api_key": os.environ.get("ASC_KEY_P8", "").strip(),
+        "app_store_connect_api_key_id": ASC_KEY_ID,
+        "app_store_connect_api_key_issuer": ASC_ISSUER_ID,
+        "subscription_private_key": os.environ.get("ASC_SUBSCRIPTION_KEY_P8", "").strip(),
+        "subscription_key_id": os.environ.get("ASC_SUBSCRIPTION_KEY_ID", "").strip(),
+        "subscription_key_issuer": os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID", "").strip(),
+        "app_store_connect_vendor_number": "91129713"}}
+    body["app_store"] = {k: v for k, v in body["app_store"].items() if v}
+    print("APPLY_RC_IOS_CREDENTIAL_FIELDS", sorted(body["app_store"]))
+    st, data = rc("POST", f"/projects/{pid}/apps/{ios['id']}", body)
+    print("APPLY_RC_CREDENTIALS_IOS", st,
+          json.dumps(data)[:400] if st >= 400 else "ok")
+    for env_name in ("production", "sandbox"):
+        st, data = rc("POST",
+                      f"/projects/{pid}/apps/{ios['id']}"
+                      "/actions/configure_app_store_server_notifications",
+                      {"environment": env_name, "overwrite": False})
+        print("APPLY_RC_ASN", env_name, st,
+              json.dumps(data)[:300] if st >= 400 else "ok")
+    ents, _ = rc_all(f"/projects/{pid}/entitlements?limit=100")
+    ent = next((e for e in ents if e.get("lookup_key") == "pro"), None)
+    products, _ = rc_all(f"/projects/{pid}/products?limit=100")
+    orphan = next((p for p in products
+                   if p.get("app_id") == ios["id"]
+                   and p.get("store_identifier") == PKG + ".access_90day"), None)
+    if ent and orphan:
+        attached, _ = rc_all(f"/projects/{pid}/entitlements/{ent['id']}/products?limit=100")
+        if any(p["id"] == orphan["id"] for p in attached):
+            print("APPLY_ENTITLEMENT_ALREADY_ATTACHED", orphan["id"])
+        else:
+            st, data = rc("POST",
+                          f"/projects/{pid}/entitlements/{ent['id']}"
+                          "/actions/attach_products",
+                          {"product_ids": [orphan["id"]]})
+            print("APPLY_ENTITLEMENT_ATTACH", orphan["id"], st,
+                  json.dumps(data)[:400] if st >= 400 else "ok")
+    else:
+        print("APPLY_ENTITLEMENT_SKIP", bool(ent), bool(orphan))
+
+
 def main():
     print("MODE", MODE, "package", PKG)
     token = play_token()
@@ -345,7 +410,11 @@ def main():
     token = asc_token()
     if token:
         asc_describe(token)
-    rc_describe()
+    if MODE == "apply":
+        rc_apply()
+        rc_describe("RC_READBACK")
+    else:
+        rc_describe()
     print("RESULT done mode", MODE)
 
 
