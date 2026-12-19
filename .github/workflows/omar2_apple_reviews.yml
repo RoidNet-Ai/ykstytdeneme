@@ -1,0 +1,24 @@
+name: Omar 2 apple reviews collect (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - env:
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8_REVIEWS }}
+          ASC_KEY_ID: MJ4882GP4B
+        run: |
+          if [ -z "$ASC_KEY_P8" ]; then echo "ASC_KEY_P8_REVIEWS: EMPTY"; exit 0; fi
+          python3 .github/omar2_apple_reviews.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apple-reviews
+          path: apple-reviews.enc.json
+          retention-days: 1
