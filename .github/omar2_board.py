@@ -868,16 +868,19 @@ def main():
                 continue
             try:
                 res = play_installs(playH, pkg)
-                d2 = res[0] if isinstance(res, tuple) else res
-                if d2:
+                rows2 = res[0] if isinstance(res, tuple) else res
+                if rows2:
                     read_ok += 1
-                    src_inst += sum(v for day, v in d2.items() if PERIOD[0] <= day <= PERIOD[1])
+                    src_inst += sum(int(r2.get("installs") or 0) for r2 in rows2
+                                    if PERIOD[0] <= str(r2.get("date")) <= PERIOD[1])
+                elif isinstance(res, tuple) and res[1] and not first_err:
+                    first_err = str(res[1])[:60]
             except Exception as e2:
                 if not first_err:
                     first_err = repr(e2)[:80]
         vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", board_inst,
              src_inst if read_ok else None,
-             f"تقرير التثبيت من Google Play · أُعيدت قراءة {read_ok} تطبيق" + (f" · {first_err}" if first_err and not read_ok else ""))
+             f"تقرير التثبيت من Google Play · أُعيدت قراءة {read_ok} تطبيق" + (f" · {first_err}" if first_err else ""))
     except Exception as e:
         vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
 
@@ -892,7 +895,12 @@ def main():
             for aid, days in admob2["daily"].items():
                 for day, cell in (days or {}).items():
                     if PERIOD[0] <= day <= PERIOD[1]:
-                        amt = cell.get("amount") if isinstance(cell, dict) else (cell or 0)
+                        if isinstance(cell, dict):
+                            amt = cell.get("amount")
+                        elif isinstance(cell, list):
+                            amt = cell[0] if cell else 0
+                        else:
+                            amt = cell
                         tot += float(amt or 0)
         vrow("admob_total", "إعلانات AdMob (المجموع)", round(board_adm, 2), None if tot is None else round(tot, 2),
              "إعادة قراءة تقرير AdMob لنفس الفترة" + ("" if tot is not None else f" · {r2 or 'تعذر' }"))
