@@ -1,0 +1,21 @@
+﻿2026-12-19T15:04:31.3279626Z ##[group]Run python3 .github/omar2_play_sales.py
+2026-12-19T15:04:31.3280263Z [36;1mpython3 .github/omar2_play_sales.py[0m
+2026-12-19T15:04:31.3312643Z shell: /usr/bin/bash -e {0}
+2026-12-19T15:04:31.3312869Z env:
+2026-12-19T15:04:31.3313470Z   OMAR2_BOARD_KEY: ***
+2026-12-19T15:04:31.3313686Z   PLAY_SA_JSON: 
+2026-12-19T15:04:31.3313881Z   PLAY_REPORTS_BUCKET: 
+2026-12-19T15:04:31.3314085Z ##[endgroup]
+2026-12-19T15:04:31.4130443Z Traceback (most recent call last):
+2026-12-19T15:04:31.4133390Z   File "/home/runner/work/ykstytdeneme/ykstytdeneme/.github/omar2_play_sales.py", line 13, in <module>
+2026-12-19T15:04:31.4134072Z     sa = json.loads(os.environ["PLAY_SA_JSON"])
+2026-12-19T15:04:31.4134441Z   File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
+2026-12-19T15:04:31.4134806Z     return _default_decoder.decode(s)
+2026-12-19T15:04:31.4135162Z            ~~~~~~~~~~~~~~~~~~~~~~~^^^
+2026-12-19T15:04:31.4135577Z   File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
+2026-12-19T15:04:31.4136148Z     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+2026-12-19T15:04:31.4136462Z                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T15:04:31.4136761Z   File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
+2026-12-19T15:04:31.4137118Z     raise JSONDecodeError("Expecting value", s, err.value) from None
+2026-12-19T15:04:31.4137506Z json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-19T15:04:31.4278996Z ##[error]Process completed with exit code 1.
