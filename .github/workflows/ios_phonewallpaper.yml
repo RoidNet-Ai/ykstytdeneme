@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, build, metadata, apply, submit, withdraw, reupload, locale, release]}
-      version_name: {description: 'Version name', required: false, default: '2.0.15'}
-      build_number: {description: 'Build number', required: false, default: '1044'}
+      version_name: {description: 'Version name', required: false, default: '2.0.16'}
+      build_number: {description: 'Build number', required: false, default: '1045'}
 permissions: {contents: read}
 env:
   BUNDLE_ID: com.roidnet.phonewallpaper
@@ -319,4 +319,345 @@ jobs:
           <key>method</key><string>app-store-connect</string>
           <key>teamID</key><string>$TEAM_ID</string>
           <key>signingStyle</key><string>manual</string>
-          <key>signi
+          <key>signingCertificate</key><string>iPhone Distribution</string>
+          <key>provisioningProfiles</key><dict><key>$BUNDLE_ID</key><string>$PROFILE_NAME</string></dict>
+          <key>uploadSymbols</key><true/>
+          </dict></plist>
+          PL
+          # version from inputs
+          sed -i '' "s/^version: .*/version: ${{ inputs.version_name }}+${{ inputs.build_number }}/" pubspec.yaml
+          grep '^version:' pubspec.yaml
+      - name: Guard iOS source (PrivacyInfo/manual signing)
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
+        working-directory: pw
+        run: |
+          python3 - <<'PY'
+          import plistlib,sys
+          for f in ['ios/Runner/PrivacyInfo.xcprivacy','ios/Runner/Runner.entitlements','ios/Runner/Info.plist','ios/Runner/GoogleService-Info.plist']:
+              plistlib.load(open(f,'rb')); print('plist ok',f)
+          pbx=open('ios/Runner.xcodeproj/project.pbxproj').read()
+          checks={
+           'no Automatic signing':'CODE_SIGN_STYLE = Automatic' not in pbx,
+           'manual signing':'CODE_SIGN_STYLE = Manual' in pbx,
+           'pinned profile':'com.roidnet.phonewallpaper appstore ci' in pbx,
+           'entitlements linked':'CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;' in pbx,
+           'PrivacyInfo in Resources':'PrivacyInfo.xcprivacy in Resources' in pbx,
+           'GoogleService in Resources':'GoogleService-Info.plist in Resources' in pbx,
+           'iOS 15 target':'IPHONEOS_DEPLOYMENT_TARGET = 15.0;' in pbx,
+          }
+          print(checks)
+          if not all(checks.values()): sys.exit('iOS source guard failed')
+          PY
+          ! grep -R "allowProvisioningUpdates" .github ios || { echo 'automatic signing flag found'; exit 1; }
+      - uses: subosito/flutter-action@v2
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
+        with: {channel: stable, cache: true}
+      - name: Build IPA
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
+        working-directory: pw
+        run: |
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+          flutter pub get
+          (cd ios && pod install --repo-update)
+          flutter build ipa --release --export-options-plist=ExportOptions.plist
+          ls -la build/ios/ipa/
+          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          unzip -l "$IPA" | grep -E 'Payload/Runner.app/(PrivacyInfo.xcprivacy|GoogleService-Info.plist|Info.plist)$'
+          rm -rf /tmp/pw-ipa && mkdir /tmp/pw-ipa && unzip -q "$IPA" -d /tmp/pw-ipa
+          plutil -lint /tmp/pw-ipa/Payload/Runner.app/PrivacyInfo.xcprivacy
+          plutil -p /tmp/pw-ipa/Payload/Runner.app/Info.plist | tee /tmp/pw-info.txt | grep -E 'CFBundleDisplayName|CFBundleShortVersionString|CFBundleVersion'
+          grep -q '"CFBundleDisplayName" => "Luxury Wallpapers"' /tmp/pw-info.txt
+          grep -q '"CFBundleShortVersionString" => "${{ inputs.version_name }}"' /tmp/pw-info.txt
+          grep -q '"CFBundleVersion" => "${{ inputs.build_number }}"' /tmp/pw-info.txt
+          echo 'PASS IPA display name/version/build'
+          codesign -d --entitlements :- /tmp/pw-ipa/Payload/Runner.app 2>/dev/null | head -40 || true
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
+        with: {name: pw-ipa, path: pw/build/ios/ipa/*.ipa, retention-days: 7}
+      - name: Upload + attach build, fill whatsNew/review notes, submit
+        if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' || inputs.mode == 'submit' || inputs.mode == 'metadata' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          VNAME: ${{ inputs.version_name }}
+          VBUILD: ${{ inputs.build_number }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "apply" ] || [ "$MODE" = "build" ]; then
+            IPA=$(ls pw/build/ios/ipa/*.ipa | head -1)
+            echo "IPA $IPA"
+            mkdir -p ~/.appstoreconnect/private_keys
+            printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8
+            xcrun altool --upload-app -f "$IPA" --type ios --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+          fi
+          if [ "$MODE" = "metadata" ]; then
+            echo 'METADATA: skipping build attach'
+          else
+          cat > /tmp/asc_attach_pw.py <<'PY'
+          import os, json, time, sys
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'; BUNDLE=os.environ['BUNDLE_ID']
+          VNAME=os.environ['VNAME']; VBUILD=os.environ['VBUILD']
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code,flush=True)
+              if r.status_code>=300:
+                  print(r.text[:2000]); raise SystemExit(f'ASC {m} {path} -> {r.status_code}')
+              return r.json() if r.content else {}
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  b=call('GET',url,**params) if first else requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  first=False; out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          app=all_('/v1/apps',**{'filter[bundleId]':BUNDLE,'limit':5})[0]['id']
+          versions=all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':50})
+          target=[v for v in versions if v['attributes'].get('versionString')==VNAME][0]
+          vid=target['id']; print('TARGET',VNAME,target['attributes'].get('appStoreState'),vid,flush=True)
+          deadline=time.time()+1500
+          build=None
+          while time.time()<deadline:
+              builds=all_('/v1/builds',**{'filter[app]':app,'filter[version]':VBUILD,'limit':10})
+              for b in builds:
+                  pr=call('GET',f"/v1/builds/{b['id']}/preReleaseVersion").get('data') or {}
+                  print('BUILD_CANDIDATE',b['attributes'].get('version'),b['attributes'].get('processingState'),'expired',b['attributes'].get('expired'),'preRelease',(pr.get('attributes') or {}).get('version'),flush=True)
+                  if (pr.get('attributes') or {}).get('version')==VNAME:
+                      build=b
+              if build and build['attributes'].get('processingState')=='VALID':
+                  break
+              if build and build['attributes'].get('processingState') in ('INVALID','FAILED'):
+                  raise SystemExit('build processing failed: '+str(build['attributes']))
+              print('waiting build processing...',flush=True); time.sleep(60)
+          if not build or build['attributes'].get('processingState')!='VALID':
+              raise SystemExit('build not VALID yet')
+          call('PATCH',f'/v1/appStoreVersions/{vid}/relationships/build',{'data':{'type':'builds','id':build['id']}})
+          print('BUILD ATTACHED',VBUILD,build['id'],flush=True)
+          PY
+            python3 /tmp/asc_attach_pw.py
+          fi
+          cat > /tmp/asc_submit_pw.py <<'PY'
+          import os, json, time, sys
+          import jwt, requests
+          API='https://api.appstoreconnect.apple.com'; BUNDLE=os.environ['BUNDLE_ID']
+          VNAME=os.environ['VNAME']; MODE=os.environ.get('MODE','submit')
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'}, os.environ['ASC_KEY_P8'].strip(), algorithm='ES256', headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+tok()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params,data=None if body is None else json.dumps(body),timeout=120)
+              print(m,path.split('?')[0],r.status_code)
+              if r.status_code>=300:
+                  print(r.text[:2000]); raise SystemExit(f'ASC {m} {path} -> {r.status_code}')
+              return r.json() if r.content else {}
+          def all_(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  b=call('GET',url,**params) if first else requests.get(url,headers={'Authorization':'Bearer '+tok()},timeout=120).json()
+                  first=False; out+=b.get('data',[]); url=(b.get('links') or {}).get('next')
+              return out
+          app=all_('/v1/apps',**{'filter[bundleId]':BUNDLE,'limit':5})[0]['id']
+          versions=all_(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':50})
+          target=[v for v in versions if v['attributes'].get('versionString')==VNAME][0]
+          vid=target['id']; print('TARGET',VNAME,target['attributes'].get('appStoreState'),vid)
+          # copy localization fields from previous version if target fields empty; set whatsNew
+          prev=[v for v in versions if v['id']!=vid and v['attributes'].get('appStoreState')=='READY_FOR_SALE'] or [v for v in versions if v['id']!=vid]
+          prev_locs={}
+          if prev:
+              for l in all_(f"/v1/appStoreVersions/{prev[0]['id']}/appStoreVersionLocalizations",limit=50):
+                  prev_locs[l['attributes']['locale']]=l['attributes']
+          locs=all_(f'/v1/appStoreVersions/{vid}/appStoreVersionLocalizations',limit=50)
+          print('TARGET_LOCALES',[l['attributes']['locale'] for l in locs],'PREV_LOCALES',list(prev_locs))
+          if not locs and prev_locs:
+              for locale,a in prev_locs.items():
+                  body={'data':{'type':'appStoreVersionLocalizations','attributes':{'locale':locale,
+                    'description':a.get('description'),'keywords':a.get('keywords'),'supportUrl':a.get('supportUrl'),
+                    'marketingUrl':a.get('marketingUrl'),'promotionalText':a.get('promotionalText')},
+                    'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}}
+                  body['data']['attributes']={k:v for k,v in body['data']['attributes'].items() if v}
+                  call('POST','/v1/appStoreVersionLocalizations',body); print('LOC created',locale)
+              locs=all_(f'/v1/appStoreVersions/{vid}/appStoreVersionLocalizations',limit=50)
+          for l in locs:
+              locale=l['attributes']['locale']; a=l['attributes']; p=prev_locs.get(locale,{})
+              patch={}
+              for f in ['description','keywords','supportUrl','marketingUrl','promotionalText']:
+                  if not a.get(f) and p.get(f): patch[f]=p[f]
+              # ensure Terms/Privacy footer in description
+              desc=patch.get('description') or a.get('description') or ''
+              if desc and 'roidnet.com/links/app-terms.html' not in desc:
+                  patch['description']=desc.rstrip()+'\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
+              patch['whatsNew']='- اسم التطبيق الآن خلفيات جوال فخمة في كل مكان\n- تحسين الثبات والأداء وإصلاحات' if locale.startswith('ar') else '- The app name is now Luxury Wallpapers everywhere\n- Stability, performance and bug fixes'
+              call('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
+              print('LOC patched',locale,sorted(patch))
+              sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
+              print('LOC shotSets',locale,[(s['attributes'].get('screenshotDisplayType')) for s in sets])
+          # copy screenshots from previous version if target locale has none
+          prev_loc_ids={}
+          if prev:
+              for l in all_(f"/v1/appStoreVersions/{prev[0]['id']}/appStoreVersionLocalizations",limit=50):
+                  prev_loc_ids[l['attributes']['locale']]=l['id']
+          for l in locs:
+              locale=l['attributes']['locale']
+              sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
+              have={s['attributes'].get('screenshotDisplayType') for s in sets}
+              if locale not in prev_loc_ids: continue
+              psets=all_(f"/v1/appStoreVersionLocalizations/{prev_loc_ids[locale]}/appScreenshotSets",limit=50)
+              for ps in psets:
+                  dt=ps['attributes'].get('screenshotDisplayType')
+                  if dt in have:
+                      print('SHOTS exist',locale,dt); continue
+                  shots=all_(f"/v1/appScreenshotSets/{ps['id']}/appScreenshots",limit=50)
+                  if not shots: continue
+                  ns=call('POST','/v1/appScreenshotSets',{'data':{'type':'appScreenshotSets','attributes':{'screenshotDisplayType':dt},'relationships':{'appStoreVersionLocalization':{'data':{'type':'appStoreVersionLocalizations','id':l['id']}}}}})['data']
+                  print('SHOTS set created',locale,dt,'from',len(shots))
+                  for sh in shots:
+                      a=sh['attributes']; asset=a.get('imageAsset') or {}
+                      tpl=asset.get('templateUrl'); w=asset.get('width'); h=asset.get('height')
+                      if not tpl: print('SHOTS no template',a.get('fileName')); continue
+                      url=tpl.replace('{w}',str(w)).replace('{h}',str(h)).replace('{f}','png')
+                      data=requests.get(url,timeout=120).content
+                      fn=a.get('fileName') or 'screenshot.png'
+                      if not fn.lower().endswith('.png'): fn=fn.rsplit('.',1)[0]+'.png'
+                      up=call('POST','/v1/appScreenshots',{'data':{'type':'appScreenshots','attributes':{'fileName':fn,'fileSize':len(data)},'relationships':{'appScreenshotSet':{'data':{'type':'appScreenshotSets','id':ns['id']}}}}})['data']
+                      for op in up['attributes'].get('uploadOperations',[]):
+                          chunk=data[op['offset']:op['offset']+op['length']]
+                          hdrs={x['name']:x['value'] for x in op.get('requestHeaders',[])}
+                          r=requests.request(op['method'],op['url'],headers=hdrs,data=chunk,timeout=300)
+                          print('SHOTS part',r.status_code)
+                          assert r.status_code<300
+                      call('PATCH',f"/v1/appScreenshots/{up['id']}",{'data':{'type':'appScreenshots','id':up['id'],'attributes':{'uploaded':True}}})
+                      print('SHOTS uploaded',locale,dt,fn,len(data))
+          # subscriptions state (print only)
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              try:
+                  subs=all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50)
+                  print('SUBS',[(x['attributes'].get('productId'),x['attributes'].get('state')) for x in subs])
+              except SystemExit:
+                  print('SUBS query failed')
+          # copyright + manual release
+          call('PATCH',f'/v1/appStoreVersions/{vid}',{'data':{'type':'appStoreVersions','id':vid,'attributes':{'copyright':'2026 RoidNet','releaseType':'MANUAL'}}})
+          print('VERSION copyright/manual patched')
+          # review notes
+          notes=("This update only unifies the installed app name to Luxury Wallpapers / خلفيات جوال فخمة; store listing, screenshots and features are unchanged. Luxury Phone Wallpapers 4K is a wallpaper app in English and Arabic. Browse categories, preview a wallpaper full screen or in a phone frame, save it to Photos, share it, and keep favorites. Audience: anyone who wants an elegant phone wallpaper. No account or sign-in is needed.\n\n"
+                 "Free wallpapers open immediately. Premium wallpapers are marked and locked for non-subscribers. Open Settings > Premium, or tap a premium wallpaper, to see the paywall. Closing the first paywall shows the real discount offer; closing the discount offer returns to the app. Restore Purchases is in Settings.\n\n"
+                 "Subscriptions in the Premium Access group: phonewallpaper.mo monthly USD 1.99, phonewallpaper.yr yearly USD 14.99, phonewallpaper.mo.discount monthly USD 0.99, and phonewallpaper.yr.discount yearly USD 9.99. Each unlocks all premium wallpapers and removes ads while active. RevenueCat verifies entitlement, renewal, expiry and restore. A rewarded ad can temporarily unlock one selected premium wallpaper; it does not grant Premium.\n\n"
+                 "Ads: Google AdMob banner, interstitial, app-open, native and rewarded ads may appear for free users. App Tracking Transparency is requested before personalized advertising; if the user declines, ads are non-personalized. Premium removes ads.\n\n"
+                 "On iOS, Save writes the image to Photos after permission. iOS does not allow apps to set wallpaper directly, so the app tells the user to choose the saved image in Settings or Photos.\n\n"
+                 "External services: Cloudflare hosts the wallpaper catalog/images and download/favorite counters for trending; Firebase Analytics and Crashlytics; Google AdMob; RevenueCat and Apple In-App Purchase. No regional feature differences. No regulated content and no protected third-party material; wallpapers are provided by the developer. This is a general phone-wallpaper app, distinct from the developer's themed wallpaper apps by its broad categories, Arabic/English interface, favorites, trending and premium catalog.")
+          rd=call('GET',f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
+          if rd:
+              attrs=dict(rd['attributes']); attrs['notes']=notes
+              call('PATCH',f"/v1/appStoreReviewDetails/{rd['id']}",{'data':{'type':'appStoreReviewDetails','id':rd['id'],'attributes':attrs}})
+              print('REVIEW notes patched len',len(notes))
+          else:
+              body={'data':{'type':'appStoreReviewDetails','attributes':{'notes':notes,'contactFirstName':'RoidNet','contactLastName':'Support','contactEmail':'info@roidnet.com','contactPhone':'+905510185488'},
+                'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}}
+              call('POST','/v1/appStoreReviewDetails',body); print('REVIEW detail created')
+          # availability ensure
+          av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
+          print('AVAILABILITY', bool(av), (av or {}).get('id'))
+          # Preserve existing metadata and old store images exactly. Only missing
+          # localization fields/screenshot sets were copied from the live version above.
+          expected={'phonewallpaper.mo','phonewallpaper.yr','phonewallpaper.mo.discount','phonewallpaper.yr.discount'}
+          products={}
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  products[s['attributes'].get('productId')]=s
+                  print('PRODUCT_FINAL',s['attributes'].get('productId'),s['attributes'].get('state'),s['id'])
+          assert set(products)==expected and all(s['attributes'].get('state')=='APPROVED' for s in products.values()), products.keys()
+          av=call('GET',f'/v1/apps/{app}/appAvailabilityV2').get('data')
+          tas=all_(f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",limit=200) if av else []
+          avail=sum(1 for x in tas if x['attributes'].get('available'))
+          print('TERRITORIES',len(tas),'available',avail)
+          assert avail==175, avail
+          # independent read-back: draft + live localizations, appInfo, screenshot counts
+          for v in versions[:2]:
+              print('READBACK_VERSION',v['attributes'].get('versionString'),v['attributes'].get('appStoreState'),v['attributes'].get('releaseType'))
+              for loc in all_(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50):
+                  a=loc['attributes']
+                  print('READBACK_LOC',v['attributes'].get('versionString'),a.get('locale'),'descLen',len(a.get('description') or ''),'promo',repr(a.get('promotionalText')),'keywords',repr(a.get('keywords')))
+                  print('READBACK_DESC_START',a.get('locale'),repr((a.get('description') or '')[:160]))
+                  for st_ in all_(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets",limit=50):
+                      shots=all_(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots",limit=50)
+                      print('READBACK_SHOTS',v['attributes'].get('versionString'),a.get('locale'),st_['attributes'].get('screenshotDisplayType'),len(shots),[(x['attributes'].get('assetDeliveryState') or {}).get('state') for x in shots])
+          for inf in all_(f'/v1/apps/{app}/appInfos',limit=10):
+              for l in all_(f"/v1/appInfos/{inf['id']}/appInfoLocalizations",limit=50):
+                  print('READBACK_APPINFO',inf['attributes'].get('appStoreState'),l['attributes'])
+          if MODE=='metadata':
+              print('METADATA ONLY DONE'); sys.exit(0)
+          # submit: create review submission, add version item, submit
+          state=target['attributes'].get('appStoreState')
+          if state in ('WAITING_FOR_REVIEW','IN_REVIEW','PENDING_DEVELOPER_RELEASE','READY_FOR_SALE'):
+              print('ALREADY',state); sys.exit(0)
+          for old in all_(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':50}):
+              print('OLD_SUBMISSION',old['id'],old['attributes'].get('state'),old['attributes'].get('submittedDate'))
+              if old['attributes'].get('state') not in ('COMPLETE','CANCELING'):
+                  try:
+                      call('PATCH',f"/v1/reviewSubmissions/{old['id']}",{'data':{'type':'reviewSubmissions','id':old['id'],'attributes':{'canceled':True}}})
+                      print('OLD_SUBMISSION canceled',old['id'])
+                  except SystemExit:
+                      print('OLD_SUBMISSION cancel failed',old['id'])
+          sub=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})['data']
+          print('SUBMISSION',sub['id'],sub['attributes'].get('state'))
+          # grouped: subscription group + subscription versions first (when editable), then version
+          def add_item(rel,typ,iid,label):
+              try:
+                  it=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},rel:{'data':{'type':typ,'id':iid}}}}})['data']
+                  print('ITEM',label,it['id'],it['attributes'].get('state')); return True
+              except SystemExit:
+                  print('ITEM add failed (continuing)',label); return False
+          for g in all_(f'/v1/apps/{app}/subscriptionGroups',limit=20):
+              try:
+                  for gv in all_(f"/v1/subscriptionGroups/{g['id']}/versions",limit=20):
+                      add_item('subscriptionGroupVersion','subscriptionGroupVersions',gv['id'],'groupVersion '+str(gv['attributes'].get('state')))
+              except SystemExit:
+                  print('group versions query failed')
+              for s in all_(f"/v1/subscriptionGroups/{g['id']}/subscriptions",limit=50):
+                  try:
+                      for sv in all_(f"/v1/subscriptions/{s['id']}/versions",limit=20):
+                          add_item('subscriptionVersion','subscriptionVersions',sv['id'],s['attributes'].get('productId')+' '+str(sv['attributes'].get('state')))
+                  except SystemExit:
+                      print('sub versions query failed',s['attributes'].get('productId'))
+          item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
+          print('ITEM',item['id'],item['attributes'].get('state'))
+          call('PATCH',f"/v1/reviewSubmissions/{sub['id']}",{'data':{'type':'reviewSubmissions','id':sub['id'],'attributes':{'submitted':True}}})
+          print('SUBMITTED',sub['id'])
+          sub2=call('GET',f"/v1/reviewSubmissions/{sub['id']}")['data']
+          print('READBACK submission',sub2['id'],sub2['attributes'].get('state'),sub2['attributes'].get('submittedDate'))
+          items=all_(f"/v1/reviewSubmissions/{sub['id']}/items",limit=50)
+          print('READBACK submission items',[(i['id'],i['attributes'].get('state')) for i in items])
+          v2=call('GET',f'/v1/appStoreVersions/{vid}')['data']
+          print('READBACK version',v2['attributes'].get('versionString'),v2['attributes'].get('appStoreState'),v2['attributes'].get('releaseType'))
+          bld2=call('GET',f'/v1/appStoreVersions/{vid}/build').get('data') or {}
+          print('READBACK build',(bld2.get('attributes') or {}).get('version'),(bld2.get('attributes') or {}).get('processingState'))
+          PY
+          if [ "$MODE" = "build" ]; then echo 'BUILD ONLY: uploaded+attached, not submitted'; else python3 /tmp/asc_submit_pw.py; fi
+
+  reupload:
+    if: ${{ inputs.mode == 'reupload' }}
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pw-ipa
+          run-id: 50030001570
+          github-token: ${{ github.token }}
+          path: ipa
+      - name: Re-upload same IPA via altool (diagnostic)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ls -la ipa
+          mkdir -p ~/.appstoreconnect/private_keys
+          printf '%s' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8
+          xcrun altool --upload-app -f ipa/*.ipa --type ios --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
