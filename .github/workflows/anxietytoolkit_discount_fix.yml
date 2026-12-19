@@ -155,7 +155,9 @@ jobs:
                   log("DFIX_PLAY bundle upload", rr.status_code, rr.text[:400] if not rr.ok else rr.json())
                   if not rr.ok:
                       s.delete(f"{B}/edits/{eid}"); return
-              for track_name, status in (("internal", "completed"), ("production", "completed")):
+              # Draft app: only draft releases may be created until first send.
+              rel_status = "completed" if SUBMIT else "draft"
+              for track_name, status in (("internal", rel_status), ("production", rel_status)):
                   track = {"track": track_name, "releases": [{
                       "status": status, "versionCodes": [VERSION_CODE],
                       "releaseNotes": [{"language": k, "text": v} for k, v in NOTES.items()]}]}
@@ -164,11 +166,11 @@ jobs:
               rr = s.post(f"{B}/edits/{eid}:validate")
               log("DFIX_PLAY validate", rr.status_code, rr.text[:500] if not rr.ok else "ok")
               if SUBMIT:
-                  rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=false")
+                  rr = s.post(f"{B}/edits/{eid}:commit")
                   log("DFIX_PLAY COMMIT SEND FOR REVIEW", rr.status_code, rr.text[:600] if not rr.ok else "ok")
               else:
-                  rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true")
-                  log("DFIX_PLAY COMMIT DRAFT notSentForReview", rr.status_code,
+                  rr = s.post(f"{B}/edits/{eid}:commit")
+                  log("DFIX_PLAY COMMIT DRAFT releases (not sent for review)", rr.status_code,
                       rr.text[:600] if not rr.ok else "ok")
                   if not rr.ok:
                       r2 = s.delete(f"{B}/edits/{eid}")
