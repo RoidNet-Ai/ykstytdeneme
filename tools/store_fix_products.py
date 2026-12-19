@@ -660,16 +660,15 @@ def exam(slug):
                           "?limit=200")
             print(" sub avail territories", suf, len(cur))
             if len(cur) < len(terr):
-                asc.call("PATCH",
-                         f"/v1/subscriptionAvailabilities/{av['data']['id']}",
-                         {"data": {
-                             "type": "subscriptionAvailabilities",
-                             "id": av["data"]["id"],
-                             "attributes": {
-                                 "availableInNewTerritories": True},
-                             "relationships": {"availableTerritories": {
-                                 "data": [{"type": "territories", "id": t}
-                                          for t in terr]}}}})
+                asc.call("POST", "/v1/subscriptionAvailabilities", {"data": {
+                    "type": "subscriptionAvailabilities",
+                    "attributes": {"availableInNewTerritories": True},
+                    "relationships": {
+                        "subscription": {"data": {
+                            "type": "subscriptions", "id": sid}},
+                        "availableTerritories": {"data": [
+                            {"type": "territories", "id": t}
+                            for t in terr]}}}})
         upload_shot(asc, "subscriptionAppStoreReviewScreenshots",
                     "subscription", "subscriptions", sid, img,
                     f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
@@ -757,21 +756,46 @@ def exam(slug):
                           "?limit=200")
             print(" iap avail territories", suf, len(cur))
             if len(cur) < len(terr):
-                asc.call("PATCH",
-                         f"/v1/inAppPurchaseAvailabilities/{av['data']['id']}",
-                         {"data": {
-                             "type": "inAppPurchaseAvailabilities",
-                             "id": av["data"]["id"],
-                             "attributes": {
-                                 "availableInNewTerritories": True},
-                             "relationships": {"availableTerritories": {
-                                 "data": [{"type": "territories", "id": t}
-                                          for t in terr]}}}})
+                asc.call("POST", "/v1/inAppPurchaseAvailabilities", {"data": {
+                    "type": "inAppPurchaseAvailabilities",
+                    "attributes": {"availableInNewTerritories": True},
+                    "relationships": {
+                        "inAppPurchase": {"data": {
+                            "type": "inAppPurchases", "id": iid}},
+                        "availableTerritories": {"data": [
+                            {"type": "territories", "id": t}
+                            for t in terr]}}}})
         upload_shot(asc, "inAppPurchaseAppStoreReviewScreenshots",
                     "inAppPurchaseV2", "inAppPurchases", iid, img,
                     f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
     print(f"--- read-back {slug} ---")
     asc.apple_detail(slug)
+
+
+def probe(slug):
+    asc = Asc()
+    app_id = asc.guard(slug)
+    for path in (f"/v1/apps/{app_id}/inAppPurchases?limit=50",
+                 f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50",
+                 f"/v1/apps/{app_id}/subscriptionGroups?limit=50"
+                 "&include=subscriptions",
+                 "/v1/subscriptions?filter[productId]="
+                 f"com.roidnet.{slug}.pro_yearly_discount",
+                 "/v2/inAppPurchases?filter[productId]="
+                 f"com.roidnet.{slug}.pro_lifetime_discount"):
+        st, out = asc.call("GET", path)
+        data = out.get("data") or []
+        if isinstance(data, list):
+            print(" probe rows", [(d.get("id"),
+                                   (d.get("attributes") or {}).get(
+                                       "productId"),
+                                   (d.get("attributes") or {}).get("state"))
+                                  for d in data])
+        inc = out.get("included") or []
+        if inc:
+            print(" probe included", [(d.get("type"), d.get("id"),
+                                       (d.get("attributes") or {}).get(
+                                           "productId")) for d in inc])
 
 
 def main():
@@ -784,6 +808,8 @@ def main():
         collage(arg)
     elif mode == "invoice":
         invoice()
+    elif mode == "probe":
+        probe(arg)
     elif mode == "exam":
         assert arg in PLAN, arg
         exam(arg)
