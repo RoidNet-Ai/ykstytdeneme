@@ -1,0 +1,22 @@
+name: Omar 2 Play sales probe (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - env:
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          PLAY_SA_JSON: ${{ secrets.PLAY_SA_JSON }}
+          PLAY_REPORTS_BUCKET: ${{ secrets.PLAY_REPORTS_BUCKET }}
+        run: python3 .github/omar2_play_sales.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: play-sales
+          path: play-sales.enc.json
+          retention-days: 1
