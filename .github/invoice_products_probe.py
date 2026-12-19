@@ -314,6 +314,7 @@ def apply_fixes():
         regions = [rc.get("regionCode") for rc in bp.get("regionalConfigs") or [] if rc.get("regionCode")]
         offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
                  "state": "DRAFT",
+                 "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
                  "phases": [{"duration": "P1W", "recurrenceCount": 1,
                              "regionalConfigs": [{"regionCode": "US", "free": {}}],
                              "otherRegionsConfig": {"free": {}}}]}
