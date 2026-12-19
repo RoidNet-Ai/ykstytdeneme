@@ -142,6 +142,25 @@ def apple():
                 prices.append({"type": inc.get("type"), "startDate": ia.get("startDate"), "endDate": ia.get("endDate")})
         item["price_entries"] = prices
         item["sched_included_types"] = sorted({i.get("type") for i in (sched or {}).get("included") or []})
+        for label, url in [("v1", f"{ASC}/inAppPurchases/{p['id']}"),
+                           ("v2", f"{ASC}/inAppPurchasesV2/{p['id']}"),
+                           ("loc_v2", f"{ASC}/inAppPurchasesV2/{p['id']}/inAppPurchaseLocalizations?limit=50"),
+                           ("sched_v2", f"{ASC}/inAppPurchasesV2/{p['id']}/iapPriceSchedule"),
+                           ("avail", f"{ASC}/inAppPurchases/{p['id']}/inAppPurchaseAvailability"),
+                           ("images", f"{ASC}/inAppPurchases/{p['id']}/images?limit=10"),
+                           ("review_screenshot", f"{ASC}/inAppPurchases/{p['id']}/appStoreReviewScreenshot")]:
+            sx, dx = http("GET", url, H)
+            entry = {"status": sx}
+            if isinstance(dx, dict):
+                if dx.get("data") is not None:
+                    dd = dx["data"]
+                    entry["count"] = len(dd) if isinstance(dd, list) else 1
+                    if isinstance(dd, dict):
+                        entry["attrs"] = {k: v for k, v in (dd.get("attributes") or {}).items() if k in ("productId","state","name","inAppPurchaseType","availableInAllTerritories")}
+                        entry["rel_keys"] = sorted((dd.get("relationships") or {}).keys())
+                if dx.get("errors"):
+                    entry["error"] = (dx["errors"][0].get("code"), dx["errors"][0].get("detail","")[:160])
+            item[label] = entry
         s4, pp = http("GET", f"{ASC}/inAppPurchasePricePoints?filter[inAppPurchase]={p['id']}&filter[territory]=USA&limit=5", H)
         item["price_points_status"] = s4
         item["us_price_points"] = [(x.get("attributes") or {}).get("customerPrice") for x in (pp or {}).get("data") or []]
@@ -199,6 +218,9 @@ def rc():
             item["sub_key_configured"] = bool(aps.get("subscription_private_key_configured") or aps.get("app_store_connect_subscription_key_configured"))
             item["vendor_configured"] = bool(aps.get("app_store_connect_vendor_number_configured") or aps.get("app_store_connect_vendor_number"))
             item["appstore_keys"] = sorted(aps.keys())
+            item["asc_key_configured"] = aps.get("app_store_connect_api_key_configured")
+            item["sub_key_configured"] = aps.get("subscription_key_configured")
+            item["vendor_number_set"] = bool(aps.get("app_store_connect_vendor_number"))
         out["apps"].append(item)
     s, prods = http("GET", f"{B}/projects/{RC_PROJECT}/products?limit=100", H)
     out["products_status"] = s
@@ -220,9 +242,12 @@ def rc():
         plist = []
         for pk in (pkgs or {}).get("items") or []:
             s3, pp = http("GET", f"{B}/projects/{RC_PROJECT}/packages/{pk['id']}/products?limit=50", H)
+            items = (pp or {}).get("items") or []
             plist.append({"id": pk.get("id"), "lookup_key": pk.get("lookup_key"),
-                          "product_ids": [p.get("id") for p in (pp or {}).get("items") or []],
-                          "store_identifiers": [p.get("store_identifier") for p in (pp or {}).get("items") or []]})
+                          "raw_keys": sorted(items[0].keys()) if items else [],
+                          "product_ids": [(p.get("product") or p).get("id") for p in items],
+                          "store_identifiers": [(p.get("product") or p).get("store_identifier") for p in items],
+                          "eligibility": [p.get("eligibility_criteria") for p in items]})
         out["offerings"].append({"id": o.get("id"), "lookup_key": o.get("lookup_key"),
                                  "is_current": o.get("is_current"), "packages": plist})
     s, cust = http("GET", f"{B}/projects/{RC_PROJECT}/customers?limit=1", H)
