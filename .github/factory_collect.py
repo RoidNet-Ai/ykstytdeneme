@@ -263,9 +263,49 @@ def apple_emit(out, APPS, f):
         s, d = http("GET", f"{f['base']}/apps/{aid}/appStoreVersions?limit=1"
                            "&fields[appStoreVersions]=versionString,appStoreState", f["H"])
         state = version = None
+        localizations = []
         if s == 200 and d.get("data"):
             at = d["data"][0]["attributes"]
             state, version = at.get("appStoreState"), at.get("versionString")
+            vid = d["data"][0]["id"]
+            s3, loc = http("GET", f"{f['base']}/appStoreVersions/{vid}"
+                           "/appStoreVersionLocalizations?limit=50"
+                           "&fields[appStoreVersionLocalizations]=locale", f["H"])
+            if s3 == 200:
+                for entry in (loc or {}).get("data", []):
+                    locale = (entry.get("attributes") or {}).get("locale")
+                    images = 0
+                    s4, sets = http("GET", f"{f['base']}/appStoreVersionLocalizations/"
+                                    f"{entry['id']}/appScreenshotSets?limit=50", f["H"])
+                    if s4 == 200:
+                        for st in (sets or {}).get("data", []):
+                            s5, shots = http("GET", f"{f['base']}/appScreenshotSets/"
+                                             f"{st['id']}/appScreenshots?limit=50", f["H"])
+                            if s5 == 200:
+                                images += len((shots or {}).get("data", []))
+                    if locale:
+                        localizations.append(dict(locale=locale, images=images))
+        # Products programmatically: subscription groups' subscriptions +
+        # one-time in-app purchases, counts and ids only.
+        sub_ids, iap_ids = [], []
+        s6, groups = http("GET", f"{f['base']}/apps/{aid}/subscriptionGroups?limit=50", f["H"])
+        if s6 == 200:
+            for g in (groups or {}).get("data", []):
+                s7, subs = http("GET", f"{f['base']}/subscriptionGroups/{g['id']}"
+                                "/subscriptions?limit=50"
+                                "&fields[subscriptions]=productId,state", f["H"])
+                if s7 == 200:
+                    sub_ids += [(x.get("attributes") or {}).get("productId")
+                                for x in (subs or {}).get("data", [])]
+        s8, iaps = http("GET", f"{f['base']}/apps/{aid}/inAppPurchasesV2?limit=50"
+                        "&fields[inAppPurchases]=productId,state", f["H"])
+        if s8 == 200:
+            iap_ids = [(x.get("attributes") or {}).get("productId")
+                       for x in (iaps or {}).get("data", [])]
+        products = dict(subscriptions=len([x for x in sub_ids if x]),
+                        one_time=len([x for x in iap_ids if x]),
+                        total=len([x for x in sub_ids + iap_ids if x]),
+                        ids=[x for x in sub_ids + iap_ids if x][:30])
         sales = f["sales"].get(aid)
         if sales is None and f["sales_days"] >= 85:
             # Reports returned for (nearly) every day and this app has no
@@ -274,7 +314,8 @@ def apple_emit(out, APPS, f):
                          windows={str(w): dict(units=0, proceeds=0.0)
                                   for w in (7, 30, 90)})
         out[app_id]["readings"].append(reading("Apple", "asc", "app-store-connect",
-            data=dict(state=state, version=version, sales=sales,
+            data=dict(state=state, version=version, products=products,
+                      localizations=localizations, sales=sales,
                       sales_unavailable_reason=None if sales else f["sales_reason"])))
 
 # ---------- Play ----------
@@ -336,6 +377,32 @@ def play_emit(out, APPS):
         s2, otp = http("GET", base + "/oneTimeProducts?pageSize=100", H)
         if s1 == 200 or s2 == 200:
             ok += 1
+            localizations, version, track_state = [], None, "reported"
+            se, edit = http("POST", base + "/edits", H, {})
+            edit_id = (edit or {}).get("id") if se == 200 else None
+            if edit_id:
+                try:
+                    sl, listings = http("GET", f"{base}/edits/{edit_id}/listings", H)
+                    langs = [x.get("language") for x in (listings or {}).get("listings", [])] if sl == 200 else []
+                    for lang in [x for x in langs if x][:10]:
+                        images = 0
+                        for kind in ("phoneScreenshots", "sevenInchScreenshots",
+                                     "tenInchScreenshots", "featureGraphic", "icon"):
+                            si, imgs = http("GET", f"{base}/edits/{edit_id}/listings/"
+                                            f"{lang}/{kind}", H)
+                            if si == 200:
+                                images += len((imgs or {}).get("images", []))
+                        localizations.append(dict(locale=lang, images=images))
+                    st_, tracks = http("GET", f"{base}/edits/{edit_id}/tracks", H)
+                    if st_ == 200:
+                        for tr in (tracks or {}).get("tracks", []):
+                            for rel in tr.get("releases", []):
+                                if rel.get("versionCodes"):
+                                    version = str(max(int(c) for c in rel["versionCodes"]
+                                                      if str(c).isdigit()))
+                                    track_state = rel.get("status") or track_state
+                finally:
+                    http("DELETE", f"{base}/edits/{edit_id}", H)
             downloads, dl_reason = play_downloads(H, pkg)
             if downloads: dl_ok += 1
             out[app_id]["links"].append(dict(provider="play", account_id="play",
@@ -343,9 +410,15 @@ def play_emit(out, APPS):
                 evidence="androidpublisher products readable for package",
                 verified_at=NOW))
             out[app_id]["readings"].append(reading("Play", "play", "androidpublisher",
-                data=dict(state="reported",
-                          subscriptions=len((subs or {}).get("subscriptions", [])) if s1 == 200 else None,
-                          one_time_products=len((otp or {}).get("oneTimeProducts", [])) if s2 == 200 else None,
+                data=dict(state=track_state, version=version,
+                          localizations=localizations,
+                          products=dict(
+                              subscriptions=len((subs or {}).get("subscriptions", [])) if s1 == 200 else None,
+                              one_time=len((otp or {}).get("oneTimeProducts", [])) if s2 == 200 else None,
+                              total=(len((subs or {}).get("subscriptions", [])) if s1 == 200 else 0)
+                                    + (len((otp or {}).get("oneTimeProducts", [])) if s2 == 200 else 0),
+                              ids=([x.get("productId") for x in (subs or {}).get("subscriptions", [])]
+                                   + [x.get("productId") for x in (otp or {}).get("oneTimeProducts", [])])[:30]),
                           downloads=downloads, downloads_unavailable_reason=dl_reason)))
         else:
             out[app_id]["readings"].append(reading("Play", "play", "androidpublisher",
