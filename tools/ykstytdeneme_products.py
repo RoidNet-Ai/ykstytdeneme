@@ -427,9 +427,13 @@ def complete_sub(token, sid, suffix, target_usd, territories):
     usa, rows = sub_usa_price(token, sid)
     log("ASC_SUB_PRICE_BEFORE", suffix, "USA", usa, "rows", rows,
         "target", target_usd)
-    if usa is None and target_usd:
-        # Only a brand-new / priceless subscription gets a price here.
-        # An existing price is never changed by this tool.
+    if target_usd and usa != target_usd:
+        # Pre-live alignment only: the Apple app has never been published
+        # (version WAITING_FOR_REVIEW, products not in the submission), so
+        # there are no Apple subscribers to break. Aligning monthly/yearly
+        # to the live Play US price is what makes pro_yrdisc (22.99) a real
+        # discount under pro_yearly (34.99) instead of equal to it.
+        log("ASC_SUB_PRICE_ALIGN", suffix, "from", usa, "to", target_usd)
         pp = None
         url = (f"/v1/subscriptions/{sid}/pricePoints"
                "?filter[territory]=USA&include=territory&limit=200")
