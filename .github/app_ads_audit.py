@@ -114,6 +114,7 @@ for pkg in sorted(pkgs):
         if sd==200 and not ok(cw) and "godoctory" not in pkg:
             print("PLAY_BAD",pkg,"details contactWebsite=",cw,"email=",(det or {}).get("contactEmail"))
             det["contactWebsite"]=SITE
+            if not det.get("contactEmail"): det["contactEmail"]="info@roidnet.com"
             sp,dp=http("PUT",f"{b}/edits/{eid}/details",PH,det)
             print("PLAY_FIX",pkg,sp,str(dp)[:250] if sp!=200 else "")
             if sp==200: fixed.append("details")
