@@ -2,65 +2,83 @@ name: Play phonewallpaper (state/apply)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, listing-state, listing-apply]}
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply, listing-state]}
       repo: {description: 'owner/repo holding release assets', required: true, default: 'RoidNet-Projects/phonewallpaper'}
-      tag: {description: 'Release tag holding app-release.aab and icon-512.png', required: false, default: 'v2.0.15-1044'}
+      tag: {description: 'Release tag holding app-release.aab', required: false, default: 'v2.0.16-1045'}
+      version_name: {description: 'Version name', required: false, default: '2.0.16'}
+      version_code: {description: 'Version code', required: false, default: '1045'}
 permissions: {contents: read}
 jobs:
   play:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - run: pip install google-auth requests
-      - name: Download release assets
+      - name: Download exact release AAB only (no store images)
         if: ${{ inputs.mode == 'apply' }}
         run: |
           mkdir -p release-assets
           curl -fL "https://github.com/${{ inputs.repo }}/releases/download/${{ inputs.tag }}/app-release.aab" -o release-assets/app-release.aab
-          curl -fL "https://github.com/${{ inputs.repo }}/releases/download/v2.0.14-1043/icon-512.png" -o release-assets/icon-512.png
           ls -lh release-assets && sha256sum release-assets/*
-      - name: Play API phonewallpaper 2.0.15+1044
+      - name: Play API phonewallpaper release (listings/images untouched)
         if: ${{ inputs.mode == 'state' || inputs.mode == 'apply' }}
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           MODE: ${{ inputs.mode }}
+          VNAME: ${{ inputs.version_name }}
+          VCODE: ${{ inputs.version_code }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
           cat > play_phonewallpaper.py <<'PY'
           import hashlib, json, os, sys, requests
           from google.oauth2 import service_account
           from google.auth.transport.requests import Request
-          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1044; VNAME='2.0.15'
+          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=int(os.environ['VCODE']); VNAME=os.environ['VNAME']
           creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
           H={'Authorization':f'Bearer {creds.token}'}
           BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
           UP=f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}'
           def call(m,url,**kw):
               r=requests.request(m,url,headers=H,timeout=600,**kw)
-              print(m,url.split(PKG)[-1],r.status_code)
-              if r.status_code>=400: print(r.text[:2000])
+              print(m,url.split(PKG)[-1],r.status_code,flush=True)
+              if r.status_code>=400: print(r.text[:2000],flush=True)
               return r
           def state(edit,label):
               listings=call('GET',f'{BASE}/edits/{edit}/listings').json().get('listings',[])
               locales=[l.get('language') for l in listings]
-              print(label,'LOCALES',locales)
+              titles={l.get('language'):l.get('title') for l in listings}
+              print(label,'LOCALES',len(locales),locales)
+              print(label,'TITLES',json.dumps(titles,ensure_ascii=False))
               tracks=call('GET',f'{BASE}/edits/{edit}/tracks').json().get('tracks',[])
+              prod=None
               for t in tracks:
                   for rel in t.get('releases',[]):
-                      print(label,'TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),'notes',len(rel.get('releaseNotes') or []))
+                      notes=rel.get('releaseNotes') or []
+                      print(label,'TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),'notes',len(notes),'noteLangs',[n.get('language') for n in notes])
+                      if t.get('track')=='production': prod=rel
               bundles=call('GET',f'{BASE}/edits/{edit}/bundles').json().get('bundles',[])
               print(label,'BUNDLES',[b.get('versionCode') for b in bundles])
+              images={}
               for lang in locales:
-                  for typ in ['icon','featureGraphic','phoneScreenshots']:
-                      r=call('GET',f'{BASE}/edits/{edit}/listings/{lang}/{typ}')
+                  for typ in ['icon','featureGraphic','phoneScreenshots','sevenInchScreenshots','tenInchScreenshots']:
+                      r=requests.get(f'{BASE}/edits/{edit}/listings/{lang}/{typ}',headers=H,timeout=120)
                       imgs=r.json().get('images',[]) if r.status_code<400 else []
-                      print(label,'IMAGES',lang,typ,len(imgs),[i.get('sha256') for i in imgs])
-              return locales,bundles
+                      images[f'{lang}/{typ}']=(r.status_code,tuple(i.get('sha256') for i in imgs))
+              counts={}
+              for k,(st,hs) in images.items():
+                  typ=k.split('/')[1]; counts.setdefault(typ,{})[(st,len(hs))]=counts.setdefault(typ,{}).get((st,len(hs)),0)+1
+              print(label,'IMAGE_COUNTS',counts)
+              print(label,'IMAGE_EN_AR',{k:v for k,v in images.items() if k.startswith(('en-US/','ar/'))})
+              print(label,'IMAGE_SNAPSHOT_SHA256',hashlib.sha256(json.dumps(images,sort_keys=True).encode()).hexdigest())
+              return locales,bundles,titles,images,prod
           r=call('POST',f'{BASE}/edits',json={}); assert r.status_code<400
           edit=r.json()['id']; print('edit',edit)
+          before=None
           try:
-              locales,bundles=state(edit,'BEFORE')
+              locales,bundles,titles,images,prod=state(edit,'BEFORE'); before=(titles,images)
+              assert titles.get('en-US')=='Luxury Phone Wallpapers 4K', titles.get('en-US')
+              assert titles.get('ar')=='خلفيات جوال فخمة: صور شاشة 4K', titles.get('ar')
               if MODE=='state':
                   print('STATE ONLY'); sys.exit(0)
               if CODE not in [b.get('versionCode') for b in bundles]:
@@ -69,19 +87,16 @@ jobs:
                   print('UPLOAD_BUNDLE',up.status_code,up.text[:500]); assert up.status_code<400 and up.json()['versionCode']==CODE
               else:
                   print('bundle already uploaded',CODE)
-              icon=open('release-assets/icon-512.png','rb').read(); icon_sha=hashlib.sha256(icon).hexdigest(); print('ICON bytes',len(icon),'sha256',icon_sha)
-              for lang in locales:
-                  r=call('DELETE',f'{BASE}/edits/{edit}/listings/{lang}/icon'); assert r.status_code<400, f'icon delete {lang}'
-                  up=requests.post(f'{UP}/edits/{edit}/listings/{lang}/icon?uploadType=media',headers={**H,'Content-Type':'image/png'},data=icon,timeout=300)
-                  print('UPLOAD_ICON',lang,up.status_code,up.text[:300]); assert up.status_code<400
-              ar='🚀 ما الجديد\n✨ 2878 خلفية وكل التصنيفات تحمل كاملة\n🖼️ إسلامي وورود وألوان وقلوب وحروف وطبيعة ودول\n⬇️ تحميل وحفظ وتعيين الخلفيات بثبات أكبر\n🎀 أسماء التصنيفات تظهر صح بالعربية والإنجليزية\n🛠️ تحسينات في الأداء وإصلاح أخطاء\n⭐ إذا أعجبتك الخلفيات، تقييمك يدعمنا!'
-              en="🚀 What's New\n✨ 2,878 wallpapers with every category loading in full\n🖼️ Islamic, flowers, colors, hearts, letters, nature and countries\n⬇️ Download, save and set wallpapers more reliably\n🎀 Category names now show correctly in Arabic and English\n🛠️ Performance improvements and bug fixes\n⭐ Loving the wallpapers? Your rating helps us grow!"
+              ar='🚀 ما الجديد\n👑 اسم التطبيق الآن خلفيات جوال فخمة في كل مكان\n🖼️ تصفح الخلفيات وحمّلها واحفظها وعيّنها بسهولة\n🛠️ تحسينات في الثبات والأداء وإصلاحات\n⭐ عجبتك الخلفيات؟ تقييمك يساعدنا نكبر!'
+              en="🚀 What's New\n👑 The app name is now Luxury Wallpapers everywhere\n🖼️ Browse, download, save and set wallpapers easily\n🛠️ Stability, performance and bug fixes\n⭐ Loving the wallpapers? Your rating helps us grow!"
+              assert len(ar)<=500 and len(en)<=500,(len(ar),len(en))
+              print('NOTE lens',len(ar),len(en))
               notes=[{'language':lang,'text':ar if lang.startswith('ar') else en} for lang in locales]
               body={'track':'production','releases':[{'name':VNAME,'versionCodes':[str(CODE)],'status':'completed','releaseNotes':notes}]}
               r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
               r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:1000]); assert r.status_code<400
               r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false')
-              print('COMMIT_SEND_REVIEW',r.status_code,r.text[:1000]); assert r.status_code<400, 'commit/send failed'
+              print('COMMIT_SEND_REVIEW changesNotSentForReview=false',r.status_code,r.text[:1000]); assert r.status_code<400, 'commit/send failed'
               edit=None
               print('RESULT SENT_FOR_REVIEW')
           finally:
@@ -90,15 +105,21 @@ jobs:
           r=call('POST',f'{BASE}/edits',json={}); assert r.status_code<400
           edit2=r.json()['id']
           try:
-              state(edit2,'READBACK')
+              locales2,bundles2,titles2,images2,prod2=state(edit2,'READBACK')
           finally:
               call('DELETE',f'{BASE}/edits/{edit2}')
+          assert prod2 and prod2.get('status')=='completed' and prod2.get('versionCodes')==[str(CODE)] and prod2.get('name')==VNAME, prod2
+          notes2=prod2.get('releaseNotes') or []
+          assert [n.get('language') for n in notes2]==locales2 and len(notes2)==len(locales2), notes2
+          assert titles2==before[0], 'listing titles changed'
+          assert images2==before[1], 'store images changed'
+          print('READBACK_ASSERT production completed',VNAME,CODE,'notes',len(notes2),'titles/images unchanged')
           print('APPLY DONE')
           PY
           python3 play_phonewallpaper.py
 
       - name: Play listing phonewallpaper
-        if: ${{ inputs.mode == 'listing-state' || inputs.mode == 'listing-apply' }}
+        if: ${{ inputs.mode == 'listing-state' }}
         env:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           MODE: ${{ inputs.mode }}
@@ -108,7 +129,7 @@ jobs:
           import hashlib, json, os, re, sys, requests
           from google.oauth2 import service_account
           from google.auth.transport.requests import Request
-          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=1044; VNAME='2.0.15'
+          PKG='com.roidnet.phonewallpaper'; MODE=os.environ['MODE']; CODE=int(os.environ.get('VCODE','1045')); VNAME=os.environ.get('VNAME','2.0.16')
           creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
           H={'Authorization':f'Bearer {creds.token}'}
           BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
