@@ -750,13 +750,13 @@ def main():
     THROTTLE_LOCK = threading.Lock()
 
     def process(app):
-        t_app = time.time()
         if THROTTLE["hit"]:
             with THROTTLE_LOCK:
                 return _one(app)
         return _one(app)
 
     def _one(app):
+        t_app = time.time()
         rec = dict(app)
         a = apple_for(app, apple) if apple else dict(available=False, reason=apple_reason)
         if a.get("available"):
