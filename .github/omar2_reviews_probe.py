@@ -11,7 +11,7 @@ from google.auth.transport.requests import Request as GReq
 PLAY_SCOPE = "https://www.googleapis.com/auth/androidpublisher"
 PLAY_APPS = [p.strip() for p in (os.environ.get("REVIEW_APPS") or
              "com.roidnet.islamicwallpapers,com.roidnet.azkarAlsabah,com.roidnet.invoice").split(",") if p.strip()]
-ASC_KEY_ID = "XNCL6YSP92"
+ASC_KEY_ID = os.environ.get("ASC_KEY_ID") or "MJ4882GP4B"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 ASC = "https://api.appstoreconnect.apple.com/v1"
 
@@ -55,7 +55,9 @@ def asc_jwt():
     from cryptography.hazmat.primitives import hashes, serialization
     from cryptography.hazmat.primitives.asymmetric import ec
     from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
-    key = serialization.load_pem_private_key(os.environ["ASC_KEY_P8"].encode(), password=None)
+    path = os.environ.get("ASC_KEY_PATH")
+    raw = open(path, "rb").read() if path else os.environ["ASC_KEY_P8"].encode()
+    key = serialization.load_pem_private_key(raw, password=None)
     now = int(time.time())
     head = b64u(json.dumps({"alg": "ES256", "kid": ASC_KEY_ID, "typ": "JWT"}).encode())
     body = b64u(json.dumps({"iss": ASC_ISSUER, "iat": now, "exp": now + 900,
@@ -68,7 +70,8 @@ def asc_jwt():
 
 
 AH = {"Authorization": "Bearer " + asc_jwt()}
-APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or "").split(",") if x.strip()]
+APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or
+             "1541909539,6848825482,6849205419").split(",") if x.strip()]
 if not APPLE_IDS:
     st, d = http(ASC + "/apps?limit=5&fields[apps]=name,bundleId", AH)
     print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
