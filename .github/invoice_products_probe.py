@@ -387,7 +387,76 @@ def cleanup_duplicate():
         out["welcome_offers"].append({"id": o.get("offerId"), "state": o.get("state"), "phases": phases})
     return out
 
-if MODE == "cleanup", "welcome_intro":
+
+def welcome_intro():
+    H = {"Authorization": "Bearer " + asc_jwt(), "Content-Type": "application/json"}
+    s, grp = http("GET", f"{ASC}/apps/{APPLE_ID}/subscriptionGroups?limit=50", H)
+    subs = {}
+    for g in (grp or {}).get("data") or []:
+        s2, sl = http("GET", f"{ASC}/subscriptionGroups/{g['id']}/subscriptions?limit=50", H)
+        for sub in (sl or {}).get("data") or []:
+            subs[(sub.get("attributes") or {}).get("productId")] = sub["id"]
+    wid = subs[PKG + ".pro_yearly_welcome"]; yid = subs[PKG + ".premium_yearly"]
+    out = {"welcome_asc_id": wid}
+    s, intro = http("GET", f"{ASC}/subscriptions/{wid}/introductoryOffers?limit=200&include=territory", H)
+    out["welcome_intro_before"] = len((intro or {}).get("data") or [])
+    if out["welcome_intro_before"]:
+        return out
+    s, yintro = http("GET", f"{ASC}/subscriptions/{yid}/introductoryOffers?limit=200&include=territory", H)
+    terrs = []
+    for x in (yintro or {}).get("data") or []:
+        tid = ((((x.get("relationships") or {}).get("territory") or {}).get("data") or {}).get("id"))
+        if tid and tid not in terrs: terrs.append(tid)
+    out["territories_from_yearly_trial"] = terrs
+    s, pr = http("GET", f"{ASC}/subscriptions/{wid}/prices?limit=200&include=subscriptionPricePoint,territory", H)
+    pts = {i["id"]: (i.get("attributes") or {}) for i in (pr or {}).get("included") or [] if i.get("type") == "subscriptionPricePoints"}
+    prices = {}
+    for x in (pr or {}).get("data") or []:
+        rel = x.get("relationships") or {}
+        ppid = (((rel.get("subscriptionPricePoint") or {}).get("data") or {}).get("id"))
+        tid = (((rel.get("territory") or {}).get("data") or {}).get("id"))
+        if tid and ppid in pts:
+            prices[tid] = float(pts[ppid].get("customerPrice") or 0)
+    out["welcome_price_territories"] = sorted(prices.keys())
+    out["welcome_us_price"] = prices.get("USA")
+    created = []
+    for tid in terrs:
+        target = prices.get(tid)
+        if not target:
+            created.append({"territory": tid, "skip": "no welcome price"}); continue
+        half = target / 2
+        s2, pp = http("GET", f"{ASC}/subscriptions/{wid}/pricePoints?filter[territory]={tid}&limit=200", H)
+        cand = []
+        for x in (pp or {}).get("data") or []:
+            cp = float((x.get("attributes") or {}).get("customerPrice") or 0)
+            cand.append((abs(cp - half), cp, x["id"]))
+        if not cand:
+            created.append({"territory": tid, "skip": f"no price points {s2}"}); continue
+        cand.sort(); _, cp, ppid = cand[0]
+        body = {"data": {"type": "subscriptionIntroductoryOffers",
+                "attributes": {"duration": "ONE_YEAR", "offerMode": "PAY_UP_FRONT", "numberOfPeriods": 1},
+                "relationships": {
+                    "subscription": {"data": {"type": "subscriptions", "id": wid}},
+                    "territory": {"data": {"type": "territories", "id": tid}},
+                    "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": ppid}}}}}
+        s3, resp = http("POST", f"{ASC}/subscriptionIntroductoryOffers", H, body)
+        entry = {"territory": tid, "price": cp, "status": s3}
+        if s3 >= 400:
+            entry["error"] = json.dumps(resp)[:300]
+            created.append(entry)
+            fails = [c for c in created if c.get("status", 0) >= 400]
+            if len(fails) >= 3:
+                break
+        else:
+            created.append(entry)
+    out["created"] = created
+    s, intro = http("GET", f"{ASC}/subscriptions/{wid}/introductoryOffers?limit=200", H)
+    out["welcome_intro_after"] = len((intro or {}).get("data") or [])
+    return out
+
+if MODE == "welcome_intro":
+    print("WELCOME_INTRO", json.dumps(welcome_intro(), ensure_ascii=False))
+if MODE == "cleanup":
     print("CLEANUP", json.dumps(cleanup_duplicate(), ensure_ascii=False))
 if MODE == "apply":
     print("APPLY", json.dumps(apply_fixes(), ensure_ascii=False))
