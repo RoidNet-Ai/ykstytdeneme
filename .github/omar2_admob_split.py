@@ -1,92 +1,81 @@
-import json, os, base64, urllib.request, urllib.parse, datetime
+#!/usr/bin/env python3
+"""AdMob earnings per app and per platform, read-only.
+
+Same auth as the collector. Requests dimensions [APP, PLATFORM] over the board's
+period so the app page can show Android and iOS separately. Prints only counts
+and writes the numbers encrypted with the board key.
+"""
+import base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import date, timedelta
+
+CID, SEC, REF = os.environ.get("ADMOB_CLIENT_ID"), os.environ.get("ADMOB_CLIENT_SECRET"), os.environ.get("ADMOB_REFRESH_TOKEN")
+DAYS = int(os.environ.get("DAYS") or 30)
+
 
 def http(method, url, headers, body=None):
-    if isinstance(body, dict):
-        body = json.dumps(body).encode()
-        headers = dict(headers, **{"Content-Type": "application/json"})
-    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    data = body if isinstance(body, bytes) else (json.dumps(body).encode() if body is not None else None)
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
-            raw = r.read()
-            try:
-                return r.status, json.loads(raw.decode() or "null")
-            except Exception:
-                return r.status, None
+            return r.status, json.loads(r.read().decode() or "{}")
     except urllib.error.HTTPError as e:
-        try:
-            return e.code, json.loads(e.read().decode() or "null")
-        except Exception:
-            return e.code, None
+        return e.code, {"error": e.read().decode()[:300]}
 
-cid, sec, ref = os.environ["ADMOB_CLIENT_ID"], os.environ["ADMOB_CLIENT_SECRET"], os.environ["ADMOB_REFRESH_TOKEN"]
-form = urllib.parse.urlencode({"client_id": cid, "client_secret": sec, "refresh_token": ref,
+
+form = urllib.parse.urlencode({"client_id": CID, "client_secret": SEC, "refresh_token": REF,
                                "grant_type": "refresh_token"}).encode()
-s, tok = http("POST", "https://oauth2.googleapis.com/token",
-              {"Content-Type": "application/x-www-form-urlencoded"}, form)
-assert s == 200 and tok and "access_token" in tok, "oauth failed %s" % s
+s, tok = http("POST", "https://oauth2.googleapis.com/token", {"Content-Type": "application/x-www-form-urlencoded"}, form)
+if s != 200 or "access_token" not in (tok or {}):
+    print("oauth failed", s); sys.exit(1)
 H = {"Authorization": "Bearer " + tok["access_token"]}
 s, accs = http("GET", "https://admob.googleapis.com/v1/accounts", H)
 acc = ((accs or {}).get("account") or [{}])[0].get("name")
-assert acc, "no account"
+print("account", bool(acc), "status", s)
+if not acc:
+    sys.exit(1)
 
-END = datetime.date.today() - datetime.timedelta(days=1)
-START = END - datetime.timedelta(days=179)
+end = date.today() - timedelta(days=1)
+start = end - timedelta(days=DAYS - 1)
+spec = dict(dateRange={"startDate": dict(year=start.year, month=start.month, day=start.day),
+                       "endDate": dict(year=end.year, month=end.month, day=end.day)},
+            dimensions=["APP", "PLATFORM"],
+            metrics=["ESTIMATED_EARNINGS", "IMPRESSIONS"],
+            localizationSettings={"currencyCode": "USD", "languageCode": "en-US"})
+s, stream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate", H, {"reportSpec": spec})
+print("report status", s, "rows", len(stream) if isinstance(stream, list) else type(stream).__name__)
+if s != 200:
+    print("REPORT ERROR", json.dumps(stream, ensure_ascii=False)[:400]); sys.exit(1)
 
-def report(dims, metrics):
-    spec = dict(dateRange={"startDate": dict(year=START.year, month=START.month, day=START.day),
-                           "endDate": dict(year=END.year, month=END.month, day=END.day)},
-                dimensions=dims, metrics=metrics,
-                localizationSettings={"currencyCode": "USD", "languageCode": "en-US"})
-    s, stream = http("POST", "https://admob.googleapis.com/v1/%s/networkReport:generate" % acc, H,
-                     {"reportSpec": spec})
-    return s, stream or []
+out, total = {}, 0.0
+for item in stream:
+    row = (item or {}).get("row") or {}
+    dims = {d.get("displayLabel") or "": (d.get("value") or "") for d in (row.get("dimensionValues") or [])}
+    app_id = next((v for k, v in dims.items() if "app" in k.lower()), "") or ""
+    plat = next((v for k, v in dims.items() if "platform" in k.lower()), "") or ""
+    mv = {m.get("displayLabel") or "": (m.get("microsValue") or m.get("integerValue") or "0")
+          for m in (row.get("metricValues") or [])}
+    earn = 0.0
+    for k, v in mv.items():
+        if "earn" in k.lower():
+            try: earn = float(v) / 1_000_000 if len(str(v)) > 6 else float(v)
+            except Exception: earn = 0.0
+    key = plat.upper()
+    key = "Android" if "ANDROID" in key else ("iOS" if "IOS" in key else (plat or "Unknown"))
+    out.setdefault(app_id, {}).setdefault(key, 0.0)
+    out[app_id][key] += earn
+    total += earn
 
-METRICS = ["ESTIMATED_EARNINGS", "IMPRESSIONS", "AD_REQUESTS", "CLICKS"]
-s1, plat = report(["DATE", "PLATFORM"], METRICS)
-s2, appr = report(["DATE", "APP"], ["ESTIMATED_EARNINGS", "IMPRESSIONS"])
-print("status platform=%s app=%s rows=%d/%d" % (s1, s2, len(plat), len(appr)))
-print("window %s..%s" % (START, END))
+print("apps", len(out), "total", round(total, 2))
+sample = list(out.items())[:3]
+print("sample", json.dumps(sample, ensure_ascii=False)[:300])
 
-def num(v):
-    return int(v.get("microsValue", "0")) / 1e6 if "microsValue" in v else int(v.get("integerValue", "0"))
-
-platform_daily, app_daily, plat_seen = {}, {}, set()
-for item in plat:
-    row = item.get("row") or {}
-    dv = row.get("dimensionValues") or {}
-    if not dv:
-        continue
-    p = dv.get("PLATFORM", {}).get("value", "?")
-    d = dv.get("DATE", {}).get("value", "")
-    day = "%s-%s-%s" % (d[:4], d[4:6], d[6:])
-    plat_seen.add(p)
-    m = row.get("metricValues") or {}
-    cell = platform_daily.setdefault(p, {}).setdefault(day, [0.0, 0, 0, 0])
-    cell[0] += num(m.get("ESTIMATED_EARNINGS", {}))
-    cell[1] += num(m.get("IMPRESSIONS", {}))
-    cell[2] += num(m.get("AD_REQUESTS", {}))
-    cell[3] += num(m.get("CLICKS", {}))
-
-for item in appr:
-    row = item.get("row") or {}
-    dv = row.get("dimensionValues") or {}
-    if not dv:
-        continue
-    a = dv.get("APP", {}).get("value", "?")
-    d = dv.get("DATE", {}).get("value", "")
-    day = "%s-%s-%s" % (d[:4], d[4:6], d[6:])
-    m = row.get("metricValues") or {}
-    cur = app_daily.setdefault(a, {})
-    cur[day] = cur.get(day, 0.0) + num(m.get("ESTIMATED_EARNINGS", {}))
-
-print("platforms seen:", sorted(plat_seen))
-
-out = {"window": [str(START), str(END)], "platform_daily": platform_daily,
-       "app_daily": app_daily, "platforms": sorted(plat_seen), "status": [s1, s2]}
-key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"].strip())
+payload = dict(generated_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+               window=[start.isoformat(), end.isoformat()], days=DAYS,
+               by_app=out, total=round(total, 2))
+raw = json.dumps(payload, ensure_ascii=False).encode()
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
 nonce = os.urandom(12)
-ct = AESGCM(key).encrypt(nonce, json.dumps(out).encode(), None)
-json.dump({"nonce": base64.b64encode(nonce).decode(), "ct": base64.b64encode(ct).decode()},
-          open("admob-split.enc.json", "w"))
-print("wrote admob-split.enc.json")
+enc = json.dumps(dict(v=1, nonce=base64.b64encode(nonce).decode(),
+                      ct=base64.b64encode(AESGCM(key).encrypt(nonce, raw, None)).decode()))
+print("ADMOB_SPLIT_ENC", base64.b64encode(enc.encode()).decode())

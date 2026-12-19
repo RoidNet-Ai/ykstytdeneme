@@ -1,12 +1,12 @@
-name: Omar 2 AdMob platform split (read-only)
+name: Omar 2 admob split (read-only)
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  probe:
+  split:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q cryptography
@@ -15,9 +15,5 @@ jobs:
           ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
           ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
           ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          DAYS: "30"
         run: python3 .github/omar2_admob_split.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: admob-split
-          path: admob-split.enc.json
-          retention-days: 1
