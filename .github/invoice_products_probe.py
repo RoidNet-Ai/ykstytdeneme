@@ -312,20 +312,29 @@ def apply_fixes():
         return False
     if not any(has_free(o) and o.get("state") == "ACTIVE" for o in existing):
         regions = [rc.get("regionCode") for rc in bp.get("regionalConfigs") or [] if rc.get("regionCode") and rc.get("newSubscriberAvailability")]
-        offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
-                 "state": "DRAFT",
-                 "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
-                 "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions],
-                 "phases": [{"duration": "P1W", "recurrenceCount": 1,
-                             "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
-                             "otherRegionsConfig": {"free": {}}}]}
-        rv = "2025/03"
-        out["play_regions_version"] = rv; out["play_bp_keys"] = sorted(bp.keys()); out["play_bp_regions_version_raw"] = bp.get("regionsVersion")
-        s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?offerId=free-trial&regionsVersion.version={urllib.parse.quote(rv, safe='')}", PH, offer)
-        out["play_trial_create_status"] = s2
-        if s2 >= 400:
-            out["play_trial_create_error"] = json.dumps(resp)[:600]
-        else:
+        excluded = []
+        for attempt in range(12):
+            offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
+                     "state": "DRAFT",
+                     "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
+                     "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions],
+                     "phases": [{"duration": "P1W", "recurrenceCount": 1,
+                                 "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
+                                 "otherRegionsConfig": {"free": {}}}]}
+            s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?offerId=free-trial&regionsVersion.version=2025%2F03", PH, offer)
+            out["play_trial_create_status"] = s2
+            if s2 < 400:
+                break
+            msg = json.dumps(resp)
+            out["play_trial_create_error"] = msg[:600]
+            import re as _re
+            m = _re.search(r"Region code ([A-Z]{2}) is not billable", msg)
+            if not m or m.group(1) not in regions:
+                break
+            excluded.append(m.group(1)); regions.remove(m.group(1))
+        out["play_trial_excluded_regions"] = excluded
+        out["play_trial_region_count"] = len(regions)
+        if out.get("play_trial_create_status", 400) < 400:
             s3, resp3 = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers/free-trial:activate", PH, {})
             out["play_trial_activate_status"] = s3
             if s3 >= 400:
