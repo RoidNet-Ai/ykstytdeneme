@@ -1,0 +1,38 @@
+name: Deploy board relay worker
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Resolve account and deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "CF_API_TOKEN missing"; exit 1; fi
+          ACC=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts | python3 -c "import sys,json;d=json.load(sys.stdin);print((d.get('result') or [{}])[0].get('id',''))")
+          if [ -z "$ACC" ]; then echo "no account visible to the token"; curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts | head -c 400; exit 1; fi
+          echo "account resolved"
+          echo "CLOUDFLARE_ACCOUNT_ID=$ACC" >> "$GITHUB_ENV"
+          npx --yes wrangler@3 deploy --config relay/wrangler.toml
+      - name: Push the GitHub token into the worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GH_TOKEN: ${{ secrets.BOARD_GH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "BOARD_GH_TOKEN missing"; exit 1; fi
+          printf '%s' "$GH_TOKEN" | npx --yes wrangler@3 secret put GH_TOKEN --config relay/wrangler.toml
+      - name: Push the signing key into the worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          RELAY_KEY: ${{ secrets.BOARD_RELAY_KEY }}
+        run: |
+          if [ -z "$RELAY_KEY" ]; then echo "BOARD_RELAY_KEY missing"; exit 1; fi
+          printf '%s' "$RELAY_KEY" | npx --yes wrangler@3 secret put RELAY_KEY --config relay/wrangler.toml
