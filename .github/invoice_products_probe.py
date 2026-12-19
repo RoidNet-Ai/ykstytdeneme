@@ -69,7 +69,8 @@ def play():
                 regions += 1
                 if rc.get("regionCode") == "US": us = money(rc.get("price"))
             offers = []
-            for o in bp.get("offers") or []:
+            so, olist = http("GET", f"{base}/subscriptions/{sub.get('productId')}/basePlans/{bp.get('basePlanId')}/offers?pageSize=50", H)
+            for o in (olist or {}).get("subscriptionOffers") or bp.get("offers") or []:
                 phases = []
                 for ph in o.get("phases") or []:
                     pus = None
