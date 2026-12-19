@@ -35,7 +35,7 @@ for i, pkg in enumerate(pkgs):
         m = re.search(r'Privacy policy.{0,400}?href="(https?://[^"]+)"', html, re.S)
     if m:
         pol = m.group(1)
-    pst, _, final = (0, "", "")
+    pst, body, final = 0, "", ""
     if pol:
         pst, body, final = fetch(pol)
     out.append(dict(package=pkg, name=names.get(pkg) or pkg, listing_status=st,
