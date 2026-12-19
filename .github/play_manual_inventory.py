@@ -122,9 +122,16 @@ def validate_csv(text):
     rows = list(csv.reader(io.StringIO(text)))
     if not rows or "Question ID" not in rows[0][0]:
         return "bad-header"
-    blank_ephemeral = [r[0] for r in rows[1:] if len(r) >= 3 and "EPHEMERAL" in (r[0] + r[1]) and not r[2].strip()]
-    # selected data types must have explicit ephemeral answer (AGENTS 2026-12-19)
-    return f"rows={len(rows)-1} blank_ephemeral={len(blank_ephemeral)}"
+    # selected data types must have explicit ephemeral answer (AGENTS 2026-12-19);
+    # unselected types legitimately leave it blank
+    selected = {r[1] for r in rows[1:] if len(r) >= 3 and r[0].startswith("PSL_DATA_TYPES_")
+                and r[2].strip().lower() == "true"}
+    blank = []
+    for typ in selected:
+        eph = [r for r in rows[1:] if len(r) >= 3 and r[0] == f"PSL_DATA_USAGE_RESPONSES:{typ}:PSL_DATA_USAGE_EPHEMERAL"]
+        if not eph or not eph[0][2].strip():
+            blank.append(typ)
+    return f"rows={len(rows)-1} selected={len(selected)} blank_ephemeral={len(blank)} {blank}"
 
 def apply_datasafety(s, slug, pkg):
     import requests
