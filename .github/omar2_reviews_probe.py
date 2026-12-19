@@ -1,0 +1,89 @@
+"""Read-only probe: can we read store reviews on both stores, and how many are unanswered?
+
+Play: androidpublisher reviews.list. Apple: /v1/customerReviews plus each review's response.
+Prints status codes and counts only. No secrets, no writes.
+"""
+import base64, json, os, time, urllib.error, urllib.parse, urllib.request
+
+from google.oauth2 import service_account
+from google.auth.transport.requests import Request as GReq
+
+PLAY_SCOPE = "https://www.googleapis.com/auth/androidpublisher"
+PLAY_APPS = [p.strip() for p in (os.environ.get("REVIEW_APPS") or
+             "com.roidnet.islamicwallpapers,com.roidnet.azkarAlsabah,com.roidnet.invoice").split(",") if p.strip()]
+ASC_KEY_ID = "XNCL6YSP92"
+ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
+ASC = "https://api.appstoreconnect.apple.com/v1"
+
+
+def http(url, headers, method="GET", body=None):
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return r.status, json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        return e.code, {"error": e.read().decode()[:300]}
+    except Exception as e:
+        return 0, {"error": repr(e)[:200]}
+
+
+# ---------- Play ----------
+creds = service_account.Credentials.from_service_account_info(
+    json.loads(os.environ["PLAY_SA_JSON"]), scopes=[PLAY_SCOPE])
+creds.refresh(GReq())
+PH = {"Authorization": "Bearer " + creds.token}
+for pkg in PLAY_APPS:
+    url = ("https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
+           + urllib.parse.quote(pkg) + "/reviews?maxResults=50")
+    st, d = http(url, PH)
+    revs = (d or {}).get("reviews") or []
+    answered = sum(1 for r in revs
+                   if any("developerComment" in c for c in (r.get("comments") or [])))
+    stars = [c.get("userComment", {}).get("starRating") for r in revs for c in (r.get("comments") or [])
+             if c.get("userComment", {}).get("starRating")]
+    print(f"PLAY {pkg} -> {st} reviews={len(revs)} answered={answered} "
+          f"unanswered={len(revs)-answered} avg_stars={(sum(stars)/len(stars) if stars else None)} "
+          f"err={(d or {}).get('error','')[:120]}")
+
+# ---------- Apple ----------
+def b64u(b):
+    return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+
+
+def asc_jwt():
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
+    key = serialization.load_pem_private_key(os.environ["ASC_KEY_P8"].encode(), password=None)
+    now = int(time.time())
+    head = b64u(json.dumps({"alg": "ES256", "kid": ASC_KEY_ID, "typ": "JWT"}).encode())
+    body = b64u(json.dumps({"iss": ASC_ISSUER, "iat": now, "exp": now + 900,
+                            "aud": "appstoreconnect-v1"}).encode())
+    signing = (head + "." + body).encode()
+    der = key.sign(signing, ec.ECDSA(hashes.SHA256()))
+    r, s = decode_dss_signature(der)
+    sig = b64u(r.to_bytes(32, "big") + s.to_bytes(32, "big"))
+    return head + "." + body + "." + sig
+
+
+AH = {"Authorization": "Bearer " + asc_jwt()}
+APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or "").split(",") if x.strip()]
+if not APPLE_IDS:
+    st, d = http(ASC + "/apps?limit=5&fields[apps]=name,bundleId", AH)
+    print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
+    APPLE_IDS = [a["id"] for a in ((d or {}).get("data") or [])][:3]
+for aid in APPLE_IDS[:3]:
+    st, d = http(ASC + "/customerReviews?filter[app]=" + aid + "&limit=50&sort=-createdDate", AH)
+    rows = (d or {}).get("data") or []
+    unanswered = 0
+    stars = []
+    for rv in rows:
+        at = rv.get("attributes") or {}
+        if at.get("rating") is not None:
+            stars.append(at["rating"])
+        st2, d2 = http(ASC + "/customerReviews/" + rv["id"] + "/response", AH)
+        if st2 == 404 or not ((d2 or {}).get("data")):
+            unanswered += 1
+    print(f"APPLE app={aid} -> {st} reviews={len(rows)} unanswered={unanswered} "
+          f"avg_rating={(sum(stars)/len(stars) if stars else None)} err={(d or {}).get('error','')[:160]}")
