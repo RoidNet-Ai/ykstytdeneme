@@ -275,6 +275,7 @@ def apple_emit(out, APPS, f):
                 for entry in (loc or {}).get("data", []):
                     locale = (entry.get("attributes") or {}).get("locale")
                     images = 0
+                    previews = []
                     s4, sets = http("GET", f"{f['base']}/appStoreVersionLocalizations/"
                                     f"{entry['id']}/appScreenshotSets?limit=50", f["H"])
                     if s4 == 200:
@@ -282,9 +283,24 @@ def apple_emit(out, APPS, f):
                             s5, shots = http("GET", f"{f['base']}/appScreenshotSets/"
                                              f"{st['id']}/appScreenshots?limit=50", f["H"])
                             if s5 == 200:
-                                images += len((shots or {}).get("data", []))
+                                rows = (shots or {}).get("data", [])
+                                images += len(rows)
+                                for row in rows:
+                                    at = row.get("attributes") or {}
+                                    tpl = (at.get("imageAsset") or {}).get("templateUrl")
+                                    if tpl and len(previews) < 24:
+                                        # Public Apple CDN preview; the
+                                        # dashboard allowlists mzstatic only.
+                                        url = (tpl.replace("{w}", "400")
+                                               .replace("{h}", "0")
+                                               .replace("{c}", "bb")
+                                               .replace("{f}", "png"))
+                                        previews.append(dict(
+                                            kind=(st.get("attributes") or {})
+                                            .get("screenshotDisplayType") or "iphone",
+                                            url=url))
                     if locale:
-                        localizations.append(dict(locale=locale, images=images))
+                        localizations.append(dict(locale=locale, images=images, shots=previews))
         # Products programmatically: subscription groups' subscriptions +
         # one-time in-app purchases, counts and ids only.
         sub_ids, iap_ids = [], []
@@ -386,13 +402,19 @@ def play_emit(out, APPS):
                     langs = [x.get("language") for x in (listings or {}).get("listings", [])] if sl == 200 else []
                     for lang in [x for x in langs if x][:10]:
                         images = 0
+                        shots = []
                         for kind in ("phoneScreenshots", "sevenInchScreenshots",
                                      "tenInchScreenshots", "featureGraphic", "icon"):
                             si, imgs = http("GET", f"{base}/edits/{edit_id}/listings/"
                                             f"{lang}/{kind}", H)
                             if si == 200:
-                                images += len((imgs or {}).get("images", []))
-                        localizations.append(dict(locale=lang, images=images))
+                                rows = (imgs or {}).get("images", [])
+                                images += len(rows)
+                                for row in rows:
+                                    if row.get("url") and len(shots) < 24:
+                                        shots.append(dict(kind=kind,
+                                                          url=row["url"]))
+                        localizations.append(dict(locale=lang, images=images, shots=shots))
                     st_, tracks = http("GET", f"{base}/edits/{edit_id}/tracks", H)
                     if st_ == 200:
                         for tr in (tracks or {}).get("tracks", []):
