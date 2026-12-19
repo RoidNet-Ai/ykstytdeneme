@@ -830,6 +830,9 @@ def main():
             app["apple_id"] = a.get("id")
             rec["apple_id"] = a.get("id")
         p = play_for(app, playH)
+        _fail = [x.strip() for x in (os.environ.get("OMAR2_TEST_FAIL_APPS") or "").split(",") if x.strip()]
+        if _fail and app.get("package") in _fail:
+            p = dict(available=False, reason="test_failure")
         m = admob_for(app, admob)
         r = rc_for(app, rc)
         rec.update(apple=a, play=p, admob=m, revenuecat=r)
