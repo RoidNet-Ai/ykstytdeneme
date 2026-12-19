@@ -388,10 +388,44 @@ def upload_parts(ops, raw):
             log("ASC upload part", resp.status, len(chunk))
 
 
-def review_shot_raw():
+SHOT_CACHE = {}
+
+
+def review_shot_raw(token=None):
+    if "raw" in SHOT_CACHE:
+        return SHOT_CACHE["raw"]
+    if token:
+        # Reuse the bytes of an existing COMPLETE review screenshot from
+        # this app (correct Apple dimensions by construction). The Play
+        # screenshot in the repo was rejected IMAGE_INCORRECT_DIMENSIONS.
+        for sid in ("6844249696", "6844250488", "6844251228"):
+            st, shot = http(
+                "GET",
+                f"{ASC}/v1/subscriptions/{sid}/appStoreReviewScreenshot",
+                token)
+            data = shot.get("data") or {}
+            attrs = data.get("attributes") or {}
+            state = (attrs.get("assetDeliveryState") or {}).get("state")
+            ia = attrs.get("imageAsset") or {}
+            tpl = ia.get("templateUrl")
+            log("REVIEW_SHOT_EXISTING", sid, state, ia.get("width"),
+                ia.get("height"))
+            if state == "COMPLETE" and tpl:
+                url = (tpl.replace("{w}", str(ia.get("width") or 1179))
+                       .replace("{h}", str(ia.get("height") or 2556))
+                       .replace("{f}", "png"))
+                try:
+                    with urllib.request.urlopen(url, timeout=180) as resp:
+                        raw = resp.read()
+                    log("REVIEW_SHOT_SOURCE existing-apple", sid, len(raw))
+                    SHOT_CACHE["raw"] = raw
+                    return raw
+                except Exception as exc:
+                    log("REVIEW_SHOT_DOWNLOAD_FAIL", sid, type(exc).__name__)
     if os.path.exists(SHOT_PATH):
         raw = open(SHOT_PATH, "rb").read()
         log("REVIEW_SHOT_SOURCE", SHOT_PATH, len(raw))
+        SHOT_CACHE["raw"] = raw
         return raw
     log("REVIEW_SHOT_SOURCE MISSING", SHOT_PATH)
     return None
@@ -427,7 +461,7 @@ def complete_sub(token, sid, suffix, target_usd, territories):
     usa, rows = sub_usa_price(token, sid)
     log("ASC_SUB_PRICE_BEFORE", suffix, "USA", usa, "rows", rows,
         "target", target_usd)
-    if target_usd and usa != target_usd:
+    if target_usd and (usa != target_usd or rows < 175):
         # Pre-live alignment only: the Apple app has never been published
         # (version WAITING_FOR_REVIEW, products not in the submission), so
         # there are no Apple subscribers to break. Aligning monthly/yearly
@@ -496,8 +530,16 @@ def complete_sub(token, sid, suffix, target_usd, territories):
     st, shot = http(
         "GET", f"{ASC}/v1/subscriptions/{sid}/appStoreReviewScreenshot",
         token)
+    shot_data = shot.get("data") or {}
+    shot_state = ((shot_data.get("attributes") or {})
+                  .get("assetDeliveryState") or {}).get("state")
+    if shot_data and shot_state == "FAILED":
+        asc_call(token, "DELETE",
+                 f"/v1/subscriptionAppStoreReviewScreenshots"
+                 f"/{shot_data['id']}")
+        shot = {}
     if not shot.get("data"):
-        raw = review_shot_raw()
+        raw = review_shot_raw(token)
         if raw:
             st, data = asc_call(
                 token, "POST", "/v1/subscriptionAppStoreReviewScreenshots",
@@ -597,8 +639,17 @@ def complete_iap(token, iid, suffix, target_usd, territories):
     st, shot = http(
         "GET", f"{ASC}/v2/inAppPurchases/{iid}/appStoreReviewScreenshot",
         token)
+    shot_data = shot.get("data") or {}
+    shot_state = ((shot_data.get("attributes") or {})
+                  .get("assetDeliveryState") or {}).get("state")
+    log("ASC_IAP_SHOT_STATE", suffix, shot_state)
+    if shot_data and shot_state == "FAILED":
+        asc_call(token, "DELETE",
+                 f"/v1/inAppPurchaseAppStoreReviewScreenshots"
+                 f"/{shot_data['id']}")
+        shot = {}
     if not shot.get("data"):
-        raw = review_shot_raw()
+        raw = review_shot_raw(token)
         if raw:
             st, data = asc_call(
                 token, "POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
