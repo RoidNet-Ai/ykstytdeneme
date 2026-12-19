@@ -1031,6 +1031,7 @@ def main():
     try:
         src_by_day, okd = {}, 0
         src_all = [0.0]
+        off_map = {}
         ours = {str(r0.get("apple_id")) for r0 in out if r0.get("apple_id")}
         if apple and apple.get("H"):
             Hap = apple["H"]
@@ -1056,6 +1057,12 @@ def main():
                             tot2 += pr2
                     src_by_day[str(day)] = round(tot2, 4)
                     src_all[0] = round(src_all[0] + tot_all, 4)
+                    for row3 in csv.DictReader(io.StringIO(text2), delimiter="\t"):
+                        a3 = str(row3.get("Apple Identifier") or "")
+                        if a3 and a3 not in ours:
+                            u3 = int(float(row3.get("Units") or 0))
+                            off_map[a3] = round(off_map.get(a3, 0.0) +
+                                                float(row3.get("Developer Proceeds") or 0) * u3, 4)
         bd = {}
         for rec in out:
             for r in ((rec.get("apple") or {}).get("sales") or {}).get("daily") or []:
@@ -1069,6 +1076,15 @@ def main():
             _note = ("حساب آبل كاملًا لنفس الأيام " + str(round(src_all[0], 2)) +
                      " · منها " + str(round(src_all[0] - (_s2 or 0), 2)) +
                      " لتطبيقات مو باللوحة")
+        if off_map:
+            names = {}
+            for _a in ((apple or {}).get("apps") or []):
+                _at = _a.get("attributes") or {}
+                names[str(_a.get("id"))] = _at.get("name") or _at.get("bundleId") or ""
+            top = sorted(off_map.items(), key=lambda kv: -kv[1])[:5]
+            _note += (" · أعلى معرّفات مو باللوحة: " +
+                      " ، ".join((names.get(k) or k) + " (" + k + ") " + str(round(v, 2))
+                                 for k, v in top))
         vrow("apple_proceeds", "إيراد آبل (الأيام المقروءة)", _b, _s2,
              f"إعادة قراءة {okd} تقرير مبيعات يومي من App Store Connect", note=_note)
     except Exception as e:
