@@ -159,10 +159,17 @@ def money_obj(usd):
 class Asc:
     def __init__(self):
         self.tok = asc_token()
+        self.throttled = False
 
     def call(self, method, path, body=None, quiet=False):
+        if self.throttled:  # hard stop: no further ASC request after 429
+            return 429, {}
         url = path if path.startswith("http") else ASC + path
         st, out = http(method, url, self.tok, body)
+        if st == 429:
+            self.throttled = True
+            print("THROTTLE 429 from ASC: no further ASC requests",
+                  flush=True)
         if not quiet:
             extra = ""
             if st >= 400:
@@ -889,6 +896,9 @@ def equalize(slug, suf):
                          "?limit=50"):
             if s["attributes"].get("productId") == f"{pkg}.{suf}":
                 sub = s
+    if asc.throttled:
+        FAIL.append(f"equalize {suf} 429")
+        return
     assert sub, suf
     sid = sub["id"]
     points = asc.all(f"/v1/subscriptions/{sid}/pricePoints"
@@ -903,6 +913,9 @@ def equalize(slug, suf):
             e["attributes"].get("territory")) for e in eq[:3]])
     existing = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200"
                        "&include=territory,subscriptionPricePoint")
+    if asc.throttled or not eq:
+        FAIL.append(f"equalize {suf} 429")
+        return
     print("existing price rows", len(existing))
     have = set()
     for row in existing:
@@ -926,6 +939,7 @@ def equalize(slug, suf):
                     "id": e["id"]}}}}}, quiet=True)
         if st < 300:
             done += 1
+            time.sleep(0.35)  # pace price posts under ASC quota
         elif st == 429:
             print(" THROTTLE 429: stopping equalize immediately")
             FAIL.append(f"equalize {suf} 429")
@@ -934,6 +948,9 @@ def equalize(slug, suf):
             print(" price post failed", e["id"], st)
             FAIL.append(f"equalize {suf} {st}")
     print("equalized posted", done)
+    if asc.throttled:
+        print("read-back skipped: ASC throttled")
+        return
     total = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200")
     print("price rows total now", len(total))
     asc.apple_detail(slug)

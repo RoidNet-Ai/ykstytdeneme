@@ -451,6 +451,7 @@ def main():
             if x.strip()}
     if only:
         apps = [a for a in apps if a[0] in only]
+    apple_only = os.environ.get("APPLE_ONLY", "").strip() == "1"
     excluded = len(data["apps"]) - len(apps)
     print(f"APPS total={len(data['apps'])} guarded={len(apps)} "
           f"excluded_non_roidnet={excluded}", flush=True)
@@ -460,14 +461,20 @@ def main():
                     "FIREBASE_SA_JSON")}, flush=True)
 
     gh_token = os.environ.get("GH_TOKEN", "").strip()
-    with ThreadPoolExecutor(10) as ex:
-        code = list(ex.map(lambda a: code_for(a[0], a[1], gh_token), apps))
+    if apple_only:
+        code = [dict(status="skipped", suffixes=[]) for _ in apps]
+    else:
+        with ThreadPoolExecutor(10) as ex:
+            code = list(ex.map(lambda a: code_for(a[0], a[1], gh_token), apps))
     print("CODE done", sum(1 for c in code if c["status"] == "ok"),
           "readable of", len(apps), flush=True)
 
-    ptoken = play_token()
-    with ThreadPoolExecutor(8) as ex:
-        play = list(ex.map(lambda a: play_for(a[1], ptoken), apps))
+    if apple_only:
+        play = [dict(status="skipped", subs=[], one_time=[]) for _ in apps]
+    else:
+        ptoken = play_token()
+        with ThreadPoolExecutor(8) as ex:
+            play = list(ex.map(lambda a: play_for(a[1], ptoken), apps))
     print("PLAY done", flush=True)
 
     atoken = asc_token()
@@ -479,16 +486,22 @@ def main():
             by_bundle.setdefault(bundle, []).append(a)
     print(f"APPLE apps_total={len(apple_apps)} "
           f"roidnet_bundles={len(by_bundle)} status={st}", flush=True)
-    with ThreadPoolExecutor(3) as ex:
-        apple = list(ex.map(
-            lambda a: apple_for(
-                a[1], atoken,
-                (by_bundle.get(a[1]) or [None])[0]), apps))
+    apple = []
+    for slug, pkg in apps:  # sequential: ASC quota is the constraint
+        if "api.appstoreconnect.apple.com" in STOPPED:
+            apple.append(dict(status="throttled", id=None, name=None,
+                              sku=None, versions=[], subs=[], iaps=[]))
+            continue
+        rec = apple_for(pkg, atoken, (by_bundle.get(pkg) or [None])[0])
+        apple.append(rec)
+        print(f"APPLE {slug} {rec['status']}/{len(rec['subs'])}+"
+              f"{len(rec['iaps'])}", flush=True)
+        time.sleep(0.25)
     for (slug, pkg), rec in zip(apps, apple):
         rec["bundle_records"] = len(by_bundle.get(pkg) or [])
     print("APPLE done", flush=True)
 
-    projects, rc_st = rc_projects()
+    projects, rc_st = ([], "skipped") if apple_only else rc_projects()
     print(f"RC projects={len(projects)} status={rc_st}", flush=True)
     norm = lambda s: re.sub(r"[^a-z0-9]+", "", (s or "").lower())
     matched, name_only, used = {}, {}, set()

@@ -9,6 +9,10 @@ on:
         description: "Comma-separated slugs (empty = all worked apps)"
         required: false
         default: ""
+      apple_only:
+        description: "1 = Apple only, sequential (quota-safe)"
+        required: false
+        default: "0"
 permissions: {contents: read}
 jobs:
   audit:
@@ -21,6 +25,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ONLY_SLUGS: ${{ inputs.slugs }}
+          APPLE_ONLY: ${{ inputs.apple_only }}
           FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
