@@ -319,8 +319,7 @@ def apply_fixes():
                      "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
                      "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions],
                      "phases": [{"duration": "P1W", "recurrenceCount": 1,
-                                 "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
-                                 "otherRegionsConfig": {"free": {}}}]}
+                                 "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions]}]}
             s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?offerId=free-trial&regionsVersion.version=2025%2F03", PH, offer)
             out["play_trial_create_status"] = s2
             if s2 < 400:
