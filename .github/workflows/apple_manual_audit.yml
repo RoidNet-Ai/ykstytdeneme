@@ -18,6 +18,10 @@ on:
         description: create all-territory availability where completely missing
         required: false
         default: "false"
+      fix_waiting_release:
+        description: convert WAITING_FOR_REVIEW AFTER_APPROVAL to MANUAL
+        required: false
+        default: "false"
 permissions:
   contents: read
 jobs:
@@ -35,6 +39,7 @@ jobs:
           if [ "${{ inputs.fix_advertising }}" = "true" ]; then ARGS="$ARGS --fix-advertising"; fi
           if [ "${{ inputs.fix_encryption }}" = "true" ]; then ARGS="$ARGS --fix-encryption"; fi
           if [ "${{ inputs.fix_availability }}" = "true" ]; then ARGS="$ARGS --fix-availability"; fi
+          if [ "${{ inputs.fix_waiting_release }}" = "true" ]; then ARGS="$ARGS --fix-waiting-release"; fi
           set +e
           python3 .github/apple_manual_audit.py $ARGS | tee apple-manual-log.txt
           CODE=${PIPESTATUS[0]}
