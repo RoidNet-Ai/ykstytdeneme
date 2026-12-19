@@ -22,6 +22,10 @@ on:
         description: convert WAITING_FOR_REVIEW AFTER_APPROVAL to MANUAL
         required: false
         default: "false"
+      fix_live_age:
+        description: attempt new age-rating answers on live apps
+        required: false
+        default: "false"
 permissions:
   contents: read
 jobs:
@@ -40,6 +44,7 @@ jobs:
           if [ "${{ inputs.fix_encryption }}" = "true" ]; then ARGS="$ARGS --fix-encryption"; fi
           if [ "${{ inputs.fix_availability }}" = "true" ]; then ARGS="$ARGS --fix-availability"; fi
           if [ "${{ inputs.fix_waiting_release }}" = "true" ]; then ARGS="$ARGS --fix-waiting-release"; fi
+          if [ "${{ inputs.fix_live_age }}" = "true" ]; then ARGS="$ARGS --fix-live-age"; fi
           set +e
           python3 .github/apple_manual_audit.py $ARGS | tee apple-manual-log.txt
           CODE=${PIPESTATUS[0]}
