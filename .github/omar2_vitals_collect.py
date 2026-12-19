@@ -47,6 +47,31 @@ def num(v):
         return None
 
 
+def metric(m, key):
+    v = (m or {}).get(key)
+    if isinstance(v, dict):
+        for k in ("value", "doubleValue", "intValue", "decimalValue"):
+            if k in v:
+                inner = v[k]
+                if isinstance(inner, dict):
+                    return num(inner.get("value"))
+                return num(inner)
+        return None
+    return num(v)
+
+
+def dim(r, name):
+    ds = r.get("dimensions") or []
+    if isinstance(ds, dict):
+        v = ds.get(name)
+        return v.get("value") if isinstance(v, dict) else v
+    for d in ds:
+        if isinstance(d, dict) and name in d:
+            v = d[name]
+            return v.get("value") if isinstance(v, dict) else v
+    return None
+
+
 def query(pkg, ms, metrics):
     st, d = call("POST", f"{BASE}/apps/{pkg}/{ms}:query",
                  {"timelineSpec": spec, "dimensions": ["versionCode"], "metrics": metrics, "pageSize": 500})
@@ -75,9 +100,9 @@ for i, pkg in enumerate(pkgs):
         weighted = 0.0
         for r in rows:
             m = r.get("metrics") or {}
-            v = (r.get("dimensions") or {}).get("versionCode")
-            rate = num((m.get(rate_key) or {}).get("value") if isinstance(m.get(rate_key), dict) else m.get(rate_key))
-            users = num((m.get("distinctUsers") or {}).get("value") if isinstance(m.get("distinctUsers"), dict) else m.get("distinctUsers"))
+            v = dim(r, "versionCode")
+            rate = metric(m, rate_key)
+            users = metric(m, "distinctUsers")
             if rate is None:
                 continue
             users = users or 0
