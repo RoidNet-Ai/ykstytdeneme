@@ -670,8 +670,15 @@ jobs:
                           if p['attributes'].get('placementType') == ptype:
                               std, _b = call('DELETE', f"/v1/appAssetLibraryPlacements/{p['id']}")
                               print('PLACEMENT_DELETE_OLD', locale, ptype, p['id'], std, flush=True)
-                  image_id = upload_creative(f'{GEN}/{locale}/{kind}.png',
-                                             f'pinkwallpaper {kind} {locale} 1.0.5 approved')
+                  ref = f'pinkwallpaper {kind} {locale} 1.0.5 approved'
+                  _lib = all_(f'/v1/appAssetLibraries/{lib_id}/images', limit=200)
+                  image_id = next((im['id'] for im in _lib
+                                   if im['attributes'].get('referenceName') == ref
+                                   and im['attributes'].get('state') in ('PREPARE_FOR_SUBMISSION', 'APPROVED')), None)
+                  if image_id:
+                      print('CREATIVE_REUSE', ref, image_id, flush=True)
+                  else:
+                      image_id = upload_creative(f'{GEN}/{locale}/{kind}.png', ref)
                   if not image_id:
                       problems.append(f'{locale} {kind} creative upload failed'); continue
                   st, body = call('POST', '/v1/appAssetLibraryPlacements', {'data': {
