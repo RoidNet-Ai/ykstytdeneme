@@ -84,16 +84,12 @@ def metric(m, key):
 
 def dim(r, name):
     ds = r.get("dimensions") or []
-    if isinstance(ds, list):
-        for d in ds:
-            if isinstance(d, dict) and (d.get("dimension") == name or name in d):
-                v = d.get(name)
-                return v.get("value") if isinstance(v, dict) else v
     if isinstance(ds, dict):
-        v = ds.get(name)
-        return v.get("value") if isinstance(v, dict) else v
+        ds = [ds]
     for d in ds:
-        if isinstance(d, dict) and (d.get("dimension") == name or name in d):
+        if not isinstance(d, dict):
+            continue
+        if d.get("dimension") == name or name in d:
             for k in ("value", "stringValue", "intValue"):
                 if k in d:
                     return d[k]
