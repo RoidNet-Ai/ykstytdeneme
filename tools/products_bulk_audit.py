@@ -26,7 +26,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ASC = "https://appstoreconnect.apple.com"
+ASC = "https://api.appstoreconnect.apple.com"
 ASC_KEY_ID = os.environ.get("ASC_KEY_ID", "XNCL6YSP92")
 ASC_ISSUER_ID = os.environ.get(
     "ASC_ISSUER_ID", "b2ce6a35-e81a-49bf-8d70-71266b8ae739")
@@ -219,7 +219,7 @@ def play_for(pkg, token):
     if s1 == 404 and s2 == 404:
         out["status"] = "no_record"
         return out
-    out["status"] = "ok" if (s1 == 200 or s2 == 200) else "error"
+    out["status"] = "ok" if (s1 in (200, 204) or s2 in (200, 204)) else "error"
     for sub in ((subs or {}).get("subscriptions") or []) if s1 == 200 else []:
         plans = []
         for bp in sub.get("basePlans") or []:
