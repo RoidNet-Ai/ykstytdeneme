@@ -24,8 +24,11 @@ def http(method, url, headers=None, body=None, raw=False):
     h = dict(headers or {})
     data = None
     if body is not None:
-        data = json.dumps(body).encode()
-        h["Content-Type"] = "application/json"
+        if isinstance(body, (bytes, bytearray)):
+            data = bytes(body)
+        else:
+            data = json.dumps(body).encode()
+            h["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, method=method, headers=h)
     try:
         with urllib.request.urlopen(req, timeout=90) as r:
