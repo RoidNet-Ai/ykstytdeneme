@@ -98,7 +98,7 @@ def apply_contact(s, slug, pkg):
     out["patch_status"] = st
     if st >= 400:
         req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); out["action"] = "patch-failed"; return out
-    st, com = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=true", {})
+    st, com = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=true&changesInReviewBehavior=ERROR_IF_IN_REVIEW", {})
     out["commit_status"] = st
     if st >= 400:
         out["action"] = "commit-rejected-not-forced"; out["error"] = str(com)[:220]
