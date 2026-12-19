@@ -449,7 +449,16 @@ def play_for(app, H):
         return out
     out["available"] = True
     if s1 == 200:
-        out["products"]["subs"] = [{"id": x.get("productId")} for x in ((subs or {}).get("subscriptions") or [])]
+        out["products"]["subs"] = [
+            {
+                "id": x.get("productId"),
+                "base_plans": [
+                    {"id": b.get("basePlanId"), "state": b.get("state")}
+                    for b in (x.get("basePlans") or [])
+                ],
+            }
+            for x in ((subs or {}).get("subscriptions") or [])
+        ]
     if s2 == 200:
         out["products"]["one_time"] = [{"id": x.get("productId")} for x in ((otp or {}).get("oneTimeProducts") or [])]
     se, edit = http("POST", base + "/edits", H, {})
@@ -626,7 +635,22 @@ def findings_for(app, apple, play, admob, rc):
     # products matching between stores
     if apple.get("available") and play.get("available"):
         a_ids = {p.get("id") for p in (apple["products"]["iap"] + apple["products"]["subs"]) if p.get("id")}
-        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play["products"]["subs"]) if p.get("id")}
+        def _play_sub_is_active(p):
+            """A Play subscription counts as sellable unless every base plan is INACTIVE.
+
+            Google keeps an activated base plan forever: DELETE on such a
+            subscription fails with FAILED_PRECONDITION, so an INACTIVE one is a
+            retired leftover nobody can buy and nobody can remove. It is not a
+            mismatch, and it must not sit in the open-problems list.
+            """
+            plans = p.get("base_plans") or []
+            if not plans:
+                return True
+            return any((b.get("state") or "").upper() != "INACTIVE" for b in plans)
+
+        play_subs_active = [p for p in play["products"]["subs"] if _play_sub_is_active(p)]
+        play_subs_retired = [p for p in play["products"]["subs"] if not _play_sub_is_active(p)]
+        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play_subs_active) if p.get("id")}
         only_a = sorted(a_ids - p_ids)
         only_p = sorted(p_ids - a_ids)
         if only_a or only_p:
@@ -634,6 +658,15 @@ def findings_for(app, apple, play, admob, rc):
                 f"{len(only_a)} product(s) only on Apple, {len(only_p)} only on Google Play.",
                 "products: code = Play = Apple = RevenueCat",
                 evidence={"only_apple": only_a[:12], "only_play": only_p[:12]})
+        if play_subs_retired:
+            add("products_retired_play", "info", "Inactive Play subscriptions cannot be deleted",
+                f"{len(play_subs_retired)} Google Play subscription(s) are INACTIVE and have no Apple or RevenueCat "
+                "counterpart. Google does not allow deleting a subscription once a base plan has been activated, "
+                "so there is no action to take. Reported as a leftover, not a problem.",
+                "products: an INACTIVE Play subscription is a retired leftover, not a mismatch",
+                evidence={"retired_play": sorted(p.get("id") for p in play_subs_retired)[:12],
+                          "base_plan_state": "INACTIVE"},
+                layer="quiet")
         if rc.get("available"):
             rc_ids = {p for p in rc.get("products") or [] if p}
             missing = sorted({p for p in (a_ids | p_ids)} - rc_ids)
