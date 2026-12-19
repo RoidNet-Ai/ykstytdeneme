@@ -1,0 +1,21 @@
+name: learnarabic products audit (Play/Apple/RevenueCat, read-only)
+# Omar Work decisions omar2-audit issues 14/15 (products_mismatch).
+# Read-only live matrix for com.roidnet.learnarabic. Never creates,
+# deletes, reprices, submits, withdraws, or publishes anything.
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography
+      - name: Play + Apple + RevenueCat state
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/learnarabic_products.py state
