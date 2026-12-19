@@ -52,7 +52,9 @@ def http(method, url, headers=None, body=None, raw=False):
 
 
 # ---------------------------------------------------------------- app list
-def load_apps():
+def load_apps(apple=None, admob=None):
+    """The board covers every app we actually have: the dashboard index plus
+    whatever the AdMob and Apple accounts report (com.roidnet.* only)."""
     s, idx = http("GET", INDEX_URL)
     s2, allj = http("GET", ALL_URL)
     meta = {}
@@ -60,19 +62,41 @@ def load_apps():
         for row in allj:
             if row.get("id"):
                 meta[row["id"]] = row
-    apps = []
+    apps, seen = [], set()
+
+    def add(pkg, name=None, name_ar=None, current=False):
+        if not pkg or not pkg.startswith("com.roidnet.") or pkg in seen:
+            return
+        seen.add(pkg)
+        aid = pkg[len("com.roidnet."):]
+        m = meta.get(aid, {})
+        apps.append(dict(id=aid, package=pkg, current=bool(current),
+                         name=name or m.get("name") or aid,
+                         name_ar=name_ar or m.get("ar") or ""))
+
     if isinstance(idx, list):
         for row in idx:
-            aid = row.get("id")
-            pkg = row.get("package") or ""
-            if not aid or not pkg.startswith("com.roidnet."):
-                continue
-            m = meta.get(aid, {})
-            apps.append(dict(
-                id=aid, package=pkg, current=bool(row.get("current")),
-                name=row.get("name") or m.get("name") or aid,
-                name_ar=row.get("ar") or m.get("ar") or "",
-            ))
+            add(row.get("package") or "", row.get("name"), row.get("ar"), row.get("current"))
+
+    # Apple: every bundle we sell, plus the numeric id -> bundle map for AdMob
+    id_to_bundle = {}
+    if apple:
+        for a in apple.get("apps") or []:
+            at = a.get("attributes") or {}
+            b = at.get("bundleId") or ""
+            if b.startswith("com.roidnet."):
+                id_to_bundle[str(a.get("id"))] = b
+                add(b, at.get("name"))
+    # AdMob: Android records carry the package, iOS records the numeric Apple id
+    if admob:
+        for a in admob.get("apps") or []:
+            linked = (a.get("linkedAppInfo") or {}).get("appStoreId") or ""
+            disp = a.get("displayName") or (a.get("manualAppInfo") or {}).get("displayName") or ""
+            if a.get("platform") == "ANDROID" and linked.startswith("com.roidnet."):
+                add(linked, disp)
+            elif a.get("platform") == "IOS" and linked in id_to_bundle:
+                add(id_to_bundle[linked], disp)
+
     notes["apps_in_index"] = len(apps)
     return apps
 
@@ -658,11 +682,11 @@ admob_reason = apple_reason = rc_reason = None
 
 def main():
     global admob_reason, apple_reason, rc_reason
-    apps = load_apps()
     admob, admob_reason = admob_fetch()
     notes["admob"] = "ok" if admob else admob_reason
     apple, apple_reason = apple_fetch()
     notes["apple"] = "ok" if apple else apple_reason
+    apps = load_apps(apple, admob)
     rc, rc_reason = rc_fetch()
     notes["revenuecat"] = "ok" if rc is not None else rc_reason
     playH = play_auth()
