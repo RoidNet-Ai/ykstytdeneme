@@ -214,6 +214,14 @@ def audit_app(asc, slug, pkg, app):
                 "support_url": xa.get("supportUrl"),
                 "marketing_url": xa.get("marketingUrl"),
                 "screenshot_sets": [shot_sets.get(s) for s in sids]})
+        st, bd = asc.call("GET", f"/v1/appStoreVersions/{vid}/build")
+        if isinstance(bd, dict) and bd.get("data"):
+            ba2 = bd["data"].get("attributes") or {}
+            target["build_id"] = bd["data"]["id"]
+            target["build"] = {"version": ba2.get("version"),
+                               "processingState": ba2.get("processingState"),
+                               "usesNonExemptEncryption": ba2.get("usesNonExemptEncryption")}
+        rec["build_status"] = st
         st, rd = asc.call("GET", f"/v1/appStoreVersions/{vid}/appStoreReviewDetail")
         data = rd.get("data") if isinstance(rd, dict) else None
         rec["review_detail_status"] = st
@@ -229,18 +237,22 @@ def audit_app(asc, slug, pkg, app):
                 "notes_len": len(ra.get("notes") or "")}
         else:
             rec["review_detail"] = None
-    # Availability (v2)
-    st, av = asc.call("GET", f"/v2/appAvailabilities/{aid}?include=territoryAvailabilities"
-                             f"&limit[territoryAvailabilities]=200")
+    # Availability: relationship read, then territory rows (v2)
+    st, av = asc.call("GET", f"/v1/apps/{aid}/appAvailabilityV2")
     rec["availability_status"] = st
-    if st < 400 and isinstance(av, dict):
-        tas = [x for x in (av.get("included") or [])
-               if x.get("type") == "territoryAvailabilities"]
+    if st < 400 and isinstance(av, dict) and av.get("data"):
+        rec["available_in_new_territories"] = (
+            (av.get("data") or {}).get("attributes") or {}).get("availableInNewTerritories")
+        st2, tas, tinc, _ = asc.get_all(
+            f"/v2/appAvailabilities/{aid}/territoryAvailabilities?limit=200&include=territory")
+        rec["territory_rows_status"] = st2
         rec["territories_total"] = len(tas)
         rec["territories_available"] = sum(
             1 for x in tas if (x.get("attributes") or {}).get("available"))
-        rec["available_in_new_territories"] = (
-            (av.get("data") or {}).get("attributes") or {}).get("availableInNewTerritories")
+        terr = {x["id"]: x["id"] for x in tinc if x.get("type") == "territories"}
+        rec["territories_unavailable"] = [
+            ((x.get("relationships") or {}).get("territory") or {}).get("data", {}).get("id")
+            for x in tas if not (x.get("attributes") or {}).get("available")]
     # Products
     st, iaps, _, d = asc.get_all(f"/v1/apps/{aid}/inAppPurchasesV2?limit=50"
                                  f"&fields[inAppPurchases]=productId,state,name")
@@ -291,12 +303,26 @@ def audit_app(asc, slug, pkg, app):
     rec["asset_library_status"] = st
     if isinstance(lib, dict) and lib.get("data"):
         lid = lib["data"]["id"]
-        st2, assets, _, _ = asc.get_all(
-            f"/v1/assetLibraries/{lid}/creativeAssets?limit=50"
-            f"&fields[creativeAssets]=assetType,locale")
+        st2, assets, _, _ = asc.get_all(f"/v1/appAssetLibraries/{lid}/images?limit=200")
         rec["creative_assets_status"] = st2
         rec["creative_asset_types"] = dict(Counter(
-            (x.get("attributes") or {}).get("assetType") for x in assets))
+            (x.get("attributes") or {}).get("category") for x in assets))
+        rec["creative_asset_states"] = dict(Counter(
+            (x.get("attributes") or {}).get("state") for x in assets
+            if (x.get("attributes") or {}).get("category") == "CREATIVE_ASSETS"))
+    # Placements on target version localizations (header/search)
+    rec["placements"] = {}
+    for loc in rec.get("version_localizations") or []:
+        st3, pls, _, _ = asc.get_all(
+            f"/v1/appStoreVersionLocalizations/{loc['id']}/placements?limit=50")
+        rec["placements"][loc.get("locale")] = {
+            "status": st3,
+            "types": sorted({(x.get("attributes") or {}).get("placementType")
+                             for x in pls})}
+    st, gp = asc.call("GET", f"/v1/apps/{aid}/subscriptionGracePeriod")
+    rec["grace_period_status"] = st
+    if isinstance(gp, dict) and gp.get("data"):
+        rec["grace_period"] = gp["data"].get("attributes") or {}
     return rec
 
 
@@ -322,9 +348,31 @@ def apply_safe(asc, rec, opts):
                     act("age_sharedLocation_skip", False, "needs owner verify (delivery)")
                     continue
                 patch[key] = False
-        if opts.fix_advertising and attrs.get("advertising") is False \
+        if opts.fix_advertising and attrs.get("advertising") in (False, None) \
                 and slug not in NO_ADS:
             patch["advertising"] = True
+        # Complete declaration where the questionnaire was never answered
+        # (editable only): content descriptors NONE, capabilities false.
+        if sum(1 for v in attrs.values() if v is None) >= 10:
+            for key, val in attrs.items():
+                if val is not None or key in patch:
+                    continue
+                if key in ("developerAgeRatingInfoUrl", "kidsAgeBand",
+                           "ageRatingOverride", "ageRatingOverrideV2",
+                           "koreaAgeRatingOverride", "gracRatingClassificationNumber"):
+                    continue
+                if key in ("alcoholTobaccoOrDrugUseOrReferences", "contests",
+                           "gamblingSimulated", "gunsOrOtherWeapons",
+                           "horrorOrFearThemes", "matureOrSuggestiveThemes",
+                           "medicalOrTreatmentInformation", "profanityOrCrudeHumor",
+                           "sexualContentGraphicAndNudity", "sexualContentOrNudity",
+                           "violenceCartoonOrFantasy", "violenceRealistic",
+                           "violenceRealisticProlongedGraphicOrSadistic"):
+                    patch[key] = "NONE"
+                elif key == "advertising":
+                    patch[key] = slug not in NO_ADS
+                else:
+                    patch[key] = False
         if patch:
             st, d = asc.call("PATCH", f"/v1/ageRatingDeclarations/{age['id']}",
                              {"data": {"type": "ageRatingDeclarations",
@@ -351,7 +399,58 @@ def apply_safe(asc, rec, opts):
                     ok = (((d2.get("data") or {}).get("attributes") or {})
                           .get("privacyPolicyUrl") == PRIVACY_URL)
                 act("privacy_policy_url", ok, f"{loc.get('locale')} status={st} {err_text(d) if st>=400 else ''}")
+    # Category + content rights where never set (editable appInfo only)
+    CATEGORY = {"asvabprep": "EDUCATION", "ielts": "EDUCATION", "nclexrn": "EDUCATION",
+                "realestateprep": "EDUCATION", "satprep": "EDUCATION",
+                "airesumebuilder.atscv": "BUSINESS"}
+    for info in infos:
+        if info.get("state") in EDITABLE and not info.get("primary_category") \
+                and slug in CATEGORY:
+            st, d = asc.call("PATCH", f"/v1/appInfos/{info['id']}",
+                             {"data": {"type": "appInfos", "id": info["id"],
+                                       "relationships": {"primaryCategory": {
+                                           "data": {"type": "appCategories",
+                                                    "id": CATEGORY[slug]}}}}})
+            ok = False
+            if st < 400:
+                st2, d2 = asc.call("GET", f"/v1/appInfos/{info['id']}?include=primaryCategory")
+                rel = (((d2.get("data") or {}).get("relationships") or {})
+                       .get("primaryCategory") or {}).get("data") or {}
+                ok = rel.get("id") == CATEGORY[slug]
+            act("primary_category", ok,
+                f"{CATEGORY[slug]} status={st} {err_text(d) if st>=400 else ''}")
+    if not rec.get("content_rights") and slug in CATEGORY \
+            and slug != "airesumebuilder.atscv" and editable_info:
+        st, d = asc.call("PATCH", f"/v1/apps/{rec['app_id']}",
+                         {"data": {"type": "apps", "id": rec["app_id"], "attributes": {
+                             "contentRightsDeclaration":
+                                 "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}})
+        ok = False
+        if st < 400:
+            st2, d2 = asc.call("GET", f"/v1/apps/{rec['app_id']}"
+                                      f"?fields[apps]=contentRightsDeclaration")
+            ok = (((d2.get("data") or {}).get("attributes") or {})
+                  .get("contentRightsDeclaration") == "DOES_NOT_USE_THIRD_PARTY_CONTENT")
+        act("content_rights", ok, f"status={st} {err_text(d) if st>=400 else ''}")
     target = rec.get("target") or {}
+    # Waiting-for-review AFTER_APPROVAL -> MANUAL protects the owner's
+    # release decision; attempted only, Apple state errors are reported.
+    if opts.fix_waiting_release and target.get("state") == "WAITING_FOR_REVIEW" \
+            and target.get("release_type") == "AFTER_APPROVAL":
+        vid = target["id"]
+        st, d = asc.call("PATCH", f"/v1/appStoreVersions/{vid}",
+                         {"data": {"type": "appStoreVersions", "id": vid,
+                                   "attributes": {"releaseType": "MANUAL"}}})
+        ok = False
+        if st < 400:
+            st2, d2 = asc.call("GET", f"/v1/appStoreVersions/{vid}"
+                                      f"?fields[appStoreVersions]=releaseType,appStoreState")
+            va = (d2.get("data") or {}).get("attributes") or {}
+            ok = va.get("releaseType") == "MANUAL"
+            act("waiting_release_type_manual", ok,
+                f"status={st} state_after={va.get('appStoreState')}")
+        else:
+            act("waiting_release_type_manual", False, f"status={st} {err_text(d)}")
     if target.get("state") in EDITABLE:
         vid = target["id"]
         # 3) Release type AFTER_APPROVAL -> MANUAL on editable version
@@ -424,6 +523,8 @@ def apply_safe(asc, rec, opts):
                 patch["contactPhone"] = PHONE
             if not rd.get("contact_email"):
                 patch["contactEmail"] = EMAIL
+            if not rd.get("contact_first_name"):
+                patch["contactFirstName"] = "Muhammad"
             if patch:
                 st, d = asc.call("PATCH", f"/v1/appStoreReviewDetails/{rd['id']}",
                                  {"data": {"type": "appStoreReviewDetails",
@@ -435,6 +536,20 @@ def apply_safe(asc, rec, opts):
                     ok = all(got.get(k) == v for k, v in patch.items())
                 act("review_contact", ok,
                     f"{sorted(patch)} status={st} {err_text(d) if st>=400 else ''}")
+        if not (rec.get("review_detail") or {}).get("id"):
+            body = {"data": {"type": "appStoreReviewDetails", "attributes": {
+                "contactFirstName": "Muhammad", "contactPhone": PHONE,
+                "contactEmail": EMAIL, "demoAccountRequired": False},
+                "relationships": {"appStoreVersion": {
+                    "data": {"type": "appStoreVersions", "id": vid}}}}}
+            st, d = asc.call("POST", "/v1/appStoreReviewDetails", body)
+            ok = False
+            if st < 400:
+                st2, d2 = asc.call("GET", f"/v1/appStoreVersions/{vid}/appStoreReviewDetail")
+                got = ((d2.get("data") or {}).get("attributes") or {}) if st2 < 400 else {}
+                ok = got.get("contactPhone") == PHONE and got.get("contactEmail") == EMAIL
+            act("review_detail_create", ok,
+                f"status={st} {err_text(d) if st>=400 else ''}")
         # 7) Build export compliance null -> false (gated)
         build = target.get("build") or {}
         if opts.fix_encryption and target.get("build_id") \
@@ -591,6 +706,23 @@ def summarize(records, mode, asc, excluded, partial):
                         if not l.get("screenshot_sets")]
             for r in ex if any(not l.get("screenshot_sets")
                                for l in r.get("version_localizations") or [])},
+        "territories_unavailable": {r["slug"]: r.get("territories_unavailable")
+                                    for r in ex if r.get("territories_unavailable")},
+        "china_available": {r["slug"]: ("CHN" not in (r.get("territories_unavailable") or []))
+                            for r in ex if r.get("territories_total")},
+        "placements_missing": {
+            r["slug"]: {loc: v.get("types") for loc, v in (r.get("placements") or {}).items()
+                        if not {"PRODUCT_PAGE_HEADER_ASSET",
+                                "APP_STORE_SEARCH_RESULTS_ASSET"} <= set(v.get("types") or [])}
+            for r in ex if any(
+                not {"PRODUCT_PAGE_HEADER_ASSET", "APP_STORE_SEARCH_RESULTS_ASSET"}
+                <= set(v.get("types") or [])
+                for v in (r.get("placements") or {}).values())},
+        "grace_period": {r["slug"]: r.get("grace_period") for r in ex
+                         if r.get("grace_period")},
+        "build_encryption": dict(Counter(
+            str((target(r).get("build") or {}).get("usesNonExemptEncryption"))
+            for r in ex)),
         "actions": {r["slug"]: r.get("actions") for r in ex if r.get("actions")},
     }
     return summary
@@ -602,6 +734,7 @@ def main():
     ap.add_argument("--fix-advertising", action="store_true")
     ap.add_argument("--fix-encryption", action="store_true")
     ap.add_argument("--fix-availability", action="store_true")
+    ap.add_argument("--fix-waiting-release", action="store_true")
     opts = ap.parse_args()
     apps = worked_apps()
     worked = {pkg: slug for slug, pkg in apps}
