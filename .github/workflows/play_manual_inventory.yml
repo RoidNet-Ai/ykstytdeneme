@@ -1,0 +1,25 @@
+name: Play manual inventory + safe apply (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, apply]
+        default: audit
+      ds_slugs:
+        type: string
+        default: ""
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Play manual inventory
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          DS_SLUGS: ${{ inputs.ds_slugs }}
+        run: python3 .github/play_manual_inventory.py --mode ${{ inputs.mode }}
