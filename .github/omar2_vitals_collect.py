@@ -47,7 +47,24 @@ def num(v):
         return None
 
 
+def _dec(v):
+    if isinstance(v, dict):
+        for k in ("value", "doubleValue", "intValue", "decimalValue"):
+            if k in v:
+                inner = v[k]
+                return _dec(inner)
+        return None
+    return num(v)
+
+
 def metric(m, key):
+    if isinstance(m, list):
+        for item in m:
+            if not isinstance(item, dict):
+                continue
+            if item.get("metric") == key or key in item:
+                return _dec(item.get(key, item.get("value")))
+        return None
     v = (m or {}).get(key)
     if isinstance(v, dict):
         for k in ("value", "doubleValue", "intValue", "decimalValue"):
@@ -62,6 +79,11 @@ def metric(m, key):
 
 def dim(r, name):
     ds = r.get("dimensions") or []
+    if isinstance(ds, list):
+        for d in ds:
+            if isinstance(d, dict) and (d.get("dimension") == name or name in d):
+                v = d.get(name)
+                return v.get("value") if isinstance(v, dict) else v
     if isinstance(ds, dict):
         v = ds.get(name)
         return v.get("value") if isinstance(v, dict) else v
