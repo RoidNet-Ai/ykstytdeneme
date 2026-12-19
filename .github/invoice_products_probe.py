@@ -10,7 +10,7 @@ ASC = "https://api.appstoreconnect.apple.com/v1"
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 MODE = sys.argv[1] if len(sys.argv) > 1 else "inspect"
-assert MODE in ("inspect",), MODE
+assert MODE in ("inspect", "apply"), MODE
 
 def http(method, url, headers=None, body=None):
     h = dict(headers or {})
@@ -250,6 +250,92 @@ def rc():
     out["customers_probe"] = {"status": s, "has_items": bool((cust or {}).get("items")) if isinstance(cust, dict) else None}
     return out
 
+
+def apply_fixes():
+    out = {}
+    # 1) RevenueCat iOS credentials (ASC API key + vendor number missing)
+    H = {"Authorization": "Bearer " + os.environ["REVENUECAT_DEV_KEY"]}
+    B = "https://api.revenuecat.com/v2"
+    s, apps = http("GET", f"{B}/projects/{RC_PROJECT}/apps?limit=50", H)
+    ios = [a for a in (apps or {}).get("items") or [] if a.get("type") == "app_store"]
+    assert len(ios) == 1 and (ios[0].get("app_store") or {}).get("bundle_id") == PKG, "RC iOS app guard"
+    app = ios[0]; aps = app.get("app_store") or {}
+    before = {"asc_key": aps.get("app_store_connect_api_key_configured"),
+              "sub_key": aps.get("subscription_key_configured"),
+              "vendor_set": bool(aps.get("app_store_connect_vendor_number"))}
+    out["rc_ios_before"] = before
+    if not before["asc_key"] or not before["vendor_set"]:
+        def pem(v):
+            v = (v or "").strip()
+            return v if "BEGIN" in v else "-----BEGIN PRIVATE KEY-----\n" + v + "\n-----END PRIVATE KEY-----"
+        body = {"app_store": {
+            "app_store_connect_api_key": pem(os.environ["ASC_KEY_P8"]),
+            "app_store_connect_api_key_id": ASC_KEY_ID,
+            "app_store_connect_api_key_issuer": ASC_ISSUER,
+            "app_store_connect_vendor_number": "91129713"}}
+        if os.environ.get("ASC_SUBSCRIPTION_KEY_P8"):
+            body["app_store"].update({
+                "subscription_private_key": pem(os.environ["ASC_SUBSCRIPTION_KEY_P8"]),
+                "subscription_key_id": os.environ.get("ASC_SUBSCRIPTION_KEY_ID", ""),
+                "subscription_key_issuer": os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID", "")})
+        s2, resp = http("POST", f"{B}/projects/{RC_PROJECT}/apps/{app['id']}", H, body)
+        out["rc_ios_update_status"] = s2
+        if s2 >= 400:
+            out["rc_ios_update_error"] = json.dumps(resp)[:400]
+    s, apps = http("GET", f"{B}/projects/{RC_PROJECT}/apps?limit=50", H)
+    ios = [a for a in (apps or {}).get("items") or [] if a.get("type") == "app_store"][0]
+    aps = ios.get("app_store") or {}
+    out["rc_ios_after"] = {"asc_key": aps.get("app_store_connect_api_key_configured"),
+                           "sub_key": aps.get("subscription_key_configured"),
+                           "vendor_set": bool(aps.get("app_store_connect_vendor_number"))}
+    # 2) Play free-trial offer on premium_yearly (Apple has 7-day free trial, Play had none)
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request as GReq
+    creds = service_account.Credentials.from_service_account_info(
+        json.loads(os.environ["PLAY_SA_JSON"]),
+        scopes=["https://www.googleapis.com/auth/androidpublisher"])
+    creds.refresh(GReq())
+    PH = {"Authorization": "Bearer " + creds.token}
+    base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+    pid = PKG + ".premium_yearly"
+    s, sub = http("GET", f"{base}/subscriptions/{pid}", PH)
+    assert s == 200 and sub.get("productId") == pid, f"Play guard {s}"
+    bp = [b for b in sub.get("basePlans") or [] if b.get("basePlanId") == "yearly"][0]
+    assert bp.get("state") == "ACTIVE"
+    existing = bp.get("offers") or []
+    out["play_trial_before"] = [{"id": o.get("offerId"), "state": o.get("state")} for o in existing]
+    def has_free(o):
+        for ph in o.get("phases") or []:
+            for rc in ph.get("regionalConfigs") or []:
+                if rc.get("free") is not None: return True
+            if (ph.get("otherRegionsConfig") or {}).get("free") is not None: return True
+        return False
+    if not any(has_free(o) and o.get("state") == "ACTIVE" for o in existing):
+        regions = [rc.get("regionCode") for rc in bp.get("regionalConfigs") or [] if rc.get("regionCode")]
+        offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
+                 "state": "DRAFT",
+                 "phases": [{"duration": "P1W", "recurrenceCount": 1,
+                             "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
+                             "otherRegionsConfig": {"free": {}}}]}
+        s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers", PH, offer)
+        out["play_trial_create_status"] = s2
+        if s2 >= 400:
+            out["play_trial_create_error"] = json.dumps(resp)[:600]
+        else:
+            s3, resp3 = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers/free-trial:activate", PH, {})
+            out["play_trial_activate_status"] = s3
+            if s3 >= 400:
+                out["play_trial_activate_error"] = json.dumps(resp3)[:600]
+    s, sub = http("GET", f"{base}/subscriptions/{pid}", PH)
+    bp = [b for b in sub.get("basePlans") or [] if b.get("basePlanId") == "yearly"][0]
+    out["play_trial_after"] = [{"id": o.get("offerId"), "state": o.get("state"),
+        "phases": [{"duration": ph.get("duration"), "recurrence": ph.get("recurrenceCount"),
+                    "free_regions": sum(1 for rc in ph.get("regionalConfigs") or [] if rc.get("free") is not None)}
+                   for ph in o.get("phases") or []]} for o in bp.get("offers") or []]
+    return out
+
+if MODE == "apply":
+    print("APPLY", json.dumps(apply_fixes(), ensure_ascii=False))
 print("PLAY", json.dumps(play(), ensure_ascii=False))
 print("APPLE", json.dumps(apple(), ensure_ascii=False))
 print("RC", json.dumps(rc(), ensure_ascii=False))
