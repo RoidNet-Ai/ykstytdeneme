@@ -1,0 +1,55 @@
+﻿2026-12-19T14:40:38.2132971Z ##[group]Run python3 .github/omar2_admob_split.py
+2026-12-19T14:40:38.2133369Z [36;1mpython3 .github/omar2_admob_split.py[0m
+2026-12-19T14:40:38.2164875Z shell: /usr/bin/bash -e {0}
+2026-12-19T14:40:38.2165040Z env:
+2026-12-19T14:40:38.2165511Z   OMAR2_BOARD_KEY: ***
+2026-12-19T14:40:38.2165775Z   ADMOB_CLIENT_ID: ***
+2026-12-19T14:40:38.2165960Z   ADMOB_CLIENT_SECRET: ***
+2026-12-19T14:40:38.2166348Z   ADMOB_REFRESH_TOKEN: ***
+2026-12-19T14:40:38.2166492Z ##[endgroup]
+2026-12-19T14:40:38.6991831Z Traceback (most recent call last):
+2026-12-19T14:40:38.6998414Z   File "/home/runner/work/ykstytdeneme/ykstytdeneme/.github/omar2_admob_split.py", line 42, in <module>
+2026-12-19T14:40:38.6998797Z     s1, plat = report(["DATE", "PLATFORM"], METRICS)
+2026-12-19T14:40:38.6999048Z                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.6999594Z   File "/home/runner/work/ykstytdeneme/ykstytdeneme/.github/omar2_admob_split.py", line 37, in report
+2026-12-19T14:40:38.7000248Z     s, stream = http("POST", "https://admob.googleapis.com/v1/%s/networkReport:generate" % acc, H,
+2026-12-19T14:40:38.7000811Z                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7001161Z                      {"reportSpec": spec})
+2026-12-19T14:40:38.7001432Z                      ^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7001855Z   File "/home/runner/work/ykstytdeneme/ykstytdeneme/.github/omar2_admob_split.py", line 6, in http
+2026-12-19T14:40:38.7002337Z     with urllib.request.urlopen(req, timeout=120) as r:
+2026-12-19T14:40:38.7002664Z          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7003009Z   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+2026-12-19T14:40:38.7003362Z     return opener.open(url, data, timeout)
+2026-12-19T14:40:38.7003641Z            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7003963Z   File "/usr/lib/python3.14/urllib/request.py", line 487, in open
+2026-12-19T14:40:38.7004309Z     response = self._open(req, data)
+2026-12-19T14:40:38.7004612Z   File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
+2026-12-19T14:40:38.7004869Z     result = self._call_chain(self.handle_open, protocol, protocol +
+2026-12-19T14:40:38.7005094Z                               '_open', req)
+2026-12-19T14:40:38.7005318Z   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+2026-12-19T14:40:38.7005536Z     result = func(*args)
+2026-12-19T14:40:38.7005738Z   File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
+2026-12-19T14:40:38.7005988Z     return self.do_open(http.client.HTTPSConnection, req,
+2026-12-19T14:40:38.7006205Z            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7006391Z                         context=self._context)
+2026-12-19T14:40:38.7006566Z                         ^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7006809Z   File "/usr/lib/python3.14/urllib/request.py", line 1321, in do_open
+2026-12-19T14:40:38.7007063Z     h.request(req.get_method(), req.selector, req.data, headers,
+2026-12-19T14:40:38.7007295Z     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7007518Z               encode_chunked=req.has_header('Transfer-encoding'))
+2026-12-19T14:40:38.7007729Z               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7007949Z   File "/usr/lib/python3.14/http/client.py", line 1367, in request
+2026-12-19T14:40:38.7008196Z     self._send_request(method, url, body, headers, encode_chunked)
+2026-12-19T14:40:38.7008419Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7008658Z   File "/usr/lib/python3.14/http/client.py", line 1413, in _send_request
+2026-12-19T14:40:38.7008899Z     self.endheaders(body, encode_chunked=encode_chunked)
+2026-12-19T14:40:38.7009243Z     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7009537Z   File "/usr/lib/python3.14/http/client.py", line 1362, in endheaders
+2026-12-19T14:40:38.7009792Z     self._send_output(message_body, encode_chunked=encode_chunked)
+2026-12-19T14:40:38.7010313Z     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-19T14:40:38.7010652Z   File "/usr/lib/python3.14/http/client.py", line 1159, in _send_output
+2026-12-19T14:40:38.7010898Z     chunk = f'{len(chunk):X}\r\n'.encode('ascii') + chunk \
+2026-12-19T14:40:38.7011114Z             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+2026-12-19T14:40:38.7011298Z TypeError: can't concat str to bytes
+2026-12-19T14:40:38.7127421Z ##[error]Process completed with exit code 1.

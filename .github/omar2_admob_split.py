@@ -1,6 +1,9 @@
 import json, os, base64, urllib.request, urllib.parse, datetime
 
 def http(method, url, headers, body=None):
+    if isinstance(body, dict):
+        body = json.dumps(body).encode()
+        headers = dict(headers, **{"Content-Type": "application/json"})
     req = urllib.request.Request(url, data=body, headers=headers, method=method)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
