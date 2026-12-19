@@ -225,7 +225,7 @@ def admob_for(app, admob):
     adUnit.appId == app.appId (the ca-app-pub~<number> form)."""
     if not admob:
         return dict(available=False, reason=admob_reason)
-    out = dict(available=True, matched=[], daily=[], units=0,
+    out = dict(available=True, matched=[], daily=[], daily_by_platform={}, units=0,
                impressions=0, clicks=0, currency="USD")
     unit_count = collections.Counter((u.get("appId") or "") for u in admob["units"])
     for platform in ("ANDROID", "IOS"):
@@ -245,9 +245,14 @@ def admob_for(app, admob):
             out["matched"].append(dict(platform=platform, app_id=a.get("appId"), name=name,
                                        units=unit_count.get(a.get("appId"), 0)))
             out["units"] += unit_count.get(a.get("appId"), 0)
+            _pl = "android" if platform == "ANDROID" else "ios"
             for day, cell in (admob["daily"].get(a.get("appId")) or {}).items():
                 out["daily"].append(dict(date=day, amount=round(cell[0], 4),
                                          impressions=cell[1], clicks=cell[2]))
+                _c = out["daily_by_platform"].setdefault(_pl, {}).setdefault(day, [0.0, 0, 0])
+                _c[0] = round(_c[0] + cell[0], 4)
+                _c[1] += cell[1]
+                _c[2] += cell[2]
             out["impressions"] += sum(c[1] for c in (admob["daily"].get(a.get("appId")) or {}).values())
             out["clicks"] += sum(c[2] for c in (admob["daily"].get(a.get("appId")) or {}).values())
     out["daily"].sort(key=lambda x: x["date"])
@@ -899,6 +904,41 @@ def main():
             carried += 1
     log(f"carried forward {carried} apps from the previous payload")
 
+    # ---- icons: the app icon from the store, so a card is recognised by its face
+    def icon_play(pkg):
+        if not pkg:
+            return None
+        s4, raw4 = http("GET", f"https://play.google.com/store/apps/details?id={pkg}&hl=en&gl=US",
+                        {"User-Agent": "Mozilla/5.0"}, raw=True)
+        if s4 != 200 or not raw4:
+            return None
+        m4 = re.search(r'<img[^>]*alt="Icon image"[^>]*src="(https://play-lh\.googleusercontent\.com/[^"=]+)',
+                       raw4.decode("utf-8", "replace"))
+        return (m4.group(1) + "=w256-h256") if m4 else None
+
+    def icons_apple(ids):
+        got = {}
+        ids = [str(i) for i in ids if i]
+        for i in range(0, len(ids), 150):
+            s5, d5 = http("GET", "https://itunes.apple.com/lookup?id=" +
+                          ",".join(ids[i:i + 150]) + "&country=us")
+            for r5 in (d5 or {}).get("results", []):
+                u5 = r5.get("artworkUrl512") or r5.get("artworkUrl100")
+                if u5:
+                    got[str(r5.get("trackId"))] = u5
+        return got
+
+    try:
+        _ic_apple = icons_apple([r.get("apple_id") for r in out])
+    except Exception as e:
+        log("icons apple failed: " + repr(e)[:70])
+        _ic_apple = {}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        _ic_play = list(pool.map(lambda r0: icon_play(r0.get("package")), out))
+    for rec, u in zip(out, _ic_play):
+        rec["icon"] = u or _ic_apple.get(str(rec.get("apple_id") or "")) or None
+    log(f"icons: {sum(1 for r in out if r.get('icon'))}/{len(out)} (play {sum(1 for u in _ic_play if u)}, apple {len(_ic_apple)})")
+
     play_ok = sum(1 for r in out if (r.get("play") or {}).get("available"))
     apple_ok = sum(1 for r in out if (r.get("apple") or {}).get("available"))
     admob_ok = sum(1 for r in out if (r.get("admob") or {}).get("available"))
@@ -1081,7 +1121,7 @@ def main():
             for _a in ((apple or {}).get("apps") or []):
                 _at = _a.get("attributes") or {}
                 names[str(_a.get("id"))] = _at.get("name") or _at.get("bundleId") or ""
-            top = sorted(off_map.items(), key=lambda kv: -kv[1])[:5]
+            top = [kv for kv in sorted(off_map.items(), key=lambda kv: -kv[1]) if kv[1] > 0][:5]
             _note += (" · أعلى معرّفات مو باللوحة: " +
                       " ، ".join((names.get(k) or k) + " (" + k + ") " + str(round(v, 2))
                                  for k, v in top))
