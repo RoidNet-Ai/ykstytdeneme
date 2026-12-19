@@ -37,7 +37,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        if: inputs.mode != 'audit'
+        if: inputs.mode == 'apply' || inputs.mode == 'prepare'
         with:
           repository: RoidNet-Ai/anxietytoolkit
           path: app-src
