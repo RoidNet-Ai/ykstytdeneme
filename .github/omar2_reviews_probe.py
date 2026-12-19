@@ -85,6 +85,28 @@ print(f"ASC apps (new key) -> {st0} count={len((d0 or {}).get('data') or [])}")
 for a in ((d0 or {}).get("data") or []):
     at = a.get("attributes") or {}
     print("  APP id=" + str(a.get("id")) + " bundle=" + str(at.get("bundleId")) + " name=" + str(at.get("name"))[:40])
+# every app the key can see, then each app's related reviews collection (the documented shape)
+_all, _url = [], ASC + "/apps?limit=200&fields[apps]=name,bundleId"
+while _url and len(_all) < 400:
+    st, d = http(_url, AH)
+    if st != 200: print("ASC apps page ->", st, json.dumps((d or {}).get("error", ""), ensure_ascii=False)[:200]); break
+    _all += (d or {}).get("data") or []
+    _url = ((d or {}).get("links") or {}).get("next")
+print("ASC APPS total=" + str(len(_all)))
+_tot = 0; _unans = 0; _with = 0
+for _a in _all:
+    _aid = str(_a.get("id")); _nm = ((_a.get("attributes") or {}).get("name") or "")[:34]
+    st, d = http(ASC + "/apps/" + _aid + "/customerReviews?limit=200", AH)
+    rows = (d or {}).get("data") or []
+    if st != 200:
+        print("ASC REV " + _aid + " -> " + str(st) + " " + json.dumps((d or {}).get("error", ""), ensure_ascii=False)[:160]); continue
+    _tot += len(rows)
+    _u = sum(1 for r in rows if not (((r.get("attributes") or {}).get("response") or {}).get("body")))
+    _unans += _u
+    if rows:
+        _with += 1
+        print("ASC REV " + _aid + " | " + _nm + " | reviews=" + str(len(rows)) + " unanswered=" + str(_u))
+print("ASC REV TOTALS apps=" + str(len(_all)) + " apps_with_reviews=" + str(_with) + " reviews=" + str(_tot) + " unanswered=" + str(_unans))
 APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or
              "6844228867,6844226780,6839984804,6839986311").split(",") if x.strip()]
 if not APPLE_IDS:
