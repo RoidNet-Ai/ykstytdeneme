@@ -27,6 +27,11 @@ NOW = int(time.time() * 1000)
 _T0 = time.time()
 
 
+CALLS = {}
+THROTTLE = {"hit": False, "blocked": False}
+THROTTLE_LOCK = None
+
+
 def log(msg):
     print(f"OMAR2_BOARD +{time.time() - _T0:6.1f}s {msg}", flush=True)
 INDEX_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/index.json"
@@ -45,12 +50,30 @@ def http(method, url, headers=None, body=None, raw=False):
             h["Content-Type"] = "application/json"
         else:
             data = body
+    host = urllib.parse.urlparse(url).netloc.split(".")[0]
+    CALLS[host] = CALLS.get(host, 0) + 1
     req = urllib.request.Request(url, data=data, method=method, headers=h)
     try:
         with urllib.request.urlopen(req, timeout=45) as r:
             b = r.read()
             return r.status, (b if raw else json.loads(b or b"{}"))
     except urllib.error.HTTPError as e:
+        if e.code == 429:
+            THROTTLE["hit"] = True
+            for wait in (5, 15, 45):
+                log(f"429 from {host}, backing off {wait}s")
+                time.sleep(wait)
+                try:
+                    with urllib.request.urlopen(req, timeout=45) as r:
+                        b = r.read()
+                        return r.status, (b if raw else json.loads(b or b"{}"))
+                except urllib.error.HTTPError as e2:
+                    if e2.code != 429:
+                        return e2.code, None
+            return 429, None
+        if e.code == 403:
+            THROTTLE["blocked"] = True
+            log(f"403 from {host}: stopping retries for this source")
         return e.code, None
     except Exception:
         return 0, None
@@ -449,16 +472,7 @@ def play_for(app, H):
         return out
     out["available"] = True
     if s1 == 200:
-        out["products"]["subs"] = [
-            {
-                "id": x.get("productId"),
-                "base_plans": [
-                    {"id": b.get("basePlanId"), "state": b.get("state")}
-                    for b in (x.get("basePlans") or [])
-                ],
-            }
-            for x in ((subs or {}).get("subscriptions") or [])
-        ]
+        out["products"]["subs"] = [{"id": x.get("productId")} for x in ((subs or {}).get("subscriptions") or [])]
     if s2 == 200:
         out["products"]["one_time"] = [{"id": x.get("productId")} for x in ((otp or {}).get("oneTimeProducts") or [])]
     se, edit = http("POST", base + "/edits", H, {})
@@ -635,22 +649,7 @@ def findings_for(app, apple, play, admob, rc):
     # products matching between stores
     if apple.get("available") and play.get("available"):
         a_ids = {p.get("id") for p in (apple["products"]["iap"] + apple["products"]["subs"]) if p.get("id")}
-        def _play_sub_is_active(p):
-            """A Play subscription counts as sellable unless every base plan is INACTIVE.
-
-            Google keeps an activated base plan forever: DELETE on such a
-            subscription fails with FAILED_PRECONDITION, so an INACTIVE one is a
-            retired leftover nobody can buy and nobody can remove. It is not a
-            mismatch, and it must not sit in the open-problems list.
-            """
-            plans = p.get("base_plans") or []
-            if not plans:
-                return True
-            return any((b.get("state") or "").upper() != "INACTIVE" for b in plans)
-
-        play_subs_active = [p for p in play["products"]["subs"] if _play_sub_is_active(p)]
-        play_subs_retired = [p for p in play["products"]["subs"] if not _play_sub_is_active(p)]
-        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play_subs_active) if p.get("id")}
+        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play["products"]["subs"]) if p.get("id")}
         only_a = sorted(a_ids - p_ids)
         only_p = sorted(p_ids - a_ids)
         if only_a or only_p:
@@ -658,15 +657,6 @@ def findings_for(app, apple, play, admob, rc):
                 f"{len(only_a)} product(s) only on Apple, {len(only_p)} only on Google Play.",
                 "products: code = Play = Apple = RevenueCat",
                 evidence={"only_apple": only_a[:12], "only_play": only_p[:12]})
-        if play_subs_retired:
-            add("products_retired_play", "info", "Inactive Play subscriptions cannot be deleted",
-                f"{len(play_subs_retired)} Google Play subscription(s) are INACTIVE and have no Apple or RevenueCat "
-                "counterpart. Google does not allow deleting a subscription once a base plan has been activated, "
-                "so there is no action to take. Reported as a leftover, not a problem.",
-                "products: an INACTIVE Play subscription is a retired leftover, not a mismatch",
-                evidence={"retired_play": sorted(p.get("id") for p in play_subs_retired)[:12],
-                          "base_plan_state": "INACTIVE"},
-                layer="quiet")
         if rc.get("available"):
             rc_ids = {p for p in rc.get("products") or [] if p}
             missing = sorted({p for p in (a_ids | p_ids)} - rc_ids)
@@ -755,8 +745,18 @@ def main():
     notes["play_auth"] = bool(playH)
     log(f"source play auth: {bool(playH)} · apps {len(apps)}")
 
+    global THROTTLE_LOCK
+    import threading
+    THROTTLE_LOCK = threading.Lock()
+
     def process(app):
         t_app = time.time()
+        if THROTTLE["hit"]:
+            with THROTTLE_LOCK:
+                return _one(app)
+        return _one(app)
+
+    def _one(app):
         rec = dict(app)
         a = apple_for(app, apple) if apple else dict(available=False, reason=apple_reason)
         if a.get("available"):
@@ -815,6 +815,10 @@ def main():
     for rec in out:
         for fd in rec["findings"]:
             counts[fd["severity"]] += 1
+    notes["calls"] = CALLS
+    notes["throttled"] = THROTTLE["hit"]
+    notes["blocked"] = THROTTLE["blocked"]
+    log("api calls by source: " + json.dumps(CALLS))
     print("OMAR2_BOARD", json.dumps(dict(apps=len(out), notes=notes,
                                           findings=dict(counts), bytes=len(raw))))
 
