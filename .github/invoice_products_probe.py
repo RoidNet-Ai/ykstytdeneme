@@ -130,40 +130,36 @@ def apple():
         pa = p.get("attributes") or {}
         item = {"id": pa.get("productId"), "asc_id": p["id"], "state": pa.get("state"),
                 "type": pa.get("inAppPurchaseType"), "name": pa.get("name"), "familySharable": pa.get("familySharable")}
-        s2, loc = http("GET", f"{ASC}/inAppPurchases/{p['id']}/inAppPurchaseLocalizations?limit=50", H)
+        ASC2 = "https://api.appstoreconnect.apple.com/v2"
+        s2, loc = http("GET", f"{ASC2}/inAppPurchases/{p['id']}/inAppPurchaseLocalizations?limit=50", H)
+        item["loc_status"] = s2
         item["localizations"] = [{"locale": (l.get("attributes") or {}).get("locale"),
-                                  "state": (l.get("attributes") or {}).get("state")} for l in (loc or {}).get("data") or []]
-        s3, sched = http("GET", f"{ASC}/inAppPurchases/{p['id']}/iapPriceSchedule?include=manualPrices,automaticPrices,baseTerritory", H)
+                                  "state": (l.get("attributes") or {}).get("state"),
+                                  "name": (l.get("attributes") or {}).get("name")} for l in (loc or {}).get("data") or []]
+        s3, sched = http("GET", f"{ASC2}/inAppPurchases/{p['id']}/iapPriceSchedule", H)
         item["price_schedule_status"] = s3
-        prices = []
-        for inc in (sched or {}).get("included") or []:
-            ia = inc.get("attributes") or {}
-            if inc.get("type") in ("inAppPurchasePrices", "inAppPurchasePrice"):
-                prices.append({"type": inc.get("type"), "startDate": ia.get("startDate"), "endDate": ia.get("endDate")})
-        item["price_entries"] = prices
-        item["sched_included_types"] = sorted({i.get("type") for i in (sched or {}).get("included") or []})
-        for label, url in [("v1", f"{ASC}/inAppPurchases/{p['id']}"),
-                           ("v2", f"{ASC}/inAppPurchasesV2/{p['id']}"),
-                           ("loc_v2", f"{ASC}/inAppPurchasesV2/{p['id']}/inAppPurchaseLocalizations?limit=50"),
-                           ("sched_v2", f"{ASC}/inAppPurchasesV2/{p['id']}/iapPriceSchedule"),
-                           ("avail", f"{ASC}/inAppPurchases/{p['id']}/inAppPurchaseAvailability"),
-                           ("images", f"{ASC}/inAppPurchases/{p['id']}/images?limit=10"),
-                           ("review_screenshot", f"{ASC}/inAppPurchases/{p['id']}/appStoreReviewScreenshot")]:
-            sx, dx = http("GET", url, H)
-            entry = {"status": sx}
-            if isinstance(dx, dict):
-                if dx.get("data") is not None:
-                    dd = dx["data"]
-                    entry["count"] = len(dd) if isinstance(dd, list) else 1
-                    if isinstance(dd, dict):
-                        entry["attrs"] = {k: v for k, v in (dd.get("attributes") or {}).items() if k in ("productId","state","name","inAppPurchaseType","availableInAllTerritories")}
-                        entry["rel_keys"] = sorted((dd.get("relationships") or {}).keys())
-                if dx.get("errors"):
-                    entry["error"] = (dx["errors"][0].get("code"), dx["errors"][0].get("detail","")[:160])
-            item[label] = entry
-        s4, pp = http("GET", f"{ASC}/inAppPurchasePricePoints?filter[inAppPurchase]={p['id']}&filter[territory]=USA&limit=5", H)
-        item["price_points_status"] = s4
-        item["us_price_points"] = [(x.get("attributes") or {}).get("customerPrice") for x in (pp or {}).get("data") or []]
+        item["us_price"] = None
+        if s3 == 200 and (sched or {}).get("data"):
+            sid = sched["data"]["id"]
+            s3b, mp = http("GET", f"{ASC}/inAppPurchasePriceSchedules/{sid}/manualPrices?include=inAppPurchasePricePoint,territory&limit=200", H)
+            item["manual_prices_status"] = s3b
+            pts = {i["id"]: (i.get("attributes") or {}) for i in (mp or {}).get("included") or [] if i.get("type") == "inAppPurchasePricePoints"}
+            terr = {i["id"]: (i.get("attributes") or {}) for i in (mp or {}).get("included") or [] if i.get("type") == "territories"}
+            item["manual_price_count"] = len((mp or {}).get("data") or [])
+            for x in (mp or {}).get("data") or []:
+                rel = x.get("relationships") or {}
+                ppid = (((rel.get("inAppPurchasePricePoint") or {}).get("data") or {}).get("id"))
+                tid = (((rel.get("territory") or {}).get("data") or {}).get("id"))
+                if tid == "USA" or (terr.get(tid) or {}).get("currency") == "USD":
+                    item["us_price"] = (pts.get(ppid) or {}).get("customerPrice")
+        s5, av = http("GET", f"{ASC2}/inAppPurchases/{p['id']}/inAppPurchaseAvailability", H)
+        item["availability_status"] = s5
+        item["available_all"] = (((av or {}).get("data") or {}).get("attributes") or {}).get("availableInAllTerritories")
+        s6, shot = http("GET", f"{ASC2}/inAppPurchases/{p['id']}/appStoreReviewScreenshot", H)
+        item["review_screenshot_status"] = s6
+        item["review_screenshot"] = bool((shot or {}).get("data"))
+        s7, vers = http("GET", f"{ASC2}/inAppPurchases/{p['id']}/versions?limit=10", H)
+        item["versions"] = [{"state": (v.get("attributes") or {}).get("state")} for v in (vers or {}).get("data") or []]
         out["iap"].append(item)
     s, grp = http("GET", f"{ASC}/apps/{APPLE_ID}/subscriptionGroups?limit=50", H)
     out["groups"] = []
