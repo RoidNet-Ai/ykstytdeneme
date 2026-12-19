@@ -1,0 +1,16 @@
+name: Omar 2 publish state probe (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PROBE_PKGS: com.roidnet.mealplan.grocerylist,com.roidnet.budgetplanner,com.roidnet.photo.pdf.scan,com.roidnet.home.cleaning.rotation,com.roidnet.walkingplan,com.roidnet.bedtimestories,com.roidnet.islamicquiz,com.roidnet.securityplusprep,com.roidnet.awscloudpractitioner
+        run: python3 .github/omar2_publish_state_probe.py
