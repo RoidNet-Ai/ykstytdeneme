@@ -1,0 +1,34 @@
+name: Omar 2 board collect (read-only)
+# Read-only data collection for the Omar 2 audit board.
+# Runs in this public host repo because the store credentials live here as
+# Actions secrets. Produces one AES-GCM encrypted payload; the log prints
+# counts only, never a financial value and never a secret.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 2 * * *"
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - name: Collect audit + money data
+        env:
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
+        run: python3 .github/omar2_board.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omar2-board
+          path: omar2-board.enc.json
+          retention-days: 1
