@@ -243,7 +243,13 @@ def apple_fetch():
     notes["apple_apps"] = len(apps)
     # 90 daily sales reports (one request per day for the whole account)
     sales, days, status = {}, [], collections.Counter()
+    t_sales = time.time()
     for back in range(1, 91):
+        if time.time() - t_sales > 240:
+            log(f"apple sales: 240s budget hit after {back - 1} days, using what we have")
+            break
+        if back % 15 == 1:
+            log(f"apple sales: day {back}/90 · statuses {dict(status)}")
         day = END - timedelta(days=back - 1)
         q = urllib.parse.urlencode({"filter[frequency]": "DAILY", "filter[reportDate]": str(day),
                                     "filter[reportSubType]": "SUMMARY", "filter[reportType]": "SALES",
