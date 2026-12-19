@@ -533,14 +533,41 @@ def fetch_review_image(slug):
     assert st == 200 and out.get("content"), f"review image {slug} {st}"
     data = base64.b64decode(out["content"])
     print(f"review image {slug} {path} bytes={len(data)}")
+    # Apple review screenshots need iPhone dimensions (1179x2556 works,
+    # 1080x1920 fails IMAGE_INCORRECT_DIMENSIONS). Center-crop + resize.
+    try:
+        import io
+        from PIL import Image
+        im = Image.open(io.BytesIO(data)).convert("RGB")
+        print(" review image size", im.size)
+        if im.size != (1179, 2556):
+            target = 1179 / 2556
+            w, h = im.size
+            if w / h > target:
+                nw = int(h * target)
+                im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+            else:
+                nh = int(w / target)
+                im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+            im = im.resize((1179, 2556))
+            buf = io.BytesIO()
+            im.save(buf, "PNG")
+            data = buf.getvalue()
+            print(" review image resized bytes", len(data))
+    except Exception as e:
+        print(" review image resize failed", type(e).__name__)
     return data
 
 
 def upload_shot(asc, kind, rel, rel_type, pid_internal, img, existing_path):
     st, shot = asc.call("GET", existing_path, quiet=True)
     if shot.get("data"):
-        print(" shot exists", kind, pid_internal)
-        return
+        state = ((shot["data"].get("attributes") or {})
+                 .get("assetDeliveryState") or {}).get("state")
+        print(" shot exists", kind, pid_internal, state)
+        if state != "FAILED":
+            return
+        asc.call("DELETE", f"/v1/{kind}/{shot['data']['id']}")
     st, created = asc.call("POST", f"/v1/{kind}", {"data": {
         "type": kind,
         "attributes": {"fileName": "paywall.png", "fileSize": len(img)},
@@ -788,7 +815,10 @@ def probe(slug):
                 st, shot = asc.call(
                     "GET", f"/v1/subscriptions/{s['id']}"
                            "/appStoreReviewScreenshot", quiet=True)
-                print("  SHOT", (shot.get("data") or {}).get("attributes"))
+                sa = (shot.get("data") or {}).get("attributes") or {}
+                print("  SHOT", sa.get("assetDeliveryState"),
+                      (sa.get("imageAsset") or {}).get("width"),
+                      (sa.get("imageAsset") or {}).get("height"))
         for x in asc.all(f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50"):
             print(" IAPATTR", x["attributes"])
             vers = asc.all(f"/v2/inAppPurchases/{x['id']}/versions?limit=10")
