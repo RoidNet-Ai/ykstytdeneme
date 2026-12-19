@@ -24,6 +24,11 @@ END = date.today() - timedelta(days=1)
 START = END - timedelta(days=89)
 PERIOD = [str(START), str(END)]
 NOW = int(time.time() * 1000)
+_T0 = time.time()
+
+
+def log(msg):
+    print(f"OMAR2_BOARD +{time.time() - _T0:6.1f}s {msg}", flush=True)
 INDEX_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/index.json"
 ALL_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/all.json"
 ASC = "https://api.appstoreconnect.apple.com/v1"
@@ -120,7 +125,7 @@ def admob_fetch():
         return None, "no admob account"
 
     def listall(kind, key):
-        rows, page = [], ""
+        rows, page, seen = [], "", set()
         while True:
             q = "?pageSize=1000" + ("&pageToken=" + urllib.parse.quote(page) if page else "")
             s, d = http("GET", f"https://admob.googleapis.com/v1/{acc}/{kind}{q}", H)
@@ -128,6 +133,10 @@ def admob_fetch():
             page = (d or {}).get("nextPageToken", "")
             if not page:
                 return rows
+            if page in seen or len(seen) > 200:
+                log(f"admob {kind}: page token did not advance, stopping at {len(rows)} rows")
+                return rows
+            seen.add(page)
 
     apps = listall("apps", "apps")
     units = listall("adUnits", "adUnits")
@@ -220,8 +229,12 @@ def apple_fetch():
     if not jwt:
         return None, "ASC_KEY_P8 absent or invalid"
     H = {"Authorization": "Bearer " + jwt}
-    apps, url = [], f"{ASC}/apps?limit=200&fields[apps]=bundleId,name,primaryLocale"
+    apps, url, seen = [], f"{ASC}/apps?limit=200&fields[apps]=bundleId,name,primaryLocale", set()
     while url:
+        if url in seen or len(seen) > 50:
+            log(f"apple apps: next link did not advance, stopping at {len(apps)}")
+            break
+        seen.add(url)
         s, d = http("GET", url, H)
         if s != 200 or not d:
             return None, f"asc apps {s}"
@@ -472,8 +485,12 @@ def rc_fetch():
     if not key:
         return None, "REVENUECAT_DEV_KEY absent"
     H = {"Authorization": "Bearer " + key}
-    projects, url = [], "https://api.revenuecat.com/v2/projects?limit=100"
+    projects, url, seen = [], "https://api.revenuecat.com/v2/projects?limit=100", set()
     while url:
+        if url in seen or len(seen) > 50:
+            log(f"revenuecat: next_page did not advance, stopping at {len(projects)}")
+            break
+        seen.add(url)
         s, d = http("GET", url, H)
         if s != 200 or not d:
             return None, f"rc projects {s}"
@@ -682,18 +699,26 @@ admob_reason = apple_reason = rc_reason = None
 
 def main():
     global admob_reason, apple_reason, rc_reason
+    log("source admob: start")
     admob, admob_reason = admob_fetch()
     notes["admob"] = "ok" if admob else admob_reason
+    log(f"source admob: done ({notes['admob']})")
+    log("source apple: start")
     apple, apple_reason = apple_fetch()
     notes["apple"] = "ok" if apple else apple_reason
+    log(f"source apple: done ({notes['apple']})")
     apps = load_apps(apple, admob)
+    log("source revenuecat: start")
     rc, rc_reason = rc_fetch()
     notes["revenuecat"] = "ok" if rc is not None else rc_reason
+    log(f"source revenuecat: done ({notes['revenuecat']})")
     playH = play_auth()
     notes["play_auth"] = bool(playH)
+    log(f"source play auth: {bool(playH)} · apps {len(apps)}")
 
     out = []
     for i, app in enumerate(apps):
+        t_app = time.time()
         rec = dict(app)
         a = apple_for(app, apple) if apple else dict(available=False, reason=apple_reason)
         if a.get("available"):
@@ -713,6 +738,9 @@ def main():
             currency="USD",
         )
         out.append(rec)
+        took = time.time() - t_app
+        if i % 5 == 0 or took > 8:
+            log(f"app {i + 1}/{len(apps)} {app.get('id')} took {took:.1f}s")
         if i % 10 == 0:
             print(f"OMAR2_BOARD progress {i}/{len(apps)}", flush=True)
 
