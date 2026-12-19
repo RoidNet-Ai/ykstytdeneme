@@ -92,6 +92,13 @@ if not APPLE_IDS:
     print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
     APPLE_IDS = [a["id"] for a in ((d or {}).get("data") or [])][:3]
 for aid in APPLE_IDS[:3]:
+    # the documented shape is the app's related collection, not the top-level one
+    sta, da = http(ASC + "/apps/" + aid + "/customerReviews?limit=50&sort=-createdDate", AH)
+    print("REL customerReviews app=" + aid + " -> " + str(sta) + " count=" + str(len((da or {}).get("data") or []))
+          + " err=" + json.dumps((da or {}).get("error", ""), ensure_ascii=False)[:300])
+    stl, dl = http(ASC + "/apps/" + aid + "/relationships/customerReviews?limit=50", AH)
+    print("REL links customerReviews app=" + aid + " -> " + str(stl)
+          + " count=" + str(len(((dl or {}).get("data")) or [])) + " err=" + json.dumps((dl or {}).get("error", ""), ensure_ascii=False)[:200])
     stf, df = http(ASC + "/customerReviews?filter[app]=" + aid + "&limit=50&sort=-createdDate", AH)
     print("FULLERR customerReviews app=" + aid + " -> " + str(stf) + " " + json.dumps(df, ensure_ascii=False)[:700])
     stv, dv = http(ASC + "/inAppPurchases?filter[app]=" + aid + "&limit=5", AH)
