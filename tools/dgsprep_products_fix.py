@@ -20,6 +20,7 @@ log("DGS_MODE", MODE)
 
 # ---------------- Play ----------------
 play_prices = {}
+play_prices_tr = {}
 def play():
     from google.oauth2 import service_account
     from google.auth.transport.requests import AuthorizedSession
@@ -42,6 +43,7 @@ def play():
         for bp in sub.get("basePlans") or []:
             prices = reg(bp.get("regionalConfigs"))
             if "US" in prices: play_prices[pid] = prices["US"]
+            if "TR" in prices: play_prices_tr[pid] = prices["TR"]
             log("DGS_PLAY sub", pid, "plan", bp.get("basePlanId"), "state", bp.get("state"),
                 "prices", prices, "regions", len(bp.get("regionalConfigs") or []),
                 "listings", [(l.get("languageCode"), l.get("title")) for l in sub.get("listings") or []])
@@ -51,6 +53,7 @@ def play():
         for po in p.get("purchaseOptions") or []:
             prices = reg(po.get("regionalPricingAndAvailabilityConfigs"))
             if "US" in prices: play_prices[pid] = prices["US"]
+            if "TR" in prices: play_prices_tr[pid] = prices["TR"]
             log("DGS_PLAY otp", pid, "option", po.get("purchaseOptionId"), "state", po.get("state"),
                 "prices", prices, "regions", len(po.get("regionalPricingAndAvailabilityConfigs") or []),
                 "newRegions", {k: money(v) for k, v in (po.get("newRegionsConfig") or {}).items() if isinstance(v, dict)},
@@ -225,32 +228,33 @@ IAP_LOCS = {
 def territories():
     return [t["id"] for t in getall("/v1/territories", limit=200)]
 
-def sub_price_point(sid, usd):
+def sub_price_point(sid, amount, territory="TUR"):
     url = f"/v1/subscriptions/{sid}/pricePoints"
     first = True
     while url:
         if first:
-            _, d = call("GET", url, **{"filter[territory]": "USA", "include": "territory", "limit": 200}); first = False
+            _, d = call("GET", url, **{"filter[territory]": territory, "include": "territory", "limit": 200}); first = False
         else:
             _, d = call("GET", url)
         for p in d.get("data", []):
             terr = ((p.get("relationships", {}).get("territory", {}).get("data") or {}).get("id"))
-            if str(p["attributes"].get("customerPrice")) == str(usd) and terr == "USA":
+            cp = p["attributes"].get("customerPrice")
+            if cp is not None and abs(float(cp) - float(amount)) < 0.001 and terr == territory:
                 return p["id"]
         url = (d.get("links") or {}).get("next")
     return None
 
-def set_sub_price(sid, usd):
-    pp = sub_price_point(sid, usd)
+def set_sub_price(sid, amount, territory="TUR"):
+    pp = sub_price_point(sid, amount, territory)
     if not pp:
-        log("DGS_APPLY sub price point NOT FOUND", sid, usd); return False
+        log("DGS_APPLY sub price point NOT FOUND", sid, amount, territory); return False
     attrs = {"startDate": None, "preserveCurrentPrice": False}
     st, d = call("POST", "/v1/subscriptionPrices",
                  {"data": {"type": "subscriptionPrices", "attributes": attrs,
                            "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
                                              "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": pp}},
-                                             "territory": {"data": {"type": "territories", "id": "USA"}}}}})
-    log("DGS_APPLY sub price USA", sid, usd, st)
+                                             "territory": {"data": {"type": "territories", "id": territory}}}}})
+    log("DGS_APPLY sub price", territory, sid, amount, st)
     if st >= 400: return False
     _, d = call("GET", f"/v1/subscriptionPricePoints/{pp}/equalizations", include="territory", limit=200)
     failed = 0
@@ -312,11 +316,11 @@ def complete_sub(sid, suffix, usd):
                                "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
                                                  "availableTerritories": {"data": [{"type": "territories", "id": t} for t in terrs]}}}})
         log("DGS_APPLY sub availability", suffix, st, len(terrs))
-    usa, rows, _, _tur = sub_usa(sid)
-    if usa is None and usd:
-        set_sub_price(sid, f"{usd:.2f}")
+    usa, rows, _, tur = sub_usa(sid)
+    if rows == 0 and usd:
+        set_sub_price(sid, usd, "TUR")
     else:
-        log("DGS_APPLY sub price kept", suffix, usa, "rows", rows)
+        log("DGS_APPLY sub price kept", suffix, "USA", usa, "TUR", tur, "rows", rows)
     st, shot = call("GET", f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
     if not (st < 400 and shot.get("data")):
         raw = review_shot_bytes()
@@ -363,33 +367,34 @@ def complete_iap(iid, suffix, usd):
                                                  "availableTerritories": {"data": [{"type": "territories", "id": t} for t in terrs]}}}})
         log("DGS_APPLY iap availability", suffix, st, len(terrs))
     prices = iap_prices(iid)
-    if not [p for p in prices if p[0] == "USA"] and usd:
-        target = f"{usd:.2f}"
+    if not prices and usd:
+        target = float(usd)
         ppid = None
         url, first = f"/v2/inAppPurchases/{iid}/pricePoints", True
         while url and not ppid:
             if first:
-                _, d = call("GET", url, **{"filter[territory]": "USA", "limit": 200}); first = False
+                _, d = call("GET", url, **{"filter[territory]": "TUR", "limit": 200}); first = False
             else:
                 _, d = call("GET", url)
             for p in d.get("data", []):
-                if str(p["attributes"].get("customerPrice")) == target:
+                cp = p["attributes"].get("customerPrice")
+                if cp is not None and abs(float(cp) - target) < 0.001:
                     ppid = p["id"]; break
             url = (d.get("links") or {}).get("next")
-        log("DGS_APPLY iap price point", suffix, target, bool(ppid))
+        log("DGS_APPLY iap price point TUR", suffix, target, bool(ppid))
         if ppid:
             st, _ = call("POST", "/v1/inAppPurchasePriceSchedules",
                          {"data": {"type": "inAppPurchasePriceSchedules",
                                    "relationships": {"inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
-                                                     "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                                     "baseTerritory": {"data": {"type": "territories", "id": "TUR"}},
                                                      "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
                           "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
                                         "attributes": {"startDate": None},
                                         "relationships": {"inAppPurchasePricePoint": {"data": {"type": "inAppPurchasePricePoints", "id": ppid}},
-                                                          "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+                                                          "territory": {"data": {"type": "territories", "id": "TUR"}}}}]})
             log("DGS_APPLY iap price schedule", suffix, st)
     else:
-        log("DGS_APPLY iap price kept", suffix, [p for p in prices if p[0] == "USA"])
+        log("DGS_APPLY iap price kept", suffix, prices)
     st, shot = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
     if not (st < 400 and shot.get("data")):
         raw = review_shot_bytes()
@@ -441,7 +446,7 @@ def apple():
         if st < 400:
             subs[pid] = (gid, d["data"])
     if pid in subs:
-        complete_sub(subs[pid][1]["id"], "pro_yrdisc", play_prices.get(pid))
+        complete_sub(subs[pid][1]["id"], "pro_yrdisc", play_prices_tr.get(pid))
     # create missing discount lifetime IAP
     pid = f"{PKG}.pro_lifetime_discount"
     if pid not in iaps:
@@ -455,7 +460,7 @@ def apple():
         if st < 400:
             iaps[pid] = d["data"]
     if pid in iaps:
-        complete_iap(iaps[pid]["id"], "pro_lifetime_discount", play_prices.get(pid))
+        complete_iap(iaps[pid]["id"], "pro_lifetime_discount", play_prices_tr.get(pid))
     describe_apple("DGS_ASC_AFTER")
 
 # ---------------- RevenueCat ----------------
@@ -552,6 +557,33 @@ def revenuecat():
                         st, _ = rcall("POST", f"/v2/projects/{RC_PID}/packages/{x['id']}/actions/attach_products",
                                       {"products": [{"product_id": prod["id"], "eligibility_criteria": "all"}]})
                         log("DGS_RC welcome attach", x.get("lookup_key"), apple_id, st)
+    # Store credentials: push only what RevenueCat reports unconfigured.
+    apple_flags = apple_app.get("app_store") or {}
+    if not (apple_flags.get("app_store_connect_api_key_configured")
+            and apple_flags.get("subscription_key_configured")):
+        body = {"app_store": {
+            "bundle_id": PKG,
+            "app_store_connect_api_key": os.environ.get("ASC_KEY_P8", "").strip(),
+            "app_store_connect_api_key_id": "XNCL6YSP92",
+            "app_store_connect_api_key_issuer": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+            "subscription_private_key": os.environ.get("ASC_SUBSCRIPTION_KEY_P8", "").strip(),
+            "subscription_key_id": os.environ.get("ASC_SUBSCRIPTION_KEY_ID", "").strip(),
+            "subscription_key_issuer": os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID", "").strip(),
+            "app_store_connect_vendor_number": "91129713"}}
+        body["app_store"] = {k: v for k, v in body["app_store"].items() if v}
+        log("DGS_RC credential fields", sorted(body["app_store"]))
+        st, _ = rcall("POST", f"/v2/projects/{RC_PID}/apps/{apple_app['id']}", body)
+        log("DGS_RC credentials iOS push", st)
+        for env_name in ("production", "sandbox"):
+            st, _ = rcall("POST", f"/v2/projects/{RC_PID}/apps/{apple_app['id']}"
+                          "/actions/configure_app_store_server_notifications",
+                          {"environment": env_name, "overwrite": False})
+            log("DGS_RC ASN", env_name, st)
+        apps2 = items(f"/v2/projects/{RC_PID}/apps?limit=100")
+        for a in apps2:
+            flags = {f"{s}.{k}": v for s in ("play_store", "app_store")
+                     for k, v in (a.get(s) or {}).items() if isinstance(v, bool)}
+            log("DGS_RC_AFTER app", a["id"], a.get("type"), flags)
     describe("DGS_RC_AFTER")
 
 for name, fn in (("play", play), ("apple", apple), ("revenuecat", revenuecat)):
