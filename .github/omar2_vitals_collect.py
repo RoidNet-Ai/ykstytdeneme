@@ -63,7 +63,12 @@ def metric(m, key):
             if not isinstance(item, dict):
                 continue
             if item.get("metric") == key or key in item:
-                return _dec(item.get(key, item.get("value")))
+                for k in (key, "value", "decimalValue", "doubleValue", "intValue"):
+                    if k in item:
+                        got = _dec(item[k])
+                        if got is not None:
+                            return got
+                return None
         return None
     v = (m or {}).get(key)
     if isinstance(v, dict):
@@ -99,9 +104,14 @@ def query(pkg, ms, metrics):
                  {"timelineSpec": spec, "dimensions": ["versionCode"], "metrics": metrics, "pageSize": 500})
     if st != 200:
         return st, []
-    return st, (d.get("rows") or [])
+    rows = d.get("rows") or []
+    if rows and not SAMPLE.get("done"):
+        SAMPLE["done"] = True
+        log("sample row: " + json.dumps(rows[0], ensure_ascii=False)[:600])
+    return st, rows
 
 
+SAMPLE = {}
 pkgs = [p.strip() for p in open(".github/omar2_reviews_apps.txt").read().split() if p.strip()]
 names = {}
 try:
