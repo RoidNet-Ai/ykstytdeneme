@@ -10,7 +10,7 @@ ASC = "https://api.appstoreconnect.apple.com/v1"
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 MODE = sys.argv[1] if len(sys.argv) > 1 else "inspect"
-assert MODE in ("inspect", "apply"), MODE
+assert MODE in ("inspect", "apply", "cleanup"), MODE
 
 def http(method, url, headers=None, body=None):
     h = dict(headers or {})
@@ -347,6 +347,48 @@ def apply_fixes():
                    for ph in o.get("phases") or []]} for o in bp.get("offers") or []]
     return out
 
+
+def cleanup_duplicate():
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request as GReq
+    creds = service_account.Credentials.from_service_account_info(
+        json.loads(os.environ["PLAY_SA_JSON"]),
+        scopes=["https://www.googleapis.com/auth/androidpublisher"])
+    creds.refresh(GReq())
+    PH = {"Authorization": "Bearer " + creds.token}
+    base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+    pid = PKG + ".premium_yearly"
+    s, olist = http("GET", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?pageSize=50", PH)
+    offers = (olist or {}).get("subscriptionOffers") or []
+    out = {"before": [{"id": o.get("offerId"), "state": o.get("state")} for o in offers]}
+    orig = [o for o in offers if o.get("offerId") == "trial-7d" and o.get("state") == "ACTIVE"]
+    dup = [o for o in offers if o.get("offerId") == "free-trial" and o.get("state") == "ACTIVE"]
+    assert orig, "original trial-7d must be ACTIVE before deactivating duplicate"
+    if dup:
+        s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers/free-trial:deactivate", PH, {})
+        out["deactivate_status"] = s2
+        if s2 >= 400: out["deactivate_error"] = json.dumps(resp)[:400]
+    s, olist = http("GET", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?pageSize=50", PH)
+    out["after"] = [{"id": o.get("offerId"), "state": o.get("state"),
+                     "phases": [{"duration": ph.get("duration"), "recurrence": ph.get("recurrenceCount")} for ph in o.get("phases") or []]}
+                    for o in (olist or {}).get("subscriptionOffers") or []]
+    # welcome offer phase detail (discount proof)
+    pidw = PKG + ".pro_yearly_welcome"
+    s, olist = http("GET", f"{base}/subscriptions/{pidw}/basePlans/yearly/offers?pageSize=50", PH)
+    out["welcome_offers"] = []
+    for o in (olist or {}).get("subscriptionOffers") or []:
+        phases = []
+        for ph in o.get("phases") or []:
+            us = None
+            for rc in ph.get("regionalConfigs") or []:
+                if rc.get("regionCode") == "US":
+                    us = {k: rc.get(k) for k in ("price", "free", "relativeDiscount", "absoluteDiscount") if rc.get(k) is not None}
+            phases.append({"duration": ph.get("duration"), "recurrence": ph.get("recurrenceCount"), "us": us})
+        out["welcome_offers"].append({"id": o.get("offerId"), "state": o.get("state"), "phases": phases})
+    return out
+
+if MODE == "cleanup":
+    print("CLEANUP", json.dumps(cleanup_duplicate(), ensure_ascii=False))
 if MODE == "apply":
     print("APPLY", json.dumps(apply_fixes(), ensure_ascii=False))
 print("PLAY", json.dumps(play(), ensure_ascii=False))
