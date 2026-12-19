@@ -8,9 +8,11 @@ Modes:
   apply  fix contact email/website/phone via edits.details, commit with
          changesNotSentForReview=true (never restarts an in-review submission;
          if Play rejects that flag, app is skipped, not forced), read back.
-         Plus Data Safety POST (applications.dataSafety, write-only API) only
-         for slugs passed in DS_SLUGS env, CSV from roidnet-dashboard repo,
-         structurally validated first (no blank ephemeral answers).
+         Plus Data Safety POST (applications.dataSafety, write-only API) for
+         slugs passed in DS_SLUGS env, or DS_SLUGS=all for every worked app
+         that has a CSV in roidnet-dashboard/apps/data-safety, structurally
+         validated first (no blank ephemeral answers). Never ask the owner
+         to import Data Safety manually; POST acceptance is the evidence.
 Secrets from CI env only, never printed.
 """
 import argparse, csv, io, json, os, sys
@@ -149,7 +151,7 @@ def apply_datasafety(s, slug, pkg):
     out["post_status"] = st
     out["action"] = "posted-accepted" if st < 400 else "post-failed"
     if st >= 400: out["error"] = str(d)[:300]
-    out["readback"] = "impossible: GET dataSafety 404 for all 83 apps (run 50490927425); POST 200 empty body is acceptance"
+    out["readback"] = "write-only API: no GET/readback exists; POST 204 acceptance is the evidence"
     return out
 
 def main():
@@ -182,6 +184,11 @@ def main():
         for r in rows: print("CONTACT", json.dumps(r, ensure_ascii=False))
         ds_slugs = [x.strip() for x in os.environ.get("DS_SLUGS", "").split(",") if x.strip()]
         by_slug = dict(apps)
+        if ds_slugs == ["all"]:
+            import requests
+            r = requests.get("https://api.github.com/repos/RoidNet-Ai/roidnet-dashboard/contents/apps/data-safety", timeout=60)
+            ds_slugs = sorted(x["name"][:-4] for x in r.json()
+                              if x["name"].endswith(".csv") and x["name"][:-4] in by_slug)
         for slug in ds_slugs:
             if slug not in by_slug:
                 print("DS", json.dumps({"slug": slug, "action": "not-worked-refused"})); continue
