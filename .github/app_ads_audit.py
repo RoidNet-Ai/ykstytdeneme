@@ -69,7 +69,10 @@ for a in allapps:
             at=loc["attributes"]; m=at.get("marketingUrl"); sup=at.get("supportUrl")
             if not ok(m):
                 print("APPLE_BAD",bundle,name,vs,st,at.get("locale"),"marketing=",m,"support=",sup)
-                if st in EDITABLE:
+                if bundle=="com.medicalcosmeticskw.commerce":
+                    s3,d3=http("PATCH",f"{base}/appStoreVersionLocalizations/{loc['id']}",AH,{"data":{"type":"appStoreVersionLocalizations","id":loc["id"],"attributes":{"marketingUrl":"https://medicalcosmeticskw.com/en/"}}})
+                    print("APPLE_RESTORE",bundle,at.get("locale"),s3)
+                elif bundle.startswith("com.roidnet.") and "wassel" not in bundle and (st in EDITABLE or st=="READY_FOR_SALE"):
                     s3,d3=http("PATCH",f"{base}/appStoreVersionLocalizations/{loc['id']}",AH,{"data":{"type":"appStoreVersionLocalizations","id":loc["id"],"attributes":{"marketingUrl":SITE}}})
                     print("APPLE_FIX",bundle,at.get("locale"),s3)
         break  # only latest version matters for crawl of live/prep
@@ -97,18 +100,17 @@ for pkg in sorted(pkgs):
         print("PLAY_NOACCESS",pkg,se); continue
     eid=edit["id"]; fixed=[]
     try:
-        sl,d=http("GET",f"{b}/edits/{eid}/listings",PH)
-        for lst in (d.get("listings",[]) if sl==200 else []):
-            cw=lst.get("contactWebsite")
-            if not ok(cw):
-                print("PLAY_BAD",pkg,lst.get("language"),"contactWebsite=",cw)
-                lst["contactWebsite"]=SITE
-                sp,dp=http("PUT",f"{b}/edits/{eid}/listings/{lst['language']}",PH,lst)
-                print("PLAY_FIX",pkg,lst.get("language"),sp)
-                if sp==200: fixed.append(lst["language"])
+        sd,det=http("GET",f"{b}/edits/{eid}/details",PH)
+        cw=(det or {}).get("contactWebsite") if sd==200 else None
+        if sd==200 and not ok(cw):
+            print("PLAY_BAD",pkg,"details contactWebsite=",cw,"email=",(det or {}).get("contactEmail"))
+            det["contactWebsite"]=SITE
+            sp,dp=http("PUT",f"{b}/edits/{eid}/details",PH,det)
+            print("PLAY_FIX",pkg,sp,str(dp)[:250] if sp!=200 else "")
+            if sp==200: fixed.append("details")
         if fixed:
             sc,dc=http("POST",f"{b}/edits/{eid}:commit?changesNotSentForReview=true",PH,{})
-            print("PLAY_COMMIT",pkg,sc,fixed, str(dc)[:200] if sc!=200 else "")
+            print("PLAY_COMMIT",pkg,sc,fixed, str(dc)[:250] if sc!=200 else "")
     finally:
         http("DELETE",f"{b}/edits/{eid}",PH)
 print("DONE")
