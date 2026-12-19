@@ -18,6 +18,8 @@ import concurrent.futures as cf
 from pathlib import Path
 
 EXCLUDE = {"ttccoatings", "wassel.delivery.order", "wassel.delivery.order.admin"}
+# own-brand contact domains: do not overwrite without owner decision
+CONTACT_SKIP = {"azkar.sabah.wal.masaa", "godoctory"}
 EMAIL, WEBSITE, PHONE = "info@roidnet.com", "https://roidnet.com", "+905510185488"
 PB = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications"
 
@@ -92,8 +94,11 @@ def apply_contact(s, slug, pkg):
     eid = ed["id"]; out["exists"] = True
     st, det = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/details")
     out["before"] = {k: det.get(k) or "" for k in ("contactEmail", "contactPhone", "contactWebsite")}
+    if slug in CONTACT_SKIP:
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); out["action"] = "skipped-own-brand-contact"; return out
     body = dict(det); body.update(contactEmail=EMAIL, contactWebsite=WEBSITE, contactPhone=PHONE)
-    if all(det.get(k) == v for k, v in body.items() if k in out["before"]):
+    norm = lambda v: (v or "").rstrip("/")
+    if det.get("contactEmail") == EMAIL and det.get("contactPhone") == PHONE and norm(det.get("contactWebsite")) == WEBSITE:
         req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); out["action"] = "already-ok"; return out
     st, _ = req(s, "PATCH", f"{PB}/{pkg}/edits/{eid}/details", body)
     out["patch_status"] = st
