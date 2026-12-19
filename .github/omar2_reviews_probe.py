@@ -79,6 +79,11 @@ if not APPLE_IDS:
     print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
     APPLE_IDS = [a["id"] for a in ((d or {}).get("data") or [])][:3]
 for aid in APPLE_IDS[:3]:
+    sti, di = http(ASC + "/apps/" + aid + "/inAppPurchasesV2?limit=5", AH)
+    sts, ds = http(ASC + "/apps/" + aid + "/subscriptionGroups?limit=5", AH)
+    print(f"APPLE IAP app={aid} -> iap_status={sti} iap_count={len((di or {}).get('data') or [])} "
+          f"subs_status={sts} subs_count={len((ds or {}).get('data') or [])} "
+          f"err={(di or {}).get('error','')[:100]}")
     st, d = http(ASC + "/customerReviews?filter[app]=" + aid + "&limit=50&sort=-createdDate", AH)
     rows = (d or {}).get("data") or []
     unanswered = 0
