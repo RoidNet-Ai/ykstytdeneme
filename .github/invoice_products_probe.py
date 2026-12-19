@@ -315,11 +315,11 @@ def apply_fixes():
         offer = {"offerId": "free-trial", "basePlanId": "yearly", "productId": pid,
                  "state": "DRAFT",
                  "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
-                 "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions if r != "ET"],
+                 "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions],
                  "phases": [{"duration": "P1W", "recurrenceCount": 1,
-                             "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions if r != "ET"],
+                             "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
                              "otherRegionsConfig": {"free": {}}}]}
-        rv = (bp.get("regionsVersion") or {}).get("version") or "2022/02"
+        rv = "2025/03"
         out["play_regions_version"] = rv; out["play_bp_keys"] = sorted(bp.keys()); out["play_bp_regions_version_raw"] = bp.get("regionsVersion")
         s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?offerId=free-trial&regionsVersion.version={urllib.parse.quote(rv, safe='')}", PH, offer)
         out["play_trial_create_status"] = s2
