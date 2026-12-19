@@ -379,7 +379,7 @@ jobs:
                   ('viewer', 'Preview Full Screen', 'See every detail before you set it'),
                   ('sheet', 'Set in One Tap', 'Home screen, lock screen, or both'),
                   ('favorites', 'Your Favorites, Saved', 'Tap the heart to keep the ones you love'),
-                  ('grid2', '497 Free Wallpapers', 'Plenty to explore, no account needed'),
+                  ('grid2', 'Hundreds of Pink Styles', 'Plenty to explore, no account needed'),
                   ('viewer2', 'Swipe Through Styles', 'Hearts, flowers, glitter and more'),
                   ('settings2', 'Arabic and English', 'Simple settings, made for you'),
                   ('grid3', 'Looks for Every Mood', 'Soft, cute, bold and dreamy pink'),
@@ -391,7 +391,7 @@ jobs:
                   ('viewer', 'معاينة بملء الشاشة', 'شاهد كل التفاصيل قبل التعيين'),
                   ('sheet', 'عيّنها بلمسة واحدة', 'الشاشة الرئيسية أو القفل أو كلاهما'),
                   ('favorites', 'مفضلتك محفوظة', 'اضغط القلب لحفظ ما يعجبك'),
-                  ('grid2', '497 خلفية مجانية', 'خيارات كثيرة، بدون حساب'),
+                  ('grid2', 'أنماط وردية كثيرة', 'خيارات كثيرة، بدون حساب'),
                   ('viewer2', 'تصفح بالسحب', 'قلوب وورود ولمسات لامعة وأكثر'),
                   ('settings2', 'خلفيات لكل ذوق', 'ورود وقلوب وفراشات وأكثر'),
                   ('grid3', 'إطلالات لكل مزاج', 'ناعمة ولطيفة وجريئة وحالمة'),
@@ -409,8 +409,14 @@ jobs:
               sf = fit_font(FONT_B, shape(sub, rtl), W*0.88, W*0.038)
               draw_text(d, (W/2, H*0.045 + tf.size*1.28), sub, sf,
                         (255, 196, 216), 'ma', rtl)
-              dev_w = int(W * (0.70 if W > 1600 else 0.80))
-              device(img, raw_screen(locale, name), W/2, H*0.175, dev_w)
+              # device is fitted inside the canvas: an iPad canvas (2064x2752)
+              # used to cut the phone off at the bottom edge.
+              scr = raw_screen(locale, name)
+              top = H * 0.175
+              max_w = W * (0.70 if W > 1600 else 0.80)
+              avail = H * 0.985 - top
+              dev_w = int(min(max_w, avail * scr.width / scr.height))
+              device(img, scr, W/2, top, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
               img.save(out, 'PNG')
               print('COMPOSED', out, img.size, os.path.getsize(out), flush=True)
@@ -439,10 +445,17 @@ jobs:
               sf2 = fit_font(FONT_B, shape(sub2, rtl), W*0.40, H*0.046)
               draw_text(d, (tx, H*0.40 + tf.size*1.35 + sf.size*1.5), sub2, sf2,
                         (245, 245, 247), anchor, rtl)
-              dev_w = int(H * (0.52 if kind == 'header' else 0.42))
+              # both devices fully inside the canvas (no bleeding off the edge)
+              scr_a = raw_screen(locale, 'viewer')
+              scr_b = raw_screen(locale, 'home')
               base_cx = W*0.21 if rtl else W*0.79
-              device(img, raw_screen(locale, 'viewer'), base_cx - dev_w*0.62, H*0.16, dev_w)
-              device(img, raw_screen(locale, 'home'), base_cx + dev_w*0.55, H*0.07, dev_w)
+              top_a = H*0.16
+              top_b = H*0.07
+              dev_w = int(min(H * (0.52 if kind == 'header' else 0.42),
+                              (H*0.97 - top_a) * scr_a.width / scr_a.height,
+                              (H*0.97 - top_b) * scr_b.width / scr_b.height))
+              device(img, scr_a, base_cx - dev_w*0.62, top_a, dev_w)
+              device(img, scr_b, base_cx + dev_w*0.55, top_b, dev_w)
               os.makedirs(os.path.dirname(out), exist_ok=True)
               img.save(out, 'PNG')
               print('COMPOSED', out, img.size, os.path.getsize(out), flush=True)
