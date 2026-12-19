@@ -1,0 +1,696 @@
+#!/usr/bin/env python3
+"""Omar 2 board collector — read-only, CI only.
+
+Runs inside ykstytdeneme (public host repo) where the store credentials live as
+Actions secrets. Reads Apple App Store Connect, Google Play, AdMob and
+RevenueCat, plus the dashboard answers data, and writes one encrypted payload
+(omar2-board.enc.json) that the Omar 2 board decrypts in the browser.
+
+Rules carried from RoidNet-Ai/omar2-audit:
+  * read-only; Play uses an uncommitted edit that is always deleted
+  * no secrets and no financial values in the log — counts only
+  * every number carries a source and a period; missing data is reported as
+    unavailable with a reason, never as zero
+  * external/client apps are excluded by the identity guard (com.roidnet.*)
+"""
+import base64, collections, csv, gzip, io, json, os, re, time
+import urllib.error, urllib.parse, urllib.request
+from datetime import date, timedelta
+
+VENDOR = "91129713"
+ASC_KEY_ID = "XNCL6YSP92"
+ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
+END = date.today() - timedelta(days=1)
+START = END - timedelta(days=89)
+PERIOD = [str(START), str(END)]
+NOW = int(time.time() * 1000)
+INDEX_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/index.json"
+ALL_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/all.json"
+ASC = "https://api.appstoreconnect.apple.com/v1"
+notes = {}
+norm = lambda s: re.sub(r"[^a-z0-9]+", "", (s or "").lower())
+
+
+def http(method, url, headers=None, body=None, raw=False):
+    h = dict(headers or {})
+    data = None
+    if body is not None:
+        if isinstance(body, dict):
+            data = json.dumps(body).encode()
+            h["Content-Type"] = "application/json"
+        else:
+            data = body
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            b = r.read()
+            return r.status, (b if raw else json.loads(b or b"{}"))
+    except urllib.error.HTTPError as e:
+        return e.code, None
+    except Exception:
+        return 0, None
+
+
+# ---------------------------------------------------------------- app list
+def load_apps():
+    s, idx = http("GET", INDEX_URL)
+    s2, allj = http("GET", ALL_URL)
+    meta = {}
+    if isinstance(allj, list):
+        for row in allj:
+            if row.get("id"):
+                meta[row["id"]] = row
+    apps = []
+    if isinstance(idx, list):
+        for row in idx:
+            aid = row.get("id")
+            pkg = row.get("package") or ""
+            if not aid or not pkg.startswith("com.roidnet."):
+                continue
+            m = meta.get(aid, {})
+            apps.append(dict(
+                id=aid, package=pkg, current=bool(row.get("current")),
+                name=row.get("name") or m.get("name") or aid,
+                name_ar=row.get("ar") or m.get("ar") or "",
+            ))
+    notes["apps_in_index"] = len(apps)
+    return apps
+
+
+# ---------------------------------------------------------------- AdMob
+def admob_fetch():
+    cid, sec, ref = (os.environ.get("ADMOB_CLIENT_ID"), os.environ.get("ADMOB_CLIENT_SECRET"),
+                     os.environ.get("ADMOB_REFRESH_TOKEN"))
+    if not (cid and sec and ref):
+        return None, "ADMOB secrets absent"
+    form = urllib.parse.urlencode({"client_id": cid, "client_secret": sec,
+                                   "refresh_token": ref, "grant_type": "refresh_token"}).encode()
+    s, tok = http("POST", "https://oauth2.googleapis.com/token",
+                  {"Content-Type": "application/x-www-form-urlencoded"}, form)
+    if s != 200 or not tok or "access_token" not in tok:
+        return None, "admob oauth refresh failed"
+    H = {"Authorization": "Bearer " + tok["access_token"]}
+    s, accs = http("GET", "https://admob.googleapis.com/v1/accounts", H)
+    acc = ((accs or {}).get("account") or [{}])[0].get("name")
+    if not acc:
+        return None, "no admob account"
+
+    def listall(kind, key):
+        rows, page = [], ""
+        while True:
+            q = "?pageSize=1000" + ("&pageToken=" + urllib.parse.quote(page) if page else "")
+            s, d = http("GET", f"https://admob.googleapis.com/v1/{acc}/{kind}{q}", H)
+            rows += (d or {}).get(key, [])
+            page = (d or {}).get("nextPageToken", "")
+            if not page:
+                return rows
+
+    apps = listall("apps", "apps")
+    units = listall("adUnits", "adUnits")
+    spec = dict(dateRange={"startDate": dict(year=START.year, month=START.month, day=START.day),
+                           "endDate": dict(year=END.year, month=END.month, day=END.day)},
+                dimensions=["DATE", "APP"],
+                metrics=["ESTIMATED_EARNINGS", "IMPRESSIONS", "CLICKS"],
+                localizationSettings={"currencyCode": "USD", "languageCode": "en-US"})
+    s, stream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate", H,
+                     {"reportSpec": spec})
+    daily = {}
+    if s == 200 and isinstance(stream, list):
+        for item in stream:
+            row = (item or {}).get("row")
+            if not row:
+                continue
+            aid = row["dimensionValues"]["APP"]["value"]
+            dv = row["dimensionValues"]["DATE"]["value"]
+            day = f"{dv[:4]}-{dv[4:6]}-{dv[6:]}"
+            v = row["metricValues"]
+            amt = int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6
+            cur = daily.setdefault(aid, {})
+            cell = cur.setdefault(day, [0.0, 0, 0])
+            cell[0] += amt
+            cell[1] += int(v["IMPRESSIONS"]["integerValue"])
+            cell[2] += int(v["CLICKS"]["integerValue"])
+    notes["admob_apps"] = len(apps)
+    notes["admob_units"] = len(units)
+    notes["admob_report_status"] = s
+    return dict(acc=acc, apps=apps, units=units, daily=daily), None
+
+
+def admob_for(app, admob):
+    """Match the AdMob record by linked store id, then by name; count units by
+    adUnit.appId == app.appId (the ca-app-pub~<number> form)."""
+    if not admob:
+        return dict(available=False, reason=admob_reason)
+    out = dict(available=True, matched=[], daily=[], units=0,
+               impressions=0, clicks=0, currency="USD")
+    unit_count = collections.Counter((u.get("appId") or "") for u in admob["units"])
+    for platform in ("ANDROID", "IOS"):
+        for a in admob["apps"]:
+            if a.get("platform") != platform:
+                continue
+            linked = (a.get("linkedAppInfo") or {}).get("appStoreId") or ""
+            name = (a.get("displayName") or (a.get("manualAppInfo") or {}).get("displayName") or "")
+            if platform == "ANDROID" and linked == app["package"]:
+                pass
+            elif platform == "IOS" and linked and linked.isdigit() and linked == str(app.get("apple_id") or ""):
+                pass
+            elif norm(name) and norm(name).startswith(norm(app["id"])) and unit_count.get(a.get("appId"), 0) >= 5:
+                pass
+            else:
+                continue
+            out["matched"].append(dict(platform=platform, app_id=a.get("appId"), name=name,
+                                       units=unit_count.get(a.get("appId"), 0)))
+            out["units"] += unit_count.get(a.get("appId"), 0)
+            for day, cell in (admob["daily"].get(a.get("appId")) or {}).items():
+                out["daily"].append(dict(date=day, amount=round(cell[0], 4),
+                                         impressions=cell[1], clicks=cell[2]))
+            out["impressions"] += sum(c[1] for c in (admob["daily"].get(a.get("appId")) or {}).values())
+            out["clicks"] += sum(c[2] for c in (admob["daily"].get(a.get("appId")) or {}).values())
+    out["daily"].sort(key=lambda x: x["date"])
+    return out
+
+
+# ---------------------------------------------------------------- Apple
+def asc_jwt():
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import ec, utils
+    key = os.environ.get("ASC_KEY_P8") or ""
+    if not key:
+        return None
+    try:
+        pem = key if "BEGIN" in key else "-----BEGIN PRIVATE KEY-----\n" + key + "\n-----END PRIVATE KEY-----"
+        priv = serialization.load_pem_private_key(pem.encode(), None)
+        b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+        head = b64(json.dumps({"alg": "ES256", "kid": ASC_KEY_ID, "typ": "JWT"}).encode())
+        pay = b64(json.dumps({"iss": ASC_ISSUER, "iat": int(time.time()),
+                              "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"}).encode())
+        der = priv.sign(f"{head}.{pay}".encode(), ec.ECDSA(hashes.SHA256()))
+        r, s = utils.decode_dss_signature(der)
+        return f"{head}.{pay}." + b64(r.to_bytes(32, "big") + s.to_bytes(32, "big"))
+    except Exception:
+        return None
+
+
+def apple_fetch():
+    jwt = asc_jwt()
+    if not jwt:
+        return None, "ASC_KEY_P8 absent or invalid"
+    H = {"Authorization": "Bearer " + jwt}
+    apps, url = [], f"{ASC}/apps?limit=200&fields[apps]=bundleId,name,primaryLocale"
+    while url:
+        s, d = http("GET", url, H)
+        if s != 200 or not d:
+            return None, f"asc apps {s}"
+        apps += d.get("data", [])
+        url = (d.get("links") or {}).get("next")
+    notes["apple_apps"] = len(apps)
+    # 90 daily sales reports (one request per day for the whole account)
+    sales, days, status = {}, [], collections.Counter()
+    for back in range(1, 91):
+        day = END - timedelta(days=back - 1)
+        q = urllib.parse.urlencode({"filter[frequency]": "DAILY", "filter[reportDate]": str(day),
+                                    "filter[reportSubType]": "SUMMARY", "filter[reportType]": "SALES",
+                                    "filter[vendorNumber]": VENDOR})
+        s, raw = http("GET", f"{ASC}/salesReports?{q}", {**H, "Accept": "application/a-gzip"}, raw=True)
+        status[s] += 1
+        if s == 200 and raw:
+            try:
+                text = gzip.decompress(raw).decode("utf-8", "replace")
+            except Exception:
+                continue
+            for row in csv.DictReader(io.StringIO(text), delimiter="\t"):
+                aid = str(row.get("Apple Identifier") or "")
+                if not aid:
+                    continue
+                u = int(float(row.get("Units") or 0))
+                pr = float(row.get("Developer Proceeds") or 0) * u
+                cur = sales.setdefault(aid, {})
+                cell = cur.setdefault(str(day), [0, 0.0])
+                cell[0] += u
+                cell[1] += pr
+            days.append(str(day))
+    notes["apple_sales_days"] = len(days)
+    notes["apple_sales_status"] = {str(k): v for k, v in sorted(status.items())}
+    reason = None
+    if not days:
+        reason = ("apple_sales_forbidden" if status.get(403) else
+                  "apple_sales_not_found" if status.get(404) else "apple_sales_unavailable")
+    return dict(H=H, apps=apps, sales=sales, sales_reason=reason), None
+
+
+def apple_for(app, apple):
+    if not apple:
+        return dict(available=False, reason=apple_reason)
+    H = apple["H"]
+    rec = next((a for a in apple["apps"]
+                if (a.get("attributes") or {}).get("bundleId") == app["package"]), None)
+    if not rec:
+        return dict(available=False, reason="not_found_on_app_store_connect")
+    aid = rec["id"]
+    at = rec.get("attributes") or {}
+    out = dict(available=True, id=aid, name=at.get("name"), primary_locale=at.get("primaryLocale"),
+               state=None, version=None, release_type=None, locales=[], products=dict(iap=[], subs=[]),
+               sales=dict(daily=[], reason=apple["sales_reason"]), privacy=[])
+    s, v = http("GET", f"{ASC}/apps/{aid}/appStoreVersions?limit=1"
+                       "&fields[appStoreVersions]=versionString,appStoreState,releaseType", H)
+    vid = None
+    if s == 200 and (v or {}).get("data"):
+        va = v["data"][0]["attributes"]
+        out["state"], out["version"] = va.get("appStoreState"), va.get("versionString")
+        out["release_type"] = va.get("releaseType")
+        vid = v["data"][0]["id"]
+    if vid:
+        s, loc = http("GET", f"{ASC}/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50"
+                             "&fields[appStoreVersionLocalizations]=locale,description,keywords,"
+                             "promotionalText,supportUrl,marketingUrl,whatsNew", H)
+        for entry in ((loc or {}).get("data") or []):
+            la = entry.get("attributes") or {}
+            item = dict(locale=la.get("locale"), desc_len=len(la.get("description") or ""),
+                        keywords_len=len(la.get("keywords") or ""),
+                        promo_len=len(la.get("promotionalText") or ""),
+                        support_url=bool(la.get("supportUrl")), marketing_url=bool(la.get("marketingUrl")),
+                        whats_new_len=len(la.get("whatsNew") or ""), sets=[])
+            s2, sets = http("GET", f"{ASC}/appStoreVersionLocalizations/{entry['id']}"
+                                   "/appScreenshotSets?limit=50", H)
+            for st in ((sets or {}).get("data") or []):
+                stype = (st.get("attributes") or {}).get("screenshotDisplayType")
+                s3, shots = http("GET", f"{ASC}/appScreenshotSets/{st['id']}/appScreenshots"
+                                        "?limit=50&fields[appScreenshots]=imageAsset", H)
+                rows = (shots or {}).get("data") or []
+                urls = []
+                for row in rows[:12]:
+                    tpl = ((row.get("attributes") or {}).get("imageAsset") or {}).get("templateUrl")
+                    if tpl:
+                        urls.append(tpl.replace("{w}", "300").replace("{h}", "0")
+                                    .replace("{c}", "bb").replace("{f}", "png"))
+                item["sets"].append(dict(type=stype, count=len(rows), shots=urls))
+            out["locales"].append(item)
+    s, iaps = http("GET", f"{ASC}/apps/{aid}/inAppPurchasesV2?limit=50"
+                          "&fields[inAppPurchases]=productId,state", H)
+    if s == 200:
+        out["products"]["iap"] = [{"id": (x.get("attributes") or {}).get("productId"),
+                                   "state": (x.get("attributes") or {}).get("state")}
+                                  for x in ((iaps or {}).get("data") or [])]
+    s, grp = http("GET", f"{ASC}/apps/{aid}/subscriptionGroups?limit=50", H)
+    for g in ((grp or {}).get("data") or []):
+        s2, subs = http("GET", f"{ASC}/subscriptionGroups/{g['id']}/subscriptions?limit=50"
+                               "&fields[subscriptions]=productId,state", H)
+        for x in ((subs or {}).get("data") or []):
+            out["products"]["subs"].append({"id": (x.get("attributes") or {}).get("productId"),
+                                            "state": (x.get("attributes") or {}).get("state")})
+    # app-level info localizations: name, subtitle, privacy policy url
+    s, infos = http("GET", f"{ASC}/apps/{aid}/appInfos?limit=10", H)
+    for info in ((infos or {}).get("data") or []):
+        s2, il = http("GET", f"{ASC}/appInfos/{info['id']}/appInfoLocalizations?limit=50", H)
+        for x in ((il or {}).get("data") or []):
+            xa = x.get("attributes") or {}
+            out["privacy"].append(dict(locale=xa.get("locale"), subtitle_len=len(xa.get("subtitle") or ""),
+                                       privacy_url=bool(xa.get("privacyPolicyUrl"))))
+    rows = apple["sales"].get(aid) or {}
+    out["sales"]["daily"] = [dict(date=d, units=v[0], proceeds=round(v[1], 4)) for d, v in sorted(rows.items())]
+    return out
+
+
+# ---------------------------------------------------------------- Play
+def play_auth():
+    raw = os.environ.get("PLAY_SA_JSON") or ""
+    if not raw:
+        return None
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import Request as GReq
+        creds = service_account.Credentials.from_service_account_info(
+            json.loads(raw),
+            scopes=["https://www.googleapis.com/auth/androidpublisher",
+                    "https://www.googleapis.com/auth/devstorage.read_only"])
+        creds.refresh(GReq())
+        return {"Authorization": "Bearer " + creds.token}
+    except Exception:
+        return None
+
+
+def parse_installs(text):
+    out = {}
+    for row in csv.DictReader(io.StringIO(text)):
+        day = (row.get("Date") or "").strip()
+        val = row.get("Daily Device Installs") or row.get("Daily User Installs")
+        if not day or val is None:
+            continue
+        try:
+            out[day] = out.get(day, 0) + int(float(str(val).replace(",", "")))
+        except ValueError:
+            pass
+    return out
+
+
+def play_installs(H, pkg):
+    bucket = os.environ.get("PLAY_REPORTS_BUCKET") or ""
+    if not bucket:
+        return None, "play_reports_bucket_not_configured"
+    prefix = urllib.parse.quote(f"stats/installs/installs_{pkg}_", safe="")
+    s, d = http("GET", f"https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}", H)
+    if s == 403:
+        return None, "play_reports_forbidden"
+    if s != 200 or not d:
+        return None, "play_reports_unavailable"
+    daily = {}
+    for item in (d.get("items") or []):
+        if "_overview.csv" not in item["name"]:
+            continue
+        s2, raw = http("GET", "https://storage.googleapis.com/storage/v1/b/"
+                              f"{bucket}/o/{urllib.parse.quote(item['name'], safe='')}?alt=media",
+                       H, raw=True)
+        if s2 != 200 or not raw:
+            continue
+        parsed = {}
+        for enc in ("utf-16", "utf-8-sig"):
+            try:
+                parsed = parse_installs(raw.decode(enc))
+                break
+            except Exception:
+                continue
+        daily.update(parsed)
+    rows = {d: v for d, v in daily.items() if PERIOD[0] <= d <= PERIOD[1]}
+    if not rows:
+        return None, "play_reports_no_rows"
+    return [dict(date=d, installs=v) for d, v in sorted(rows.items())], None
+
+
+def play_for(app, H):
+    if not H:
+        return dict(available=False, reason="PLAY_SA_JSON absent")
+    pkg = app["package"]
+    base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}"
+    out = dict(available=False, reason=None, state=None, version=None, listings=[], products=dict(subs=[], one_time=[]),
+               installs=dict(daily=[], reason=None), edits_status=None)
+    s1, subs = http("GET", base + "/subscriptions?pageSize=100", H)
+    s2, otp = http("GET", base + "/oneTimeProducts?pageSize=100", H)
+    if s1 == 404 and s2 == 404:
+        out["reason"] = "not_found_on_play"
+        return out
+    out["available"] = True
+    if s1 == 200:
+        out["products"]["subs"] = [{"id": x.get("productId")} for x in ((subs or {}).get("subscriptions") or [])]
+    if s2 == 200:
+        out["products"]["one_time"] = [{"id": x.get("productId")} for x in ((otp or {}).get("oneTimeProducts") or [])]
+    se, edit = http("POST", base + "/edits", H, {})
+    out["edits_status"] = se
+    eid = (edit or {}).get("id") if se == 200 else None
+    if eid:
+        try:
+            sl, listings = http("GET", f"{base}/edits/{eid}/listings", H)
+            for x in ((listings or {}).get("listings") or [])[:12]:
+                lang = x.get("language")
+                item = dict(locale=lang, title=x.get("title") or "",
+                            title_len=len(x.get("title") or ""),
+                            short_len=len(x.get("shortDescription") or ""),
+                            full_len=len(x.get("fullDescription") or ""), images={})
+                for kind in ("phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots",
+                             "featureGraphic", "icon"):
+                    si, imgs = http("GET", f"{base}/edits/{eid}/listings/{lang}/{kind}", H)
+                    rows = (imgs or {}).get("images") or []
+                    item["images"][kind] = dict(count=len(rows), urls=[r.get("url") for r in rows[:12] if r.get("url")])
+                out["listings"].append(item)
+            st, tracks = http("GET", f"{base}/edits/{eid}/tracks", H)
+            if st == 200:
+                for tr in ((tracks or {}).get("tracks") or []):
+                    for rel in tr.get("releases") or []:
+                        codes = [c for c in (rel.get("versionCodes") or []) if str(c).isdigit()]
+                        if tr.get("track") == "production" and codes:
+                            out["version"] = str(max(int(c) for c in codes))
+                            out["state"] = rel.get("status")
+        finally:
+            http("DELETE", f"{base}/edits/{eid}", H)
+    daily, reason = play_installs(H, pkg)
+    out["installs"] = dict(daily=daily or [], reason=reason)
+    return out
+
+
+# ---------------------------------------------------------------- RevenueCat
+def rc_fetch():
+    key = os.environ.get("REVENUECAT_DEV_KEY") or ""
+    if not key:
+        return None, "REVENUECAT_DEV_KEY absent"
+    H = {"Authorization": "Bearer " + key}
+    projects, url = [], "https://api.revenuecat.com/v2/projects?limit=100"
+    while url:
+        s, d = http("GET", url, H)
+        if s != 200 or not d:
+            return None, f"rc projects {s}"
+        projects += d.get("items", [])
+        url = d.get("next_page")
+        if url and not url.startswith("http"):
+            url = "https://api.revenuecat.com" + url
+    out = []
+    for p in projects:
+        pid = p["id"]
+        s, apps = http("GET", f"https://api.revenuecat.com/v2/projects/{pid}/apps?limit=50", H)
+        refs = []
+        for a in ((apps or {}).get("items") or []):
+            ref = (a.get("app_store") or {}).get("bundle_id") or (a.get("play_store") or {}).get("package_name") or ""
+            if ref:
+                refs.append(ref)
+        s, prods = http("GET", f"https://api.revenuecat.com/v2/projects/{pid}/products?limit=100", H)
+        s, met = http("GET", f"https://api.revenuecat.com/v2/projects/{pid}/metrics/overview", H)
+        metrics = {}
+        for m in ((met or {}).get("metrics") or []):
+            if type(m.get("value")) in (int, float):
+                metrics[m["id"]] = m["value"]
+        out.append(dict(id=pid, name=p.get("name"), refs=refs,
+                        products=[x.get("store_identifier") for x in ((prods or {}).get("items") or [])],
+                        metrics=metrics))
+    notes["rc_projects"] = len(out)
+    return out, None
+
+
+def rc_for(app, projects):
+    if projects is None:
+        return dict(available=False, reason=rc_reason)
+    pkg = app["package"]
+    hits = [p for p in projects if pkg in (p.get("refs") or [])]
+    if not hits:
+        hits = [p for p in projects if norm(p.get("name")) == norm(app["id"])]
+    if not hits:
+        return dict(available=False, reason="no_revenuecat_project")
+    p = hits[0]
+    return dict(available=True, name=p["name"], products=p["products"], metrics=p["metrics"])
+
+
+# ---------------------------------------------------------------- findings
+def sum_window(daily, key, days, offset=0):
+    """Sum a daily series over the last `days` days ending `offset` days ago."""
+    end = END - timedelta(days=offset)
+    start = end - timedelta(days=days - 1)
+    total = 0.0
+    for row in daily:
+        d = row.get("date")
+        if d and str(start) <= d <= str(end):
+            total += float(row.get(key) or 0)
+    return total
+
+
+def trend(daily, key, days=7):
+    last = sum_window(daily, key, days, 0)
+    prev = sum_window(daily, key, days, days)
+    return last, prev
+
+
+def findings_for(app, apple, play, admob, rc):
+    f = []
+
+    def add(fid, sev, title, detail, rule, owner="Musa/Muse", evidence=None, layer="problem"):
+        f.append(dict(id=f"{app['id']}:{fid}", kind=fid, severity=sev, title=title, detail=detail,
+                      rule=rule, owner=owner, evidence=evidence or {}, layer=layer))
+
+    play_live = bool(play.get("available")) and (play.get("state") in ("completed", "draft") or play.get("version"))
+    apple_live = apple.get("available") and apple.get("state") == "READY_FOR_SALE"
+
+    if play_live and not apple.get("available"):
+        add("apple_missing", "high", "Apple listing missing",
+            "The app is live on Google Play but has no App Store Connect record for this bundle id.",
+            "identity: repo = package = Apple bundle = Play package")
+    if apple_live and not play.get("available"):
+        add("play_missing", "high", "Google Play listing missing",
+            "The app is live on the App Store but Google Play returns no record for this package.",
+            "identity: repo = package = Apple bundle = Play package")
+
+    # Play screenshots: 8 per language
+    for lst in play.get("listings") or []:
+        n = (lst.get("images", {}).get("phoneScreenshots") or {}).get("count", 0)
+        if play_live and n < 8:
+            add(f"play_shots_{lst['locale']}", "medium", f"Play screenshots below target ({lst['locale']})",
+                f"{n} phone screenshots in {lst['locale']}; the target is 8.",
+                "images: 8 phone screenshots per language on Google Play",
+                owner="Omar 1", evidence={"locale": lst["locale"], "count": n, "target": 8})
+        if not (lst.get("images", {}).get("featureGraphic") or {}).get("count"):
+            add(f"play_feature_{lst['locale']}", "medium", f"Play feature graphic missing ({lst['locale']})",
+                "Google Play requires a feature graphic in every language listing.",
+                "images: feature graphic per language", owner="Omar 1",
+                evidence={"locale": lst["locale"]})
+        if lst.get("full_len", 0) < 80:
+            add(f"play_desc_{lst['locale']}", "medium", f"Play description too short ({lst['locale']})",
+                f"Full description is {lst.get('full_len', 0)} characters.",
+                "description: truthful full description in every locale", owner="Omar 1",
+                evidence={"locale": lst["locale"], "len": lst.get("full_len", 0)})
+
+    # Apple screenshots: 10 in the main iPhone set, 2 in a second set
+    for loc in apple.get("locales") or []:
+        sets = loc.get("sets") or []
+        iphone = [s for s in sets if "IPHONE" in (s.get("type") or "").upper()]
+        biggest = max([s.get("count", 0) for s in iphone], default=0)
+        if apple_live and biggest < 10:
+            add(f"apple_shots_{loc['locale']}", "medium", f"Apple screenshots below target ({loc['locale']})",
+                f"Largest iPhone set has {biggest}; the target is 10 plus 2.",
+                "images: 10 screenshots plus 2 on Apple", owner="Omar 1",
+                evidence={"locale": loc["locale"], "count": biggest, "target": 10})
+        if not loc.get("support_url") or not loc.get("marketing_url"):
+            add(f"apple_urls_{loc['locale']}", "medium", f"Apple support/marketing URL missing ({loc['locale']})",
+                "Support and marketing URLs are required fields on the App Store version.",
+                "fields: support and marketing URLs in every locale", owner="Omar 1",
+                evidence={"locale": loc["locale"]})
+        if not loc.get("keywords_len"):
+            add(f"apple_keywords_{loc['locale']}", "low", f"Apple keywords empty ({loc['locale']})",
+                "The keywords field is empty for this locale.",
+                "fields: keywords full field", owner="Omar 1",
+                evidence={"locale": loc["locale"]}, layer="quiet")
+    for pr in apple.get("privacy") or []:
+        if not pr.get("privacy_url"):
+            add(f"apple_privacy_{pr.get('locale')}", "high", f"Apple privacy policy URL missing ({pr.get('locale')})",
+                "App privacy policy URL is a required field and a common rejection cause.",
+                "policy: privacy policy URL in every locale", owner="Omar 1",
+                evidence={"locale": pr.get("locale")})
+
+    # products matching between stores
+    if apple.get("available") and play.get("available"):
+        a_ids = {p.get("id") for p in (apple["products"]["iap"] + apple["products"]["subs"]) if p.get("id")}
+        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play["products"]["subs"]) if p.get("id")}
+        only_a = sorted(a_ids - p_ids)
+        only_p = sorted(p_ids - a_ids)
+        if only_a or only_p:
+            add("products_mismatch", "high", "In-app products do not match between stores",
+                f"{len(only_a)} product(s) only on Apple, {len(only_p)} only on Google Play.",
+                "products: code = Play = Apple = RevenueCat",
+                evidence={"only_apple": only_a[:12], "only_play": only_p[:12]})
+        if rc.get("available"):
+            rc_ids = {p for p in rc.get("products") or [] if p}
+            missing = sorted({p for p in (a_ids | p_ids)} - rc_ids)
+            if missing:
+                add("rc_products_missing", "medium", "Products missing in RevenueCat",
+                    f"{len(missing)} store product(s) are not in the RevenueCat project.",
+                    "products: code = Play = Apple = RevenueCat",
+                    evidence={"missing": missing[:12]})
+
+    # AdMob
+    if app["id"] == "nooraniqaida.learnquran":
+        pass  # owner rule: no ads in this app
+    elif play_live or apple_live:
+        if not admob.get("available"):
+            add("admob_unavailable", "low", "AdMob data unavailable",
+                admob.get("reason") or "AdMob could not be read.", "ads: AdMob record linked to the app",
+                layer="quiet")
+        elif not admob.get("matched"):
+            add("admob_missing", "high", "No AdMob record for a live app",
+                "The app is live on a store but no AdMob app record matches it.",
+                "ads: AdMob records linked to the correct store app")
+        elif admob.get("units", 0) == 0:
+            add("admob_no_units", "high", "AdMob app has no ad units",
+                "The AdMob record exists but has zero ad units, so the app cannot serve ads.",
+                "ads: 5 ad units per platform")
+
+    # revenue and install trend (7 days against the 7 before)
+    rev_daily = []
+    for row in admob.get("daily") or []:
+        rev_daily.append(dict(date=row["date"], amount=row.get("amount") or 0))
+    last, prev = trend(rev_daily, "amount", 7)
+    if prev >= 5:
+        drop = (prev - last) / prev
+        if drop >= 0.5:
+            add("revenue_drop", "high", "Ad revenue dropped",
+                f"Last 7 days ${last:.2f} against ${prev:.2f} the 7 days before ({drop*100:.0f}% down).",
+                "money: measured change against the app's own trend",
+                evidence={"last7": round(last, 2), "prev7": round(prev, 2)}, layer="problem")
+        elif drop >= 0.3:
+            add("revenue_dip", "medium", "Ad revenue dipped",
+                f"Last 7 days ${last:.2f} against ${prev:.2f} the 7 days before ({drop*100:.0f}% down).",
+                "money: measured change against the app's own trend",
+                evidence={"last7": round(last, 2), "prev7": round(prev, 2)})
+    inst = play.get("installs", {}).get("daily") or []
+    last, prev = trend(inst, "installs", 7)
+    if prev >= 50:
+        drop = (prev - last) / prev
+        if drop >= 0.5:
+            add("installs_drop", "high", "Installs dropped",
+                f"Last 7 days {int(last)} installs against {int(prev)} the 7 days before ({drop*100:.0f}% down).",
+                "downloads: measured change against the app's own trend",
+                evidence={"last7": int(last), "prev7": int(prev)})
+        elif drop >= 0.3:
+            add("installs_dip", "medium", "Installs dipped",
+                f"Last 7 days {int(last)} installs against {int(prev)} the 7 days before ({drop*100:.0f}% down).",
+                "downloads: measured change against the app's own trend",
+                evidence={"last7": int(last), "prev7": int(prev)})
+
+    # Apple not live while Play is: state, not a defect
+    if play_live and apple.get("available") and apple.get("state") != "READY_FOR_SALE":
+        add("apple_not_live", "info", "Apple not live yet",
+            f"Play is live; the App Store version is {apple.get('state')}.",
+            "state: Apple version state", owner="waiting on store", layer="quiet")
+    return f
+
+
+# ---------------------------------------------------------------- main
+admob_reason = apple_reason = rc_reason = None
+
+def main():
+    global admob_reason, apple_reason, rc_reason
+    apps = load_apps()
+    admob, admob_reason = admob_fetch()
+    notes["admob"] = "ok" if admob else admob_reason
+    apple, apple_reason = apple_fetch()
+    notes["apple"] = "ok" if apple else apple_reason
+    rc, rc_reason = rc_fetch()
+    notes["revenuecat"] = "ok" if rc is not None else rc_reason
+    playH = play_auth()
+    notes["play_auth"] = bool(playH)
+
+    out = []
+    for i, app in enumerate(apps):
+        rec = dict(app)
+        a = apple_for(app, apple) if apple else dict(available=False, reason=apple_reason)
+        if a.get("available"):
+            app["apple_id"] = a.get("id")
+        p = play_for(app, playH)
+        m = admob_for(app, admob)
+        r = rc_for(app, rc)
+        rec.update(apple=a, play=p, admob=m, revenuecat=r)
+        rec["findings"] = findings_for(app, a, p, m, r)
+        rec["numbers"] = dict(
+            installs_30d=round(sum_window(p.get("installs", {}).get("daily") or [], "installs", 30)),
+            installs_7d=round(sum_window(p.get("installs", {}).get("daily") or [], "installs", 7)),
+            apple_units_30d=round(sum_window(a.get("sales", {}).get("daily") or [], "units", 30)),
+            apple_proceeds_30d=round(sum_window(a.get("sales", {}).get("daily") or [], "proceeds", 30), 2),
+            admob_30d=round(sum_window(m.get("daily") or [], "amount", 30), 2),
+            admob_7d=round(sum_window(m.get("daily") or [], "amount", 7), 2),
+            currency="USD",
+        )
+        out.append(rec)
+        if i % 10 == 0:
+            print(f"OMAR2_BOARD progress {i}/{len(apps)}", flush=True)
+
+    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out)
+    raw = json.dumps(payload, ensure_ascii=False).encode()
+    key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    nonce = os.urandom(12)
+    ct = AESGCM(key).encrypt(nonce, raw, None)
+    open("omar2-board.enc.json", "w").write(json.dumps(dict(
+        v=1, nonce=base64.b64encode(nonce).decode(), ct=base64.b64encode(ct).decode())))
+    counts = collections.Counter()
+    for rec in out:
+        for fd in rec["findings"]:
+            counts[fd["severity"]] += 1
+    print("OMAR2_BOARD", json.dumps(dict(apps=len(out), notes=notes,
+                                          findings=dict(counts), bytes=len(raw))))
+
+
+if __name__ == "__main__":
+    main()
