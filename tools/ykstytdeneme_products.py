@@ -271,9 +271,15 @@ def iap_usa_price(token, iid):
             f"/v1/inAppPurchasePriceSchedules/{data['data']['id']}"
             "/manualPrices?include=inAppPurchasePricePoint,territory"
             "&limit=50")
-        prices = [i["attributes"].get("customerPrice")
+        points = {i["id"]: i["attributes"].get("customerPrice")
                   for i in dp.get("included", [])
-                  if i.get("type") == "inAppPurchasePricePoints"]
+                  if i.get("type") == "inAppPurchasePricePoints"}
+        for row in dp.get("data", []):
+            rel = row.get("relationships", {})
+            terr = (rel.get("territory", {}).get("data") or {}).get("id")
+            ppid = (rel.get("inAppPurchasePricePoint", {}).get("data")
+                    or {}).get("id")
+            prices.append((terr, points.get(ppid)))
     return prices
 
 
@@ -317,9 +323,14 @@ def asc_describe(token, label):
                 token)
             log(label, "SUB", a.get("productId"), s["id"], a.get("state"),
                 a.get("subscriptionPeriod"), "USA", usa, "price_rows", rows,
-                "locs", [l["attributes"].get("locale") for l in locs],
+                "locs", [(l["attributes"].get("locale"),
+                          l["attributes"].get("name"),
+                          bool(l["attributes"].get("description")))
+                         for l in locs],
                 "availability", bool(avail.get("data")),
                 "review_shot", bool(shot.get("data")),
+                "shot_state", ((shot.get("data") or {}).get("attributes")
+                               or {}).get("assetDeliveryState"),
                 "reviewNote", bool(a.get("reviewNote")),
                 "familySharable", a.get("familySharable"))
             subs[a.get("productId")] = (g["id"], s)
@@ -548,7 +559,7 @@ def complete_iap(token, iid, suffix, target_usd, territories):
                                    for t in territories]}}}})
     prices = iap_usa_price(token, iid)
     log("ASC_IAP_PRICE_BEFORE", suffix, prices, "target", target_usd)
-    if not prices and target_usd:
+    if target_usd and not prices:
         pp = None
         for p in asc_all(
                 token, f"/v2/inAppPurchases/{iid}/pricePoints"
@@ -710,8 +721,10 @@ def rc_items(path):
 
 
 def rc_describe(label):
-    st, proj = rc("GET", f"/projects/{RC_PROJECT}")
-    log(label, "PROJECT", st, proj.get("id"), proj.get("name"))
+    projects = rc_items("/projects?limit=100")
+    proj = next((p for p in projects if p.get("id") == RC_PROJECT), {})
+    log(label, "PROJECT", proj.get("id"), proj.get("name"),
+        "projects_total", len(projects))
     if proj.get("id") != RC_PROJECT:
         raise SystemExit("RC project identity mismatch")
     apps = rc_items(f"/projects/{RC_PROJECT}/apps?limit=100")
