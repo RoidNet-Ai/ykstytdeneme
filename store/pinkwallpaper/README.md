@@ -8,8 +8,9 @@ real screens in `raw/` by `.github/workflows/ios_pinkwallpaper_assets.yml`.
   plus `header.png` 3840x1646 and `search.png` 3840x2560: 84 PNGs per build.
 - Apple guideline 2.3.7: no price, free, discount or offer reference anywhere in the
   images. Keep the CAPTIONS table free of those words and keep any screenshot that
-  shows a premium, price or gift row out of the set. Frame 07 uses `language.png`
-  because `settings2.png` (the settings list) shows the "Get Your Gift" row; frame 09
-  uses `viewer3.png`.
+  shows a premium, price or gift row out of the set. en-US frame 07 shows the `grid3.png`
+  wallpaper grid (a feature screen, not a settings list); the language dialog
+  (`language.png`) sits at frame 08. `settings2.png` (the settings list) stays out of the
+  set because it shows the "Get Your Gift" row; frame 09 uses `viewer3.png`.
 - Regenerate with the workflow (mode inspect/apply composes from `raw/`), or run the
   compose code from the workflow locally against this folder.
