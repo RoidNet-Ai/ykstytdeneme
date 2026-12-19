@@ -136,7 +136,8 @@ def validate_csv(text):
 def apply_datasafety(s, slug, pkg):
     import requests
     out = {"slug": slug, "package": pkg}
-    url = f"https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data-safety/{slug}.csv"
+    import time as _t
+    url = f"https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data-safety/{slug}.csv?v={int(_t.time())}"
     r = requests.get(url, timeout=60)
     out["csv_status"] = r.status_code
     if r.status_code != 200:
