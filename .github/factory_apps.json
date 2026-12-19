@@ -29,6 +29,10 @@
    "com.roidnet.asvabprep"
   ],
   [
+   "attendance",
+   "com.roidnet.attendance"
+  ],
+  [
    "awscloudpractitioner",
    "com.roidnet.awscloudpractitioner"
   ],
@@ -53,12 +57,20 @@
    "com.roidnet.cdlprep"
   ],
   [
+   "citation",
+   "com.roidnet.citation"
+  ],
+  [
    "citizen",
    "com.roidnet.citizenshiptest"
   ],
   [
    "collage.arabic",
    "com.roidnet.collage.arabic"
+  ],
+  [
+   "coparenting",
+   "com.roidnet.coparenting"
   ],
   [
    "currency.syria.usd",
@@ -81,8 +93,16 @@
    "com.roidnet.ekpssprep"
   ],
   [
+   "emergencybinder",
+   "com.roidnet.emergencybinder"
+  ],
+  [
    "freelancecontracts",
    "com.roidnet.freelancecontracts"
+  ],
+  [
+   "giftplanner",
+   "com.roidnet.giftplanner"
   ],
   [
    "godoctory",
@@ -103,6 +123,14 @@
   [
    "home.cleaning.rotation",
    "com.roidnet.home.cleaning.rotation"
+  ],
+  [
+   "homevault",
+   "com.roidnet.homevault"
+  ],
+  [
+   "ibsdiary",
+   "com.roidnet.ibsdiary"
   ],
   [
    "ielts",
@@ -129,6 +157,10 @@
    "com.roidnet.savingscircle.organizer"
   ],
   [
+   "kneerehab",
+   "com.roidnet.kneerehab"
+  ],
+  [
    "kpssales",
    "com.roidnet.kpssales"
   ],
@@ -145,6 +177,14 @@
    "com.roidnet.mealplan.grocerylist"
   ],
   [
+   "medicationreminder",
+   "com.roidnet.medicationreminder"
+  ],
+  [
+   "menopausetracker",
+   "com.roidnet.menopausetracker"
+  ],
+  [
    "mental.math.battle",
    "com.roidnet.mental.math.battle"
   ],
@@ -159,6 +199,10 @@
   [
    "mobilewallpaper",
    "com.roidnet.mobilewallpaper"
+  ],
+  [
+   "movingday",
+   "com.roidnet.movingday"
   ],
   [
    "nclexrn",
@@ -179,6 +223,10 @@
   [
    "percentagediscount.calculator",
    "com.roidnet.percentagediscount.calculator"
+  ],
+  [
+   "petrecords",
+   "com.roidnet.petrecords"
   ],
   [
    "phonewallpaper",
@@ -207,6 +255,18 @@
   [
    "realestateprep",
    "com.roidnet.realestateprep"
+  ],
+  [
+   "renewalguard",
+   "com.roidnet.renewalguard"
+  ],
+  [
+   "renovationledger",
+   "com.roidnet.renovationledger"
+  ],
+  [
+   "rentledger",
+   "com.roidnet.rentledger"
   ],
   [
    "rose.flower.wallpapers",
@@ -289,6 +349,10 @@
    "com.roidnet.wassel.delivery.order.admin"
   ],
   [
+   "weddingledger",
+   "com.roidnet.weddingledger"
+  ],
+  [
    "yds",
    "com.roidnet.yds"
   ],
@@ -301,6 +365,6 @@
    "com.roidnet.zakatcalculator"
   ]
  ],
- "derived_at": "2026-12-19T09:21:13Z",
- "catalog_observed": "2026-12-19T08:14:08.176110+00:00"
+ "derived_at": "2026-12-19T15:23:40Z",
+ "catalog_observed": "2026-12-19T15:14:46.194376+00:00"
 }
