@@ -935,7 +935,7 @@ def main():
                 status = "ok" if str(board_value) == str(source_value) else "mismatch"
         verify["rows"].append(dict(key=key, label=label, board=board_value, source_value=source_value,
                                    source=source, period=PERIOD, status=status, note=note))
-        log(f"verify {status}: {key} board={board_value} source={source_value}")
+        log(f"verify {status}: {key}")
 
     try:
         board_inst = 0
@@ -1016,6 +1016,8 @@ def main():
     # Apple proceeds: re-read every daily sales report and compare day by day
     try:
         src_by_day, okd = {}, 0
+        src_all = [0.0]
+        ours = {str(r0.get("apple_id")) for r0 in out if r0.get("apple_id")}
         if apple and apple.get("H"):
             Hap = apple["H"]
             for back in range(1, 91):
@@ -1031,19 +1033,30 @@ def main():
                         continue
                     okd += 1
                     tot2 = 0.0
+                    tot_all = 0.0
                     for row2 in csv.DictReader(io.StringIO(text2), delimiter="\t"):
                         u2 = int(float(row2.get("Units") or 0))
-                        tot2 += float(row2.get("Developer Proceeds") or 0) * u2
+                        pr2 = float(row2.get("Developer Proceeds") or 0) * u2
+                        tot_all += pr2
+                        if str(row2.get("Apple Identifier") or "") in ours:
+                            tot2 += pr2
                     src_by_day[str(day)] = round(tot2, 4)
+                    src_all[0] = round(src_all[0] + tot_all, 4)
         bd = {}
         for rec in out:
             for r in ((rec.get("apple") or {}).get("sales") or {}).get("daily") or []:
                 d = str(r.get("date") or "")
                 if d in src_by_day:
                     bd[d] = bd.get(d, 0.0) + float(r.get("proceeds") or 0)
-        vrow("apple_proceeds", "إيراد آبل (الأيام المقروءة)", round(sum(bd.values()), 2) if bd else None,
-             round(sum(src_by_day.values()), 2) if src_by_day else None,
-             f"إعادة قراءة {okd} تقرير مبيعات يومي من App Store Connect")
+        _b = round(sum(bd.values()), 2) if bd else None
+        _s2 = round(sum(src_by_day.values()), 2) if src_by_day else None
+        _note = ""
+        if src_all[0]:
+            _note = ("حساب آبل كاملًا لنفس الأيام " + str(round(src_all[0], 2)) +
+                     " · منها " + str(round(src_all[0] - (_s2 or 0), 2)) +
+                     " لتطبيقات مو باللوحة")
+        vrow("apple_proceeds", "إيراد آبل (الأيام المقروءة)", _b, _s2,
+             f"إعادة قراءة {okd} تقرير مبيعات يومي من App Store Connect", note=_note)
     except Exception as e:
         vrow("apple_proceeds", "إيراد آبل", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
 
