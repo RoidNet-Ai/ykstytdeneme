@@ -823,17 +823,23 @@ def main():
         for rec in out:
             daily = ((rec.get("play") or {}).get("installs") or {}).get("daily") or []
             board_inst += sum(int(r.get("installs") or 0) for r in daily)
-        src_inst, read_ok = 0, 0
+        src_inst, read_ok, first_err = 0, 0, ""
         for rec in out:
             pkg = rec.get("package")
             if not pkg or not (((rec.get("play") or {}).get("installs") or {}).get("daily")):
                 continue
-            d2, _reason = play_installs(playH, pkg)
-            if d2:
-                read_ok += 1
-                src_inst += sum(v for day, v in d2.items() if PERIOD[0] <= day <= PERIOD[1])
-        vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", board_inst, src_inst if read_ok else None,
-             f"تقرير التثبيت من Google Play · أُعيدت قراءة {read_ok} تطبيق")
+            try:
+                res = play_installs(playH, pkg)
+                d2 = res[0] if isinstance(res, tuple) else res
+                if d2:
+                    read_ok += 1
+                    src_inst += sum(v for day, v in d2.items() if PERIOD[0] <= day <= PERIOD[1])
+            except Exception as e2:
+                if not first_err:
+                    first_err = repr(e2)[:80]
+        vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", board_inst,
+             src_inst if read_ok else None,
+             f"تقرير التثبيت من Google Play · أُعيدت قراءة {read_ok} تطبيق" + (f" · {first_err}" if first_err and not read_ok else ""))
     except Exception as e:
         vrow("installs_play", "تثبيتات جوجل بلاي (المجموع)", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
 
@@ -841,13 +847,17 @@ def main():
         board_adm = 0
         for rec in out:
             board_adm += sum(float(r.get("amount") or 0) for r in ((rec.get("admob") or {}).get("daily") or []))
-        tot, per_plat = None, {}
-        admob2, _r2 = admob_fetch()
-        if admob2:
-            tot = sum(float(r.get("amount") or 0) for a2 in (admob2.get("apps") or {}).values()
-                      for r in ((a2 or {}).get("daily") or [])) if isinstance(admob2.get("apps"), dict) else None
+        admob2, r2 = admob_fetch()
+        tot = None
+        if admob2 and isinstance(admob2.get("daily"), dict):
+            tot = 0.0
+            for aid, days in admob2["daily"].items():
+                for day, cell in (days or {}).items():
+                    if PERIOD[0] <= day <= PERIOD[1]:
+                        amt = cell.get("amount") if isinstance(cell, dict) else (cell or 0)
+                        tot += float(amt or 0)
         vrow("admob_total", "إعلانات AdMob (المجموع)", round(board_adm, 2), None if tot is None else round(tot, 2),
-             "إعادة قراءة تقرير AdMob لنفس الفترة")
+             "إعادة قراءة تقرير AdMob لنفس الفترة" + ("" if tot is not None else f" · {r2 or 'تعذر' }"))
     except Exception as e:
         vrow("admob_total", "إعلانات AdMob (المجموع)", None, None, "تعذّرت إعادة القراءة: " + repr(e)[:80])
 
