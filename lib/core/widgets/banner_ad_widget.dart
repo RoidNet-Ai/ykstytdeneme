@@ -48,7 +48,7 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
     final banner = BannerAd(
       adUnitId: AdConfig.bannerAdUnitId,
       size: size,
-      request: const AdRequest(),
+      request: const AdRequest(nonPersonalizedAds: true),
       listener: BannerAdListener(
         onAdLoaded: (ad) {
           if (mounted) {
