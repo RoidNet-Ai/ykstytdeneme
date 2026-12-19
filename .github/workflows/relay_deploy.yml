@@ -9,32 +9,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Deploy with the Cloudflare API directly
+      - name: Deploy through the Cloudflare API
         env:
-          CF: ${{ secrets.CF_API_TOKEN }}
-          GH: ${{ secrets.BOARD_GH_TOKEN }}
-          RK: ${{ secrets.BOARD_RELAY_KEY }}
-        run: |
-          set -e
-          if [ -z "$CF" ]; then echo "CF_API_TOKEN missing"; exit 1; fi
-          ACC=$(curl -s -H "Authorization: Bearer $CF" https://api.cloudflare.com/client/v4/accounts | python3 -c "import sys,json;print((json.load(sys.stdin).get('result') or [{}])[0].get('id',''))")
-          echo "account: ${ACC:0:6}…"
-          test -n "$ACC" || { echo "no account"; exit 1; }
-          META='{"main_module":"worker.js","compatibility_date":"2026-12-01"}'
-          curl -sS -X PUT "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/scripts/omar2-relay"             -H "Authorization: Bearer $CF"             -F "metadata=$META;type=application/json"             -F "worker.js=@relay/worker.js;type=application/javascript+module"             -o /tmp/upload.json -w "upload HTTP %{http_code}\n"
-          python3 -c "import json;d=json.load(open('/tmp/upload.json'));print('upload ok' if d.get('success') else ('upload error '+json.dumps(d.get('errors'))[:300]))"
-          for pair in "GH_TOKEN=$GH" "RELAY_KEY=$RK"; do
-            n=${pair%%=*}; v=${pair#*=}
-            test -n "$v" || { echo "$n empty"; exit 1; }
-            python3 - "$n" "$v" <<'PYEOF' > /tmp/sec.json
-import json,sys
-print(json.dumps({"name":sys.argv[1],"text":sys.argv[2],"type":"secret_text"}))
-PYEOF
-            curl -sS -X PUT "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/scripts/omar2-relay/secrets"               -H "Authorization: Bearer $CF" -H "Content-Type: application/json" --data @/tmp/sec.json               -o /tmp/sec_res.json -w "$n HTTP %{http_code}\n"
-            python3 -c "import json;d=json.load(open('/tmp/sec_res.json'));print('$n ok' if d.get('success') else ('$n error '+json.dumps(d.get('errors'))[:200]))"
-          done
-          curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/scripts/omar2-relay/subdomain"             -H "Authorization: Bearer $CF" -H "Content-Type: application/json" -d '{"enabled":true}'             -o /tmp/sub.json -w "subdomain HTTP %{http_code}\n"
-          curl -s -H "Authorization: Bearer $CF" "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" | head -c 300
-          echo
-          sleep 5
-          curl -sS -m 20 "https://omar2-relay.$(curl -s -H "Authorization: Bearer $CF" "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" | python3 -c "import sys,json;print(json.load(sys.stdin).get('result',{}).get('subdomain',''))").workers.dev/health" -w "\nhealth HTTP %{http_code}\n"
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          BOARD_GH_TOKEN: ${{ secrets.BOARD_GH_TOKEN }}
+          BOARD_RELAY_KEY: ${{ secrets.BOARD_RELAY_KEY }}
+        run: python3 relay/deploy.py
