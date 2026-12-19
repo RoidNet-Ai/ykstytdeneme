@@ -16,6 +16,10 @@ ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 ASC = "https://api.appstoreconnect.apple.com/v1"
 
 
+def _b64d(x):
+    return base64.urlsafe_b64decode(x + "=" * (-len(x) % 4))
+
+
 def http(url, headers, method="GET", body=None):
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
@@ -69,9 +73,18 @@ def asc_jwt():
     return head + "." + body + "." + sig
 
 
-AH = {"Authorization": "Bearer " + asc_jwt()}
+_tok = asc_jwt()
+try:
+    _hdr = json.loads(_b64d(_tok.split(".")[0]))
+    print("JWTKID header:", json.dumps(_hdr, ensure_ascii=False))
+except Exception as e:
+    print("JWTKID header: unreadable", repr(e)[:80])
+AH = {"Authorization": "Bearer " + _tok}
 st0, d0 = http(ASC + "/apps?limit=3&fields[apps]=name,bundleId", AH)
-print(f"ASC apps (new key) -> {st0} count={len((d0 or {}).get('data') or [])} err={(d0 or {}).get('error','')[:120]}")
+print(f"ASC apps (new key) -> {st0} count={len((d0 or {}).get('data') or [])}")
+for a in ((d0 or {}).get("data") or []):
+    at = a.get("attributes") or {}
+    print("  APP id=" + str(a.get("id")) + " bundle=" + str(at.get("bundleId")) + " name=" + str(at.get("name"))[:40])
 APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or
              "1541909539,6848825482,6849205419").split(",") if x.strip()]
 if not APPLE_IDS:
@@ -79,6 +92,10 @@ if not APPLE_IDS:
     print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
     APPLE_IDS = [a["id"] for a in ((d or {}).get("data") or [])][:3]
 for aid in APPLE_IDS[:3]:
+    stf, df = http(ASC + "/customerReviews?filter[app]=" + aid + "&limit=50&sort=-createdDate", AH)
+    print("FULLERR customerReviews app=" + aid + " -> " + str(stf) + " " + json.dumps(df, ensure_ascii=False)[:700])
+    stv, dv = http(ASC + "/inAppPurchases?filter[app]=" + aid + "&limit=5", AH)
+    print("FULLERR inAppPurchases app=" + aid + " -> " + str(stv) + " " + json.dumps(dv, ensure_ascii=False)[:700])
     sti, di = http(ASC + "/apps/" + aid + "/inAppPurchasesV2?limit=5", AH)
     sts, ds = http(ASC + "/apps/" + aid + "/subscriptionGroups?limit=5", AH)
     print(f"APPLE IAP app={aid} -> iap_status={sti} iap_count={len((di or {}).get('data') or [])} "
