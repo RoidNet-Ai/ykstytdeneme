@@ -223,6 +223,17 @@ if _os.environ.get("REPLY") == "1":
         raise SystemExit(0)
     print("REPLY CHECK ok: openings unique", len(_opens))
 
+    _bodies = {}
+    for _a in _out:
+        for _rv in _a["reviews"]:
+            _bodies[_rv["id"]] = (_rv.get("body") or _rv.get("title") or "")
+    for _rid, _txt in _REPLIES.items():
+        _rev = _bodies.get(_rid, "")
+        if _rev and len(_txt) > max(240, 3 * len(_rev) + 60):
+            print("REPLY CHECK failed: reply far longer than the review", _rid, len(_txt), "vs", len(_rev))
+            raise SystemExit(0)
+    print("REPLY CHECK ok: length follows each review")
+
     for _rid, _txt in _REPLIES.items():
         _body = json.dumps({"data": {"type": "customerReviewResponses",
                                      "attributes": {"responseBody": _txt},
