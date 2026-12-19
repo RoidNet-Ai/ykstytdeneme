@@ -324,7 +324,11 @@ jobs:
                        {"data": {"type": "inAppPurchases", "id": iid,
                                  "attributes": {"name": ref_name, "familySharable": False,
                                                 "reviewNote": NOTE}}})
-                  vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                  vers = []
+                  for _try in range(6):
+                      vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                      if vers: break
+                      time.sleep(10)
                   log("DFIX_ASC iap versions", product_id,
                       [(v["id"], v["attributes"].get("state")) for v in vers])
                   locs = getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)
@@ -562,6 +566,23 @@ jobs:
               log("DFIX_RC offerings", [(o["id"], o.get("lookup_key"), o.get("is_current")) for o in offerings])
               plan = {"default": ["pro_lifetime", f"{PKG}.pro_lifetime"],
                       "welcome": ["pro_lifetime_discount", NEW_APPLE]}
+              if APPLY:
+                  # FIRST remove the burned Apple id from every path, then delete its RC product
+                  old = [p for p in products if p.get("store_identifier") == OLD_APPLE]
+                  for p in old:
+                      if ent:
+                          call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/detach_products",
+                               {"product_ids": [p["id"]]})
+                      for o in offerings:
+                          for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                              attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                              hit = [pp for pp in attached
+                                     if ((pp.get("product") or {}).get("id") or pp.get("product_id")) == p["id"]]
+                              if hit:
+                                  call("POST", f"/v2/projects/{pid}/packages/{x['id']}/actions/detach_products",
+                                       {"product_ids": [p["id"]]})
+                      st, d = call("DELETE", f"/v2/projects/{pid}/products/{p['id']}")
+                      log("DFIX_RC delete burned product", p["id"], st)
               if APPLY and ent:
                   ids = [by_key[k]["id"] for k in wanted if k in by_key]
                   call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/attach_products",
@@ -583,22 +604,6 @@ jobs:
                       prod_ids = [p["id"] for (aid, sid), p in by_key.items() if sid in store_ids]
                       call("POST", f"/v2/projects/{pid}/packages/{pkg['id']}/actions/attach_products",
                            {"products": [{"product_id": i, "eligibility_criteria": "all"} for i in prod_ids]})
-                  # remove the burned Apple id from every path, then delete its RC product
-                  old = [p for p in products if p.get("store_identifier") == OLD_APPLE]
-                  for p in old:
-                      if ent:
-                          call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/detach_products",
-                               {"product_ids": [p["id"]]})
-                      for o in offerings:
-                          for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
-                              attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
-                              hit = [pp for pp in attached
-                                     if ((pp.get("product") or {}).get("id") or pp.get("product_id")) == p["id"]]
-                              if hit:
-                                  call("POST", f"/v2/projects/{pid}/packages/{x['id']}/actions/detach_products",
-                                       {"product_ids": [p["id"]]})
-                      st, d = call("DELETE", f"/v2/projects/{pid}/products/{p['id']}")
-                      log("DFIX_RC delete burned product", p["id"], st)
               # read back
               products, by_key = refresh()
               log("DFIX_RC_AFTER products", [(p.get("store_identifier"), p.get("type"), p["id"]) for p in products])
