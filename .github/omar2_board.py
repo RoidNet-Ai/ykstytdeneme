@@ -722,13 +722,13 @@ def main():
     notes["play_auth"] = bool(playH)
     log(f"source play auth: {bool(playH)} · apps {len(apps)}")
 
-    out = []
-    for i, app in enumerate(apps):
+    def process(app):
         t_app = time.time()
         rec = dict(app)
         a = apple_for(app, apple) if apple else dict(available=False, reason=apple_reason)
         if a.get("available"):
             app["apple_id"] = a.get("id")
+            rec["apple_id"] = a.get("id")
         p = play_for(app, playH)
         m = admob_for(app, admob)
         r = rc_for(app, rc)
@@ -743,12 +743,32 @@ def main():
             admob_7d=round(sum_window(m.get("daily") or [], "amount", 7), 2),
             currency="USD",
         )
-        out.append(rec)
-        took = time.time() - t_app
-        if i % 5 == 0 or took > 8:
-            log(f"app {i + 1}/{len(apps)} {app.get('id')} took {took:.1f}s")
-        if i % 10 == 0:
-            print(f"OMAR2_BOARD progress {i}/{len(apps)}", flush=True)
+        rec["_took"] = round(time.time() - t_app, 1)
+        return rec
+
+    # the per-app store calls are slow one after another; run a few in parallel
+    workers = int(os.environ.get("OMAR2_WORKERS") or 6)
+    out = [None] * len(apps)
+    done = 0
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futs = {pool.submit(process, app): i for i, app in enumerate(apps)}
+        for fut in as_completed(futs):
+            i = futs[fut]
+            try:
+                rec = fut.result()
+            except Exception as e:
+                log(f"app {apps[i].get('id')} failed: {repr(e)[:120]}")
+                rec = dict(apps[i])
+                rec.update(apple=dict(available=False), play=dict(available=False), admob={},
+                           revenuecat={}, findings=[], numbers={})
+                rec["_took"] = 0
+            out[i] = rec
+            done += 1
+            if done % 10 == 0:
+                log(f"progress {done}/{len(apps)}")
+    for rec in out:
+        rec.pop("_took", None)
 
     payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out)
     raw = json.dumps(payload, ensure_ascii=False).encode()
