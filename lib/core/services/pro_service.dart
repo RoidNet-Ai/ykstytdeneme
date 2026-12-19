@@ -13,7 +13,8 @@ import 'ad_service.dart';
 /// real lessons, question banks and answered states instead of rows with a lock
 /// on them. Only the capture workflow passes this define; a release build never
 /// sets it, so shipped users are gated exactly as before.
-const bool captureUnlocked = bool.fromEnvironment('SHOTS_UNLOCKED');
+const bool captureUnlocked =
+    bool.fromEnvironment('SHOTS_UNLOCKED') && !kReleaseMode;
 
 class ProService {
   ProService._();
@@ -52,8 +53,9 @@ class ProService {
   /// The store's own answer, asked for in the background and bounded by
   /// [timeout]: a dead connection leaves the cached entitlement standing
   /// instead of holding a splash screen. Nothing awaits this at startup.
-  static Future<void> refresh(
-      {Duration timeout = const Duration(seconds: 5)}) async {
+  static Future<void> refresh({
+    Duration timeout = const Duration(seconds: 5),
+  }) async {
     if (!_supported || AdService.isTestEnv) return;
     if (!IAPConfig.isConfigured) return;
     try {
