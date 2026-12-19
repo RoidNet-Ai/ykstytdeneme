@@ -86,7 +86,7 @@ for a in ((d0 or {}).get("data") or []):
     at = a.get("attributes") or {}
     print("  APP id=" + str(a.get("id")) + " bundle=" + str(at.get("bundleId")) + " name=" + str(at.get("name"))[:40])
 APPLE_IDS = [x.strip() for x in (os.environ.get("APPLE_APP_IDS") or
-             "1541909539,6848825482,6849205419").split(",") if x.strip()]
+             "6844228867,6844226780,6839984804,6839986311").split(",") if x.strip()]
 if not APPLE_IDS:
     st, d = http(ASC + "/apps?limit=5&fields[apps]=name,bundleId", AH)
     print(f"ASC apps -> {st} count={len((d or {}).get('data') or [])} err={(d or {}).get('error','')[:160]}")
