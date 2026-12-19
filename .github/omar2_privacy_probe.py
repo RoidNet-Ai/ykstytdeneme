@@ -30,11 +30,12 @@ out = []
 for i, pkg in enumerate(pkgs):
     st, html, _ = fetch("https://play.google.com/store/apps/details?id=" + urllib.parse.quote(pkg) + "&hl=en&gl=US")
     pol = None
-    m = re.search(r'href="(https?://[^"]+)"[^>]*>\s*(?:<[^>]+>\s*)*Privacy policy', html)
-    if not m:
-        m = re.search(r'Privacy policy.{0,400}?href="(https?://[^"]+)"', html, re.S)
-    if m:
-        pol = m.group(1)
+    links = [l.replace("&amp;", "&") for l in re.findall(r'href="(https?://[^"]+)"', html)]
+    external = [l for l in links if not re.search(
+        r'^https?://([a-z0-9-]+\.)*(google|gstatic|youtube|googleusercontent|ggpht|android)\.com', l)]
+    pol = next((l for l in external if 'privac' in l.lower() or 'policy' in l.lower()), None)
+    if not pol and external:
+        pol = external[0]
     pst, body, final = 0, "", ""
     if pol:
         pst, body, final = fetch(pol)
