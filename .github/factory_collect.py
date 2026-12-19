@@ -214,7 +214,10 @@ def apple_fetch():
         q = urllib.parse.urlencode({"filter[frequency]": "DAILY",
             "filter[reportDate]": str(day), "filter[reportSubType]": "SUMMARY",
             "filter[reportType]": "SALES", "filter[vendorNumber]": VENDOR})
-        s, raw = http("GET", f"{base}/salesReports?{q}", H, raw=True)
+        # ASC salesReports requires the gzip Accept header; without it
+        # every day returns 406 (verified 2026-12-19).
+        s, raw = http("GET", f"{base}/salesReports?{q}",
+                      {**H, "Accept": "application/a-gzip"}, raw=True)
         sales_status[s] += 1
         if s == 200 and raw:
             text = gzip.decompress(raw).decode("utf-8", "replace")
