@@ -1,0 +1,51 @@
+name: Apple manual items (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit or apply
+        required: true
+        default: audit
+      fix_advertising:
+        description: set age-rating advertising=true where false (except no-ads app)
+        required: false
+        default: "false"
+      fix_encryption:
+        description: set build usesNonExemptEncryption=false where null (editable only)
+        required: false
+        default: "false"
+      fix_availability:
+        description: create all-territory availability where completely missing
+        required: false
+        default: "false"
+permissions:
+  contents: read
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Audit/apply Apple manual items
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS="--mode ${{ inputs.mode }}"
+          if [ "${{ inputs.fix_advertising }}" = "true" ]; then ARGS="$ARGS --fix-advertising"; fi
+          if [ "${{ inputs.fix_encryption }}" = "true" ]; then ARGS="$ARGS --fix-encryption"; fi
+          if [ "${{ inputs.fix_availability }}" = "true" ]; then ARGS="$ARGS --fix-availability"; fi
+          set +e
+          python3 .github/apple_manual_audit.py $ARGS | tee apple-manual-log.txt
+          CODE=${PIPESTATUS[0]}
+          tail -c 60000 apple-manual-report.md >> "$GITHUB_STEP_SUMMARY" || true
+          exit $CODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apple-manual-${{ inputs.mode }}
+          path: |
+            apple-manual-report.md
+            apple-manual-report.json
+            apple-manual-log.txt
+          retention-days: 14
