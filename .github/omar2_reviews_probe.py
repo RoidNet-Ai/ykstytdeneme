@@ -168,6 +168,11 @@ try:
         for _rv in _rows:
             _ra = _rv.get("attributes") or {}
             _resp = _ra.get("response") or {}
+            if not (_resp.get("body")):
+                _rs, _rd = http(ASC + "/customerReviews/" + str(_rv.get("id")) + "/response", AH)
+                if _rs == 200:
+                    _resp = ((_rd or {}).get("data") or {}).get("attributes") or {}
+                    print("RESP-REL", _rv.get("id"), "-> 200 body_len", len((_resp.get("body") or "")))
             _got.append(dict(id=_rv.get("id"), rating=_ra.get("rating"), title=_ra.get("title"),
                              body=_ra.get("body"), created=_ra.get("createdDate"), territory=_ra.get("territory"),
                              reviewer=_ra.get("reviewerNickname"), reply=_resp.get("body"),
