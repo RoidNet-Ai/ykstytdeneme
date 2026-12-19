@@ -13,6 +13,10 @@ env:
   ASC_KEY_ID: XNCL6YSP92
   ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
   PINNED_CERT_ID: ZJCMV85R8V
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
 jobs:
   ios:
     runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}

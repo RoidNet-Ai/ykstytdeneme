@@ -16,6 +16,10 @@ on:
           compares: a comparison whose baseline is written by the thing it compares
           is not a comparison."
         default: "0"
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
 jobs:
   shots:
     runs-on: macos-latest

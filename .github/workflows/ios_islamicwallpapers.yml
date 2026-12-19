@@ -46,6 +46,10 @@ env:
   VERSION: ${{ inputs.version_name }}
   BUILD_NUMBER: ${{ inputs.build_number }}
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
 jobs:
   ios:
     runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
