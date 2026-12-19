@@ -754,8 +754,33 @@ def findings_for(app, apple, play, admob, rc):
 # ---------------------------------------------------------------- main
 admob_reason = apple_reason = rc_reason = None
 
+def load_previous():
+    """The last payload that was actually published. Used to carry values forward
+    when a source fails this run, so a number never silently becomes zero."""
+    key = os.environ.get("OMAR2_BOARD_KEY")
+    if not key:
+        return None
+    url = ("https://raw.githubusercontent.com/RoidNet-Ai/omar2-audit-board/main/"
+           "data/board.enc.json")
+    s, d = http("GET", url)
+    if s != 200 or not isinstance(d, dict) or not d.get("ct"):
+        log(f"previous payload: unavailable ({s})")
+        return None
+    try:
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+        raw = AESGCM(bytes.fromhex(key)).decrypt(base64.b64decode(d["nonce"]),
+                                                 base64.b64decode(d["ct"]), None)
+        prev = json.loads(raw)
+        log(f"previous payload: {len(prev.get('apps') or [])} apps, {prev.get('generated_at')}")
+        return prev
+    except Exception as e:
+        log("previous payload: could not decrypt " + repr(e)[:80])
+        return None
+
+
 def main():
     global admob_reason, apple_reason, rc_reason
+    prev = load_previous()
     log("source admob: start")
     admob, admob_reason = admob_fetch()
     notes["admob"] = "ok" if admob else admob_reason
@@ -840,6 +865,62 @@ def main():
                 log(f"progress {done}/{len(apps)}")
     for rec in out:
         rec.pop("_took", None)
+
+    # ---- carry forward: a source that failed this run keeps its last published
+    # values, stamped with the time they were actually read. Never a zero.
+    prev_by_pkg = {}
+    if prev:
+        prev_by_pkg = {a.get("package"): a for a in (prev.get("apps") or []) if a.get("package")}
+    carried = 0
+    for rec in out:
+        p0 = prev_by_pkg.get(rec.get("package"))
+        if not p0:
+            continue
+        took = []
+        for k in ("play", "apple", "admob"):
+            cur = rec.get(k) or {}
+            old = p0.get(k) or {}
+            if not cur.get("available") and old.get("available"):
+                blk = dict(old)
+                blk["carried_from"] = prev.get("generated_at")
+                rec[k] = blk
+                took.append(k)
+        if took:
+            rec["findings"] = p0.get("findings") or rec.get("findings") or []
+            rec["numbers"] = p0.get("numbers") or rec.get("numbers") or {}
+            rec["carried"] = took
+            carried += 1
+    log(f"carried forward {carried} apps from the previous payload")
+
+    play_ok = sum(1 for r in out if (r.get("play") or {}).get("available"))
+    apple_ok = sum(1 for r in out if (r.get("apple") or {}).get("available"))
+    admob_ok = sum(1 for r in out if (r.get("admob") or {}).get("available"))
+    sources = dict(
+        play=dict(status="ok" if (playH and play_ok) else "failed", apps_ok=play_ok,
+                  apps_total=len(out), read_at=NOW),
+        apple=dict(status="ok" if apple_ok else "failed", apps_ok=apple_ok,
+                   apps_total=len(out), read_at=NOW),
+        admob=dict(status="ok" if admob_ok else "failed", apps_ok=admob_ok,
+                   apps_total=len(out), read_at=NOW),
+        revenuecat=dict(status="ok" if rc is not None else "failed", read_at=NOW),
+    )
+    incomplete_reasons = []
+    if not playH or not play_ok:
+        incomplete_reasons.append("play")
+    if not apple_ok:
+        incomplete_reasons.append("apple")
+    if not admob_ok:
+        incomplete_reasons.append("admob")
+    if THROTTLE["hit"] or THROTTLE["blocked"]:
+        incomplete_reasons.append("throttled")
+    if carried and len(carried_list := [r for r in out if r.get("carried")]) > len(out) * 0.25:
+        incomplete_reasons.append("carried_over_quarter")
+    incomplete = bool(incomplete_reasons)
+    for k, v in sources.items():
+        if v["status"] == "failed" and prev:
+            v["last_good"] = prev.get("generated_at")
+    log("sources " + json.dumps(sources))
+    log(f"incomplete={incomplete} reasons={incomplete_reasons}")
 
     # ---- number verification: re-fetch every displayed figure from its own source
     verify = {"checked_at": NOW, "period": PERIOD, "rows": [], "summary": {}}
@@ -970,10 +1051,12 @@ def main():
     mm = sum(1 for r in verify["rows"] if r["status"] == "mismatch")
     un = sum(1 for r in verify["rows"] if r["status"] == "unverifiable")
     verify["summary"] = dict(ok=ok, mismatch=mm, unverifiable=un, total=len(verify["rows"]))
+    verify["not_covered"] = ["تقييمات المتاجر", "عدد الشاشات والامتثال", "مبيعات جوجل بلاي"]
     log("verify summary " + json.dumps(verify["summary"]))
 
     payload = dict(verify=verify, admob_platform=admob_platform, generated_at=NOW,
-                   period=PERIOD, notes=notes, apps=out)
+                   period=PERIOD, notes=notes, apps=out, sources=sources,
+                   incomplete=incomplete, incomplete_reasons=incomplete_reasons)
     raw = json.dumps(payload, ensure_ascii=False).encode()
     key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
