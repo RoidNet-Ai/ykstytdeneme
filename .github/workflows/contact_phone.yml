@@ -1,0 +1,30 @@
+name: Store contact phone (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit or apply
+        required: true
+        default: audit
+permissions:
+  contents: read
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth requests
+      - name: Audit/apply store contact phone
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          python3 .github/contact_phone.py --mode "${{ inputs.mode }}" | tee contact-phone-report.txt
+          cat contact-phone-report.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contact-phone-${{ inputs.mode }}
+          path: |
+            contact-phone-report.md
+            contact-phone-report.json
+          retention-days: 14
