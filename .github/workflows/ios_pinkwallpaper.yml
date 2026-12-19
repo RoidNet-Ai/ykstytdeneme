@@ -423,7 +423,7 @@ jobs:
               desc=patch.get('description') or a.get('description') or ''
               if desc and 'roidnet.com/links/app-terms.html' not in desc:
                   patch['description']=desc.rstrip()+'\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html'
-              patch['whatsNew']=('ما الجديد في الإصدار '+VNAME+'\n- إصلاح بطء فتح التطبيق\n- إصلاح حفظ الخلفية في المعرض\n- إصلاح انهيار التمرير على آيباد\n- تحسين مكان الإعلانات حتى لا تغطي الأزرار') if locale.startswith('ar') else ("What's New in Version "+VNAME+"\n- Fixed slow app start\n- Fixed saving wallpapers to the gallery\n- Fixed the iPad home scrolling crash\n- Improved ad placement so ads never cover buttons")
+              patch['whatsNew']=('ما الجديد في الإصدار '+VNAME+'\n- إصلاح انهيار فتح التطبيق على آيباد\n- فتح التطبيق أسرع وبدون انتظار\n- تحسين حفظ الخلفية ومشاركتها') if locale.startswith('ar') else ("What's New in Version "+VNAME+"\n- Fixed the app launch crash on iPad\n- The app now opens faster, without waiting\n- Improved saving and sharing wallpapers")
               call('PATCH',f"/v1/appStoreVersionLocalizations/{l['id']}",{'data':{'type':'appStoreVersionLocalizations','id':l['id'],'attributes':patch}})
               print('LOC patched',locale,sorted(patch))
               sets=all_(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets",limit=50)
@@ -477,10 +477,10 @@ jobs:
           # review notes
           notes=("Pink Wallpapers is a wallpaper app: browse pink wallpapers, preview, save to the photo gallery, and set as wallpaper. "
                  "Audience: anyone who likes pink wallpapers. No account or sign-in is needed; all main features are reachable from the home screen. "
-                 "Free content is open immediately; premium (in-app purchase) removes ads and unlocks all wallpapers, reachable from the premium button in the app. "
+                 "Free content is open immediately; premium (in-app purchase) removes ads and unlocks all wallpapers, reachable from the premium card in Settings. "
                  "External services: Google AdMob for ads (banner placed below the content, never over the wallpaper or buttons; App Tracking Transparency prompt before personalized ads), Firebase Analytics, and Apple In-App Purchase. Subscriptions pinkwallpaper.mo (monthly) and pinkwallpaper.yr (yearly) each unlock the same premium: remove all ads and unlock all wallpapers. "
                  "No regional differences; the app works the same in all territories. No regulated industry content and no protected third-party material; wallpapers are provided by the developer. "
-                 "This update fixes saving wallpapers to the gallery and improves ad placement.")
+                 "Version "+VNAME+" fixes the iPad launch crash reported in the previous review: the splash screen no longer waits for ads/consent/ATT before opening the home screen, and the iOS native ad view was rebuilt with a proper MediaView. Store screenshots were also corrected to remove any price/free wording.")
           rd=call('GET',f'/v1/appStoreVersions/{vid}/appStoreReviewDetail').get('data')
           if rd:
               attrs=dict(rd['attributes']); attrs['notes']=notes
@@ -505,6 +505,11 @@ jobs:
                       print('OLD_SUBMISSION canceled',old['id'])
                   except SystemExit:
                       print('OLD_SUBMISSION cancel failed',old['id'])
+          for _ in range(60):
+              pending=[o for o in all_(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':50}) if o['attributes'].get('state') not in ('COMPLETE',)]
+              print('SUBMISSIONS_PENDING',[(o['id'],o['attributes'].get('state')) for o in pending])
+              if not pending: break
+              time.sleep(10)
           sub=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})['data']
           print('SUBMISSION',sub['id'],sub['attributes'].get('state'))
           item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
