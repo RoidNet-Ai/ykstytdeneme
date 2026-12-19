@@ -1,0 +1,23 @@
+name: Omar 2 ASC key scope (read-only)
+on:
+  push:
+    paths:
+      - '.github/omar2_asc_scope.py'
+      - '.github/workflows/omar2_asc_scope.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Which key sees which apps
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_P8_REVIEWS: ${{ secrets.ASC_KEY_P8_REVIEWS }}
+          ASC_KID: ${{ vars.ASC_KID }}
+          ASC_ISS: ${{ vars.ASC_ISS }}
+        run: python3 .github/omar2_asc_scope.py
