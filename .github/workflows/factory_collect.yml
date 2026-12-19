@@ -17,6 +17,7 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
         run: python3 .github/factory_collect.py
       - uses: actions/upload-artifact@v4
         with:
