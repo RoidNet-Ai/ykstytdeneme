@@ -10,6 +10,7 @@ from google.auth.transport.requests import Request as GReq
 SCOPE = "https://www.googleapis.com/auth/androidpublisher"
 API = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
 WINDOW_DAYS = 30
+ONLY = [p for p in (os.environ.get("REVIEWS_ONLY") or "").split(",") if p]
 
 
 def log(m):
@@ -34,6 +35,8 @@ def get(url):
 
 
 pkgs = [p.strip() for p in open(".github/omar2_reviews_apps.txt").read().split() if p.strip()]
+if ONLY:
+    pkgs = ONLY
 names = {}
 try:
     names = json.load(open(".github/omar2_reviews_names.json"))
@@ -60,7 +63,7 @@ for i, pkg in enumerate(pkgs):
             ts = 0.0
         dev = next((c.get("developerComment") for c in cmts if c.get("developerComment")), None)
         answered = dev is not None
-        rows.append(dict(text=(user.get("text") or "")[:600], stars=user.get("starRating"),
+        rows.append(dict(rid=rv.get("reviewId"), text=(user.get("text") or "")[:600], stars=user.get("starRating"),
                          at=int(ts), answered=answered,
                          reply=((dev or {}).get("text") or "")[:800] or None,
                          replied_at=int(((dev or {}).get("lastModified") or {}).get("seconds") or 0) or None,
