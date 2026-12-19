@@ -316,7 +316,6 @@ def apply_fixes():
                  "state": "DRAFT",
                  "targeting": {"acquisitionRule": {"scope": {"thisSubscription": {}}}},
                  "regionalConfigs": [{"regionCode": r, "newSubscriberAvailability": True} for r in regions if r != "ET"],
-                 "otherRegionsConfig": {"newSubscriberAvailability": True},
                  "phases": [{"duration": "P1W", "recurrenceCount": 1,
                              "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions if r != "ET"],
                              "otherRegionsConfig": {"free": {}}}]}
