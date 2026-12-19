@@ -56,6 +56,15 @@ allapps=[]; url=f"{base}/apps?limit=200&fields[apps]=bundleId,name"
 while url:
     s,d=http("GET",url,AH); allapps+=d.get("data",[]); url=(d.get("links") or {}).get("next")
 print("APPLE total",len(allapps))
+for a in allapps:
+    if a["attributes"].get("bundleId")=="com.medicalcosmeticskw.commerce":
+        s,d=http("GET",f"{base}/apps/{a['id']}/appStoreVersions?limit=1",AH)
+        v=d["data"][0]
+        s2,d2=http("GET",f"{base}/appStoreVersions/{v['id']}/appStoreVersionLocalizations?limit=50",AH)
+        for loc in d2.get("data",[]):
+            if "medicalcosmeticskw" not in (loc["attributes"].get("marketingUrl") or ""):
+                s3,d3=http("PATCH",f"{base}/appStoreVersionLocalizations/{loc['id']}",AH,{"data":{"type":"appStoreVersionLocalizations","id":loc["id"],"attributes":{"marketingUrl":"https://medicalcosmeticskw.com/en/"}}})
+                print("APPLE_RESTORE",loc["attributes"].get("locale"),s3)
 EDITABLE={"PREPARE_FOR_SUBMISSION","DEVELOPER_REJECTED","REJECTED","METADATA_REJECTED","INVALID_BINARY"}
 for a in allapps:
     aid=a["id"]; bundle=a["attributes"].get("bundleId"); name=a["attributes"].get("name")
@@ -102,14 +111,14 @@ for pkg in sorted(pkgs):
     try:
         sd,det=http("GET",f"{b}/edits/{eid}/details",PH)
         cw=(det or {}).get("contactWebsite") if sd==200 else None
-        if sd==200 and not ok(cw):
+        if sd==200 and not ok(cw) and "godoctory" not in pkg:
             print("PLAY_BAD",pkg,"details contactWebsite=",cw,"email=",(det or {}).get("contactEmail"))
             det["contactWebsite"]=SITE
             sp,dp=http("PUT",f"{b}/edits/{eid}/details",PH,det)
             print("PLAY_FIX",pkg,sp,str(dp)[:250] if sp!=200 else "")
             if sp==200: fixed.append("details")
         if fixed:
-            sc,dc=http("POST",f"{b}/edits/{eid}:commit?changesNotSentForReview=true",PH,{})
+            sc,dc=http("POST",f"{b}/edits/{eid}:commit",PH,{})
             print("PLAY_COMMIT",pkg,sc,fixed, str(dc)[:250] if sc!=200 else "")
     finally:
         http("DELETE",f"{b}/edits/{eid}",PH)
