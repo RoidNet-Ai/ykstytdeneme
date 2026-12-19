@@ -1161,3 +1161,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# icons + per-app admob split (2026-12-20)
