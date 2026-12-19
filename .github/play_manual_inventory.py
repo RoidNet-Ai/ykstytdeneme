@@ -14,6 +14,7 @@ Modes:
 Secrets from CI env only, never printed.
 """
 import argparse, csv, io, json, os, sys
+import concurrent.futures as cf
 from pathlib import Path
 
 EXCLUDE = {"ttccoatings", "wassel.delivery.order", "wassel.delivery.order.admin"}
@@ -144,7 +145,7 @@ def main():
     apps = worked(); s = session()
     print("WORKED_APPS", len(apps), "EXCLUDED_SUSPECT_CLIENT", sorted(EXCLUDE))
     if args.mode == "audit":
-        rows = [audit_one(s, slug, pkg) for slug, pkg in apps]
+        rows = list(cf.ThreadPoolExecutor(8).map(lambda a: audit_one(session(), a[0], a[1]), apps))
         for r in rows: print("ROW", json.dumps(r, ensure_ascii=False))
         ex = [r for r in rows if r.get("exists")]
         print("SUMMARY", json.dumps({
@@ -164,7 +165,7 @@ def main():
             "otp_zero": [r["slug"] for r in ex if r.get("otp") == 0],
         }, ensure_ascii=False))
     else:
-        rows = [apply_contact(s, slug, pkg) for slug, pkg in apps]
+        rows = list(cf.ThreadPoolExecutor(8).map(lambda a: apply_contact(session(), a[0], a[1]), apps))
         for r in rows: print("CONTACT", json.dumps(r, ensure_ascii=False))
         ds_slugs = [x.strip() for x in os.environ.get("DS_SLUGS", "").split(",") if x.strip()]
         by_slug = dict(apps)
