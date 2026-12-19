@@ -1122,9 +1122,18 @@ def main():
                 _at = _a.get("attributes") or {}
                 names[str(_a.get("id"))] = _at.get("name") or _at.get("bundleId") or ""
             top = [kv for kv in sorted(off_map.items(), key=lambda kv: -kv[1]) if kv[1] > 0][:5]
-            _note += (" · أعلى معرّفات مو باللوحة: " +
-                      " ، ".join((names.get(k) or k) + " (" + k + ") " + str(round(v, 2))
-                                 for k, v in top))
+            _bits = []
+            for k, v in top:
+                _seen = "?"
+                if apple and apple.get("H"):
+                    s7, d7 = http("GET", f"{ASC}/apps/{k}", apple["H"])
+                    if s7 == 200 and d7 and d7.get("data"):
+                        _at7 = d7["data"].get("attributes") or {}
+                        _seen = "مقروء " + str(_at7.get("name") or _at7.get("bundleId") or "")
+                    else:
+                        _seen = f"ما انقرأ ({s7})"
+                _bits.append((names.get(k) or k) + " (" + k + ") " + str(round(v, 2)) + " · " + _seen)
+            _note += " · أعلى معرّفات مو باللوحة: " + " ، ".join(_bits)
         vrow("apple_proceeds", "إيراد آبل (الأيام المقروءة)", _b, _s2,
              f"إعادة قراءة {okd} تقرير مبيعات يومي من App Store Connect", note=_note)
     except Exception as e:
@@ -1161,4 +1170,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-# icons + per-app admob split (2026-12-20)
