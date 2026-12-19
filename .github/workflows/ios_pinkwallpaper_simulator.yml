@@ -1,0 +1,192 @@
+name: iOS pinkwallpaper simulator (launch/flow)
+
+# Real-app launch proof for RoidNet-Projects/pinkwallpaper on iPad and
+# iPhone simulators. The pinkwallpaper org cannot start macOS runners
+# (billing), so this host checks the app out (repo is temporarily
+# public during the check) and runs it here.
+# Builds release for the simulator (profile fallback only if the
+# toolchain refuses release simulator builds), clean-installs, and
+# cold-launches three times per device with screenshots, process
+# state, crash reports and device logs. No signing, no store upload.
+on:
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: 'pinkwallpaper branch or SHA to test'
+        required: true
+        default: 'main'
+      flow_test:
+        description: 'Also run the in-app flow integration test'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['true', 'false']
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    name: Launch on ${{ matrix.device }} simulator
+    runs-on: macos-26
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [ipad, iphone]
+    defaults:
+      run:
+        working-directory: pink
+    steps:
+      - name: Checkout pinkwallpaper (public)
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/pinkwallpaper
+          ref: ${{ inputs.app_ref }}
+          path: pink
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.1'
+          channel: 'stable'
+          cache: true
+
+      - name: Toolchain and resolved dependencies
+        run: |
+          git log -1 --oneline
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version || true
+          flutter --version
+          flutter pub get
+          grep -A 5 '^  google_mobile_ads:' pubspec.lock || true
+          grep -A 5 '^  firebase_core:' pubspec.lock || true
+          git diff --stat pubspec.lock || true
+
+      - name: Boot ${{ matrix.device }} simulator
+        id: sim
+        run: |
+          xcrun simctl list devices available | head -n 80
+          UDID=$(python3 - <<'PY'
+          import json, subprocess, sys
+          kind = "${{ matrix.device }}"
+          data = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "-j"]))
+          candidates = []
+          for runtime, devices in data["devices"].items():
+              if "iOS" not in runtime:
+                  continue
+              for d in devices:
+                  if not d.get("isAvailable"):
+                      continue
+                  name = d["name"]
+                  if kind == "ipad" and "iPad" in name:
+                      exact = 1 if "iPad Air 11-inch (M3)" in name else 0
+                      candidates.append((exact, runtime, name, d["udid"]))
+                  if kind == "iphone" and "iPhone" in name:
+                      candidates.append((0, runtime, name, d["udid"]))
+          candidates.sort()
+          if not candidates:
+              sys.exit("no simulator candidate")
+          print("CHOSEN", candidates[-1][2], candidates[-1][1], file=sys.stderr)
+          print(candidates[-1][3])
+          PY
+          )
+          echo "Booting ${{ matrix.device }} simulator $UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Build simulator app (release, profile fallback)
+        id: build
+        run: |
+          set +e
+          flutter build ios --simulator --release --no-codesign 2>&1 | tee build-release.log
+          STATUS=${PIPESTATUS[0]}
+          set -e
+          if [ "$STATUS" -ne 0 ]; then
+            echo "Release simulator build refused (exit $STATUS); falling back to profile."
+            flutter build ios --simulator --profile --no-codesign 2>&1 | tee build-profile.log
+            echo "mode=profile" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=release" >> "$GITHUB_OUTPUT"
+          fi
+          APP=$(find build/ios/iphonesimulator -maxdepth 2 -name 'Runner.app' | head -1)
+          echo "APP=$APP"
+          test -n "$APP"
+          echo "app=$APP" >> "$GITHUB_OUTPUT"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist" || true
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist" || true
+          ls "$APP" | head -n 40
+          test -f "$APP/PrivacyInfo.xcprivacy" && echo "PrivacyInfo.xcprivacy present in app bundle" || echo "PrivacyInfo.xcprivacy MISSING from app bundle"
+
+      - name: Clean install and cold-launch three times
+        run: |
+          UDID="${{ steps.sim.outputs.udid }}"
+          APP="${{ steps.build.outputs.app }}"
+          BUNDLE="com.roidnet.pinkwallpaper"
+          mkdir -p sim-out
+          touch sim-out/marker
+          xcrun simctl uninstall "$UDID" "$BUNDLE" || true
+          xcrun simctl install "$UDID" "$APP"
+          echo "installed clean"
+          FAIL=0
+          for i in 1 2 3; do
+            xcrun simctl terminate "$UDID" "$BUNDLE" || true
+            sleep 2
+            echo "=== cold launch $i ==="
+            xcrun simctl launch "$UDID" "$BUNDLE" | tee "sim-out/launch-$i.txt" || FAIL=1
+            sleep 20
+            xcrun simctl io "$UDID" screenshot "sim-out/${{ matrix.device }}-launch-$i.png" || true
+            echo "--- launchctl (app process) after launch $i ---"
+            xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -i "pinkwallpaper" | tee "sim-out/process-$i.txt" || true
+            if grep -Eq '^[0-9]+[[:space:]]' "sim-out/process-$i.txt"; then
+              echo "launch $i: process alive"
+            else
+              echo "launch $i: PROCESS NOT ALIVE (crashed or exited)"
+              FAIL=1
+            fi
+          done
+          echo "--- crash reports newer than marker ---"
+          find "$HOME/Library/Logs/DiagnosticReports" \
+               "$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Logs/CrashReporter" \
+               -type f -newer sim-out/marker 2>/dev/null | tee sim-out/crash-files.txt || true
+          while IFS= read -r f; do
+            [ -n "$f" ] || continue
+            echo "===== $f ====="
+            head -n 120 "$f" || true
+            cp "$f" "sim-out/" 2>/dev/null || true
+          done < sim-out/crash-files.txt
+          echo "--- recent device log (Runner, last 5m) ---"
+          xcrun simctl spawn "$UDID" log show --last 5m \
+            --predicate 'process == "Runner"' --style compact 2>/dev/null \
+            | tail -n 200 | tee sim-out/device-log.txt || true
+          if [ -s sim-out/crash-files.txt ]; then
+            echo "CRASH REPORTS FOUND"
+            FAIL=1
+          fi
+          exit $FAIL
+
+      - name: In-app flow integration test (profile)
+        if: ${{ inputs.flow_test == 'true' }}
+        timeout-minutes: 30
+        run: >-
+          flutter test integration_test/launch_flow_test.dart
+          -d ${{ steps.sim.outputs.udid }} --profile
+
+      - name: Final screenshot
+        if: always()
+        run: |
+          mkdir -p sim-out
+          xcrun simctl io "${{ steps.sim.outputs.udid }}" screenshot "sim-out/${{ matrix.device }}-final.png" || true
+          ls -la sim-out || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-simulator-${{ matrix.device }}
+          path: pink/sim-out/
+          if-no-files-found: warn
