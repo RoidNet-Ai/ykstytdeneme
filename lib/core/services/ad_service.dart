@@ -7,6 +7,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../l10n/strings.dart';
 import '../store/progress_store.dart';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config/ad_config.dart';
@@ -140,24 +141,27 @@ class AdService {
   }
 
   static void _loadAndShowConsentForm(Completer<void> completer) {
-    ConsentForm.loadConsentForm((ConsentForm consentForm) async {
-      final status = await ConsentInformation.instance.getConsentStatus();
-      if (status == ConsentStatus.required) {
-        consentForm.show((FormError? formError) {
-          if (formError != null) {
-            debugPrint('Consent form error: ${formError.message}');
-          }
-          _loadAndShowConsentForm(completer);
-        });
-      } else {
+    ConsentForm.loadConsentForm(
+      (ConsentForm consentForm) async {
+        final status = await ConsentInformation.instance.getConsentStatus();
+        if (status == ConsentStatus.required) {
+          consentForm.show((FormError? formError) {
+            if (formError != null) {
+              debugPrint('Consent form error: ${formError.message}');
+            }
+            _loadAndShowConsentForm(completer);
+          });
+        } else {
           await _initializeAds(0);
+          completer.complete();
+        }
+      },
+      (FormError formError) async {
+        debugPrint('Consent form load failed: ${formError.message}');
+        await _initializeAds(0);
         completer.complete();
-      }
-    }, (FormError formError) async {
-      debugPrint('Consent form load failed: ${formError.message}');
-      await _initializeAds(0);
-      completer.complete();
-    });
+      },
+    );
   }
 
   /// Whether the user must be offered a privacy options entry (settings).
@@ -174,26 +178,33 @@ class AdService {
 
   /// Re-show the consent form so the user can change their choice.
   static void showConsentRevocationForm(BuildContext context) {
-    ConsentForm.loadConsentForm((ConsentForm consentForm) {
-      consentForm.show((FormError? formError) {
-        if (formError != null) {
-          debugPrint('Revocation form show error: ${formError.message}');
-        }
-      });
-    }, (FormError formError) {
-      debugPrint('Revocation form load error: ${formError.message}');
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-            content: Text(S(AppScope.of(context).lang).t('gizlilik_yuklenemedi'))),
-      );
-    });
+    ConsentForm.loadConsentForm(
+      (ConsentForm consentForm) {
+        consentForm.show((FormError? formError) {
+          if (formError != null) {
+            debugPrint('Revocation form show error: ${formError.message}');
+          }
+        });
+      },
+      (FormError formError) {
+        debugPrint('Revocation form load error: ${formError.message}');
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              S(AppScope.of(context).lang).t('gizlilik_yuklenemedi'),
+            ),
+          ),
+        );
+      },
+    );
   }
 
   static Future<bool> isPremiumUser() async {
     if (_isPremiumCacheLoaded) return _isPremiumCached;
     try {
       final prefs = await SharedPreferences.getInstance();
-      _isPremiumCached = (prefs.getBool(IAPConfig.premiumStatusKey) ?? false) ||
+      _isPremiumCached =
+          (prefs.getBool(IAPConfig.premiumStatusKey) ?? false) ||
           (prefs.getBool(IAPConfig.noAdsStatusKey) ?? false);
       _isPremiumCacheLoaded = true;
       return _isPremiumCached;
@@ -278,11 +289,13 @@ class AdService {
 
   static void _loadInterstitial() async {
     if (await isPremiumUser()) return;
-    if (AdConfig.interstitialAdUnitId.isEmpty) return;
+    final unitId = AdConfig.interstitialAdUnitId;
+    // Null means this build has no real unit: the placement is off, not a test ad.
+    if (unitId == null) return;
     if (_isInterstitialLoading || _interstitial != null) return;
     _isInterstitialLoading = true;
     InterstitialAd.load(
-      adUnitId: AdConfig.interstitialAdUnitId,
+      adUnitId: unitId,
       request: const AdRequest(nonPersonalizedAds: true),
       adLoadCallback: InterstitialAdLoadCallback(
         onAdLoaded: (ad) {
@@ -295,9 +308,10 @@ class AdService {
           _interstitial = null;
           debugPrint('Interstitial failed: $error');
           Future.delayed(
-              Duration(seconds: _interstitialRetryDelay), _loadInterstitial);
-          _interstitialRetryDelay =
-              (_interstitialRetryDelay * 2).clamp(2, 64);
+            Duration(seconds: _interstitialRetryDelay),
+            _loadInterstitial,
+          );
+          _interstitialRetryDelay = (_interstitialRetryDelay * 2).clamp(2, 64);
         },
       ),
     );
@@ -305,10 +319,12 @@ class AdService {
 
   static void _loadRewarded() async {
     if (await isPremiumUser()) return;
+    final unitId = AdConfig.rewardedAdUnitId;
+    if (unitId == null) return;
     if (_isRewardedLoading || _rewarded != null) return;
     _isRewardedLoading = true;
     RewardedAd.load(
-      adUnitId: AdConfig.rewardedAdUnitId,
+      adUnitId: unitId,
       request: const AdRequest(nonPersonalizedAds: true),
       rewardedAdLoadCallback: RewardedAdLoadCallback(
         onAdLoaded: (ad) {
@@ -320,8 +336,7 @@ class AdService {
           _isRewardedLoading = false;
           _rewarded = null;
           debugPrint('Rewarded failed: $error');
-          Future.delayed(
-              Duration(seconds: _rewardedRetryDelay), _loadRewarded);
+          Future.delayed(Duration(seconds: _rewardedRetryDelay), _loadRewarded);
           _rewardedRetryDelay = (_rewardedRetryDelay * 2).clamp(2, 64);
         },
       ),
@@ -330,11 +345,12 @@ class AdService {
 
   static void _loadAppOpen() async {
     if (await isPremiumUser()) return;
-    if (AdConfig.appOpenAdUnitId.isEmpty) return;
+    final unitId = AdConfig.appOpenAdUnitId;
+    if (unitId == null) return;
     if (_isAppOpenLoading || _appOpen != null) return;
     _isAppOpenLoading = true;
     AppOpenAd.load(
-      adUnitId: AdConfig.appOpenAdUnitId,
+      adUnitId: unitId,
       request: const AdRequest(nonPersonalizedAds: true),
       adLoadCallback: AppOpenAdLoadCallback(
         onAdLoaded: (ad) {
@@ -373,9 +389,9 @@ class AdService {
             const Duration(seconds: 30)) {
       return;
     }
-    final expired = _appOpenLoadTime != null &&
-        DateTime.now().difference(_appOpenLoadTime!) >
-            const Duration(hours: 4);
+    final expired =
+        _appOpenLoadTime != null &&
+        DateTime.now().difference(_appOpenLoadTime!) > const Duration(hours: 4);
     if (_appOpen != null && !expired) {
       _isAdShowing = true;
       _appOpen!.fullScreenContentCallback = FullScreenContentCallback(

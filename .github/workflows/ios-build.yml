@@ -97,6 +97,35 @@ jobs:
           if [ -n "$ADMOB_APP_ID_IOS" ]; then sed -i '' "s|^ADMOB_APPLICATION_ID=.*|ADMOB_APPLICATION_ID=$ADMOB_APP_ID_IOS|" ios/Flutter/Release.xcconfig; else echo "::warning::no ADMOB_APP_ID_IOS secret, test app id kept"; fi
           grep ADMOB_APPLICATION_ID ios/Flutter/Release.xcconfig | sed 's|=.*|=<set>|'
       - run: flutter pub get
+      - name: Say which ad placements this build will not have
+        # A release build with an empty ADMOB_* define now shows NO ad for that
+        # placement: no test unit is substituted, because a shipped test creative
+        # earns nothing, looks unbranded and goes unnoticed. The cost of that is a
+        # silent gap, so the build says out loud which define is missing.
+        env:
+          ADMOB_BANNER_ANDROID: ${{ secrets.ADMOB_BANNER_ANDROID }}
+          ADMOB_INTERSTITIAL_ANDROID: ${{ secrets.ADMOB_INTERSTITIAL_ANDROID }}
+          ADMOB_APPOPEN_ANDROID: ${{ secrets.ADMOB_APPOPEN_ANDROID }}
+          ADMOB_REWARDED_ANDROID: ${{ secrets.ADMOB_REWARDED_ANDROID }}
+          ADMOB_NATIVE_ANDROID: ${{ secrets.ADMOB_NATIVE_ANDROID }}
+          ADMOB_BANNER_IOS: ${{ secrets.ADMOB_BANNER_IOS }}
+          ADMOB_INTERSTITIAL_IOS: ${{ secrets.ADMOB_INTERSTITIAL_IOS }}
+          ADMOB_APPOPEN_IOS: ${{ secrets.ADMOB_APPOPEN_IOS }}
+          ADMOB_REWARDED_IOS: ${{ secrets.ADMOB_REWARDED_IOS }}
+          ADMOB_NATIVE_IOS: ${{ secrets.ADMOB_NATIVE_IOS }}
+        run: |
+          missing=0
+          for v in ADMOB_BANNER_ANDROID ADMOB_INTERSTITIAL_ANDROID ADMOB_APPOPEN_ANDROID \
+                   ADMOB_REWARDED_ANDROID ADMOB_NATIVE_ANDROID \
+                   ADMOB_BANNER_IOS ADMOB_INTERSTITIAL_IOS ADMOB_APPOPEN_IOS \
+                   ADMOB_REWARDED_IOS ADMOB_NATIVE_IOS; do
+            if [ -z "${!v}" ]; then
+              echo "::warning title=Ad placement off::$v is empty, so that placement is OFF in this build. No test ad is substituted. Set the secret or accept the gap."
+              missing=$((missing+1))
+            fi
+          done
+          echo "ad defines missing: $missing of 10"
+
       - name: Build ipa
         env:
           RC_IOS_KEY: ${{ secrets.RC_IOS_KEY }}

@@ -42,8 +42,10 @@ class _NativeAdCardState extends State<NativeAdCard> {
   }
 
   void _loadAd() {
+    final unitId = AdConfig.nativeAdUnitId;
+    if (unitId == null) return;
     _ad = NativeAd(
-      adUnitId: AdConfig.nativeAdUnitId,
+      adUnitId: unitId,
       listener: NativeAdListener(
         onAdLoaded: (ad) {
           if (mounted) setState(() => _loaded = true);

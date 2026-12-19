@@ -153,6 +153,35 @@ jobs:
           fi
           echo "::error title=No RevenueCat key::This app reads a RevenueCat key, RC_ANDROID_KEY is empty and no key is built into $KEY_FILE. A release built now would ship a paywall that cannot price anything. Put the app's public key in that file as a built-in constant, or set the secret."
           exit 1
+      - name: Say which ad placements this build will not have
+        # A release build with an empty ADMOB_* define now shows NO ad for that
+        # placement: no test unit is substituted, because a shipped test creative
+        # earns nothing, looks unbranded and goes unnoticed. The cost of that is a
+        # silent gap, so the build says out loud which define is missing.
+        env:
+          ADMOB_BANNER_ANDROID: ${{ secrets.ADMOB_BANNER_ANDROID }}
+          ADMOB_INTERSTITIAL_ANDROID: ${{ secrets.ADMOB_INTERSTITIAL_ANDROID }}
+          ADMOB_APPOPEN_ANDROID: ${{ secrets.ADMOB_APPOPEN_ANDROID }}
+          ADMOB_REWARDED_ANDROID: ${{ secrets.ADMOB_REWARDED_ANDROID }}
+          ADMOB_NATIVE_ANDROID: ${{ secrets.ADMOB_NATIVE_ANDROID }}
+          ADMOB_BANNER_IOS: ${{ secrets.ADMOB_BANNER_IOS }}
+          ADMOB_INTERSTITIAL_IOS: ${{ secrets.ADMOB_INTERSTITIAL_IOS }}
+          ADMOB_APPOPEN_IOS: ${{ secrets.ADMOB_APPOPEN_IOS }}
+          ADMOB_REWARDED_IOS: ${{ secrets.ADMOB_REWARDED_IOS }}
+          ADMOB_NATIVE_IOS: ${{ secrets.ADMOB_NATIVE_IOS }}
+        run: |
+          missing=0
+          for v in ADMOB_BANNER_ANDROID ADMOB_INTERSTITIAL_ANDROID ADMOB_APPOPEN_ANDROID \
+                   ADMOB_REWARDED_ANDROID ADMOB_NATIVE_ANDROID \
+                   ADMOB_BANNER_IOS ADMOB_INTERSTITIAL_IOS ADMOB_APPOPEN_IOS \
+                   ADMOB_REWARDED_IOS ADMOB_NATIVE_IOS; do
+            if [ -z "${!v}" ]; then
+              echo "::warning title=Ad placement off::$v is empty, so that placement is OFF in this build. No test ad is substituted. Set the secret or accept the gap."
+              missing=$((missing+1))
+            fi
+          done
+          echo "ad defines missing: $missing of 10"
+
       - name: Build Release AAB
         if: ${{ github.event.inputs.build_type == 'aab' || github.event.inputs.build_type == 'both' }}
         # RevenueCat public SDK keys come from repo secrets (set by the repo
