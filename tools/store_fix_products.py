@@ -877,6 +877,55 @@ def probe(slug):
                                            "productId")) for d in inc])
 
 
+def equalize(slug, suf):
+    asc = Asc()
+    pkg, _ = APPS[slug]
+    app_id = asc.guard(slug)
+    plan = PLAN[slug]
+    groups = asc.all(f"/v1/apps/{app_id}/subscriptionGroups?limit=50")
+    sub = None
+    for g in groups:
+        for s in asc.all(f"/v1/subscriptionGroups/{g['id']}/subscriptions"
+                         "?limit=50"):
+            if s["attributes"].get("productId") == f"{pkg}.{suf}":
+                sub = s
+    assert sub, suf
+    sid = sub["id"]
+    points = asc.all(f"/v1/subscriptions/{sid}/pricePoints"
+                     "?filter[territory]=USA&limit=200")
+    point = next(pp for pp in points
+                 if pp["attributes"].get("customerPrice") == plan[suf])
+    print("usa point", point["id"], plan[suf])
+    eq = asc.all(f"/v1/subscriptionPricePoints/{point['id']}/equalizations"
+                 "?limit=200&include=territory")
+    print("equalizations", len(eq),
+          [(e["id"], e["attributes"].get("customerPrice"),
+            e["attributes"].get("territory")) for e in eq[:3]])
+    existing = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200"
+                       "&include=territory")
+    print("existing price rows", len(existing))
+    done = 0
+    for e in eq:
+        st, _ = asc.call("POST", "/v1/subscriptionPrices", {"data": {
+            "type": "subscriptionPrices",
+            "attributes": {"preserveCurrentPrice": False},
+            "relationships": {
+                "subscription": {"data": {"type": "subscriptions",
+                                          "id": sid}},
+                "subscriptionPricePoint": {"data": {
+                    "type": "subscriptionPricePoints",
+                    "id": e["id"]}}}}}, quiet=True)
+        if st < 300:
+            done += 1
+        else:
+            print(" price post failed", e["id"], st)
+            FAIL.append(f"equalize {suf} {st}")
+    print("equalized posted", done)
+    total = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200")
+    print("price rows total now", len(total))
+    asc.apple_detail(slug)
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "inspect"
     arg = sys.argv[2] if len(sys.argv) > 2 else "all"
@@ -887,6 +936,9 @@ def main():
         collage(arg)
     elif mode == "invoice":
         invoice()
+    elif mode == "equalize":
+        slug, suf = arg.split(":")
+        equalize(slug, suf)
     elif mode == "probe":
         probe(arg)
     elif mode == "exam":
