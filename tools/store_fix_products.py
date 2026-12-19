@@ -3,7 +3,7 @@
 
 Modes:
   inspect                 read-only detail for collage/invoice/asvab/ielts/ai.math
-  collage <pid|all>       expand Play regions via convertRegionPrices (US price kept)
+  collage <pid|all>       expand Play regions from same-price sibling products (US kept)
   invoice                 add Apple availability to premium_yearly if missing
   exam <asvabprep|ielts>  complete Apple products at documented plan prices,
                           create the two discount products, no review submission
@@ -236,7 +236,7 @@ class Asc:
         groups = self.all(f"/v1/apps/{app_id}/subscriptionGroups?limit=50")
         for g in groups:
             glocs = self.all(
-                f"/v1/subscriptionGroups/{g['id']}/localizations?limit=50")
+                f"/v1/subscriptionGroups/{g['id']}/subscriptionGroupLocalizations?limit=50")
             print(f" group {g['id']} ref="
                   f"{g['attributes'].get('referenceName')} locs="
                   f"{[l['attributes'].get('locale') for l in glocs]}")
@@ -245,10 +245,10 @@ class Asc:
                     "?limit=50"):
                 sid, a = s["id"], s["attributes"]
                 locs = self.all(
-                    f"/v1/subscriptions/{sid}/localizations?limit=50")
+                    f"/v1/subscriptions/{sid}/subscriptionLocalizations?limit=50")
                 usa, rows = self.sub_usa_price(sid)
                 st, av = self.call(
-                    "GET", f"/v1/subscriptions/{sid}/availability",
+                    "GET", f"/v1/subscriptions/{sid}/subscriptionAvailability",
                     quiet=True)
                 terr = []
                 if av.get("data"):
@@ -267,10 +267,10 @@ class Asc:
         for x in self.all(f"/v1/apps/{app_id}/inAppPurchasesV2?limit=50"):
             iid, a = x["id"], x["attributes"]
             locs = self.all(
-                f"/v2/inAppPurchases/{iid}/localizations?limit=50")
+                f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")
             usa, rows = self.iap_usa_price(iid)
             st, av = self.call(
-                "GET", f"/v2/inAppPurchases/{iid}/availability", quiet=True)
+                "GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability", quiet=True)
             terr = []
             if av.get("data"):
                 terr = self.all(
@@ -342,16 +342,6 @@ def inspect():
         print(f"===== {slug} =====")
         asc.apple_detail(slug)
         play.detail(slug)
-    # convertRegionPrices probe (read-only conversion, collage US 1.99)
-    pkg, _ = APPS["collage.arabic"]
-    st, out = play.call(
-        "POST", f"/applications/{pkg}/monetization/convertRegionPrices"
-                "?regionsVersion.version=2026/01",
-        {"price": money_obj("1.99")})
-    conv = (out or {}).get("convertedRegionPrices") or {}
-    print("CONVERT probe http", st, "regions", len(conv),
-          "sample", {k: conv[k] for k in list(conv)[:3]},
-          "other", (out or {}).get("convertedOtherRegionsPrice"))
 
 
 # --------------------------------------------------------------- collage
@@ -371,16 +361,46 @@ def collage(target):
     assert st == 200 and st2 == 200 and len(sub_list) == 4 \
         and len(otp_list) == 2, "collage identity guard"
 
+    # Region prices copied from sibling fleet products at the exact same
+    # US price (174 regions, audited run 50543884323). convertRegionPrices
+    # returned 404 for this package in inspect run 50544582468.
+    SOURCES = {
+        "1.99": ("com.roidnet.mealplan.grocerylist", "sub", "pro_weekly"),
+        "3.99": ("com.roidnet.mealplan.grocerylist", "sub", "pro_monthly"),
+        "19.99": ("com.roidnet.mealplan.grocerylist", "sub", "pro_yearly"),
+        "14.99": ("com.roidnet.mealplan.grocerylist", "sub", "pro_yrdisc"),
+        "39.99": ("com.roidnet.photo.pdf.scan", "otp", "pro_lifetime"),
+        "29.99": ("com.roidnet.home.cleaning.rotation", "otp",
+                  "pro_lifetime_discount"),
+    }
+    cache = {}
+
     def converted(usd):
-        st, out = play.call(
-            "POST", f"{base}/monetization/convertRegionPrices"
-                    "?regionsVersion.version=2026/01",
-            {"price": money_obj(usd)})
-        conv = (out or {}).get("convertedRegionPrices") or {}
-        assert st == 200 and len(conv) > 50, f"convert {usd} {st}"
-        # US price must stay exactly as-is
+        if usd in cache:
+            return cache[usd]
+        spkg, kind, spid = SOURCES[usd]
+        if kind == "sub":
+            st, out = play.call(
+                "GET", f"/applications/{spkg}/subscriptions/{spid}",
+                quiet=True)
+            assert st == 200, f"source {spkg} {spid} {st}"
+            bp = out["basePlans"][0]
+            cfgs = bp.get("regionalConfigs") or []
+            other = bp.get("otherRegionsConfig")
+        else:
+            st, out = play.call(
+                "GET", f"/applications/{spkg}/oneTimeProducts/{spid}",
+                quiet=True)
+            assert st == 200, f"source {spkg} {spid} {st}"
+            po = out["purchaseOptions"][0]
+            cfgs = po.get("regionalPricingAndAvailabilityConfigs") or []
+            other = po.get("newRegionsConfig")
+        conv = {c["regionCode"]: {"price": c["price"]} for c in cfgs}
+        print(f"SOURCE {usd} from {spkg}/{spid} regions={len(conv)}")
+        assert len(conv) >= 174, len(conv)
         assert money_str(conv["US"]["price"]) == usd, conv["US"]
-        return conv, (out or {}).get("convertedOtherRegionsPrice")
+        cache[usd] = (conv, other)
+        return cache[usd]
 
     for sub in sub_list:
         pid = sub["productId"]
@@ -469,7 +489,7 @@ def invoice():
     assert target, "premium_yearly not found"
     sid = target["id"]
     print("invoice premium_yearly", sid, target["attributes"].get("state"))
-    st, av = asc.call("GET", f"/v1/subscriptions/{sid}/availability",
+    st, av = asc.call("GET", f"/v1/subscriptions/{sid}/subscriptionAvailability",
                       quiet=True)
     print(" availability http", st, "present", bool(av.get("data")))
     if not av.get("data"):
@@ -542,7 +562,7 @@ def exam(slug):
     assert len(groups) == 1, f"groups {len(groups)}"
     group_id = groups[0]["id"]
     glocs = {l["attributes"]["locale"] for l in asc.all(
-        f"/v1/subscriptionGroups/{group_id}/localizations?limit=50")}
+        f"/v1/subscriptionGroups/{group_id}/subscriptionGroupLocalizations?limit=50")}
     for locale, name in (("en-US", "Pro"), ("ar-SA", "برو")):
         if locale not in glocs:
             asc.call("POST", "/v1/subscriptionGroupLocalizations", {"data": {
@@ -572,7 +592,7 @@ def exam(slug):
             FAIL.append(f"sub create {suf}")
             continue
         locs = {l["attributes"]["locale"] for l in asc.all(
-            f"/v1/subscriptions/{sid}/localizations?limit=50")}
+            f"/v1/subscriptions/{sid}/subscriptionLocalizations?limit=50")}
         for locale, name, d in (("en-US", NAMES[suf][0], desc[0]),
                                 ("ar-SA", NAMES[suf][1], desc[1])):
             if locale not in locs:
@@ -604,7 +624,7 @@ def exam(slug):
             else:
                 print(" PRICE POINT NOT FOUND", suf, plan[suf])
                 FAIL.append(f"sub price point {suf}")
-        st, av = asc.call("GET", f"/v1/subscriptions/{sid}/availability",
+        st, av = asc.call("GET", f"/v1/subscriptions/{sid}/subscriptionAvailability",
                           quiet=True)
         if not av.get("data"):
             asc.call("POST", "/v1/subscriptionAvailabilities", {"data": {
@@ -641,7 +661,7 @@ def exam(slug):
             FAIL.append(f"iap create {suf}")
             continue
         locs = {l["attributes"]["locale"] for l in asc.all(
-            f"/v2/inAppPurchases/{iid}/localizations?limit=50")}
+            f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")}
         for locale, name, d in (("en-US", NAMES[suf][0], desc[0]),
                                 ("ar-SA", NAMES[suf][1], desc[1])):
             if locale not in locs:
@@ -683,7 +703,7 @@ def exam(slug):
             else:
                 print(" IAP PRICE POINT NOT FOUND", suf, plan[suf])
                 FAIL.append(f"iap price point {suf}")
-        st, av = asc.call("GET", f"/v2/inAppPurchases/{iid}/availability",
+        st, av = asc.call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability",
                           quiet=True)
         if not av.get("data"):
             asc.call("POST", "/v1/inAppPurchaseAvailabilities", {"data": {
