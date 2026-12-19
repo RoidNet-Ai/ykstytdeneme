@@ -50,20 +50,47 @@ if s != 200:
     print("REPORT ERROR", json.dumps(stream, ensure_ascii=False)[:400]); sys.exit(1)
 
 out, total = {}, 0.0
+first = (stream[0] if stream else None)
+print("RAW_FIRST", json.dumps(first, ensure_ascii=False)[:600])
+
+
+def _dims(row):
+    dv = row.get("dimensionValues") or []
+    vals = {}
+    for d in dv:
+        if isinstance(d, dict):
+            vals[(d.get("displayLabel") or "").lower()] = d.get("value") or ""
+        else:
+            vals[str(len(vals))] = str(d)
+    return vals
+
+
 for item in stream:
-    row = (item or {}).get("row") or {}
-    dims = {d.get("displayLabel") or "": (d.get("value") or "") for d in (row.get("dimensionValues") or [])}
-    app_id = next((v for k, v in dims.items() if "app" in k.lower()), "") or ""
-    plat = next((v for k, v in dims.items() if "platform" in k.lower()), "") or ""
-    mv = {m.get("displayLabel") or "": (m.get("microsValue") or m.get("integerValue") or "0")
-          for m in (row.get("metricValues") or [])}
+    if not isinstance(item, dict):
+        continue
+    row = item.get("row") or {}
+    if not isinstance(row, dict):
+        continue
+    dims = _dims(row)
+    app_id = ""
+    plat = ""
+    for k, v in dims.items():
+        if "app" in k:
+            app_id = v
+        if "platform" in k:
+            plat = v
+    mv = {}
+    for m in (row.get("metricValues") or []):
+        if isinstance(m, dict):
+            mv[(m.get("displayLabel") or "").lower()] = m.get("microsValue") or m.get("integerValue") or "0"
     earn = 0.0
     for k, v in mv.items():
-        if "earn" in k.lower():
-            try: earn = float(v) / 1_000_000 if len(str(v)) > 6 else float(v)
-            except Exception: earn = 0.0
-    key = plat.upper()
-    key = "Android" if "ANDROID" in key else ("iOS" if "IOS" in key else (plat or "Unknown"))
+        if "earn" in k:
+            try:
+                earn = float(v) / 1_000_000
+            except Exception:
+                earn = 0.0
+    key = "Android" if "ANDROID" in plat.upper() else ("iOS" if "IOS" in plat.upper() else (plat or "Unknown"))
     out.setdefault(app_id, {}).setdefault(key, 0.0)
     out[app_id][key] += earn
     total += earn
