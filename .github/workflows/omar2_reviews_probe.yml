@@ -1,6 +1,11 @@
 name: Omar 2 reviews probe (read-only)
 on:
   workflow_dispatch:
+    inputs:
+      reply:
+        description: "set 1 to post the prepared App Store replies"
+        required: false
+        default: "0"
 permissions:
   contents: read
 jobs:
@@ -15,6 +20,7 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8_REVIEWS }}
           ASC_KEY_ID: MJ4882GP4B
           OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+          REPLY: ${{ inputs.reply || '0' }}
         run: |
           if [ -z "$ASC_KEY_P8" ]; then echo "ASC_KEY_P8_REVIEWS: EMPTY"; exit 0; fi
           echo "ASC_KEY_P8_REVIEWS: present (${#ASC_KEY_P8} chars)"

@@ -187,3 +187,32 @@ try:
     print("APPLE_REVIEWS_ENC", _b64.b64encode(_enc.encode()).decode())
 except Exception as _e:
     print("APPLE_REVIEWS_ENC failed", repr(_e)[:200])
+
+# ---------- App Store replies (opt-in: REPLY=1) ----------
+if _os.environ.get("REPLY") == "1":
+    _REPLIES = {
+        "00000180-4cc5-3e03-4235-2d9800000000":
+            "الله يعطيك العافية على كلامك. إذا في خلفية معينة تحب نشوفها أو نوع صور تفضله، اكتبه لنا وبناخذه بعين الاعتبار.",
+        "00000180-4cc5-3e02-4d86-e4a600000000":
+            "آسفين إن الخلفيات ما طلعت بالدقة اللي توقعتها. بنفحص دقة الصور اللي بتنزل على الجهاز، وبنكتب هنا إذا احتجنا تفصيل عن الجهاز والإصدار.",
+        "00000193-0de8-2703-543c-8d6b00000000":
+            "Danke für die Rückmeldung. Dass die App bei dir immer wieder abstürzt, ist nicht in Ordnung – wir prüfen das auf der aktuellen Version und melden uns hier, wenn wir mehr Details brauchen.",
+        "00000193-0ca1-a703-43d8-19aa00000000":
+            "Grazie per avercelo scritto. Che l'app si chiuda dopo pochi secondi non va bene: stiamo verificando la chiusura sull'ultima versione e ti rispondiamo qui se ci serve un dettaglio.",
+        "00000192-f38d-7303-77fc-cfbe00000000":
+            "شكراً لك، ويسعدنا أن المصحف وصل معك بهالشكل. أي ملاحظة على التلاوة أو البحث، احنا هون.",
+    }
+    for _rid, _txt in _REPLIES.items():
+        _body = json.dumps({"data": {"type": "customerReviewResponses",
+                                     "attributes": {"responseBody": _txt},
+                                     "relationships": {"review": {"data": {"type": "customerReviews", "id": _rid}}}}})
+        _req = urllib.request.Request(ASC + "/customerReviewResponses", data=_body.encode(),
+                                      headers={**AH, "Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(_req, timeout=60) as _r:
+                _raw = _r.read().decode()
+                print("REPLY", _rid, "->", _r.status, _raw[:200])
+        except urllib.error.HTTPError as _e:
+            print("REPLY", _rid, "->", _e.code, _e.read().decode()[:400])
+        except Exception as _e:
+            print("REPLY", _rid, "-> ERR", repr(_e)[:200])
