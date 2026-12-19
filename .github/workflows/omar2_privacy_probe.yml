@@ -1,0 +1,17 @@
+name: Omar 2 privacy link probe (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/omar2_privacy_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: privacy
+          path: privacy.json
+          retention-days: 2
