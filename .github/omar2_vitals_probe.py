@@ -9,7 +9,7 @@ from google.auth.transport.requests import Request as GReq
 
 SCOPE = "https://www.googleapis.com/auth/playdeveloperreporting"
 BASE = "https://playdeveloperreporting.googleapis.com/v1beta1"
-APPS = [p.strip() for p in (os.environ.get("VITALS_APPS") or "com.roidnet.invoice").split(",") if p.strip()]
+APPS = [p.strip() for p in (os.environ.get("VITALS_APPS") or "com.roidnet.islamicwallpapers,com.roidnet.azkarAlsabah,com.roidnet.hifzalquranalkareem").split(",") if p.strip()]
 
 creds = service_account.Credentials.from_service_account_info(
     json.loads(os.environ["PLAY_SA_JSON"]), scopes=[SCOPE])
@@ -41,7 +41,7 @@ for pkg in APPS:
             "timelineSpec": {"aggregationPeriod": "DAILY",
                              "startTime": {"year": 2026, "month": 12, "day": 11},
                              "endTime": {"year": 2026, "month": 12, "day": 18}},
-            "dimensions": ["versionCode"],
+            "dimensions": ["versionCode", "apiLevel"],
             "metrics": (["crashRate", "userPerceivedCrashRate", "distinctUsers"]
                         if ms.startswith("crash") else
                         ["anrRate", "userPerceivedAnrRate", "distinctUsers"]),
