@@ -1,0 +1,27 @@
+name: Products bulk audit (all worked apps, read-only)
+# One read-only matrix for every app in .github/factory_apps.json:
+# code product ids + Play + Apple + RevenueCat. Never creates, deletes,
+# reprices, submits, withdraws or publishes anything.
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth
+      - name: Bulk products matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/products_bulk_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: products-bulk-audit
+          path: products_bulk_audit.json
+          retention-days: 3
