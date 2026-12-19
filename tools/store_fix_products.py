@@ -63,6 +63,20 @@ NAMES = {
 }
 PERIODS = {"pro_weekly": "ONE_WEEK", "pro_monthly": "ONE_MONTH",
            "pro_yearly": "ONE_YEAR", "pro_yearly_discount": "ONE_YEAR"}
+EXTRA_LOCALE = {
+    "asvabprep": ("es-MX", {
+        "pro_weekly": "Pro Semanal", "pro_monthly": "Pro Mensual",
+        "pro_yearly": "Pro Anual", "pro_lifetime": "Pro de por vida",
+        "pro_yearly_discount": "Oferta Pro Anual",
+        "pro_lifetime_discount": "Oferta Pro de por vida"},
+        "Todas las secciones ASVAB abiertas. Sin anuncios."),
+    "ielts": ("tr", {
+        "pro_weekly": "Pro Haftalık", "pro_monthly": "Pro Aylık",
+        "pro_yearly": "Pro Yıllık", "pro_lifetime": "Pro Ömür Boyu",
+        "pro_yearly_discount": "Pro Yıllık Teklif",
+        "pro_lifetime_discount": "Pro Ömür Boyu Teklif"},
+        "Tüm IELTS becerileri ve denemeleri açık. Reklamsız."),
+}
 REVIEW_IMG = {
     "asvabprep": ("asvabprep",
                   "fastlane/metadata/android/en-US/images/"
@@ -563,7 +577,9 @@ def exam(slug):
     group_id = groups[0]["id"]
     glocs = {l["attributes"]["locale"] for l in asc.all(
         f"/v1/subscriptionGroups/{group_id}/subscriptionGroupLocalizations?limit=50")}
-    for locale, name in (("en-US", "Pro"), ("ar-SA", "برو")):
+    extra_locale, extra_names, extra_desc = EXTRA_LOCALE[slug]
+    for locale, name in (("en-US", "Pro"), ("ar-SA", "برو"),
+                         (extra_locale, "Pro")):
         if locale not in glocs:
             asc.call("POST", "/v1/subscriptionGroupLocalizations", {"data": {
                 "type": "subscriptionGroupLocalizations",
@@ -594,7 +610,9 @@ def exam(slug):
         locs = {l["attributes"]["locale"] for l in asc.all(
             f"/v1/subscriptions/{sid}/subscriptionLocalizations?limit=50")}
         for locale, name, d in (("en-US", NAMES[suf][0], desc[0]),
-                                ("ar-SA", NAMES[suf][1], desc[1])):
+                                ("ar-SA", NAMES[suf][1], desc[1]),
+                                (extra_locale, extra_names[suf],
+                                 extra_desc)):
             if locale not in locs:
                 asc.call("POST", "/v1/subscriptionLocalizations", {"data": {
                     "type": "subscriptionLocalizations",
@@ -636,6 +654,22 @@ def exam(slug):
                     "availableTerritories": {"data": [
                         {"type": "territories", "id": t}
                         for t in terr]}}}})
+        else:
+            cur = asc.all(f"/v1/subscriptionAvailabilities/"
+                          f"{av['data']['id']}/availableTerritories"
+                          "?limit=200")
+            print(" sub avail territories", suf, len(cur))
+            if len(cur) < len(terr):
+                asc.call("PATCH",
+                         f"/v1/subscriptionAvailabilities/{av['data']['id']}",
+                         {"data": {
+                             "type": "subscriptionAvailabilities",
+                             "id": av["data"]["id"],
+                             "attributes": {
+                                 "availableInNewTerritories": True},
+                             "relationships": {"availableTerritories": {
+                                 "data": [{"type": "territories", "id": t}
+                                          for t in terr]}}}})
         upload_shot(asc, "subscriptionAppStoreReviewScreenshots",
                     "subscription", "subscriptions", sid, img,
                     f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
@@ -663,7 +697,9 @@ def exam(slug):
         locs = {l["attributes"]["locale"] for l in asc.all(
             f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")}
         for locale, name, d in (("en-US", NAMES[suf][0], desc[0]),
-                                ("ar-SA", NAMES[suf][1], desc[1])):
+                                ("ar-SA", NAMES[suf][1], desc[1]),
+                                (extra_locale, extra_names[suf],
+                                 extra_desc)):
             if locale not in locs:
                 asc.call("POST", "/v1/inAppPurchaseLocalizations", {"data": {
                     "type": "inAppPurchaseLocalizations",
@@ -715,6 +751,22 @@ def exam(slug):
                     "availableTerritories": {"data": [
                         {"type": "territories", "id": t}
                         for t in terr]}}}})
+        else:
+            cur = asc.all(f"/v1/inAppPurchaseAvailabilities/"
+                          f"{av['data']['id']}/availableTerritories"
+                          "?limit=200")
+            print(" iap avail territories", suf, len(cur))
+            if len(cur) < len(terr):
+                asc.call("PATCH",
+                         f"/v1/inAppPurchaseAvailabilities/{av['data']['id']}",
+                         {"data": {
+                             "type": "inAppPurchaseAvailabilities",
+                             "id": av["data"]["id"],
+                             "attributes": {
+                                 "availableInNewTerritories": True},
+                             "relationships": {"availableTerritories": {
+                                 "data": [{"type": "territories", "id": t}
+                                          for t in terr]}}}})
         upload_shot(asc, "inAppPurchaseAppStoreReviewScreenshots",
                     "inAppPurchaseV2", "inAppPurchases", iid, img,
                     f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
