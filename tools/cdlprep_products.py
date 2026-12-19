@@ -166,6 +166,26 @@ def asc_describe(token, label="ASC"):
     print(label, "REVIEW_SUBMISSIONS", st,
           [(s["id"], s["attributes"].get("state"), s["attributes"].get("platform"))
            for s in subs.get("data", [])])
+    st, av = http("GET", f"{ASC_BASE}/v1/apps/{aid}/appAvailabilityV2"
+                  "?include=territoryAvailabilities", token)
+    if st < 400 and av.get("data"):
+        rel = (av["data"].get("relationships") or {}).get("territoryAvailabilities") or {}
+        tids = [t.get("id") for t in (rel.get("data") or [])]
+        inc_av = {i["id"]: i["attributes"] for i in av.get("included", [])
+                  if i["type"] == "territoryAvailabilities"}
+        avail_yes = [t for t in tids if inc_av.get(t, {}).get("available")]
+        print(label, "APP_AVAILABILITY", st, "territories", len(tids),
+              "available", len(avail_yes), avail_yes[:20],
+              av["data"].get("attributes"))
+    else:
+        print(label, "APP_AVAILABILITY", st, bool(av.get("data")))
+    for sub_id in [s["id"] for s in subs.get("data", [])]:
+        items, _ = asc_all(token, f"/v1/reviewSubmissions/{sub_id}/items?limit=50")
+        print(label, "REVIEW_ITEMS", sub_id,
+              [(i["id"], i["attributes"].get("state"),
+                {k: ((v or {}).get("data") or {}).get("id")
+                 for k, v in (i.get("relationships") or {}).items()
+                 if (v or {}).get("data")}) for i in items])
     groups, _ = asc_all(token, f"/v1/apps/{aid}/subscriptionGroups?limit=50")
     for g in groups:
         print(label, "SUB_GROUP", g["id"], g["attributes"].get("referenceName"))
@@ -199,9 +219,13 @@ def asc_describe(token, label="ASC"):
         st, avail = http("GET", f"{ASC_BASE}/v2/inAppPurchases/{p['id']}/inAppPurchaseAvailability"
                          "?include=availableTerritories", token)
         terr_count = None
+        terr_ids = []
         if st < 400 and avail.get("data"):
             rel = (avail["data"].get("relationships") or {}).get("availableTerritories") or {}
-            terr_count = len(rel.get("data") or [])
+            terr_ids = [t.get("id") for t in (rel.get("data") or [])]
+            terr_count = len(terr_ids)
+            print(label, "IAP_TERRITORIES", a.get("productId"), terr_ids,
+                  "newTerritories", avail["data"].get("attributes"))
         st2, shot = http("GET", f"{ASC_BASE}/v2/inAppPurchases/{p['id']}/appStoreReviewScreenshot", token)
         print(label, "IAP", a.get("productId"), p["id"], a.get("state"),
               a.get("inAppPurchaseType"), "name", a.get("name"),
