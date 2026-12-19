@@ -58,9 +58,12 @@ for i, pkg in enumerate(pkgs):
             ts = float(ts or 0)
         except Exception:
             ts = 0.0
-        answered = any(c.get("developerComment") for c in cmts)
+        dev = next((c.get("developerComment") for c in cmts if c.get("developerComment")), None)
+        answered = dev is not None
         rows.append(dict(text=(user.get("text") or "")[:600], stars=user.get("starRating"),
                          at=int(ts), answered=answered,
+                         reply=((dev or {}).get("text") or "")[:800] or None,
+                         replied_at=int(((dev or {}).get("lastModified") or {}).get("seconds") or 0) or None,
                          lang=user.get("reviewerLanguage"), version=user.get("appVersionName")))
     if not rows:
         continue
