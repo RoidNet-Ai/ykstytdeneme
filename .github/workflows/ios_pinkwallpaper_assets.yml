@@ -143,11 +143,6 @@ jobs:
             swipe_up; shot "$LOC/grid2"; swipe_up; shot "$LOC/grid3"
             tap_bottom 2; sleep 3; shot "$LOC/settings"
             adb shell input swipe $((W/2)) $((H*70/100)) $((W/2)) $((H*45/100)) 450; sleep 2; shot "$LOC/settings2"
-            # deeper scroll: the settings rows below "Our Channel" (no offer/premium rows in frame)
-            adb shell input swipe $((W/2)) $((H*70/100)) $((W/2)) $((H*45/100)) 450; sleep 2; shot "$LOC/settings3"
-            # back to the top of the list so the language row is on screen again
-            adb shell input swipe $((W/2)) $((H*45/100)) $((W/2)) $((H*70/100)) 450; sleep 1
-            adb shell input swipe $((W/2)) $((H*45/100)) $((W/2)) $((H*70/100)) 450; sleep 1
             if ! tap_text "$LANGLBL"; then swipe_up; tap_text "$LANGLBL" || true; fi
             sleep 2; shot "$LOC/language"
             if [ -n "$NEXTLANG" ]; then tap_text "$NEXTLANG" || true; sleep 3; fi
@@ -381,9 +376,9 @@ jobs:
                   ('favorites', 'Your Favorites, Saved', 'Tap the heart to keep the ones you love'),
                   ('grid2', 'Hundreds of Pink Styles', 'Plenty to explore, no account needed'),
                   ('viewer2', 'Swipe Through Styles', 'Hearts, flowers, glitter and more'),
-                  ('settings2', 'Arabic and English', 'Simple settings, made for you'),
+                  ('language', 'Arabic and English', 'Switch languages any time'),
                   ('grid3', 'Looks for Every Mood', 'Soft, cute, bold and dreamy pink'),
-                  ('language', 'Choose Your Language', 'Arabic or English, switch anytime'),
+                  ('viewer3', 'Save to Your Gallery', 'One tap keeps it in your photos'),
                   ('splash', 'Pink Wallpapers', 'Aesthetic HD, ready offline'),
               ],
               'ar-SA': [
