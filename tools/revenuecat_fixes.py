@@ -523,17 +523,20 @@ class App:
         bare = [self.find_product(state, "play_store", x)
                 for x in ("pro_lifetime", "pro_lifetime_discount")]
         bare = [p for p in bare if p]
+        bare_ids = {p["store_identifier"]: p["id"] for p in bare}
         attached = []
         for key, ent in state["entitlements"].items():
-            if any(i in ("pro_lifetime", "pro_lifetime_discount")
-                   for s, i in ent["products"] if s == "play_store"):
-                attached.append(("entitlement", key, ent["id"]))
+            ids = [bare_ids[i] for s, i in ent["products"]
+                   if s == "play_store" and i in bare_ids]
+            if ids:
+                attached.append(("entitlement", key, ent["id"], ids))
         for okey, off in state["offerings"].items():
             for pkey, pkg in off["packages"].items():
-                if any(i in ("pro_lifetime", "pro_lifetime_discount")
-                       for s, i in pkg["products"] if s == "play_store"):
+                ids = [bare_ids[i] for s, i in pkg["products"]
+                       if s == "play_store" and i in bare_ids]
+                if ids:
                     attached.append(("package", f"{okey}/{pkey}",
-                                     pkg["id"]))
+                                     pkg["id"], ids))
         if bare and attached:
             seen, refs = self.customer_refs({p["id"] for p in bare})
             log("WALKINGPLAN_BARE_EVIDENCE", self.slug, "customers", seen,
@@ -542,13 +545,13 @@ class App:
                 self.note(f"bare products kept attached: customers={seen} "
                           f"refs={refs}")
             elif APPLY:
-                for kind, key, rid in attached:
+                for kind, key, rid, ids in attached:
                     base = ("entitlements" if kind == "entitlement"
                             else "packages")
                     st, _ = rc("POST",
                                f"/projects/{self.pid}/{base}/{rid}"
                                "/actions/detach_products",
-                               {"product_ids": [p["id"] for p in bare]})
+                               {"product_ids": ids})
                     log("BARE_DETACH", self.slug, kind, key, st)
                     if st >= 400:
                         self.note(f"bare detach {kind}/{key} failed {st}")
