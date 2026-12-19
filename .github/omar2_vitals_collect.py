@@ -93,9 +93,16 @@ def dim(r, name):
         v = ds.get(name)
         return v.get("value") if isinstance(v, dict) else v
     for d in ds:
-        if isinstance(d, dict) and name in d:
-            v = d[name]
-            return v.get("value") if isinstance(v, dict) else v
+        if isinstance(d, dict) and (d.get("dimension") == name or name in d):
+            for k in ("value", "stringValue", "intValue"):
+                if k in d:
+                    return d[k]
+            v = d.get(name)
+            if isinstance(v, dict):
+                for k in ("value", "stringValue", "intValue"):
+                    if k in v:
+                        return v[k]
+            return v
     return None
 
 
