@@ -317,7 +317,7 @@ def apply_fixes():
                  "phases": [{"duration": "P1W", "recurrenceCount": 1,
                              "regionalConfigs": [{"regionCode": r, "free": {}} for r in regions],
                              "otherRegionsConfig": {"free": {}}}]}
-        s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers", PH, offer)
+        s2, resp = http("POST", f"{base}/subscriptions/{pid}/basePlans/yearly/offers?offerId=free-trial", PH, offer)
         out["play_trial_create_status"] = s2
         if s2 >= 400:
             out["play_trial_create_error"] = json.dumps(resp)[:600]
