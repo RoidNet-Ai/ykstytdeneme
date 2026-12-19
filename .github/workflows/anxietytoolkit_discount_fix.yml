@@ -1,0 +1,625 @@
+name: Anxietytoolkit discount fix (pro_lifetime_offer, guarded submit)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit | apply (new Apple product + RC, no submission) | prepare (attach build, Play draft) | submit (ONLY after images approved)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply, prepare, submit]
+      confirm:
+        description: submit only - type SEND_AFTER_IMAGES_APPROVED
+        required: false
+        default: ""
+        type: string
+      version_code:
+        description: Android versionCode for Play prepare/submit
+        required: false
+        default: "8"
+        type: string
+      build_number:
+        description: iOS build number to attach (empty = newest VALID)
+        required: false
+        default: ""
+        type: string
+      aab_url:
+        description: Public AAB download URL for Play upload (prepare/submit)
+        required: false
+        default: ""
+        type: string
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        if: inputs.mode != 'audit'
+        with:
+          repository: RoidNet-Ai/anxietytoolkit
+          path: app-src
+      - run: pip install --quiet google-auth requests pyjwt cryptography
+      - name: Play + ASC + RevenueCat discount fix
+        env:
+          MODE: ${{ inputs.mode }}
+          CONFIRM: ${{ inputs.confirm }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          BUILD_NUMBER: ${{ inputs.build_number }}
+          AAB_URL: ${{ inputs.aab_url }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          cat > /tmp/dfix.py <<'ANX_EOF'
+          import copy, hashlib, json, os, re, time
+          import requests
+
+          MODE = os.environ.get("MODE", "audit")  # audit | apply | prepare | submit
+          APPLY = MODE in ("apply", "prepare", "submit")
+          SUBMIT = MODE == "submit"
+          PKG = "com.roidnet.anxietytoolkit"
+          APP = "6848824947"
+          OLD_APPLE = f"{PKG}.pro_lifetime_discount"   # V1-only CREATED, burned
+          NEW_APPLE = f"{PKG}.pro_lifetime_offer"      # sleepresetcoach precedent
+          SRC = os.environ.get("APP_SRC", "app-src")
+          VERSION_CODE = os.environ.get("VERSION_CODE", "8")
+          AAB_URL = os.environ.get("AAB_URL", "")
+          NOTES = {
+           "en-US": "🎉 Our First Release\n\n✅ Seven breathing patterns with the circle and the count\n✅ 5-4-3-2-1 grounding, a thought record, a worry window and a panic log\n✅ Eleven written CBT tools you fill in yourself\n✅ 88 CBT lessons for panic and worry, 32 of them free, 4 in every stage\n✅ Every in-the-moment practice stays free, and the app works offline\n⭐ Enjoying the app? Your rating helps us grow!",
+           "ar": "🎉 إصدارنا الأول\n\n✅ سبعة أنماط تنفس مع الدائرة والعدّ\n✅ تأريض 5-4-3-2-1، وسجل أفكار، وموعد قلق، وسجل هلع\n✅ إحدى عشرة أداة معرفية سلوكية تكتبها بنفسك\n✅ 88 درسًا عن القلق والهلع، 32 منها مجانية، 4 في كل مرحلة\n✅ كل تمرين للحظة الصعبة يبقى مجانيًا، والتطبيق يعمل بلا إنترنت\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!",
+          }
+          def log(*a): print(*a, flush=True)
+          log("DFIX_MODE", MODE, "new_apple", NEW_APPLE, "version_code", VERSION_CODE)
+          if SUBMIT and os.environ.get("CONFIRM", "") != "SEND_AFTER_IMAGES_APPROVED":
+              raise SystemExit("SUBMIT BLOCKED: CONFIRM must be SEND_AFTER_IMAGES_APPROVED")
+
+          # ================= GOOGLE PLAY =================
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import AuthorizedSession
+              with open("/tmp/play-sa.json", "w") as fh:
+                  fh.write(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_file(
+                  "/tmp/play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              s = AuthorizedSession(creds)
+              B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+              def money(p):
+                  return float(p.get("units", 0)) + (p.get("nanos", 0) / 1e9) if p else None
+              def describe(tag, pid):
+                  r = s.get(f"{B}/oneTimeProducts/{pid}")
+                  if not r.ok:
+                      log(tag, pid, "MISSING", r.status_code, r.text[:200]); return None
+                  x = r.json(); po = x["purchaseOptions"][0]
+                  us = next((money(rc["price"]) for rc in po.get("regionalPricingAndAvailabilityConfigs", [])
+                             if rc.get("regionCode") == "US" and rc.get("price")), None)
+                  log(tag, pid, "state", po.get("state"), "US", us,
+                      "regions", len(po.get("regionalPricingAndAvailabilityConfigs", [])),
+                      "listings", [(l.get("languageCode"), l.get("title")) for l in x.get("listings", [])])
+                  return x
+              for pid in ("pro_lifetime", "pro_lifetime_discount", "pro_lifetime_offer"):
+                  describe("DFIX_PLAY", pid)
+
+              def read_edit(tag):
+                  r = s.post(f"{B}/edits", json={}); log(tag, "edit create", r.status_code)
+                  if not r.ok: return None
+                  eid = r.json()["id"]
+                  rr = s.get(f"{B}/edits/{eid}/listings")
+                  for l in rr.json().get("listings", []):
+                      log(tag, "listing", l.get("language"), repr(l.get("title")),
+                          "shortLen", len(l.get("shortDescription") or ""),
+                          "fullLen", len(l.get("fullDescription") or ""))
+                  for loc in ("en-US", "ar"):
+                      for itype in ("icon", "featureGraphic", "phoneScreenshots",
+                                    "sevenInchScreenshots", "tenInchScreenshots"):
+                          rr = s.get(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                          log(tag, "images", loc, itype, rr.status_code,
+                              len(rr.json().get("images", [])) if rr.ok else rr.text[:150])
+                  rr = s.get(f"{B}/edits/{eid}/tracks")
+                  for tr in rr.json().get("tracks", []):
+                      for rel in tr.get("releases", []):
+                          log(tag, "track", tr.get("track"), rel.get("status"),
+                              rel.get("versionCodes"), rel.get("name"),
+                              [(n.get("language"), len(n.get("text") or ""))
+                               for n in rel.get("releaseNotes", [])])
+                  rr = s.get(f"{B}/edits/{eid}/bundles")
+                  log(tag, "bundles", rr.status_code,
+                      [b.get("versionCode") for b in rr.json().get("bundles", [])] if rr.ok else rr.text[:200])
+                  return eid
+
+              if MODE == "audit" or MODE == "apply":
+                  eid = read_edit("DFIX_PLAY_AUDIT")
+                  if eid:
+                      r = s.delete(f"{B}/edits/{eid}")
+                      log("DFIX_PLAY audit edit deleted, nothing committed", r.status_code)
+                  return
+
+              # prepare / submit: upload AAB if needed, internal + production draft/send
+              r = s.post(f"{B}/edits", json={}); eid = r.json()["id"]
+              log("DFIX_PLAY edit", eid, r.status_code)
+              rr = s.get(f"{B}/edits/{eid}/bundles")
+              codes = [str(b.get("versionCode")) for b in rr.json().get("bundles", [])] if rr.ok else []
+              log("DFIX_PLAY bundles before", codes)
+              if VERSION_CODE not in codes:
+                  if not AAB_URL:
+                      log("DFIX_PLAY_NO_AAB_URL bundle", VERSION_CODE, "not uploaded yet")
+                      s.delete(f"{B}/edits/{eid}"); return
+                  data = requests.get(AAB_URL, timeout=600).content
+                  log("DFIX_PLAY aab downloaded bytes", len(data))
+                  rr = s.post(f"{UP}/edits/{eid}/bundles?uploadType=media", data=data,
+                              headers={"Content-Type": "application/octet-stream"}, timeout=600)
+                  log("DFIX_PLAY bundle upload", rr.status_code, rr.text[:400] if not rr.ok else rr.json())
+                  if not rr.ok:
+                      s.delete(f"{B}/edits/{eid}"); return
+              for track_name, status in (("internal", "completed"), ("production", "completed")):
+                  track = {"track": track_name, "releases": [{
+                      "status": status, "versionCodes": [VERSION_CODE],
+                      "releaseNotes": [{"language": k, "text": v} for k, v in NOTES.items()]}]}
+                  rr = s.put(f"{B}/edits/{eid}/tracks/{track_name}", json=track)
+                  log("DFIX_PLAY track PUT", track_name, rr.status_code, rr.text[:400] if not rr.ok else "")
+              rr = s.post(f"{B}/edits/{eid}:validate")
+              log("DFIX_PLAY validate", rr.status_code, rr.text[:500] if not rr.ok else "ok")
+              if SUBMIT:
+                  rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=false")
+                  log("DFIX_PLAY COMMIT SEND FOR REVIEW", rr.status_code, rr.text[:600] if not rr.ok else "ok")
+              else:
+                  rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true")
+                  log("DFIX_PLAY COMMIT DRAFT notSentForReview", rr.status_code,
+                      rr.text[:600] if not rr.ok else "ok")
+                  if not rr.ok:
+                      r2 = s.delete(f"{B}/edits/{eid}")
+                      log("DFIX_PLAY draft commit refused, edit deleted (nothing sent)", r2.status_code)
+              eid2 = read_edit("DFIX_PLAY_AFTER")
+              if eid2: s.delete(f"{B}/edits/{eid2}")
+
+          # ================= APPLE ASC =================
+          def asc():
+              import jwt
+              API = "https://api.appstoreconnect.apple.com"
+              def tok():
+                  now = int(time.time())
+                  return jwt.encode({"iss": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                                     "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+                                    os.environ["ASC_KEY_P8"].strip(), algorithm="ES256",
+                                    headers={"kid": "XNCL6YSP92", "typ": "JWT"})
+              def call(m, path, body=None, **params):
+                  h = {"Authorization": "Bearer " + tok()}
+                  if body is not None: h["Content-Type"] = "application/json"
+                  r = requests.request(m, API + path, headers=h, params=params,
+                                       data=None if body is None else json.dumps(body), timeout=180)
+                  try: d = r.json() if r.content else {}
+                  except Exception: d = {"raw": r.text[:400]}
+                  log("DFIX_ASC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("DFIX_ASC_ERR", json.dumps(d.get("errors") or d)[:700])
+                  return r.status_code, d
+              def getall(path, **params):
+                  out, url, first = [], path, True
+                  while url:
+                      if first:
+                          _, d = call("GET", url, **params); first = False
+                      else:
+                          rr = requests.get(url, headers={"Authorization": "Bearer " + tok()}, timeout=180)
+                          d = rr.json() if rr.status_code == 200 else {}
+                      out += d.get("data", []) if isinstance(d.get("data"), list) else []
+                      url = (d.get("links") or {}).get("next")
+                  return out
+              def upload_parts(ops, data):
+                  for op in ops or []:
+                      headers = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                      chunk = data[op["offset"]:op["offset"] + op["length"]]
+                      r = requests.request(op["method"], op["url"], data=chunk, headers=headers, timeout=300)
+                      log("DFIX_ASC upload part", r.status_code, len(chunk))
+                      if r.status_code >= 300:
+                          raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+
+              versions = getall(f"/v1/apps/{APP}/appStoreVersions",
+                                **{"filter[platform]": "IOS", "limit": 50})
+              for v in versions:
+                  a = v["attributes"]
+                  log("DFIX_ASC version", v["id"], a.get("versionString"), a.get("appStoreState"),
+                      "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              ver = versions[0] if versions else None
+              VER = ver["id"] if ver else None
+              territories = [t["id"] for t in getall("/v1/territories", limit=200)]
+              log("DFIX_ASC territories", len(territories))
+              _, d = call("GET", f"/v1/apps/{APP}/appAvailabilityV2")
+              if d.get("data"):
+                  tas = getall(f"/v2/appAvailabilities/{d['data']['id']}/territoryAvailabilities", limit=200)
+                  log("DFIX_ASC availability territories", len(tas),
+                      "available", sum(1 for x in tas if x["attributes"].get("available")))
+              else:
+                  log("DFIX_ASC availability MISSING")
+                  if APPLY:
+                      call("POST", "/v2/appAvailabilities",
+                           {"data": {"type": "appAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {
+                                         "app": {"data": {"type": "apps", "id": APP}},
+                                         "territoryAvailabilities": {"data": [
+                                             {"type": "territoryAvailabilities", "id": "${t" + str(i) + "}"}
+                                             for i in range(len(territories))]}}},
+                            "included": [{"type": "territoryAvailabilities", "id": "${t" + str(i) + "}",
+                                          "attributes": {"available": True},
+                                          "relationships": {"territory": {"data": {
+                                              "type": "territories", "id": t}}}}
+                                         for i, t in enumerate(territories)]})
+              builds = getall("/v1/builds", **{"filter[app]": APP, "limit": 20,
+                                               "include": "preReleaseVersion"})
+              for b in builds:
+                  log("DFIX_ASC build", b["id"], b["attributes"].get("version"),
+                      b["attributes"].get("processingState"), b["attributes"].get("uploadedDate"))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/build")
+              att = d.get("data") or {}
+              log("DFIX_ASC attachedBuild", att.get("id"),
+                  (att.get("attributes") or {}).get("version"),
+                  (att.get("attributes") or {}).get("processingState"))
+              for l in getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50):
+                  la = l["attributes"]
+                  log("DFIX_ASC loc", la.get("locale"), repr(la.get("name")),
+                      "descLen", len(la.get("description") or ""),
+                      "promoLen", len(la.get("promotionalText") or ""),
+                      "whatsNewLen", len(la.get("whatsNew") or ""),
+                      "keywordsLen", len(la.get("keywords") or ""))
+                  sets = getall(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50)
+                  for st_ in sets:
+                      shots = getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots", limit=50)
+                      states = [(sh["attributes"].get("assetDeliveryState") or {}).get("state") for sh in shots]
+                      log("DFIX_ASC set", la.get("locale"),
+                          st_["attributes"].get("screenshotDisplayType"),
+                          "count", len(shots), "complete", sum(1 for x in states if x == "COMPLETE"))
+                  pls = getall(f"/v1/appStoreVersionLocalizations/{l['id']}/placements", limit=50)
+                  counts = {}
+                  for p in pls:
+                      counts[p["attributes"].get("placementType")] = \
+                          counts.get(p["attributes"].get("placementType"), 0) + 1
+                  log("DFIX_ASC placements", la.get("locale"), counts)
+
+              def iap_price_point(iap_id, target):
+                  pts = getall(f"/v2/inAppPurchases/{iap_id}/pricePoints",
+                               **{"filter[territory]": "USA", "limit": 200})
+                  for p in pts:
+                      if abs(float(p["attributes"].get("customerPrice") or -1) - target) < 0.001:
+                          return p["id"]
+                  log("DFIX_ASC price point NOT FOUND", iap_id, target, "points", len(pts))
+                  return None
+              def current_prices(iid):
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
+                               include="manualPrices,baseTerritory")
+                  prices = []
+                  if d.get("data"):
+                      stp, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                     include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"]
+                  return prices
+              def review_shot_bytes():
+                  path = f"{SRC}/fastlane/screenshots/en-US/designed-1179x2556/01.png"
+                  if os.path.exists(path):
+                      return open(path, "rb").read(), "01.png"
+                  # fallback: an existing COMPLETE store screenshot asset
+                  for l in getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50):
+                      if l["attributes"].get("locale") != "en-US": continue
+                      for st_ in getall(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets", limit=50):
+                          for sh in getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots", limit=50):
+                              ia = sh["attributes"].get("imageAsset") or {}
+                              tpl = ia.get("templateUrl")
+                              if tpl:
+                                  url = tpl.replace("{w}", str(ia.get("width") or 1179)) \
+                                           .replace("{h}", str(ia.get("height") or 2556)) \
+                                           .replace("{f}", "png")
+                                  r = requests.get(url, timeout=180)
+                                  log("DFIX_ASC review shot fallback download", r.status_code, len(r.content))
+                                  if r.ok and len(r.content) > 10000:
+                                      return r.content, "01.png"
+                  return None, None
+              NOTE = ("Unlocks the remaining 56 lessons (first 4 of every stage are free, "
+                      "32 of 88) and removes all ads, permanently. No subscription.")
+              def complete_v2(iid, product_id, ref_name, target, names):
+                  call("PATCH", f"/v2/inAppPurchases/{iid}",
+                       {"data": {"type": "inAppPurchases", "id": iid,
+                                 "attributes": {"name": ref_name, "familySharable": False,
+                                                "reviewNote": NOTE}}})
+                  vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                  log("DFIX_ASC iap versions", product_id,
+                      [(v["id"], v["attributes"].get("state")) for v in vers])
+                  locs = getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)
+                  have = {l["attributes"].get("locale"): l for l in locs}
+                  for loc, (name, desc) in names.items():
+                      if loc in have:
+                          call("PATCH", f"/v2/inAppPurchaseLocalizations/{have[loc]['id']}",
+                               {"data": {"type": "inAppPurchaseLocalizations", "id": have[loc]["id"],
+                                         "attributes": {"name": name, "description": desc}}})
+                      elif vers:
+                          call("POST", "/v2/inAppPurchaseLocalizations",
+                               {"data": {"type": "inAppPurchaseLocalizations",
+                                         "attributes": {"locale": loc, "name": name, "description": desc},
+                                         "relationships": {"version": {
+                                             "data": {"type": "inAppPurchaseVersions", "id": vers[0]["id"]}}}}})
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability")
+                  if st >= 400 or not d.get("data"):
+                      call("POST", "/v1/inAppPurchaseAvailabilities",
+                           {"data": {"type": "inAppPurchaseAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {
+                                         "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                         "availableTerritories": {"data": [
+                                             {"type": "territories", "id": t} for t in territories]}}}})
+                  prices = current_prices(iid)
+                  log("DFIX_ASC iap prices before", product_id, prices, "target", target)
+                  if not any(p and abs(float(p) - target) < 0.001 for p in prices):
+                      ppid = iap_price_point(iid, target)
+                      if ppid:
+                          call("POST", "/v1/inAppPurchasePriceSchedules",
+                               {"data": {"type": "inAppPurchasePriceSchedules",
+                                         "relationships": {
+                                             "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                             "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                             "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
+                                "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                                              "attributes": {"startDate": None},
+                                              "relationships": {
+                                                  "inAppPurchasePricePoint": {"data": {
+                                                      "type": "inAppPurchasePricePoints", "id": ppid}},
+                                                  "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+                  st, d = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
+                  if not (st < 400 and d.get("data")):
+                      raw, fname = review_shot_bytes()
+                      if raw:
+                          st, d = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                                       {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                                 "attributes": {"fileName": fname, "fileSize": len(raw)},
+                                                 "relationships": {"inAppPurchaseV2": {
+                                                     "data": {"type": "inAppPurchases", "id": iid}}}}})
+                          if st < 400:
+                              shot = d["data"]
+                              upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                              call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",
+                                   {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots", "id": shot["id"],
+                                             "attributes": {"uploaded": True,
+                                                            "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                      else:
+                          log("DFIX_ASC review shot NO SOURCE", product_id)
+              NAMES = {
+                  f"{PKG}.pro_lifetime": ("Pro Lifetime",
+                      {"en-US": ("Pro Lifetime", "All 88 lessons, no ads, forever."),
+                       "ar-SA": ("برو مدى الحياة", "كل الدروس وإزالة الإعلانات مدى الحياة.")}),
+                  NEW_APPLE: ("Pro Lifetime Special Offer",
+                      {"en-US": ("Pro Lifetime Special Offer", "All 88 lessons, no ads, forever."),
+                       "ar-SA": ("برو مدى الحياة عرض خاص", "كل الدروس وإزالة الإعلانات مدى الحياة.")}),
+              }
+              def list_iaps(tag):
+                  v2 = getall(f"/v1/apps/{APP}/inAppPurchasesV2", limit=50)
+                  v1 = getall(f"/v1/apps/{APP}/inAppPurchases", limit=50)
+                  log(tag, "V2", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state")) for x in v2])
+                  log(tag, "V1", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state")) for x in v1])
+                  return v2, v1
+              v2, v1 = list_iaps("DFIX_ASC_BEFORE_IAPS")
+              if APPLY:
+                  for product_id, target in ((f"{PKG}.pro_lifetime", 29.99), (NEW_APPLE, 19.99)):
+                      cur = next((x for x in v2 if x["attributes"].get("productId") == product_id), None)
+                      if not cur:
+                          st, d = call("POST", "/v2/inAppPurchases",
+                                       {"data": {"type": "inAppPurchases",
+                                                 "attributes": {"name": NAMES[product_id][0],
+                                                                "productId": product_id,
+                                                                "inAppPurchaseType": "NON_CONSUMABLE",
+                                                                "familySharable": False,
+                                                                "reviewNote": NOTE},
+                                                 "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                          log("DFIX_ASC iap create", product_id, st)
+                          if st < 400:
+                              cur = d["data"]; v2.append(cur)
+                      if cur:
+                          ref, names = NAMES[product_id]
+                          complete_v2(cur["id"], product_id, ref, target, names)
+                  # review notes: swap burned id for the new one, preserve the rest
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  detail = d.get("data")
+                  if detail:
+                      cur = detail["attributes"]; notes = cur.get("notes") or ""
+                      log("DFIX_ASC review notes before len", len(notes),
+                          "oldId", OLD_APPLE in notes, "newId", NEW_APPLE in notes,
+                          re.findall(r".{0,30}USD [0-9.]+.{0,15}", notes))
+                      new = notes.replace(OLD_APPLE, NEW_APPLE)
+                      if new != notes:
+                          attrs = {k: cur.get(k) for k in
+                                   ("contactFirstName", "contactLastName", "contactPhone",
+                                    "contactEmail", "demoAccountRequired") if cur.get(k) is not None}
+                          attrs["notes"] = new
+                          call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}",
+                               {"data": {"type": "appStoreReviewDetails", "id": detail["id"],
+                                         "attributes": attrs}})
+                      else:
+                          log("DFIX_ASC review notes already clean or empty")
+                  # MANUAL release + attach newest VALID build in prepare/submit
+                  if MODE in ("prepare", "submit"):
+                      if ver["attributes"].get("releaseType") != "MANUAL":
+                          call("PATCH", f"/v1/appStoreVersions/{VER}",
+                               {"data": {"type": "appStoreVersions", "id": VER,
+                                         "attributes": {"releaseType": "MANUAL"}}})
+                      valid = [b for b in builds if b["attributes"].get("processingState") == "VALID"]
+                      want = os.environ.get("BUILD_NUMBER", "")
+                      pick = next((b for b in valid if str(b["attributes"].get("version")) == want), None) \
+                          or (valid[0] if valid else None)
+                      log("DFIX_ASC build pick", pick and pick["id"],
+                          pick and pick["attributes"].get("version"), "want", want)
+                      if pick and att.get("id") != pick["id"]:
+                          call("PATCH", f"/v1/appStoreVersions/{VER}/relationships/build",
+                               {"data": {"type": "builds", "id": pick["id"]}})
+              if SUBMIT:
+                  st, d = call("POST", "/v1/reviewSubmissions",
+                               {"data": {"type": "reviewSubmissions",
+                                         "attributes": {"platform": "IOS"},
+                                         "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                  if st < 400:
+                      sub_id = d["data"]["id"]
+                      call("POST", "/v1/reviewSubmissionItems",
+                           {"data": {"type": "reviewSubmissionItems",
+                                     "relationships": {
+                                         "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
+                                         "appStoreVersion": {"data": {"type": "appStoreVersions", "id": VER}}}}})
+                      v2c, _ = list_iaps("DFIX_ASC_SUBMIT_IAPS")
+                      for x in v2c:
+                          if x["attributes"].get("productId") in (f"{PKG}.pro_lifetime", NEW_APPLE):
+                              call("POST", "/v1/reviewSubmissionItems",
+                                   {"data": {"type": "reviewSubmissionItems",
+                                             "relationships": {
+                                                 "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
+                                                 "inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": x["id"]}}}}})
+                      call("PATCH", f"/v1/reviewSubmissions/{sub_id}",
+                           {"data": {"type": "reviewSubmissions", "id": sub_id,
+                                     "attributes": {"submitted": True}}})
+                      log("DFIX_ASC review submission sent", sub_id)
+              # read back
+              v2, v1 = list_iaps("DFIX_ASC_AFTER_IAPS")
+              for x in v2:
+                  at = x["attributes"]
+                  locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
+                  prices = current_prices(x["id"])
+                  st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
+                  terr_n = 0
+                  if d2.get("data"):
+                      terr_n = len(getall(f"/v1/inAppPurchaseAvailabilities/{d2['data']['id']}/availableTerritories", limit=200))
+                  st3, d3 = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
+                  log("DFIX_ASC_AFTER iap", at.get("productId"), x["id"], at.get("state"),
+                      "locs", [(l["attributes"].get("locale"), l["attributes"].get("name")) for l in locs],
+                      "prices", prices, "availabilityTerritories", terr_n,
+                      "reviewShot", bool(d3.get("data")), "reviewNote", bool(at.get("reviewNote")))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}")
+              a = d["data"]["attributes"]
+              log("DFIX_ASC_AFTER version", a.get("versionString"), a.get("appStoreState"),
+                  "releaseType", a.get("releaseType"))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/build")
+              att = d.get("data") or {}
+              log("DFIX_ASC_AFTER attachedBuild", att.get("id"),
+                  (att.get("attributes") or {}).get("version"),
+                  (att.get("attributes") or {}).get("processingState"))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd = (d.get("data") or {}).get("attributes") or {}
+              notes = rd.get("notes") or ""
+              log("DFIX_ASC_AFTER review notesLen", len(notes), "oldId", OLD_APPLE in notes,
+                  "newId", NEW_APPLE in notes, re.findall(r".{0,30}USD [0-9.]+.{0,15}", notes))
+
+          # ================= REVENUECAT =================
+          def revenuecat():
+              key = os.environ.get("REVENUECAT_DEV_KEY", "").strip()
+              if not key:
+                  log("DFIX_RC_NO_KEY"); return
+              H = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+              B = "https://api.revenuecat.com"
+              pid = "projebbf858b"
+              def call(m, path, body=None):
+                  r = requests.request(m, B + path, headers=H, json=body, timeout=90)
+                  log("DFIX_RC", m, path, r.status_code)
+                  if r.status_code >= 400: log("DFIX_RC_ERR", r.text[:500])
+                  try: return r.status_code, (r.json() if r.content else {})
+                  except Exception: return r.status_code, {"raw": r.text[:300]}
+              def items(path):
+                  out, url = [], path
+                  while url:
+                      st, d = call("GET", url)
+                      if st >= 400: break
+                      out += d.get("items", []); url = d.get("next_page")
+                  return out
+              apps = items(f"/v2/projects/{pid}/apps?limit=100")
+              play_app = next((a for a in apps if a.get("type") == "play_store"), None)
+              apple_app = next((a for a in apps if a.get("type") == "app_store"), None)
+              for a in apps:
+                  flags = {f"{s}.{k}": v for s in ("play_store", "app_store")
+                           for k, v in (a.get(s) or {}).items() if isinstance(v, bool)}
+                  log("DFIX_RC app", a["id"], a.get("type"), a.get("name"), flags)
+              def refresh():
+                  ps = items(f"/v2/projects/{pid}/products?limit=100")
+                  return ps, {(p.get("app_id"), p.get("store_identifier")): p for p in ps}
+              products, by_key = refresh()
+              log("DFIX_RC products before", [(p.get("store_identifier"), p.get("type"), p["id"], p.get("app_id")) for p in products])
+              wanted = []
+              if play_app:
+                  wanted += [(play_app["id"], "pro_lifetime"), (play_app["id"], "pro_lifetime_discount")]
+              if apple_app:
+                  wanted += [(apple_app["id"], f"{PKG}.pro_lifetime"), (apple_app["id"], NEW_APPLE)]
+              if APPLY:
+                  for app_id, store_id in wanted:
+                      if (app_id, store_id) not in by_key:
+                          st, d = call("POST", f"/v2/projects/{pid}/products",
+                                       {"store_identifier": store_id, "app_id": app_id,
+                                        "type": "non_consumable",
+                                        "display_name": "Pro Lifetime Special Offer"
+                                        if "offer" in store_id or "discount" in store_id else "Pro Lifetime"})
+                          log("DFIX_RC create product", store_id, st, d.get("id"))
+                  products, by_key = refresh()
+              ents = items(f"/v2/projects/{pid}/entitlements?limit=100")
+              ent = next((e for e in ents if e.get("lookup_key") == "pro"), None)
+              log("DFIX_RC entitlements", [(e["id"], e.get("lookup_key")) for e in ents])
+              offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
+              log("DFIX_RC offerings", [(o["id"], o.get("lookup_key"), o.get("is_current")) for o in offerings])
+              plan = {"default": ["pro_lifetime", f"{PKG}.pro_lifetime"],
+                      "welcome": ["pro_lifetime_discount", NEW_APPLE]}
+              if APPLY and ent:
+                  ids = [by_key[k]["id"] for k in wanted if k in by_key]
+                  call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/attach_products",
+                       {"product_ids": ids})
+                  for off_key, store_ids in plan.items():
+                      off = next((o for o in offerings if o.get("lookup_key") == off_key), None)
+                      if not off:
+                          st, d = call("POST", f"/v2/projects/{pid}/offerings",
+                                       {"lookup_key": off_key, "display_name": off_key.capitalize()})
+                          off = d if st < 400 else None
+                      if not off: continue
+                      pkgs = items(f"/v2/projects/{pid}/offerings/{off['id']}/packages?limit=100")
+                      pkg = next((x for x in pkgs if x.get("lookup_key") == "$rc_lifetime"), None)
+                      if not pkg:
+                          st, d = call("POST", f"/v2/projects/{pid}/offerings/{off['id']}/packages",
+                                       {"lookup_key": "$rc_lifetime", "display_name": "Lifetime", "position": 1})
+                          pkg = d if st < 400 else None
+                      if not pkg or not pkg.get("id"): continue
+                      prod_ids = [p["id"] for (aid, sid), p in by_key.items() if sid in store_ids]
+                      call("POST", f"/v2/projects/{pid}/packages/{pkg['id']}/actions/attach_products",
+                           {"products": [{"product_id": i, "eligibility_criteria": "all"} for i in prod_ids]})
+                  # remove the burned Apple id from every path, then delete its RC product
+                  old = [p for p in products if p.get("store_identifier") == OLD_APPLE]
+                  for p in old:
+                      if ent:
+                          call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/detach_products",
+                               {"product_ids": [p["id"]]})
+                      for o in offerings:
+                          for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                              attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                              hit = [pp for pp in attached
+                                     if ((pp.get("product") or {}).get("id") or pp.get("product_id")) == p["id"]]
+                              if hit:
+                                  call("POST", f"/v2/projects/{pid}/packages/{x['id']}/actions/detach_products",
+                                       {"product_ids": [p["id"]]})
+                      st, d = call("DELETE", f"/v2/projects/{pid}/products/{p['id']}")
+                      log("DFIX_RC delete burned product", p["id"], st)
+              # read back
+              products, by_key = refresh()
+              log("DFIX_RC_AFTER products", [(p.get("store_identifier"), p.get("type"), p["id"]) for p in products])
+              if ent:
+                  eps = items(f"/v2/projects/{pid}/entitlements/{ent['id']}/products?limit=100")
+                  log("DFIX_RC_AFTER entitlement pro", [(x.get("store_identifier"), x.get("type")) for x in eps])
+              prod_by_id = {p["id"]: p.get("store_identifier") for p in products}
+              for o in items(f"/v2/projects/{pid}/offerings?limit=100"):
+                  for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                      attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log("DFIX_RC_AFTER offering", o.get("lookup_key"), "current", o.get("is_current"),
+                          "package", x.get("lookup_key"),
+                          [prod_by_id.get((pp.get("product") or {}).get("id"))
+                           or (pp.get("product") or {}).get("store_identifier") for pp in attached])
+
+          for name, fn in (("play", play), ("asc", asc), ("revenuecat", revenuecat)):
+              try:
+                  fn()
+              except Exception as e:
+                  import traceback; traceback.print_exc()
+                  log("DFIX_SECTION_FAILED", name, repr(e)[:300])
+          log("DFIX_DONE", MODE)
+          ANX_EOF
+          python3 /tmp/dfix.py
