@@ -205,24 +205,24 @@ NOTE = ("Unlocks all DGS practice questions and mock exams and removes ads. "
         "Free tier stays open without purchase; no account or demo login needed.")
 SUB_LOCS = {
     "pro_weekly": {"en-US": ("Pro Weekly", "All questions and mock exams, no ads, for 1 week."),
-                   "ar-SA": ("برو أسبوعي", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة أسبوع."),
+                   "ar-SA": ("برو أسبوعي", "كل الأسئلة بلا إعلانات لمدة أسبوع."),
                    "tr": ("Pro Haftalık", "Tüm sorular ve deneme sınavları, reklamsız, 1 hafta.")},
     "pro_monthly": {"en-US": ("Pro Monthly", "All questions and mock exams, no ads, for 1 month."),
-                    "ar-SA": ("برو شهري", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة شهر."),
+                    "ar-SA": ("برو شهري", "كل الأسئلة بلا إعلانات لمدة شهر."),
                     "tr": ("Pro Aylık", "Tüm sorular ve deneme sınavları, reklamsız, 1 ay.")},
     "pro_yearly": {"en-US": ("Pro Yearly", "All questions and mock exams, no ads, for 1 year."),
-                   "ar-SA": ("برو سنوي", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة سنة."),
+                   "ar-SA": ("برو سنوي", "كل الأسئلة بلا إعلانات لمدة سنة."),
                    "tr": ("Pro Yıllık", "Tüm sorular ve deneme sınavları, reklamsız, 1 yıl.")},
     "pro_yrdisc": {"en-US": ("Pro Yearly Special Offer", "All questions and mock exams, no ads, for 1 year."),
-                   "ar-SA": ("برو سنوي عرض خاص", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة سنة."),
+                   "ar-SA": ("برو سنوي عرض خاص", "كل الأسئلة بلا إعلانات لمدة سنة."),
                    "tr": ("Pro Yıllık Özel Teklif", "Tüm sorular ve deneme sınavları, reklamsız, 1 yıl.")},
 }
 IAP_LOCS = {
     "pro_lifetime": {"en-US": ("Pro Lifetime", "All questions and mock exams, no ads, forever."),
-                     "ar-SA": ("برو مدى الحياة", "كل الأسئلة والاختبارات التجريبية بلا إعلانات مدى الحياة."),
+                     "ar-SA": ("برو مدى الحياة", "كل الأسئلة بلا إعلانات مدى الحياة."),
                      "tr": ("Pro Ömür Boyu", "Tüm sorular ve deneme sınavları, reklamsız, ömür boyu.")},
     "pro_lifetime_discount": {"en-US": ("Pro Lifetime Special Offer", "All questions and mock exams, no ads, forever."),
-                              "ar-SA": ("برو مدى الحياة عرض خاص", "كل الأسئلة والاختبارات التجريبية بلا إعلانات مدى الحياة."),
+                              "ar-SA": ("برو مدى الحياة عرض خاص", "كل الأسئلة بلا إعلانات مدى الحياة."),
                               "tr": ("Pro Ömür Boyu Özel Teklif", "Tüm sorular ve deneme sınavları, reklamsız, ömür boyu.")},
 }
 def territories():
@@ -316,6 +316,40 @@ def complete_sub(sid, suffix, usd):
                                "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
                                                  "availableTerritories": {"data": [{"type": "territories", "id": t} for t in terrs]}}}})
         log("DGS_APPLY sub availability", suffix, st, len(terrs))
+    # Fill a missing territory (174/175 leaves a sub MISSING_METADATA).
+    st, av = call("GET", f"/v1/subscriptions/{sid}/subscriptionAvailability")
+    if av.get("data"):
+        have_t = {t["id"] for t in getall(
+            f"/v1/subscriptionAvailabilities/{av['data']['id']}/availableTerritories", limit=200)}
+        missing_t = [t for t in territories() if t not in have_t]
+        log("DGS_APPLY sub territories", suffix, len(have_t), "missing", missing_t)
+        if missing_t:
+            st, _ = call("PATCH", f"/v1/subscriptionAvailabilities/{av['data']['id']}",
+                         {"data": {"type": "subscriptionAvailabilities", "id": av["data"]["id"],
+                                   "attributes": {"availableInNewTerritories": True},
+                                   "relationships": {"availableTerritories": {"data": [
+                                       {"type": "territories", "id": t}
+                                       for t in sorted(have_t | set(missing_t))]}}}})
+            log("DGS_APPLY sub availability patch", suffix, st)
+            # price row for each missing territory from TUR equalizations
+            tur_pp = sub_price_point(sid, {"pro_weekly": 99.99, "pro_monthly": 199.99,
+                                           "pro_yearly": 1499.99, "pro_yrdisc": 1000.0}.get(suffix, 0), "TUR") \
+                if suffix in ("pro_weekly", "pro_monthly", "pro_yearly", "pro_yrdisc") else None
+            if tur_pp:
+                _, d = call("GET", f"/v1/subscriptionPricePoints/{tur_pp}/equalizations",
+                            include="territory", limit=200)
+                for e in d.get("data", []):
+                    terr = ((e.get("relationships", {}).get("territory", {}).get("data") or {}).get("id")) \
+                        or e.get("attributes", {}).get("territory")
+                    if terr in missing_t:
+                        st2, _ = call("POST", "/v1/subscriptionPrices",
+                                      {"data": {"type": "subscriptionPrices",
+                                                "attributes": {"startDate": None, "preserveCurrentPrice": False},
+                                                "relationships": {
+                                                    "subscription": {"data": {"type": "subscriptions", "id": sid}},
+                                                    "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": e["id"]}},
+                                                    "territory": {"data": {"type": "territories", "id": terr}}}}})
+                        log("DGS_APPLY sub missing-terr price", suffix, terr, st2)
     usa, rows, _, tur = sub_usa(sid)
     if rows == 0 and usd:
         set_sub_price(sid, usd, "TUR")
@@ -342,10 +376,10 @@ def complete_iap(iid, suffix, usd):
     call("PATCH", f"/v2/inAppPurchases/{iid}",
          {"data": {"type": "inAppPurchases", "id": iid, "attributes": {"reviewNote": NOTE}}})
     vers = []
-    for _ in range(6):
+    for _ in range(12):
         vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
         if vers: break
-        time.sleep(10)
+        time.sleep(15)
     log("DGS_APPLY iap versions", suffix, [(v["id"], v["attributes"].get("state")) for v in vers])
     if suffix in IAP_LOCS:
         locs = getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)
@@ -550,8 +584,11 @@ def revenuecat():
             attached = items(f"/v2/projects/{RC_PID}/packages/{x['id']}/products?limit=100")
             store_ids = [(by_id.get((pp.get("product") or {}).get("id")) or {}).get("store_identifier")
                          for pp in attached]
+            attached_keys = {((by_id.get((pp.get("product") or {}).get("id")) or {}).get("app_id"),
+                              (by_id.get((pp.get("product") or {}).get("id")) or {}).get("store_identifier"))
+                             for pp in attached}
             for play_id, apple_id in play_disc.items():
-                if play_id in store_ids and apple_id not in store_ids:
+                if play_id in store_ids and (apple_app["id"], apple_id) not in attached_keys:
                     prod = by_key.get((apple_app["id"], apple_id))
                     if prod:
                         st, _ = rcall("POST", f"/v2/projects/{RC_PID}/packages/{x['id']}/actions/attach_products",
