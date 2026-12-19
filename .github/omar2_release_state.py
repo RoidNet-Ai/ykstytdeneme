@@ -17,7 +17,10 @@ def token():
 
 def call(method, url, H, body=None):
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(url, data=data, method=method, headers=H)
+    hdrs = dict(H)
+    if body is not None:
+        hdrs["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, method=method, headers=hdrs)
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             return r.status, json.loads(r.read() or b"{}")
@@ -40,6 +43,8 @@ def main():
         visible = not (s_subs == 404 and s_otp == 404)
         rec = dict(package=pkg, visible_to_service_account=visible, subs_status=s_subs, otp_status=s_otp, tracks=[])
         se, edit = call("POST", base + "/edits", H, {})
+        if se != 200:
+            se, edit = call("POST", base + "/edits?latencyTolerance=latencySensitive", H, {})
         rec["edit_status"] = se
         eid = (edit or {}).get("id") if se == 200 else None
         if eid:
