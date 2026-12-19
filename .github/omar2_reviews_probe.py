@@ -143,3 +143,47 @@ for aid in APPLE_IDS[:3]:
             unanswered += 1
     print(f"APPLE app={aid} -> {st} reviews={len(rows)} unanswered={unanswered} "
           f"avg_rating={(sum(stars)/len(stars) if stars else None)} err={(d or {}).get('error','')[:160]}")
+
+# ---------- full App Store review collection (related collection endpoint) ----------
+try:
+    import base64 as _b64, os as _os
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM as _AESGCM
+    _apps, _url = [], ASC + "/apps?limit=200&fields[apps]=name,bundleId"
+    while _url and len(_apps) < 400:
+        _st, _d = http(_url, AH)
+        if _st != 200:
+            print("APPS page ->", _st); break
+        _apps += (_d or {}).get("data") or []
+        _url = ((_d or {}).get("links") or {}).get("next")
+    print("APPS total=", len(_apps))
+    _out, _tot, _un = [], 0, 0
+    for _a in _apps:
+        _aid = str(_a.get("id")); _at = _a.get("attributes") or {}
+        _st, _d = http(ASC + "/apps/" + _aid + "/customerReviews?limit=200&sort=-createdDate", AH)
+        if _st != 200:
+            print("REV", _aid, "->", _st, json.dumps((_d or {}).get("error", ""), ensure_ascii=False)[:160]); continue
+        _rows = (_d or {}).get("data") or []
+        if not _rows: continue
+        _got = []
+        for _rv in _rows:
+            _ra = _rv.get("attributes") or {}
+            _resp = _ra.get("response") or {}
+            _got.append(dict(id=_rv.get("id"), rating=_ra.get("rating"), title=_ra.get("title"),
+                             body=_ra.get("body"), created=_ra.get("createdDate"), territory=_ra.get("territory"),
+                             reviewer=_ra.get("reviewerNickname"), reply=_resp.get("body"),
+                             reply_state=_resp.get("state"), reply_at=_resp.get("lastModifiedDate")))
+        _tot += len(_got); _u = sum(1 for g in _got if not g["reply"]); _un += _u
+        _out.append(dict(apple_id=_aid, name=_at.get("name"), bundle=_at.get("bundleId"),
+                         reviews=_got, total=len(_got), unanswered=_u))
+        print("REVAPP", _aid, "|", (_at.get("name") or "")[:34], "| reviews", len(_got), "| unanswered", _u)
+    _payload = dict(generated_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), apps=_out,
+                    totals=dict(apps=len(_apps), apps_with_reviews=len(_out), reviews=_tot, unanswered=_un))
+    _raw = json.dumps(_payload, ensure_ascii=False).encode()
+    _key = bytes.fromhex(_os.environ["OMAR2_BOARD_KEY"])
+    _n = _os.urandom(12)
+    _enc = json.dumps(dict(v=1, nonce=_b64.b64encode(_n).decode(),
+                           ct=_b64.b64encode(_AESGCM(_key).encrypt(_n, _raw, None)).decode()))
+    print("APPLE_REVIEWS_TOTALS", json.dumps(_payload["totals"]))
+    print("APPLE_REVIEWS_ENC", _b64.b64encode(_enc.encode()).decode())
+except Exception as _e:
+    print("APPLE_REVIEWS_ENC failed", repr(_e)[:200])

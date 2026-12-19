@@ -14,6 +14,7 @@ jobs:
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8_REVIEWS }}
           ASC_KEY_ID: MJ4882GP4B
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
         run: |
           if [ -z "$ASC_KEY_P8" ]; then echo "ASC_KEY_P8_REVIEWS: EMPTY"; exit 0; fi
           echo "ASC_KEY_P8_REVIEWS: present (${#ASC_KEY_P8} chars)"
