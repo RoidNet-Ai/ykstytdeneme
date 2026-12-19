@@ -15,7 +15,7 @@ def jwt_for(raw):
     pem = raw if "BEGIN" in raw else "-----BEGIN PRIVATE KEY-----\n" + raw + "\n-----END PRIVATE KEY-----"
     priv = serialization.load_pem_private_key(pem.encode(), None)
     b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b"=").decode()
-    head = b64(json.dumps({"alg": "ES256", "kid": os.environ.get("ASC_KID") or "MJ4882GP4B", "typ": "JWT"}).encode())
+    head = b64(json.dumps({"alg": "ES256", "kid": os.environ.get("ASC_KID") or "XNCL6YSP92", "typ": "JWT"}).encode())
     now = int(time.time())
     body = b64(json.dumps({"iss": os.environ.get("ASC_ISS") or "b2ce6a35-e81a-49bf-8d70-71266b8ae739", "iat": now, "exp": now + 600,
                            "aud": "appstoreconnect-v1"}).encode())
@@ -40,6 +40,17 @@ def main():
     keys = {k: os.environ.get(k) for k in ("ASC_KEY_P8", "ASC_KEY_P8_REVIEWS") if os.environ.get(k)}
     for name, raw in keys.items():
         tok = jwt_for(raw)
+        s0, _ = get(ASC + "/apps?limit=1", tok)
+        if s0 != 200:
+            # a different key id may be paired with this private key
+            for kid in ("XNCL6YSP92", "MJ4882GP4B"):
+                os.environ["ASC_KID"] = kid
+                t2 = jwt_for(raw)
+                s1, _ = get(ASC + "/apps?limit=1", t2)
+                print(f"ASC_KEY {name} kid={kid} probe_status={s1}", flush=True)
+                if s1 == 200:
+                    tok = t2
+                    break
         s, d = get(ASC + "/apps?limit=200&fields[apps]=bundleId,name", tok)
         count = len((d or {}).get("data") or []) if s == 200 else None
         print(f"ASC_KEY {name} apps_status={s} apps_count={count}", flush=True)
