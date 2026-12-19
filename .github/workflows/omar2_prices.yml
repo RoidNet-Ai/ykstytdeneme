@@ -1,0 +1,23 @@
+name: Omar 2 price probe (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        required: true
+        default: ekpssprep
+      package:
+        required: true
+        default: com.roidnet.ekpssprep
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 .github/omar2_prices.py "${{ inputs.app }}" "${{ inputs.package }}"
