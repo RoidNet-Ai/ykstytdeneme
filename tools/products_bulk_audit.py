@@ -116,7 +116,7 @@ def play_token():
 # -------------------------------------------------------------------- code
 GH = "https://api.github.com"
 CODE_FILE_RE = re.compile(
-    r"(billing|purchase|paywall|revenue|subscription|entitlement|"
+    r"(billing|purchase|paywall|revenue|subscription|entitlement|main|bootstrap|"
     r"in_?app|iap|products?|app_?config|config)", re.I)
 SUFFIX_RE = re.compile(
     r"\b(?:[a-z][a-z0-9]*_)+(?:weekly|monthly|yearly|annual|"
@@ -343,27 +343,18 @@ def apple_for(pkg, token, app_rec):
         for s in subs:
             sa = s.get("attributes") or {}
             usa, rows = apple_sub_price(token, s["id"])
-            st, avail = http(
-                "GET", f"{ASC}/v1/subscriptions/{s['id']}"
-                       "/subscriptionAvailability", token)
             out["subs"].append(dict(
                 id=sa.get("productId"), state=sa.get("state"),
                 period=sa.get("subscriptionPeriod"), usa=usa,
-                price_rows=rows, group=g["id"],
-                availability=bool(isinstance(avail, dict)
-                                  and avail.get("data"))))
+                price_rows=rows, group=g["id"], availability=None))
     iaps, _ = asc_all(token, f"/v1/apps/{aid}/inAppPurchasesV2?limit=50")
     for x in iaps:
         xa = x.get("attributes") or {}
         usa, rows = apple_iap_price(token, x["id"])
-        st, avail = http(
-            "GET", f"{ASC}/v2/inAppPurchases/{x['id']}"
-                   "/inAppPurchaseAvailability", token)
         out["iaps"].append(dict(
             id=xa.get("productId"), state=xa.get("state"),
             type=xa.get("inAppPurchaseType"), usa=usa, price_rows=rows,
-            availability=bool(isinstance(avail, dict)
-                              and avail.get("data"))))
+            availability=None))
     return out
 
 
@@ -456,6 +447,10 @@ def main():
     data = json.loads((root / ".github" / "factory_apps.json").read_text())
     apps = [(slug, pkg) for slug, pkg in data["apps"]
             if pkg.startswith("com.roidnet.")]
+    only = {x.strip() for x in os.environ.get("ONLY_SLUGS", "").split(",")
+            if x.strip()}
+    if only:
+        apps = [a for a in apps if a[0] in only]
     excluded = len(data["apps"]) - len(apps)
     print(f"APPS total={len(data['apps'])} guarded={len(apps)} "
           f"excluded_non_roidnet={excluded}", flush=True)
@@ -484,7 +479,7 @@ def main():
             by_bundle.setdefault(bundle, []).append(a)
     print(f"APPLE apps_total={len(apple_apps)} "
           f"roidnet_bundles={len(by_bundle)} status={st}", flush=True)
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(3) as ex:
         apple = list(ex.map(
             lambda a: apple_for(
                 a[1], atoken,
