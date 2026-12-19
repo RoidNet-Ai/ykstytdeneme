@@ -61,7 +61,7 @@ def main():
         rec["target"]=target
         rec["locales"]={}
         if target:
-            st,locs,inc=asc.get_all(f"/v1/appStoreVersions/{target['id']}/appStoreVersionLocalizations?limit=50&include=appScreenshotSets,appScreenshotSets.appScreenshots")
+            st,locs,inc=asc.get_all(f"/v1/appStoreVersions/{target['id']}/appStoreVersionLocalizations?limit=50&include=appScreenshotSets")
             sets={x["id"]:x for x in inc if x.get("type")=="appScreenshotSets"}
             shots={x["id"]:x for x in inc if x.get("type")=="appScreenshots"}
             for x in locs:
@@ -70,13 +70,13 @@ def main():
                 setinfo=[]
                 for sid in sids:
                     sx=sets.get(sid) or {}; sa=sx.get("attributes") or {}
-                    shot_ids=[s["id"] for s in (((sx.get("relationships") or {}).get("appScreenshots") or {}).get("data") or [])]
+                    st4,shot_list,_,=asc.get_all(f"/v1/appScreenshotSets/{sid}/appScreenshots?limit=20")
                     states=Counter(); dims=Counter()
-                    for shid in shot_ids:
-                        sha=(shots.get(shid) or {}).get("attributes") or {}
+                    for sh in shot_list:
+                        sha=sh.get("attributes") or {}
                         states[(sha.get("assetDeliveryState") or {}).get("state")]+=1
                         dims[f"{sha.get('imageAsset',{}).get('width')}x{sha.get('imageAsset',{}).get('height')}" if sha.get("imageAsset") else "?"]+=1
-                    setinfo.append({"display":sa.get("screenshotDisplayType"),"count":len(shot_ids),"states":dict(states),"dims":dict(dims)})
+                    setinfo.append({"display":sa.get("screenshotDisplayType"),"count":len(shot_list),"states":dict(states),"dims":dict(dims)})
                 st3,pls,_,=asc.get_all(f"/v1/appStoreVersionLocalizations/{x['id']}/placements?limit=50")
                 rec["locales"][loc]={"screenshot_sets":setinfo,"placement_types":sorted({(p.get("attributes") or {}).get("placementType") for p in pls})}
         st,lib=asc.call(f"/v1/apps/{aid}/assetLibrary")
