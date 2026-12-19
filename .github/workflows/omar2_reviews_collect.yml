@@ -1,0 +1,21 @@
+name: Omar 2 reviews collect (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth cryptography
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
+        run: python3 .github/omar2_reviews_collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviews
+          path: reviews.enc.json
+          retention-days: 2
