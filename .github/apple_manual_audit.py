@@ -326,6 +326,9 @@ def audit_app(asc, slug, pkg, app):
     return rec
 
 
+CONTACT_NAME = {}
+
+
 def apply_safe(asc, rec, opts):
     """Whitelisted fixes, editable states only, read-back each. Returns actions."""
     actions = []
@@ -339,7 +342,8 @@ def apply_safe(asc, rec, opts):
     editable_info = any(i.get("state") in EDITABLE for i in infos)
     age = rec.get("age_rating") or {}
     attrs = age.get("attributes") or {}
-    if age.get("id") and editable_info:
+    live_info = any(i.get("state") == "READY_FOR_SALE" for i in infos)
+    if age.get("id") and (editable_info or (opts.fix_live_age and live_info)):
         patch = {}
         for key in ("sharedLocation", "datingAndRelationships",
                     "socialMedia", "socialMediaAgeRestricted"):
@@ -348,12 +352,13 @@ def apply_safe(asc, rec, opts):
                     act("age_sharedLocation_skip", False, "needs owner verify (delivery)")
                     continue
                 patch[key] = False
-        if opts.fix_advertising and attrs.get("advertising") in (False, None) \
+        if opts.fix_advertising and editable_info \
+                and attrs.get("advertising") in (False, None) \
                 and slug not in NO_ADS:
             patch["advertising"] = True
         # Complete declaration where the questionnaire was never answered
         # (editable only): content descriptors NONE, capabilities false.
-        if sum(1 for v in attrs.values() if v is None) >= 10:
+        if editable_info and sum(1 for v in attrs.values() if v is None) >= 10:
             for key, val in attrs.items():
                 if val is not None or key in patch:
                     continue
@@ -378,8 +383,16 @@ def apply_safe(asc, rec, opts):
                              {"data": {"type": "ageRatingDeclarations",
                                        "id": age["id"], "attributes": patch}})
             if st < 400:
-                st2, d2 = asc.call("GET", f"/v1/ageRatingDeclarations/{age['id']}")
-                got = ((d2.get("data") or {}).get("attributes") or {}) if st2 < 400 else {}
+                info_id = next((i["id"] for i in infos
+                                if i.get("state") in EDITABLE), infos[0]["id"])
+                # (live apps: first appInfo)
+                st2, d2 = asc.call("GET", f"/v1/appInfos/{info_id}"
+                                          f"?include=ageRatingDeclaration")
+                got = {}
+                if st2 < 400:
+                    for x in d2.get("included") or []:
+                        if x.get("type") == "ageRatingDeclarations":
+                            got = x.get("attributes") or {}
                 ok = all(got.get(k) == v for k, v in patch.items())
                 act("age_rating_patch", ok, f"{patch} readback={ {k: got.get(k) for k in patch} }")
             else:
@@ -419,18 +432,19 @@ def apply_safe(asc, rec, opts):
                 ok = rel.get("id") == CATEGORY[slug]
             act("primary_category", ok,
                 f"{CATEGORY[slug]} status={st} {err_text(d) if st>=400 else ''}")
-    if not rec.get("content_rights") and slug in CATEGORY \
-            and slug != "airesumebuilder.atscv" and editable_info:
+    if not rec.get("content_rights") and slug in CATEGORY and editable_info:
         st, d = asc.call("PATCH", f"/v1/apps/{rec['app_id']}",
                          {"data": {"type": "apps", "id": rec["app_id"], "attributes": {
                              "contentRightsDeclaration":
-                                 "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}})
+                                 "USES_THIRD_PARTY_CONTENT"
+                                 if slug == "airesumebuilder.atscv"
+                                 else "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}})
         ok = False
         if st < 400:
-            st2, d2 = asc.call("GET", f"/v1/apps/{rec['app_id']}"
-                                      f"?fields[apps]=contentRightsDeclaration")
+            st2, d2 = asc.call("GET", f"/v1/apps/{rec['app_id']}")
             ok = (((d2.get("data") or {}).get("attributes") or {})
-                  .get("contentRightsDeclaration") == "DOES_NOT_USE_THIRD_PARTY_CONTENT")
+                  .get("contentRightsDeclaration") in
+                  ("DOES_NOT_USE_THIRD_PARTY_CONTENT", "USES_THIRD_PARTY_CONTENT"))
         act("content_rights", ok, f"status={st} {err_text(d) if st>=400 else ''}")
     target = rec.get("target") or {}
     # Waiting-for-review AFTER_APPROVAL -> MANUAL protects the owner's
@@ -524,7 +538,9 @@ def apply_safe(asc, rec, opts):
             if not rd.get("contact_email"):
                 patch["contactEmail"] = EMAIL
             if not rd.get("contact_first_name"):
-                patch["contactFirstName"] = "Muhammad"
+                patch["contactFirstName"] = CONTACT_NAME.get("first") or "Muhammad"
+            if not rd.get("contact_last_name") and CONTACT_NAME.get("last"):
+                patch["contactLastName"] = CONTACT_NAME["last"]
             if patch:
                 st, d = asc.call("PATCH", f"/v1/appStoreReviewDetails/{rd['id']}",
                                  {"data": {"type": "appStoreReviewDetails",
@@ -538,7 +554,9 @@ def apply_safe(asc, rec, opts):
                     f"{sorted(patch)} status={st} {err_text(d) if st>=400 else ''}")
         if not (rec.get("review_detail") or {}).get("id"):
             body = {"data": {"type": "appStoreReviewDetails", "attributes": {
-                "contactFirstName": "Muhammad", "contactPhone": PHONE,
+                "contactFirstName": CONTACT_NAME.get("first") or "Muhammad",
+                "contactLastName": CONTACT_NAME.get("last") or "RoidNet",
+                "contactPhone": PHONE,
                 "contactEmail": EMAIL, "demoAccountRequired": False},
                 "relationships": {"appStoreVersion": {
                     "data": {"type": "appStoreVersions", "id": vid}}}}}
@@ -589,9 +607,11 @@ def apply_safe(asc, rec, opts):
                                           f"&limit[territoryAvailabilities]=200")
                 tas = [x for x in (av.get("included") or [])
                        if x.get("type") == "territoryAvailabilities"] if st2 < 400 else []
-                ok = sum(1 for x in tas
-                         if (x.get("attributes") or {}).get("available")) >= len(terr) - 2
-                act("availability_create", ok, f"territories={len(terr)} status={st}")
+                avail = sum(1 for x in tas
+                            if (x.get("attributes") or {}).get("available"))
+                ok = avail >= len(terr) - 2
+                act("availability_create", ok,
+                    f"territories={len(terr)} available_after={avail} status={st}")
             else:
                 act("availability_create", False, f"status={st} {err_text(d)}")
     return actions
@@ -735,6 +755,7 @@ def main():
     ap.add_argument("--fix-encryption", action="store_true")
     ap.add_argument("--fix-availability", action="store_true")
     ap.add_argument("--fix-waiting-release", action="store_true")
+    ap.add_argument("--fix-live-age", action="store_true")
     opts = ap.parse_args()
     apps = worked_apps()
     worked = {pkg: slug for slug, pkg in apps}
@@ -758,6 +779,15 @@ def main():
         print(f"worked={len(apps)} apple_total={len(all_apps)} excluded={excluded}")
         for slug, pkg in apps:
             rec = audit_app(asc, slug, pkg, by_bundle.get(pkg))
+            if not CONTACT_NAME.get("last") and (rec.get("target") or {}).get("id"):
+                stn, rdn = asc.call(
+                    "GET", f"/v1/appStoreVersions/{rec['target']['id']}"
+                           f"/appStoreReviewDetail")
+                ran = ((rdn.get("data") or {}).get("attributes") or {}) \
+                    if isinstance(rdn, dict) else {}
+                if ran.get("contactFirstName") and ran.get("contactLastName"):
+                    CONTACT_NAME.update(first=ran["contactFirstName"],
+                                        last=ran["contactLastName"])
             if opts.mode == "apply" and rec.get("exists"):
                 rec["actions"] = apply_safe(asc, rec, opts)
             records.append(rec)
