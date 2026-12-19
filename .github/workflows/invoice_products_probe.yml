@@ -1,0 +1,21 @@
+name: invoice products probe (guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        required: true
+        default: inspect
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/invoice_products_probe.py "${{ inputs.mode }}"
