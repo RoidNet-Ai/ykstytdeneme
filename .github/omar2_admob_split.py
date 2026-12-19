@@ -14,7 +14,10 @@ DAYS = int(os.environ.get("DAYS") or 30)
 
 def http(method, url, headers, body=None):
     data = body if isinstance(body, bytes) else (json.dumps(body).encode() if body is not None else None)
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
+    h = dict(headers)
+    if data is not None and "Content-Type" not in h:
+        h["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=h, method=method)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return r.status, json.loads(r.read().decode() or "{}")
