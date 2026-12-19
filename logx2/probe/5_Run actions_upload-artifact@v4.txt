@@ -1,0 +1,24 @@
+﻿2026-12-19T14:41:11.0638191Z ##[group]Run actions/upload-artifact@v4
+2026-12-19T14:41:11.0638486Z with:
+2026-12-19T14:41:11.0638687Z   name: admob-split
+2026-12-19T14:41:11.0638881Z   path: admob-split.enc.json
+2026-12-19T14:41:11.0639093Z   retention-days: 1
+2026-12-19T14:41:11.0639276Z   if-no-files-found: warn
+2026-12-19T14:41:11.0639487Z   compression-level: 6
+2026-12-19T14:41:11.0639673Z   overwrite: false
+2026-12-19T14:41:11.0639874Z   include-hidden-files: false
+2026-12-19T14:41:11.0640107Z ##[endgroup]
+2026-12-19T14:41:11.1979353Z (node:2151) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-19T14:41:11.1980003Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-19T14:41:11.2018073Z With the provided path, there will be 1 file uploaded
+2026-12-19T14:41:11.2039078Z Artifact name is valid!
+2026-12-19T14:41:11.2040153Z Root directory input is valid!
+2026-12-19T14:41:11.4184296Z Beginning upload of artifact content to blob storage
+2026-12-19T14:41:11.4388632Z (node:2151) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-19T14:41:11.4971392Z Uploaded bytes 90054
+2026-12-19T14:41:11.5170829Z Finished uploading artifact content to blob storage!
+2026-12-19T14:41:11.5171740Z SHA256 digest of uploaded artifact zip is 9e36ef4a2d436360e44c44abb19d9c58136cc2835950713dd314a58ca973c8e0
+2026-12-19T14:41:11.5172423Z Finalizing artifact upload
+2026-12-19T14:41:11.8106564Z Artifact admob-split.zip successfully finalized. Artifact ID 17314378263
+2026-12-19T14:41:11.8107732Z Artifact admob-split has been successfully uploaded! Final size is 90054 bytes. Artifact ID is 17314378263
+2026-12-19T14:41:11.8108604Z Artifact download URL: https://github.com/RoidNet-Ai/ykstytdeneme/actions/runs/50500207732/artifacts/17314378263

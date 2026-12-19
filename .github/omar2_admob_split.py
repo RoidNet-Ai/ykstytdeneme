@@ -30,7 +30,7 @@ acc = ((accs or {}).get("account") or [{}])[0].get("name")
 assert acc, "no account"
 
 END = datetime.date.today() - datetime.timedelta(days=1)
-START = END - datetime.timedelta(days=89)
+START = END - datetime.timedelta(days=179)
 
 def report(dims, metrics):
     spec = dict(dateRange={"startDate": dict(year=START.year, month=START.month, day=START.day),

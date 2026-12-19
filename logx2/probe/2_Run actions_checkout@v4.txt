@@ -1,0 +1,73 @@
+﻿2026-12-19T14:41:01.1701279Z ##[group]Run actions/checkout@v4
+2026-12-19T14:41:01.1702044Z with:
+2026-12-19T14:41:01.1702451Z   repository: RoidNet-Ai/ykstytdeneme
+2026-12-19T14:41:01.1705639Z   token: ***
+2026-12-19T14:41:01.1706032Z   ssh-strict: true
+2026-12-19T14:41:01.1706417Z   ssh-user: git
+2026-12-19T14:41:01.1706951Z   persist-credentials: true
+2026-12-19T14:41:01.1707376Z   clean: true
+2026-12-19T14:41:01.1707757Z   sparse-checkout-cone-mode: true
+2026-12-19T14:41:01.1708198Z   fetch-depth: 1
+2026-12-19T14:41:01.1708576Z   fetch-tags: false
+2026-12-19T14:41:01.1708964Z   show-progress: true
+2026-12-19T14:41:01.1709342Z   lfs: false
+2026-12-19T14:41:01.1709689Z   submodules: false
+2026-12-19T14:41:01.1710076Z   set-safe-directory: true
+2026-12-19T14:41:01.1710516Z   allow-unsafe-pr-checkout: false
+2026-12-19T14:41:01.1711174Z ##[endgroup]
+2026-12-19T14:41:01.2548868Z Syncing repository: RoidNet-Ai/ykstytdeneme
+2026-12-19T14:41:01.2551192Z ##[group]Getting Git version info
+2026-12-19T14:41:01.2552137Z Working directory is '/home/runner/work/ykstytdeneme/ykstytdeneme'
+2026-12-19T14:41:01.2553673Z [command]/usr/bin/git version
+2026-12-19T14:41:01.2554329Z git version 2.56.1
+2026-12-19T14:41:01.2564021Z ##[endgroup]
+2026-12-19T14:41:01.2577331Z Temporarily overriding HOME='/home/runner/work/_temp/9141b831-6700-4311-bcf8-773c32a27156' before making global git config changes
+2026-12-19T14:41:01.2579166Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-19T14:41:01.2582924Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ykstytdeneme/ykstytdeneme
+2026-12-19T14:41:01.2649337Z Deleting the contents of '/home/runner/work/ykstytdeneme/ykstytdeneme'
+2026-12-19T14:41:01.2653160Z ##[group]Initializing the repository
+2026-12-19T14:41:01.2657242Z [command]/usr/bin/git init /home/runner/work/ykstytdeneme/ykstytdeneme
+2026-12-19T14:41:01.2788530Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-19T14:41:01.2797853Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-19T14:41:01.2817788Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-19T14:41:01.2819163Z hint: call:
+2026-12-19T14:41:01.2819901Z hint:
+2026-12-19T14:41:01.2820864Z hint: 	git config --global init.defaultBranch <name>
+2026-12-19T14:41:01.2821859Z hint:
+2026-12-19T14:41:01.2822766Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-19T14:41:01.2823723Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-19T14:41:01.2824674Z hint:
+2026-12-19T14:41:01.2825565Z hint: 	git branch -m <name>
+2026-12-19T14:41:01.2826363Z hint:
+2026-12-19T14:41:01.2827521Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-19T14:41:01.2829241Z Initialized empty Git repository in /home/runner/work/ykstytdeneme/ykstytdeneme/.git/
+2026-12-19T14:41:01.2832163Z [command]/usr/bin/git remote add origin https://github.com/RoidNet-Ai/ykstytdeneme
+2026-12-19T14:41:01.2875667Z ##[endgroup]
+2026-12-19T14:41:01.2876924Z ##[group]Disabling automatic garbage collection
+2026-12-19T14:41:01.2879930Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-19T14:41:01.2914220Z ##[endgroup]
+2026-12-19T14:41:01.2915171Z ##[group]Setting up auth
+2026-12-19T14:41:01.2920681Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-19T14:41:01.2958807Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-19T14:41:01.3424346Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-19T14:41:01.3459506Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-19T14:41:01.3705787Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-19T14:41:01.3739487Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-19T14:41:01.3982933Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-19T14:41:01.4020689Z ##[endgroup]
+2026-12-19T14:41:01.4021798Z ##[group]Fetching the repository
+2026-12-19T14:41:01.4029845Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +539845e29617c7d04b7518f3060ba51e23f981e2:refs/remotes/origin/main
+2026-12-19T14:41:06.7225284Z From https://github.com/RoidNet-Ai/ykstytdeneme
+2026-12-19T14:41:06.7229514Z  * [new ref]         539845e29617c7d04b7518f3060ba51e23f981e2 -> origin/main
+2026-12-19T14:41:06.7232163Z ##[endgroup]
+2026-12-19T14:41:06.7233150Z ##[group]Determining the checkout info
+2026-12-19T14:41:06.7234233Z ##[endgroup]
+2026-12-19T14:41:06.7236230Z [command]/usr/bin/git sparse-checkout disable
+2026-12-19T14:41:06.7443398Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-19T14:41:06.7562739Z ##[group]Checking out the ref
+2026-12-19T14:41:06.7574556Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-19T14:41:07.4257939Z Switched to a new branch 'main'
+2026-12-19T14:41:07.4280622Z branch 'main' set up to track 'origin/main'.
+2026-12-19T14:41:07.4316670Z ##[endgroup]
+2026-12-19T14:41:07.4363050Z [command]/usr/bin/git log -1 --format=%H
+2026-12-19T14:41:07.4387186Z 539845e29617c7d04b7518f3060ba51e23f981e2
