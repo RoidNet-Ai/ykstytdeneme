@@ -154,10 +154,29 @@ def admob_fetch():
             cell[0] += amt
             cell[1] += int(v["IMPRESSIONS"]["integerValue"])
             cell[2] += int(v["CLICKS"]["integerValue"])
+    # platform split: iOS ad money is real and must be visible, not pooled away
+    platform_daily = {}
+    pspec = dict(spec, dimensions=["DATE", "PLATFORM"])
+    ps, pstream = http("POST", f"https://admob.googleapis.com/v1/{acc}/networkReport:generate", H,
+                       {"reportSpec": pspec})
+    if ps == 200 and isinstance(pstream, list):
+        for item in pstream:
+            row = (item or {}).get("row")
+            if not row:
+                continue
+            plat = row["dimensionValues"]["PLATFORM"]["value"]
+            dv = row["dimensionValues"]["DATE"]["value"]
+            day = f"{dv[:4]}-{dv[4:6]}-{dv[6:]}"
+            v = row["metricValues"]
+            cell = platform_daily.setdefault(plat, {}).setdefault(day, [0.0, 0, 0])
+            cell[0] += int(v["ESTIMATED_EARNINGS"]["microsValue"]) / 1e6
+            cell[1] += int(v["IMPRESSIONS"]["integerValue"])
+            cell[2] += int(v["CLICKS"]["integerValue"])
+    notes["admob_platform_status"] = ps
     notes["admob_apps"] = len(apps)
     notes["admob_units"] = len(units)
     notes["admob_report_status"] = s
-    return dict(acc=acc, apps=apps, units=units, daily=daily), None
+    return dict(acc=acc, apps=apps, units=units, daily=daily, platform_daily=platform_daily), None
 
 
 def admob_for(app, admob):
@@ -716,7 +735,10 @@ def main():
         if i % 10 == 0:
             print(f"OMAR2_BOARD progress {i}/{len(apps)}", flush=True)
 
-    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out)
+    payload = dict(generated_at=NOW, period=PERIOD, notes=notes, apps=out,
+                   admob_platform=dict(daily=(admob or {}).get("platform_daily") or {},
+                                       platforms=sorted(((admob or {}).get("platform_daily") or {}).keys()),
+                                       window=[PERIOD[0], PERIOD[1]]))
     raw = json.dumps(payload, ensure_ascii=False).encode()
     key = bytes.fromhex(os.environ["OMAR2_BOARD_KEY"])
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
