@@ -10,7 +10,7 @@ ASC = "https://api.appstoreconnect.apple.com/v1"
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 MODE = sys.argv[1] if len(sys.argv) > 1 else "inspect"
-assert MODE in ("inspect", "apply", "cleanup"), MODE
+assert MODE in ("inspect", "apply", "cleanup", "welcome_intro"), MODE
 
 def http(method, url, headers=None, body=None):
     h = dict(headers or {})
@@ -387,7 +387,7 @@ def cleanup_duplicate():
         out["welcome_offers"].append({"id": o.get("offerId"), "state": o.get("state"), "phases": phases})
     return out
 
-if MODE == "cleanup":
+if MODE == "cleanup", "welcome_intro":
     print("CLEANUP", json.dumps(cleanup_duplicate(), ensure_ascii=False))
 if MODE == "apply":
     print("APPLY", json.dumps(apply_fixes(), ensure_ascii=False))
