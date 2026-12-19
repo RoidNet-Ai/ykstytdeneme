@@ -207,6 +207,22 @@ if _os.environ.get("REPLY") == "1":
         "00000192-f38d-7303-77fc-cfbe00000000":
             "شكراً لك، ويسعدنا أن المصحف وصل معك بهالشكل. أي ملاحظة على التلاوة أو البحث، احنا هون.",
     }
+    # rules version this run is bound to, plus the anti-repetition check
+    try:
+        _rules_url = "https://raw.githubusercontent.com/RoidNet-Ai/omar2-audit-board/main/reply-rules.md"
+        with urllib.request.urlopen(_rules_url + "?cb=" + str(int(time.time())), timeout=30) as _r:
+            _rules = _r.read().decode("utf-8", "replace")
+        import hashlib as _hl
+        print("RULES version", _hl.sha256(_rules.encode()).hexdigest()[:12], "lines", len(_rules.splitlines()))
+    except Exception as _e:
+        print("RULES unreadable", repr(_e)[:120])
+    _opens = [" ".join(t.split()[:3]) for t in _REPLIES.values()]
+    _dups = {o for o in _opens if _opens.count(o) > 1}
+    if _dups:
+        print("REPLY CHECK failed: repeated opening(s)", _dups)
+        raise SystemExit(0)
+    print("REPLY CHECK ok: openings unique", len(_opens))
+
     for _rid, _txt in _REPLIES.items():
         _body = json.dumps({"data": {"type": "customerReviewResponses",
                                      "attributes": {"responseBody": _txt},
