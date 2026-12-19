@@ -18,4 +18,7 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
         run: python3 .github/invoice_products_probe.py "${{ inputs.mode }}"
