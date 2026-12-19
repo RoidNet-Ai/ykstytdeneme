@@ -902,10 +902,19 @@ def equalize(slug, suf):
           [(e["id"], e["attributes"].get("customerPrice"),
             e["attributes"].get("territory")) for e in eq[:3]])
     existing = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200"
-                       "&include=territory")
+                       "&include=territory,subscriptionPricePoint")
     print("existing price rows", len(existing))
+    have = set()
+    for row in existing:
+        ppid = (((row.get("relationships") or {})
+                 .get("subscriptionPricePoint") or {})
+                .get("data") or {}).get("id")
+        if ppid:
+            have.add(ppid)
     done = 0
     for e in eq:
+        if e["id"] in have:
+            continue
         st, _ = asc.call("POST", "/v1/subscriptionPrices", {"data": {
             "type": "subscriptionPrices",
             "attributes": {"preserveCurrentPrice": False},
@@ -917,6 +926,10 @@ def equalize(slug, suf):
                     "id": e["id"]}}}}}, quiet=True)
         if st < 300:
             done += 1
+        elif st == 429:
+            print(" THROTTLE 429: stopping equalize immediately")
+            FAIL.append(f"equalize {suf} 429")
+            break
         else:
             print(" price post failed", e["id"], st)
             FAIL.append(f"equalize {suf} {st}")
