@@ -1,0 +1,43 @@
+name: Omar 2 audit (host, read-only)
+# Runs Omar 2's read-only audit from this public host repo using existing CI
+# secrets, so the private omar2-audit repo needs no paid Actions minutes.
+# Report returns as a workflow artifact + job summary; Muse/Omar 2 file it
+# as an Issue in RoidNet-Ai/omar2-audit addressed to Omar 1 and Musa/Muse.
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: App slug (repo name under RoidNet-Ai)
+        required: true
+        default: ekpssprep
+      package:
+        description: Package/bundle id (com.roidnet.* only; external/client apps excluded)
+        required: true
+        default: com.roidnet.ekpssprep
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - name: Omar 2 read-only audit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          python3 .github/omar2_audit.py --app "${{ inputs.app }}" --package "${{ inputs.package }}" | tee omar2-report.txt
+          cat omar2-report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omar2-report-${{ inputs.app }}
+          path: |
+            omar2-report.md
+            omar2-report.json
+          retention-days: 14
