@@ -918,8 +918,15 @@ def main():
         incomplete_reasons.append("apple")
     if not admob_ok:
         incomplete_reasons.append("admob")
-    if THROTTLE["hit"] or THROTTLE["blocked"]:
-        incomplete_reasons.append("throttled")
+    # a throttle alone does not spoil the run; losing apps against the last
+    # complete read does. The board must never shrink because of a bad read.
+    prev_src = (prev or {}).get("sources") or {}
+    for _k in ("play", "apple", "admob"):
+        _was = (prev_src.get(_k) or {}).get("apps_ok") or 0
+        if _was and sources[_k]["apps_ok"] < _was - 1:
+            incomplete_reasons.append(_k + "_fewer_apps")
+    if (THROTTLE["hit"] or THROTTLE["blocked"]) and carried:
+        incomplete_reasons.append("throttled_with_carried")
     if carried and len(carried_list := [r for r in out if r.get("carried")]) > len(out) * 0.25:
         incomplete_reasons.append("carried_over_quarter")
     incomplete = bool(incomplete_reasons)
