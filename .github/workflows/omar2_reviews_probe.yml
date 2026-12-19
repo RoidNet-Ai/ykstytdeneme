@@ -15,6 +15,8 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8_REVIEWS }}
           ASC_KEY_ID: MJ4882GP4B
         run: |
+          if [ -z "$ASC_KEY_P8" ]; then echo "ASC_KEY_P8_REVIEWS: EMPTY"; exit 0; fi
+          echo "ASC_KEY_P8_REVIEWS: present (${#ASC_KEY_P8} chars)"
           printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc_reviews.p8"
           export ASC_KEY_PATH="$RUNNER_TEMP/asc_reviews.p8"
           python3 .github/omar2_reviews_probe.py
