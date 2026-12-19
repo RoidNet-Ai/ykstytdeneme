@@ -696,6 +696,26 @@ def exam(slug):
                         "availableTerritories": {"data": [
                             {"type": "territories", "id": t}
                             for t in terr]}}}})
+        # Re-post USA price after availability expansion: Apple equalizes
+        # prices to all available territories (collage subs have 175 price
+        # rows; exam subs created with 1-territory availability have 1).
+        points = asc.all(f"/v1/subscriptions/{sid}/pricePoints"
+                         "?filter[territory]=USA&limit=200")
+        point = next((pp for pp in points
+                      if pp["attributes"].get("customerPrice")
+                      == plan[suf]), None)
+        if point:
+            asc.call("POST", "/v1/subscriptionPrices", {"data": {
+                "type": "subscriptionPrices",
+                "attributes": {"preserveCurrentPrice": False},
+                "relationships": {
+                    "subscription": {"data": {"type": "subscriptions",
+                                              "id": sid}},
+                    "subscriptionPricePoint": {"data": {
+                        "type": "subscriptionPricePoints",
+                        "id": point["id"]}}}}})
+            total = asc.all(f"/v1/subscriptions/{sid}/prices?limit=200")
+            print(" sub price rows total", suf, len(total))
         upload_shot(asc, "subscriptionAppStoreReviewScreenshots",
                     "subscription", "subscriptions", sid, img,
                     f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
