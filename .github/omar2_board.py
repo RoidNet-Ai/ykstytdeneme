@@ -344,35 +344,51 @@ def parse_installs(text):
 
 
 def play_installs(H, pkg):
-    bucket = os.environ.get("PLAY_REPORTS_BUCKET") or ""
-    if not bucket:
-        return None, "play_reports_bucket_not_configured"
-    prefix = urllib.parse.quote(f"stats/installs/installs_{pkg}_", safe="")
-    s, d = http("GET", f"https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}", H)
-    if s == 403:
-        return None, "play_reports_forbidden"
-    if s != 200 or not d:
-        return None, "play_reports_unavailable"
-    daily = {}
-    for item in (d.get("items") or []):
-        if "_overview.csv" not in item["name"]:
+    """Installs from the Play Console reports buckets. Both developer accounts
+    hold apps of ours, so both buckets are read and merged; a package that
+    reports in neither is unavailable with the reason, never zero."""
+    buckets = []
+    for b in ([os.environ.get("PLAY_REPORTS_BUCKET") or ""] +
+              ["pubsite_prod_4902784816999063741", "pubsite_prod_7938101893388220242"]):
+        if b and b not in buckets:
+            buckets.append(b)
+    daily, reasons, found = {}, [], False
+    for bucket in buckets:
+        prefix = urllib.parse.quote(f"stats/installs/installs_{pkg}_", safe="")
+        s, d = http("GET", f"https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}&maxResults=400", H)
+        if s == 403:
+            reasons.append(f"{bucket}:forbidden")
             continue
-        s2, raw = http("GET", "https://storage.googleapis.com/storage/v1/b/"
-                              f"{bucket}/o/{urllib.parse.quote(item['name'], safe='')}?alt=media",
-                       H, raw=True)
-        if s2 != 200 or not raw:
+        if s != 200 or not d:
+            reasons.append(f"{bucket}:unavailable")
             continue
-        parsed = {}
-        for enc in ("utf-16", "utf-8-sig"):
-            try:
-                parsed = parse_installs(raw.decode(enc))
-                break
-            except Exception:
+        items = [i for i in (d.get("items") or []) if i["name"].endswith("_overview.csv")]
+        if not items:
+            reasons.append(f"{bucket}:no_files")
+            continue
+        found = True
+        for item in items:
+            s2, raw = http("GET", "https://storage.googleapis.com/storage/v1/b/"
+                                  f"{bucket}/o/{urllib.parse.quote(item['name'], safe='')}?alt=media",
+                           H, raw=True)
+            if s2 != 200 or not raw:
                 continue
-        daily.update(parsed)
+            parsed = {}
+            for enc in ("utf-16", "utf-8-sig", "utf-8"):
+                try:
+                    parsed = parse_installs(raw.decode(enc))
+                    if parsed:
+                        break
+                except Exception:
+                    continue
+            for dte, val in parsed.items():
+                daily[dte] = daily.get(dte, 0) + val
+    if not daily:
+        return None, ("play_reports_no_rows" if found else
+                      ("play_reports_" + ",".join(reasons[:2]) if reasons else "play_reports_unavailable"))
     rows = {d: v for d, v in daily.items() if PERIOD[0] <= d <= PERIOD[1]}
     if not rows:
-        return None, "play_reports_no_rows"
+        return None, "play_reports_no_rows_in_period"
     return [dict(date=d, installs=v) for d, v in sorted(rows.items())], None
 
 
