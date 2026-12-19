@@ -108,9 +108,18 @@ jobs:
           STATUS=${PIPESTATUS[0]}
           set -e
           if [ "$STATUS" -ne 0 ]; then
-            echo "Release simulator build refused (exit $STATUS); falling back to profile."
+            echo "Release simulator build refused (exit $STATUS); trying profile."
+            set +e
             flutter build ios --simulator --profile --no-codesign 2>&1 | tee build-profile.log
-            echo "mode=profile" >> "$GITHUB_OUTPUT"
+            PSTATUS=${PIPESTATUS[0]}
+            set -e
+            if [ "$PSTATUS" -ne 0 ]; then
+              echo "Profile simulator build also refused (exit $PSTATUS): Flutter supports only debug on simulators. Falling back to debug simulator build; the release binary is proven separately by the signed IPA upload."
+              flutter build ios --simulator --debug --no-codesign 2>&1 | tee build-debug.log
+              echo "mode=debug-simulator" >> "$GITHUB_OUTPUT"
+            else
+              echo "mode=profile" >> "$GITHUB_OUTPUT"
+            fi
           else
             echo "mode=release" >> "$GITHUB_OUTPUT"
           fi
@@ -170,12 +179,12 @@ jobs:
           fi
           exit $FAIL
 
-      - name: In-app flow integration test (profile)
+      - name: In-app flow integration test
         if: ${{ inputs.flow_test == 'true' }}
         timeout-minutes: 30
         run: >-
           flutter test integration_test/launch_flow_test.dart
-          -d ${{ steps.sim.outputs.udid }} --profile
+          -d ${{ steps.sim.outputs.udid }}
 
       - name: Final screenshot
         if: always()
