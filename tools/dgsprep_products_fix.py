@@ -161,7 +161,11 @@ def describe_apple(tag):
     iaps = {}
     for ver in ("inAppPurchasesV2", "inAppPurchases"):
         for x in getall(f"/v1/apps/{APPLE_APP}/{ver}", limit=50):
-            a = x["attributes"]; iaps.setdefault(a.get("productId"), x)
+            a = x["attributes"]
+            if ver == "inAppPurchases":
+                log(tag, "iap-v1-shadow", a.get("productId"), x["id"], a.get("state"), a.get("inAppPurchaseType"))
+                continue
+            iaps.setdefault(a.get("productId"), x)
             locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
             st2, av = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
             terr_n = 0
@@ -171,7 +175,7 @@ def describe_apple(tag):
             prices = iap_prices(x["id"])
             usa = [p for p in prices if p[0] == "USA"]
             log(tag, "iap", ver, a.get("productId"), x["id"], a.get("state"), a.get("inAppPurchaseType"),
-                "USA", usa, "priceRows", len(prices),
+                "USA", usa, "allPrices", prices[:5], "priceRows", len(prices),
                 "locs", [(l["attributes"].get("locale"), l["attributes"].get("name"),
                           len(l["attributes"].get("description") or "")) for l in locs],
                 "terr", terr_n, "reviewShot", bool(shot.get("data")), "reviewNote", bool(a.get("reviewNote")))
@@ -184,11 +188,23 @@ def describe_apple(tag):
 NOTE = ("Unlocks all DGS practice questions and mock exams and removes ads. "
         "Free tier stays open without purchase; no account or demo login needed.")
 SUB_LOCS = {
+    "pro_weekly": {"en-US": ("Pro Weekly", "All questions and mock exams, no ads, for 1 week."),
+                   "ar-SA": ("برو أسبوعي", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة أسبوع."),
+                   "tr": ("Pro Haftalık", "Tüm sorular ve deneme sınavları, reklamsız, 1 hafta.")},
+    "pro_monthly": {"en-US": ("Pro Monthly", "All questions and mock exams, no ads, for 1 month."),
+                    "ar-SA": ("برو شهري", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة شهر."),
+                    "tr": ("Pro Aylık", "Tüm sorular ve deneme sınavları, reklamsız, 1 ay.")},
+    "pro_yearly": {"en-US": ("Pro Yearly", "All questions and mock exams, no ads, for 1 year."),
+                   "ar-SA": ("برو سنوي", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة سنة."),
+                   "tr": ("Pro Yıllık", "Tüm sorular ve deneme sınavları, reklamsız, 1 yıl.")},
     "pro_yrdisc": {"en-US": ("Pro Yearly Special Offer", "All questions and mock exams, no ads, for 1 year."),
                    "ar-SA": ("برو سنوي عرض خاص", "كل الأسئلة والاختبارات التجريبية بلا إعلانات لمدة سنة."),
                    "tr": ("Pro Yıllık Özel Teklif", "Tüm sorular ve deneme sınavları, reklamsız, 1 yıl.")},
 }
 IAP_LOCS = {
+    "pro_lifetime": {"en-US": ("Pro Lifetime", "All questions and mock exams, no ads, forever."),
+                     "ar-SA": ("برو مدى الحياة", "كل الأسئلة والاختبارات التجريبية بلا إعلانات مدى الحياة."),
+                     "tr": ("Pro Ömür Boyu", "Tüm sorular ve deneme sınavları, reklamsız, ömür boyu.")},
     "pro_lifetime_discount": {"en-US": ("Pro Lifetime Special Offer", "All questions and mock exams, no ads, forever."),
                               "ar-SA": ("برو مدى الحياة عرض خاص", "كل الأسئلة والاختبارات التجريبية بلا إعلانات مدى الحياة."),
                               "tr": ("Pro Ömür Boyu Özel Teklif", "Tüm sorular ve deneme sınavları, reklamsız, ömür boyu.")},
@@ -384,6 +400,21 @@ def apple():
         return
     assert groups, "no subscription group"
     gid = groups[0]["id"]
+    glocs = getall(f"/v1/subscriptionGroups/{gid}/subscriptionGroupLocalizations", limit=50)
+    have_g = {l["attributes"].get("locale") for l in glocs}
+    for loc, name in (("en-US", "Pro"), ("ar-SA", "برو"), ("tr", "Pro")):
+        if loc not in have_g:
+            st, _ = call("POST", "/v1/subscriptionGroupLocalizations",
+                         {"data": {"type": "subscriptionGroupLocalizations",
+                                   "attributes": {"locale": loc, "name": name},
+                                   "relationships": {"subscriptionGroup": {"data": {"type": "subscriptionGroups", "id": gid}}}}})
+            log("DGS_APPLY group loc", loc, st)
+    for suffix in ("pro_weekly", "pro_monthly", "pro_yearly"):
+        pid0 = f"{PKG}.{suffix}"
+        if pid0 in subs:
+            complete_sub(subs[pid0][1]["id"], suffix, None)
+    if f"{PKG}.pro_lifetime" in iaps:
+        complete_iap(iaps[f"{PKG}.pro_lifetime"]["id"], "pro_lifetime", None)
     # create missing discount subscription
     pid = f"{PKG}.pro_yrdisc"
     if pid not in subs:
@@ -436,9 +467,10 @@ def revenuecat():
             nxt = d.get("next_page")
             url = nxt.replace(B, "") if nxt else None
         return out
-    st, proj = rcall("GET", f"/v2/projects/{RC_PID}")
-    log("DGS_RC project", st, proj.get("id"), proj.get("name"))
-    assert proj.get("id") == RC_PID
+    projects = items("/v2/projects?limit=100")
+    proj = next((x for x in projects if x.get("id") == RC_PID), None)
+    log("DGS_RC project", proj and proj.get("id"), proj and proj.get("name"), "total", len(projects))
+    assert proj, "identity guard: RC project not found"
     apps = items(f"/v2/projects/{RC_PID}/apps?limit=100")
     for a in apps:
         flags = {f"{s}.{k}": v for s in ("play_store", "app_store")
