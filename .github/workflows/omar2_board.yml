@@ -5,6 +5,11 @@ name: Omar 2 board collect (read-only)
 # counts only, never a financial value and never a secret.
 on:
   workflow_dispatch:
+    inputs:
+      fail_apps:
+        description: "comma list of packages whose Play block is forced to fail (test only)"
+        required: false
+        default: ""
   schedule:
     - cron: "40 2 * * *"
 permissions:
@@ -26,6 +31,7 @@ jobs:
           ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
           PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
+          OMAR2_TEST_FAIL_APPS: ${{ inputs.fail_apps }}
         run: python3 .github/omar2_board.py
       - uses: actions/upload-artifact@v4
         with:
