@@ -816,6 +816,15 @@ def probe(slug):
                     "GET", f"/v1/subscriptions/{s['id']}"
                            "/appStoreReviewScreenshot", quiet=True)
                 sa = (shot.get("data") or {}).get("attributes") or {}
+                prices = asc.all(f"/v1/subscriptions/{s['id']}/prices"
+                                 "?limit=200")
+                print("  PRICES total", len(prices))
+                locs = asc.all(f"/v1/subscriptions/{s['id']}"
+                               "/subscriptionLocalizations?limit=50")
+                print("  LOCS", [(l["attributes"].get("locale"),
+                                  l["attributes"].get("name"),
+                                  bool(l["attributes"].get("description")))
+                                 for l in locs])
                 print("  SHOT", sa.get("assetDeliveryState"),
                       (sa.get("imageAsset") or {}).get("width"),
                       (sa.get("imageAsset") or {}).get("height"))
