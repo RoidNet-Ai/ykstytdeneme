@@ -38,8 +38,7 @@ F.NAMES["pro_yearly_offer"] = {
     "ar-SA": ("Pro سنوي - عرض",
               "كل الأسئلة مفتوحة وبلا إعلانات. يتجدد سنويًا."),
     "es-MX": ("Pro anual oferta",
-              "Todas las preguntas abiertas, sin anuncios. "
-              "Se renueva anualmente."),
+              "Todas las preguntas abiertas, sin anuncios."),
 }
 F.NAMES["pro_lifetime_offer"] = {
     "en-US": ("Pro Lifetime Offer",
@@ -47,7 +46,7 @@ F.NAMES["pro_lifetime_offer"] = {
     "ar-SA": ("Pro مدى الحياة - عرض",
               "كل الأسئلة مفتوحة وبلا إعلانات مدى الحياة."),
     "es-MX": ("Pro de por vida oferta",
-              "Todas las preguntas abiertas, sin anuncios, para siempre."),
+              "Todas las preguntas abiertas, sin anuncios."),
 }
 
 
@@ -387,6 +386,15 @@ def apply_asc(asc, info, territories):
                          raw, live)
     e = info["iaps"].get(f"{PKG}.{NEW_IAP[0]}")
     if e:
+        import time as _time
+        for _try in range(30):
+            vers = asc.all(f"/v2/inAppPurchases/{e['obj']['id']}"
+                           "/versions?limit=10")
+            if vers:
+                log("IAP_VERSION_READY", vers[0]["id"],
+                    vers[0]["attributes"].get("state"))
+                break
+            _time.sleep(10)
         asc.complete_iap(APP, NEW_IAP[0], e, NEW_IAP[1], territories,
                          raw, live)
     # group localization for Spanish if missing
@@ -500,6 +508,35 @@ def apply_rc(proj, apps, state):
                 "/actions/attach_products",
         {"product_ids": list(new_ids.values())})
     log("RC_ENT_ATTACH_NEW", st)
+    # remove the burned Apple products from every path, then delete them
+    products = F.rc_items(f"/projects/{pid}/products?limit=100")
+    burned = [p for p in products
+              if p.get("app_id") == apple_app["id"]
+              and p.get("store_identifier") in BURNED]
+    for p in burned:
+        st, _ = F.rc_call(
+            "POST", f"/projects/{pid}/entitlements/{ent['id']}"
+                    "/actions/detach_products",
+            {"product_ids": [p["id"]]})
+        log("RC_ENT_DETACH_BURNED", p.get("store_identifier"), st)
+        for o in F.rc_items(f"/projects/{pid}/offerings?limit=100"):
+            for pk in F.rc_items(f"/projects/{pid}/offerings/{o['id']}"
+                                 "/packages?limit=100"):
+                attached = F.rc_items(f"/projects/{pid}/packages/{pk['id']}"
+                                      "/products?limit=100")
+                hit = [x for x in attached
+                       if ((x.get("product") or {}).get("id")
+                           or x.get("product_id")) == p["id"]]
+                if hit:
+                    st, _ = F.rc_call(
+                        "POST", f"/projects/{pid}/packages/{pk['id']}"
+                                "/actions/detach_products",
+                        {"product_ids": [p["id"]]})
+                    log("RC_PACKAGE_DETACH_BURNED",
+                        p.get("store_identifier"),
+                        o.get("lookup_key"), pk.get("lookup_key"), st)
+        st, _ = F.rc_call("DELETE", f"/projects/{pid}/products/{p['id']}")
+        log("RC_DELETE_BURNED", p.get("store_identifier"), p["id"], st)
     # discount offering packages: attach new beside the Play products
     offerings = F.rc_items(f"/projects/{pid}/offerings?limit=100")
     off = next((o for o in offerings
@@ -548,35 +585,6 @@ def apply_rc(proj, apps, state):
             {"products": [{"product_id": new_ids[suf],
                            "eligibility_criteria": "all"}]})
         log("RC_PACKAGE_ATTACH_NEW", suf, target_pkg.get("lookup_key"), st)
-    # remove the burned Apple products from every path, then delete them
-    products = F.rc_items(f"/projects/{pid}/products?limit=100")
-    burned = [p for p in products
-              if p.get("app_id") == apple_app["id"]
-              and p.get("store_identifier") in BURNED]
-    for p in burned:
-        st, _ = F.rc_call(
-            "POST", f"/projects/{pid}/entitlements/{ent['id']}"
-                    "/actions/detach_products",
-            {"product_ids": [p["id"]]})
-        log("RC_ENT_DETACH_BURNED", p.get("store_identifier"), st)
-        for o in F.rc_items(f"/projects/{pid}/offerings?limit=100"):
-            for pk in F.rc_items(f"/projects/{pid}/offerings/{o['id']}"
-                                 "/packages?limit=100"):
-                attached = F.rc_items(f"/projects/{pid}/packages/{pk['id']}"
-                                      "/products?limit=100")
-                hit = [x for x in attached
-                       if ((x.get("product") or {}).get("id")
-                           or x.get("product_id")) == p["id"]]
-                if hit:
-                    st, _ = F.rc_call(
-                        "POST", f"/projects/{pid}/packages/{pk['id']}"
-                                "/actions/detach_products",
-                        {"product_ids": [p["id"]]})
-                    log("RC_PACKAGE_DETACH_BURNED",
-                        p.get("store_identifier"),
-                        o.get("lookup_key"), pk.get("lookup_key"), st)
-        st, _ = F.rc_call("DELETE", f"/projects/{pid}/products/{p['id']}")
-        log("RC_DELETE_BURNED", p.get("store_identifier"), p["id"], st)
     return F.rc_read(PKG, proj, apps)
 
 
