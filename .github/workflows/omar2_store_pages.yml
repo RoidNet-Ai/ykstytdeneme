@@ -1,0 +1,25 @@
+name: Omar 2 store pages (spaced, three attempts)
+on:
+  push:
+    paths:
+      - '.github/omar2_store_pages.py'
+      - '.github/omar2_store_pages.txt'
+      - '.github/workflows/omar2_store_pages.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: "20 23 * * *"
+permissions:
+  contents: read
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every package three times, spaced out
+        run: python3 .github/omar2_store_pages.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omar2-store-pages
+          path: store_pages.json
+          retention-days: 3
