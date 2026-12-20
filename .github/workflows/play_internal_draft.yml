@@ -9,6 +9,10 @@ on:
         description: GitHub release tag in RoidNet-Ai/pmpprep
         required: true
         default: v1.3.0-4
+      edit_id:
+        description: existing edit id to commit instead of uploading
+        required: false
+        default: ""
       version_code:
         description: version code
         required: true
@@ -25,10 +29,17 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release download "${{ inputs.tag }}" --repo RoidNet-Ai/pmpprep --pattern "*.aab" --dir aab
-          ls -la aab/
+          if [ -z "${{ inputs.edit_id }}" ]; then
+            gh release download "${{ inputs.tag }}" --repo RoidNet-Ai/pmpprep --pattern "*.aab" --dir aab
+            ls -la aab/
+          fi
       - name: Upload internal draft (not sent for review)
         env:
           FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-        run: python3 tools/play_internal_draft.py com.roidnet.pmpprep "$(ls aab/*.aab | head -1)" "${{ inputs.version_code }}"
+        run: |
+          if [ -n "${{ inputs.edit_id }}" ]; then
+            python3 tools/play_internal_draft.py com.roidnet.pmpprep "edit:${{ inputs.edit_id }}" "${{ inputs.version_code }}"
+          else
+            python3 tools/play_internal_draft.py com.roidnet.pmpprep "$(ls aab/*.aab | head -1)" "${{ inputs.version_code }}"
+          fi
