@@ -65,6 +65,63 @@ def offer_review_note(app):
 F.review_note = offer_review_note
 NOTE = offer_review_note(APP)
 
+FULL_NOTES = """App Review Notes - SAT Prep: Score Quest (com.roidnet.satprep)
+
+Purpose and audience: independent SAT study app for students. Short
+math drills by skill (algebra, advanced math, problem solving and data,
+geometry), vocabulary flip cards, a timed two-stage practice module
+with an estimated score band, and a study-date plan. All questions,
+solutions, definitions and sentences are original content written for
+this app.
+
+Non-affiliation: this app is not affiliated with or endorsed by the
+College Board, uses no College Board logo, and states this in
+onboarding, the paywall, settings, the home map and the listing. SAT
+is a trademark of the College Board. The score band is labeled an
+estimate from the short practice set, not an official prediction.
+
+Distinctness: SAT Prep: Score Quest has its own identity, not a reskin
+of another exam app. The home screen is a winding campus quest map of
+skill stations in a violet-and-yellow student-notebook style with
+sticker cards; the icon is an original graduation cap and pencil on
+notebook paper, and the store screenshots show this map, the worked
+solutions and the vocabulary cards. The content is specific to this
+app: 565 original SAT-style questions (Reading 100, Writing 100,
+Math 365) with step-by-step solutions, 120 original vocabulary cards,
+and a timed two-stage practice module with an estimated score band.
+No official test questions are used.
+
+Access: no account or login. On first launch: 3 onboarding pages,
+then one paywall (close it to see the student offer, close that to
+reach the home map). Free tier: 35% of every section is open
+(35/100 reading, 35/100 writing, 35/100 algebra, 28/82 advanced,
+31/91 data, 32/92 geometry, 42/120 word cards), every worked
+solution is free, and a rewarded video opens 10 more items in a
+section. Locked items show a lock and lead to the paywall.
+
+Paid content: Pro opens all 565 questions and 120 word cards and
+removes ads. Paid products (Apple): com.roidnet.satprep.pro_weekly
+(USD 2.99/week), com.roidnet.satprep.pro_monthly (USD 6.99/month),
+com.roidnet.satprep.pro_yearly (USD 24.99/year),
+com.roidnet.satprep.pro_lifetime (USD 34.99 one-time), plus the
+one-time offer shown when the first paywall is closed:
+com.roidnet.satprep.pro_yearly_offer (USD 17.99/year) and
+com.roidnet.satprep.pro_lifetime_offer (USD 24.99 one-time).
+Closing the offer goes to the home map. Every product unlocks the
+same Pro entitlement. Purchases and restore are in the paywall;
+subscription management stays with Apple.
+
+External services: RevenueCat (purchases), Google AdMob (banner,
+interstitial at natural breaks, app-open on return, native labeled
+in the list, rewarded on tap; Pro removes all), Firebase Analytics/
+Crashlytics/Firestore (feedback). No App Tracking Transparency
+request; ads are non-personalized.
+
+Regional differences: interface in English, Spanish and Arabic
+(RTL). Content questions are in English, as the exam is. Same
+features in all regions.
+"""
+
 
 def log(*a):
     F.log(*a)
@@ -375,7 +432,7 @@ def apply_asc(asc, info, territories):
     if detail:
         cur = detail["attributes"]
         notes = cur.get("notes") or ""
-        new_notes = notes
+        new_notes = FULL_NOTES if len(notes.strip()) < 200 else notes
         for b in BURNED:
             new_notes = new_notes.replace(b, f"{PKG}.pro_yearly_offer"
                                           if "yearly" in b else
