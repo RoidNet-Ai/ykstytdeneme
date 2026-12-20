@@ -1,0 +1,26 @@
+name: Realestateprep discount fix (Apple pro_yearly_offer + pro_lifetime_offer)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit | apply (new Apple products + RevenueCat, no submission)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply]
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography
+      - name: Apple + Play + RevenueCat discount fix (realestateprep only)
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/realestateprep_discount_fix.py "${{ inputs.mode }}"
