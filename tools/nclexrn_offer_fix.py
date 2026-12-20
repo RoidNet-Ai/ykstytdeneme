@@ -219,7 +219,40 @@ def rc_fix(proj, apps, state):
             "/actions/attach_products",
             {"product_ids": sorted(new_ids.values())})
         F.log("RC_ENT_ATTACH_NEW", st)
-    # 3) welcome offering packages attach new (+ play counterparts)
+    # 3) detach burned FIRST (RC package rejects a second product
+    # from the same app), then detach + delete burned Apple RC products (apple app only)
+    for suf in OLD:
+        sid = f"{PKG}.{suf}"
+        prod = have.get((apple["id"], sid))
+        if not prod:
+            F.log("RC_BURNED_ABSENT", sid)
+            continue
+        if ent:
+            st, _ = F.rc_call(
+                "POST",
+                f"/projects/{pid}/entitlements/{ent[0]['id']}"
+                "/actions/detach_products",
+                {"product_ids": [prod["id"]]})
+            F.log("RC_BURNED_ENT_DETACH", sid, st)
+        for okey, (off, pkgs) in offerings.items():
+            for pk in pkgs:
+                attached = F.rc_items(
+                    f"/projects/{pid}/packages/{pk['id']}/products?limit=100")
+                hit = [x for x in attached
+                       if ((x.get("product") or {}).get("id")
+                           or x.get("product_id")) == prod["id"]]
+                if hit:
+                    st, _ = F.rc_call(
+                        "POST",
+                        f"/projects/{pid}/packages/{pk['id']}"
+                        "/actions/detach_products",
+                        {"product_ids": [prod["id"]]})
+                    F.log("RC_BURNED_PKG_DETACH", sid, okey,
+                          pk.get("lookup_key"), st)
+        st, _ = F.rc_call("DELETE", f"/projects/{pid}/products/{prod['id']}")
+        F.log("RC_BURNED_DELETE", sid, prod["id"], st)
+
+    # 4) welcome offering packages attach new (+ play counterparts)
     offerings = state["offerings"]
     welcome = None
     for key in ("welcome", "discount"):
@@ -273,37 +306,6 @@ def rc_fix(proj, apps, state):
                                "eligibility_criteria": "all"}
                               for i in ids]})
             F.log("RC_PACKAGE_ATTACH", key, st, len(ids))
-    # 4) detach + delete burned Apple RC products (apple app only)
-    for suf in OLD:
-        sid = f"{PKG}.{suf}"
-        prod = have.get((apple["id"], sid))
-        if not prod:
-            F.log("RC_BURNED_ABSENT", sid)
-            continue
-        if ent:
-            st, _ = F.rc_call(
-                "POST",
-                f"/projects/{pid}/entitlements/{ent[0]['id']}"
-                "/actions/detach_products",
-                {"product_ids": [prod["id"]]})
-            F.log("RC_BURNED_ENT_DETACH", sid, st)
-        for okey, (off, pkgs) in offerings.items():
-            for pk in pkgs:
-                attached = F.rc_items(
-                    f"/projects/{pid}/packages/{pk['id']}/products?limit=100")
-                hit = [x for x in attached
-                       if ((x.get("product") or {}).get("id")
-                           or x.get("product_id")) == prod["id"]]
-                if hit:
-                    st, _ = F.rc_call(
-                        "POST",
-                        f"/projects/{pid}/packages/{pk['id']}"
-                        "/actions/detach_products",
-                        {"product_ids": [prod["id"]]})
-                    F.log("RC_BURNED_PKG_DETACH", sid, okey,
-                          pk.get("lookup_key"), st)
-        st, _ = F.rc_call("DELETE", f"/projects/{pid}/products/{prod['id']}")
-        F.log("RC_BURNED_DELETE", sid, prod["id"], st)
 
 
 def main():
@@ -454,6 +456,18 @@ def main():
             gone = (apple_id, f"{PKG}.{suf}") not in sids
             F.log("VERIFY_RC_BURNED_GONE", suf, gone)
             ok = ok and gone
+        for okey, (off, pkgs) in state["offerings"].items():
+            if okey not in ("welcome", "discount"):
+                continue
+            refs = [sid for pk in pkgs for _t, sid in pk.get("_refs", [])]
+            for suf in NEW:
+                present = f"{PKG}.{suf}" in refs
+                F.log("VERIFY_RC_WELCOME", suf, present)
+                ok = ok and present
+            for suf in OLD:
+                absent = f"{PKG}.{suf}" not in refs
+                F.log("VERIFY_RC_WELCOME_BURNED_ABSENT", suf, absent)
+                ok = ok and absent
     F.log("VERIFY_RESULT", ok)
 
 
