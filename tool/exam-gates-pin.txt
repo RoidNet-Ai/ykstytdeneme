@@ -1,4 +1,4 @@
 # The exam-gates commit these gate files were synced from.
 # Written by tools/sync_gates.py sync; a Gates leg checks out this commit
 # and compares against it, so a template commit cannot turn an app red.
-commit: 2eb229750f11696aad9825c66149edf392f78eed
+commit: 2a978a167f31d05eba3e74afa58922379b18e796
