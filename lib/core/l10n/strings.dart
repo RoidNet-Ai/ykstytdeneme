@@ -598,6 +598,7 @@ const kTrFmt = <String, String>{
   'tarih_ozel_alt': '{d}, senin girdiğin tarih',
   'tarih_osym_alt': '{d}, ÖSYM takvimi',
   'cozulen_dogru': '{d} / {t} soru doğru çözüldü',
+  'cozulen_yok': 'Henüz soru çözülmedi',
   'tekrar_zamani': '{n} soru tekrar zamanı geldi',
   'devam_et_alt': '{t}, soru {i} / {n}',
   'zayif_kalic': '{c} (%{p} doğru), şimdi çalış',
@@ -689,6 +690,7 @@ const kArFmt = <String, String>{
   'kilitli_soru': '{n} سؤالًا مقفل',
   'soru_ekle': '+{n} أسئلة',
   'cozulen_dogru': '{d} / {t} سؤالًا حُلّت بشكل صحيح',
+  'cozulen_yok': 'لم تحل أي سؤال بعد',
 
   'destek_paketi': 'دعم التطوير، دفعة واحدة {p}',
 
@@ -745,6 +747,7 @@ const kEnFmt = <String, String>{
   'kilitli_soru': '{n} questions locked',
   'soru_ekle': '+{n} questions',
   'cozulen_dogru': '{d} / {t} questions solved correctly',
+  'cozulen_yok': 'No questions solved yet',
 
   'destek_paketi': 'Support development, one time {p}',
 };
