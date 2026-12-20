@@ -27,16 +27,16 @@ NEW = {"pro_yearly_offer": 19.99, "pro_lifetime_offer": 29.99}
 # App languages on Apple (live): en-US, ar-SA, es-MX.
 F.APPS[APP]["es"] = True
 F.NAMES["pro_yearly_offer"] = {
-    "en-US": ("Pro Yearly Offer", "All questions open, no ads. Renews yearly."),
-    "ar-SA": ("برو سنوي - عرض", "كل الأسئلة مفتوحة وبلا إعلانات. يتجدد سنويًا."),
+    "en-US": ("Pro Yearly Offer", "All questions and no ads, for a year."),
+    "ar-SA": ("برو سنوي - عرض", "كل الأسئلة بلا إعلانات لسنة."),
     "es-MX": ("Pro anual - oferta",
-              "Todas las preguntas abiertas, sin anuncios. Se renueva cada año."),
+              "Todo sin anuncios, un año."),
 }
 F.NAMES["pro_lifetime_offer"] = {
-    "en-US": ("Pro Lifetime Offer", "All questions open, no ads, forever."),
-    "ar-SA": ("برو مدى الحياة - عرض", "كل الأسئلة مفتوحة وبلا إعلانات مدى الحياة."),
+    "en-US": ("Pro Lifetime Offer", "Pay once. Unlocked forever, no renewal."),
+    "ar-SA": ("برو مدى الحياة - عرض", "دفعة واحدة، مفتوح للأبد بلا تجديد."),
     "es-MX": ("Pro de por vida - oferta",
-              "Todas las preguntas abiertas, sin anuncios, para siempre."),
+              "Un pago. Todo abierto, sin renovar."),
 }
 
 
@@ -53,23 +53,39 @@ def note(app):
 F.review_note = note
 
 
+FULL_NOTES = """ASVAB Prep 2027 is an independent study app for the ASVAB military entrance test. It is not affiliated with or endorsed by the U.S. Department of Defense or any branch of the armed forces. All 1104 practice questions are original, written for this app.
+
+Audience: people preparing for the ASVAB. No account, no sign-up, no demo credentials needed. Everything works offline on the device.
+
+Free and paid access: 35% of every section is free (383 questions), with the free/locked counts shown per section. Every explanation is free. A rewarded ad opens 10 more questions in a section. Pro (subscription or lifetime) opens all questions and removes ads. Closing the first paywall shows a discount offer with real offer products; closing that returns home.
+
+What each purchase unlocks (all unlock the same Pro entitlement): pro_weekly, pro_monthly, pro_yearly and pro_yearly_offer are auto-renewing subscriptions; pro_lifetime and pro_lifetime_offer are one-time purchases. Prices are shown from the store in the app.
+
+External services: RevenueCat (purchases/entitlement) and Google AdMob with UMP consent (banner, interstitial, app-open, native, rewarded; Pro removes all). No App Tracking Transparency request and no tracking. No backend, no user data leaves the device except through those SDKs.
+
+Regional differences: none in content. Interface in English, Arabic (RTL), and Spanish; questions stay in English because the real ASVAB is in English, and the app states this. Assembling Objects is not included because it needs figure-based items; the listing says so."""
+
+
 def avail_count(asc, kind, oid):
     if kind == "sub":
         path = f"/v1/subscriptions/{oid}/subscriptionAvailability"
     else:
         path = f"/v2/inAppPurchases/{oid}/inAppPurchaseAvailability"
-    st, data = asc.call("GET", path + "?include=availableTerritories&limit=200",
-                        quiet=True)
-    inc = [i for i in data.get("included", []) if i.get("type") == "territories"]
-    # relationship may paginate via included only; also try relationship list
-    if data.get("data"):
-        aid = data["data"]["id"]
-        base = ("/v1/subscriptionAvailabilities/" if kind == "sub"
-                else "/v1/inAppPurchaseAvailabilities/")
-        terrs = asc.all(f"{base}{aid}/availableTerritories?limit=200")
+    st, data = asc.call("GET", path, quiet=True)
+    d = data.get("data") or {}
+    rel = ((d.get("relationships") or {}).get("availableTerritories") or {})
+    related = ((rel.get("links") or {}).get("related") or "")
+    if related:
+        terrs = asc.all(related.replace(
+            "https://api.appstoreconnect.apple.com", "") + "?limit=200")
         if terrs:
             return len(terrs)
-    return len(inc)
+    if d.get("id"):
+        base = ("/v1/subscriptionAvailabilities/" if kind == "sub"
+                else "/v1/inAppPurchaseAvailabilities/")
+        terrs = asc.all(f"{base}{d['id']}/availableTerritories?limit=200")
+        return len(terrs)
+    return 0
 
 
 def review_detail(asc, info, apply=False):
@@ -92,10 +108,9 @@ def review_detail(asc, info, apply=False):
               "offer_lifetime", "pro_lifetime_offer" in notes)
         if notes:
             F.log("REVIEW_NOTES_TEXT", json.dumps(notes)[:2000])
-        if apply and ("pro_yearly_discount" in notes
+        if apply and (not notes or "pro_yearly_discount" in notes
                       or "pro_lifetime_discount" in notes):
-            new = (notes.replace("pro_yearly_discount", "pro_yearly_offer")
-                   .replace("pro_lifetime_discount", "pro_lifetime_offer"))
+            new = FULL_NOTES
             st2, _ = asc.call(
                 "PATCH", f"/v1/appStoreReviewDetails/{d['id']}",
                 {"data": {"type": "appStoreReviewDetails", "id": d["id"],
