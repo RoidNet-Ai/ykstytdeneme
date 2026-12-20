@@ -593,6 +593,10 @@ def merge_store_pages(fresh, prev_pages):
     prev_apps = ((prev_pages or {}).get("apps") or {})
     fresh_at = ((fresh or {}).get("summary") or {}).get("checked_at")
     prev_at = ((prev_pages or {}).get("summary") or {}).get("checked_at")
+    # the page only trusts a verdict block that carries the checker's three
+    # passes, so a carried block keeps the pass count it was read with
+    fresh_passes = ((fresh or {}).get("summary") or {}).get("passes")
+    prev_passes = ((prev_pages or {}).get("summary") or {}).get("passes")
     merged = {}
     for pkg, rec in prev_apps.items():
         if not isinstance(rec, dict):
@@ -612,9 +616,10 @@ def merge_store_pages(fresh, prev_pages):
                 summary=dict(packages=len(merged), gone=len(gone), live=len(live),
                              unknown=len(unknown), stale=len(stale),
                              fresh=len(merged) - len(stale),
-                             passes=(fresh or {}).get("summary", {}).get("passes"),
+                             passes=fresh_passes or prev_passes,
                              checked_at=fresh_at, carried_from=prev_at,
-                             gone_packages=gone[:12], unknown_packages=unknown[:12]))
+                             gone_packages=gone[:12], unknown_packages=unknown[:12],
+                             stale_packages=stale[:12]))
 
 
 def store_page_finding(app, page):
