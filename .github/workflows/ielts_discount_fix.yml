@@ -1,0 +1,635 @@
+name: IELTS discount fix (pro_yearly_offer + pro_lifetime_offer, no submit)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit (read-only) | apply (new Apple products + RevenueCat + review notes, NO submission)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply]
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/ielts
+          path: app-src
+      - run: pip install --quiet google-auth requests pyjwt cryptography
+      - name: Play + ASC + RevenueCat IELTS discount fix
+        env:
+          MODE: ${{ inputs.mode }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          cat > /tmp/ielts_fix.py <<'IELTS_EOF'
+          import hashlib, json, os, re, time
+          import requests
+
+          MODE = os.environ.get("MODE", "audit")  # audit | apply
+          APPLY = MODE == "apply"
+          PKG = "com.roidnet.ielts"
+          OLD_Y = f"{PKG}.pro_yearly_discount"
+          OLD_L = f"{PKG}.pro_lifetime_discount"
+          NEW_Y = f"{PKG}.pro_yearly_offer"
+          NEW_L = f"{PKG}.pro_lifetime_offer"
+          TARGET = {NEW_Y: 19.99, NEW_L: 34.99}
+          SRC = os.environ.get("APP_SRC", "app-src")
+          FAIL = []
+          def log(*a): print(*a, flush=True)
+          log("IELTS_MODE", MODE, "new", NEW_Y, NEW_L)
+
+          # ================= GOOGLE PLAY (read-only) =================
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import AuthorizedSession
+              with open("/tmp/play-sa.json", "w") as fh:
+                  fh.write(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_file(
+                  "/tmp/play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              s = AuthorizedSession(creds)
+              B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              def money(p):
+                  return float(p.get("units", 0)) + (p.get("nanos", 0) / 1e9) if p else None
+              r = s.get(f"{B}/subscriptions"); log("IELTS_PLAY subs", r.status_code)
+              for x in (r.json().get("subscriptions", []) if r.ok else []):
+                  for bp in x.get("basePlans", []):
+                      us = next((money(c.get("price")) for c in bp.get("regionalConfigs", [])
+                                 if c.get("regionCode") == "US"), None)
+                      log("IELTS_PLAY SUB", x.get("productId"), bp.get("basePlanId"),
+                          bp.get("state"), "US", us, "regions", len(bp.get("regionalConfigs", [])),
+                          "listings", [l.get("languageCode") for l in x.get("listings", [])])
+              r = s.get(f"{B}/oneTimeProducts"); log("IELTS_PLAY otps", r.status_code)
+              for x in (r.json().get("oneTimeProducts", []) if r.ok else []):
+                  for po in x.get("purchaseOptions", []):
+                      us = next((money(c.get("price")) for c in po.get("regionalPricingAndAvailabilityConfigs", [])
+                                 if c.get("regionCode") == "US"), None)
+                      log("IELTS_PLAY OTP", x.get("productId"), po.get("purchaseOptionId"),
+                          po.get("state"), "US", us,
+                          "regions", len(po.get("regionalPricingAndAvailabilityConfigs", [])),
+                          "listings", [l.get("languageCode") for l in x.get("listings", [])])
+
+          # ================= APPLE ASC =================
+          def asc():
+              import jwt
+              API = "https://api.appstoreconnect.apple.com"
+              def tok():
+                  now = int(time.time())
+                  return jwt.encode({"iss": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                                     "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+                                    os.environ["ASC_KEY_P8"].strip(), algorithm="ES256",
+                                    headers={"kid": "XNCL6YSP92", "typ": "JWT"})
+              def call(m, path, body=None, **params):
+                  h = {"Authorization": "Bearer " + tok()}
+                  if body is not None: h["Content-Type"] = "application/json"
+                  r = requests.request(m, API + path, headers=h, params=params or None,
+                                       data=None if body is None else json.dumps(body), timeout=180)
+                  if r.status_code == 429:
+                      log("IELTS_429_STOP", m, path); raise SystemExit("429 stop")
+                  try: d = r.json() if r.content else {}
+                  except Exception: d = {"raw": r.text[:400]}
+                  log("IELTS_ASC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("IELTS_ASC_ERR", json.dumps(d.get("errors") or d)[:800])
+                  return r.status_code, d
+              def getall(path, **params):
+                  out, url, p = [], path, dict(params, limit=200)
+                  while url:
+                      _, d = call("GET", url, **p)
+                      out += d.get("data", []) if isinstance(d.get("data"), list) else []
+                      nxt = (d.get("links") or {}).get("next")
+                      url = nxt.replace(API, "") if nxt else None
+                      p = {}
+                  return out
+              def upload_parts(ops, data):
+                  for op in ops or []:
+                      headers = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                      chunk = data[op["offset"]:op["offset"] + op["length"]]
+                      r = requests.request(op["method"], op["url"], data=chunk, headers=headers, timeout=300)
+                      log("IELTS_ASC upload part", r.status_code, len(chunk))
+                      if r.status_code >= 300:
+                          raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+
+              apps = getall("/v1/apps", **{"filter[bundleId]": PKG})
+              if not apps:
+                  log("IELTS_ASC APP NOT FOUND", PKG); FAIL.append("asc app missing"); return
+              APP = apps[0]["id"]
+              log("IELTS_ASC app", APP, apps[0]["attributes"].get("bundleId"),
+                  apps[0]["attributes"].get("name"), apps[0]["attributes"].get("primaryLocale"))
+              versions = getall(f"/v1/apps/{APP}/appStoreVersions",
+                                **{"filter[platform]": "IOS", "limit": 50})
+              for v in versions:
+                  a = v["attributes"]
+                  log("IELTS_ASC version", v["id"], a.get("versionString"), a.get("appStoreState"),
+                      "releaseType", a.get("releaseType"))
+              VER = versions[0]["id"] if versions else None
+              territories = [t["id"] for t in getall("/v1/territories", limit=200)]
+              log("IELTS_ASC territories", len(territories))
+
+              def review_shot_bytes():
+                  for cand in (f"{SRC}/store/fastlane/screenshots/en-US/designed-1290x2796/01.png",
+                               f"{SRC}/store/fastlane/metadata/android/en-US/images/phoneScreenshots/01_home.png"):
+                      if os.path.exists(cand):
+                          log("IELTS_ASC review shot source", cand)
+                          return open(cand, "rb").read(), "01.png"
+                  return None, None
+
+              NAMES_Y = {"en-US": ("Pro Yearly Offer", "Unlock all questions for a year"),
+                         "ar-SA": ("Pro سنوي - عرض", "افتح كل الأسئلة لمدة سنة"),
+                         "tr": ("Pro Yıllık Teklif", "Bir yıl tüm soruları aç")}
+              NAMES_L = {"en-US": ("Pro Lifetime Offer", "Unlock all questions forever"),
+                         "ar-SA": ("Pro مدى الحياة - عرض", "افتح كل الأسئلة للأبد"),
+                         "tr": ("Pro Ömür Boyu Teklif", "Tüm soruları sonsuza dek aç")}
+              NOTE_Y = ("Discount offer shown when the first paywall is closed. Unlocks all "
+                        "720 questions, all mock exams and removes all ads for one year.")
+              NOTE_L = ("Discount offer shown when the first paywall is closed. Unlocks all "
+                        "720 questions, all mock exams and removes all ads forever.")
+
+              def list_all_products(tag):
+                  subs = {}
+                  for g in getall(f"/v1/apps/{APP}/subscriptionGroups", limit=50):
+                      log(tag, "group", g["id"], g["attributes"].get("referenceName"))
+                      for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions", limit=50):
+                          a = sub["attributes"]; subs[a.get("productId")] = (g, sub)
+                          log(tag, "SUB", a.get("productId"), sub["id"], a.get("state"),
+                              a.get("subscriptionPeriod"), "level", a.get("groupLevel"),
+                              "reviewNote", bool(a.get("reviewNote")))
+                  v2 = getall(f"/v1/apps/{APP}/inAppPurchasesV2", limit=50)
+                  v1 = getall(f"/v1/apps/{APP}/inAppPurchases", limit=50)
+                  log(tag, "V2", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state"),
+                                   x["attributes"].get("inAppPurchaseType")) for x in v2])
+                  log(tag, "V1", [(x["id"], x["attributes"].get("productId"),
+                                   x["attributes"].get("state")) for x in v1])
+                  return subs, {x["attributes"].get("productId"): x for x in v2}
+
+              def sub_detail(sub):
+                  locs = getall(f"/v1/subscriptions/{sub['id']}/subscriptionLocalizations", limit=50)
+                  st, d = call("GET", f"/v1/subscriptions/{sub['id']}/prices",
+                               include="subscriptionPricePoint,territory", limit=200)
+                  inc = {i["id"]: i for i in d.get("included", [])}
+                  usa = None
+                  for pr in d.get("data", []):
+                      rel = pr.get("relationships", {})
+                      if (rel.get("territory") or {}).get("data", {}).get("id") == "USA":
+                          pp = inc.get((rel.get("subscriptionPricePoint") or {}).get("data", {}).get("id"), {})
+                          usa = (pp.get("attributes") or {}).get("customerPrice")
+                  st2, d2 = call("GET", f"/v1/subscriptions/{sub['id']}/subscriptionAvailability")
+                  terr_n = 0
+                  if d2.get("data"):
+                      terr_n = len(getall(f"/v1/subscriptionAvailabilities/{d2['data']['id']}/availableTerritories", limit=200))
+                  st3, d3 = call("GET", f"/v1/subscriptions/{sub['id']}/appStoreReviewScreenshot")
+                  return locs, len(d.get("data", [])), usa, terr_n, bool(d3.get("data"))
+
+              def iap_detail(iap):
+                  locs = getall(f"/v2/inAppPurchases/{iap['id']}/inAppPurchaseLocalizations", limit=50)
+                  prices = []
+                  st, d = call("GET", f"/v2/inAppPurchases/{iap['id']}/iapPriceSchedule",
+                               include="manualPrices,baseTerritory")
+                  if d.get("data"):
+                      _, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                   include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"]
+                  st2, d2 = call("GET", f"/v2/inAppPurchases/{iap['id']}/inAppPurchaseAvailability")
+                  terr_n = 0
+                  if d2.get("data"):
+                      terr_n = len(getall(f"/v1/inAppPurchaseAvailabilities/{d2['data']['id']}/availableTerritories", limit=200))
+                  st3, d3 = call("GET", f"/v2/inAppPurchases/{iap['id']}/appStoreReviewScreenshot")
+                  return locs, prices, terr_n, bool(d3.get("data"))
+
+              def detail_all(tag, subs, iaps):
+                  for pid, (g, sub) in sorted(subs.items()):
+                      locs, npr, usa, terr_n, shot = sub_detail(sub)
+                      log(tag, "SUB_DETAIL", pid, sub["attributes"].get("state"),
+                          "locs", [(l["attributes"].get("locale"), l["attributes"].get("name")) for l in locs],
+                          "priceTerritories", npr, "USA", usa, "availability", terr_n, "reviewShot", shot)
+                  for pid, iap in sorted(iaps.items()):
+                      locs, prices, terr_n, shot = iap_detail(iap)
+                      log(tag, "IAP_DETAIL", pid, iap["attributes"].get("state"),
+                          "locs", [(l["attributes"].get("locale"), l["attributes"].get("name")) for l in locs],
+                          "prices", prices, "availability", terr_n, "reviewShot", shot,
+                          "reviewNote", bool(iap["attributes"].get("reviewNote")))
+
+              subs, iaps = list_all_products("IELTS_ASC_BEFORE")
+              detail_all("IELTS_ASC_BEFORE", subs, iaps)
+              if VER:
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  notes = ((d.get("data") or {}).get("attributes") or {}).get("notes") or ""
+                  log("IELTS_ASC review notes len", len(notes),
+                      "oldY", OLD_Y in notes, "oldL", OLD_L in notes,
+                      "oldYbare", "pro_yearly_discount" in notes,
+                      "oldLbare", "pro_lifetime_discount" in notes,
+                      "newYbare", "pro_yearly_offer" in notes,
+                      "newLbare", "pro_lifetime_offer" in notes)
+              if not APPLY:
+                  return
+
+              # ---- create/complete yearly offer subscription in the current group ----
+              base = subs.get(f"{PKG}.pro_yearly")
+              if not base:
+                  log("IELTS_ASC BLOCKER pro_yearly group not found"); FAIL.append("no yearly group"); return
+              group = base[0]
+              if NEW_Y in subs:
+                  sub = subs[NEW_Y][1]
+                  log("IELTS_ASC yearly offer exists", sub["id"], sub["attributes"].get("state"))
+              else:
+                  st, d = call("POST", "/v1/subscriptions",
+                               {"data": {"type": "subscriptions",
+                                         "attributes": {"name": "Pro Yearly Offer", "productId": NEW_Y,
+                                                        "subscriptionPeriod": "ONE_YEAR",
+                                                        "familySharable": False, "reviewNote": NOTE_Y},
+                                         "relationships": {"group": {"data": {
+                                             "type": "subscriptionGroups", "id": group["id"]}}}}})
+                  log("IELTS_ASC yearly offer create", st)
+                  if st >= 400:
+                      FAIL.append(f"create yearly offer {st}"); return
+                  sub = d["data"]
+              sid = sub["id"]
+              call("PATCH", f"/v1/subscriptions/{sid}",
+                   {"data": {"type": "subscriptions", "id": sid,
+                             "attributes": {"name": "Pro Yearly Offer", "familySharable": False,
+                                            "reviewNote": NOTE_Y}}})
+              have = {l["attributes"]["locale"]: l for l in
+                      getall(f"/v1/subscriptions/{sid}/subscriptionLocalizations", limit=50)}
+              for loc, (name, desc) in NAMES_Y.items():
+                  if loc in have:
+                      call("PATCH", f"/v1/subscriptionLocalizations/{have[loc]['id']}",
+                           {"data": {"type": "subscriptionLocalizations", "id": have[loc]["id"],
+                                     "attributes": {"name": name[:30], "description": desc[:45]}}})
+                  else:
+                      call("POST", "/v1/subscriptionLocalizations",
+                           {"data": {"type": "subscriptionLocalizations",
+                                     "attributes": {"name": name[:30], "description": desc[:45],
+                                                    "locale": loc},
+                                     "relationships": {"subscription": {"data": {
+                                         "type": "subscriptions", "id": sid}}}}})
+              st, d = call("GET", f"/v1/subscriptions/{sid}/subscriptionAvailability")
+              if st >= 400 or not d.get("data"):
+                  call("POST", "/v1/subscriptionAvailabilities",
+                       {"data": {"type": "subscriptionAvailabilities",
+                                 "attributes": {"availableInNewTerritories": True},
+                                 "relationships": {
+                                     "subscription": {"data": {"type": "subscriptions", "id": sid}},
+                                     "availableTerritories": {"data": [
+                                         {"type": "territories", "id": t} for t in territories]}}}})
+              else:
+                  av = getall(f"/v1/subscriptionAvailabilities/{d['data']['id']}/availableTerritories", limit=200)
+                  if len(av) < len(territories):
+                      call("PATCH", f"/v1/subscriptionAvailabilities/{d['data']['id']}",
+                           {"data": {"type": "subscriptionAvailabilities", "id": d["data"]["id"],
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {"availableTerritories": {"data": [
+                                         {"type": "territories", "id": t} for t in territories]}}}})
+              # prices: USA exact point + equalizations for missing territories
+              st, d = call("GET", f"/v1/subscriptions/{sid}/prices",
+                           include="subscriptionPricePoint,territory", limit=200)
+              inc = {i["id"]: i for i in d.get("included", [])}
+              have_ter, usa_now = set(), None
+              for pr in d.get("data", []):
+                  rel = pr.get("relationships", {})
+                  ter = (rel.get("territory") or {}).get("data", {}).get("id")
+                  if ter: have_ter.add(ter)
+                  if ter == "USA":
+                      pp = inc.get((rel.get("subscriptionPricePoint") or {}).get("data", {}).get("id"), {})
+                      usa_now = (pp.get("attributes") or {}).get("customerPrice")
+              log("IELTS_ASC yearly offer prices before territories", len(have_ter), "USA", usa_now)
+              if usa_now is None or abs(float(usa_now) - TARGET[NEW_Y]) > 0.001 or len(have_ter) < len(territories):
+                  pts = getall(f"/v1/subscriptions/{sid}/pricePoints",
+                               **{"filter[territory]": "USA", "limit": 200})
+                  pp = next((p for p in pts
+                             if abs(float(p["attributes"].get("customerPrice") or -1) - TARGET[NEW_Y]) < 0.001), None)
+                  if not pp:
+                      log("IELTS_ASC yearly price point NOT FOUND", TARGET[NEW_Y], "points", len(pts))
+                      FAIL.append("yearly price point missing")
+                  else:
+                      eq = getall(f"/v1/subscriptionPricePoints/{pp['id']}/equalizations", limit=200)
+                      def ter_of(e):
+                          t = (e["attributes"].get("territory") or
+                               (e.get("relationships", {}).get("territory") or {}).get("data", {}).get("id"))
+                          if not t:
+                              import base64
+                              try:
+                                  pad = "=" * (-len(e["id"]) % 4)
+                                  t = json.loads(base64.urlsafe_b64decode(e["id"] + pad)).get("t")
+                              except Exception:
+                                  t = None
+                          return t
+                      targets = [(pp, "USA")] + [(e, ter_of(e)) for e in eq if ter_of(e)]
+                      ok = 0
+                      for epp, ter in targets:
+                          if ter in have_ter and not (ter == "USA" and usa_now is not None
+                                                     and abs(float(usa_now) - TARGET[NEW_Y]) > 0.001):
+                              continue
+                          st2, _ = call("POST", "/v1/subscriptionPrices",
+                                        {"data": {"type": "subscriptionPrices",
+                                                  "attributes": {"preserveCurrentPrice": False},
+                                                  "relationships": {
+                                                      "subscription": {"data": {"type": "subscriptions", "id": sid}},
+                                                      "subscriptionPricePoint": {"data": {
+                                                          "type": "subscriptionPricePoints", "id": epp["id"]}},
+                                                      "territory": {"data": {"type": "territories", "id": ter}}}}})
+                          ok += 1 if st2 < 400 else 0
+                      log("IELTS_ASC yearly offer prices created", ok, "/", len(targets))
+              st, d = call("GET", f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
+              if not (st < 400 and d.get("data")):
+                  raw, fname = review_shot_bytes()
+                  if raw:
+                      st, d = call("POST", "/v1/subscriptionAppStoreReviewScreenshots",
+                                   {"data": {"type": "subscriptionAppStoreReviewScreenshots",
+                                             "attributes": {"fileName": fname, "fileSize": len(raw)},
+                                             "relationships": {"subscription": {"data": {
+                                                 "type": "subscriptions", "id": sid}}}}})
+                      if st < 400:
+                          shot = d["data"]
+                          upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                          call("PATCH", f"/v1/subscriptionAppStoreReviewScreenshots/{shot['id']}",
+                               {"data": {"type": "subscriptionAppStoreReviewScreenshots", "id": shot["id"],
+                                         "attributes": {"uploaded": True,
+                                                        "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                  else:
+                      log("IELTS_ASC yearly review shot NO SOURCE"); FAIL.append("yearly shot source")
+
+              # ---- create/complete lifetime offer non-consumable ----
+              if NEW_L in iaps:
+                  iap = iaps[NEW_L]
+                  log("IELTS_ASC lifetime offer exists", iap["id"], iap["attributes"].get("state"))
+              else:
+                  st, d = call("POST", "/v2/inAppPurchases",
+                               {"data": {"type": "inAppPurchases",
+                                         "attributes": {"name": "Pro Lifetime Offer", "productId": NEW_L,
+                                                        "inAppPurchaseType": "NON_CONSUMABLE",
+                                                        "familySharable": False, "reviewNote": NOTE_L},
+                                         "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})
+                  log("IELTS_ASC lifetime offer create", st)
+                  if st >= 400:
+                      FAIL.append(f"create lifetime offer {st}"); return
+                  iap = d["data"]
+              iid = iap["id"]
+              call("PATCH", f"/v2/inAppPurchases/{iid}",
+                   {"data": {"type": "inAppPurchases", "id": iid,
+                             "attributes": {"name": "Pro Lifetime Offer", "familySharable": False,
+                                            "reviewNote": NOTE_L}}})
+              vers = []
+              for _ in range(6):
+                  vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                  if vers: break
+                  time.sleep(10)
+              log("IELTS_ASC lifetime versions", [(v["id"], v["attributes"].get("state")) for v in vers])
+              have = {l["attributes"]["locale"]: l for l in
+                      getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)}
+              for loc, (name, desc) in NAMES_L.items():
+                  if loc in have:
+                      call("PATCH", f"/v2/inAppPurchaseLocalizations/{have[loc]['id']}",
+                           {"data": {"type": "inAppPurchaseLocalizations", "id": have[loc]["id"],
+                                     "attributes": {"name": name[:30], "description": desc[:55]}}})
+                  elif vers:
+                      call("POST", "/v2/inAppPurchaseLocalizations",
+                           {"data": {"type": "inAppPurchaseLocalizations",
+                                     "attributes": {"locale": loc, "name": name[:30],
+                                                    "description": desc[:55]},
+                                     "relationships": {"version": {"data": {
+                                         "type": "inAppPurchaseVersions", "id": vers[0]["id"]}}}}})
+              st, d = call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability")
+              if st >= 400 or not d.get("data"):
+                  call("POST", "/v1/inAppPurchaseAvailabilities",
+                       {"data": {"type": "inAppPurchaseAvailabilities",
+                                 "attributes": {"availableInNewTerritories": True},
+                                 "relationships": {
+                                     "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                     "availableTerritories": {"data": [
+                                         {"type": "territories", "id": t} for t in territories]}}}})
+              locs, prices, terr_n, shot = iap_detail(iap)
+              log("IELTS_ASC lifetime prices before", prices, "target", TARGET[NEW_L])
+              if not any(p and abs(float(p) - TARGET[NEW_L]) < 0.001 for p in prices):
+                  pts = getall(f"/v2/inAppPurchases/{iid}/pricePoints",
+                               **{"filter[territory]": "USA", "limit": 200})
+                  pp = next((p for p in pts
+                             if abs(float(p["attributes"].get("customerPrice") or -1) - TARGET[NEW_L]) < 0.001), None)
+                  if not pp:
+                      log("IELTS_ASC lifetime price point NOT FOUND", TARGET[NEW_L], "points", len(pts))
+                      FAIL.append("lifetime price point missing")
+                  else:
+                      call("POST", "/v1/inAppPurchasePriceSchedules",
+                           {"data": {"type": "inAppPurchasePriceSchedules",
+                                     "relationships": {
+                                         "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                         "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                         "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
+                            "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                                          "attributes": {"startDate": None},
+                                          "relationships": {
+                                              "inAppPurchasePricePoint": {"data": {
+                                                  "type": "inAppPurchasePricePoints", "id": pp["id"]}},
+                                              "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+              st, d = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
+              if not (st < 400 and d.get("data")):
+                  raw, fname = review_shot_bytes()
+                  if raw:
+                      st, d = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                                   {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                             "attributes": {"fileName": fname, "fileSize": len(raw)},
+                                             "relationships": {"inAppPurchaseV2": {"data": {
+                                                 "type": "inAppPurchases", "id": iid}}}}})
+                      if st < 400:
+                          shot = d["data"]
+                          upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                          call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",
+                               {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots", "id": shot["id"],
+                                         "attributes": {"uploaded": True,
+                                                        "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                  else:
+                      log("IELTS_ASC lifetime review shot NO SOURCE"); FAIL.append("lifetime shot source")
+
+              # ---- review notes: swap burned ids (qualified and bare) ----
+              if VER:
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  detail = d.get("data")
+                  if detail:
+                      cur = detail["attributes"]; notes = cur.get("notes") or ""
+                      new = (notes.replace(OLD_Y, NEW_Y).replace(OLD_L, NEW_L)
+                             .replace("pro_yearly_discount", "pro_yearly_offer")
+                             .replace("pro_lifetime_discount", "pro_lifetime_offer"))
+                      log("IELTS_ASC review notes before len", len(notes), "changed", new != notes)
+                      if new != notes:
+                          attrs = {k: cur.get(k) for k in
+                                   ("contactFirstName", "contactLastName", "contactPhone",
+                                    "contactEmail", "demoAccountRequired") if cur.get(k) is not None}
+                          attrs["notes"] = new
+                          call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}",
+                               {"data": {"type": "appStoreReviewDetails", "id": detail["id"],
+                                         "attributes": attrs}})
+
+              subs, iaps = list_all_products("IELTS_ASC_AFTER")
+              detail_all("IELTS_ASC_AFTER", subs, iaps)
+              if VER:
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  notes = ((d.get("data") or {}).get("attributes") or {}).get("notes") or ""
+                  log("IELTS_ASC_AFTER review notes len", len(notes),
+                      "oldYbare", "pro_yearly_discount" in notes,
+                      "oldLbare", "pro_lifetime_discount" in notes,
+                      "newYbare", "pro_yearly_offer" in notes,
+                      "newLbare", "pro_lifetime_offer" in notes)
+
+          # ================= REVENUECAT =================
+          def revenuecat():
+              key = os.environ.get("REVENUECAT_DEV_KEY", "").strip()
+              if not key:
+                  log("IELTS_RC_NO_KEY"); FAIL.append("rc no key"); return
+              H = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+              B = "https://api.revenuecat.com"
+              def call(m, path, body=None):
+                  r = requests.request(m, B + path, headers=H, json=body, timeout=90)
+                  if r.status_code == 429:
+                      log("IELTS_429_STOP RC", m, path); raise SystemExit("429 stop")
+                  log("IELTS_RC", m, path, r.status_code)
+                  if r.status_code >= 400: log("IELTS_RC_ERR", r.text[:600])
+                  try: return r.status_code, (r.json() if r.content else {})
+                  except Exception: return r.status_code, {"raw": r.text[:300]}
+              def items(path):
+                  out, url = [], path
+                  while url:
+                      st, d = call("GET", url)
+                      if st >= 400: break
+                      out += d.get("items", []); url = d.get("next_page")
+                  return out
+              projects = items("/v2/projects?limit=100")
+              proj = next((p for p in projects if (p.get("name") or "").strip().lower() == "ielts"), None)
+              if not proj:
+                  log("IELTS_RC project ielts NOT FOUND among", len(projects)); FAIL.append("rc project"); return
+              pid = proj["id"]
+              log("IELTS_RC project", pid, proj.get("name"))
+              apps = items(f"/v2/projects/{pid}/apps?limit=100")
+              play_app = ios_app = None
+              for a in apps:
+                  ident = ((a.get("app_store") or {}).get("bundle_id")
+                           or (a.get("play_store") or {}).get("package_name"))
+                  log("IELTS_RC app", a["id"], a.get("type"), a.get("name"), ident)
+                  if a.get("type") == "play_store" and ident == PKG: play_app = a
+                  if a.get("type") == "app_store" and ident == PKG: ios_app = a
+              if not ios_app or not play_app:
+                  log("IELTS_RC BLOCKER apps missing ios", bool(ios_app), "play", bool(play_app))
+                  FAIL.append("rc apps"); return
+              def refresh():
+                  ps = items(f"/v2/projects/{pid}/products?limit=100")
+                  return ps, {(p.get("app_id"), p.get("store_identifier")): p for p in ps}
+              products, by_key = refresh()
+              app_type = {a["id"]: a.get("type") for a in apps}
+              log("IELTS_RC products before",
+                  sorted(f"{app_type.get(p.get('app_id'))}:{p.get('store_identifier')}:{p.get('type')}:{p['id']}"
+                         for p in products))
+              ents = items(f"/v2/projects/{pid}/entitlements?limit=100")
+              ent = next((e for e in ents if e.get("lookup_key") == "pro"), None)
+              log("IELTS_RC entitlements", [(e["id"], e.get("lookup_key")) for e in ents])
+              offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
+              log("IELTS_RC offerings", [(o["id"], o.get("lookup_key"), o.get("is_current")) for o in offerings])
+              def offering_state(tag):
+                  prod_by_id = {p["id"]: p for p in refresh()[0]}
+                  if ent:
+                      eps = items(f"/v2/projects/{pid}/entitlements/{ent['id']}/products?limit=100")
+                      log(tag, "entitlement pro",
+                          sorted(f"{app_type.get((prod_by_id.get(x.get('id') or x.get('product_id')) or {}).get('app_id'))}:"
+                                 f"{(prod_by_id.get(x.get('id') or x.get('product_id')) or {}).get('store_identifier')}"
+                                 for x in eps))
+                  for o in items(f"/v2/projects/{pid}/offerings?limit=100"):
+                      for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                          attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                          desc = []
+                          for pp in attached:
+                              rid = (pp.get("product") or {}).get("id") or pp.get("product_id") or pp.get("id")
+                              p = prod_by_id.get(rid, {})
+                              desc.append(f"{app_type.get(p.get('app_id'))}:{p.get('store_identifier')}")
+                          log(tag, "offering", o.get("lookup_key"), "current", o.get("is_current"),
+                              "package", x.get("lookup_key"), sorted(desc))
+              offering_state("IELTS_RC_BEFORE")
+              if not APPLY:
+                  return
+              wanted_new = [(ios_app["id"], NEW_Y, "subscription", "Pro Yearly Offer"),
+                            (ios_app["id"], NEW_L, "non_consumable", "Pro Lifetime Offer")]
+              for app_id, store_id, typ, disp in wanted_new:
+                  if (app_id, store_id) not in by_key:
+                      st, d = call("POST", f"/v2/projects/{pid}/products",
+                                   {"store_identifier": store_id, "app_id": app_id,
+                                    "type": typ, "display_name": disp})
+                      log("IELTS_RC create product", store_id, st, d.get("id"))
+                      if st >= 400: FAIL.append(f"rc create {store_id} {st}")
+              products, by_key = refresh()
+              # remove burned Apple products from every path, then delete RC records
+              burned = [p for p in products if p.get("store_identifier") in (OLD_Y, OLD_L)
+                        and p.get("app_id") == ios_app["id"]]
+              for p in burned:
+                  if ent:
+                      call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/detach_products",
+                           {"product_ids": [p["id"]]})
+                  for o in offerings:
+                      for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                          attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                          hit = [pp for pp in attached
+                                 if ((pp.get("product") or {}).get("id") or pp.get("product_id") or pp.get("id")) == p["id"]]
+                          if hit:
+                              call("POST", f"/v2/projects/{pid}/packages/{x['id']}/actions/detach_products",
+                                   {"product_ids": [p["id"]]})
+                  st, d = call("DELETE", f"/v2/projects/{pid}/products/{p['id']}")
+                  log("IELTS_RC delete burned product", p.get("store_identifier"), p["id"], st)
+              products, by_key = refresh()
+              if ent:
+                  ids = [by_key[(ios_app["id"], s)]["id"] for s in (NEW_Y, NEW_L)
+                         if (ios_app["id"], s) in by_key]
+                  if ids:
+                      call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/attach_products",
+                           {"product_ids": ids})
+              # discount offering packages: $rc_yearly = Play yearly_discount + Apple yearly_offer
+              #                             $rc_lifetime = Play lifetime_discount + Apple lifetime_offer
+              plan = {"$rc_yearly": [(play_app["id"], "pro_yearly_discount:yearly-discount"),
+                                     (ios_app["id"], NEW_Y)],
+                      "$rc_lifetime": [(play_app["id"], f"{PKG}.pro_lifetime_discount"),
+                                       (ios_app["id"], NEW_L)]}
+              off = next((o for o in offerings if o.get("lookup_key") in ("discount", "welcome")), None)
+              if not off:
+                  st, d = call("POST", f"/v2/projects/{pid}/offerings",
+                               {"lookup_key": "discount", "display_name": "Discount"})
+                  off = d if st < 400 else None
+              if off:
+                  log("IELTS_RC discount offering", off.get("lookup_key"), off["id"])
+                  pkgs = items(f"/v2/projects/{pid}/offerings/{off['id']}/packages?limit=100")
+                  for lookup, keys in plan.items():
+                      pkg = next((x for x in pkgs if x.get("lookup_key") == lookup), None)
+                      if not pkg:
+                          st, d = call("POST", f"/v2/projects/{pid}/offerings/{off['id']}/packages",
+                                       {"lookup_key": lookup, "display_name": lookup})
+                          pkg = d if st < 400 else None
+                      if not pkg or not pkg.get("id"):
+                          FAIL.append(f"rc package {lookup}"); continue
+                      prod_ids = [by_key[k]["id"] for k in keys if k in by_key]
+                      missing = [k for k in keys if k not in by_key]
+                      if missing:
+                          log("IELTS_RC package missing products", lookup, missing)
+                          FAIL.append(f"rc missing {lookup}")
+                      if prod_ids:
+                          call("POST", f"/v2/projects/{pid}/packages/{pkg['id']}/actions/attach_products",
+                               {"products": [{"product_id": i, "eligibility_criteria": "all"}
+                                             for i in prod_ids]})
+              products, by_key = refresh()
+              log("IELTS_RC_AFTER products",
+                  sorted(f"{app_type.get(p.get('app_id'))}:{p.get('store_identifier')}:{p.get('type')}:{p['id']}"
+                         for p in products))
+              offering_state("IELTS_RC_AFTER")
+
+          for name, fn in (("play", play), ("asc", asc), ("revenuecat", revenuecat)):
+              try:
+                  fn()
+              except SystemExit:
+                  raise
+              except Exception as e:
+                  import traceback; traceback.print_exc()
+                  log("IELTS_SECTION_FAILED", name, repr(e)[:300]); FAIL.append(name)
+          log("IELTS_DONE", MODE, "failures", FAIL)
+          IELTS_EOF
+          python3 /tmp/ielts_fix.py
