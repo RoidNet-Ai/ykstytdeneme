@@ -1,0 +1,42 @@
+name: Store screenshots
+
+# One dispatch captures every language the app ships. Before this workflow the
+# harness had no caller among the repo's 85 workflows: the three sets in
+# test/screenshots/ were made by hand, so nothing refreshed them.
+on:
+  workflow_dispatch:
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Capture every language
+        run: |
+          set -e
+          LANGS="tr ar en"
+          echo "languages: $LANGS"
+          for LANG in $LANGS; do
+            echo "::group::capture $LANG"
+            # The frames are only written under SHOT_WRITE=1; a plain run
+            # compares and refuses, which is what keeps a committed frame
+            # honest. Here the write is the point.
+            SHOT_WRITE=1 flutter test test/screenshot_test.dart \
+              --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/shots_$LANG.log
+            grep -q "store shots: lang=$LANG frames=10" /tmp/shots_$LANG.log || {
+              echo "::error::the $LANG capture did not report ten frames for lang=$LANG"
+              exit 1
+            }
+            echo "::endgroup::"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ykstytdeneme-store-frames
+          path: test/screenshots/

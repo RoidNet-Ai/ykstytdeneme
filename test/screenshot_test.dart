@@ -82,7 +82,12 @@ Map<String, Object> _seed(QuestionBank bank, String lang) {
   };
 }
 
+/// Frames this run wrote. Printed at the end, so a run that drew one language
+/// or stopped halfway cannot read as a complete set.
+var _frames = 0;
+
 Future<void> _shot(WidgetTester tester, GlobalKey key, String name) async {
+_frames++;
   await tester.runAsync(() => Future.delayed(const Duration(milliseconds: 200)));
   await tester.pump();
   final boundary =
@@ -205,6 +210,13 @@ void main() {
       exam: true,
     ));
     await _shot(tester, key, '08_results');
+
+    print('store shots: lang=$shotLang frames=$_frames dir=test/screenshots/$shotLang');
+    // Ten frames a language is the set this app ships. A run that writes fewer
+    // has stopped early and must not read as a complete set.
+    expect(_frames, 10,
+        reason: 'the capture wrote $_frames frames for lang=$shotLang, not 10: '
+            'a short run must not read as a complete set');
   });
 }
 
