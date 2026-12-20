@@ -1,0 +1,31 @@
+name: satprep discount offer (Apple pro_yearly_offer + pro_lifetime_offer)
+# Muhammad 2026-12-20: Apple discount ids pro_yearly_discount /
+# pro_lifetime_discount are burned V1-only CREATED records. Create clean
+# Apple offer products at the same prices, fix RevenueCat paths and
+# review notes. Play identifiers unchanged. No submit/publish/withdraw,
+# no certificates.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit, apply or verify
+        required: true
+        default: audit
+permissions: {contents: read}
+jobs:
+  discount:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography
+      - name: satprep Apple offer products + RevenueCat
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+        run: python3 tools/satprep_discount_offer.py "${{ inputs.mode }}"
