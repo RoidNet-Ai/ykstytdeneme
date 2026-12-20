@@ -161,9 +161,9 @@ def do_create(asc, app, territories):
     # yearly discount subscription
     pid = f"{pkg}.pro_yearly_discount"
     if pid not in info["subs"]:
-        if any(r["suf"] == "pro_yearly_discount" for r in p["records"]):
-            F.log("CREATE_BLOCKED_RECORD_REMAINS", pkg, pid)
-            return False
+        F.log("CREATE_ATTEMPT_SAME_ID", pkg, pid,
+              "v1_record_remains",
+              any(r["suf"] == "pro_yearly_discount" for r in p["records"]))
         if not info["groups"]:
             F.log("CREATE_NO_GROUP", pkg)
             return False
@@ -178,14 +178,12 @@ def do_create(asc, app, territories):
             "relationships": {"group": {"data": {
                 "type": "subscriptionGroups", "id": gid}}}}})
         F.log("CREATE_SUB", pkg, pid, st, err(data))
-        if st >= 400:
-            return False
     # lifetime discount iap
     pid = f"{pkg}.pro_lifetime_discount"
     if pid not in info["iaps"]:
-        if any(r["suf"] == "pro_lifetime_discount" for r in p["records"]):
-            F.log("CREATE_BLOCKED_RECORD_REMAINS", pkg, pid)
-            return False
+        F.log("CREATE_ATTEMPT_SAME_ID", pkg, pid,
+              "v1_record_remains",
+              any(r["suf"] == "pro_lifetime_discount" for r in p["records"]))
         st, data = asc.call("POST", "/v2/inAppPurchases", {"data": {
             "type": "inAppPurchases",
             "attributes": {"name": "Pro Lifetime Offer", "productId": pid,
@@ -195,8 +193,6 @@ def do_create(asc, app, territories):
             "relationships": {"app": {"data": {"type": "apps",
                                                "id": info["id"]}}}}})
         F.log("CREATE_IAP", pkg, pid, st, err(data))
-        if st >= 400:
-            return False
     # complete both, fresh read
     info = asc.read_app(pkg)
     raw = asc.shot_raw(info)
