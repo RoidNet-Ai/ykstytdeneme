@@ -904,6 +904,7 @@ class Asc:
                      .get("data") or {}).get("id"))
             if not terr:
                 return 1
+            time.sleep(0.35)
             st2, _ = http("POST", f"{ASC}/v1/subscriptionPrices", self.t,
                           {"data": {"type": "subscriptionPrices",
                                     "attributes": attrs,
@@ -918,7 +919,7 @@ class Asc:
                                             "type": "territories",
                                             "id": terr}}}}})
             return 1 if (st2 >= 400 and st2 != 409) else 0
-        with ThreadPoolExecutor(max_workers=8) as ex:
+        with ThreadPoolExecutor(max_workers=2) as ex:
             failed = sum(ex.map(post_eq, data.get("data", [])))
         log("ASC_SUB_PRICES_ALL", pkg, suf, "equalizations",
             len(data.get("data", [])), "failed", failed)
