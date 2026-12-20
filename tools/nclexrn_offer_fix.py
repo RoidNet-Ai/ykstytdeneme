@@ -28,8 +28,11 @@ NEW = ["pro_yearly_offer", "pro_lifetime_offer"]
 TARGETS = {"pro_yearly_offer": 39.99, "pro_lifetime_offer": 59.99}
 
 # Reuse fleet completion with the new suffixes.
-F.NAMES["pro_yearly_offer"] = F.NAMES["pro_yearly_discount"]
-F.NAMES["pro_lifetime_offer"] = F.NAMES["pro_lifetime_discount"]
+for _new, _old in (("pro_yearly_offer", "pro_yearly_discount"),
+                   ("pro_lifetime_offer", "pro_lifetime_discount")):
+    _names = dict(F.NAMES[_old])
+    _names["en-GB"] = _names["en-US"]  # app locales: en-GB + ar-SA
+    F.NAMES[_new] = _names
 NOTE = ("Pro products unlock the full NCLEX-RN question bank (the first "
         "35% of every section, capped at 100 questions, is free) and "
         "remove all ads. No account is needed. RevenueCat validates "
@@ -40,6 +43,19 @@ NOTE = ("Pro products unlock the full NCLEX-RN question bank (the first "
         "paywall is closed.")
 F.review_note = lambda app: NOTE
 
+
+
+FULL_NOTES = """Purpose: NCLEX-RN exam preparation. Original practice questions (728 per language: 664 single-answer + 64 Next-Gen select-all-that-apply) with a rationale for every option, a 25-question timed mock, mistakes review and per-topic readiness. Audience: nursing students and graduates preparing for the NCLEX-RN licensure exam, in English and Arabic.
+
+Distinctness (Guideline 4.3): this is not a reskin of our other exam apps. It has its own clinical patient-rounds identity (white/teal/coral, ECG motif, heart/stethoscope icon, Room 1-5 patient cards, Next-Gen case-study chart), its own original 728-question NCLEX-RN bank with a rationale for every option in English and Arabic, and Arabic help as a core feature. The bank size is stated honestly (728 per language, in the listing); there is no CAT engine and no pass guarantee.
+
+Access: no account or login. Onboarding (3 pages, skippable), then one paywall; closing it shows a one-time discount offer; closing that opens the app. 35% of every topic is free (252 questions) with visible free and locked counts. A rewarded video unlocks 10 more questions in a topic. Paid content stays locked if billing is unavailable (fail-closed).
+
+In-app purchases (all unlock the same Pro access: every question, full mocks, no ads): com.roidnet.nclexrn.pro_weekly (USD 2.99/week), com.roidnet.nclexrn.pro_monthly (USD 7.99/month), com.roidnet.nclexrn.pro_yearly (USD 54.99/year) auto-renewing subscriptions in one group; com.roidnet.nclexrn.pro_lifetime (USD 79.99) non-consumable; discount variants com.roidnet.nclexrn.pro_yearly_offer (USD 39.99/year subscription, same group) and com.roidnet.nclexrn.pro_lifetime_offer (USD 59.99 non-consumable) shown once after the first paywall is closed. Restore purchase is on the paywall.
+
+External services: RevenueCat (subscriptions), Google AdMob with UMP consent and App Tracking Transparency (personalized ads only with consent; otherwise non-personalized). No backend, no user accounts, no health data collected; progress is stored on device only.
+
+Regulated material: independent study aid. Not affiliated with or endorsed by NCSBN; NCLEX is a registered trademark of NCSBN. Questions are original, checked against official sources (NCSBN 2026 test plan, CDC, NIH, MedlinePlus), and are not clinical advice or a substitute for official study material. The mock score is an app-defined study target, not a prediction of the real result. No regional differences."""
 
 def avail_count(asc, kind, oid):
     if kind == "sub":
@@ -136,6 +152,8 @@ def fix_review_notes(asc, info):
                         "pro_yearly_offer / pro_lifetime_offer")
                .replace("pro_yearly_discount", "pro_yearly_offer")
                .replace("pro_lifetime_discount", "pro_lifetime_offer"))
+        if not notes.strip():
+            new = FULL_NOTES
         if new == notes:
             F.log("REVIEW_NOTES_CLEAN", v["id"], "len", len(notes))
             continue
@@ -184,6 +202,7 @@ def rc_fix(proj, apps, state):
     play_ids = {}
     if play:
         for sid in ("pro_yearly_discount",
+                    "pro_yearly_discount:yearly-discount",
                     f"{PKG}.pro_yearly_discount",
                     "pro_lifetime_discount",
                     f"{PKG}.pro_lifetime_discount"):
@@ -393,7 +412,7 @@ def main():
         good = (e["obj"]["attributes"].get("state") == "READY_TO_SUBMIT"
                 and e["usa"] is not None
                 and abs(float(e["usa"]) - 39.99) < 0.005
-                and len(e["locs"]) >= 2 and terr >= 175
+                and len(e["locs"]) >= 3 and terr >= 175
                 and bool(e["shot"])
                 and bool(e["obj"]["attributes"].get("reviewNote")))
         F.log("VERIFY", "pro_yearly_offer",
@@ -410,7 +429,7 @@ def main():
         usa = next((p for t, p in e["prices"] if t == "USA"), None)
         good = (e["obj"]["attributes"].get("state") == "READY_TO_SUBMIT"
                 and usa is not None and abs(float(usa) - 59.99) < 0.005
-                and len(e["locs"]) >= 2 and terr >= 175
+                and len(e["locs"]) >= 3 and terr >= 175
                 and bool(e["shot"])
                 and bool(e["obj"]["attributes"].get("reviewNote")))
         F.log("VERIFY", "pro_lifetime_offer",
