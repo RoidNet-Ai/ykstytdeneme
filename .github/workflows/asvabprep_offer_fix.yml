@@ -1,0 +1,28 @@
+name: asvabprep offer fix (Apple pro_yearly_offer + pro_lifetime_offer)
+# Muhammad 2026-12-20: burned Apple discount ids replaced by clean offer
+# ids, asvabprep only. No submit/publish/withdraw, no certificates.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: probe, apply or verify
+        required: true
+        default: probe
+permissions: {contents: read}
+jobs:
+  offer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography
+      - name: asvabprep Apple offer products + RevenueCat
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+        run: python3 tools/asvabprep_offer_fix.py "${{ inputs.mode }}"
