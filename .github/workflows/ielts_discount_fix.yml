@@ -67,7 +67,19 @@ jobs:
                           bp.get("state"), "US", us, "regions", len(bp.get("regionalConfigs", [])),
                           "listings", [l.get("languageCode") for l in x.get("listings", [])])
               r = s.get(f"{B}/oneTimeProducts"); log("IELTS_PLAY otps", r.status_code)
-              for x in (r.json().get("oneTimeProducts", []) if r.ok else []):
+              otps = []
+              if r.ok and r.content:
+                  try: otps = r.json().get("oneTimeProducts", [])
+                  except Exception: otps = []
+              if not otps:
+                  for pid in (f"{PKG}.pro_lifetime", f"{PKG}.pro_lifetime_discount",
+                              f"{PKG}.pro_yearly_offer", f"{PKG}.pro_lifetime_offer"):
+                      rr = s.get(f"{B}/oneTimeProducts/{pid}")
+                      log("IELTS_PLAY otp get", pid, rr.status_code)
+                      if rr.ok and rr.content:
+                          try: otps.append(rr.json())
+                          except Exception: pass
+              for x in otps:
                   for po in x.get("purchaseOptions", []):
                       us = next((money(c.get("price")) for c in po.get("regionalPricingAndAvailabilityConfigs", [])
                                  if c.get("regionCode") == "US"), None)
@@ -454,7 +466,16 @@ jobs:
                   detail = d.get("data")
                   if detail:
                       cur = detail["attributes"]; notes = cur.get("notes") or ""
-                      new = (notes.replace(OLD_Y, NEW_Y).replace(OLD_L, NEW_L)
+                      src_notes = ""
+                      npath = f"{SRC}/docs/store/app-review-notes.txt"
+                      if os.path.exists(npath):
+                          src_notes = open(npath).read()
+                      base_notes = notes if len(notes) > 200 else src_notes
+                      new = (base_notes.replace(OLD_Y, NEW_Y).replace(OLD_L, NEW_L)
+                             .replace("pro_yearly_offer (iOS) / pro_yearly_discount (Android)",
+                                      "pro_yearly_offer")
+                             .replace("pro_lifetime_offer (iOS) / pro_lifetime_discount (Android)",
+                                      "pro_lifetime_offer")
                              .replace("pro_yearly_discount", "pro_yearly_offer")
                              .replace("pro_lifetime_discount", "pro_lifetime_offer"))
                       log("IELTS_ASC review notes before len", len(notes), "changed", new != notes)
