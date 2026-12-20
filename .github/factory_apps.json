@@ -45,6 +45,10 @@
    "com.roidnet.bedtimestories"
   ],
   [
+   "bloodpressurelog",
+   "com.roidnet.bloodpressurelog"
+  ],
+  [
    "budgetplanner",
    "com.roidnet.budgetplanner"
   ],
@@ -73,12 +77,20 @@
    "com.roidnet.coparenting"
   ],
   [
+   "couchto5k",
+   "com.roidnet.couchto5k"
+  ],
+  [
    "currency.syria.usd",
    "com.roidnet.currency.syria.usd"
   ],
   [
    "dgsprep",
    "com.roidnet.dgsprep"
+  ],
+  [
+   "diabeticfootcare",
+   "com.roidnet.diabeticfootcare"
   ],
   [
    "dua.hajjumrah",
@@ -97,6 +109,10 @@
    "com.roidnet.emergencybinder"
   ],
   [
+   "flashcardmaker",
+   "com.roidnet.flashcardmaker"
+  ],
+  [
    "freelancecontracts",
    "com.roidnet.freelancecontracts"
   ],
@@ -107,6 +123,10 @@
   [
    "godoctory",
    "com.roidnet.godoctory"
+  ],
+  [
+   "gradebook",
+   "com.roidnet.gradebook"
   ],
   [
    "hemma.challenge",
@@ -167,6 +187,10 @@
   [
    "learnarabic",
    "com.roidnet.learnarabic"
+  ],
+  [
+   "lessonplanner",
+   "com.roidnet.lessonplanner"
   ],
   [
    "luxury.hearts.wallpapers",
@@ -245,12 +269,24 @@
    "com.roidnet.pmpprep"
   ],
   [
+   "postpartumrecovery",
+   "com.roidnet.postpartumrecovery"
+  ],
+  [
    "pregnancytrackerdaybydaycalculator",
    "com.roidnet.pregnancytrackerdaybydaycalculator"
   ],
   [
    "quduratprep",
    "com.roidnet.quduratprep"
+  ],
+  [
+   "quitsmoking",
+   "com.roidnet.quitsmoking"
+  ],
+  [
+   "readinglog",
+   "com.roidnet.readinglog"
   ],
   [
    "realestateprep",
@@ -273,8 +309,16 @@
    "com.roidnet.rose.flower.wallpapers"
   ],
   [
+   "rubricmaker",
+   "com.roidnet.rubricmaker"
+  ],
+  [
    "satprep",
    "com.roidnet.satprep"
+  ],
+  [
+   "seatingplan",
+   "com.roidnet.seatingplan"
   ],
   [
    "secretcodes.deviceinfo",
@@ -299,6 +343,14 @@
   [
    "smallbusinessdeductions",
    "com.roidnet.smallbusinessdeductions"
+  ],
+  [
+   "studyplanner",
+   "com.roidnet.studyplanner"
+  ],
+  [
+   "tinnitus",
+   "com.roidnet.tinnitus"
   ],
   [
    "toddlerspeech",
@@ -327,6 +379,10 @@
   [
    "visualschedule",
    "com.roidnet.visualschedule"
+  ],
+  [
+   "vocabnotebook",
+   "com.roidnet.vocabnotebook"
   ],
   [
    "walkingplan",
@@ -365,6 +421,6 @@
    "com.roidnet.zakatcalculator"
   ]
  ],
- "derived_at": "2026-12-19T15:23:40Z",
- "catalog_observed": "2026-12-19T15:14:46.194376+00:00"
+ "derived_at": "2026-12-20T09:53:36Z",
+ "catalog_observed": "2026-12-20T08:44:40.690465+00:00"
 }
