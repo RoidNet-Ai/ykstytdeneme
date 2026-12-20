@@ -1,0 +1,48 @@
+{
+  "name": {
+    "tr": "YKS TYT 2027 Quiz & Mock Exams",
+    "en": "YKS TYT 2027 Quiz & Mock Exams"
+  },
+  "tagline": {
+    "tr": "Konu konu YKS pratiği, hataların kayıtlı",
+    "en": "YKS practice by topic, with your mistakes kept"
+  },
+  "claims": {
+    "tr": [
+      "22.045 soru",
+      "Konu çalışması",
+      "Hata tekrarı"
+    ],
+    "en": [
+      "22,045 questions",
+      "Topic drills",
+      "Mistake review"
+    ]
+  },
+  "langs": [
+    "tr",
+    "en"
+  ],
+  "bg": [
+    "#2962FF",
+    "#12307A"
+  ],
+  "arc": "#93B4FF",
+  "accent": "#F59E0B",
+  "tagline_colour": "#DCE6FF",
+  "icon": "assets/icon/icon.png",
+  "fonts": {
+    "bold": {
+      "tr": "assets/fonts/ptsans/PTSans-Bold.ttf",
+      "en": "assets/fonts/ptsans/PTSans-Bold.ttf"
+    },
+    "regular": {
+      "tr": "assets/fonts/ptsans/PTSans-Regular.ttf",
+      "en": "assets/fonts/ptsans/PTSans-Regular.ttf"
+    }
+  },
+  "shot": {
+    "tr": "fastlane/metadata/android/tr-TR/images/phoneScreenshots/02.png",
+    "en": "fastlane/metadata/android/en-US/images/phoneScreenshots/02.png"
+  }
+}
