@@ -1,0 +1,19 @@
+name: Omar 2 iOS builds (read-only)
+on:
+  push:
+    paths:
+      - '.github/omar2_ios_build.py'
+      - '.github/workflows/omar2_ios_build.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  builds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 .github/omar2_ios_build.py
