@@ -1,14 +1,18 @@
-name: Play internal draft upload (pmpprep first bundle)
+name: Play internal draft upload (exam apps first bundle)
 # Uploads an existing GitHub-release AAB to Play internal track as DRAFT,
 # changes not sent for review. Never publishes. Purpose: first bundle
 # declaring BILLING so one-time lifetime products can be created.
 on:
   workflow_dispatch:
     inputs:
-      tag:
-        description: GitHub release tag in RoidNet-Ai/pmpprep
+      app:
+        description: app suffix (allowlist enforced in script)
         required: true
-        default: v1.3.0-4
+        type: choice
+        options: [asvabprep, ielts, nclexrn, realestateprep, satprep, pmpprep]
+      tag:
+        description: GitHub release tag in RoidNet-Ai/<app>
+        required: true
       edit_id:
         description: existing edit id to commit instead of uploading
         required: false
@@ -16,8 +20,8 @@ on:
       version_code:
         description: version code
         required: true
-        default: "4"
-permissions: {contents: read}
+permissions:
+  contents: read
 jobs:
   upload:
     runs-on: ubuntu-latest
@@ -25,12 +29,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet cryptography
-      - name: Download AAB from pmpprep release
+      - name: Download AAB from app release
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: |
           if [ -z "${{ inputs.edit_id }}" ]; then
-            gh release download "${{ inputs.tag }}" --repo RoidNet-Ai/pmpprep --pattern "*.aab" --dir aab
+            gh release download "${{ inputs.tag }}" --repo "RoidNet-Ai/${{ inputs.app }}" --pattern "*.aab" --dir aab
             ls -la aab/
           fi
       - name: Upload internal draft (not sent for review)
@@ -39,7 +43,7 @@ jobs:
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
         run: |
           if [ -n "${{ inputs.edit_id }}" ]; then
-            python3 tools/play_internal_draft.py com.roidnet.pmpprep "edit:${{ inputs.edit_id }}" "${{ inputs.version_code }}"
+            python3 tools/play_internal_draft.py "com.roidnet.${{ inputs.app }}" "edit:${{ inputs.edit_id }}" "${{ inputs.version_code }}"
           else
-            python3 tools/play_internal_draft.py com.roidnet.pmpprep "$(ls aab/*.aab | head -1)" "${{ inputs.version_code }}"
+            python3 tools/play_internal_draft.py "com.roidnet.${{ inputs.app }}" "$(ls aab/*.aab | head -1)" "${{ inputs.version_code }}"
           fi
