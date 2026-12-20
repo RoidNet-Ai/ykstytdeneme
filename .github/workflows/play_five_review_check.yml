@@ -1,0 +1,26 @@
+name: Play five first-release review check (guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, send]
+        default: audit
+permissions:
+  contents: read
+concurrency:
+  group: play-five-review-check
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Play five ${{ inputs.mode }}
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          test -n "$PLAY_SA_JSON" || { echo "::error::GOOGLE_PLAY_SERVICE_ACCOUNT_JSON empty"; exit 1; }
+          python3 .github/play_five_review_check.py --mode ${{ inputs.mode }}
