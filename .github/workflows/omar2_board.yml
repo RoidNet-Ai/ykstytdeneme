@@ -19,6 +19,7 @@ on:
     - cron: "40 2 * * *"
 permissions:
   contents: read
+  actions: read          # to fetch the store-page checker's artifact
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -26,6 +27,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q cryptography google-auth
+      - name: Latest store-page verdicts (the careful three-pass checker)
+        # The checker runs in its own workflow and keeps its result as an
+        # artifact. Without it the collector has no verdicts to guard: it would
+        # fall back to the last verdicts in the previous payload, all labelled
+        # stale. Only a successful run from the last 36 hours is used, so an old
+        # artifact is never passed off as a fresh look at the store pages. A
+        # missing artifact is not an error; the collector then carries the last
+        # verdicts and says so.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p store-pages
+          gh run list --workflow omar2_store_pages.yml --status success --limit 20 \
+            --json databaseId,createdAt \
+            --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 129600)][0].databaseId // empty' \
+            > run_id.txt
+          if [ -s run_id.txt ]; then
+            echo "store-page verdicts from run $(cat run_id.txt)"
+            gh run download "$(cat run_id.txt)" -n omar2-store-pages -D store-pages || true
+            ls -l store-pages || true
+          else
+            echo "no successful store-page run in the last 36 hours; the collector carries the last verdicts"
+          fi
       - name: Collect audit + money data
         env:
           OMAR2_BOARD_KEY: ${{ secrets.OMAR2_BOARD_KEY }}
@@ -37,6 +62,7 @@ jobs:
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
           PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
           OMAR2_TEST_FAIL_APPS: ${{ inputs.fail_apps }}
+          OMAR2_STORE_PAGES: store-pages/store_pages.json
         run: python3 .github/omar2_board.py
       - uses: actions/upload-artifact@v4
         with:
