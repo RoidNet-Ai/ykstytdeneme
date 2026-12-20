@@ -1,0 +1,40 @@
+name: Resolve or create the workers.dev subdomain
+on:
+  push:
+    paths:
+      - '.github/workflows/relay_subdomain.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Resolve or create
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          set -u
+          if [ -z "$CF_API_TOKEN" ]; then echo "CF_API_TOKEN missing"; exit 1; fi
+          ACC=$(curl -s -H "Authorization: Bearer $CF_API_TOKEN" https://api.cloudflare.com/client/v4/accounts \
+                | python3 -c "import sys,json;d=json.load(sys.stdin);print((d.get('result') or [{}])[0].get('id',''))")
+          echo "account: ${ACC:0:6}…"
+          echo "--- current subdomain"
+          curl -s -H "Authorization: Bearer $CF_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" | tee sub.json | head -c 400; echo
+          SUB=$(python3 -c "import json;d=json.load(open('sub.json'));print((d.get('result') or {}).get('subdomain') or '')")
+          if [ -z "$SUB" ]; then
+            echo "--- none; creating"
+            for NAME in roidnet-omar2 omar2-audit-board roidnetai-omar2; do
+              curl -s -X PUT -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \
+                -d "{\"subdomain\":\"$NAME\"}" \
+                "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" -o put.json
+              SUB=$(python3 -c "import json;d=json.load(open('put.json'));print((d.get('result') or {}).get('subdomain') or '')")
+              if [ -n "$SUB" ]; then echo "created: $SUB"; break; fi
+              echo "failed for $NAME:"; head -c 300 put.json; echo
+            done
+          fi
+          echo "SUBDOMAIN=$SUB" >> "$GITHUB_ENV"
+          echo "--- health check"
+          curl -s -m 20 "https://omar2-relay.${SUB}.workers.dev/health" -w ' http=%{http_code}\n' || true
