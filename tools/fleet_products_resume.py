@@ -548,7 +548,17 @@ def asc_token():
 
 class Asc:
     def __init__(self, token):
-        self.t = token
+        self._t = token
+        self._issued = time.time()
+
+    @property
+    def t(self):
+        # ASC JWT max 20 min; refresh well before expiry (apply runs long)
+        if time.time() - self._issued > 600:
+            self._t = asc_token()
+            self._issued = time.time()
+            log("ASC_TOKEN_REFRESHED")
+        return self._t
 
     def call(self, method, path, body=None, quiet=False):
         st, data = http(method, ASC + path, self.t, body)
@@ -887,13 +897,13 @@ class Asc:
         st, data = self.call(
             "GET", f"/v1/subscriptionPricePoints/{pp}/equalizations"
             "?include=territory&limit=200", quiet=True)
-        failed = 0
-        for e in data.get("data", []):
+        from concurrent.futures import ThreadPoolExecutor
+
+        def post_eq(e):
             terr = ((e.get("relationships", {}).get("territory", {})
                      .get("data") or {}).get("id"))
             if not terr:
-                failed += 1
-                continue
+                return 1
             st2, _ = http("POST", f"{ASC}/v1/subscriptionPrices", self.t,
                           {"data": {"type": "subscriptionPrices",
                                     "attributes": attrs,
@@ -907,8 +917,9 @@ class Asc:
                                         "territory": {"data": {
                                             "type": "territories",
                                             "id": terr}}}}})
-            if st2 >= 400 and st2 != 409:
-                failed += 1
+            return 1 if (st2 >= 400 and st2 != 409) else 0
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            failed = sum(ex.map(post_eq, data.get("data", [])))
         log("ASC_SUB_PRICES_ALL", pkg, suf, "equalizations",
             len(data.get("data", [])), "failed", failed)
 
