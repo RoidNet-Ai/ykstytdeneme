@@ -30,6 +30,7 @@ F.review_note = lambda app: NOTE
 F.NAMES["pro_yearly_offer"] = F.NAMES["pro_yearly_discount"]
 F.NAMES["pro_lifetime_offer"] = F.NAMES["pro_lifetime_discount"]
 log = F.log
+REVIEW_NOTES = 'App Review Notes - House Tour: Real Estate Exam (com.roidnet.realestateprep)\n\nPurpose: practice for the US real estate salesperson license exam\n(national portion topics). Audience: exam candidates.\nNo account or login. Everything works offline; questions are bundled.\nEnglish only, like the license exam itself.\nFree tier: 35% of every section is open (211 of 588 questions), with\nlock counts shown. A rewarded video opens 10 more questions in a\nsection. The paywall appears once after onboarding and when locked\ncontent is tapped; closing it shows a discount offer, closing that\nreturns home.\nPaid content: Pro unlocks all 588 questions, unlimited mock exams,\nweak-area drills, and removes all ads.\nProducts (all unlock the same "pro" entitlement):\n- pro_weekly $3.99/week, pro_monthly $8.99/month,\n  pro_yearly $34.99/year, pro_yearly_offer $24.99/year (Apple; Google Play id pro_yearly_discount),\n  pro_lifetime $49.99 one-time, pro_lifetime_offer $39.99 one-time (Apple; Google Play id pro_lifetime_discount).\nExternal services: RevenueCat (purchases), Google AdMob (ads, UMP\nconsent, ATT on iOS), no backend, no user data collected by us.\nRegional differences: none; content is the national portion, state law\nvaries and the app says so in its disclaimer and store description.\nNot affiliated with or endorsed by any state licensing authority,\nstate real estate commission, or exam provider. All 588 questions are\noriginal practice questions, not official exam questions.\n\nDistinctness (Guideline 4.3): this is not a recolored copy of our other\nexam apps. It has its own house-tour concept and flow: the home screen\nis a property listing, the 7 sections are rooms of one house, free\nquestions are open doors, locked questions are locked doors, the\nrewarded video is a golden key, Pro is the key handover, and progress\nis "how close is closing day?". It has its own emerald/gold/ivory\nblueprint artwork, deed cards, arched-door tiles, icon (ivory house,\ngold roof and key on an emerald blueprint grid), feature graphic and\nscreenshots with house-tour headlines. The question bank, explanations\nand cited public sources are specific to real estate licensing topics\n(ownership, contracts and agency, fair housing, valuation and finance,\nreal estate math, RESPA and settlement, title and land description).\n'
 
 
 def avail_count(asc, kind, oid):
@@ -148,18 +149,16 @@ def rc_apply(proj, apps):
         st, _ = F.rc_call("DELETE", f"/projects/{pid}/products/{p['id']}")
         log("RC_DELETE_BURNED", p.get("store_identifier"), st)
     # 2) create/ensure wanted products (Play discount kept, Apple offer new)
+    existing = {(p.get("app_id"), p.get("store_identifier")): p for p in products}
+    def play_sid(fragment, fallback):
+        return next((sid for (aid, sid) in existing
+                     if aid == play["id"] and sid and fragment in sid), fallback)
     wanted = [
-        (play["id"], "pro_yearly_discount", "subscription", "Pro Yearly Offer"),
-        (play["id"], "pro_lifetime_discount", "non_consumable", "Pro Lifetime Offer"),
+        (play["id"], play_sid("pro_yearly_discount", "pro_yearly_discount"), "subscription", "Pro Yearly Offer"),
+        (play["id"], play_sid("pro_lifetime_discount", "pro_lifetime_discount"), "non_consumable", "Pro Lifetime Offer"),
         (apple["id"], NEW_SUB, "subscription", "Pro Yearly Offer"),
         (apple["id"], NEW_IAP, "non_consumable", "Pro Lifetime Offer"),
     ]
-    # Play lifetime may be qualified id; discover from existing products
-    existing = {(p.get("app_id"), p.get("store_identifier")): p for p in products}
-    play_lifetime = next((sid for (aid, sid) in existing
-                          if aid == play["id"] and sid and sid.endswith("pro_lifetime_discount")), None)
-    if play_lifetime and play_lifetime != "pro_lifetime_discount":
-        wanted[1] = (play["id"], play_lifetime, "non_consumable", "Pro Lifetime Offer")
     log("RC_WANTED", wanted)
     ids = {}
     for app_id, sid, typ, name in wanted:
@@ -193,9 +192,15 @@ def rc_apply(proj, apps):
     off, pkgs = offerings[lookup]
     # existing package keys in welcome (reuse annual/lifetime keys present)
     pkg_map = {pk.get("lookup_key"): pk for pk in pkgs}
-    annual_key = next((k for k in ("$rc_annual", "$rc_yearly") if k in pkg_map), "$rc_annual")
-    plan = {annual_key: [ids.get("pro_yearly_discount"), ids.get(NEW_SUB)],
-            "$rc_lifetime": [ids.get(wanted[1][1]), ids.get(NEW_IAP)]}
+    def key_holding(fragment, fallback):
+        for pk in pkgs:
+            if any(fragment in (sid or "") for _t, sid in pk.get("_refs", [])):
+                return pk.get("lookup_key")
+        return fallback
+    annual_key = key_holding("pro_yearly_discount", "$rc_annual")
+    lifetime_key = key_holding("pro_lifetime_discount", "$rc_lifetime")
+    plan = {annual_key: [ids.get(wanted[0][1]), ids.get(NEW_SUB)],
+            lifetime_key: [ids.get(wanted[1][1]), ids.get(NEW_IAP)]}
     for key, pids in plan.items():
         pids = [x for x in pids if x]
         pk = pkg_map.get(key)
@@ -266,17 +271,12 @@ def asc_apply(asc, info, territories):
             continue
         cur = detail["attributes"]
         notes = cur.get("notes") or ""
-        if "pro_yearly_discount" not in notes and "pro_lifetime_discount" not in notes:
+        if notes.strip() and "pro_yearly_discount" not in notes.replace("Google Play id pro_yearly_discount", "") and "pro_lifetime_discount" not in notes.replace("Google Play id pro_lifetime_discount", ""):
             log("ASC_REVIEW_NOTES_CLEAN", v["id"], len(notes))
             continue
-        new = notes.replace("pro_yearly_discount", "pro_yearly_offer")
-        new = new.replace("pro_lifetime_discount", "pro_lifetime_offer")
-        clarifier = ("On Apple the discount products are pro_yearly_offer and "
-                     "pro_lifetime_offer; Google Play keeps its own "
-                     "pro_yearly_discount and pro_lifetime_discount ids for "
-                     "the same prices.")
-        if clarifier not in new:
-            new = new.rstrip() + "\n" + clarifier + "\n"
+        new = REVIEW_NOTES if not notes.strip() else notes.replace(
+            "pro_yearly_discount", "pro_yearly_offer").replace(
+            "pro_lifetime_discount", "pro_lifetime_offer")
         attrs = {k: cur.get(k) for k in ("contactFirstName", "contactLastName",
                                          "contactPhone", "contactEmail",
                                          "demoAccountRequired") if cur.get(k) is not None}
