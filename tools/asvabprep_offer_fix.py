@@ -283,14 +283,19 @@ def apply_rc():
             F.log("RC_ENT_DETACH_BURNED", st,
                   json.dumps(data)[:300] if st >= 400 else "")
     # discount offering packages: attach new, detach burned everywhere
+    burned_by_sid = {b: have[(apple["id"], b)]["id"] for b in BURNED
+                     if (apple["id"], b) in have}
     for lookup, (off, pkgs) in state["offerings"].items():
         for pk in pkgs:
-            if burned_ids:
+            attached = [burned_by_sid[b] for b in BURNED
+                        if ("app_store", b) in pk.get("_refs", [])
+                        and b in burned_by_sid]
+            if attached:
                 st, data = F.rc_call(
                     "POST",
                     f"/projects/{pid}/packages/{pk['id']}"
                     "/actions/detach_products",
-                    {"product_ids": burned_ids})
+                    {"product_ids": attached})
                 F.log("RC_PKG_DETACH_BURNED", lookup, pk.get("lookup_key"),
                       st, json.dumps(data)[:200] if st >= 400 else "")
     off, pkgs = state["offerings"].get("discount", (None, []))
