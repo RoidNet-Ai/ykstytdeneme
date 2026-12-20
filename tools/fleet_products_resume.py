@@ -203,8 +203,13 @@ def snap(p, f):
 
 
 def play_pid(pkg, suf):
-    # qualified discount subscription id exceeds Play length limit
-    return suf if suf == "pro_yearly_discount" else f"{pkg}.{suf}"
+    # qualified discount subscription id exceeds Play length limit;
+    # realestateprep RC already uses plain subscription ids, match them
+    if suf == "pro_yearly_discount":
+        return suf
+    if pkg == "com.roidnet.realestateprep" and suf in PERIODS:
+        return suf
+    return f"{pkg}.{suf}"
 
 
 def play_listings(app, suf, benefits=False):
@@ -691,7 +696,7 @@ class Asc:
                 "avail": bool(avail.get("data")), "shot": shot.get("data")}
         live = any(v.get("appStoreState") == "READY_FOR_SALE"
                    for v in versions)
-        return {"id": app_id, "versions": versions, "live": live,
+        return {"id": app_id, "pkg": pkg, "versions": versions, "live": live,
                 "groups": groups, "subs": subs, "iaps": iaps}
 
     # --- completion helpers ---
@@ -720,6 +725,37 @@ class Asc:
                     return raw
                 except Exception as exc:
                     log("ASC_SHOT_DOWNLOAD_FAIL", oid, type(exc).__name__)
+        # fallback: the app's own store screenshot from its public repo
+        fallbacks = {
+            "com.roidnet.nclexrn":
+                "store/art/current/phone/en/01_rounds.png",
+            "com.roidnet.realestateprep":
+                "test/screenshots/en/01_home.png",
+            "com.roidnet.satprep":
+                "store/art/current/phone/en/01_map.png",
+        }
+        # pkg known from candidates context via info
+        pkg = info.get("pkg")
+        path = fallbacks.get(pkg)
+        if path:
+            url = (f"https://raw.githubusercontent.com/RoidNet-Ai/"
+                   f"{pkg.split('.')[-1]}/main/{path}")
+            try:
+                with urllib.request.urlopen(url, timeout=180) as resp:
+                    raw = resp.read()
+                if raw[:8] == b"\x89PNG\r\n\x1a\n" and len(raw) > 24:
+                    w = int.from_bytes(raw[16:20], "big")
+                    h = int.from_bytes(raw[20:24], "big")
+                    log("ASC_SHOT_REPO", pkg, path, w, h, len(raw))
+                    accepted = {(1179, 2556), (1290, 2796), (1242, 2688),
+                                (1284, 2778), (750, 1334), (1242, 2208),
+                                (1125, 2436), (828, 1792), (1170, 2532),
+                                (1080, 2340), (1440, 3120), (1320, 2868)}
+                    if (w, h) in accepted:
+                        return raw
+                    log("ASC_SHOT_REPO_DIMS_NOT_ACCEPTED", w, h)
+            except Exception as exc:
+                log("ASC_SHOT_REPO_FAIL", pkg, type(exc).__name__)
         log("ASC_SHOT_SOURCE NONE")
         return None
 
@@ -1110,10 +1146,11 @@ def rc_read(pkg, proj, apps):
                 inner = p.get("product") or p
                 return (store_ids.get(inner.get("app_id")),
                         inner.get("store_identifier"))
+            pk["_refs"] = sorted(ref(p) for p in attached)
             log("RC_PACKAGE", pkg, o.get("lookup_key"),
                 "current" if o.get("is_current") else "",
                 pk.get("lookup_key"), pk["id"],
-                sorted(ref(p) for p in attached))
+                pk["_refs"])
     return {"products": products, "entitlements": ent_map,
             "offerings": off_map, "store_ids": store_ids}
 
@@ -1178,11 +1215,24 @@ def rc_apply(pkg, proj, apps, state, wanted):
     plan[1] = (discount_lookup, DISCOUNT, False)
     for lookup, sufs, make_current in plan:
         ids_by_key = {}
+        # reuse an existing package key when it already holds this product
+        existing_key = {}
+        if lookup in offerings:
+            for pk in offerings[lookup][1]:
+                for store_type, sid in pk.get("_refs", []):
+                    existing_key[(store_type, sid)] = pk.get("lookup_key")
+        wanted_map = {(s, t): sid for (s, t, sid, _rt) in wanted}
         for suf in sufs:
             ids = [prod_ids[(suf, t)] for t in ("play_store", "app_store")
                    if (suf, t) in prod_ids]
             if ids:
-                ids_by_key[pkg_keys[suf]] = ids
+                key = pkg_keys[suf]
+                for t in ("play_store", "app_store"):
+                    sid = wanted_map.get((suf, t))
+                    if sid and (t, sid) in existing_key:
+                        key = existing_key[(t, sid)]
+                        break
+                ids_by_key.setdefault(key, []).extend(ids)
         if not ids_by_key:
             continue
         if lookup not in offerings:
@@ -1342,15 +1392,17 @@ def main():
         apple_sufs = SUFFIXES if app == "pmpprep" else MAIN
         for suf in apple_sufs:
             target = cfg["targets"][suf]
+            apple_suf = suf + "_offer" if (app == "pmpprep"
+                                           and suf in DISCOUNT) else suf
             if suf in PERIODS:
-                e = info["subs"].get(f"{pkg}.{suf}")
+                e = info["subs"].get(f"{pkg}.{apple_suf}")
                 if e:
                     asc.complete_sub(app, suf, e, target, territories,
                                      raw, live)
                 else:
                     log("ASC_SUB_MISSING_NOT_CREATED", pkg, suf)
             else:
-                e = info["iaps"].get(f"{pkg}.{suf}")
+                e = info["iaps"].get(f"{pkg}.{apple_suf}")
                 if e:
                     # pmpprep: do not reprice Apple; target = its own price
                     t = target
