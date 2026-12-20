@@ -1,0 +1,34 @@
+name: fleet products resume (5 exam apps + pmpprep lifetime)
+# Resume 2026-12-20: subscription price parity + product data completion
+# for asvabprep/ielts/nclexrn/realestateprep/satprep and pmpprep Play
+# lifetime creation. No Apple discount creation/deletion for the 5
+# (Muhammad decision pending), no submit/publish/withdraw, no certs.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: state or apply
+        required: true
+        default: state
+      only:
+        description: single app suffix or empty for all 6
+        required: false
+        default: ""
+permissions: {contents: read}
+jobs:
+  products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography
+      - name: Play + Apple + RevenueCat
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+        run: python3 tools/fleet_products_resume.py "${{ inputs.mode }}" "${{ inputs.only }}"
