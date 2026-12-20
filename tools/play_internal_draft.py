@@ -45,6 +45,19 @@ def call(method, url, body=None, raw=None, ctype="application/json"):
         try: return e.code, json.loads(p or "{}")
         except json.JSONDecodeError: return e.code, {"raw": p[:800]}
 
+if AAB.startswith("edit:"):
+    eid = AAB[5:]; print("EXISTING_EDIT", eid)
+    st, res = call("POST", f"{BASE}/edits/{eid}:commit", {})
+    print("COMMIT_PLAIN_INTERNAL", st, json.dumps(res)[:500])
+    if st >= 400: sys.exit(1)
+    st, edit = call("POST", f"{BASE}/edits", {}); eid = edit["id"]
+    st, tracks = call("GET", f"{BASE}/edits/{eid}/tracks")
+    for tr in tracks.get("tracks", []):
+        for rel in tr.get("releases", []):
+            print("AFTER_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"))
+    call("DELETE", f"{BASE}/edits/{eid}")
+    print("RESULT existing internal draft edit committed")
+    sys.exit(0)
 st, edit = call("POST", f"{BASE}/edits", {})
 print("EDIT", st, edit.get("id")); eid = edit["id"]
 st, tracks = call("GET", f"{BASE}/edits/{eid}/tracks")
@@ -67,6 +80,10 @@ print("TRACK_INTERNAL_DRAFT", st, json.dumps(tr)[:500])
 if st >= 400: sys.exit(1)
 st, res = call("POST", f"{BASE}/edits/{eid}:commit?changesNotSentForReview=true", {})
 print("COMMIT_NOT_SENT_FOR_REVIEW", st, json.dumps(res)[:500])
+if st == 400 and "must not be set" in json.dumps(res):
+    # Internal testing is not reviewed; Play sends such changes automatically.
+    st, res = call("POST", f"{BASE}/edits/{eid}:commit", {})
+    print("COMMIT_PLAIN_INTERNAL", st, json.dumps(res)[:500])
 if st >= 400: sys.exit(1)
 st, edit = call("POST", f"{BASE}/edits", {}); eid = edit["id"]
 st, tracks = call("GET", f"{BASE}/edits/{eid}/tracks")
