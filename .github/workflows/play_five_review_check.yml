@@ -4,7 +4,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [audit, send]
+        options: [audit, send, probe]
         default: audit
 permissions:
   contents: read

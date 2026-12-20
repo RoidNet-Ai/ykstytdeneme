@@ -309,9 +309,90 @@ def send_one(s, slug, pkg):
     return result
 
 
+def probe_one(s, slug, pkg):
+    """Discriminating in-review probe.
+
+    An identical re-assert commit is accepted even while in review, so it
+    cannot distinguish sent vs not-sent. This probe makes one harmless real
+    change (production release name format, console-internal only) in a
+    fresh edit and commits with ERROR_IF_IN_REVIEW:
+      - 400 in-review -> already in review; edit deleted, review untouched,
+                         name change discarded. Proof of sent.
+      - commit 200    -> was NOT in review; this commit sends everything
+                         for review now (with the harmless name format).
+    """
+    audit = audit_one(s, slug, pkg)
+    print("AUDIT", json.dumps(public(audit), ensure_ascii=False), flush=True)
+    result = {"slug": slug, "package": pkg, "complete": audit["complete"],
+              "gaps": audit["gaps"]}
+    if not audit["complete"]:
+        result.update(verdict="not-sent-incomplete-gate", changed="nothing")
+        print("RESULT", json.dumps(result, ensure_ascii=False), flush=True)
+        return result
+    st, ed, _ = req(s, "POST", f"{PB}/{pkg}/edits", {})
+    if st >= 400 or "id" not in ed:
+        result.update(verdict="edit-create-failed", changed="nothing", status=st)
+        print("RESULT", json.dumps(result, ensure_ascii=False), flush=True)
+        return result
+    eid = ed["id"]
+    releases = []
+    for r in audit["_prod_releases_raw"]:
+        rel = {k: r[k] for k in ("name", "versionCodes", "status", "releaseNotes",
+                                 "userFraction", "inAppUpdatePriority",
+                                 "countryTargeting") if k in r}
+        code = str(rel["versionCodes"][0])
+        base = rel["name"].split(" (")[0]
+        rel["name"] = base if rel["name"] != base else f"{base} ({code})"
+        result["probe_release_name"] = rel["name"]
+        releases.append(rel)
+    st, put, ptext = req(s, "PUT", f"{PB}/{pkg}/edits/{eid}/tracks/production",
+                         {"track": "production", "releases": releases})
+    result["track_put_status"] = st
+    if st >= 400:
+        result.update(verdict="track-put-failed", changed="nothing", error=ptext[:600])
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
+        print("RESULT", json.dumps(result, ensure_ascii=False), flush=True)
+        return result
+    st, vd, vtext = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:validate", {})
+    result["validate_before_commit"] = st
+    if st >= 400:
+        result.update(verdict="validate-failed-not-sent", changed="nothing",
+                      error=vtext[:600])
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
+        print("RESULT", json.dumps(result, ensure_ascii=False), flush=True)
+        return result
+    params = {"changesNotSentForReview": "false",
+              "changesInReviewBehavior": "ERROR_IF_IN_REVIEW"}
+    st, com, ctext = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit", {}, params=params)
+    result["commit_status"] = st
+    result["commit_params"] = params
+    low = ctext.lower()
+    if st >= 400 and "changesnotsentforreview" in low and "must not be set" in low:
+        params2 = {"changesInReviewBehavior": "ERROR_IF_IN_REVIEW"}
+        st, com, ctext = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit", {}, params=params2)
+        result["commit_retry_status"] = st
+        result["commit_retry_params"] = params2
+        low = ctext.lower()
+    if st < 400:
+        result["verdict"] = "was-not-in-review-sent-now-by-probe"
+        result["changed"] = "release name format + committed changesNotSentForReview=false with ERROR_IF_IN_REVIEW"
+    elif "in review" in low:
+        result["verdict"] = "already-in-review-proof"
+        result["changed"] = "nothing; probe commit refused, edit deleted, review untouched"
+        result["commit_error"] = ctext[:700]
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
+    else:
+        result["verdict"] = "commit-failed"
+        result["changed"] = "nothing"
+        result["commit_error"] = ctext[:700]
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
+    print("RESULT", json.dumps(result, ensure_ascii=False), flush=True)
+    return result
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["audit", "send"], required=True)
+    ap.add_argument("--mode", choices=["audit", "send", "probe"], required=True)
     args = ap.parse_args()
     guard()
     s = session()
@@ -325,6 +406,10 @@ def main():
             {r["slug"]: {"complete": r["complete"], "gaps": r["gaps"],
                          "production": r.get("tracks", {}).get("production")}
              for r in rows}, ensure_ascii=False), flush=True)
+    elif args.mode == "probe":
+        results = [probe_one(s, slug, pkg) for slug, pkg in APPS]
+        print("SUMMARY", json.dumps(
+            {r["slug"]: r["verdict"] for r in results}, ensure_ascii=False), flush=True)
     else:
         results = [send_one(s, slug, pkg) for slug, pkg in APPS]
         print("SUMMARY", json.dumps(
