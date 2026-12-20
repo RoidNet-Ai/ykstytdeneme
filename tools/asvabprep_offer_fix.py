@@ -290,7 +290,7 @@ def apply_rc():
                     "POST",
                     f"/projects/{pid}/packages/{pk['id']}"
                     "/actions/detach_products",
-                    {"products": [{"product_id": b} for b in burned_ids]})
+                    {"product_ids": burned_ids})
                 F.log("RC_PKG_DETACH_BURNED", lookup, pk.get("lookup_key"),
                       st, json.dumps(data)[:200] if st >= 400 else "")
     off, pkgs = state["offerings"].get("discount", (None, []))
@@ -350,21 +350,27 @@ def verify(asc):
     if state:
         store_ids = state["store_ids"]
         ent, attached = state["entitlements"].get("pro", (None, []))
-        ent_sids = sorted(p.get("store_identifier") for p in attached)
-        F.log("VERIFY_RC_ENT", ent_sids)
+        ent_refs = sorted((store_ids.get(p.get("app_id")),
+                           p.get("store_identifier")) for p in attached)
+        F.log("VERIFY_RC_ENT", ent_refs)
         for b in BURNED:
-            if b in ent_sids:
+            if ("app_store", b) in ent_refs:
                 F.log("VERIFY_RC_BURNED_IN_ENT", b)
                 ok = False
         for suf in NEW:
-            if f"{PKG}.{suf}" not in ent_sids:
+            if ("app_store", f"{PKG}.{suf}") not in ent_refs:
                 F.log("VERIFY_RC_NEW_NOT_IN_ENT", suf)
                 ok = False
+        if ("play_store", "pro_yearly_discount:yearly-discount") not in ent_refs:
+            F.log("VERIFY_RC_PLAY_YEARLY_DISCOUNT_NOT_IN_ENT")
+            ok = False
+        if ("play_store", f"{PKG}.pro_lifetime_discount") not in ent_refs:
+            F.log("VERIFY_RC_PLAY_LIFETIME_DISCOUNT_NOT_IN_ENT")
+            ok = False
         for lookup, (off, pkgs) in state["offerings"].items():
             for pk in pkgs:
-                refs = [sid for _t, sid in pk.get("_refs", [])]
                 for b in BURNED:
-                    if b in refs:
+                    if ("app_store", b) in pk.get("_refs", []):
                         F.log("VERIFY_RC_BURNED_IN_PKG", lookup,
                               pk.get("lookup_key"), b)
                         ok = False
