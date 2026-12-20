@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Upload an AAB to Play internal track as DRAFT only (never publish/review).
-Guard: com.roidnet.pmpprep only, for first-bundle BILLING permission so
+Guard: six exam apps only, for first-bundle BILLING permission so
 one-time lifetime products can be created. Secrets from CI env, never printed.
 """
 import base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 PKG = sys.argv[1]; AAB = sys.argv[2]; CODE = sys.argv[3]
-assert PKG == "com.roidnet.pmpprep", PKG
+assert PKG in {"com.roidnet."+a for a in ("asvabprep","ielts","nclexrn","realestateprep","satprep","pmpprep")}, PKG
 
 def b64url(d): return base64.urlsafe_b64encode(d).rstrip(b"=").decode()
 
