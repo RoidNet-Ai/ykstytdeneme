@@ -505,7 +505,16 @@ def play_for(app, H):
         return out
     out["available"] = True
     if s1 == 200:
-        out["products"]["subs"] = [{"id": x.get("productId")} for x in ((subs or {}).get("subscriptions") or [])]
+        out["products"]["subs"] = [
+            {
+                "id": x.get("productId"),
+                "base_plans": [
+                    {"id": b.get("basePlanId"), "state": b.get("state")}
+                    for b in (x.get("basePlans") or [])
+                ],
+            }
+            for x in ((subs or {}).get("subscriptions") or [])
+        ]
     if s2 == 200:
         out["products"]["one_time"] = [{"id": x.get("productId")} for x in ((otp or {}).get("oneTimeProducts") or [])]
     se, edit = http("POST", base + "/edits", H, {})
@@ -539,6 +548,116 @@ def play_for(app, H):
     daily, reason = play_installs(H, pkg)
     out["installs"] = dict(daily=daily or [], reason=reason)
     return out
+
+
+# ---------------------------------------------------------------- store pages
+# A store-page item is only ever cleared by a 200. It used to be cleared when no
+# fresh verdict list arrived, which read as "nothing wrong": the item went away
+# for apps whose Play page still answers 404 in every checked region, and an app
+# nobody could see looked fixed. The careful checker (.github/omar2_store_pages.py)
+# asks each package three times over at least sixteen minutes and writes one
+# verdict per package: live (a 200 was seen), gone (404 on every attempt) or
+# unknown (neither). Absence of a fresh verdict is not a verdict: the last one we
+# saw is kept and labelled stale, so the item stays open until a 200 clears it.
+STORE_PAGES_FILE = os.environ.get("OMAR2_STORE_PAGES") or "store_pages.json"
+STORE_PAGES_MIN_PASSES = 3
+
+
+def load_store_pages():
+    """Fresh verdicts from the checker, or (None, reason) when there are none."""
+    path = STORE_PAGES_FILE
+    if not os.path.exists(path):
+        return None, "no_verdict_file"
+    try:
+        d = json.load(open(path))
+    except Exception as e:
+        return None, "verdict_file_unreadable:" + repr(e)[:60]
+    apps = (d or {}).get("apps")
+    if not isinstance(apps, dict) or not apps:
+        return None, "verdict_file_empty"
+    summary = (d or {}).get("summary") or {}
+    if int(summary.get("passes") or 0) < STORE_PAGES_MIN_PASSES:
+        return None, "verdict_file_too_few_passes"
+    return dict(apps=apps, summary=summary), None
+
+
+def merge_store_pages(fresh, prev_pages):
+    """Last known verdict per package, labelled stale when no fresh one arrived.
+
+    A fresh verdict wins. A package the fresh run did not cover keeps the last
+    verdict we ever saw, marked stale with the time it was actually read: it is
+    still the last thing we know, and dropping it would clear an item nobody
+    re-checked.
+    """
+    fresh_apps = ((fresh or {}).get("apps") or {})
+    prev_apps = ((prev_pages or {}).get("apps") or {})
+    fresh_at = ((fresh or {}).get("summary") or {}).get("checked_at")
+    prev_at = ((prev_pages or {}).get("summary") or {}).get("checked_at")
+    merged = {}
+    for pkg, rec in prev_apps.items():
+        if not isinstance(rec, dict):
+            continue
+        merged[pkg] = dict(rec, stale=True, source="carried", read_at=rec.get("read_at") or prev_at)
+    for pkg, rec in fresh_apps.items():
+        if not isinstance(rec, dict):
+            continue
+        merged[pkg] = dict(rec, stale=False, source="fresh", read_at=fresh_at)
+    if not merged:
+        return None
+    gone = sorted(p for p, r in merged.items() if r.get("verdict") == "gone")
+    unknown = sorted(p for p, r in merged.items() if r.get("verdict") not in ("gone", "live"))
+    live = sorted(p for p, r in merged.items() if r.get("verdict") == "live")
+    stale = sorted(p for p, r in merged.items() if r.get("stale"))
+    return dict(available=True, apps=merged,
+                summary=dict(packages=len(merged), gone=len(gone), live=len(live),
+                             unknown=len(unknown), stale=len(stale),
+                             fresh=len(merged) - len(stale),
+                             passes=(fresh or {}).get("summary", {}).get("passes"),
+                             checked_at=fresh_at, carried_from=prev_at,
+                             gone_packages=gone[:12], unknown_packages=unknown[:12]))
+
+
+def store_page_finding(app, page):
+    """The item stays open until the store page answers 200.
+
+    gone     every attempt answered 404: the page could not be seen, and the
+             console still calls the release published.
+    unknown  neither a 200 nor a clean run of 404s: the page could not be seen
+             or confirmed either.
+    live     a 200 was seen. Only this clears the item.
+    """
+    if not page:
+        return None
+    verdict = page.get("verdict")
+    if verdict == "live":
+        return None
+    attempts = [a for a in (page.get("attempts") or []) if isinstance(a, dict)]
+    statuses = [a.get("status") for a in attempts]
+    regions = sorted({str(a.get("locale") or a.get("region") or "?") for a in attempts})
+    stale = bool(page.get("stale"))
+    read_at = page.get("read_at") or ""
+    seen = ", ".join(str(s) for s in statuses) or "no attempt recorded"
+    where = ", ".join(regions) or "the checked region"
+    if verdict == "gone":
+        title = "Could not see the store page"
+        detail = (f"Every one of {len(attempts)} checks answered 404 ({seen}) for {where}. "
+                  "The page could not be seen, which is not the same as fixed: the item stays "
+                  "open until a check answers 200.")
+    else:
+        title = "Store page could not be verified"
+        detail = (f"The checks answered {seen} for {where}, so the page could be neither seen "
+                  "nor confirmed. The item stays open until a check answers 200.")
+    if stale:
+        detail += (f" This is the last verdict we have, read {read_at or 'earlier'}; no fresh "
+                   "check covered this package in this run.")
+    return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
+                severity="high", title=title, detail=detail,
+                rule="compliance: a published app must have a store page that answers 200",
+                owner="Musa/Muse",
+                evidence=dict(package=app.get("package"), verdict=verdict, statuses=statuses,
+                              regions=regions, attempts=len(attempts), stale=stale,
+                              read_at=read_at),
+                layer="problem")
 
 
 # ---------------------------------------------------------------- RevenueCat
@@ -682,7 +801,22 @@ def findings_for(app, apple, play, admob, rc):
     # products matching between stores
     if apple.get("available") and play.get("available"):
         a_ids = {p.get("id") for p in (apple["products"]["iap"] + apple["products"]["subs"]) if p.get("id")}
-        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play["products"]["subs"]) if p.get("id")}
+        def _play_sub_is_active(p):
+            """A Play subscription counts as sellable unless every base plan is INACTIVE.
+
+            Google keeps an activated base plan forever: DELETE on such a
+            subscription fails with FAILED_PRECONDITION, so an INACTIVE one is a
+            retired leftover nobody can buy and nobody can remove. It is not a
+            mismatch, and it must not sit in the open-problems list.
+            """
+            plans = p.get("base_plans") or []
+            if not plans:
+                return True
+            return any((b.get("state") or "").upper() != "INACTIVE" for b in plans)
+
+        play_subs_active = [p for p in play["products"]["subs"] if _play_sub_is_active(p)]
+        play_subs_retired = [p for p in play["products"]["subs"] if not _play_sub_is_active(p)]
+        p_ids = {p.get("id") for p in (play["products"]["one_time"] + play_subs_active) if p.get("id")}
         only_a = sorted(a_ids - p_ids)
         only_p = sorted(p_ids - a_ids)
         if only_a or only_p:
@@ -690,6 +824,15 @@ def findings_for(app, apple, play, admob, rc):
                 f"{len(only_a)} product(s) only on Apple, {len(only_p)} only on Google Play.",
                 "products: code = Play = Apple = RevenueCat",
                 evidence={"only_apple": only_a[:12], "only_play": only_p[:12]})
+        if play_subs_retired:
+            add("products_retired_play", "info", "Inactive Play subscriptions cannot be deleted",
+                f"{len(play_subs_retired)} Google Play subscription(s) are INACTIVE and have no Apple or RevenueCat "
+                "counterpart. Google does not allow deleting a subscription once a base plan has been activated, "
+                "so there is no action to take. Reported as a leftover, not a problem.",
+                "products: an INACTIVE Play subscription is a retired leftover, not a mismatch",
+                evidence={"retired_play": sorted(p.get("id") for p in play_subs_retired)[:12],
+                          "base_plan_state": "INACTIVE"},
+                layer="quiet")
         if rc.get("available"):
             rc_ids = {p for p in rc.get("products") or [] if p}
             missing = sorted({p for p in (a_ids | p_ids)} - rc_ids)
@@ -903,6 +1046,33 @@ def main():
             rec["carried"] = took
             carried += 1
     log(f"carried forward {carried} apps from the previous payload")
+
+    # ---- store pages: a verdict that did not arrive this run does not clear an
+    # item. The last known verdict is kept and labelled stale; only a 200 clears.
+    fresh_pages, pages_reason = load_store_pages()
+    store_pages = merge_store_pages(fresh_pages, (prev or {}).get("store_pages"))
+    notes["store_pages"] = (("fresh" if fresh_pages else "carried_only") if store_pages
+                            else (pages_reason or "absent"))
+    if store_pages:
+        by_pkg = {r.get("package"): r for r in out if r.get("package")}
+        opened = cleared = 0
+        for pkg, page in (store_pages.get("apps") or {}).items():
+            rec = by_pkg.get(pkg)
+            if not rec:
+                continue
+            had = any(f.get("kind") == "store_page_unverified" for f in (rec.get("findings") or []))
+            rec["findings"] = [f for f in (rec.get("findings") or [])
+                               if f.get("kind") != "store_page_unverified"]
+            fd = store_page_finding(rec, page)
+            if fd:
+                rec["findings"].append(fd)
+                opened += 1
+            elif had:
+                cleared += 1
+        log(f"store pages: {opened} open, {cleared} cleared by a 200, "
+            f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}")
+    else:
+        log(f"store pages: no verdicts ({notes['store_pages']}); nothing cleared")
 
     # ---- icons: the app icon from the store, so a card is recognised by its face
     def icon_play(pkg):
@@ -1146,7 +1316,7 @@ def main():
     verify["not_covered"] = ["تقييمات المتاجر", "عدد الشاشات والامتثال", "مبيعات جوجل بلاي"]
     log("verify summary " + json.dumps(verify["summary"]))
 
-    payload = dict(verify=verify, admob_platform=admob_platform, generated_at=NOW,
+    payload = dict(verify=verify, admob_platform=admob_platform, store_pages=store_pages, generated_at=NOW,
                    period=PERIOD, notes=notes, apps=out, sources=sources,
                    incomplete=incomplete, incomplete_reasons=incomplete_reasons)
     raw = json.dumps(payload, ensure_ascii=False).encode()
