@@ -16,10 +16,15 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/mileagetracker
+          path: app-src
       - run: pip install --quiet google-auth requests pyjwt cryptography pillow
       - name: Play + ASC + RevenueCat + AdMob prepare (no review submission)
         env:
           MODE: ${{ inputs.mode }}
+          APP_SRC: app-src
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
