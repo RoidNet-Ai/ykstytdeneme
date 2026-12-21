@@ -3,8 +3,13 @@
 Guard: package in .github/factory_apps.json AND com.roidnet.* AND not in EXCLUDE
 (suspected client apps). External apps never touched.
 Modes:
-  audit  read-only: details, tracks, listings locales, default-locale images,
-         subscriptions/one-time products counts, country availability.
+  audit  read-only: details/contact (website trailing slash normalized),
+         production releases (status/versionCodes/release-note locales),
+         listings completeness per locale (title/short/full lengths),
+         images per locale (icon/feature/phone/7in/10in), products with
+         active base-plan/purchase-option states, country availability.
+         Data Safety has no read API; posted evidence is the apply-mode
+         POST 204 per slug, never claimed from audit.
   apply  fix contact email/website/phone via edits.details, commit with
          changesNotSentForReview=true (never restarts an in-review submission;
          if Play rejects that flag, app is skipped, not forced), read back.
@@ -43,6 +48,8 @@ def req(s, method, url, body=None):
         r = s.request(method, url, json=body, timeout=60)
         try: d = r.json() if r.text else {}
         except Exception: d = {"raw": r.text[:300]}
+        if r.status_code == 429:
+            print("HARD STOP 429 Play", flush=True); os._exit(2)
         return r.status_code, d
     except Exception as e:
         return 0, {"error": type(e).__name__}
@@ -56,36 +63,84 @@ def audit_one(s, slug, pkg):
     st, det = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/details")
     out["details"] = {k: det.get(k) or "" for k in
                       ("contactEmail", "contactPhone", "contactWebsite", "defaultLanguage")}
+    norm = lambda v: (v or "").rstrip("/")
     out["contact_ok"] = (out["details"]["contactEmail"] == EMAIL and
-                         out["details"]["contactWebsite"] == WEBSITE and
+                         norm(out["details"]["contactWebsite"]) == WEBSITE and
                          out["details"]["contactPhone"] == PHONE)
+    out["contact_skip_own_brand"] = slug in CONTACT_SKIP
     st, tr = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/tracks")
-    tracks = {}
+    tracks = {}; prod = []
     for t in tr.get("tracks", []) if isinstance(tr, dict) else []:
         tracks[t.get("track")] = [r.get("status") for r in t.get("releases", [])]
-    out["tracks"] = tracks
-    out["prod_live_or_review"] = any(x in ("completed", "inProgress", "halted")
-                                     for x in tracks.get("production", []))
+        if t.get("track") == "production":
+            for r in t.get("releases", []):
+                prod.append({"status": r.get("status"), "name": r.get("name"),
+                             "versionCodes": r.get("versionCodes") or [],
+                             "userFraction": r.get("userFraction"),
+                             "releaseNotes": sorted(x.get("language") for x in r.get("releaseNotes", []))})
+    out["tracks"] = tracks; out["production"] = prod
+    statuses = [r["status"] for r in prod]
+    out["prod_state"] = ("empty" if not prod else
+                         "completed" if any(x in ("completed", "inProgress", "halted") for x in statuses)
+                         else "draft_only")
+    out["prod_live_or_review"] = out["prod_state"] == "completed"
     st, li = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/listings")
-    locales = [x.get("language") for x in li.get("listings", [])] if isinstance(li, dict) else []
-    out["locales"] = locales
-    dl = out["details"]["defaultLanguage"] or (locales[0] if locales else "")
-    imgs = {}
-    if dl:
+    listings = li.get("listings", []) if isinstance(li, dict) else []
+    out["locales"] = [x.get("language") for x in listings]
+    out["listings"] = {x.get("language"): {
+        "title_len": len(x.get("title") or ""), "short_len": len(x.get("shortDescription") or ""),
+        "full_len": len(x.get("fullDescription") or ""), "video": bool(x.get("video"))}
+        for x in listings}
+    dl = out["details"]["defaultLanguage"] or (out["locales"][0] if out["locales"] else "")
+    out["default_locale"] = dl
+    images = {}
+    for loc in out["locales"]:
+        per = {}
         for typ in ("icon", "featureGraphic", "phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots"):
-            st, im = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/listings/{dl}/{typ}")
-            imgs[typ] = len(im.get("images", [])) if st < 400 and isinstance(im, dict) else f"err{st}"
-    out["images_default_locale"] = imgs
+            st, im = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/listings/{loc}/{typ}")
+            per[typ] = len(im.get("images", [])) if st < 400 and isinstance(im, dict) else f"err{st}"
+        images[loc] = per
+    out["images"] = images
+    out["images_default_locale"] = images.get(dl, {})
     st, ca = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/countryavailability")
     out["country_status"] = st
     if st < 400 and isinstance(ca, dict):
         out["countries"] = len(ca.get("countries", []))
         out["rest_of_world"] = ca.get("restOfWorld")
     req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
-    st, subs = req(s, "GET", f"{PB}/{pkg}/subscriptions")
-    out["subs"] = len(subs.get("subscriptions", [])) if st < 400 else f"err{st}"
-    st, otp = req(s, "GET", f"{PB}/{pkg}/oneTimeProducts")
-    out["otp"] = len(otp.get("oneTimeProducts", [])) if st < 400 else f"err{st}"
+    # products with active states, paginated
+    subs = []; token = None
+    while True:
+        url = f"{PB}/{pkg}/subscriptions" + (f"?pageToken={token}" if token else "")
+        st, d = req(s, "GET", url)
+        if st >= 400: out["subs_error"] = st; break
+        subs += d.get("subscriptions", []); token = d.get("nextPageToken")
+        if not token: break
+    out["subs"] = len(subs)
+    out["subs_detail"] = [{"id": x.get("productId"),
+        "basePlans": {bp.get("basePlanId"): bp.get("state") for bp in x.get("basePlans", [])}}
+        for x in subs]
+    out["subs_active"] = sum(1 for x in subs if any(bp.get("state") == "ACTIVE" for bp in x.get("basePlans", [])))
+    otps = []; token = None
+    while True:
+        url = f"{PB}/{pkg}/oneTimeProducts" + (f"?pageToken={token}" if token else "")
+        st, d = req(s, "GET", url)
+        if st >= 400: out["otp_error"] = st; break
+        otps += d.get("oneTimeProducts", []); token = d.get("nextPageToken")
+        if not token: break
+    out["otp"] = len(otps)
+    out["otp_detail"] = [{"id": x.get("productId"),
+        "purchaseOptions": {po.get("purchaseOptionId"): po.get("state") for po in x.get("purchaseOptions", [])}}
+        for x in otps]
+    out["otp_active"] = sum(1 for x in otps if any(po.get("state") == "ACTIVE" for po in x.get("purchaseOptions", [])))
+    st, legacy = req(s, "GET", f"{PB}/{pkg}/inappproducts")
+    if st < 400 and isinstance(legacy, dict):
+        items = legacy.get("inappproduct", [])
+        out["legacy_iap"] = len(items)
+        out["legacy_iap_active"] = sum(1 for x in items if x.get("status") == "active")
+        out["legacy_iap_ids"] = sorted(x.get("sku") for x in items if x.get("sku"))
+    else:
+        out["legacy_iap"] = f"err{st}"
     return out
 
 def apply_contact(s, slug, pkg):
@@ -168,7 +223,7 @@ def main():
             "missing_on_play": [r["slug"] for r in rows if not r.get("exists")],
             "contact_not_ok": [r["slug"] for r in ex if not r.get("contact_ok")],
             "email_wrong": [r["slug"] for r in ex if r["details"]["contactEmail"] != EMAIL],
-            "website_wrong": [r["slug"] for r in ex if r["details"]["contactWebsite"] != WEBSITE],
+            "website_wrong": [r["slug"] for r in ex if (r["details"]["contactWebsite"] or "").rstrip("/") != WEBSITE],
             "phone_wrong": [r["slug"] for r in ex if r["details"]["contactPhone"] != PHONE],
             "no_prod_live_or_review": [r["slug"] for r in ex if not r.get("prod_live_or_review")],
             "images_gap_default": [r["slug"] for r in ex if isinstance(r.get("images_default_locale"), dict)
@@ -178,6 +233,28 @@ def main():
                                             and r["images_default_locale"]["phoneScreenshots"] < 2))],
             "subs_zero": [r["slug"] for r in ex if r.get("subs") == 0],
             "otp_zero": [r["slug"] for r in ex if r.get("otp") == 0],
+            "prod_empty": [r["slug"] for r in ex if r.get("prod_state") == "empty"],
+            "prod_draft_only": [r["slug"] for r in ex if r.get("prod_state") == "draft_only"],
+            "prod_completed": [r["slug"] for r in ex if r.get("prod_state") == "completed"],
+            "listing_incomplete": {r["slug"]: [loc for loc, v in r.get("listings", {}).items()
+                if not v["title_len"] or not v["short_len"] or not v["full_len"]]
+                for r in ex if any(not v["title_len"] or not v["short_len"] or not v["full_len"]
+                                   for v in r.get("listings", {}).values())},
+            "images_gap_any_locale": {r["slug"]: {loc: v for loc, v in r.get("images", {}).items()
+                if v.get("icon") in (0, None) or v.get("featureGraphic") in (0, None)
+                or (isinstance(v.get("phoneScreenshots"), int) and v["phoneScreenshots"] < 8)}
+                for r in ex if any(v.get("icon") in (0, None) or v.get("featureGraphic") in (0, None)
+                or (isinstance(v.get("phoneScreenshots"), int) and v["phoneScreenshots"] < 8)
+                for v in r.get("images", {}).values())},
+            "tablet_zero_any_locale": [r["slug"] for r in ex if any(
+                v.get("sevenInchScreenshots") == 0 or v.get("tenInchScreenshots") == 0
+                for v in r.get("images", {}).values())],
+            "products_none_active": [r["slug"] for r in ex
+                if not r.get("subs_active") and not r.get("otp_active")
+                and not r.get("legacy_iap_active")],
+            "products_inactive_present": [r["slug"] for r in ex
+                if (isinstance(r.get("subs"), int) and r["subs"] > r.get("subs_active", 0))
+                or (isinstance(r.get("otp"), int) and r["otp"] > r.get("otp_active", 0))],
         }, ensure_ascii=False))
     else:
         rows = list(cf.ThreadPoolExecutor(8).map(lambda a: apply_contact(session(), a[0], a[1]), apps))
