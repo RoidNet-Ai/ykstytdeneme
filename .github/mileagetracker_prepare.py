@@ -379,7 +379,8 @@ def asc_apply(listings):
                 "violenceRealistic", "violenceRealisticProlongedGraphicOrSadistic")}
             for k, val in (decl.get("attributes") or {}).items():
                 if k not in attrs:
-                    attrs[k] = val if val is not None else False
+                    attrs[k] = val if val is not None else (
+                        "NONE" if k in ("gunsOrOtherWeapons",) else False)
             attrs.update({"socialMedia": False, "gambling": False, "lootBox": False,
                           "unrestrictedWebAccess": False,
                           "advertising": True, "ageAssurance": False,
@@ -447,7 +448,12 @@ def asc_apply(listings):
         # localization via version
         vers = []
         for _ in range(6):
-            vers = all_(f"/v2/inAppPurchases/{iid}/versions?limit=10")
+            for vp in (f"/v2/inAppPurchases/{iid}/versions?limit=10",
+                       f"/v1/inAppPurchases/{iid}/versions?limit=10",
+                       f"/v2/inAppPurchases/{iid}/inAppPurchaseVersions?limit=10"):
+                vers = all_(vp)
+                log("ASC_IAP_VERSIONS_TRY", pid, vp, len(vers))
+                if vers: break
             if vers: break
             time.sleep(10)
         locs = {l["attributes"].get("locale") for l in
