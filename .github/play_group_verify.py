@@ -63,7 +63,7 @@ def main():
                  "versionCodes": r.get("versionCodes"),
                  "userFraction": r.get("userFraction")}
                 for r in t.get("releases", [])]
-        st, ca = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/countryavailability")
+        st, ca = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/countryAvailability/production")
         out["country_status"] = st
         if st < 400 and isinstance(ca, dict):
             countries = ca.get("countries", [])
