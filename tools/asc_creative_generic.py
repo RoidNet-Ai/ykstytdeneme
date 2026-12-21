@@ -51,7 +51,7 @@ def upload(c,lib,path):
         time.sleep(10)
     return iid,state
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--probe",action="store_true"); ap.add_argument("--force",action="store_true"); ap.add_argument("--submit-assets",action="store_true"); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument("--probe",action="store_true"); ap.add_argument("--force",action="store_true"); ap.add_argument("--submit-assets",action="store_true"); ap.add_argument("--upload-only",action="store_true"); ap.add_argument("--slots",default="both"); a=ap.parse_args()
     bundle=os.environ["BUNDLE_ID"]
     assert bundle.startswith("com.roidnet."), f"not our app: {bundle}"
     amap=json.loads(os.environ["ASSET_MAP"]); c=C()
@@ -96,16 +96,20 @@ def main():
             say("placed",f"{locale}: "+(", ".join(p['attributes'].get('placementType','?')+'='+p['id'] for p in ps) or "none"))
         return 0
     slots={"PRODUCT_PAGE_HEADER_ASSET":"header","APP_STORE_SEARCH_RESULTS_ASSET":"search"}
+    if a.slots=="search": slots={"APP_STORE_SEARCH_RESULTS_ASSET":"search"}
+    if a.slots=="header": slots={"PRODUCT_PAGE_HEADER_ASSET":"header"}
     failures=0
     for locale,files in sorted(amap.items()):
         if locale not in locs: say("skip",f"{locale} no localization"); failures+=1; continue
         existing={p["attributes"].get("placementType"):p for p in placements(c,locs[locale])}
         for ptype,key in slots.items():
             path=files[key]
-            if ptype in existing and not a.force:
+            if ptype in existing and not a.force and not a.upload_only:
                 say("exists",f"{locale} {ptype} {existing[ptype]['id']}"); continue
             if not os.path.exists(path): say("missing",path); failures+=1; continue
             iid,state=upload(c,lib,path)
+            if a.upload_only:
+                say("uploaded",f"{locale} {ptype} image={iid} state={state} (library only, placement after approval)"); continue
             if ptype in existing and a.force:
                 try:
                     c.call("DELETE",f"/v1/appAssetLibraryPlacements/{existing[ptype]['id']}")
