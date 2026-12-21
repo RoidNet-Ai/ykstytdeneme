@@ -317,6 +317,13 @@ jobs:
                       rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true")
                       log("PLAY edit commit changesNotSentForReview=true", rr.status_code,
                           rr.text[:500] if not rr.ok else "")
+                      if not rr.ok and "must not be set" in rr.text:
+                          # First-release app: Play auto-sends listing changes; commit
+                          # plain so listings/details/icon are saved. Production track
+                          # is untouched (internal draft only).
+                          rr = s.post(f"{B}/edits/{eid}:commit")
+                          log("PLAY edit commit plain (first release)", rr.status_code,
+                              rr.text[:500] if not rr.ok else "")
                       if not rr.ok:
                           s.delete(f"{B}/edits/{eid}")
                           log("PLAY edit deleted after failed commit (nothing sent)")
