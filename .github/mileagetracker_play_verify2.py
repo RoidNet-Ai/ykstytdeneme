@@ -65,7 +65,17 @@ def asc():
     for x in d.get("data",[]):
         a=x["attributes"]; log("ASC_IAP",a.get("productId"),a.get("state"),a.get("name"),"id",x["id"])
         s2,d2=http("GET",B+f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule?include=manualPrices,automaticPrices,baseTerritory",H)
-        log("ASC_IAP_PRICE_SCHEDULE",a.get("productId"),s2,json.dumps(d2)[:1600])
+        sch=(d2.get("data") or {}).get("id")
+        rel=((d2.get("data") or {}).get("relationships") or {})
+        log("ASC_IAP_PRICE_SCHEDULE",a.get("productId"),s2,"schedule",sch,
+            "manual_total",(((rel.get("manualPrices") or {}).get("meta") or {}).get("paging") or {}).get("total"),
+            "automatic_total",(((rel.get("automaticPrices") or {}).get("meta") or {}).get("paging") or {}).get("total"))
+        if sch:
+            s3,d3=http("GET",B+f"/v1/inAppPurchasePriceSchedules/{sch}/manualPrices?include=inAppPurchasePricePoint,territory&limit=10",H)
+            inc={(i["type"],i["id"]):i.get("attributes",{}) for i in d3.get("included",[])}
+            for mp in d3.get("data",[]):
+                pp=((mp.get("relationships") or {}).get("inAppPurchasePricePoint") or {}).get("data") or {}
+                log("ASC_IAP_MANUAL_PRICE",a.get("productId"),s3,inc.get((pp.get("type"),pp.get("id"))))
     s,d=http("GET",B+f"/v1/apps/{aid}/appStoreVersions?limit=10",H)
     for x in d.get("data",[]):
         a=x["attributes"]; log("ASC_VERSION",a.get("versionString"),a.get("appStoreState"),a.get("releaseType"))
@@ -76,7 +86,7 @@ def rc():
     prods=d.get("items",[])
     for p in prods:
         app=p.get("app") or {}
-        log("RC_PRODUCT",p.get("id"),p.get("store_identifier"),p.get("type"),"app",app.get("id"),app.get("type"))
+        log("RC_PRODUCT",p.get("id"),p.get("store_identifier"),p.get("type"),"app_id",p.get("app_id"))
     s,d=http("GET",B+f"/projects/{pid}/apps?limit=50",H)
     for a in d.get("items",[]):
         extra=a.get("app_store") or a.get("play_store") or {}
@@ -103,13 +113,16 @@ def rc():
             # package shape may nest product ids differently; print compact raw
             log("RC_PACKAGE",pk.get("id"),pk.get("lookup_key"),json.dumps(pk)[:700])
             linked.update(pids)
+            s3,d3=http("GET",B+f"/projects/{pid}/offerings/{o['id']}/packages/{pk['id']}/products?limit=100",H)
+            log("RC_PACKAGE_PRODUCTS",pk.get("lookup_key"),s3,[(p.get("id"),p.get("store_identifier"),p.get("app_id")) for p in d3.get("items",[])],json.dumps(d3)[:300] if s3!=200 else "")
+            linked.update(p.get("id") for p in d3.get("items",[]))
     log("RC_LINKED_PRODUCT_IDS",sorted(linked))
     if MODE=="rc_cleanup":
         for p in prods:
             app=p.get("app") or {}
-            if app.get("type")=="play_store" and (p.get("store_identifier") or "").startswith("com.roidnet.") and p.get("id") not in linked:
+            if p.get("app_id")=="appcfd6be74b0" and (p.get("store_identifier") or "").startswith("com.roidnet.") and p.get("id") not in linked:
                 s,d=http("DELETE",B+f"/projects/{pid}/products/{p['id']}",H)
                 log("RC_DELETE_ORPHAN",p.get("id"),p.get("store_identifier"),s,json.dumps(d)[:300])
         s,d=http("GET",B+f"/projects/{pid}/products?limit=100",H)
-        log("RC_PRODUCTS_AFTER",s,[(p.get("store_identifier"),(p.get("app") or {}).get("type")) for p in d.get("items",[])])
+        log("RC_PRODUCTS_AFTER",s,[(p.get("store_identifier"),p.get("app_id")) for p in d.get("items",[])])
 play(); asc(); rc(); log("MILEAGE_VERIFY2_DONE",MODE)
