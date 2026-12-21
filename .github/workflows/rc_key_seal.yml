@@ -1,0 +1,27 @@
+name: RC iOS key seal (exam six, sealed-box ciphertext only)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [asvabprep, ielts, nclexrn, realestateprep, satprep, pmpprep]
+      gh_public_key:
+        description: 'target repo actions/secrets public key (safe to pass)'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pynacl requests
+      - name: Seal RC iOS public key for ${{ inputs.slug }}
+        env:
+          SLUG: ${{ inputs.slug }}
+          GH_PUBLIC_KEY: ${{ inputs.gh_public_key }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/rc_key_seal.py
