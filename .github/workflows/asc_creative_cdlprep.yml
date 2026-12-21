@@ -56,5 +56,10 @@ jobs:
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           if [ "${{ inputs.upload_only }}" = "true" ]; then ARGS="$ARGS --upload-only"; fi
           export BUNDLE_ID="com.roidnet.cdlprep"
+          if [ "${{ inputs.upload_only }}" = "true" ]; then
+            export FILES="art/store/art/current/promotional/ar/header.png,art/store/art/current/promotional/ar/search.png,art/store/art/current/promotional/en/header.png,art/store/art/current/promotional/en/search.png,art/store/art/current/promotional/es/header.png,art/store/art/current/promotional/es/search.png"
+            python3 tools/asc_upload_library.py
+            exit 0
+          fi
           export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"},"es-MX":{"header":"art/store/art/current/promotional/es/header.png","search":"art/store/art/current/promotional/es/search.png"}}'
           python3 tools/asc_creative_generic.py $ARGS
