@@ -1,0 +1,123 @@
+name: Migrainediary Play ops (internal draft + data safety)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: internal_draft or datasafety
+        required: true
+        type: choice
+        options: [internal_draft, datasafety]
+      tag:
+        description: GitHub release tag in RoidNet-Ai/migrainediary
+        required: false
+        default: v1.0.0-2
+      version_code:
+        description: version code
+        required: false
+        default: "2"
+permissions:
+  contents: read
+jobs:
+  ops:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/roidnet-dashboard
+          path: dashboard-src
+      - run: pip install --quiet cryptography google-auth requests
+      - name: Download AAB from app release
+        if: inputs.mode == 'internal_draft'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download "${{ inputs.tag }}" --repo "RoidNet-Ai/migrainediary" --pattern "*.aab" --dir aab
+          ls -la aab/
+      - name: Play internal draft / data safety
+        env:
+          MODE: ${{ inputs.mode }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          cat > /tmp/ops.py <<'OPS_EOF'
+          import csv, glob, json, os, sys
+          import requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+
+          PKG = "com.roidnet.migrainediary"
+          MODE = os.environ["MODE"]
+          raw = os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON") or ""
+          sa = json.loads(raw)
+          creds = service_account.Credentials.from_service_account_info(
+              sa, scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(Request())
+          s = requests.Session()
+          s.headers["Authorization"] = f"Bearer {creds.token}"
+          B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+          UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+
+          def log(*a): print(*a, flush=True)
+
+          if MODE == "datasafety":
+              path = "dashboard-src/apps/data-safety/migrainediary.csv"
+              text = open(path).read()
+              rows = list(csv.DictReader(text.splitlines()))
+              sel = {"PSL_PURCHASE_HISTORY", "PSL_DEVICE_ID"}
+              blank = [r for r in rows
+                       if "EPHEMERAL" in r["Question ID (machine readable)"]
+                       and any(t in r["Question ID (machine readable)"] for t in sel)
+                       and not r["Response value"].strip()]
+              log("DATASAFETY csv bytes", len(text), "rows", len(rows),
+                  "blank_ephemeral_selected", len(blank))
+              assert not blank
+              r = s.post(f"{B}/dataSafety", json={"safetyLabels": text})
+              log("DATASAFETY POST", r.status_code, r.text[:800])
+              sys.exit(0 if r.status_code in (200, 204) else 1)
+
+          code = os.environ["VERSION_CODE"]
+          aab = sorted(glob.glob("aab/*.aab"))[0]
+          data = open(aab, "rb").read()
+          log("AAB", aab, len(data), "code", code)
+          r = s.post(f"{B}/edits", json={}); log("EDIT", r.status_code)
+          eid = r.json()["id"]
+          r = s.get(f"{B}/edits/{eid}/tracks")
+          for tr in r.json().get("tracks", []):
+              for rel in tr.get("releases", []):
+                  log("BEFORE_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"))
+                  if code in [str(c) for c in rel.get("versionCodes", [])]:
+                      log("ALREADY_UPLOADED", code, tr.get("track"), rel.get("status"))
+                      s.delete(f"{B}/edits/{eid}"); sys.exit(0)
+          r = s.post(f"{UP}/edits/{eid}/bundles?uploadType=media", data=data,
+                     headers={"Content-Type": "application/octet-stream"}, timeout=600)
+          log("UPLOAD_BUNDLE", r.status_code, r.text[:500])
+          if r.status_code >= 400: sys.exit(1)
+          notes = [
+              {"language": "en-US", "text": "First release: log attacks in one tap, calendar, doctor report."},
+              {"language": "ar", "text": "الإصدار الأول: تسجيل النوبات بلمسة واحدة، تقويم، تقرير للطبيب."},
+          ]
+          r = s.put(f"{B}/edits/{eid}/tracks/internal", json={
+              "track": "internal",
+              "releases": [{"versionCodes": [code], "status": "draft",
+                            "releaseNotes": notes}]})
+          log("TRACK_INTERNAL_DRAFT", r.status_code, r.text[:500])
+          if r.status_code >= 400: sys.exit(1)
+          r = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true", json={})
+          log("COMMIT_NOT_SENT_FOR_REVIEW", r.status_code, r.text[:500])
+          if r.status_code == 400 and "must not be set" in r.text:
+              r = s.post(f"{B}/edits/{eid}:commit", json={})
+              log("COMMIT_PLAIN_INTERNAL", r.status_code, r.text[:500])
+          if r.status_code >= 400: sys.exit(1)
+          r = s.post(f"{B}/edits", json={}); eid = r.json()["id"]
+          r = s.get(f"{B}/edits/{eid}/tracks")
+          for tr in r.json().get("tracks", []):
+              for rel in tr.get("releases", []):
+                  log("AFTER_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"),
+                      [(n.get("language"), len(n.get("text") or "")) for n in rel.get("releaseNotes", [])])
+          s.delete(f"{B}/edits/{eid}")
+          log("RESULT internal draft uploaded, not sent for production review")
+          OPS_EOF
+          python3 /tmp/ops.py
