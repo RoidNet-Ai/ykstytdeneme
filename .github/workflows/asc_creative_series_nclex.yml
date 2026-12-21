@@ -1,0 +1,78 @@
+name: ASC creative assets series7series63 + nclexrn (Omar verified)
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        type: choice
+        options: [series7series63, nclexrn]
+        required: true
+      probe:
+        type: boolean
+        default: true
+      force:
+        type: boolean
+        default: false
+      upload_only:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout series7series63 verified art (en only; ar returned for Arabic-Indic digits)
+        if: inputs.app == 'series7series63'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/series7series63
+          ref: 'f92583050a49ec7960d6107bff0c967dc2b2c2aa'
+          path: art
+          sparse-checkout: store/ios
+      - name: Checkout nclexrn verified art
+        if: inputs.app == 'nclexrn'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/nclexrn
+          ref: '0b89a742e3ab47910a8066f26062f2f0441b0c7f'
+          path: art
+          sparse-checkout: store/art/current/promotional
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Verify image sizes
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob, os, sys
+          bad=0
+          for f in sorted(glob.glob("art/**/*.png", recursive=True)):
+              if "header" in f: want=(3840,1646)
+              elif "search" in f: want=(3840,2560)
+              else: continue
+              im=Image.open(f); print(f, im.size, "OK" if im.size==want else f"BAD want {want}")
+              bad += im.size!=want
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Place creative assets
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          if [ "${{ inputs.app }}" = "series7series63" ]; then
+            export BUNDLE_ID=com.roidnet.series7series63
+            export ASSET_MAP='{"en-US":{"header":"art/store/ios/header/en-US.png","search":"art/store/ios/search/en-US.png"}}'
+          else
+            export BUNDLE_ID=com.roidnet.nclexrn
+            export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"}}'
+          fi
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ inputs.upload_only }}" = "true" ]; then ARGS="$ARGS --upload-only"; fi
+          python3 tools/asc_creative_generic.py $ARGS
