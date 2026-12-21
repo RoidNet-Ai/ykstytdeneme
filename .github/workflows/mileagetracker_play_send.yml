@@ -1,0 +1,31 @@
+name: Mileagetracker Play production send (image-gated)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit (read-only) or apply (prep; production send only if images complete)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply]
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/mileagetracker
+          path: app-src
+      - run: pip install --quiet google-auth requests pyjwt cryptography
+      - name: Play audit / gated production send
+        env:
+          MODE: ${{ inputs.mode }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/mileagetracker_play_send.py
