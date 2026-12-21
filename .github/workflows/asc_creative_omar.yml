@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Ai/quitvaping.vapefree
-          ref: 5261e94
+          ref: '5261e94'
           path: qv
           sparse-checkout: store/apple
       - uses: actions/setup-python@v5
@@ -48,7 +48,7 @@ jobs:
           from PIL import Image
           import glob, os, sys
           app = "${{ inputs.app }}"
-          pats = ["pw/assets/phonewallpaper/*.png"] if app=="phonewallpaper" else ["qv/store/apple/header_3840x1646_*.png","qv/store/apple/search_3840x2560_*.png"]
+          pats = ["pw/assets/phonewallpaper/header-*.png","pw/assets/phonewallpaper/search-*.png"] if app=="phonewallpaper" else ["qv/store/apple/header_3840x1646_*.png","qv/store/apple/search_3840x2560_*.png"]
           bad=0
           for pat in pats:
               for f in sorted(glob.glob(pat)):
