@@ -1,0 +1,24 @@
+name: App ads photo pdf scan
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: inspect or fix
+        required: true
+        default: inspect
+        type: choice
+        options: [inspect, fix]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Diagnose or fix app-ads verification (photo.pdf.scan only)
+        env:
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 .github/app_ads_photo.py "${{ inputs.mode }}"
