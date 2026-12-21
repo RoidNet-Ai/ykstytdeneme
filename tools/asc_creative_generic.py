@@ -103,6 +103,7 @@ def main():
         if locale not in locs: say("skip",f"{locale} no localization"); failures+=1; continue
         existing={p["attributes"].get("placementType"):p for p in placements(c,locs[locale])}
         for ptype,key in slots.items():
+            if key not in files: continue
             path=files[key]
             if ptype in existing and not a.force and not a.upload_only:
                 say("exists",f"{locale} {ptype} {existing[ptype]['id']}"); continue
