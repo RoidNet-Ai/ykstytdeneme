@@ -24,12 +24,12 @@
    "title_font": "/tmp/yk/assets/fonts/almarai/Almarai-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/almarai/Almarai-Regular.ttf",
    "shots": [
-    "store/captures/ar/02_topics.png",
+    "store/captures/ar/05_quiz_question.png",
     "store/captures/ar/06_quiz_wrong_explained.png",
     "store/captures/ar/07_quiz_math_correct.png"
    ],
    "labels": [
-    "بنك الأسئلة",
+    "سؤال وجواب",
     "سبب الخطأ",
     "حل خطوة بخطوة"
    ],
@@ -43,12 +43,12 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "store/captures/en/02_topics.png",
+    "store/captures/en/05_quiz_question.png",
     "store/captures/en/06_quiz_wrong_explained.png",
     "store/captures/en/07_quiz_math_correct.png"
    ],
    "labels": [
-    "Question bank",
+    "Question & answer",
     "Why you were wrong",
     "Step-by-step"
    ],
@@ -62,12 +62,12 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "store/captures/tr/02_topics.png",
+    "store/captures/tr/05_quiz_question.png",
     "store/captures/tr/06_quiz_wrong_explained.png",
     "store/captures/tr/07_quiz_math_correct.png"
    ],
    "labels": [
-    "Soru bankası",
+    "Soru ve cevap",
     "Yanlışın nedeni",
     "Adım adım çözüm"
    ],
