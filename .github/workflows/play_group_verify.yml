@@ -1,0 +1,21 @@
+name: Play group verify (scoped, read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: comma-separated worked slugs
+        required: true
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - name: Play tracks + countries + page status
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          SLUGS: ${{ inputs.slugs }}
+        run: python3 .github/play_group_verify.py
