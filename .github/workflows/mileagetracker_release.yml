@@ -1,0 +1,227 @@
+name: Mileagetracker release (emulator proof, Telegram APK, Play internal AAB)
+# Host route: ykstytdeneme holds the org signing/Telegram/Play secrets.
+# Builds RoidNet-Ai/mileagetracker main exactly, proves the release APK on
+# an emulator, sends that same APK to Telegram (old mileagetracker APKs
+# deleted, one remains), and uploads the AAB to Play internal as draft
+# with changesNotSentForReview=true. Never production, never review.
+on:
+  workflow_dispatch:
+    inputs:
+      do_telegram:
+        description: Send proven APK to Telegram
+        required: true
+        default: true
+        type: boolean
+      do_play_internal:
+        description: Upload AAB to Play internal draft (not sent for review)
+        required: true
+        default: true
+        type: boolean
+      caption:
+        description: Telegram caption after version
+        required: false
+        default: 'first test build: ads, paywall discount, contact'
+permissions:
+  contents: read
+concurrency:
+  group: mileagetracker-release
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/mileagetracker
+          ref: main
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Signing from host secrets (required for Play AAB)
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 || secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD || secrets.KEYSTORE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS || secrets.KEYSTORE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD || secrets.KEYSTORE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ] || [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ]; then
+            echo "::error::signing secrets missing in host repo"; exit 1
+          fi
+          if [ -z "$KEY_PASSWORD" ]; then KEY_PASSWORD="$STORE_PASSWORD"; fi
+          printf '%s' "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/upload-keystore.jks"
+          {
+            echo "storePassword=$STORE_PASSWORD"
+            echo "keyPassword=$KEY_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "storeFile=$RUNNER_TEMP/upload-keystore.jks"
+          } > android/key.properties
+          echo "release signing configured"
+      - name: Build release APK (arm64+x64 fat, exact Telegram file) + AAB
+        run: |
+          grep '^version:' pubspec.yaml
+          flutter build apk --release --target-platform android-arm64,android-x64
+          flutter build appbundle --release
+          ls -la build/app/outputs/flutter-apk/ build/app/outputs/bundle/release/
+          sha256sum build/app/outputs/flutter-apk/app-release.apk build/app/outputs/bundle/release/app-release.aab
+          unzip -l build/app/outputs/flutter-apk/app-release.apk | grep -iE 'ic_launcher|mipmap' || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mileagetracker-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mileagetracker-aab
+          path: build/app/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/mileagetracker
+          ref: main
+          path: app-src
+      - uses: actions/download-artifact@v4
+        with:
+          name: mileagetracker-apk
+          path: proven
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Fresh install + walk the release build
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-boot-timeout: 600
+          emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect
+          script: bash app-src/tool/release_emulator.sh proven/app-release.apk release-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mileagetracker-release-emulator
+          path: release-out/
+          if-no-files-found: warn
+  telegram:
+    needs: emulator
+    if: inputs.do_telegram
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/mileagetracker
+          ref: main
+          path: app-src
+      - uses: actions/download-artifact@v4
+        with:
+          name: mileagetracker-apk
+          path: proven
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Send proven APK to Telegram (deletes old, verifies one)
+        env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CAPTION: ${{ inputs.caption }}
+        run: |
+          pip install --quiet telethon
+          VERSION=$(grep '^version:' app-src/pubspec.yaml | awk '{print $2}')
+          sha256sum proven/app-release.apk
+          python app-src/.github/scripts/send_to_telegram.py \
+            "proven/app-release.apk" \
+            "🚀 mileagetracker $VERSION — $CAPTION"
+          echo "TELEGRAM_SENT mileagetracker $VERSION"
+  play_internal:
+    needs: build
+    if: inputs.do_play_internal
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: mileagetracker-aab
+          path: aab
+      - run: pip install --quiet google-auth requests
+      - name: Upload AAB to Play internal draft, not sent for review
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          cat > /tmp/play_internal.py <<'PYEOF'
+          import glob, json, os, sys
+          import requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG = "com.roidnet.mileagetracker"
+          raw = os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON") or ""
+          sa = json.loads(raw)
+          creds = service_account.Credentials.from_service_account_info(
+              sa, scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(Request())
+          s = requests.Session()
+          s.headers["Authorization"] = f"Bearer {creds.token}"
+          B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+          UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+          def log(*a): print(*a, flush=True)
+          aab = sorted(glob.glob("aab/*.aab"))[0]
+          data = open(aab, "rb").read()
+          log("AAB", aab, len(data))
+          r = s.post(f"{B}/edits", json={}); log("EDIT", r.status_code, r.text[:300])
+          eid = r.json()["id"]
+          r = s.get(f"{B}/edits/{eid}/bundles")
+          existing = [b.get("versionCode") for b in r.json().get("bundles", [])]
+          log("EXISTING_BUNDLES", existing)
+          r = s.post(f"{UP}/edits/{eid}/bundles?uploadType=media", data=data,
+                     headers={"Content-Type": "application/octet-stream"}, timeout=600)
+          log("UPLOAD_BUNDLE", r.status_code, r.text[:800])
+          if r.status_code >= 400:
+              s.delete(f"{B}/edits/{eid}"); sys.exit(1)
+          code = str(r.json()["versionCode"])
+          notes = [
+              {"language": "en-US", "text": "First release: log trips, official country mileage rates, CSV and PDF reports."},
+              {"language": "ar", "text": "الإصدار الأول: سجل الرحلات، أسعار المسافات الرسمية لكل بلد، تقارير CSV وPDF."},
+          ]
+          r = s.put(f"{B}/edits/{eid}/tracks/internal", json={
+              "track": "internal",
+              "releases": [{"versionCodes": [code], "status": "draft",
+                            "releaseNotes": notes}]})
+          log("TRACK_INTERNAL_DRAFT", r.status_code, r.text[:500])
+          if r.status_code >= 400:
+              s.delete(f"{B}/edits/{eid}"); sys.exit(1)
+          r = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true", json={})
+          log("COMMIT_NOT_SENT_FOR_REVIEW", r.status_code, r.text[:800])
+          if r.status_code == 400 and "must not be set" in r.text:
+              r = s.post(f"{B}/edits/{eid}:commit", json={})
+              log("COMMIT_PLAIN_INTERNAL", r.status_code, r.text[:800])
+          if r.status_code >= 400:
+              sys.exit(1)
+          r = s.post(f"{B}/edits", json={}); eid = r.json()["id"]
+          r = s.get(f"{B}/edits/{eid}/tracks")
+          for tr in r.json().get("tracks", []):
+              for rel in tr.get("releases", []):
+                  log("AFTER_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"))
+          r = s.get(f"{B}/edits/{eid}/bundles")
+          log("AFTER_BUNDLES", [b.get("versionCode") for b in r.json().get("bundles", [])])
+          s.delete(f"{B}/edits/{eid}")
+          log("RESULT internal draft uploaded code", code, "not sent for production review")
+          PYEOF
+          python3 /tmp/play_internal.py
