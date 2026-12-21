@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: internal_draft or datasafety
+        description: internal_draft, production_draft or datasafety
         required: true
         type: choice
-        options: [internal_draft, datasafety]
+        options: [internal_draft, production_draft, datasafety]
       tag:
         description: GitHub release tag in RoidNet-Ai/migrainediary
         required: false
@@ -29,7 +29,7 @@ jobs:
           path: dashboard-src
       - run: pip install --quiet cryptography google-auth requests
       - name: Download AAB from app release
-        if: inputs.mode == 'internal_draft'
+        if: inputs.mode == 'internal_draft' || inputs.mode == 'production_draft'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -90,23 +90,34 @@ jobs:
                   log("BEFORE_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"))
                   if code in [str(c) for c in rel.get("versionCodes", [])]:
                       log("ALREADY_UPLOADED", code, tr.get("track"), rel.get("status"))
-                      s.delete(f"{B}/edits/{eid}"); sys.exit(0)
-          r = s.post(f"{UP}/edits/{eid}/bundles?uploadType=media", data=data,
-                     headers={"Content-Type": "application/octet-stream"}, timeout=600)
-          log("UPLOAD_BUNDLE", r.status_code, r.text[:500])
-          if r.status_code >= 400: sys.exit(1)
+                      target = "production" if MODE == "production_draft" else "internal"
+                      if tr.get("track") == target:
+                          s.delete(f"{B}/edits/{eid}"); sys.exit(0)
+                      globals()["bundle_exists"] = True
+          if globals().get("bundle_exists"):
+              log("BUNDLE_EXISTS_SKIP_UPLOAD", code)
+              r = None
+          else:
+              r = s.post(f"{UP}/edits/{eid}/bundles?uploadType=media", data=data,
+                         headers={"Content-Type": "application/octet-stream"}, timeout=600)
+              log("UPLOAD_BUNDLE", r.status_code, r.text[:500])
+              if r.status_code >= 400: sys.exit(1)
           notes = [
               {"language": "en-US", "text": "First release: log attacks in one tap, calendar, doctor report."},
               {"language": "ar", "text": "الإصدار الأول: تسجيل النوبات بلمسة واحدة، تقويم، تقرير للطبيب."},
           ]
-          r = s.put(f"{B}/edits/{eid}/tracks/internal", json={
-              "track": "internal",
+          track = "production" if MODE == "production_draft" else "internal"
+          r = s.put(f"{B}/edits/{eid}/tracks/{track}", json={
+              "track": track,
               "releases": [{"versionCodes": [code], "status": "draft",
                             "releaseNotes": notes}]})
-          log("TRACK_INTERNAL_DRAFT", r.status_code, r.text[:500])
+          log("TRACK_DRAFT", track,, r.status_code, r.text[:500])
           if r.status_code >= 400: sys.exit(1)
           r = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true", json={})
           log("COMMIT_NOT_SENT_FOR_REVIEW", r.status_code, r.text[:500])
+          if MODE == "production_draft" and r.status_code >= 400:
+              log("PRODUCTION_DRAFT_COMMIT_REFUSED_NOT_SENT", r.text[:500])
+              s.delete(f"{B}/edits/{eid}"); sys.exit(1)
           if r.status_code == 400 and "must not be set" in r.text:
               r = s.post(f"{B}/edits/{eid}:commit", json={})
               log("COMMIT_PLAIN_INTERNAL", r.status_code, r.text[:500])
@@ -118,6 +129,6 @@ jobs:
                   log("AFTER_TRACK", tr.get("track"), rel.get("status"), rel.get("versionCodes"),
                       [(n.get("language"), len(n.get("text") or "")) for n in rel.get("releaseNotes", [])])
           s.delete(f"{B}/edits/{eid}")
-          log("RESULT internal draft uploaded, not sent for production review")
+          log("RESULT draft uploaded on", track, "not sent for review")
           OPS_EOF
           python3 /tmp/ops.py
