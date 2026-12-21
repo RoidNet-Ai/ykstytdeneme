@@ -256,11 +256,6 @@ def play_apply(listings):
         url = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data-safety/mileagetracker.csv"
         raw = urllib.request.urlopen(url, timeout=60).read().decode()
         rows = list(csv.DictReader(io.StringIO(raw)))
-        selected = {r["Question ID (machine readable)"].split(":")[1]
-                    for r in rows
-                    if r["Question ID (machine readable)"].startswith("PSL_DATA_TYPES")
-                    and r["Response value"].strip().lower() == "true"
-                    for _ in [0]}
         # selected types from usage rows instead
         types = sorted({r["Question ID (machine readable)"].split(":")[1]
                         for r in rows
@@ -348,17 +343,18 @@ def asc_apply(listings):
     infos = all_(f"/v1/apps/{aid}/appInfos?limit=10")
     if infos:
         iid = infos[0]["id"]
-        call("PATCH", f"/v1/appInfos/{iid}", {"data": {"type": "appInfos", "id": iid},
+        call("PATCH", f"/v1/appInfos/{iid}", {"data": {"type": "appInfos", "id": iid,
              "relationships": {
                  "primaryCategory": {"data": {"type": "appCategories", "id": "BUSINESS"}},
-                 "secondaryCategory": {"data": {"type": "appCategories", "id": "FINANCE"}}}})
+                 "secondaryCategory": {"data": {"type": "appCategories", "id": "FINANCE"}}}}})
         ex = {l["attributes"]["locale"]: l for l in
               all_(f"/v1/appInfos/{iid}/appInfoLocalizations?limit=50")}
         for play_loc, v in listings.items():
             loc = v["asc"]
-            attrs = {"name": v["title"][:30],
-                     "subtitle": subtitles.get(loc, "")[:30],
+            attrs = {"subtitle": subtitles.get(loc, "")[:30],
                      "privacyPolicyUrl": "https://roidnet.com/links/app-privacy.html"}
+            if loc != "en-US":
+                attrs["name"] = v["title"][:30]
             if loc in ex:
                 lid = ex[loc]["id"]
                 call("PATCH", f"/v1/appInfoLocalizations/{lid}",
@@ -381,7 +377,10 @@ def asc_apply(listings):
                 "profanityOrCrudeHumor", "sexualContentGraphicAndNudity",
                 "sexualContentOrNudity", "violenceCartoonOrFantasy",
                 "violenceRealistic", "violenceRealisticProlongedGraphicOrSadistic")}
-            attrs.update({"gambling": False, "lootBox": False,
+            for k, val in (decl.get("attributes") or {}).items():
+                if k not in attrs:
+                    attrs[k] = val if val is not None else False
+            attrs.update({"socialMedia": False, "gambling": False, "lootBox": False,
                           "unrestrictedWebAccess": False,
                           "advertising": True, "ageAssurance": False,
                           "healthOrWellnessTopics": False,
@@ -575,11 +574,12 @@ def rc_apply_all():
     offs = {o.get("lookup_key"): o for o in items(f"/projects/{pid}/offerings?limit=50")}
     if "default" not in offs:
         s, d = call("POST", f"/projects/{pid}/offerings",
-                    {"lookup_key": "default", "display_name": "Default",
-                     "is_current": True})
+                    {"lookup_key": "default", "display_name": "Default"})
         if s < 400: offs["default"] = d
     if "default" in offs:
         oid = offs["default"]["id"]
+        call("POST", f"/projects/{pid}/offerings/{oid}",
+             {"is_current": True})
         pkgs = {p.get("lookup_key"): p for p in
                 items(f"/projects/{pid}/offerings/{oid}/packages?limit=50")}
         for suf, key_name in [("pro_lifetime", "$rc_lifetime"),
