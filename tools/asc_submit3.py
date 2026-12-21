@@ -185,6 +185,7 @@ for bundle in APPS:
     st, d = call('PATCH', f'/v1/reviewSubmissions/{sub_id}',
                  {'data': {'type': 'reviewSubmissions', 'id': sub_id,
                            'attributes': {'submitted': True}}})
+    submit_st = st
     print('SUBMIT_PATCH', bundle, st, json.dumps(d)[:2000])
     # independent read-back
     st, d = call('GET', f'/v1/reviewSubmissions/{sub_id}')
@@ -193,6 +194,6 @@ for bundle in APPS:
     print('READBACK_VERSION', (d.get('data') or {}).get('attributes', {}).get('versionString'),
           (d.get('data') or {}).get('attributes', {}).get('appStoreState'),
           (d.get('data') or {}).get('attributes', {}).get('releaseType'))
-    results[bundle] = f"submit-patch-{st} sub={sub_id}"
+    results[bundle] = f"submit-patch-{submit_st} sub={sub_id}"
 
 print('RESULTS', json.dumps(results))
