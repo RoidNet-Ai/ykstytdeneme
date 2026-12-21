@@ -15,6 +15,13 @@ on:
       submit_assets:
         type: boolean
         default: false
+      upload_only:
+        type: boolean
+        default: false
+      slots:
+        type: choice
+        options: [both, search, header]
+        default: both
 permissions:
   contents: read
 jobs:
@@ -75,4 +82,6 @@ jobs:
           if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           if [ "${{ inputs.submit_assets }}" = "true" ]; then ARGS="$ARGS --submit-assets"; fi
+          if [ "${{ inputs.upload_only }}" = "true" ]; then ARGS="$ARGS --upload-only"; fi
+          ARGS="$ARGS --slots ${{ inputs.slots }}"
           python3 tools/asc_creative_generic.py $ARGS
