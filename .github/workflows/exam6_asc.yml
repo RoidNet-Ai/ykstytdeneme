@@ -1,0 +1,53 @@
+name: Exam six ASC inspect/submit (asvabprep ielts nclexrn realestateprep satprep pmpprep)
+
+# Muhammad urgent 2026-12-22: build/upload iOS for six exam apps, submit any
+# actually ready. inspect = read-only ASC + Play + RevenueCat state.
+# submit = combined review submission with gates (build VALID attached,
+# notes, 175 territories, iPhone shots complete) + read-back.
+# Release AFTER_APPROVAL only. No certificates touched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect | submit'
+        required: true
+        default: inspect
+        type: choice
+        options: [inspect, submit]
+      slugs:
+        description: 'comma-separated slugs (empty = all six)'
+        required: false
+        default: ''
+      min_shots:
+        description: 'min COMPLETE iPhone screenshots per locale to submit'
+        required: false
+        default: '10'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: exam6-asc
+  cancel-in-progress: false
+
+jobs:
+  asc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet requests pyjwt cryptography google-auth
+      - name: Exam six ASC ${{ inputs.mode }}
+        env:
+          MODE: ${{ inputs.mode }}
+          SLUGS: ${{ inputs.slugs }}
+          MIN_SHOTS: ${{ inputs.min_shots }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          test -n "$ASC_KEY_P8" || { echo "::error::ASC_KEY_P8 empty"; exit 1; }
+          python3 tools/exam6_asc.py
