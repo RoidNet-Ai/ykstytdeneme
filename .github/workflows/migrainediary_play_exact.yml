@@ -1,6 +1,11 @@
 name: Migrainediary Play exact state (audit + validate)
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, prepare_production_draft]
+        default: audit
 permissions:
   contents: read
 jobs:
@@ -11,6 +16,7 @@ jobs:
       - run: pip install --quiet google-auth requests
       - name: Play read-back + edit validate (no commit)
         env:
+          MODE: ${{ inputs.mode }}
           FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
         run: |
@@ -47,10 +53,25 @@ jobs:
                       r=s.get(f"{B}/edits/{eid}/listings/{loc}/{typ}")
                       n=len(r.json().get("images",[])) if r.status_code<400 else f"err{r.status_code}"
                       log("IMAGES",[loc,typ,n])
+              if os.environ.get("MODE")=="prepare_production_draft":
+                  notes=[{"language":"en-US","text":"🎉 Our First Release\n\n✅ Log a migraine attack in one tap, in under 20 seconds\n✅ Eight-week diary with a doctor-ready PDF report\n✅ Medicine counter and urgent-signs screen\n✅ Monthly analysis and MIDAS grade over months\n✅ Works offline, no account, your data stays on your phone\n⭐ Enjoying the app? Your rating helps us grow!"},
+                         {"language":"ar","text":"🎉 إصدارنا الأول\n\n✅ سجّل نوبة الصداع النصفي بلمسة واحدة، في أقل من 20 ثانية\n✅ مذكرة ثمانية أسابيع مع تقرير PDF جاهز للطبيب\n✅ عدّاد أدوية وشاشة علامات عاجلة\n✅ تحليل شهري ودرجة MIDAS عبر الأشهر\n✅ يعمل بلا إنترنت، بلا حساب، وبياناتك تبقى على هاتفك\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!"}]
+                  log("NOTES_LEN",[(n["language"],len(n["text"])) for n in notes])
+                  r=s.put(f"{B}/edits/{eid}/tracks/production",json={"track":"production","releases":[{"name":"1.0.0","versionCodes":["3"],"status":"draft","releaseNotes":notes}]})
+                  log("PROD_DRAFT_PUT",[r.status_code,r.text[:2000]])
               r=s.post(f"{B}/edits/{eid}:validate",json={})
               log("VALIDATE",[r.status_code,r.text[:4000]])
+              if os.environ.get("MODE")=="prepare_production_draft":
+                  r=s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true",json={})
+                  log("COMMIT_NOT_SENT_FOR_REVIEW",[r.status_code,r.text[:4000]])
+                  if r.status_code<400:
+                      eid=None
+                      r=s.post(f"{B}/edits",json={}); eid=r.json()["id"]
+                      r=s.get(f"{B}/edits/{eid}/tracks")
+                      for tr in r.json().get("tracks",[]): log("AFTER_TRACK",tr)
           finally:
-              r=s.delete(f"{B}/edits/{eid}"); log("EDIT_DELETE_NO_COMMIT",r.status_code)
+              if eid:
+                  r=s.delete(f"{B}/edits/{eid}"); log("EDIT_DELETE_NO_COMMIT",r.status_code)
           r=s.get(f"{B}/oneTimeProducts",params={"pageSize":50})
           log("OTP_STATUS",r.status_code)
           for p in r.json().get("oneTimeProducts",[]) if r.status_code<400 else []:
@@ -63,6 +84,6 @@ jobs:
                   opts.append({"id":o.get("purchaseOptionId"),"state":o.get("state"),"prices":prices})
               log("PRODUCT",{"productId":p.get("productId"),"listings":p.get("listings"),"options":opts})
           r=s.get(f"{B}/subscriptions",params={"pageSize":50})
-          log("SUBS",[r.status_code,len(r.json().get("subscriptions",[])) if r.status_code<400 else r.text[:300]])
+          log("SUBS",[r.status_code,(len(r.json().get("subscriptions",[])) if r.text.strip() else 0) if r.status_code<400 else r.text[:300]])
           PY
           python3 /tmp/exact.py
