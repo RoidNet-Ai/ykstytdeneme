@@ -1,0 +1,1132 @@
+name: Migrainediary store prepare (no submission)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit (read-only) or apply (prepare, no review submission)
+        required: true
+        default: audit
+        type: choice
+        options: [audit, apply]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/migrainediary
+          path: app-src
+      - run: pip install --quiet google-auth requests pyjwt cryptography pillow
+      - name: Play + ASC + RevenueCat + AdMob prepare (no review submission)
+        env:
+          MODE: ${{ inputs.mode }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          MIG_TEXTS: |
+            {
+             "play": {
+              "en-US": {
+               "title": "Migraine Diary & Headache Log",
+               "short": "Log a migraine in 20 seconds. Doctor-ready PDF. Offline, no account.",
+               "full": "🌟 A HEADACHE DIARY THAT ENDS IN A REPORT YOUR DOCTOR CAN READ\n\nMost migraine apps are a place to type. This one is a headache diary built the way a clinician asks for one, and it turns your entries into a free PDF report you can hand over at the appointment.\n\n⏱️ A FULL MIGRAINE ATTACK IN UNDER 20 SECONDS\n✅ One tap starts the attack and saves the time, even if you cannot think straight\n✅ Severity from 1 to 10, duration with quick chips, symptoms, medicines, triggers\n✅ Medicines include what you bought without a prescription, with dose and time\n✅ The menstrual link, because a headache diary has to record it\n✅ Everything is a chip you tap, not a form you fill\n\n📅 THE EIGHT WEEKS MADE VISIBLE\n✅ A completion bar over the 56-day window\n✅ The days you have logged, and how many are left\n✅ A clear prompt when your record is ready to take to a doctor\n✅ A calendar with every entry marked, and the eight-week window shaded\n\n📄 A FREE DOCTOR-READY PDF\n✅ Frequency, duration and severity\n✅ Associated symptoms\n✅ Every medicine taken, prescribed or over the counter\n✅ Possible triggers, and the relation to your period\n✅ No subscription for the report, no export limit\n✅ CSV export as well, if you work with your own record\n\n🔒 YOUR DATA STAYS ON YOUR PHONE\n✅ No account, no login, no cloud sync\n✅ No analytics and no tracking code\n✅ Your entries leave the phone only when you export them yourself\n✅ Works with no connection at all\n\n🩺 WHEN A HEADACHE IS AN EMERGENCY\n✅ A red-flag screen that quotes NICE CG150 recommendation 1.1.1\n✅ It sends you for urgent assessment and never diagnoses anything\n\n🌍 ARABIC FIRST\n✅ Full Arabic interface, right to left, with natural medical Arabic\n✅ Full English interface, one switch away\n✅ Latin digits in both\n\n📚 WHERE THE CONTENT COMES FROM\n✅ NICE CG150, Headaches in over 12s: diagnosis and management, recommendations 1.1.1 and 1.1.4, last updated 3 June 2025\n✅ ICHD-3, the International Classification of Headache Disorders, for the medicine-day counts behind the overuse warning\n\n❗ WHAT IT DOES NOT DO\nIt does not diagnose, treat, or recommend a medicine. It is a headache log and a migraine diary, and the report is your own record written down in the order a doctor reads it.\n\nThis app is not a medical device and does not diagnose, treat, cure or prevent any condition. Talk to a healthcare professional about your headaches.\n\nWHAT PRO UNLOCKS\n✅ The monthly pattern analysis\n✅ The MIDAS grade over months\n✅ Remove all ads\n✅ One payment only. No subscription, nothing renews\n\nThe diary, the attack entry, the calendar, the urgent-signs screen and the doctor PDF report stay open. A rewarded ad opens the analysis for 24 hours.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+               "release_notes": "🎉 Our First Release\n\n✅ Log a migraine attack in one tap, in under 20 seconds\n✅ Eight-week diary with a doctor-ready PDF report\n✅ Medicine counter and urgent-signs screen\n✅ Monthly analysis and MIDAS grade over months\n✅ Works offline, no account, your data stays on your phone\n⭐ Enjoying the app? Your rating helps us grow!"
+              },
+              "ar": {
+               "title": "مذكرة الصداع النصفي والنوبات",
+               "short": "سجّل النوبة في 20 ثانية، وتقرير جاهز للطبيب مجاناً. بلا حساب وبلا إنترنت.",
+               "full": "🌟 مذكرة صداع تنتهي بتقرير يقرأه طبيبك\n\nمعظم تطبيقات الصداع مجرد مكان للكتابة. هذه مذكرة صداع مبنية بالطريقة التي يطلبها الطبيب، وتحوّل إدخالاتك إلى تقرير PDF مجاني تعرضه في العيادة.\n\n⏱️ نوبة كاملة في أقل من 20 ثانية\n✅ لمسة واحدة تبدأ النوبة وتحفظ وقتها، حتى إن لم تستطع التركيز\n✅ شدة الألم من 1 إلى 10، والمدة بخيارات سريعة، والأعراض، والأدوية، والمحفزات\n✅ الأدوية تشمل ما اشتريته دون وصفة، مع الجرعة والوقت\n✅ العلاقة بالدورة الشهرية، لأن مذكرة الصداع يجب أن تسجلها\n✅ كل شيء خيارات تُلمس، لا نماذج تُملأ\n\n📅 الثمانية أسابيع أمامك\n✅ شريط إنجاز على نافذة الستة والخمسين يوماً\n✅ الأيام التي سجلتها، وكم بقي منها\n✅ تنبيه واضح عندما يصبح سجلك جاهزاً لعرضه على الطبيب\n✅ تقويم تُعلَّم فيه كل الإدخالات، ونافذة الثمانية أسابيع مظللة\n\n📄 تقرير PDF مجاني جاهز للطبيب\n✅ التكرار والمدة والشدة\n✅ الأعراض المصاحبة\n✅ كل دواء تناولته، بوصفة أو دونها\n✅ المحفزات المحتملة، والعلاقة بالدورة الشهرية\n✅ لا اشتراك على التقرير، ولا حد للتصدير\n✅ وتصدير CSV لمن يعمل على سجله بنفسه\n\n🔒 بياناتك تبقى على هاتفك\n✅ لا حساب، ولا تسجيل دخول، ولا مزامنة سحابية\n✅ لا تحليلات ولا تتبع\n✅ إدخالاتك لا تخرج من الهاتف إلا إذا صدّرتها بنفسك\n✅ يعمل بلا اتصال بالإنترنت\n\n🩺 عندما يكون الصداع حالة طارئة\n✅ شاشة علامات خطر تنقل توصية NICE CG150 رقم 1.1.1\n✅ توجهك إلى التقييم العاجل، ولا تشخّص شيئاً\n\n🌍 العربية أولاً\n✅ واجهة عربية كاملة من اليمين إلى اليسار، بعربية طبية سليمة\n✅ واجهة إنجليزية كاملة على بعد مفتاح واحد\n✅ أرقام لاتينية في اللغتين\n\n📚 من أين يأتي المحتوى\n✅ NICE CG150، الصداع لمن هم فوق 12 عاماً: التشخيص والتدبير، التوصيتان 1.1.1 و1.1.4، آخر تحديث 3 يونيو 2025\n✅ التصنيف الدولي لاضطرابات الصداع ICHD-3، لأيام الدواء التي يقوم عليها تنبيه الإفراط في الاستخدام\n\n❗ ما لا يفعله\nلا يشخّص، ولا يعالج، ولا يوصي بدواء. هو سجل صداع ومذكرة نوبات، والتقرير هو سجلك مكتوباً بالترتيب الذي يقرأه الطبيب.\n\nهذا التطبيق ليس جهازاً طبياً، ولا يشخّص أي حالة أو يعالجها أو يشفيها أو يمنعها. راجع مختصاً في الرعاية الصحية بشأن صداعك.\n\nما يفتحه برو\n✅ تحليل النمط الشهري\n✅ درجة MIDAS عبر الأشهر\n✅ إزالة جميع الإعلانات\n✅ دفعة واحدة فقط. لا اشتراك ولا تجديد\n\nالمذكرة وتسجيل النوبة والتقويم وشاشة العلامات العاجلة وتقرير الطبيب PDF تبقى مفتوحة. وإعلان مكافأة يفتح التحليل لمدة 24 ساعة.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+               "release_notes": "🎉 إصدارنا الأول\n\n✅ سجّل نوبة الصداع النصفي بلمسة واحدة، في أقل من 20 ثانية\n✅ مذكرة ثمانية أسابيع مع تقرير PDF جاهز للطبيب\n✅ عدّاد أدوية وشاشة علامات عاجلة\n✅ تحليل شهري ودرجة MIDAS عبر الأشهر\n✅ يعمل بلا إنترنت، بلا حساب، وبياناتك تبقى على هاتفك\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!"
+              }
+             },
+             "apple": {
+              "en-US": {
+               "name": "Migraine Diary & Headache Log",
+               "subtitle": "Headache log, doctor-ready PDF",
+               "description": "🌟 A HEADACHE DIARY THAT ENDS IN A REPORT YOUR DOCTOR CAN READ\n\nMost migraine apps are a place to type. This one is a headache diary built the way a clinician asks for one, and it turns your entries into a free PDF report you can hand over at the appointment.\n\n⏱️ A FULL MIGRAINE ATTACK IN UNDER 20 SECONDS\n✅ One tap starts the attack and saves the time, even if you cannot think straight\n✅ Severity from 1 to 10, duration with quick chips, symptoms, medicines, triggers\n✅ Medicines include what you bought without a prescription, with dose and time\n✅ The menstrual link, because a headache diary has to record it\n✅ Everything is a chip you tap, not a form you fill\n\n📅 THE EIGHT WEEKS MADE VISIBLE\n✅ A completion bar over the 56-day window\n✅ The days you have logged, and how many are left\n✅ A clear prompt when your record is ready to take to a doctor\n✅ A calendar with every entry marked, and the eight-week window shaded\n\n📄 A FREE DOCTOR-READY PDF\n✅ Frequency, duration and severity\n✅ Associated symptoms\n✅ Every medicine taken, prescribed or over the counter\n✅ Possible triggers, and the relation to your period\n✅ No subscription for the report, no export limit\n✅ CSV export as well, if you work with your own record\n\n🔒 YOUR DATA STAYS ON YOUR PHONE\n✅ No account, no login, no cloud sync\n✅ No analytics and no tracking code\n✅ Your entries leave the phone only when you export them yourself\n✅ Works with no connection at all\n\n🩺 WHEN A HEADACHE IS AN EMERGENCY\n✅ A red-flag screen that quotes NICE CG150 recommendation 1.1.1\n✅ It sends you for urgent assessment and never diagnoses anything\n\n🌍 ARABIC FIRST\n✅ Full Arabic interface, right to left, with natural medical Arabic\n✅ Full English interface, one switch away\n✅ Latin digits in both\n\n📚 WHERE THE CONTENT COMES FROM\n✅ NICE CG150, Headaches in over 12s: diagnosis and management, recommendations 1.1.1 and 1.1.4, last updated 3 June 2025\n✅ ICHD-3, the International Classification of Headache Disorders, for the medicine-day counts behind the overuse warning\n\n❗ WHAT IT DOES NOT DO\nIt does not diagnose, treat, or recommend a medicine. It is a headache log and a migraine diary, and the report is your own record written down in the order a doctor reads it.\n\nThis app is not a medical device and does not diagnose, treat, cure or prevent any condition. Talk to a healthcare professional about your headaches.\n\nWHAT PRO UNLOCKS\n✅ The monthly pattern analysis\n✅ The MIDAS grade over months\n✅ Remove all ads\n✅ One payment only. No subscription, nothing renews\n\nThe diary, the attack entry, the calendar, the urgent-signs screen and the doctor PDF report stay open. A rewarded ad opens the analysis for 24 hours.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+               "keywords": "attack,trigger,pain,journal,calendar,report,doctor,medicine,severity,symptoms,pattern,overuse",
+               "promo": "A migraine log with a free doctor-ready PDF, offline and without an account.",
+               "whats_new": "Our first release.\n\n- Log a migraine attack in one tap, in under 20 seconds\n- Eight-week diary with a doctor-ready PDF report\n- Medicine counter and urgent-signs screen\n- Monthly analysis and MIDAS grade over months\n- Works offline, no account, your data stays on your phone"
+              },
+              "ar-SA": {
+               "name": "مذكرة الصداع النصفي والنوبات",
+               "subtitle": "سجل صداع مع تقرير للطبيب",
+               "description": "🌟 مذكرة صداع تنتهي بتقرير يقرأه طبيبك\n\nمعظم تطبيقات الصداع مجرد مكان للكتابة. هذه مذكرة صداع مبنية بالطريقة التي يطلبها الطبيب، وتحوّل إدخالاتك إلى تقرير PDF مجاني تعرضه في العيادة.\n\n⏱️ نوبة كاملة في أقل من 20 ثانية\n✅ لمسة واحدة تبدأ النوبة وتحفظ وقتها، حتى إن لم تستطع التركيز\n✅ شدة الألم من 1 إلى 10، والمدة بخيارات سريعة، والأعراض، والأدوية، والمحفزات\n✅ الأدوية تشمل ما اشتريته دون وصفة، مع الجرعة والوقت\n✅ العلاقة بالدورة الشهرية، لأن مذكرة الصداع يجب أن تسجلها\n✅ كل شيء خيارات تُلمس، لا نماذج تُملأ\n\n📅 الثمانية أسابيع أمامك\n✅ شريط إنجاز على نافذة الستة والخمسين يوماً\n✅ الأيام التي سجلتها، وكم بقي منها\n✅ تنبيه واضح عندما يصبح سجلك جاهزاً لعرضه على الطبيب\n✅ تقويم تُعلَّم فيه كل الإدخالات، ونافذة الثمانية أسابيع مظللة\n\n📄 تقرير PDF مجاني جاهز للطبيب\n✅ التكرار والمدة والشدة\n✅ الأعراض المصاحبة\n✅ كل دواء تناولته، بوصفة أو دونها\n✅ المحفزات المحتملة، والعلاقة بالدورة الشهرية\n✅ لا اشتراك على التقرير، ولا حد للتصدير\n✅ وتصدير CSV لمن يعمل على سجله بنفسه\n\n🔒 بياناتك تبقى على هاتفك\n✅ لا حساب، ولا تسجيل دخول، ولا مزامنة سحابية\n✅ لا تحليلات ولا تتبع\n✅ إدخالاتك لا تخرج من الهاتف إلا إذا صدّرتها بنفسك\n✅ يعمل بلا اتصال بالإنترنت\n\n🩺 عندما يكون الصداع حالة طارئة\n✅ شاشة علامات خطر تنقل توصية NICE CG150 رقم 1.1.1\n✅ توجهك إلى التقييم العاجل، ولا تشخّص شيئاً\n\n🌍 العربية أولاً\n✅ واجهة عربية كاملة من اليمين إلى اليسار، بعربية طبية سليمة\n✅ واجهة إنجليزية كاملة على بعد مفتاح واحد\n✅ أرقام لاتينية في اللغتين\n\n📚 من أين يأتي المحتوى\n✅ NICE CG150، الصداع لمن هم فوق 12 عاماً: التشخيص والتدبير، التوصيتان 1.1.1 و1.1.4، آخر تحديث 3 يونيو 2025\n✅ التصنيف الدولي لاضطرابات الصداع ICHD-3، لأيام الدواء التي يقوم عليها تنبيه الإفراط في الاستخدام\n\n❗ ما لا يفعله\nلا يشخّص، ولا يعالج، ولا يوصي بدواء. هو سجل صداع ومذكرة نوبات، والتقرير هو سجلك مكتوباً بالترتيب الذي يقرأه الطبيب.\n\nهذا التطبيق ليس جهازاً طبياً، ولا يشخّص أي حالة أو يعالجها أو يشفيها أو يمنعها. راجع مختصاً في الرعاية الصحية بشأن صداعك.\n\nما يفتحه برو\n✅ تحليل النمط الشهري\n✅ درجة MIDAS عبر الأشهر\n✅ إزالة جميع الإعلانات\n✅ دفعة واحدة فقط. لا اشتراك ولا تجديد\n\nالمذكرة وتسجيل النوبة والتقويم وشاشة العلامات العاجلة وتقرير الطبيب PDF تبقى مفتوحة. وإعلان مكافأة يفتح التحليل لمدة 24 ساعة.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام (EULA): https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+               "keywords": "نوبة,محفزات,ألم,تقويم,تقرير,طبيب,دواء,شدة,أعراض,نمط,إفراط,سجل",
+               "promo": "سجل نوبات الصداع النصفي، وتقرير PDF مجاني جاهز للطبيب، بلا حساب وبلا إنترنت.",
+               "whats_new": "إصدارنا الأول.\n\n- سجّل نوبة الصداع النصفي بلمسة واحدة، في أقل من 20 ثانية\n- مذكرة ثمانية أسابيع مع تقرير PDF جاهز للطبيب\n- عدّاد أدوية وشاشة علامات عاجلة\n- تحليل شهري ودرجة MIDAS عبر الأشهر\n- يعمل بلا إنترنت، بلا حساب، وبياناتك تبقى على هاتفك"
+              }
+             },
+             "review_notes": "Migraine Diary & Headache Log - App Review notes\n\nPURPOSE\nA migraine and headache diary in English and Arabic (Latin digits in\nboth). One tap starts an attack entry; the person adds severity,\nsymptoms, triggers and medicine. A calendar, a medicine-overuse\ncounter, an urgent-signs (red flags) screen, a MIDAS questionnaire and\nan eight-week doctor-ready PDF report complete the app. The clinical\nbackbone is NICE CG150 recommendations 1.1.1 (red flags) and 1.1.4\n(the eight-week diary record), quoted and linked in the app.\n\nAUDIENCE AND SAFETY POSITION\nAdults who get migraine or headache and want a clear record for their\ndoctor. This is not a medical device, not a diagnosis and not a\ntreatment. The app says so on the home screen, in onboarding, in\nSettings and on the sources screen, and the urgent-signs screen tells\nthe user when to seek urgent care. It makes no cure claim and is not\naffiliated with NICE, ICHD, MIDAS or any clinic or health service.\n\nNO ACCOUNT / HOW TO ACCESS EVERYTHING\nNo sign-in, no account, no demo credentials. Everything opens on first\nlaunch after a three-page intro; all content is bundled and works\noffline. Entries stay on the device only and can be edited and deleted\nin the app. Backup export/import is a file the user shares themselves.\n\nFREE AND PAID CONTENT\nFree forever: the diary, the attack entry, the calendar, the\nmedicine counter, the urgent-signs screen, the MIDAS questionnaire and\nthe doctor PDF report. The paid unlock opens the analysis (monthly\npattern and MIDAS grade over months) and removes all ads. A rewarded\nad also opens the analysis for 24 hours; the rewarded entry is on the\nhome screen and on the locked analysis screen. To see the paywall, tap\n\"Remove ads and support the app\" in Settings or the locked analysis\ncard. Closing the first paywall shows a discount offer with its own\nreal product and price; closing that returns home. Restore Purchase is\non the paywall and in Settings.\n\nIN-APP PURCHASES (both unlock the same Pro entitlement, no subscription)\n- com.roidnet.migrainediary.pro_lifetime - non-consumable, USD 24.99.\n  Opens the analysis and removes all ads, permanently.\n- com.roidnet.migrainediary.pro_lifetime_discount - non-consumable,\n  USD 14.99, shown only on the discount offer after the first paywall\n  is closed. Same unlock, permanently.\nOther territories use Apple's converted equivalent prices. Terms and\nthe privacy policy are linked on the paywall and in Settings.\n\nEXTERNAL SERVICES\n- RevenueCat (purchases_flutter) manages the Pro entitlement with an\n  anonymous app user ID. No name, email or account ID is sent; the app\n  has no accounts.\n- Google AdMob (google_mobile_ads) serves banner, interstitial,\n  app-open, native (labelled Ad) and rewarded ads to free users only;\n  Pro removes all ads. All ad requests are non-personalized. UMP\n  consent is shown where required. There is no ATT prompt and no\n  tracking: PrivacyInfo.xcprivacy declares 9 data types, all Not\n  Linked and Tracking No, NSPrivacyTracking=false, empty tracking\n  domains.\n- Local notifications only, for an optional daily reminder the user\n  turns on themselves. No analytics, no crash-reporting SDK, and no\n  backend of ours receives user data. Diary entries never leave the\n  phone unless the user exports them.\n\nREGIONAL DIFFERENCES AND DISTINCTNESS\nThe same content and features in every territory and both languages;\nonly store prices vary. This app is distinct from our other apps: its\nown migraine-diary content, head-and-record icon, navy-and-coral\nidentity and one-tap attack flow. Release is manual after approval."
+            }
+        run: |
+          cat > /tmp/mig.py <<'MIG_EOF'
+          import copy, hashlib, json, os, time, traceback
+          import requests
+
+          MODE = os.environ.get("MODE", "audit")  # audit | apply
+          APPLY = MODE == "apply"
+          TEXTS = json.loads(os.environ["MIG_TEXTS"])
+          PKG = "com.roidnet.migrainediary"
+          APP = "6850186176"
+          SRC = os.environ.get("APP_SRC", "app-src")
+          PRIVACY = "https://roidnet.com/links/app-privacy.html"
+          TERMS = "https://roidnet.com/links/app-terms.html"
+          SITE = "https://roidnet.com/"
+          EMAIL = "info@roidnet.com"
+          PHONE = "+905510185488"
+
+          def log(*a):
+              print(*a, flush=True)
+
+          log("MIG_MODE", MODE)
+
+          # ================= GOOGLE PLAY =================
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import AuthorizedSession
+              with open("/tmp/play-sa.json", "w") as fh:
+                  fh.write(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_file(
+                  "/tmp/play-sa.json", scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              s = AuthorizedSession(creds)
+              B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              UP = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+
+              def money(p):
+                  return float(p.get("units", 0)) + (p.get("nanos", 0) / 1e9) if p else None
+
+              def scale_price(p, f):
+                  v = money(p) * f
+                  cur = p["currencyCode"]
+                  v = (round(v) - 0.01 if v >= 10 else round(v, 2)) if cur in ("USD", "EUR") else round(v)
+                  u = int(v); n = int(round((v - u) * 1e9))
+                  q = {"currencyCode": cur, "units": str(u)}
+                  if n: q["nanos"] = n
+                  return q
+
+              def us_price(otp):
+                  for rc in otp["purchaseOptions"][0].get("regionalPricingAndAvailabilityConfigs", []):
+                      if rc.get("regionCode") == "US":
+                          return money(rc["price"])
+
+              def get_otp(pid):
+                  r = s.get(f"{B}/oneTimeProducts/{pid}")
+                  log("PLAY GET otp", pid, r.status_code)
+                  return r.json() if r.ok else None
+
+              def describe_otp(tag, pid, x):
+                  if not x:
+                      log(tag, pid, "MISSING"); return
+                  po = x["purchaseOptions"][0]
+                  log(tag, pid, "US", us_price(x), "option", po.get("purchaseOptionId"),
+                      po.get("state"), "regions",
+                      len(po.get("regionalPricingAndAvailabilityConfigs", [])),
+                      "listings", [(l.get("languageCode"), l.get("title")) for l in x.get("listings", [])])
+
+              targets = {"pro_lifetime": 24.99, "pro_lifetime_discount": 14.99}
+              titles = {
+                  "pro_lifetime": {"en-US": ("Pro Lifetime", "Analysis open, no ads, forever."),
+                                   "ar": ("برو مدى الحياة", "التحليل مفتوح وإزالة الإعلانات مدى الحياة.")},
+                  "pro_lifetime_discount": {"en-US": ("Pro Lifetime (Special Offer)", "Analysis open, no ads, forever."),
+                                            "ar": ("برو مدى الحياة (عرض خاص)", "التحليل مفتوح وإزالة الإعلانات مدى الحياة.")},
+              }
+              before = {pid: get_otp(pid) for pid in targets}
+              for pid, x in before.items():
+                  describe_otp("PLAY_BEFORE", pid, x)
+
+              if APPLY:
+                  for pid, target in targets.items():
+                      x = before[pid]
+                      if not x:
+                          src = before["pro_lifetime"] or before["pro_lifetime_discount"]
+                          if not src:
+                              units = int(target); nanos = int(round((target-units)*1e9))
+                              rr = s.post(f"{B}/pricing:convertRegionPrices", json={
+                                  "price": {"currencyCode": "USD", "units": str(units), "nanos": nanos}})
+                              log("PLAY convertRegionPrices", pid, rr.status_code, rr.text[:300] if not rr.ok else "")
+                              if not rr.ok:
+                                  continue
+                              conv = rr.json()
+                              configs = [{"regionCode": rc["regionCode"], "price": rc["price"], "availability": "AVAILABLE"}
+                                         for rc in conv.get("convertedRegionPrices", {}).values()]
+                              other = conv.get("convertedOtherRegionsPrice") or {}
+                              d = {"packageName": PKG, "productId": pid,
+                                   "listings": [{"languageCode": lc, "title": ti, "description": de}
+                                                for lc, (ti, de) in titles[pid].items()],
+                                   "purchaseOptions": [{
+                                       "purchaseOptionId": "buy",
+                                       "buyOption": {"legacyCompatible": True, "multiQuantityEnabled": False},
+                                       "regionalPricingAndAvailabilityConfigs": configs,
+                                       "newRegionsConfig": {"usdPrice": other.get("usdPrice"),
+                                                            "eurPrice": other.get("eurPrice"),
+                                                            "availability": "AVAILABLE"}}]}
+                              rv = (conv.get("regionVersion") or {}).get("version", "2026/01")
+                              r = s.post(f"{B}/oneTimeProducts:batchUpdate", json={"requests": [
+                                  {"oneTimeProduct": d, "updateMask": "listings,purchaseOptions",
+                                   "regionsVersion": {"version": rv}, "allowMissing": True,
+                                   "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+                              log("PLAY CREATE scratch", pid, r.status_code, r.text[:500] if not r.ok else "")
+                              if r.ok:
+                                  r = s.post(f"{B}/oneTimeProducts/{pid}/purchaseOptions:batchUpdateStates",
+                                             json={"requests": [{"activatePurchaseOptionRequest": {
+                                                 "packageName": PKG, "productId": pid, "purchaseOptionId": "buy"}}]})
+                                  log("PLAY ACTIVATE scratch", pid, r.status_code, r.text[:300] if not r.ok else "")
+                              continue
+                          cur = us_price(src); f = target / cur
+                          d = copy.deepcopy(src); d["productId"] = pid
+                          po = d["purchaseOptions"][0]; po.pop("state", None)
+                          for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
+                              if rc.get("price"): rc["price"] = scale_price(rc["price"], f)
+                          n = po.get("newRegionsConfig") or {}
+                          for k in ("usdPrice", "eurPrice"):
+                              if n.get(k): n[k] = scale_price(n[k], f)
+                          d["listings"] = [{"languageCode": lc, "title": t, "description": de}
+                                           for lc, (t, de) in titles[pid].items()]
+                          rv = (d.get("regionsVersion") or {}).get("version", "2026/01")
+                          r = s.post(f"{B}/oneTimeProducts:batchUpdate", json={"requests": [
+                              {"oneTimeProduct": d, "updateMask": "listings,purchaseOptions",
+                               "regionsVersion": {"version": rv}, "allowMissing": True,
+                               "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+                          log("PLAY CREATE", pid, r.status_code, r.text[:400] if not r.ok else "")
+                          if r.ok:
+                              r = s.post(f"{B}/oneTimeProducts/{pid}/purchaseOptions:batchUpdateStates",
+                                         json={"requests": [{"activatePurchaseOptionRequest": {
+                                             "packageName": PKG, "productId": pid,
+                                             "purchaseOptionId": po.get("purchaseOptionId", "buy")}}]})
+                              log("PLAY ACTIVATE", pid, r.status_code, r.text[:300] if not r.ok else "")
+                          continue
+                      cur = us_price(x)
+                      want_listings = [{"languageCode": lc, "title": t, "description": de}
+                                       for lc, (t, de) in titles[pid].items()]
+                      price_off = cur is None or abs(cur - target) > 0.001
+                      listings_off = sorted((l.get("languageCode"), l.get("title")) for l in x.get("listings", [])) != \
+                          sorted((l["languageCode"], l["title"]) for l in want_listings)
+                      if price_off or listings_off:
+                          d = copy.deepcopy(x)
+                          po = d["purchaseOptions"][0]; po.pop("state", None)
+                          if price_off and cur:
+                              f = target / cur
+                              for rc in po.get("regionalPricingAndAvailabilityConfigs", []):
+                                  if rc.get("price"): rc["price"] = scale_price(rc["price"], f)
+                              n = po.get("newRegionsConfig") or {}
+                              for k in ("usdPrice", "eurPrice"):
+                                  if n.get(k): n[k] = scale_price(n[k], f)
+                          d["listings"] = want_listings
+                          rv = (d.get("regionsVersion") or {}).get("version", "2026/01")
+                          r = s.post(f"{B}/oneTimeProducts:batchUpdate", json={"requests": [
+                              {"oneTimeProduct": d, "updateMask": "listings,purchaseOptions",
+                               "regionsVersion": {"version": rv}, "allowMissing": False,
+                               "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+                          log("PLAY UPDATE", pid, "price_off", price_off, "listings_off", listings_off,
+                              r.status_code, r.text[:400] if not r.ok else "")
+                      else:
+                          log("PLAY product already correct", pid, cur)
+                      if x["purchaseOptions"][0].get("state") != "ACTIVE":
+                          po = x["purchaseOptions"][0]
+                          r = s.post(f"{B}/oneTimeProducts/{pid}/purchaseOptions:batchUpdateStates",
+                                     json={"requests": [{"activatePurchaseOptionRequest": {
+                                         "packageName": PKG, "productId": pid,
+                                         "purchaseOptionId": po.get("purchaseOptionId", "buy")}}]})
+                          log("PLAY ACTIVATE existing", pid, r.status_code, r.text[:300] if not r.ok else "")
+
+              # --- edit: listings + details + images + internal release notes ---
+              def read_edit(tag):
+                  r = s.post(f"{B}/edits", json={})
+                  log(tag, "edit create", r.status_code)
+                  if not r.ok:
+                      return None
+                  eid = r.json()["id"]
+                  rr = s.get(f"{B}/edits/{eid}/listings")
+                  for l in rr.json().get("listings", []):
+                      full = l.get("fullDescription") or ""
+                      log(tag, "listing", l.get("language"), repr(l.get("title")),
+                          "shortLen", len(l.get("shortDescription") or ""), "fullLen", len(full),
+                          "terms", "app-terms" in full, "privacy", "app-privacy" in full,
+                          "support", EMAIL in full)
+                  rr = s.get(f"{B}/edits/{eid}/details")
+                  log(tag, "details", rr.status_code, json.dumps(rr.json())[:400])
+                  for loc in ("en-US", "ar"):
+                      for itype in ("icon", "featureGraphic", "phoneScreenshots",
+                                    "sevenInchScreenshots", "tenInchScreenshots"):
+                          rr = s.get(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                          imgs = rr.json().get("images", []) if rr.ok else []
+                          log(tag, "images", loc, itype, rr.status_code, len(imgs))
+                  rr = s.get(f"{B}/edits/{eid}/tracks")
+                  for tr in rr.json().get("tracks", []):
+                      for rel in tr.get("releases", []):
+                          log(tag, "track", tr.get("track"), "status", rel.get("status"),
+                              "versionCodes", rel.get("versionCodes"), "name", rel.get("name"),
+                              "notes", [(n.get("language"), len(n.get("text") or ""))
+                                        for n in rel.get("releaseNotes", [])])
+                  return eid
+
+              if not APPLY:
+                  eid = read_edit("PLAY_AUDIT")
+                  if eid: s.delete(f"{B}/edits/{eid}")
+              else:
+                  r = s.post(f"{B}/edits", json={})
+                  log("PLAY edit create", r.status_code)
+                  if r.ok:
+                      eid = r.json()["id"]
+                      for loc in ("en-US", "ar"):
+                          t = TEXTS["play"][loc]
+                          rr = s.put(f"{B}/edits/{eid}/listings/{loc}", json={
+                              "language": loc, "title": t["title"],
+                              "shortDescription": t["short"], "fullDescription": t["full"]})
+                          log("PLAY listing PUT", loc, rr.status_code, rr.text[:300] if not rr.ok else "")
+                      rr = s.put(f"{B}/edits/{eid}/details", json={
+                          "defaultLanguage": "en-US", "contactEmail": EMAIL,
+                          "contactPhone": PHONE, "contactWebsite": SITE})
+                      log("PLAY details PUT", rr.status_code, rr.text[:300] if not rr.ok else "")
+                      # images per locale
+                      for loc in ("en-US", "ar"):
+                          base = f"{SRC}/fastlane/metadata/android/{loc}/images"
+                          plan = [("icon", [f"{base}/icon.png"])]
+                      r = requests.request(op["method"], op["url"], data=chunk,
+                                           headers=headers, timeout=300)
+                      log("ASC upload part", r.status_code, len(chunk))
+                      if r.status_code >= 300:
+                          raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+
+              apps = getall("/v1/apps", **{"filter[bundleId]": PKG, "limit": 5})
+              app_id = apps[0]["id"] if apps else APP
+              log("ASC app", app_id, "expected", APP,
+                  "contentRights", apps[0]["attributes"].get("contentRightsDeclaration") if apps else None)
+              versions = getall(f"/v1/apps/{app_id}/appStoreVersions",
+                                **{"filter[platform]": "IOS", "limit": 50})
+              for v in versions:
+                  a = v["attributes"]
+                  log("ASC version", v["id"], a.get("versionString"), a.get("appStoreState"),
+                      "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              ver = next((v for v in versions if v["attributes"].get("versionString") == "1.0"),
+                         versions[0] if versions else None)
+              VER = ver["id"]
+              builds = getall("/v1/builds", **{"filter[app]": app_id, "limit": 20})
+              log("ASC builds on version", len(builds),
+                  [(b["attributes"].get("version"), b["attributes"].get("processingState")) for b in builds])
+              territories = [t["id"] for t in getall("/v1/territories", limit=200)]
+              log("ASC territories", len(territories))
+
+              infos = getall(f"/v1/apps/{app_id}/appInfos", limit=10)
+              for inf in infos:
+                  log("ASC appInfo", inf["id"], inf["attributes"].get("appStoreState"),
+                      json.dumps(inf.get("relationships") or {})[:400])
+              vlocs0 = getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)
+              for l in vlocs0:
+                  a = l["attributes"]
+                  log("ASC_BEFORE vloc", a.get("locale"), "descLen", len(a.get("description") or ""),
+                      "kw", repr(a.get("keywords")), "support", a.get("supportUrl"),
+                      "marketing", a.get("marketingUrl"), "promoLen", len(a.get("promotionalText") or ""),
+                      "whatsNewLen", len(a.get("whatsNew") or ""))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd0 = (d.get("data") or {}).get("attributes") or {}
+              log("ASC_BEFORE reviewDetail", bool(d.get("data")), "notesLen", len(rd0.get("notes") or ""),
+                  "demoRequired", rd0.get("demoAccountRequired"))
+              _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+              log("ASC_BEFORE availability", bool(d.get("data")),
+                  (d.get("data") or {}).get("id"))
+              iaps0 = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
+              for x in iaps0:
+                  log("ASC_BEFORE iap", x["id"], x["attributes"].get("productId"),
+                      x["attributes"].get("state"), x["attributes"].get("inAppPurchaseType"))
+
+              if APPLY:
+                  call("PATCH", f"/v1/appStoreVersions/{VER}",
+                       {"data": {"type": "appStoreVersions", "id": VER,
+                                 "attributes": {"copyright": "2026 RoidNet", "releaseType": "MANUAL"}}})
+                  call("PATCH", f"/v1/apps/{app_id}",
+                       {"data": {"type": "apps", "id": app_id,
+                                 "attributes": {"contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}})
+                  for inf in infos:
+                      call("PATCH", f"/v1/appInfos/{inf['id']}",
+                           {"data": {"type": "appInfos", "id": inf["id"], "relationships": {
+                               "primaryCategory": {"data": {"type": "appCategories", "id": "HEALTH_AND_FITNESS"}},
+                               "secondaryCategory": {"data": {"type": "appCategories", "id": "MEDICAL"}}}}})
+                      # age rating: all None / false
+                      st, d = call("GET", f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+                      decl = d.get("data")
+                      if decl:
+                          log("ASC ageRating before", json.dumps(decl["attributes"])[:600])
+                          # Truthful answers: ads yes, health/wellness topics yes,
+                          # mild medical information (self-help, disclaimer, when to
+                          # get medical help), everything else none/false.
+                          want = {"advertising": True, "healthOrWellnessTopics": True,
+                                  "medicalOrTreatmentInformation": "INFREQUENT_OR_MILD",
+                                  "ageAssurance": False, "gambling": False, "lootBox": False,
+                                  "messagingAndChat": False, "parentalControls": False,
+                                  "sharedLocation": False, "socialMedia": False,
+                                  "socialMediaAgeRestricted": False,
+                                  "unrestrictedWebAccess": False, "userGeneratedContent": False}
+                          enum_none = ("alcoholTobaccoOrDrugUseOrReferences", "contests",
+                                       "datingAndRelationships", "gamblingSimulated",
+                                       "gunsOrOtherWeapons", "horrorOrFearThemes",
+                                       "matureOrSuggestiveThemes", "profanityOrCrudeHumor",
+                                       "sexualContentGraphicAndNudity", "sexualContentOrNudity",
+                                       "violenceCartoonOrFantasy", "violenceRealistic",
+                                       "violenceRealisticProlongedGraphicOrSadistic")
+                          for k in enum_none:
+                              want[k] = "NONE"
+                          attrs = {k: v for k, v in want.items() if k in decl["attributes"]}
+                          log("ASC ageRating patch attrs", attrs)
+                          for attempt in range(12):
+                              st, d = call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}",
+                                           {"data": {"type": "ageRatingDeclarations", "id": decl["id"],
+                                                     "attributes": attrs}})
+                              if st < 400:
+                                  break
+                              err = (d.get("errors") or [{}])[0]
+                              detail = err.get("detail") or ""
+                              import re as _re
+                              m = _re.search(r"attribute '([^']+)'\. Expected a (BOOLEAN|STRING)", detail)
+                              if not m:
+                                  break
+                              k, want_type = m.group(1), m.group(2)
+                              attrs[k] = False if want_type == "BOOLEAN" else "NONE"
+                              log("ASC ageRating type fix", k, want_type, attempt)
+                      locs = getall(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50)
+                      have = {l["attributes"].get("locale"): l for l in locs}
+                      for loc, t in TEXTS["apple"].items():
+                          attrs = {"name": t["name"], "subtitle": t["subtitle"],
+                                   "privacyPolicyUrl": PRIVACY}
+                          if loc in have:
+                              call("PATCH", f"/v1/appInfoLocalizations/{have[loc]['id']}",
+                                   {"data": {"type": "appInfoLocalizations", "id": have[loc]["id"],
+                                             "attributes": attrs}})
+                          else:
+                              call("POST", "/v1/appInfoLocalizations",
+                                   {"data": {"type": "appInfoLocalizations",
+                                             "attributes": dict(attrs, locale=loc),
+                                             "relationships": {"appInfo": {
+                                                 "data": {"type": "appInfos", "id": inf["id"]}}}}})
+                  vlocs = {l["attributes"].get("locale"): l for l in
+                           getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
+                  for loc, t in TEXTS["apple"].items():
+                      # whatsNew cannot be edited on a first 1.0 version (ASC 409
+                      # STATE_ERROR); the prepared text stays in the repo/report.
+                      attrs = {"description": t["description"], "keywords": t["keywords"],
+                               "promotionalText": t["promo"],
+                               "supportUrl": SITE, "marketingUrl": SITE}
+                      if loc in vlocs:
+                          call("PATCH", f"/v1/appStoreVersionLocalizations/{vlocs[loc]['id']}",
+                               {"data": {"type": "appStoreVersionLocalizations",
+                                         "id": vlocs[loc]["id"], "attributes": attrs}})
+                      else:
+                          call("POST", "/v1/appStoreVersionLocalizations",
+                               {"data": {"type": "appStoreVersionLocalizations",
+                                         "attributes": dict(attrs, locale=loc),
+                                         "relationships": {"appStoreVersion": {
+                                             "data": {"type": "appStoreVersions", "id": VER}}}}})
+                  # review detail
+                  _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+                  detail = d.get("data")
+                  contact = {"contactFirstName": "Muhammad", "contactLastName": "RoidNet",
+                             "contactPhone": PHONE, "contactEmail": EMAIL}
+                  if detail:
+                      cur = detail["attributes"]
+                      for k in contact:
+                          if cur.get(k):
+                              contact[k] = cur[k]
+                      call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}",
+                           {"data": {"type": "appStoreReviewDetails", "id": detail["id"],
+                                     "attributes": dict(contact, notes=TEXTS["review_notes"],
+                                                        demoAccountRequired=False)}})
+                  else:
+                      call("POST", "/v1/appStoreReviewDetails",
+                           {"data": {"type": "appStoreReviewDetails",
+                                     "attributes": dict(contact, notes=TEXTS["review_notes"],
+                                                        demoAccountRequired=False),
+                                     "relationships": {"appStoreVersion": {
+                                         "data": {"type": "appStoreVersions", "id": VER}}}}})
+                  # availability all territories
+                  _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+                  if not d.get("data"):
+                      inc, rel = [], []
+                      for i, t in enumerate(territories):
+                          tid = "${" + f"t{i}" + "}"
+                          inc.append({"type": "territoryAvailabilities", "id": tid,
+                                      "attributes": {"available": True, "preOrderEnabled": False},
+                                      "relationships": {"territory": {"data": {"type": "territories", "id": t}}}})
+                          rel.append({"type": "territoryAvailabilities", "id": tid})
+                      call("POST", "/v2/appAvailabilities",
+                           {"data": {"type": "appAvailabilities",
+                                     "attributes": {"availableInNewTerritories": True},
+                                     "relationships": {"app": {"data": {"type": "apps", "id": app_id}},
+                                                       "territoryAvailabilities": {"data": rel}}},
+                            "included": inc})
+                  # free app price schedule
+                  st, d = call("GET", f"/v1/apps/{app_id}/appPriceSchedule")
+                  if st >= 400 or not d.get("data"):
+                      pts = getall(f"/v1/apps/{app_id}/appPricePoints",
+                                   **{"filter[territory]": "USA", "limit": 200})
+                      free = [p for p in pts if str(p["attributes"].get("customerPrice")) in ("0", "0.0", "0.00")]
+                      log("ASC app price points USA", len(pts), "free", len(free))
+                      if free:
+                          call("POST", "/v1/appPriceSchedules",
+                               {"data": {"type": "appPriceSchedules",
+                                         "relationships": {
+                                             "app": {"data": {"type": "apps", "id": app_id}},
+                                             "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                             "manualPrices": {"data": [{"type": "appPrices", "id": "${price1}"}]}}},
+                                "included": [{"type": "appPrices", "id": "${price1}",
+                                              "attributes": {"startDate": None},
+                                              "relationships": {
+                                                  "appPricePoint": {"data": {"type": "appPricePoints", "id": free[0]["id"]}},
+                                                  "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+
+              # ---- IAPs ----
+              def iap_price_point(iap_id, target):
+                  pts = getall(f"/v2/inAppPurchases/{iap_id}/pricePoints",
+                               **{"filter[territory]": "USA", "limit": 200})
+                  for p in pts:
+                      if abs(float(p["attributes"].get("customerPrice") or -1) - target) < 0.001:
+                          return p["id"]
+                  log("ASC iap price point NOT FOUND", iap_id, target, "points", len(pts))
+                  return None
+
+              def ensure_iap(product_id, ref_name, target, names):
+                  iaps = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
+                  cur = [x for x in iaps if x["attributes"].get("productId") == product_id]
+                  if not cur:
+                      v1 = getall(f"/v1/apps/{app_id}/inAppPurchases", limit=50)
+                      cur = [x for x in v1 if x["attributes"].get("productId") == product_id]
+                      if cur:
+                          log("ASC iap found via v1 list", product_id, cur[0]["id"],
+                              cur[0]["attributes"].get("state"))
+                  if cur and APPLY and "-" in str(cur[0]["id"]):
+                      # Legacy product with no V2 version (state CREATED, no price or
+                      # localizations in V2). Try creating a version; if that fails,
+                      # delete the never-submitted legacy product and recreate in V2.
+                      legacy = cur[0]["id"]
+                      for path in (f"/v1/inAppPurchases/{legacy}",
+                                   f"/v1/inAppPurchases/{legacy}/inAppPurchaseLocalizations",
+                                   f"/v2/inAppPurchases/{legacy}",
+                                   f"/v1/inAppPurchases/{legacy}/pricePoints"):
+                          stx, dx = call("GET", path)
+                          log("ASC iap legacy diag", path, stx, json.dumps(dx)[:900])
+                      st, d = call("POST", "/v1/inAppPurchaseVersions",
+                                   {"data": {"type": "inAppPurchaseVersions",
+                                             "relationships": {"inAppPurchase": {
+                                                 "data": {"type": "inAppPurchases", "id": legacy}}}}})
+                      log("ASC iap legacy version create", product_id, legacy, st,
+                          (d.get("data") or {}).get("id"))
+                      iaps = getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50)
+                      cur = [x for x in iaps if x["attributes"].get("productId") == product_id]
+                      if not cur:
+                          st, d = call("DELETE", f"/v1/inAppPurchases/{legacy}")
+                          log("ASC iap legacy delete", product_id, legacy, st)
+                          cur = []
+                  if cur:
+                      iid = cur[0]["id"]
+                      log("ASC iap exists", product_id, iid, cur[0]["attributes"].get("state"))
+                  elif not APPLY:
+                      log("ASC iap MISSING (audit)", product_id); return None
+                  else:
+                      st, d = call("POST", "/v2/inAppPurchases",
+                                   {"data": {"type": "inAppPurchases",
+                                             "attributes": {"name": ref_name, "productId": product_id,
+                                                            "inAppPurchaseType": "NON_CONSUMABLE",
+                                                            "familySharable": False,
+                                                            "reviewNote": "Opens the monthly analysis and removes all ads, permanently. No subscription."},
+                                             "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}})
+                      if st >= 400:
+                          for path in (f"/v1/apps/{app_id}/inAppPurchases",
+                                       f"/v2/inAppPurchases?filter[productId]={product_id}"):
+                              st2, d2 = call("GET", path, limit=50)
+                              log("ASC iap duplicate diag", path, st2,
+                                  [(x["id"], x["attributes"].get("productId"),
+                                    x["attributes"].get("state"))
+                                   for x in d2.get("data", [])] if isinstance(d2.get("data"), list)
+                                  else json.dumps(d2)[:400])
+                          return None
+                      iid = d["data"]["id"]
+                      log("ASC iap created", product_id, iid)
+                  if APPLY:
+                      # review note patch (existing product may lack it)
+                      call("PATCH", f"/v2/inAppPurchases/{iid}",
+                           {"data": {"type": "inAppPurchases", "id": iid,
+                                     "attributes": {"name": ref_name, "familySharable": False,
+                                                    "reviewNote": "Opens the monthly analysis and removes all ads, permanently. No subscription."}}})
+                      locs = getall(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations", limit=50)
+                      have = {l["attributes"].get("locale"): l for l in locs}
+                      vers = getall(f"/v2/inAppPurchases/{iid}/versions", limit=10)
+                      log("ASC iap versions", product_id,
+                          [(v["id"], v["attributes"].get("state")) for v in vers])
+                      for loc, (name, desc) in names.items():
+                          assert len(desc) <= 55 and len(name) <= 30, (loc, name, desc)
+                          if loc in have:
+                              call("PATCH", f"/v2/inAppPurchaseLocalizations/{have[loc]['id']}",
+                                   {"data": {"type": "inAppPurchaseLocalizations",
+                                             "id": have[loc]["id"],
+                                             "attributes": {"name": name, "description": desc}}})
+                          elif vers:
+                              call("POST", "/v2/inAppPurchaseLocalizations",
+                                   {"data": {"type": "inAppPurchaseLocalizations",
+                                             "attributes": {"locale": loc, "name": name,
+                                                            "description": desc},
+                                             "relationships": {"version": {
+                                                 "data": {"type": "inAppPurchaseVersions",
+                                                          "id": vers[0]["id"]}}}}})
+                      # availability before price
+                      st, d = call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability")
+                      if st >= 400 or not d.get("data"):
+                          call("POST", "/v1/inAppPurchaseAvailabilities",
+                               {"data": {"type": "inAppPurchaseAvailabilities",
+                                         "attributes": {"availableInNewTerritories": True},
+                                         "relationships": {
+                                             "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                             "availableTerritories": {"data": [
+                                                 {"type": "territories", "id": t} for t in territories]}}}})
+                      # price schedule
+                      st, d = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule",
+                                   include="manualPrices,baseTerritory")
+                      need = True
+                      if st < 400 and d.get("data"):
+                          prices = [x["attributes"].get("customerPrice") for x in d.get("included", [])
+                                    if x.get("type") == "inAppPurchasePricePoints"]
+                          log("ASC iap price schedule exists", product_id, "customerPrices", prices)
+                          need = not any(abs(float(x) - target) < 0.001 for x in prices if x)
+                      if need:
+                          ppid = iap_price_point(iid, target)
+                          if ppid:
+                              call("POST", "/v1/inAppPurchasePriceSchedules",
+                                   {"data": {"type": "inAppPurchasePriceSchedules",
+                                             "relationships": {
+                                                 "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                                 "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                                 "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}}},
+                                    "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                                                  "attributes": {"startDate": None},
+                                                  "relationships": {
+                                                      "inAppPurchasePricePoint": {"data": {
+                                                          "type": "inAppPurchasePricePoints", "id": ppid}},
+                                                      "territory": {"data": {"type": "territories", "id": "USA"}}}}]})
+                      # review screenshot
+                      st, d = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
+                      if not (st < 400 and d.get("data")):
+                          path = f"{SRC}/fastlane/metadata/ios/en-US/screenshots/iphone67_1.png"
+                          raw = open(path, "rb").read()
+                          st, d = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                                       {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                                 "attributes": {"fileName": "iphone67_1.png", "fileSize": len(raw)},
+                                                 "relationships": {"inAppPurchaseV2": {
+                                                     "data": {"type": "inAppPurchases", "id": iid}}}}})
+                          if st < 400:
+                              shot = d["data"]
+                              upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                              call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",
+                                   {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                             "id": shot["id"],
+                                             "attributes": {"uploaded": True,
+                                                            "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                  return iid
+
+              ensure_iap(f"{PKG}.pro_lifetime", "Pro Lifetime", 24.99,
+                         {"en-US": ("Pro Lifetime", "Analysis open, no ads, forever."),
+                          "ar-SA": ("برو مدى الحياة", "التحليل مفتوح وإزالة الإعلانات مدى الحياة.")})
+              ensure_iap(f"{PKG}.pro_lifetime_discount", "Pro Lifetime Special Offer", 14.99,
+                         {"en-US": ("Pro Lifetime Special Offer", "Analysis open, no ads, forever."),
+                          "ar-SA": ("برو مدى الحياة عرض خاص", "التحليل مفتوح وإزالة الإعلانات مدى الحياة.")})
+
+              # ---- screenshots + header/search ----
+              SETS = {"APP_IPHONE_67": "designed", "APP_IPHONE_61": "designed-1179x2556",
+                      "APP_IPAD_PRO_3GEN_129": "ipad13"}
+              vlocs = {l["attributes"].get("locale"): l["id"] for l in
+                       getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50)}
+
+              def sets_readback(tag):
+                  summary = {}
+                  for loc, loc_id in sorted(vlocs.items()):
+                      for st_ in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50):
+                          dt = st_["attributes"].get("screenshotDisplayType")
+                          shots = getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots", limit=50)
+                          states = [(sh["attributes"].get("assetDeliveryState") or {}).get("state")
+                                    for sh in shots]
+                          dims = sorted({(sh["attributes"].get("imageAsset") or {}).get("width"),
+                                         } for sh in shots)
+                          summary[(loc, dt)] = (len(shots), states)
+                          log(tag, "set", loc, dt, st_["id"], "count", len(shots), "states", states)
+                      pls = getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements", limit=50)
+                      log(tag, "placements", loc,
+                          [(p["attributes"].get("placementType"), p["id"]) for p in pls])
+                  return summary
+
+              sets_readback("ASC_BEFORE")
+              if False:  # designed sets with Omar; never upload raw
+                  for loc, loc_id in sorted(vlocs.items()):
+                      if loc not in TEXTS["apple"]:
+                          continue
+                      existing = {}
+                      for st_ in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50):
+                          existing[st_["attributes"].get("screenshotDisplayType")] = st_["id"]
+                      for dt, folder in SETS.items():
+                          files = [f"{SRC}/fastlane/screenshots/{loc}/{folder}/{i:02d}.png"
+                                   for i in range(1, 11)]
+                          if dt in existing:
+                              set_id = existing[dt]
+                              shots = getall(f"/v1/appScreenshotSets/{set_id}/appScreenshots", limit=50)
+                              if len(shots) == 10:
+                                  log("ASC set already 10, keep", loc, dt, set_id)
+                                  continue
+                              for sh in shots:
+                                  call("DELETE", f"/v1/appScreenshots/{sh['id']}")
+                          else:
+                              st, d = call("POST", "/v1/appScreenshotSets",
+                                           {"data": {"type": "appScreenshotSets",
+                                                     "attributes": {"screenshotDisplayType": dt},
+                                                     "relationships": {"appStoreVersionLocalization": {
+                                                         "data": {"type": "appStoreVersionLocalizations",
+                                                                  "id": loc_id}}}}})
+                              if st >= 400:
+                                  continue
+                              set_id = d["data"]["id"]
+                              log("ASC set created", loc, dt, set_id)
+                          for path in files:
+                              raw = open(path, "rb").read()
+                              st, d = call("POST", "/v1/appScreenshots",
+                                           {"data": {"type": "appScreenshots",
+                                                     "attributes": {"fileName": os.path.basename(path),
+                                                                    "fileSize": len(raw)},
+                                                     "relationships": {"appScreenshotSet": {
+                                                         "data": {"type": "appScreenshotSets",
+                                                                  "id": set_id}}}}})
+                              if st >= 400:
+                                  continue
+                              shot = d["data"]
+                              upload_parts(shot["attributes"].get("uploadOperations"), raw)
+                              call("PATCH", f"/v1/appScreenshots/{shot['id']}",
+                                   {"data": {"type": "appScreenshots", "id": shot["id"],
+                                             "attributes": {"uploaded": True,
+                                                            "sourceFileChecksum": hashlib.md5(raw).hexdigest()}}})
+                              log("ASC shot uploaded", loc, dt, os.path.basename(path), shot["id"])
+                  # header / search creative assets
+                  _, d = call("GET", f"/v1/apps/{app_id}/assetLibrary")
+                  library_id = (d.get("data") or {}).get("id")
+                  log("ASC assetLibrary", library_id)
+                  if library_id:
+                      images = getall(f"/v1/appAssetLibraries/{library_id}/images", limit=100)
+                      by_name = {}
+                      for im in images:
+                          a = im["attributes"]
+                          log("ASC library image", im["id"], a.get("fileName"), a.get("category"), a.get("state"))
+                          if a.get("fileName") and a.get("state") not in ("UPLOAD_FAILED", "REJECTED", "INVALID"):
+                              by_name[a["fileName"]] = im["id"]
+                      slots = {"PRODUCT_PAGE_HEADER_ASSET": "header-3840x1646.png",
+                               "APP_STORE_SEARCH_RESULTS_ASSET": "search-3840x2560.png"}
+                      for loc, loc_id in sorted(vlocs.items()):
+                          if loc not in TEXTS["apple"]:
+                              continue
+                          placed = {p["attributes"].get("placementType"): p for p in
+                                    getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements", limit=50)}
+                          for ptype, fname in slots.items():
+                              if ptype in placed:
+                                  log("ASC placement exists", loc, ptype, placed[ptype]["id"]); continue
+                              path = f"{SRC}/fastlane/screenshots/{loc}/designed/{fname}"
+                              name = f"anxietytoolkit-{loc}-{fname}"
+                              if name in by_name:
+                                  image_id = by_name[name]
+                                  log("ASC library reuse", name, image_id)
+                              else:
+                                  raw = open(path, "rb").read()
+                                  st, d = call("POST", "/v1/appAssetLibraryImages",
+                                               {"data": {"type": "appAssetLibraryImages",
+                                                         "attributes": {"fileName": name,
+                                                                        "fileSize": len(raw),
+                                                                        "category": "CREATIVE_ASSETS"},
+                                                         "relationships": {"assetLibrary": {
+                                                             "data": {"type": "appAssetLibraries",
+                                                                      "id": library_id}}}}})
+                                  if st >= 400:
+                                      continue
+                                  image_id = d["data"]["id"]
+                                  upload_parts(d["data"]["attributes"].get("uploadOperations"), raw)
+                                  call("PATCH", f"/v1/appAssetLibraryImages/{image_id}",
+                                       {"data": {"type": "appAssetLibraryImages", "id": image_id,
+                                                 "attributes": {"uploaded": True}}})
+                                  for _ in range(18):
+                                      _, dd = call("GET", f"/v1/appAssetLibraryImages/{image_id}")
+                                      state = (dd.get("data") or {}).get("attributes", {}).get("state")
+                                      log("ASC library image state", name, image_id, state)
+                                      if state in ("PREPARE_FOR_SUBMISSION", "APPROVED",
+                                                   "READY_FOR_REVIEW", "WAITING_FOR_REVIEW", "IN_REVIEW"):
+                                          break
+                                      if state in ("UPLOAD_FAILED", "REJECTED", "INVALID"):
+                                          break
+                                      time.sleep(10)
+                              st, d = call("POST", "/v1/appAssetLibraryPlacements",
+                                           {"data": {"type": "appAssetLibraryPlacements",
+                                                     "attributes": {"placementType": ptype},
+                                                     "relationships": {
+                                                         "appStoreVersionLocalization": {
+                                                             "data": {"type": "appStoreVersionLocalizations",
+                                                                      "id": loc_id}},
+                                                         "image": {"data": {"type": "appAssetLibraryImages",
+                                                                            "id": image_id}}}}})
+                              log("ASC placement create", loc, ptype, st,
+                                  (d.get("data") or {}).get("id"))
+
+              # ---- read back ----
+              sets_readback("ASC_AFTER")
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}")
+              a = d["data"]["attributes"]
+              log("ASC_AFTER version", a.get("versionString"), a.get("appStoreState"),
+                  "releaseType", a.get("releaseType"), "copyright", repr(a.get("copyright")))
+              for inf in getall(f"/v1/apps/{app_id}/appInfos", limit=10,
+                                include="primaryCategory,secondaryCategory"):
+                  cats = {}
+                  for k in ("primaryCategory", "secondaryCategory"):
+                      cats[k] = ((inf.get("relationships") or {}).get(k) or {}).get("data")
+                  log("ASC_AFTER appInfo", inf["id"], "categories", cats)
+                  st, d = call("GET", f"/v1/appInfos/{inf['id']}/ageRatingDeclaration")
+                  if d.get("data"):
+                      log("ASC_AFTER ageRating", json.dumps(d["data"]["attributes"])[:600])
+                  for l in getall(f"/v1/appInfos/{inf['id']}/appInfoLocalizations", limit=50):
+                      at = l["attributes"]
+                      log("ASC_AFTER infoLoc", at.get("locale"), repr(at.get("name")),
+                          repr(at.get("subtitle")), at.get("privacyPolicyUrl"))
+              for l in getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations", limit=50):
+                  at = l["attributes"]
+                  log("ASC_AFTER vloc", at.get("locale"), "descLen", len(at.get("description") or ""),
+                      "terms", "app-terms" in (at.get("description") or ""),
+                      "privacy", "app-privacy" in (at.get("description") or ""),
+                      "kwLen", len(at.get("keywords") or ""), repr(at.get("keywords")),
+                      "support", at.get("supportUrl"), "marketing", at.get("marketingUrl"),
+                      "promoLen", len(at.get("promotionalText") or ""),
+                      "whatsNewLen", len(at.get("whatsNew") or ""))
+              _, d = call("GET", f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              rd = (d.get("data") or {}).get("attributes") or {}
+              log("ASC_AFTER review notesLen", len(rd.get("notes") or ""),
+                  "demoRequired", rd.get("demoAccountRequired"),
+                  "contactEmail", rd.get("contactEmail"))
+              _, d = call("GET", f"/v1/apps/{app_id}/appAvailabilityV2")
+              if d.get("data"):
+                  tas = getall(f"/v2/appAvailabilities/{d['data']['id']}/territoryAvailabilities", limit=200)
+                  log("ASC_AFTER availability", d["data"]["id"], "territories", len(tas),
+                      "available", sum(1 for x in tas if x["attributes"].get("available")))
+              else:
+                  log("ASC_AFTER availability NONE")
+              st, d = call("GET", f"/v1/apps/{app_id}/appPriceSchedule",
+                           include="manualPrices,baseTerritory")
+              log("ASC_AFTER appPriceSchedule", st,
+                  [x["attributes"].get("customerPrice") for x in d.get("included", [])
+                   if x.get("type") == "appPricePoints"])
+              if d.get("data"):
+                  stp, dp = call("GET", f"/v1/appPriceSchedules/{d['data']['id']}/manualPrices",
+                                 include="appPricePoint,territory", limit=50)
+                  log("ASC_AFTER app manualPrices", stp,
+                      [x["attributes"].get("customerPrice") for x in dp.get("included", [])
+                       if x.get("type") == "appPricePoints"],
+                      "schedule", json.dumps(d.get("data"))[:500])
+              for x in getall(f"/v1/apps/{app_id}/inAppPurchasesV2", limit=50):
+                  at = x["attributes"]
+                  locs = getall(f"/v2/inAppPurchases/{x['id']}/inAppPurchaseLocalizations", limit=50)
+                  st, d = call("GET", f"/v2/inAppPurchases/{x['id']}/iapPriceSchedule",
+                               include="manualPrices,baseTerritory")
+                  prices = [i["attributes"].get("customerPrice") for i in d.get("included", [])
+                            if i.get("type") == "inAppPurchasePricePoints"]
+                  if d.get("data"):
+                      stp, dp = call("GET", f"/v1/inAppPurchasePriceSchedules/{d['data']['id']}/manualPrices",
+                                     include="inAppPurchasePricePoint,territory", limit=50)
+                      prices = [i["attributes"].get("customerPrice") for i in dp.get("included", [])
+                                if i.get("type") == "inAppPurchasePricePoints"] or prices
+                      log("ASC_AFTER iap manualPrices", stp, prices)
+                  st2, d2 = call("GET", f"/v2/inAppPurchases/{x['id']}/inAppPurchaseAvailability")
+                  st3, d3 = call("GET", f"/v2/inAppPurchases/{x['id']}/appStoreReviewScreenshot")
+                  log("ASC_AFTER iap", at.get("productId"), x["id"], at.get("state"),
+                      "locs", [(l["attributes"].get("locale"), l["attributes"].get("name"))
+                               for l in locs],
+                      "prices", prices, "availability", st2, bool(d2.get("data")),
+                      "reviewShot", st3, bool(d3.get("data")),
+                      "reviewNote", bool(at.get("reviewNote")))
+
+          # ================= REVENUECAT =================
+          def revenuecat():
+              key = os.environ.get("REVENUECAT_DEV_KEY", "").strip()
+              if not key:
+                  log("RC_NO_KEY REVENUECAT_DEV_KEY empty in this repo"); return
+              H = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+              B = "https://api.revenuecat.com"
+              def call(m, path, body=None):
+                  r = requests.request(m, B + path, headers=H, json=body, timeout=90)
+                  log("RC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("RC_ERR", r.text[:500])
+                  try:
+                      return r.status_code, (r.json() if r.content else {})
+                  except Exception:
+                      return r.status_code, {"raw": r.text[:300]}
+              def items(path):
+                  out, url = [], path
+                  while url:
+                      st, d = call("GET", url)
+                      if st >= 400: break
+                      out += d.get("items", [])
+                      url = d.get("next_page")
+                  return out
+              projects = items("/v2/projects?limit=100")
+              log("RC projects", len(projects))
+              target = None
+              for p in projects:
+                  apps = items(f"/v2/projects/{p['id']}/apps?limit=100")
+                  if any(PKG in json.dumps(a) for a in apps):
+                      target = (p, apps)
+                      log("RC project match", p["id"], p.get("name"),
+                          [(x["id"], x.get("type"), x.get("name")) for x in apps])
+                      break
+              if not target and APPLY:
+                  st, d = call("POST", "/v2/projects", {"name": "migrainediary"})
+                  log("RC create project", st, d.get("id"))
+                  if st < 400 and d.get("id"):
+                      proj = d; apps = []
+                      for typ in ("play_store", "app_store"):
+                          body = {"name": "migrainediary", "type": typ}
+                          if typ == "play_store":
+                              body["play_store"] = {"package_name": PKG}
+                          else:
+                              body["app_store"] = {"bundle_id": PKG}
+                          st2, d2 = call("POST", f"/v2/projects/{proj['id']}/apps", body)
+                          log("RC create app", typ, st2, d2.get("id"), json.dumps(d2)[:400])
+                          if st2 < 400 and d2.get("id"):
+                              apps.append(d2)
+                      target = (proj, apps)
+              if not target:
+                  log("RC_NO_PROJECT no project app matches", PKG); return
+              proj, apps = target
+              pid = proj["id"]
+              play_app = next((a for a in apps if a.get("type") == "play_store"), None)
+              apple_app = next((a for a in apps if a.get("type") == "app_store"), None)
+              for a in apps:
+                  safe = {k: v for k, v in a.items()
+                          if not any(w in k.lower() for w in ("secret", "credential", "json"))}
+                  log("RC app", a["id"], a.get("type"), json.dumps(safe)[:700])
+              log("RC apps play", play_app and play_app["id"], "apple", apple_app and apple_app["id"])
+
+              wanted = []
+              if play_app:
+                  wanted += [(play_app["id"], "pro_lifetime", "non_consumable"),
+                             (play_app["id"], "pro_lifetime_discount", "non_consumable")]
+              if apple_app:
+                  wanted += [(apple_app["id"], f"{PKG}.pro_lifetime", "non_consumable"),
+                             (apple_app["id"], f"{PKG}.pro_lifetime_discount", "non_consumable")]
+
+              def refresh():
+                  ps = items(f"/v2/projects/{pid}/products?limit=100")
+                  return ps, {(p.get("app_id"), p.get("store_identifier")): p for p in ps}
+              products, by_key = refresh()
+              log("RC products before", [(p.get("store_identifier"), p.get("type"), p["id"]) for p in products])
+              if APPLY:
+                  for app_id, store_id, typ in wanted:
+                      if (app_id, store_id) not in by_key:
+                          st, d = call("POST", f"/v2/projects/{pid}/products",
+                                       {"store_identifier": store_id, "app_id": app_id,
+                                        "type": typ, "display_name": store_id})
+                          log("RC create product", store_id, st, d.get("id"))
+                  products, by_key = refresh()
+              log("RC products after", [(p.get("store_identifier"), p.get("type"), p["id"]) for p in products])
+
+              ents = items(f"/v2/projects/{pid}/entitlements?limit=100")
+              log("RC entitlements", [(e["id"], e.get("lookup_key")) for e in ents])
+              ent = next((e for e in ents if e.get("lookup_key") == "pro"), None)
+              if APPLY and not ent:
+                  st, d = call("POST", f"/v2/projects/{pid}/entitlements",
+                               {"lookup_key": "pro", "display_name": "Pro"})
+                  ent = d if st < 400 else None
+              if APPLY and ent:
+                  ids = [by_key[(a, s)]["id"] for a, s, _ in wanted if (a, s) in by_key]
+                  call("POST", f"/v2/projects/{pid}/entitlements/{ent['id']}/actions/attach_products",
+                       {"product_ids": ids})
+
+              offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
+              log("RC offerings before", [(o["id"], o.get("lookup_key"), o.get("is_current")) for o in offerings])
+              plan = {"default": "pro_lifetime", "welcome": "pro_lifetime_discount"}
+              if APPLY:
+                  for off_key, base_id in plan.items():
+                      off = next((o for o in offerings if o.get("lookup_key") == off_key), None)
+                      if not off:
+                          st, d = call("POST", f"/v2/projects/{pid}/offerings",
+                                       {"lookup_key": off_key, "display_name": off_key.capitalize()})
+                          off = d if st < 400 else None
+                          if off: offerings.append(off)
+                      if not off:
+                          continue
+                      existing = items(f"/v2/projects/{pid}/offerings/{off['id']}/packages?limit=100")
+                      pkg = next((x for x in existing if x.get("lookup_key") == "$rc_lifetime"), None)
+                      if not pkg:
+                          st, d = call("POST", f"/v2/projects/{pid}/offerings/{off['id']}/packages",
+                                       {"lookup_key": "$rc_lifetime", "display_name": "Lifetime",
+                                        "position": 1})
+                          pkg = d if st < 400 else None
+                          log("RC package create", off_key, st, json.dumps(d)[:400])
+                      if not pkg or not pkg.get("id"):
+                          continue
+                      prod_ids = [by_key[(a, s)]["id"] for a, s, _ in wanted
+                                  if s in (base_id, f"{PKG}.{base_id}") and (a, s) in by_key]
+                      log("RC attach", off_key, "$rc_lifetime", pkg["id"], prod_ids)
+                      call("POST", f"/v2/projects/{pid}/packages/{pkg['id']}/actions/attach_products",
+                           {"products": [{"product_id": i, "eligibility_criteria": "all"}
+                                         for i in prod_ids]})
+                  # default must be current
+                  offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
+                  default = next((o for o in offerings if o.get("lookup_key") == "default"), None)
+                  if default and not default.get("is_current"):
+                      st, d = call("POST", f"/v2/projects/{pid}/offerings/{default['id']}/actions/set_current", {})
+                      if st >= 400:
+                          call("PATCH", f"/v2/projects/{pid}/offerings/{default['id']}",
+                               {"is_current": True})
+                  # store credentials via CI secrets (booleans only in logs)
+                  log("RC credential secrets present",
+                      "play_sa", bool(os.environ.get("PLAY_SA_JSON")),
+                      "asc_p8", bool(os.environ.get("ASC_KEY_P8")),
+                      "sub_p8", bool(os.environ.get("ASC_SUBSCRIPTION_KEY_P8")),
+                      "sub_id", bool(os.environ.get("ASC_SUBSCRIPTION_KEY_ID")),
+                      "sub_issuer", bool(os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID")))
+                  if play_app and os.environ.get("PLAY_SA_JSON"):
+                      blob = json.dumps(play_app)
+                      if "play_service_account_credentials_configured\": true" not in blob.replace(" ", "") \
+                         and '"play_service_account_credentials_configured":true' not in blob.replace(" ", ""):
+                          st, _ = call("POST", f"/v2/projects/{pid}/apps/{play_app['id']}",
+                                       {"play_store": {"play_service_account_credentials_json":
+                                                       os.environ["PLAY_SA_JSON"]}})
+                          log("RC push Play credentials", st)
+                      else:
+                          log("RC Play credentials already configured")
+                  if apple_app and os.environ.get("ASC_KEY_P8"):
+                      body = {"app_store": {
+                          "app_store_connect_api_key": os.environ["ASC_KEY_P8"],
+                          "app_store_connect_api_key_id": "XNCL6YSP92",
+                          "app_store_connect_api_key_issuer": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                          "app_store_connect_vendor_number": "91129713"}}
+                      if os.environ.get("ASC_SUBSCRIPTION_KEY_P8"):
+                          body["app_store"].update({
+                              "subscription_private_key": os.environ["ASC_SUBSCRIPTION_KEY_P8"],
+                              "subscription_key_id": os.environ.get("ASC_SUBSCRIPTION_KEY_ID", ""),
+                              "subscription_key_issuer": os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID", "")})
+                      st, _ = call("POST", f"/v2/projects/{pid}/apps/{apple_app['id']}", body)
+                      log("RC push Apple credentials", st)
+              # read back
+              apps = items(f"/v2/projects/{pid}/apps?limit=100")
+              for a in apps:
+                  flags = {}
+                  for sect in ("play_store", "app_store"):
+                      for k, v in (a.get(sect) or {}).items():
+                          if isinstance(v, bool):
+                              flags[f"{sect}.{k}"] = v
+                  log("RC_AFTER app", a["id"], a.get("type"), flags)
+              if ent:
+                  eps = items(f"/v2/projects/{pid}/entitlements/{ent['id']}/products?limit=100")
+                  log("RC_AFTER entitlement pro products",
+                      [(x.get("store_identifier"), x.get("type")) for x in eps])
+              offerings = items(f"/v2/projects/{pid}/offerings?limit=100")
+              prod_by_id = {p["id"]: p.get("store_identifier") for p in refresh()[0]}
+              for o in offerings:
+                  pkgs = items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100")
+                  detail = []
+                  for x in pkgs:
+                      attached = items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log("RC_AFTER package products raw", o.get("lookup_key"), x.get("lookup_key"),
+                          json.dumps(attached)[:800])
+                      detail.append((x.get("lookup_key"), x["id"],
+                                     [prod_by_id.get((pp.get("product") or {}).get("id") or pp.get("product_id") or pp.get("id"),
+                                                     (pp.get("product") or {}).get("store_identifier") or pp.get("store_identifier") or pp.get("product_id") or pp.get("id"))
+                                      for pp in attached]))
+                  log("RC_AFTER offering", o.get("lookup_key"), o["id"],
+                      "current", o.get("is_current"), detail)
+
+          # ================= ADMOB =================
+          def admob():
+              import urllib.parse, urllib.request, collections
+              cid = os.environ.get("ADMOB_CLIENT_ID", "")
+              if not cid:
+                  log("ADMOB_NO_SECRETS in this repo"); return
+              data = urllib.parse.urlencode({
+                  "client_id": cid, "client_secret": os.environ["ADMOB_CLIENT_SECRET"],
+                  "refresh_token": os.environ["ADMOB_REFRESH_TOKEN"],
+                  "grant_type": "refresh_token"}).encode()
+              tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data))["access_token"]
+              def req(m, path, body=None):
+                  r = requests.request(m, "https://admob.googleapis.com" + path,
+                                       headers={"Authorization": "Bearer " + tok,
+                                                "Content-Type": "application/json"},
+                                       json=body, timeout=90)
+                  log("ADMOB", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("ADMOB_ERR", r.text[:500])
+                  try:
+                      return r.status_code, (r.json() if r.content else {})
+                  except Exception:
+                      return r.status_code, {"raw": r.text[:300]}
+              _, d = req("GET", "/v1/accounts")
+              acc = d["account"][0]["name"]
+              log("ADMOB account", acc)
+              def listall(kind, key):
+                  out, page = [], ""
+                  while True:
+                      q = "?pageSize=1000" + (("&pageToken=" + urllib.parse.quote(page)) if page else "")
+                      st, dd = req("GET", f"/v1/{acc}/{kind}{q}")
+                      out += dd.get(key, [])
+                      page = dd.get("nextPageToken", "")
+                      if not page:
+                          return out
+              def snapshot(tag):
+                  apps = listall("apps", "apps")
+                  units = listall("adUnits", "adUnits")
+                  byapp = collections.defaultdict(list)
+                  for u in units:
+                      byapp[u.get("appId")].append(u)
+                  log(tag, "total apps", len(apps), "units", len(units))
+                  mine = []
+                  for a in apps:
+                      man = a.get("manualAppInfo") or {}
+                      lnk = a.get("linkedAppInfo") or {}
+                      blob = json.dumps(a).lower()
+                      if "migrainediary" in blob:
+                          fmts = dict(collections.Counter(
+                              u.get("adFormat") for u in byapp.get(a["appId"], [])))
+                          log(tag, "app", a.get("platform"), "appId", a.get("appId"), "tail", (a.get("appId") or "")[-10:],
+                              "name", a.get("displayName") or man.get("displayName") or lnk.get("displayName"),
+                              "manual", bool(man), "linked", bool(lnk),
+                              "store_id", lnk.get("appStoreId"),
+                              "approval", a.get("appApprovalState"),
+                              "units", len(byapp.get(a["appId"], [])), "formats", fmts)
+                          for u in byapp.get(a["appId"], []):
+                              log(tag, "unit", a.get("platform"), u.get("adFormat"),
+                                  u.get("displayName"), "adUnitId", u.get("adUnitId"))
+                          mine.append(a)
+                  log(tag, "migrainediary apps", len(mine),
+                      "units", sum(len(byapp.get(a["appId"], [])) for a in mine))
+                  return mine
+              mine = snapshot("ADMOB_BEFORE")
+              if APPLY:
+                  seen_platforms = set()
+                  for a in mine:
+                      if a.get("linkedAppInfo") or a.get("platform") in seen_platforms:
+                          continue
+                      seen_platforms.add(a.get("platform"))
+                      store_id = PKG if a.get("platform") == "ANDROID" else APP
+                      # AdMob API: try to set linkedAppInfo; expected rejection is the
+                      # documented ACTION_REQUIRED evidence (linking is console-only).
+                      req("PATCH", f"/v1/{a['name']}?updateMask=linkedAppInfo",
+                          {"name": a["name"], "linkedAppInfo": {"appStoreId": store_id}})
+                  snapshot("ADMOB_AFTER")
+
+          for name, fn in (("PLAY", play), ("ASC", asc), ("RC", revenuecat), ("ADMOB", admob)):
+              log(f"===== {name} =====")
+              try:
+                  fn()
+              except Exception:
+                  log(f"{name}_EXCEPTION")
+                  traceback.print_exc()
+          log("MIG_STORE_PREPARE_DONE", MODE)
+          MIG_EOF
+          python3 /tmp/mig.py
