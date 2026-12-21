@@ -68,7 +68,11 @@ def main():
                 out["contact"]={"first":bool(at.get("contactFirstName")),"last":bool(at.get("contactLastName")),"email":bool(at.get("contactEmail")),"phone":bool(at.get("contactPhone")),"demo_account_required":at.get("demoAccountRequired")}
                 low=notes.lower()
                 out["coverage"]={k:bool(re.search(p,low)) for k,p in CHECKS.items()}
-                out["excerpt"]=notes[:1500]
+                out["excerpt"]=notes[:800]
+                sents=re.split(r"(?<=[.!])\s+|\n+",notes)
+                out["regional_sents"]=[s.strip()[:220] for s in sents if re.search(r"region|territor|countr|worldwide|same in all|no regional|available in all",s.lower())][:4]
+                out["external_sents"]=[s.strip()[:220] for s in sents if re.search(r"revenuecat|admob|external service|third.party|backend",s.lower())][:4]
+                out["tail"]=notes[-700:]
         print("ROW",json.dumps(out,ensure_ascii=False),flush=True)
     print("RESULT done"); return 0
 if __name__=="__main__":
