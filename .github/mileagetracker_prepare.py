@@ -382,7 +382,7 @@ def asc_apply(listings):
                         and k not in ("ageRatingOverride",
                                       "ageRatingOverrideV2")):
                     attrs[k] = val
-            attrs.update({"socialMedia": False, "gambling": False, "lootBox": False,
+            attrs.update({"gunsOrOtherWeapons": "NONE", "socialMedia": False, "gambling": False, "lootBox": False,
                           "unrestrictedWebAccess": False,
                           "advertising": True, "ageAssurance": False,
                           "healthOrWellnessTopics": False,
@@ -460,7 +460,7 @@ def asc_apply(listings):
         locs = {l["attributes"].get("locale") for l in
                 all_(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")}
         if not vers and "en-US" not in locs:
-            s2, d2 = call("POST", "/v2/inAppPurchaseVersions", {"data": {
+            s2, d2 = call("POST", "/v1/inAppPurchaseVersions", {"data": {
                 "type": "inAppPurchaseVersions",
                 "relationships": {"inAppPurchase": {"data": {
                     "type": "inAppPurchases", "id": iid}}}}})
