@@ -4,12 +4,33 @@ Editable version: replace ipad13 sets en-US/ar-SA (01-10) + read back.
 In review: upload changed frames to asset library only, never withdraw."""
 import argparse, os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__)))
-from asc_creative_generic import C, upload, say
+from asc_creative_generic import C, say
 import requests
 BUNDLE="com.roidnet.anxietytoolkit"
 EDITABLE={"PREPARE_FOR_SUBMISSION","DEVELOPER_REJECTED","REJECTED","METADATA_REJECTED","INVALID_BINARY"}
 CHANGED=[("en-US","01"),("en-US","05"),("en-US","08"),("en-US","09"),
          ("ar-SA","01"),("ar-SA","07"),("ar-SA","08"),("ar-SA","09")]
+
+def upload_shot(c,lib,path,ref):
+    from PIL import Image
+    im=Image.open(path).convert("RGB")
+    tmp=f"/tmp/{ref}.png"; im.save(tmp)
+    data=open(tmp,"rb").read()
+    body={"data":{"type":"appAssetLibraryImages","attributes":{"fileName":ref+".png","fileSize":len(data),"category":"APP_SCREENSHOTS_AND_PREVIEWS","referenceName":ref},"relationships":{"assetLibrary":{"data":{"type":"appAssetLibraries","id":lib}}}}}
+    created=c.call("POST","/v1/appAssetLibraryImages",body)["data"]; iid=created["id"]
+    for op in created["attributes"].get("uploadOperations") or []:
+        h={x["name"]:x["value"] for x in op.get("requestHeaders") or []}
+        r=requests.request(op["method"],op["url"],data=data[op["offset"]:op["offset"]+op["length"]],headers=h,timeout=300)
+        assert r.status_code<300, r.text[:300]
+    c.call("PATCH",f"/v1/appAssetLibraryImages/{iid}",{"data":{"type":"appAssetLibraryImages","id":iid,"attributes":{"uploaded":True}}})
+    state=None
+    for _ in range(18):
+        got=c.call("GET",f"/v1/appAssetLibraryImages/{iid}")["data"]; state=got["attributes"].get("state")
+        say("image",f"{ref} {iid} state={state} details={got['attributes'].get('stateDetails')}")
+        if state in ("PREPARE_FOR_SUBMISSION","APPROVED","READY_FOR_REVIEW","WAITING_FOR_REVIEW","IN_REVIEW"): break
+        if state in ("FAILED","UPLOAD_FAILED","REJECTED","INVALID"): break
+        time.sleep(10)
+    return iid,state
 def path(loc,n): return f"art/fastlane/screenshots/{loc}/ipad13/{n}.png"
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--probe",action="store_true"); a=ap.parse_args()
@@ -33,10 +54,24 @@ def main():
     if a.probe: return 0
     if state not in EDITABLE:
         say("mode",f"version {state}: library upload only, no withdraw")
+        # clean FAILED creative-category attempts from run 50892572769
+        for im in c.all(f"/v1/appAssetLibraries/{lib}/images",limit=200):
+            at=im["attributes"]
+            if at.get("state")=="FAILED" and "ipad13" in (at.get("fileName") or ""):
+                try:
+                    c.call("DELETE",f"/v1/appAssetLibraryImages/{im['id']}"); say("cleaned",f"FAILED {im['id']} {at.get('fileName')}")
+                except Exception as e: say("clean-blocked",f"{im['id']} {e}")
+        existing={im["attributes"].get("referenceName"):im for im in c.all(f"/v1/appAssetLibraries/{lib}/images",limit=200)}
         ids=[]
         for loc,n in CHANGED:
             p=path(loc,n); assert os.path.exists(p), p
-            iid,stt=upload(c,lib,p); ids.append(iid)
+            ref=f"anxietytoolkit-ipad13-{loc}-{n}-67e7e41"
+            ex=existing.get(ref)
+            if ex and ex["attributes"].get("state") not in ("FAILED","UPLOAD_FAILED","REJECTED","INVALID"):
+                iid,stt=ex["id"],ex["attributes"].get("state"); say("exists",f"{ref} {iid} {stt}")
+            else:
+                iid,stt=upload_shot(c,lib,p,ref)
+            ids.append(iid)
             say("uploaded",f"{loc} ipad13/{n} image={iid} state={stt}")
         imgs={im["id"]:im for im in c.all(f"/v1/appAssetLibraries/{lib}/images",limit=200)}
         ok=0
