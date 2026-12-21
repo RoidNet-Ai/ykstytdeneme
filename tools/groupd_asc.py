@@ -30,6 +30,9 @@ for a in APPS:
     cand=[x for x in vers if x['attributes'].get('appStoreState') not in ('READY_FOR_SALE',)] or vers
     if not cand: continue
     ver=cand[0]; vid=ver['id']
+    s,bl=req('GET',f'/v1/builds?filter[app]={aid}&limit=10&sort=-uploadedDate')
+    for bb in bl.get('data',[]):
+        ba=bb['attributes']; print(f"  BUILD {ba.get('version')} state={ba.get('processingState')} expired={ba.get('expired')} uploaded={ba.get('uploadedDate')}")
     s,b=req('GET',f'/v1/appStoreVersions/{vid}/build')
     print('  build',s,(b.get('data') or {}).get('attributes',{}).get('version'))
     s,loc=req('GET',f'/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50')
