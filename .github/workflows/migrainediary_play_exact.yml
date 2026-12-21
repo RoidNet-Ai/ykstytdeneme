@@ -1,0 +1,68 @@
+name: Migrainediary Play exact state (audit + validate)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: pip install --quiet google-auth requests
+      - name: Play read-back + edit validate (no commit)
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          cat > /tmp/exact.py <<'PY'
+          import json, os
+          import requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG="com.roidnet.migrainediary"
+          raw=os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON") or ""
+          sa=json.loads(raw)
+          creds=service_account.Credentials.from_service_account_info(sa,scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(Request())
+          s=requests.Session(); s.headers["Authorization"]=f"Bearer {creds.token}"
+          B=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+          def log(tag,obj): print(tag,json.dumps(obj,ensure_ascii=False)[:6000],flush=True)
+          r=s.post(f"{B}/edits",json={}); log("EDIT_CREATE",r.status_code)
+          eid=r.json()["id"]
+          try:
+              r=s.get(f"{B}/edits/{eid}/details"); log("DETAILS",[r.status_code,r.json()])
+              r=s.get(f"{B}/edits/{eid}/tracks")
+              for tr in r.json().get("tracks",[]):
+                  log("TRACK",tr)
+              r=s.get(f"{B}/edits/{eid}/bundles"); log("BUNDLES",[r.status_code,r.json()])
+              r=s.get(f"{B}/edits/{eid}/listings")
+              listings=r.json().get("listings",[]) if r.status_code<400 else []
+              for li in listings:
+                  log("LISTING",{"language":li.get("language"),"title":li.get("title"),
+                    "short_len":len(li.get("shortDescription") or ""),"full_len":len(li.get("fullDescription") or ""),
+                    "video":li.get("video")})
+              for li in listings:
+                  loc=li.get("language")
+                  for typ in ["icon","featureGraphic","phoneScreenshots","sevenInchScreenshots","tenInchScreenshots","tvBanner","wearScreenshots"]:
+                      r=s.get(f"{B}/edits/{eid}/listings/{loc}/{typ}")
+                      n=len(r.json().get("images",[])) if r.status_code<400 else f"err{r.status_code}"
+                      log("IMAGES",[loc,typ,n])
+              r=s.post(f"{B}/edits/{eid}:validate",json={})
+              log("VALIDATE",[r.status_code,r.text[:4000]])
+          finally:
+              r=s.delete(f"{B}/edits/{eid}"); log("EDIT_DELETE_NO_COMMIT",r.status_code)
+          r=s.get(f"{B}/oneTimeProducts",params={"pageSize":50})
+          log("OTP_STATUS",r.status_code)
+          for p in r.json().get("oneTimeProducts",[]) if r.status_code<400 else []:
+              opts=[]
+              for o in p.get("purchaseOptions",[]):
+                  prices={}
+                  for c in o.get("regionalPricingAndAvailabilityConfigs",[]):
+                      if c.get("regionCode") in ("US","TR","SA"):
+                          prices[c["regionCode"]]=(c.get("price"),c.get("availability"))
+                  opts.append({"id":o.get("purchaseOptionId"),"state":o.get("state"),"prices":prices})
+              log("PRODUCT",{"productId":p.get("productId"),"listings":p.get("listings"),"options":opts})
+          r=s.get(f"{B}/subscriptions",params={"pageSize":50})
+          log("SUBS",[r.status_code,len(r.json().get("subscriptions",[])) if r.status_code<400 else r.text[:300]])
+          PY
+          python3 /tmp/exact.py
