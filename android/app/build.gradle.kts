@@ -55,7 +55,7 @@ android {
     buildTypes {
         // AdMob app id: Google's public test id unless the pipeline passes
         // -PADMOB_APP_ID_ANDROID=ca-app-pub-xxxx~yyyy (real id, release only).
-        val admobTestId = ""
+        val admobTestId = "ca-app-pub-3940256099942544~3347511713"
         // takeIf, not ?:: a property that arrives as an empty string is treated as
         // missing, because "?: " alone only fires on null and let "" through, which
         // made MobileAds throw at start before any app code ran.
