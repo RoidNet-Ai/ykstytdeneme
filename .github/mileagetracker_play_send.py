@@ -176,8 +176,18 @@ def main():
                 s,d=http("POST",f"{base}/edits/{eid}:commit",H,{})
                 log("EDIT_COMMIT_PLAIN_FIRST_RELEASE",s,json.dumps(d)[:1200])
         else:
-            log("PRODUCTION_GATE_BLOCKED incomplete images; edit deleted uncommitted, production untouched")
-            s,d=http("DELETE",f"{base}/edits/{eid}",H); log("EDIT_DELETE",s)
+            log("PRODUCTION_GATE_BLOCKED incomplete images; production track untouched, persisting prep only")
+            s,d=http("POST",f"{base}/edits/{eid}:validate",H,{})
+            log("EDIT_VALIDATE_PREP",s,json.dumps(d)[:1500])
+            s,d=http("POST",f"{base}/edits/{eid}:commit?changesNotSentForReview=true",H,{})
+            log("EDIT_COMMIT_NOT_SENT",s,json.dumps(d)[:1500])
+            if s>=400 and "must not be set" in json.dumps(d):
+                # First release: plain commit auto-sends listing changes (authorized
+                # 2026-12-21); production track is not in this edit.
+                s,d=http("POST",f"{base}/edits/{eid}:commit",H,{})
+                log("EDIT_COMMIT_PLAIN_FIRST_RELEASE_PREP",s,json.dumps(d)[:1500])
+            if s>=400:
+                sd,dd=http("DELETE",f"{base}/edits/{eid}",H); log("EDIT_DELETE_AFTER_FAILED_COMMIT",sd)
         datasafety(base,H)
         readback(base,H,"AFTER")
         products(base,H)
