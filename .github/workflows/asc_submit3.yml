@@ -1,0 +1,73 @@
+name: ASC submit three (smallbusinessdeductions, sleepresetcoach, anxietytoolkit)
+
+# Muhammad completed his manual Apple steps 2026-12-21 14:46
+# (App Privacy Publish x3, medical-device No x2). Standing order:
+# send ready Apple versions immediately, MANUAL release.
+# inspect = read-only live state. submit = combined review submission
+# (version + IAP/subscription/group versions) + independent read-back.
+# Guarded to the three exact bundle IDs in tools/asc_submit3.py.
+# No certificates are created or revoked here.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect | submit'
+        required: true
+        default: inspect
+        type: choice
+        options: [inspect, submit]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asc-submit-three
+  cancel-in-progress: false
+
+jobs:
+  asc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet requests pyjwt cryptography google-auth
+      - name: ASC ${{ inputs.mode }} three apps
+        env:
+          MODE: ${{ inputs.mode }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+        run: |
+          test -n "$ASC_KEY_P8" || { echo "::error::ASC_KEY_P8 empty"; exit 1; }
+          python3 tools/asc_submit3.py
+      - name: Play state read-back (read-only, no resend)
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          python3 - <<'PY'
+          import json, os, requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          info = json.loads(os.environ['PLAY_SA_JSON'])
+          creds = service_account.Credentials.from_service_account_info(
+              info, scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          creds.refresh(Request())
+          h = {'Authorization': 'Bearer ' + creds.token}
+          base = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications'
+          for pkg in ['com.roidnet.smallbusinessdeductions',
+                      'com.roidnet.sleepresetcoach',
+                      'com.roidnet.anxietytoolkit']:
+              r = requests.post(f'{base}/{pkg}/edits', headers=h, timeout=60)
+              print('PLAY', pkg, 'edit insert ->', r.status_code)
+              if r.status_code >= 300:
+                  print(r.text[:1000]); continue
+              eid = r.json()['id']
+              r = requests.get(f'{base}/{pkg}/edits/{eid}/tracks', headers=h, timeout=60)
+              print('PLAY', pkg, 'tracks ->', r.status_code)
+              for t in (r.json().get('tracks') or []):
+                  for rel in (t.get('releases') or []):
+                      print(' TRACK', t.get('track'), rel.get('status'),
+                            rel.get('versionCodes'), rel.get('name'))
+              requests.delete(f'{base}/{pkg}/edits/{eid}', headers=h, timeout=60)
+          PY
