@@ -1,0 +1,23 @@
+name: Fleet images audit (all worked apps, read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth requests
+      - name: Apple + Play images audit (worked apps only, external excluded)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 .github/fleet_images_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fleet-images-audit
+          path: fleet-images-report.json
+          retention-days: 14
