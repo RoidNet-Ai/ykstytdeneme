@@ -11,8 +11,8 @@ match (when a record exists) + exactly one RevenueCat project whose
 Play package_name and App Store bundle_id both equal the package.
 Forbidden slugs are hard-rejected. Credentials are pushed only for
 flags RevenueCat reports unconfigured, from CI secrets, never printed.
-Orphan deletion only when the product is inactive, attached nowhere,
-and no customer subscription/purchase references it. No price changes,
+Orphan deletion only for explicitly configured products that are
+attached nowhere and no customer subscription/purchase references. No price changes,
 no store submissions, no Apple certificates.
 """
 import base64
@@ -162,6 +162,23 @@ ORPHANS = {
          "com.roidnet.nooraniqaida.learnquran.pro_yearly:yearly"),
         ("play_store", "com.roidnet.nooraniqaida.learnquran.pro_lifetime")],
     "photo.pdf.scan": [("play_store", "photo_pdf_scan_lifetime")],
+    # Fleet products audit 2026-12-21 (run 50896209625): RC products
+    # with no matching store product, attached to no entitlement or
+    # offering package. Deletion still requires zero customer refs.
+    "bedtimestories": [(
+        "play_store",
+        "com.roidnet.bedtimestories.pro_yearly_discount:yearly-discount")],
+    "sleepresetcoach": [(
+        "app_store", "com.roidnet.sleepresetcoach.pro_lifetime_discount")],
+    "walkingplan": [("play_store", "pro_lifetime"),
+                    ("play_store", "pro_lifetime_discount")],
+}
+# Store products missing from RevenueCat: slug -> [(store, identifier,
+# type, entitlement_key)]. Creates the RC product record only and
+# attaches it to the entitlement; no offering/package or price change.
+LINK = {
+    "learnarabic": [("app_store", "com.roidnet.learnarabic.pro_weekly",
+                     "subscription", "pro")],
 }
 PREP_NO_STORE = {
     "attendance", "citation", "ibsdiary", "kneerehab",
@@ -177,6 +194,8 @@ def configured_ops(slug):
         ops.add("offerings")
     if slug in ORPHANS:
         ops.add("orphans")
+    if slug in LINK:
+        ops.add("link")
     return ops
 
 
@@ -588,6 +607,14 @@ class App:
                     prods.append(prod)
             self.attach_package(state, "welcome", package_key, prods)
 
+    def op_link(self, state):
+        for store, identifier, typ, ent_key in LINK[self.slug]:
+            prod = self.ensure_product(
+                state, store, identifier, typ,
+                identifier.rsplit(".", 1)[-1].replace("_", " ").title())
+            if prod:
+                self.attach_entitlement(state, ent_key, [prod])
+
     def op_orphans(self, state):
         for store, identifier in ORPHANS[self.slug]:
             prod = self.find_product(state, store, identifier)
@@ -608,8 +635,7 @@ class App:
             log("ORPHAN_EVIDENCE", self.slug, identifier, prod["id"],
                 "state", prod.get("state"), "attached", attached,
                 "customers", seen, "refs", refs)
-            if prod.get("state") != "inactive" or attached or \
-                    seen is None or refs:
+            if attached or seen is None or refs:
                 self.note(f"orphan {identifier} kept: "
                           f"state={prod.get('state')} attached={attached} "
                           f"customers={seen} refs={refs}")
@@ -756,6 +782,8 @@ def main():
                 app.op_welcome(state)
             if "orphans" in ops and slug in ORPHANS:
                 app.op_orphans(state)
+            if "link" in ops and slug in LINK:
+                app.op_link(state)
             app.describe("AFTER")
             RESULTS[slug] = "; ".join(app.notes) if app.notes else "ok"
         except Exception as exc:
