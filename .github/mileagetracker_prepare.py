@@ -378,7 +378,9 @@ def asc_apply(listings):
                 "sexualContentOrNudity", "violenceCartoonOrFantasy",
                 "violenceRealistic", "violenceRealisticProlongedGraphicOrSadistic")}
             for k, val in (decl.get("attributes") or {}).items():
-                if k not in attrs and val is not None:
+                if (k not in attrs and val is not None
+                        and k not in ("ageRatingOverride",
+                                      "ageRatingOverrideV2")):
                     attrs[k] = val
             attrs.update({"socialMedia": False, "gambling": False, "lootBox": False,
                           "unrestrictedWebAccess": False,
@@ -458,12 +460,12 @@ def asc_apply(listings):
         locs = {l["attributes"].get("locale") for l in
                 all_(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")}
         if not vers and "en-US" not in locs:
-            call("POST", "/v2/inAppPurchaseLocalizations", {"data": {
-                "type": "inAppPurchaseLocalizations",
-                "attributes": {"locale": "en-US", "name": names[suf][0],
-                               "description": names[suf][1]},
+            s2, d2 = call("POST", "/v2/inAppPurchaseVersions", {"data": {
+                "type": "inAppPurchaseVersions",
                 "relationships": {"inAppPurchase": {"data": {
                     "type": "inAppPurchases", "id": iid}}}}})
+            if s2 < 400 and d2.get("data"):
+                vers = [d2["data"]]
         if vers and "en-US" not in locs:
             call("POST", "/v2/inAppPurchaseLocalizations", {"data": {
                 "type": "inAppPurchaseLocalizations",
