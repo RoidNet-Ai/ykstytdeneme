@@ -1,0 +1,83 @@
+name: ASC assets pmpprep + satprep + anxietytoolkit (Omar verified)
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        type: choice
+        options: [pmpprep, satprep, anxietytoolkit]
+        required: true
+      probe:
+        type: boolean
+        default: true
+      force:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pmpprep verified art
+        if: inputs.app == 'pmpprep'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/pmpprep
+          ref: '4fb0009af6e223a004c8f90af8a5a160aa858957'
+          path: art
+          sparse-checkout: store/art/current/promotional
+      - name: Checkout satprep verified art
+        if: inputs.app == 'satprep'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/satprep
+          ref: 'cb522979ee81b6d7bcb2210cfcf10d98c88bb9f1'
+          path: art
+          sparse-checkout: store/art/current/promotional
+      - name: Checkout anxietytoolkit verified art
+        if: inputs.app == 'anxietytoolkit'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/anxietytoolkit
+          ref: '67e7e419f79561928b98e723bc65ddf0391daf5c'
+          path: art
+          sparse-checkout: fastlane/screenshots
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Verify image sizes
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob, sys
+          bad=0
+          for f in sorted(glob.glob("art/**/*.png", recursive=True)):
+              if "promotional" in f:
+                  want=(3840,1646) if "header" in f else (3840,2560)
+              elif "ipad13" in f:
+                  want=(2064,2752)
+              else: continue
+              im=Image.open(f); print(f, im.size, "OK" if im.size==want else f"BAD want {want}")
+              bad += im.size!=want
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Upload and place / library
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
+          if [ "${{ inputs.app }}" = "anxietytoolkit" ]; then
+            python3 tools/asc_anxiety_ipad.py $ARGS
+          else
+            if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+            export BUNDLE_ID="com.roidnet.${{ inputs.app }}"
+            export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"},"es-ES":{"header":"art/store/art/current/promotional/es/header.png","search":"art/store/art/current/promotional/es/search.png"}}'
+            python3 tools/asc_creative_generic.py $ARGS
+          fi
