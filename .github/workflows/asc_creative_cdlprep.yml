@@ -1,0 +1,60 @@
+name: ASC assets cdlprep (Omar verified)
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        type: boolean
+        default: true
+      force:
+        type: boolean
+        default: false
+      upload_only:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout cdlprep verified art
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/cdlprep
+          ref: '1f7176fd89c2eb04d213b8b225d0f29a8512003e'
+          path: art
+          sparse-checkout: store/art/current/promotional
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Verify image sizes
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob, sys
+          bad=0; n=0
+          for f in sorted(glob.glob("art/**/*.png", recursive=True)):
+              if "promotional" not in f: continue
+              want=(3840,1646) if "header" in f else (3840,2560)
+              im=Image.open(f); n+=1; print(f, im.size, "OK" if im.size==want else f"BAD want {want}")
+              bad += im.size!=want
+          print("images",n)
+          sys.exit(1 if bad or n!=6 else 0)
+          PY
+      - name: Upload and place / library
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ inputs.upload_only }}" = "true" ]; then ARGS="$ARGS --upload-only"; fi
+          export BUNDLE_ID="com.roidnet.cdlprep"
+          export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"},"es-MX":{"header":"art/store/art/current/promotional/es/header.png","search":"art/store/art/current/promotional/es/search.png"}}'
+          python3 tools/asc_creative_generic.py $ARGS
