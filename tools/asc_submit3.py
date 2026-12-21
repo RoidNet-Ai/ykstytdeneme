@@ -91,12 +91,13 @@ for bundle in APPS:
     print('BUILD attached id=', bdata.get('id'), 'version=', ba.get('version'),
           'processingState=', ba.get('processingState'), 'expired=', ba.get('expired'))
     # territories (non-fatal)
-    st, av = call('GET', f'/v1/apps/{app}/appAvailability',
-                  **{'include': 'availableTerritories', 'limit[availableTerritories]': 200})
+    st, av = call('GET', f'/v1/apps/{app}/appAvailabilityV2',
+                  **{'include': 'territoryAvailabilities',
+                     'limit[territoryAvailabilities]': 200})
     if st < 300:
         inc = av.get('included') or []
-        rel = ((av.get('data') or {}).get('relationships') or {}).get('availableTerritories') or {}
-        print('TERRITORIES included=', len(inc), 'relcount=', len(rel.get('data') or []),
+        avail = [i for i in inc if (i.get('attributes') or {}).get('available')]
+        print('TERRITORIES total=', len(inc), 'available=', len(avail),
               'availableInNewTerritories=', ((av.get('data') or {}).get('attributes') or {}).get('availableInNewTerritories'))
     # review notes
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
@@ -140,6 +141,13 @@ for bundle in APPS:
     for s in subs:
         print('REVIEW_SUBMISSION', s['id'], s['attributes'].get('state'),
               'submittedDate=', s['attributes'].get('submittedDate'))
+        if s['attributes'].get('state') == 'READY_FOR_REVIEW':
+            st, d = call('GET', f"/v1/reviewSubmissions/{s['id']}/items",
+                         **{'limit': 50,
+                            'include': 'appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion'})
+            print(' DRAFT_ITEMS', s['id'],
+                  [(i['type'], i['id']) for i in (d.get('included') or [])],
+                  'itemcount=', len(d.get('data') or []))
     print('ITEMS_TO_SUBMIT', items)
     if MODE != 'submit':
         results[bundle] = 'inspected'; continue
