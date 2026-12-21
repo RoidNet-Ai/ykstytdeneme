@@ -1,0 +1,21 @@
+name: Play probe group A (anxietytoolkit + pelvicfloortrainer)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: play-probe-groupa
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Guarded probe (ERROR_IF_IN_REVIEW)
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          test -n "$PLAY_SA_JSON" || { echo "::error::secret empty"; exit 1; }
+          python3 .github/play_probe_groupa.py
