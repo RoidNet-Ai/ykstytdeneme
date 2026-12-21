@@ -69,7 +69,7 @@ jobs:
             export ASSET_MAP='{"en-US":{"header":"art/store/ios/header/en-US.png","search":"art/store/ios/search/en-US.png"}}'
           else
             export BUNDLE_ID=com.roidnet.nclexrn
-            export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"}}'
+            export ASSET_MAP='{"en-GB":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"}}'
           fi
           ARGS=""
           if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
