@@ -1,0 +1,74 @@
+name: ASC creative assets Omar (phonewallpaper + quitvaping)
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        type: choice
+        options: [phonewallpaper, quitvaping]
+        required: true
+      probe:
+        type: boolean
+        default: true
+      force:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout phonewallpaper art (PR 268 branch)
+        if: inputs.app == 'phonewallpaper'
+        uses: actions/checkout@v4
+        with:
+          ref: musa-25-phonewallpaper-header-search
+          path: pw
+          sparse-checkout: assets/phonewallpaper
+      - name: Checkout quitvaping art
+        if: inputs.app == 'quitvaping'
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/quitvaping.vapefree
+          ref: 5261e94
+          path: qv
+          sparse-checkout: store/apple
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Verify image sizes
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob, os, sys
+          app = "${{ inputs.app }}"
+          pats = ["pw/assets/phonewallpaper/*.png"] if app=="phonewallpaper" else ["qv/store/apple/header_3840x1646_*.png","qv/store/apple/search_3840x2560_*.png"]
+          bad=0
+          for pat in pats:
+              for f in sorted(glob.glob(pat)):
+                  im=Image.open(f); want=(3840,1646) if "header" in os.path.basename(f) else (3840,2560)
+                  print(f, im.size, "OK" if im.size==want else f"BAD want {want}")
+                  bad += im.size!=want
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Place creative assets
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          if [ "${{ inputs.app }}" = "phonewallpaper" ]; then
+            export BUNDLE_ID=com.roidnet.phonewallpaper
+            export ASSET_MAP='{"en-US":{"header":"pw/assets/phonewallpaper/header-en.png","search":"pw/assets/phonewallpaper/search-en.png"},"ar-SA":{"header":"pw/assets/phonewallpaper/header-ar.png","search":"pw/assets/phonewallpaper/search-ar.png"}}'
+          else
+            export BUNDLE_ID=com.roidnet.quitvaping.vapefree
+            export ASSET_MAP='{"en-US":{"header":"qv/store/apple/header_3840x1646_en.png","search":"qv/store/apple/search_3840x2560_en.png"},"ar-SA":{"header":"qv/store/apple/header_3840x1646_ar.png","search":"qv/store/apple/search_3840x2560_ar.png"},"de-DE":{"header":"qv/store/apple/header_3840x1646_de.png","search":"qv/store/apple/search_3840x2560_de.png"},"es-ES":{"header":"qv/store/apple/header_3840x1646_es.png","search":"qv/store/apple/search_3840x2560_es.png"},"fr-FR":{"header":"qv/store/apple/header_3840x1646_fr.png","search":"qv/store/apple/search_3840x2560_fr.png"},"tr":{"header":"qv/store/apple/header_3840x1646_tr.png","search":"qv/store/apple/search_3840x2560_tr.png"}}'
+          fi
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          python3 tools/asc_creative_generic.py $ARGS
