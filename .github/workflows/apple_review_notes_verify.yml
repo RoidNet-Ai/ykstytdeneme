@@ -1,0 +1,21 @@
+name: Apple review notes verify (scoped, read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: comma-separated worked slugs
+        required: true
+permissions:
+  contents: read
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Read review notes
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          SLUGS: ${{ inputs.slugs }}
+        run: python3 .github/apple_review_notes_verify.py
