@@ -20,7 +20,7 @@ jobs:
       - name: Capture every language
         run: |
           set -e
-          LANGS="tr ar en"
+          LANGS="$(bash tool/app_langs.sh)"
           echo "languages: $LANGS"
           for LANG in $LANGS; do
             echo "::group::capture $LANG"
