@@ -1,0 +1,57 @@
+name: Migrainediary ASC check + automatic release
+on:
+  workflow_dispatch:
+    inputs:
+      set_automatic:
+        description: set releaseType AFTER_APPROVAL
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      SET_AUTO: ${{ inputs.set_automatic }}
+    steps:
+      - run: pip install --quiet pyjwt requests cryptography
+      - name: ASC builds, uploads, release type
+        run: |
+          cat > /tmp/check.py <<'PY'
+          import os,time,json,base64
+          import jwt,requests
+          API="https://api.appstoreconnect.apple.com"
+          APP="6850186176"; VER="56e46c02-422c-4557-95b6-6e36569df91f"
+          key=os.environ["ASC_KEY_P8"].strip()
+          if "BEGIN PRIVATE KEY" not in key:
+              try: key=base64.b64decode(key).decode()
+              except Exception: key=key.replace("\\n","\n")
+          def tok():
+              now=int(time.time())
+              return jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          def call(m,path,body=None,**params):
+              r=requests.request(m,API+path,headers={"Authorization":"Bearer "+tok(),"Content-Type":"application/json"},params=params or None,data=None if body is None else json.dumps(body),timeout=60)
+              print(m,path,"->",r.status_code,flush=True)
+              if r.status_code>=300: print(r.text[:600],flush=True)
+              return r.status_code,(r.json() if r.content else {})
+          st,d=call("GET","/v1/builds",**{"filter[app]":APP,"limit":20,"sort":"-uploadedDate"})
+          for b in d.get("data",[]):
+              a=b["attributes"]; print("BUILD",b["id"],a.get("version"),a.get("processingState"),a.get("uploadedDate"),a.get("expired"))
+          st,d=call("GET",f"/v1/apps/{APP}/buildUploads",**{"limit":20})
+          for u in d.get("data",[]):
+              a=u["attributes"]; print("UPLOAD",u["id"],json.dumps(a)[:500])
+          st,d=call("GET",f"/v1/appStoreVersions/{VER}")
+          a=d["data"]["attributes"]; print("VERSION",a.get("versionString"),a.get("appStoreState"),"releaseType=",a.get("releaseType"))
+          if os.environ.get("SET_AUTO")=="true" and a.get("releaseType")!="AFTER_APPROVAL":
+              st,d=call("PATCH",f"/v1/appStoreVersions/{VER}",{"data":{"type":"appStoreVersions","id":VER,"attributes":{"releaseType":"AFTER_APPROVAL"}}})
+              print("PATCH releaseType AFTER_APPROVAL ->",st)
+          st,d=call("GET",f"/v1/appStoreVersions/{VER}")
+          a=d["data"]["attributes"]; print("VERIFY VERSION",a.get("versionString"),a.get("appStoreState"),"releaseType=",a.get("releaseType"))
+          st,d=call("GET",f"/v1/appStoreVersions/{VER}/build")
+          print("ATTACHED_BUILD",json.dumps(d.get("data"))[:400])
+          PY
+          python3 /tmp/check.py
