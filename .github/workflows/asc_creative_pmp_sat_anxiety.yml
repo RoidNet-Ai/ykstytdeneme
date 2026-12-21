@@ -78,6 +78,6 @@ jobs:
           else
             if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
             export BUNDLE_ID="com.roidnet.${{ inputs.app }}"
-            export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"},"es-ES":{"header":"art/store/art/current/promotional/es/header.png","search":"art/store/art/current/promotional/es/search.png"}}'
+            export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en/header.png","search":"art/store/art/current/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png","search":"art/store/art/current/promotional/ar/search.png"},"es-MX":{"header":"art/store/art/current/promotional/es/header.png","search":"art/store/art/current/promotional/es/search.png"}}'
             python3 tools/asc_creative_generic.py $ARGS
           fi
