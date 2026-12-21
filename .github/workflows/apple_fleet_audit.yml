@@ -1,0 +1,41 @@
+name: Apple fleet audit + empty review notes (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit or apply-notes
+        required: true
+        default: audit
+      slugs:
+        description: comma-separated worked slugs to scope to (empty = all worked apps)
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Fleet Apple audit / fill empty review notes
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS="--mode ${{ inputs.mode }}"
+          if [ -n "${{ inputs.slugs }}" ]; then ARGS="$ARGS --slugs ${{ inputs.slugs }}"; fi
+          set +e
+          python3 .github/apple_fleet_audit.py $ARGS | tee apple-fleet-log.txt
+          CODE=${PIPESTATUS[0]}
+          tail -c 60000 apple-fleet-report.md >> "$GITHUB_STEP_SUMMARY" || true
+          exit $CODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apple-fleet-${{ inputs.mode }}
+          path: |
+            apple-fleet-report.md
+            apple-fleet-report.json
+            apple-fleet-log.txt
+          retention-days: 14
