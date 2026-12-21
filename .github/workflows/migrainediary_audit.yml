@@ -1,0 +1,159 @@
+name: Migrainediary audit (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: pip install --quiet google-auth requests pyjwt cryptography
+      - name: Audit AdMob Play ASC RevenueCat for migrainediary
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+        run: |
+          cat > /tmp/audit.py <<'PYEOF'
+          import json, os, time, urllib.parse
+          import requests
+
+          PKG = "com.roidnet.migrainediary"
+          SLUG = "migrainediary"
+
+          def out(tag, obj):
+              print(tag, json.dumps(obj, ensure_ascii=False)[:4000], flush=True)
+
+          # ---------- AdMob ----------
+          def admob():
+              r = requests.post("https://oauth2.googleapis.com/token", data={
+                  "client_id": os.environ["ADMOB_CLIENT_ID"].strip(),
+                  "client_secret": os.environ["ADMOB_CLIENT_SECRET"].strip(),
+                  "refresh_token": os.environ["ADMOB_REFRESH_TOKEN"].strip(),
+                  "grant_type": "refresh_token"}, timeout=60)
+              out("ADMOB_TOKEN", r.status_code)
+              if r.status_code != 200:
+                  return
+              h = {"Authorization": "Bearer " + r.json()["access_token"]}
+              r = requests.get("https://admob.googleapis.com/v1/accounts", headers=h, timeout=60)
+              accts = r.json().get("account", [])
+              out("ADMOB_ACCOUNTS", [a.get("name") for a in accts])
+              for a in accts:
+                  name = a["name"]
+                  apps, token = [], None
+                  while True:
+                      q = {"pageSize": 100}
+                      if token: q["pageToken"] = token
+                      r = requests.get(f"https://admob.googleapis.com/v1/{name}/apps",
+                                       headers=h, params=q, timeout=60)
+                      if r.status_code != 200:
+                          out("ADMOB_APPS_ERR", [r.status_code, r.text[:300]]); break
+                      d = r.json(); apps += d.get("apps", []); token = d.get("nextPageToken")
+                      if not token: break
+                  out("ADMOB_APPS_TOTAL", len(apps))
+                  matched = []
+                  for app in apps:
+                      blob = json.dumps(app).lower()
+                      if "migraine" in blob or PKG in blob:
+                          matched.append(app)
+                  out("ADMOB_MATCHED", matched)
+                  # units for matched
+                  units, token = [], None
+                  while True:
+                      q = {"pageSize": 100}
+                      if token: q["pageToken"] = token
+                      r = requests.get(f"https://admob.googleapis.com/v1/{name}/adUnits",
+                                       headers=h, params=q, timeout=60)
+                      if r.status_code != 200:
+                          out("ADMOB_UNITS_ERR", [r.status_code, r.text[:300]]); break
+                      d = r.json(); units += d.get("adUnits", []); token = d.get("nextPageToken")
+                      if not token: break
+                  out("ADMOB_UNITS_TOTAL", len(units))
+                  mids = {m.get("appId") for m in matched}
+                  mine = [u for u in units if u.get("appId") in mids]
+                  out("ADMOB_MY_UNITS", [{"adUnitId": u.get("adUnitId"), "appId": u.get("appId"),
+                       "displayName": u.get("displayName"), "adFormat": u.get("adFormat"),
+                       "adTypes": u.get("adTypes")} for u in mine])
+
+          # ---------- Play ----------
+          def play():
+              from google.oauth2 import service_account
+              from google.auth.transport.requests import Request as GReq
+              info = json.loads(os.environ["PLAY_SA_JSON"])
+              creds = service_account.Credentials.from_service_account_info(
+                  info, scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              creds.refresh(GReq())
+              h = {"Authorization": "Bearer " + creds.token, "Content-Type": "application/json"}
+              base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+              r = requests.post(base + "/edits", headers=h, json={}, timeout=60)
+              out("PLAY_EDIT_INSERT", [r.status_code, r.text[:300]])
+              if r.status_code not in (200, 201):
+                  return
+              eid = r.json()["id"]
+              try:
+                  for path in ("details", "listings", "tracks", "inappproducts", "subscriptions"):
+                      r = requests.get(f"{base}/edits/{eid}/{path}", headers=h, timeout=60)
+                      out("PLAY_" + path.upper(), [r.status_code, r.json() if r.status_code == 200 else r.text[:300]])
+                  r = requests.get(f"{base}/edits/{eid}/listings/en-US", headers=h, timeout=60)
+                  out("PLAY_LISTING_EN", [r.status_code, r.text[:500]])
+              finally:
+                  r = requests.delete(f"{base}/edits/{eid}", headers=h, timeout=60)
+                  out("PLAY_EDIT_DELETE", r.status_code)
+
+          # ---------- ASC ----------
+          def asc():
+              import jwt
+              now = int(time.time())
+              tok = jwt.encode({"iss": os.environ["ASC_ISSUER_ID"], "iat": now,
+                                "exp": now + 1200, "aud": "appstoreconnect-v1"},
+                               os.environ["ASC_KEY_P8"], algorithm="ES256",
+                               headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"})
+              h = {"Authorization": "Bearer " + tok}
+              B = "https://api.appstoreconnect.apple.com/v1"
+              r = requests.get(B + "/apps", headers=h, timeout=60,
+                               params={"filter[bundleId]": PKG, "limit": 10})
+              out("ASC_APPS", [r.status_code, r.json() if r.status_code == 200 else r.text[:400]])
+              if r.status_code != 200 or not r.json().get("data"):
+                  return
+              app = r.json()["data"][0]; aid = app["id"]
+              out("ASC_APP_ID", aid)
+              for path, params in (
+                  (f"/apps/{aid}/appInfos", {"limit": 10}),
+                  (f"/apps/{aid}/appStoreVersions", {"limit": 10}),
+                  (f"/apps/{aid}/inAppPurchasesV2", {"limit": 50}),
+                  (f"/apps/{aid}/subscriptionGroups", {"limit": 10}),
+                  (f"/apps/{aid}/appAvailabilityV2", {}),
+              ):
+                  r = requests.get(B + path, headers=h, params=params, timeout=60)
+                  out("ASC_" + path.split("/")[-1].upper(),
+                      [r.status_code, r.json() if r.status_code == 200 else r.text[:400]])
+
+          # ---------- RevenueCat ----------
+          def rc():
+              key = os.environ.get("REVENUECAT_DEV_KEY", "").strip()
+              out("RC_KEY_PRESENT", bool(key))
+              if not key:
+                  return
+              h = {"Authorization": "Bearer " + key}
+              r = requests.get("https://api.revenuecat.com/v2/projects", headers=h,
+                               params={"limit": 100}, timeout=60)
+              out("RC_PROJECTS", r.status_code)
+              if r.status_code == 200:
+                  items = r.json().get("items", [])
+                  out("RC_PROJECTS_TOTAL", len(items))
+                  out("RC_MATCHED", [p for p in items if "migraine" in json.dumps(p).lower()])
+
+          for name, fn in (("admob", admob), ("play", play), ("asc", asc), ("rc", rc)):
+              try:
+                  fn()
+              except Exception as e:
+                  out(name.upper() + "_EXC", repr(e)[:500])
+          print("AUDIT_DONE")
+          PYEOF
+          python3 /tmp/audit.py
