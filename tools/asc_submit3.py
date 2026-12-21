@@ -98,6 +98,8 @@ for bundle in APPS:
         avail = [t for t in tas if (t.get('attributes') or {}).get('available')]
         print('TERRITORIES total=', len(tas), 'available=', len(avail),
               'availableInNewTerritories=', ((av.get('data') or {}).get('attributes') or {}).get('availableInNewTerritories'))
+    for ai in getall(f'/v1/apps/{app}/appInfos', **{'limit': 10}):
+        print('APPINFO', ai['id'], json.dumps(ai['attributes'])[:1500])
     # review notes
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
     rda = (rd.get('data') or {}).get('attributes') or {}
