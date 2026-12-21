@@ -84,6 +84,14 @@ def apple_apply(asc, info):
             if vers:
                 break
             time.sleep(10)
+        if not vers:
+            st, data = asc.call("POST", "/v1/inAppPurchaseVersions",
+                                {"data": {"type": "inAppPurchaseVersions",
+                                          "relationships": {"inAppPurchase": {"data": {
+                                              "type": "inAppPurchases", "id": iid}}}}})
+            F.log("ASC_IAP_VERSION_CREATE", st)
+            if st < 400:
+                vers = [data["data"]]
         F.log("ASC_IAP_VERSIONS", [(v["id"], v["attributes"].get("state")) for v in vers])
         for locale, (name, desc) in want.items():
             if locale in have or not vers:
