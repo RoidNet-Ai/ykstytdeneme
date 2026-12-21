@@ -114,8 +114,9 @@ def rc():
             log("RC_PACKAGE",pk.get("id"),pk.get("lookup_key"),json.dumps(pk)[:700])
             linked.update(pids)
             s3,d3=http("GET",B+f"/projects/{pid}/packages/{pk["id"]}/products?limit=100",H)
-            log("RC_PACKAGE_PRODUCTS",pk.get("lookup_key"),s3,[(p.get("id"),p.get("store_identifier"),p.get("app_id")) for p in d3.get("items",[])],json.dumps(d3)[:300] if s3!=200 else "")
-            linked.update(p.get("id") for p in d3.get("items",[]))
+            refs=[((p.get("product") or p).get("id"),(p.get("product") or p).get("store_identifier"),(p.get("product") or p).get("app_id")) for p in d3.get("items",[])]
+            log("RC_PACKAGE_PRODUCTS",pk.get("lookup_key"),s3,refs,json.dumps(d3)[:300] if s3!=200 else "")
+            linked.update(r[0] for r in refs if r[0])
     log("RC_LINKED_PRODUCT_IDS",sorted(linked))
     if MODE=="rc_cleanup":
         for p in prods:
