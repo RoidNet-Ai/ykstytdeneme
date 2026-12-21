@@ -50,5 +50,5 @@ jobs:
           if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           export BUNDLE_ID="com.roidnet.invoice"
-          export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en-US/header.png","search":"art/store/art/current/promotional/en-US/search.png"},"de-DE":{"search":"art/store/art/current/promotional/de-DE/search.png"},"es-ES":{"search":"art/store/art/current/promotional/es-ES/search.png"},"fr-FR":{"search":"art/store/art/current/promotional/fr-FR/search.png"},"pt-BR":{"search":"art/store/art/current/promotional/pt-BR/search.png"},"tr-TR":{"search":"art/store/art/current/promotional/tr-TR/search.png"}}'
+          export ASSET_MAP='{"en-US":{"header":"art/store/art/current/promotional/en-US/header.png","search":"art/store/art/current/promotional/en-US/search.png"},"de-DE":{"search":"art/store/art/current/promotional/de-DE/search.png"},"es-ES":{"search":"art/store/art/current/promotional/es-ES/search.png"},"fr-FR":{"search":"art/store/art/current/promotional/fr-FR/search.png"},"pt-BR":{"search":"art/store/art/current/promotional/pt-BR/search.png"},"tr":{"search":"art/store/art/current/promotional/tr-TR/search.png"}}'
           python3 tools/asc_creative_generic.py $ARGS
