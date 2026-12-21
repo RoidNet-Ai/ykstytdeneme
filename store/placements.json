@@ -1,0 +1,79 @@
+{
+ "scale": 1,
+ "bg": [
+  251,
+  247,
+  240
+ ],
+ "ink": [
+  26,
+  26,
+  32
+ ],
+ "accent": [
+  245,
+  158,
+  11
+ ],
+ "out": "fastlane/screenshots",
+ "langs": [
+  {
+   "rtl": true,
+   "title": "YKS TYT: اختبارات وبنك أسئلة",
+   "sub": "بنك أسئلة كامل بحلول مشروحة واختبارات مصغرة",
+   "title_font": "/tmp/yk/assets/fonts/almarai/Almarai-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/almarai/Almarai-Regular.ttf",
+   "shots": [
+    "store/captures/ar/08_results.png",
+    "store/captures/ar/04_stats.png",
+    "store/captures/ar/09_plan.png"
+   ],
+   "labels": [
+    "النتيجة",
+    "الإحصاءات",
+    "خطة الدراسة"
+   ],
+   "out_header": "ar-SA/designed/header-3840x1646.png",
+   "out_search": "ar-SA/designed/search-3840x2560.png"
+  },
+  {
+   "rtl": false,
+   "title": "YKS TYT Quiz & Mock Exams",
+   "sub": "Question bank, explained solutions, mini mock exams",
+   "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
+   "shots": [
+    "store/captures/en/08_results.png",
+    "store/captures/en/04_stats.png",
+    "store/captures/en/09_plan.png"
+   ],
+   "labels": [
+    "Result",
+    "Statistics",
+    "Study plan"
+   ],
+   "out_header": "en-US/designed/header-3840x1646.png",
+   "out_search": "en-US/designed/search-3840x2560.png"
+  },
+  {
+   "rtl": false,
+   "title": "YKS TYT Deneme: Soru Bankası",
+   "sub": "Soru bankası, açıklamalı çözüm, mini deneme",
+   "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
+   "shots": [
+    "store/captures/tr/08_results.png",
+    "store/captures/tr/04_stats.png",
+    "store/captures/tr/09_plan.png"
+   ],
+   "labels": [
+    "Sonuç",
+    "İstatistik",
+    "Ders planı"
+   ],
+   "out_header": "tr-TR/designed/header-3840x1646.png",
+   "out_search": "tr-TR/designed/search-3840x2560.png"
+  }
+ ],
+ "title_font": "assets/fonts/…"
+}
