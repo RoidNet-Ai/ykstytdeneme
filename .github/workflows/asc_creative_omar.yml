@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Ai/quitvaping.vapefree
-          ref: '5261e94'
+          ref: '5261e94a557b25856eef5406b964b774461b1d82'
           path: qv
           sparse-checkout: store/apple
       - uses: actions/setup-python@v5
