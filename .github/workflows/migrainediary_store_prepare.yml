@@ -294,6 +294,74 @@ jobs:
                       for loc in ("en-US", "ar"):
                           base = f"{SRC}/fastlane/metadata/android/{loc}/images"
                           plan = [("icon", [f"{base}/icon.png"])]
+                          for itype, files in plan:
+                              rr = s.delete(f"{B}/edits/{eid}/listings/{loc}/{itype}")
+                              log("PLAY images DELETE", loc, itype, rr.status_code)
+                              for path in files:
+                                  data = open(path, "rb").read()
+                                  rr = s.post(f"{UP}/edits/{eid}/listings/{loc}/{itype}?uploadType=media",
+                                              data=data, headers={"Content-Type": "image/png"})
+                                  log("PLAY image UPLOAD", loc, itype, os.path.basename(path),
+                                      rr.status_code, rr.text[:250] if not rr.ok else "")
+                      # internal track release notes only (preserve status/codes)
+                      rr = s.get(f"{B}/edits/{eid}/tracks/internal")
+                      log("PLAY internal track GET", rr.status_code, rr.text[:300] if not rr.ok else "")
+                      if rr.ok and rr.json().get("releases"):
+                          track = rr.json()
+                          for rel in track["releases"]:
+                              rel["releaseNotes"] = [
+                                  {"language": "en-US", "text": TEXTS["play"]["en-US"]["release_notes"]},
+                                  {"language": "ar", "text": TEXTS["play"]["ar"]["release_notes"]}]
+                          rr = s.put(f"{B}/edits/{eid}/tracks/internal", json=track)
+                          log("PLAY internal notes PUT", rr.status_code, rr.text[:400] if not rr.ok else "")
+                      rr = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true")
+                      log("PLAY edit commit changesNotSentForReview=true", rr.status_code,
+                          rr.text[:500] if not rr.ok else "")
+                      if not rr.ok:
+                          s.delete(f"{B}/edits/{eid}")
+                          log("PLAY edit deleted after failed commit (nothing sent)")
+
+              # read back products + edit
+              for pid in targets:
+                  describe_otp("PLAY_AFTER", pid, get_otp(pid))
+              eid = read_edit("PLAY_AFTER")
+              if eid: s.delete(f"{B}/edits/{eid}")
+
+          # ================= APPLE ASC =================
+          def asc():
+              import jwt
+              API = "https://api.appstoreconnect.apple.com"
+              def tok():
+                  now = int(time.time())
+                  return jwt.encode({"iss": "b2ce6a35-e81a-49bf-8d70-71266b8ae739",
+                                     "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+                                    os.environ["ASC_KEY_P8"].strip(), algorithm="ES256",
+                                    headers={"kid": "XNCL6YSP92", "typ": "JWT"})
+              def call(m, path, body=None, **params):
+                  h = {"Authorization": "Bearer " + tok()}
+                  if body is not None: h["Content-Type"] = "application/json"
+                  r = requests.request(m, API + path, headers=h, params=params,
+                                       data=None if body is None else json.dumps(body), timeout=180)
+                  d = r.json() if r.content else {}
+                  log("ASC", m, path, r.status_code)
+                  if r.status_code >= 400:
+                      log("ASC_ERR", json.dumps(d)[:700])
+                  return r.status_code, d
+              def getall(path, **params):
+                  out, url, first = [], path, True
+                  while url:
+                      if first:
+                          _, d = call("GET", url, **params); first = False
+                      else:
+                          rr = requests.get(url, headers={"Authorization": "Bearer " + tok()}, timeout=180)
+                          d = rr.json() if rr.status_code == 200 else {}
+                      out += d.get("data", []) if isinstance(d.get("data"), list) else []
+                      url = (d.get("links") or {}).get("next")
+                  return out
+              def upload_parts(ops, data):
+                  for op in ops or []:
+                      headers = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                      chunk = data[op["offset"]:op["offset"] + op["length"]]
                       r = requests.request(op["method"], op["url"], data=chunk,
                                            headers=headers, timeout=300)
                       log("ASC upload part", r.status_code, len(chunk))
