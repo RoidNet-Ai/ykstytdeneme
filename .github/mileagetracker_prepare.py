@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # mileagetracker store/AdMob/RevenueCat audit + prepare (no review submission).
 # MODE=audit read-only; MODE=apply prepares listings/products/DataSafety/review notes.
-import os, sys, json, time, traceback, urllib.request, urllib.error, urllib.parse, collections
+import os, sys, json, time, traceback, hashlib, urllib.request, urllib.error, urllib.parse, collections
 MODE = os.environ.get("MODE", "audit")
 APPLY = MODE == "apply"
 PKG = "com.roidnet.mileagetracker"
@@ -503,6 +503,42 @@ def asc_apply(listings):
                                       "type": "inAppPurchasePricePoints", "id": pp}},
                                   "territory": {"data": {
                                       "type": "territories", "id": "USA"}}}}]})
+    # IAP review screenshots (paywall shot from repo)
+    import pathlib as _pl
+    raw_path = _pl.Path(os.environ.get("APP_SRC", "app-src"),
+                        "test/shots/paywall_en.png")
+    if raw_path.exists():
+        raw = raw_path.read_bytes()
+        for x in all_(f"/v1/apps/{aid}/inAppPurchasesV2?limit=50"):
+            iid2 = x["id"]
+            s, d = call("GET", f"/v2/inAppPurchases/{iid2}/appStoreReviewScreenshot")
+            if d.get("data"):
+                log("ASC_IAP_SHOT_EXISTS", x["attributes"].get("productId"))
+                continue
+            s, d = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots",
+                        {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                                  "attributes": {"fileName": "paywall.png",
+                                                 "fileSize": len(raw)},
+                                  "relationships": {"inAppPurchaseV2": {"data": {
+                                      "type": "inAppPurchases", "id": iid2}}}}})
+            if s >= 400:
+                continue
+            shot_id = d["data"]["id"]
+            for op in d["data"]["attributes"].get("uploadOperations") or []:
+                headers = {h["name"]: h["value"]
+                           for h in op.get("requestHeaders", [])}
+                chunk = raw[op["offset"]:op["offset"] + op["length"]]
+                req = urllib.request.Request(op["url"], data=chunk,
+                                             method=op["method"],
+                                             headers=headers)
+                with urllib.request.urlopen(req, timeout=300) as resp:
+                    log("ASC_IAP_SHOT_PART", resp.status, len(chunk))
+            call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot_id}",
+                 {"data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                           "id": shot_id,
+                           "attributes": {"uploaded": True,
+                                          "sourceFileChecksum":
+                                          hashlib.md5(raw).hexdigest()}}})
     # readback
     for x in all_(f"/v1/apps/{aid}/inAppPurchasesV2?limit=50"):
         log("ASC_IAP_READBACK", x["attributes"].get("productId"),
