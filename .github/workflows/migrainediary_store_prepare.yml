@@ -469,9 +469,16 @@ jobs:
                           attrs = {"name": t["name"], "subtitle": t["subtitle"],
                                    "privacyPolicyUrl": PRIVACY}
                           if loc in have:
-                              call("PATCH", f"/v1/appInfoLocalizations/{have[loc]['id']}",
+                              st, d = call("PATCH", f"/v1/appInfoLocalizations/{have[loc]['id']}",
                                    {"data": {"type": "appInfoLocalizations", "id": have[loc]["id"],
                                              "attributes": attrs}})
+                              if st >= 400:
+                                  # Name already used by another account: keep the
+                                  # existing record name, still set subtitle/privacy.
+                                  attrs2 = {k: v for k, v in attrs.items() if k != "name"}
+                                  call("PATCH", f"/v1/appInfoLocalizations/{have[loc]['id']}",
+                                       {"data": {"type": "appInfoLocalizations", "id": have[loc]["id"],
+                                                 "attributes": attrs2}})
                           else:
                               call("POST", "/v1/appInfoLocalizations",
                                    {"data": {"type": "appInfoLocalizations",
