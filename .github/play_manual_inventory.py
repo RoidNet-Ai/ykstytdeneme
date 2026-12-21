@@ -161,12 +161,28 @@ def apply_contact(s, slug, pkg):
     out["patch_status"] = st
     if st >= 400:
         req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); out["action"] = "patch-failed"; return out
+    # production state decides whether a plain commit is safe: live apps may
+    # send a contact-only change for review; incomplete apps never auto-send
+    st_tr, tr = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/tracks/production")
+    prod_statuses = [r.get("status") for r in tr.get("releases", [])] if isinstance(tr, dict) else []
+    out["prod_statuses"] = prod_statuses
     st, com = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=true&changesInReviewBehavior=ERROR_IF_IN_REVIEW", {})
     out["commit_status"] = st
-    if st >= 400:
+    if st >= 400 and "must not be set" in str(com) and "completed" in prod_statuses:
+        # Play: changes are sent automatically for this app; contact-only fix
+        # on a live app, retry plain commit on the same edit
+        st, com = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit", {})
+        out["commit_status_plain"] = st
+        if st < 400:
+            out["action"] = "saved-sent-for-review-live-app"
+        else:
+            out["action"] = "commit-rejected-not-forced"; out["error"] = str(com)[:220]
+            req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); return out
+    elif st >= 400:
         out["action"] = "commit-rejected-not-forced"; out["error"] = str(com)[:220]
         req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); return out
-    out["action"] = "saved-not-sent-for-review"
+    else:
+        out["action"] = "saved-not-sent-for-review"
     st, ed2 = req(s, "POST", f"{PB}/{pkg}/edits", {})
     if "id" in ed2:
         st, det3 = req(s, "GET", f"{PB}/{pkg}/edits/{ed2['id']}/details")
