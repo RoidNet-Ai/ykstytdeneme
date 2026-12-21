@@ -91,13 +91,12 @@ for bundle in APPS:
     print('BUILD attached id=', bdata.get('id'), 'version=', ba.get('version'),
           'processingState=', ba.get('processingState'), 'expired=', ba.get('expired'))
     # territories (non-fatal)
-    st, av = call('GET', f'/v1/apps/{app}/appAvailabilityV2',
-                  **{'include': 'territoryAvailabilities',
-                     'limit[territoryAvailabilities]': 200})
+    st, av = call('GET', f'/v1/apps/{app}/appAvailabilityV2')
     if st < 300:
-        inc = av.get('included') or []
-        avail = [i for i in inc if (i.get('attributes') or {}).get('available')]
-        print('TERRITORIES total=', len(inc), 'available=', len(avail),
+        avid = (av.get('data') or {}).get('id')
+        tas = getall(f'/v2/appAvailabilities/{avid}/territoryAvailabilities', **{'limit': 200})
+        avail = [t for t in tas if (t.get('attributes') or {}).get('available')]
+        print('TERRITORIES total=', len(tas), 'available=', len(avail),
               'availableInNewTerritories=', ((av.get('data') or {}).get('attributes') or {}).get('availableInNewTerritories'))
     # review notes
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
@@ -136,6 +135,7 @@ for bundle in APPS:
                 print(' SUBVERSION', sv['id'], sv['attributes'].get('state'), sv['attributes'].get('version'))
                 if sv['attributes'].get('state') not in ('APPROVED', 'REJECTED'):
                     items.append(('subscriptionVersion', sv['id'], pid))
+    draft_items = {}
     subs = getall(f'/v1/apps/{app}/reviewSubmissions',
                   **{'filter[platform]': 'IOS', 'limit': 20})
     for s in subs:
@@ -145,6 +145,7 @@ for bundle in APPS:
             st, d = call('GET', f"/v1/reviewSubmissions/{s['id']}/items",
                          **{'limit': 50,
                             'include': 'appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion'})
+            draft_items[s['id']] = [(i['type'], i['id']) for i in (d.get('included') or [])]
             print(' DRAFT_ITEMS', s['id'],
                   [(i['type'], i['id']) for i in (d.get('included') or [])],
                   'itemcount=', len(d.get('data') or []))
@@ -158,7 +159,12 @@ for bundle in APPS:
                                'attributes': {'releaseType': 'MANUAL'}}})
         if st >= 300:
             results[bundle] = 'releaseType-patch-failed'; continue
-    draft = next((s for s in subs if s['attributes'].get('state') == 'READY_FOR_REVIEW'), None)
+    drafts = [s for s in subs if s['attributes'].get('state') == 'READY_FOR_REVIEW']
+    draft = max(drafts, key=lambda s: len(draft_items.get(s['id'], [])), default=None)
+    for s in drafts:
+        if draft and s['id'] != draft['id'] and not draft_items.get(s['id']):
+            st, _ = call('DELETE', f"/v1/reviewSubmissions/{s['id']}")
+            print('DELETE_EMPTY_DRAFT', s['id'], st)
     if draft:
         sub_id = draft['id']; print('REUSE_DRAFT', sub_id)
     else:
