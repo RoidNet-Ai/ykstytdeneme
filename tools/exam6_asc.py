@@ -214,14 +214,19 @@ for bundle in APPS:
               'desc_len=', len(loc['attributes'].get('description') or ''),
               'kw_len=', len(loc['attributes'].get('keywords') or ''),
               'shots=', summary, 'iphone_best=', iphone_best)
-    # creative placements (header/search)
-    try:
-        pls = getall(f'/v1/apps/{app}/appStoreVersionExperimentV2s', **{'limit': 5})
-    except Exception:
-        pls = []
-    for path, label in [(f'/v1/apps/{app}/creativeAssetPlacements', 'CREATIVE_PLACEMENTS')]:
-        st, d = call('GET', path, **{'limit': 50})
-        print(label, '->', st, json.dumps(d)[:2000] if st < 300 else '')
+    # creative placements (header/search) per localization + asset library
+    for loc in locs:
+        pls = getall(f"/v1/appStoreVersionLocalizations/{loc['id']}/placements", **{'limit': 50})
+        print('PLACEMENTS', loc['attributes'].get('locale'),
+              sorted({(p.get('attributes') or {}).get('placementType') for p in pls}),
+              'count=', len(pls))
+    st, d = call('GET', f'/v1/apps/{app}/assetLibrary')
+    lid = (d.get('data') or {}).get('id')
+    if lid:
+        assets = getall(f'/v1/appAssetLibraries/{lid}/images', **{'limit': 200})
+        creative = [a for a in assets if (a.get('attributes') or {}).get('category') == 'CREATIVE_ASSETS']
+        print('ASSET_LIBRARY total=', len(assets), 'creative=', len(creative),
+              sorted({f"{(a.get('attributes') or {}).get('width')}x{(a.get('attributes') or {}).get('height')}:{(a.get('attributes') or {}).get('state')}" for a in creative}))
     items = [('appStoreVersion', ver['id'], va.get('versionString'))]
     for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2', **{'limit': 50}):
         pid = iap['attributes']['productId']
