@@ -1,0 +1,53 @@
+name: ASC assets ykstytdeneme headers (Omar verified)
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        type: boolean
+        default: true
+      force:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout ykstytdeneme verified art
+        uses: actions/checkout@v4
+        with:
+          ref: '974a242d1922a470838983e82373f6287fe9ed29'
+          path: art
+          sparse-checkout: store/art/current/promotional
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Verify header sizes (headers only, no search)
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import sys
+          approved=[("ar","header"),("en-US","header"),("tr-TR","header")]
+          bad=0
+          for loc,kind in approved:
+              f=f"art/store/art/current/promotional/{loc}/{kind}.png"
+              im=Image.open(f); print(f,im.size,"OK" if im.size==(3840,1646) else "BAD want (3840, 1646)"); bad+=im.size!=(3840,1646)
+          print("images",len(approved)); sys.exit(1 if bad else 0)
+          PY
+      - name: Upload and place headers / library
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS="--slots header"
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          export BUNDLE_ID="com.roidnet.ykstytdeneme"
+          export ASSET_MAP='{"ar-SA":{"header":"art/store/art/current/promotional/ar/header.png"},"en-US":{"header":"art/store/art/current/promotional/en-US/header.png"},"tr":{"header":"art/store/art/current/promotional/tr-TR/header.png"}}'
+          python3 tools/asc_creative_generic.py $ARGS
