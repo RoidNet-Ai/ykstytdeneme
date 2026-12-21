@@ -378,9 +378,8 @@ def asc_apply(listings):
                 "sexualContentOrNudity", "violenceCartoonOrFantasy",
                 "violenceRealistic", "violenceRealisticProlongedGraphicOrSadistic")}
             for k, val in (decl.get("attributes") or {}).items():
-                if k not in attrs:
-                    attrs[k] = val if val is not None else (
-                        "NONE" if k in ("gunsOrOtherWeapons",) else False)
+                if k not in attrs and val is not None:
+                    attrs[k] = val
             attrs.update({"socialMedia": False, "gambling": False, "lootBox": False,
                           "unrestrictedWebAccess": False,
                           "advertising": True, "ageAssurance": False,
@@ -458,6 +457,13 @@ def asc_apply(listings):
             time.sleep(10)
         locs = {l["attributes"].get("locale") for l in
                 all_(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")}
+        if not vers and "en-US" not in locs:
+            call("POST", "/v2/inAppPurchaseLocalizations", {"data": {
+                "type": "inAppPurchaseLocalizations",
+                "attributes": {"locale": "en-US", "name": names[suf][0],
+                               "description": names[suf][1]},
+                "relationships": {"inAppPurchase": {"data": {
+                    "type": "inAppPurchases", "id": iid}}}}})
         if vers and "en-US" not in locs:
             call("POST", "/v2/inAppPurchaseLocalizations", {"data": {
                 "type": "inAppPurchaseLocalizations",
