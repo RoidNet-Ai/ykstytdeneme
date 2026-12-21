@@ -111,7 +111,7 @@ jobs:
               "track": track,
               "releases": [{"versionCodes": [code], "status": "draft",
                             "releaseNotes": notes}]})
-          log("TRACK_DRAFT", track,, r.status_code, r.text[:500])
+          log("TRACK_DRAFT", track, r.status_code, r.text[:500])
           if r.status_code >= 400: sys.exit(1)
           r = s.post(f"{B}/edits/{eid}:commit?changesNotSentForReview=true", json={})
           log("COMMIT_NOT_SENT_FOR_REVIEW", r.status_code, r.text[:500])
