@@ -193,6 +193,10 @@ def validate_csv(text):
 def apply_datasafety(s, slug, pkg):
     import requests
     out = {"slug": slug, "package": pkg}
+    st, ed = req(s, "POST", f"{PB}/{pkg}/edits", {})
+    if st >= 400 or "id" not in ed:
+        out.update(action="no-play-record-skipped", status=st); return out
+    req(s, "DELETE", f"{PB}/{pkg}/edits/{ed['id']}")
     import time as _t
     url = f"https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data-safety/{slug}.csv?v={int(_t.time())}"
     r = requests.get(url, timeout=60)
@@ -207,6 +211,70 @@ def apply_datasafety(s, slug, pkg):
     out["action"] = "posted-accepted" if st < 400 else "post-failed"
     if st >= 400: out["error"] = str(d)[:300]
     out["readback"] = "write-only API: no GET/readback exists; POST 204 acceptance is the evidence"
+    return out
+
+
+def apply_listings(s, slug, pkg):
+    """Fill missing/incomplete Play listings from the app repo's own fastlane
+    metadata (public repo, main). Never overwrites a complete locale, never
+    sends for review (changesNotSentForReview=true, ERROR_IF_IN_REVIEW)."""
+    import requests
+    out = {"slug": slug, "package": pkg}
+    bases = ["fastlane/metadata/android", "store/fastlane/metadata/android"]
+    locales = {}
+    for base in bases:
+        r = requests.get(f"https://api.github.com/repos/RoidNet-Ai/{slug}/contents/{base}", timeout=60)
+        if r.status_code != 200: continue
+        for item in r.json():
+            if item.get("type") != "dir": continue
+            loc = item["name"]; vals = {}
+            for field, fname in (("title", "title.txt"), ("shortDescription", "short_description.txt"),
+                                 ("fullDescription", "full_description.txt")):
+                rr = requests.get(f"https://raw.githubusercontent.com/RoidNet-Ai/{slug}/main/{base}/{loc}/{fname}", timeout=60)
+                vals[field] = rr.text.strip() if rr.status_code == 200 else ""
+            if vals["title"] and vals["shortDescription"] and vals["fullDescription"]:
+                play_loc = "ar" if loc == "ar-SA" else loc
+                locales[play_loc] = vals
+        if locales: break
+    out["repo_locales"] = sorted(locales)
+    if not locales:
+        out["action"] = "no-repo-listing-texts"; return out
+    st, ed = req(s, "POST", f"{PB}/{pkg}/edits", {})
+    if st >= 400 or "id" not in ed:
+        out.update(action="no-play-record", status=st); return out
+    eid = ed["id"]
+    st, li = req(s, "GET", f"{PB}/{pkg}/edits/{eid}/listings")
+    current = {x.get("language"): x for x in li.get("listings", [])} if isinstance(li, dict) else {}
+    changed = []
+    for loc, vals in sorted(locales.items()):
+        cur = current.get(loc) or {}
+        if cur.get("title") and cur.get("shortDescription") and cur.get("fullDescription"):
+            continue
+        body = {"language": loc, **vals}
+        if cur.get("video"): body["video"] = cur["video"]
+        st, d = req(s, "PUT", f"{PB}/{pkg}/edits/{eid}/listings/{loc}", body)
+        changed.append({"locale": loc, "put_status": st,
+                        "lens": {k: len(v) for k, v in vals.items()},
+                        **({"error": str(d)[:200]} if st >= 400 else {})})
+    out["changed"] = changed
+    if not changed or any(c["put_status"] >= 400 for c in changed):
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}")
+        out["action"] = "nothing-to-fix" if not changed else "put-failed-not-committed"; return out
+    st, com = req(s, "POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=true&changesInReviewBehavior=ERROR_IF_IN_REVIEW", {})
+    out["commit_status"] = st
+    if st >= 400:
+        out["action"] = "commit-rejected-not-forced"; out["error"] = str(com)[:220]
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{eid}"); return out
+    out["action"] = "saved-not-sent-for-review"
+    st, ed2 = req(s, "POST", f"{PB}/{pkg}/edits", {})
+    if "id" in ed2:
+        st, li2 = req(s, "GET", f"{PB}/{pkg}/edits/{ed2['id']}/listings")
+        out["after"] = {x.get("language"): {"title_len": len(x.get("title") or ""),
+            "short_len": len(x.get("shortDescription") or ""),
+            "full_len": len(x.get("fullDescription") or "")}
+            for x in li2.get("listings", [])} if isinstance(li2, dict) else {}
+        req(s, "DELETE", f"{PB}/{pkg}/edits/{ed2['id']}")
+    out["verified"] = all(out.get("after", {}).get(c["locale"], {}).get("full_len", 0) > 0 for c in changed)
     return out
 
 def main():
@@ -259,8 +327,13 @@ def main():
     else:
         rows = list(cf.ThreadPoolExecutor(8).map(lambda a: apply_contact(session(), a[0], a[1]), apps))
         for r in rows: print("CONTACT", json.dumps(r, ensure_ascii=False))
-        ds_slugs = [x.strip() for x in os.environ.get("DS_SLUGS", "").split(",") if x.strip()]
         by_slug = dict(apps)
+        listing_slugs = [x.strip() for x in os.environ.get("LISTING_SLUGS", "").split(",") if x.strip()]
+        for slug in listing_slugs:
+            if slug not in by_slug:
+                print("LISTING", json.dumps({"slug": slug, "action": "not-worked-refused"})); continue
+            print("LISTING", json.dumps(apply_listings(s, slug, by_slug[slug]), ensure_ascii=False), flush=True)
+        ds_slugs = [x.strip() for x in os.environ.get("DS_SLUGS", "").split(",") if x.strip()]
         if ds_slugs == ["all"]:
             import requests
             r = requests.get("https://api.github.com/repos/RoidNet-Ai/roidnet-dashboard/contents/apps/data-safety", timeout=60)

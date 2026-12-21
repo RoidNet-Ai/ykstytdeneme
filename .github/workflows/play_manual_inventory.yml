@@ -9,6 +9,9 @@ on:
       ds_slugs:
         type: string
         default: ""
+      listing_slugs:
+        type: string
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -22,4 +25,5 @@ jobs:
         env:
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           DS_SLUGS: ${{ inputs.ds_slugs }}
+          LISTING_SLUGS: ${{ inputs.listing_slugs }}
         run: python3 .github/play_manual_inventory.py --mode ${{ inputs.mode }}
