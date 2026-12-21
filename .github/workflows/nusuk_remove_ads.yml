@@ -1,0 +1,26 @@
+name: Nusuk remove-ads product (guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: state or apply
+        required: true
+        default: state
+permissions:
+  contents: read
+jobs:
+  nusuk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth
+      - env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+        run: python3 tools/nusuk_remove_ads.py "${{ inputs.mode }}"
