@@ -432,21 +432,23 @@ def asc_read(asc):
             la = l["attributes"]
             log("ASC_INFO_LOC", la.get("locale"), repr(la.get("name")),
                 "subtitle", repr(la.get("subtitle")), "privacy", la.get("privacyPolicyUrl"))
-    st, d = asc.call("GET", f"/v2/appAvailabilities/{aid}?include=territoryAvailabilities&limit[territoryAvailabilities]=200",
-                     quiet=True)
-    inc = d.get("included") or []
-    log("ASC_APP_AVAILABILITY", st, "territories_included", len(inc),
-        "available_true", sum(1 for i in inc if (i.get("attributes") or {}).get("available")),
+    st, d = asc.call("GET", f"/v2/appAvailabilities/{aid}", quiet=True)
+    terr_avail = asc.all(f"/v2/appAvailabilities/{aid}/territoryAvailabilities?limit=200") if st < 400 else []
+    log("ASC_APP_AVAILABILITY", st, "territories", len(terr_avail),
+        "available_true", sum(1 for i in terr_avail if (i.get("attributes") or {}).get("available")),
         "availableInNew", ((d.get("data") or {}).get("attributes") or {}).get("availableInNewTerritories"))
     iaps = {}
     for x in asc.all(f"/v1/apps/{aid}/inAppPurchasesV2?limit=50"):
         a = x["attributes"]; iid = x["id"]
         locs = asc.all(f"/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations?limit=50")
         vers = asc.all(f"/v2/inAppPurchases/{iid}/versions?limit=10")
-        st, avail = asc.call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability"
-                                    "?include=availableTerritories&limit[availableTerritories]=200",
+        st, avail = asc.call("GET", f"/v2/inAppPurchases/{iid}/inAppPurchaseAvailability",
                              quiet=True)
-        avail_terr = len(avail.get("included") or [])
+        avail_terr = 0
+        if avail.get("data"):
+            avail_terr = len(asc.all(
+                f"/v1/inAppPurchaseAvailabilities/{avail['data']['id']}"
+                "/availableTerritories?limit=200"))
         st2, shot = asc.call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot", quiet=True)
         shot_data = shot.get("data")
         shot_state = ((shot_data or {}).get("attributes") or {}).get("assetDeliveryState")
@@ -712,7 +714,7 @@ def rc_section():
         if prod is None:
             st, data = rc_call("POST", f"/projects/{RC_PROJECT}/products",
                                {"store_identifier": sid, "app_id": app["id"],
-                                "type": "non_consumable",
+                                "type": "one_time" if store_type == "play_store" else "non_consumable",
                                 "display_name": IAP_NAMES[suf]["en-US"][0]})
             log("RC_PRODUCT_CREATE", store_type, sid, st)
             if st >= 400:
