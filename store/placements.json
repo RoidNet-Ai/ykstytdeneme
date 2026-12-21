@@ -24,14 +24,14 @@
    "title_font": "/tmp/yk/assets/fonts/almarai/Almarai-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/almarai/Almarai-Regular.ttf",
    "shots": [
-    "store/captures/ar/05_quiz_question.png",
-    "store/captures/ar/06_quiz_wrong_explained.png",
-    "store/captures/ar/07_quiz_math_correct.png"
+    "store/captures/ar/08_results.png",
+    "store/captures/ar/04_stats.png",
+    "store/captures/ar/09_plan.png"
    ],
    "labels": [
-    "سؤال وجواب",
-    "سبب الخطأ",
-    "حل خطوة بخطوة"
+    "النتيجة",
+    "الإحصاءات",
+    "خطة الدراسة"
    ],
    "out_header": "ar-SA/designed/header-3840x1646.png",
    "out_search": "ar-SA/designed/search-3840x2560.png"
@@ -43,14 +43,14 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "store/captures/en/05_quiz_question.png",
-    "store/captures/en/06_quiz_wrong_explained.png",
-    "store/captures/en/07_quiz_math_correct.png"
+    "store/captures/en/08_results.png",
+    "store/captures/en/04_stats.png",
+    "store/captures/en/09_plan.png"
    ],
    "labels": [
-    "Question & answer",
-    "Why you were wrong",
-    "Step-by-step"
+    "Result",
+    "Statistics",
+    "Study plan"
    ],
    "out_header": "en-US/designed/header-3840x1646.png",
    "out_search": "en-US/designed/search-3840x2560.png"
@@ -62,14 +62,14 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "store/captures/tr/05_quiz_question.png",
-    "store/captures/tr/06_quiz_wrong_explained.png",
-    "store/captures/tr/07_quiz_math_correct.png"
+    "store/captures/tr/08_results.png",
+    "store/captures/tr/04_stats.png",
+    "store/captures/tr/09_plan.png"
    ],
    "labels": [
-    "Soru ve cevap",
-    "Yanlışın nedeni",
-    "Adım adım çözüm"
+    "Sonuç",
+    "İstatistik",
+    "Ders planı"
    ],
    "out_header": "tr-TR/designed/header-3840x1646.png",
    "out_search": "tr-TR/designed/search-3840x2560.png"
