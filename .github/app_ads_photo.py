@@ -56,6 +56,17 @@ for url in ("https://roidnet.com/app-ads.txt", "https://www.roidnet.com/app-ads.
     for ln in lines[:10]:
         print("APPADS_LINE", ln)
 
+
+# ---- 1b. Crawler access: robots + Google user agents ----
+for ua in ("Mediapartners-Google", "Googlebot/2.1 (+http://www.google.com/bot.html)"):
+    s, d, final = http("GET", "https://roidnet.com/app-ads.txt", {"User-Agent": ua})
+    raw = d.get("raw", "") if isinstance(d, dict) else ""
+    print("APPADS_UA", ua.split("/")[0], "status", s, "pub_line", PUB_LINE in raw)
+s, d, final = http("GET", "https://roidnet.com/robots.txt", {"User-Agent": "Mediapartners-Google"})
+raw = d.get("raw", "") if isinstance(d, dict) else ""
+print("ROBOTS status", s, "final", final, "blocks_app_ads", "app-ads" in raw.lower())
+print("ROBOTS_BODY", raw[:300].replace("\n", " | "))
+
 # ---- 2. Public store page (what AdMob crawler sees) ----
 s, d, _ = http("GET", f"https://itunes.apple.com/lookup?id={APP_ID}&country=us")
 res = (d.get("results") or [{}])[0] if isinstance(d, dict) else {}
