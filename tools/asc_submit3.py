@@ -114,6 +114,12 @@ for bundle in APPS:
             shots = getall(f"/v1/appScreenshotSets/{sset['id']}/appScreenshots", **{'limit': 50})
             complete = sum(1 for s in shots
                            if ((s['attributes'].get('assetDeliveryState') or {}).get('state') == 'COMPLETE'))
+            for s in shots:
+                ads = s['attributes'].get('assetDeliveryState') or {}
+                if ads.get('state') != 'COMPLETE':
+                    print(' SHOT_NOT_COMPLETE', locale, sset['attributes'].get('screenshotDisplayType'),
+                          s['id'], json.dumps(ads)[:800], s['attributes'].get('fileName'),
+                          s['attributes'].get('fileSize'))
             summary.append(f"{sset['attributes'].get('screenshotDisplayType')}:{complete}/{len(shots)}")
         print('LOC', locale, 'desc_len=', len(loc['attributes'].get('description') or ''),
               'shots=', summary)
@@ -181,7 +187,7 @@ for bundle in APPS:
     print('EXISTING_ITEMS', [(i['id'], (i.get('relationships') or {}).keys()) for i in existing])
     for kind, rid, label in items:
         st, d = rel_item(sub_id, kind, rid)
-        print('ADD_ITEM', kind, label, rid, '->', st)
+        print('ADD_ITEM', kind, label, rid, '->', st, json.dumps(d)[:1200] if st >= 300 else '')
     st, d = call('PATCH', f'/v1/reviewSubmissions/{sub_id}',
                  {'data': {'type': 'reviewSubmissions', 'id': sub_id,
                            'attributes': {'submitted': True}}})
