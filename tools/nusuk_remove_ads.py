@@ -74,9 +74,9 @@ def apple_apply(asc, info):
     iid = entry["obj"]["id"]
     have = {l["attributes"].get("locale") for l in entry["locs"]}
     want = {"ar-SA": ("إزالة الإعلانات مدى الحياة",
-                      "ادفع مرة واحدة وتختفي كل الإعلانات للأبد. كل المحتوى مفتوح للجميع."),
+                      "تختفي كل الإعلانات للأبد، والمحتوى مفتوح للجميع."),
             "en-US": ("Remove Ads for Life",
-                      "Pay once and all ads disappear forever. All content stays open to everyone.")}
+                      "All ads disappear forever. Content stays open.")}
     if any(loc not in have for loc in want):
         vers = []
         for _ in range(6):
