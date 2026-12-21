@@ -57,12 +57,13 @@ def apple_apply(asc, info):
     pid = F.play_pid(PKG, SUF)
     entry = info["iaps"].get(pid)
     if entry is None:
-        st, data = asc.call("POST", f"/v1/apps/{info['id']}/inAppPurchasesV2",
+        st, data = asc.call("POST", "/v2/inAppPurchases",
                             {"data": {"type": "inAppPurchases", "attributes": {
                                 "name": "Remove Ads Lifetime",
                                 "productId": pid,
                                 "inAppPurchaseType": "NON_CONSUMABLE",
-                                "reviewNote": "One-time purchase that removes all ads forever. All Hajj and Umrah content is fully free for everyone; nothing is locked. No account needed. RevenueCat validates purchase and restore. The remove-ads entry is in Settings and on the home screen."}}})
+                                "reviewNote": "One-time purchase that removes all ads forever. All Hajj and Umrah content is fully free for everyone; nothing is locked. No account needed. RevenueCat validates purchase and restore. The remove-ads entry is in Settings and on the home screen."},
+                                "relationships": {"app": {"data": {"type": "apps", "id": info["id"]}}}}})
         F.log("ASC_CREATE_IAP", pid, st)
         if st >= 400:
             return
@@ -178,7 +179,7 @@ def rc_apply():
     offerings = {o.get("lookup_key"): o for o in F.rc_items(f"/projects/{proj_id}/offerings?limit=100")}
     if "default" not in offerings:
         st, off = F.rc_call("POST", f"/projects/{proj_id}/offerings",
-                            {"lookup_key": "default", "display_name": "Default", "is_current": True})
+                            {"lookup_key": "default", "display_name": "Default"})
         F.log("RC_OFFERING_CREATE", st)
         if st < 400:
             offerings["default"] = off
@@ -223,6 +224,15 @@ def rc_apply():
             body = {k: v for k, v in body.items() if v}
             st, _ = F.rc_call("POST", f"/projects/{proj_id}/apps/{app['id']}", {"app_store": body})
             F.log("RC_CREDENTIALS_IOS_PUSH", st)
+    for typ, app in by_type.items():
+        for suffix in ("public_api_keys", "api_keys"):
+            st, data = F.rc_call("GET", f"/projects/{proj_id}/apps/{app['id']}/{suffix}")
+            F.log("RC_KEYS_ENDPOINT", typ, suffix, st,
+                  [sorted(i.keys()) for i in data.get("items", [])] if isinstance(data, dict) else type(data).__name__)
+            for i in (data.get("items") or []) if isinstance(data, dict) else []:
+                for k in ("key", "api_key", "public_api_key", "value"):
+                    if i.get(k):
+                        F.log("RC_PUBLIC_KEY", typ, i[k])
     apps2 = F.rc_items(f"/projects/{proj_id}/apps?limit=100")
     for a in apps2:
         F.log("RC_APP_KEYS", a.get("type"), sorted(a.keys()))
