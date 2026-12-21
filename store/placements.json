@@ -24,17 +24,17 @@
    "title_font": "/tmp/yk/assets/fonts/almarai/Almarai-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/almarai/Almarai-Regular.ttf",
    "shots": [
-    "fastlane/metadata/android/ar/images/phoneScreenshots/01.png",
-    "fastlane/metadata/android/ar/images/phoneScreenshots/02.png",
-    "fastlane/metadata/android/ar/images/phoneScreenshots/03.png"
+    "store/captures/ar/02_topics.png",
+    "store/captures/ar/06_quiz_wrong_explained.png",
+    "store/captures/ar/07_quiz_math_correct.png"
    ],
    "labels": [
     "بنك الأسئلة",
     "سبب الخطأ",
     "حل خطوة بخطوة"
    ],
-   "out_header": "ar-SA",
-   "out_search": "ar-SA"
+   "out_header": "ar-SA/designed/header-3840x1646.png",
+   "out_search": "ar-SA/designed/search-3840x2560.png"
   },
   {
    "rtl": false,
@@ -43,17 +43,17 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
-    "fastlane/metadata/android/en-US/images/phoneScreenshots/02.png",
-    "fastlane/metadata/android/en-US/images/phoneScreenshots/03.png"
+    "store/captures/en/02_topics.png",
+    "store/captures/en/06_quiz_wrong_explained.png",
+    "store/captures/en/07_quiz_math_correct.png"
    ],
    "labels": [
     "Question bank",
     "Why you were wrong",
     "Step-by-step"
    ],
-   "out_header": "en-US",
-   "out_search": "en-US"
+   "out_header": "en-US/designed/header-3840x1646.png",
+   "out_search": "en-US/designed/search-3840x2560.png"
   },
   {
    "rtl": false,
@@ -62,17 +62,17 @@
    "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
    "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
    "shots": [
-    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/01.png",
-    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/02.png",
-    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/03.png"
+    "store/captures/tr/02_topics.png",
+    "store/captures/tr/06_quiz_wrong_explained.png",
+    "store/captures/tr/07_quiz_math_correct.png"
    ],
    "labels": [
     "Soru bankası",
     "Yanlışın nedeni",
     "Adım adım çözüm"
    ],
-   "out_header": "tr-TR",
-   "out_search": "tr-TR"
+   "out_header": "tr-TR/designed/header-3840x1646.png",
+   "out_search": "tr-TR/designed/search-3840x2560.png"
   }
  ],
  "title_font": "assets/fonts/…"
