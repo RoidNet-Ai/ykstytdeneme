@@ -1,0 +1,79 @@
+{
+ "scale": 1,
+ "bg": [
+  251,
+  247,
+  240
+ ],
+ "ink": [
+  26,
+  26,
+  32
+ ],
+ "accent": [
+  245,
+  158,
+  11
+ ],
+ "out": "fastlane/screenshots",
+ "langs": [
+  {
+   "rtl": true,
+   "title": "YKS TYT: اختبارات وبنك أسئلة",
+   "sub": "بنك أسئلة كامل بحلول مشروحة واختبارات مصغرة",
+   "title_font": "/tmp/yk/assets/fonts/almarai/Almarai-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/almarai/Almarai-Regular.ttf",
+   "shots": [
+    "fastlane/metadata/android/ar/images/phoneScreenshots/01.png",
+    "fastlane/metadata/android/ar/images/phoneScreenshots/02.png",
+    "fastlane/metadata/android/ar/images/phoneScreenshots/03.png"
+   ],
+   "labels": [
+    "بنك الأسئلة",
+    "سبب الخطأ",
+    "حل خطوة بخطوة"
+   ],
+   "out_header": "ar-SA",
+   "out_search": "ar-SA"
+  },
+  {
+   "rtl": false,
+   "title": "YKS TYT Quiz & Mock Exams",
+   "sub": "Question bank, explained solutions, mini mock exams",
+   "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
+   "shots": [
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/02.png",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/03.png"
+   ],
+   "labels": [
+    "Question bank",
+    "Why you were wrong",
+    "Step-by-step"
+   ],
+   "out_header": "en-US",
+   "out_search": "en-US"
+  },
+  {
+   "rtl": false,
+   "title": "YKS TYT Deneme: Soru Bankası",
+   "sub": "Soru bankası, açıklamalı çözüm, mini deneme",
+   "title_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Bold.ttf",
+   "sub_font": "/tmp/yk/assets/fonts/ptsans/PTSans-Regular.ttf",
+   "shots": [
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/01.png",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/02.png",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/03.png"
+   ],
+   "labels": [
+    "Soru bankası",
+    "Yanlışın nedeni",
+    "Adım adım çözüm"
+   ],
+   "out_header": "tr-TR",
+   "out_search": "tr-TR"
+  }
+ ],
+ "title_font": "assets/fonts/…"
+}
