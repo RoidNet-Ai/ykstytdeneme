@@ -12,6 +12,9 @@ on:
       force:
         type: boolean
         default: false
+      submit_assets:
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -71,4 +74,5 @@ jobs:
           ARGS=""
           if [ "${{ inputs.probe }}" = "true" ]; then ARGS="$ARGS --probe"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ inputs.submit_assets }}" = "true" ]; then ARGS="$ARGS --submit-assets"; fi
           python3 tools/asc_creative_generic.py $ARGS
