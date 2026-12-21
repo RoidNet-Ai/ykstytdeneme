@@ -5,7 +5,7 @@ order is send ready versions immediately, MANUAL release).
 Apps guarded to exact bundle IDs. Combined submission: version + IAP
 versions + subscription versions + subscription group versions that are
 not APPROVED. Prints ASC errors verbatim. No certificates touched."""
-import os, sys, time, json
+import os, sys, time, json, hashlib
 import jwt, requests
 
 MODE = os.environ.get('MODE', 'inspect')
@@ -121,6 +121,57 @@ for bundle in APPS:
                           s['id'], json.dumps(ads)[:800], s['attributes'].get('fileName'),
                           s['attributes'].get('fileSize'))
             summary.append(f"{sset['attributes'].get('screenshotDisplayType')}:{complete}/{len(shots)}")
+            # Stuck-processing screenshot repair (2026-12-21): sleepresetcoach
+            # en-US APP_IPHONE_61 01.png sat UPLOAD_COMPLETE and blocked the
+            # version add (ASSET_IN_POST_PROCESSING). Delete the stuck asset,
+            # re-upload the same designed image from its public repo, restore
+            # order, wait for COMPLETE. Guarded to this exact bundle/locale/set.
+            if (MODE == 'submit' and bundle == 'com.roidnet.sleepresetcoach'
+                    and locale == 'en-US'
+                    and sset['attributes'].get('screenshotDisplayType') == 'APP_IPHONE_61'):
+                for s in list(shots):
+                    ads = s['attributes'].get('assetDeliveryState') or {}
+                    if ads.get('state') == 'COMPLETE':
+                        continue
+                    fname = s['attributes'].get('fileName') or '01.png'
+                    url = ('https://raw.githubusercontent.com/RoidNet-Ai/sleepresetcoach'
+                           '/main/fastlane/screenshots/en-US/designed-1179x2556/' + fname)
+                    img = requests.get(url, timeout=120).content
+                    print('SHOTFIX download', url, len(img))
+                    order = [x['id'] for x in shots]
+                    st, _ = call('DELETE', f"/v1/appScreenshots/{s['id']}")
+                    print('SHOTFIX delete stuck', s['id'], st)
+                    st, d = call('POST', '/v1/appScreenshots', {'data': {
+                        'type': 'appScreenshots',
+                        'attributes': {'fileName': fname, 'fileSize': len(img)},
+                        'relationships': {'appScreenshotSet': {'data': {
+                            'type': 'appScreenshotSets', 'id': sset['id']}}}}})
+                    if st >= 300:
+                        print('SHOTFIX create failed'); continue
+                    nid = d['data']['id']
+                    for op in d['data']['attributes'].get('uploadOperations') or []:
+                        hdrs = {h['name']: h['value'] for h in op.get('requestHeaders') or []}
+                        chunk = img[op['offset']:op['offset'] + op['length']]
+                        r = requests.request(op['method'], op['url'], headers=hdrs,
+                                             data=chunk, timeout=300)
+                        print('SHOTFIX upload part', op['offset'], op['length'], r.status_code)
+                    st, d = call('PATCH', f'/v1/appScreenshots/{nid}', {'data': {
+                        'type': 'appScreenshots', 'id': nid,
+                        'attributes': {'uploaded': True,
+                                       'sourceFileChecksum': hashlib.md5(img).hexdigest()}}})
+                    print('SHOTFIX commit', nid, st)
+                    new_order = [nid if x == s['id'] else x for x in order]
+                    st, _ = call('PATCH', f"/v1/appScreenshotSets/{sset['id']}/relationships/appScreenshots",
+                                 {'data': [{'type': 'appScreenshots', 'id': x} for x in new_order]})
+                    print('SHOTFIX reorder', st, new_order)
+                    for i in range(24):
+                        time.sleep(15)
+                        st, d = call('GET', f'/v1/appScreenshots/{nid}')
+                        state = ((d.get('data') or {}).get('attributes') or {}).get(
+                            'assetDeliveryState', {}).get('state')
+                        print('SHOTFIX poll', i, state)
+                        if state == 'COMPLETE':
+                            break
         print('LOC', locale, 'desc_len=', len(loc['attributes'].get('description') or ''),
               'shots=', summary)
     items = [('appStoreVersion', ver['id'], va.get('versionString'))]
