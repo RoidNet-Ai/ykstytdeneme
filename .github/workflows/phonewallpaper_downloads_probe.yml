@@ -1,0 +1,94 @@
+name: phonewallpaper downloads probe (read-only)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      VENDOR: "91129713"
+      PKG: com.roidnet.phonewallpaper
+      APPLE_ID: "6447482174"
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth pyjwt cryptography requests
+      - name: Play installs reports + Apple sales units (read-only)
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_SA_JSON2: ${{ secrets.FIREBASE_SA_JSON }}
+          PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          cat > /tmp/probe.py <<'PY'
+          import collections, csv, gzip, io, json, os, time, urllib.parse
+          from datetime import date, timedelta
+          import requests
+          PKG=os.environ['PKG']; AID=os.environ['APPLE_ID']
+          assert PKG=='com.roidnet.phonewallpaper' and AID=='6447482174'
+          # ---- Google Play installs reports bucket ----
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request as GReq
+          buckets=[]
+          for b in [os.environ.get('PLAY_REPORTS_BUCKET'),'pubsite_prod_4902784816999063741','pubsite_prod_7938101893388220242']:
+              if b and b not in buckets: buckets.append(b)
+          for label,raw in [('GOOGLE_PLAY_SERVICE_ACCOUNT_JSON',os.environ.get('PLAY_SA_JSON')),('FIREBASE_SA_JSON',os.environ.get('PLAY_SA_JSON2'))]:
+              if not raw: print('PLAY_SA',label,'missing'); continue
+              try:
+                  creds=service_account.Credentials.from_service_account_info(json.loads(raw),scopes=['https://www.googleapis.com/auth/devstorage.read_only'])
+                  creds.refresh(GReq()); H={'Authorization':'Bearer '+creds.token}
+              except Exception as e:
+                  print('PLAY_SA',label,'auth_fail',type(e).__name__,str(e)[:200]); continue
+              for bucket in buckets:
+                  prefix=urllib.parse.quote(f'stats/installs/installs_{PKG}_',safe='')
+                  r=requests.get(f'https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}&maxResults=100',headers=H,timeout=120)
+                  items=r.json().get('items',[]) if r.status_code==200 else []
+                  print('PLAY_BUCKET',label,bucket,'status',r.status_code,'items',len(items))
+                  for it in items: print('PLAY_FILE',it['name'],it.get('size'),it.get('updated'))
+                  for it in items:
+                      name=it['name']
+                      if not (name.endswith('_overview.csv') or name.endswith('_app_version.csv')): continue
+                      if not any(m in name for m in ('_202611_','_202612_')): continue
+                      rr=requests.get(f"https://storage.googleapis.com/storage/v1/b/{bucket}/o/{urllib.parse.quote(name,safe='')}?alt=media",headers=H,timeout=120)
+                      print('PLAY_CSV',name,'status',rr.status_code,'bytes',len(rr.content))
+                      if rr.status_code!=200: continue
+                      text=None
+                      for enc in ('utf-16','utf-8-sig'):
+                          try: text=rr.content.decode(enc); break
+                          except Exception: pass
+                      rows=list(csv.DictReader(io.StringIO(text or '')))
+                      print('PLAY_COLS',list(rows[0].keys()) if rows else [])
+                      if name.endswith('_overview.csv'):
+                          for row in rows:
+                              print('PLAY_DAY',row.get('Date'),'dev_installs',row.get('Daily Device Installs'),'dev_uninstalls',row.get('Daily Device Uninstalls'),'dev_upgrades',row.get('Daily Device Upgrades'),'active_devices',row.get('Active Device Installs'),'total_users',row.get('Total User Installs'),'daily_users',row.get('Daily User Installs'))
+                      else:
+                          agg=collections.Counter()
+                          for row in rows:
+                              agg[(row.get('Date'),row.get('App Version Code'))]+=int(float(row.get('Daily Device Installs') or 0))
+                          for (d,vc),v in sorted(agg.items()):
+                              if v: print('PLAY_DAY_VERSION',d,vc,v)
+          # ---- Apple sales reports (units) ----
+          import jwt
+          def tok():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'},os.environ['ASC_KEY_P8'].strip(),algorithm='ES256',headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          end=date(2026,12,21); start=date(2026,11,22)
+          day=start
+          while day<=end:
+              q=urllib.parse.urlencode({'filter[frequency]':'DAILY','filter[reportDate]':str(day),'filter[reportSubType]':'SUMMARY','filter[reportType]':'SALES','filter[vendorNumber]':os.environ['VENDOR']})
+              r=requests.get(f'https://api.appstoreconnect.apple.com/v1/salesReports?{q}',headers={'Authorization':'Bearer '+tok(),'Accept':'application/a-gzip'},timeout=120)
+              if r.status_code!=200:
+                  print('APPLE_DAY',day,'status',r.status_code); day+=timedelta(days=1); continue
+              text=gzip.decompress(r.content).decode('utf-8','replace')
+              agg=collections.Counter(); titles=set()
+              for row in csv.DictReader(io.StringIO(text),delimiter='\t'):
+                  if str(row.get('Apple Identifier') or '')!=AID: continue
+                  agg[row.get('Product Type Identifier')]+=int(float(row.get('Units') or 0))
+                  titles.add(row.get('Title'))
+              print('APPLE_DAY',day,'status',200,'units_by_type',dict(agg),'titles',sorted(t for t in titles if t))
+              day+=timedelta(days=1)
+          print('PROBE_DONE')
+          PY
+          python3 /tmp/probe.py
