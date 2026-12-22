@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Inspect / submit three Apple apps for review (Muhammad completed his
 manual App Privacy / medical-device steps 2026-12-21 14:46 and standing
-order is send ready versions immediately, MANUAL release).
+order is send ready versions immediately, automatic release after approval; releaseType is never MANUAL (rule of 2026-12-21).
 Apps guarded to exact bundle IDs. Combined submission: version + IAP
 versions + subscription versions + subscription group versions that are
 not APPROVED. Prints ASC errors verbatim. No certificates touched."""
@@ -211,11 +211,11 @@ for bundle in APPS:
     print('ITEMS_TO_SUBMIT', items)
     if MODE != 'submit':
         results[bundle] = 'inspected'; continue
-    if va.get('releaseType') != 'MANUAL':
-        print('FIX releaseType -> MANUAL (was', va.get('releaseType'), ')')
+    if va.get('releaseType') != 'AFTER_APPROVAL':
+        print('FIX releaseType -> AFTER_APPROVAL (was', va.get('releaseType'), ')')
         st, _ = call('PATCH', f"/v1/appStoreVersions/{ver['id']}",
                      {'data': {'type': 'appStoreVersions', 'id': ver['id'],
-                               'attributes': {'releaseType': 'MANUAL'}}})
+                               'attributes': {'releaseType': 'AFTER_APPROVAL'}}})
         if st >= 300:
             results[bundle] = 'releaseType-patch-failed'; continue
     drafts = [s for s in subs if s['attributes'].get('state') == 'READY_FOR_REVIEW']
