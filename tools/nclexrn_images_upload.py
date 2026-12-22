@@ -186,6 +186,12 @@ def play(probe):
     print("VALIDATE", st, d if st != 200 else "", flush=True); assert st == 200, d
     st, d = call("POST", f"{API}/edits/{eid}:commit?changesNotSentForReview=true", {})
     print("COMMIT_NOT_SENT", st, d if st != 200 else d.get("id"), flush=True)
+    if st != 200 and "sent for review automatically" in str(d):
+        # Upload-only order: committing would send for review, so discard edit.
+        st2, _ = call("DELETE", f"{API}/edits/{eid}")
+        print("PLAY_COMMIT_BLOCKED_AUTO_SEND edit_deleted", st2, flush=True)
+        print("PLAY_RESULT NOT_COMMITTED_AUTO_SEND", flush=True)
+        return
     assert st == 200, d
     st, edit2 = call("POST", API + "/edits", {}); assert st == 200, edit2
     eid2 = edit2["id"]; ok = True
