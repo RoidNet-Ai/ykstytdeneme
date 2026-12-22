@@ -51,7 +51,7 @@ def upload(c,lib,path):
         time.sleep(10)
     return iid,state
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--probe",action="store_true"); ap.add_argument("--force",action="store_true"); ap.add_argument("--submit-assets",action="store_true"); ap.add_argument("--upload-only",action="store_true"); ap.add_argument("--slots",default="both"); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument("--probe",action="store_true"); ap.add_argument("--force",action="store_true"); ap.add_argument("--submit-assets",action="store_true"); ap.add_argument("--upload-only",action="store_true"); ap.add_argument("--reuse-approved",action="store_true"); ap.add_argument("--slots",default="both"); a=ap.parse_args()
     bundle=os.environ["BUNDLE_ID"]
     assert bundle.startswith("com.roidnet."), f"not our app: {bundle}"
     amap=json.loads(os.environ["ASSET_MAP"]); c=C()
@@ -66,8 +66,10 @@ def main():
     locs={l["attributes"]["locale"]:l["id"] for l in c.all(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations",limit=50)}
     say("locales",", ".join(sorted(locs)))
     lib=c.call("GET",f"/v1/apps/{app}/assetLibrary")["data"]["id"]; say("library",lib)
+    lib_imgs=[]
     try:
-        for im in c.all(f"/v1/appAssetLibraries/{lib}/images",limit=100):
+        lib_imgs=c.all(f"/v1/appAssetLibraries/{lib}/images",limit=100)
+        for im in lib_imgs:
             at=im["attributes"]; say("libimg",f"{im['id']} {at.get('fileName')} {at.get('width')}x{at.get('height')} state={at.get('state')} cat={at.get('category')}")
     except RuntimeError as e: say("probe",f"library images {e}")
     if a.submit_assets:
@@ -108,7 +110,15 @@ def main():
             if ptype in existing and not a.force and not a.upload_only:
                 say("exists",f"{locale} {ptype} {existing[ptype]['id']}"); continue
             if not os.path.exists(path): say("missing",path); failures+=1; continue
-            iid,state=upload(c,lib,path)
+            if a.reuse_approved:
+                want=path.replace("/","_")
+                hits=[im for im in lib_imgs if im["attributes"].get("fileName")==want and im["attributes"].get("state")=="APPROVED" and im["attributes"].get("category")=="CREATIVE_ASSETS"]
+                if len(hits)!=1:
+                    say("blocked",f"{locale} {ptype} approved library match {want}: {len(hits)}"); failures+=1; continue
+                iid,state=hits[0]["id"],"APPROVED"
+                say("reuse",f"{locale} {ptype} image={iid} {want}")
+            else:
+                iid,state=upload(c,lib,path)
             if a.upload_only:
                 say("uploaded",f"{locale} {ptype} image={iid} state={state} (library only, placement after approval)"); continue
             if ptype in existing and a.force:
@@ -130,3 +140,4 @@ def main():
     say("result",f"failures={failures}")
     return 1 if failures else 0
 if __name__=="__main__": sys.exit(main())
+
