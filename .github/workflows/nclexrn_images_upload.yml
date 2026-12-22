@@ -22,7 +22,9 @@ jobs:
           repository: RoidNet-Ai/nclexrn
           ref: 'efbfe4fb6177563c6876795fc7efcdfdd358d919'
           path: art
-          sparse-checkout: store/art/emulator-2026-12-22
+          sparse-checkout: |
+            store/art/emulator-2026-12-22
+            fastlane/metadata/android/ar-SA
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
