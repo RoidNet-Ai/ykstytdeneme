@@ -32,6 +32,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet requests pyjwt cryptography google-auth
+      - name: Release type gate (releaseType must be AFTER_APPROVAL)
+        if: inputs.mode == 'submit'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          for b in com.roidnet.smallbusinessdeductions com.roidnet.sleepresetcoach com.roidnet.anxietytoolkit; do
+            python3 tools/ios/asc_release_type_gate.py "$b" "*" || exit 1
+          done
+
       - name: ASC ${{ inputs.mode }} three apps
         env:
           MODE: ${{ inputs.mode }}
