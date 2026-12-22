@@ -153,7 +153,16 @@ def play(probe):
     st, lst = call("GET", f"{API}/edits/{eid}/listings")
     langs = [i.get("language") for i in lst.get("listings") or []]
     print("LISTING_LANGS", langs, flush=True)
-    assert "ar" in langs and "en-US" in langs, langs
+    assert "en-US" in langs, langs
+    if "ar" not in langs:
+        base = "art/fastlane/metadata/android/ar-SA"
+        body = {"language": "ar",
+                "title": open(base + "/title.txt").read().strip(),
+                "shortDescription": open(base + "/short_description.txt").read().strip(),
+                "fullDescription": open(base + "/full_description.txt").read().strip()}
+        st, d = call("PUT", f"{API}/edits/{eid}/listings/ar", body)
+        print("CREATE_AR_LISTING", st, body["title"], d if st != 200 else "", flush=True)
+        assert st == 200, d
     for locale, lang, typ, rel, count, size in PLAY:
         st, d = call("GET", f"{API}/edits/{eid}/listings/{locale}/{typ}")
         print("BEFORE", locale, typ, st, "count", len(d.get("images") or []), flush=True)
