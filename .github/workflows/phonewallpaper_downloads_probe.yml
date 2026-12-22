@@ -42,8 +42,8 @@ jobs:
               except Exception as e:
                   print('PLAY_SA',label,'auth_fail',type(e).__name__,str(e)[:200]); continue
               for bucket in buckets:
-                  prefix=urllib.parse.quote(f'stats/installs/installs_{PKG}_',safe='')
-                  r=requests.get(f'https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}&maxResults=100',headers=H,timeout=120)
+                  prefix=urllib.parse.quote(f'stats/installs/installs_{PKG}_2026',safe='')
+                  r=requests.get(f'https://storage.googleapis.com/storage/v1/b/{bucket}/o?prefix={prefix}&maxResults=1000',headers=H,timeout=120)
                   items=r.json().get('items',[]) if r.status_code==200 else []
                   print('PLAY_BUCKET',label,bucket,'status',r.status_code,'items',len(items))
                   for it in items: print('PLAY_FILE',it['name'],it.get('size'),it.get('updated'))
