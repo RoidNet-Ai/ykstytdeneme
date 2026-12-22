@@ -5,6 +5,10 @@ on:
       probe:
         type: boolean
         default: true
+      stage:
+        type: choice
+        options: [all, play, header]
+        default: all
 permissions:
   contents: read
 jobs:
@@ -30,6 +34,7 @@ jobs:
           python-version: '3.12'
       - run: pip install --quiet pyjwt cryptography requests pillow google-auth
       - name: Upload Apple phone + Play phone/tablet/feature/icon (no submit)
+        if: inputs.stage != 'header' 
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
@@ -37,16 +42,17 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ inputs.probe }}" = "true" ]; then ARGS="--probe"; fi
+          if [ "${{ inputs.stage }}" = "play" ]; then ARGS="$ARGS --only play"; fi
           python3 tools/nclexrn_images_upload.py $ARGS
       - name: Upload+place Apple header/search (approved promotional)
-        if: inputs.probe == false
+        if: inputs.probe == false && inputs.stage != 'play'
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           BUNDLE_ID: com.roidnet.nclexrn
           ASSET_MAP: '{"en-GB":{"header":"art/store/art/emulator-2026-12-22/promotional/en/header.png","search":"art/store/art/emulator-2026-12-22/promotional/en/search.png"},"ar-SA":{"header":"art/store/art/emulator-2026-12-22/promotional/ar/header.png","search":"art/store/art/emulator-2026-12-22/promotional/ar/search.png"}}'
         run: python3 tools/asc_creative_generic.py --force
       - name: Probe Apple header/search placements
-        if: inputs.probe == true
+        if: inputs.probe == true && inputs.stage != 'play'
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           BUNDLE_ID: com.roidnet.nclexrn
