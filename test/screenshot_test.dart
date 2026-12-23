@@ -53,7 +53,7 @@ Future<void> _loadFonts() async {
 }
 
 Map<String, Object> _seed(QuestionBank bank, String lang) {
-  final now = DateTime.now();
+  final now = DateTime.utc(2026, 12, 21, 9, 30);
   final last = <String, bool>{};
   var i = 0;
   for (final q in bank.all) {
