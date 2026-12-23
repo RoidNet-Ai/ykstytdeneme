@@ -360,6 +360,7 @@ jobs:
         if: ${{ inputs.mode == 'apply' || inputs.mode == 'build' }}
         working-directory: pw
         run: |
+          set -o pipefail
           ls /Applications | grep -i xcode || true
           X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
           if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi

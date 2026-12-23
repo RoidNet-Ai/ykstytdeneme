@@ -80,6 +80,7 @@ jobs:
         id: build
         timeout-minutes: 50
         run: |
+          set -o pipefail
           flutter build ios --simulator --debug --no-codesign 2>&1 | tee build-debug.log
           APP=$(find build/ios/iphonesimulator -maxdepth 2 -name 'Runner.app' | head -1)
           echo "APP=$APP"
@@ -94,6 +95,7 @@ jobs:
       - name: Clean install and cold-launch three times per device
         timeout-minutes: 30
         run: |
+          set -o pipefail
           APP="${{ steps.build.outputs.app }}"
           BUNDLE="com.roidnet.pinkwallpaper"
           mkdir -p sim-out
