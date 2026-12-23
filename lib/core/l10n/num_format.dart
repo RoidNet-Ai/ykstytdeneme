@@ -23,5 +23,8 @@ String formatDayMonth(String lang, DateTime date) {
     'ar' => 'dd/MM',
     _ => 'dd.MM',
   };
-  return DateFormat(pattern).format(date);
+  // The locale is named rather than inherited: without it the digits follow
+  // Intl.defaultLocale, which nothing sets, so the day something sets it every
+  // date in the app changes digits with no commit that says so.
+  return DateFormat(pattern, _localeOf(lang)).format(date);
 }
