@@ -31,8 +31,10 @@ jobs:
         # The checker runs in its own workflow and keeps its result as an
         # artifact. Without it the collector has no verdicts to guard: it would
         # fall back to the last verdicts in the previous payload, all labelled
-        # stale. Only a successful run from the last 36 hours is used, so an old
-        # artifact is never passed off as a fresh look at the store pages. A
+        # stale. Only a successful run from the last 8 hours is used: the checker runs
+        # nightly at 23:20 UTC and this job at 02:40, so a genuine fresh look is about
+        # three hours old. The old 36-hour window let a verdict from the previous day
+        # through, and it was then stamped stale=false in the payload. A
         # missing artifact is not an error; the collector then carries the last
         # verdicts and says so.
         continue-on-error: true
@@ -42,14 +44,14 @@ jobs:
           mkdir -p store-pages
           gh run list --workflow omar2_store_pages.yml --status success --limit 20 \
             --json databaseId,createdAt \
-            --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 129600)][0].databaseId // empty' \
+            --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 28800)][0].databaseId // empty' \
             > run_id.txt
           if [ -s run_id.txt ]; then
             echo "store-page verdicts from run $(cat run_id.txt)"
             gh run download "$(cat run_id.txt)" -n omar2-store-pages -D store-pages || true
             ls -l store-pages || true
           else
-            echo "no successful store-page run in the last 36 hours; the collector carries the last verdicts"
+            echo "no successful store-page run in the last 8 hours; the collector carries the last verdicts"
           fi
       - name: Collect audit + money data
         env:

@@ -561,6 +561,11 @@ def play_for(app, H):
 # saw is kept and labelled stale, so the item stays open until a 200 clears it.
 STORE_PAGES_FILE = os.environ.get("OMAR2_STORE_PAGES") or "store_pages.json"
 STORE_PAGES_MIN_PASSES = 3
+# A verdict is only "fresh" when it was read recently. The checker runs nightly at
+# 23:20 UTC and the board builds about an hour later, so a fresh verdict is ~1-2h old
+# and a missed checker run shows up as ~24h. Anything older is a verdict from a
+# previous day: it is labelled stale instead of passed off as a fresh look.
+STORE_PAGES_MAX_AGE_H = 6
 
 
 def load_store_pages():
@@ -579,6 +584,20 @@ def load_store_pages():
     if int(summary.get("passes") or 0) < STORE_PAGES_MIN_PASSES:
         return None, "verdict_file_too_few_passes"
     return dict(apps=apps, summary=summary), None
+
+
+def _age_hours(read_at, now_at):
+    """Hours between two checker timestamps ("%Y-%m-%dT%H:%M:%S", UTC).
+
+    None when either stamp is missing or unparseable, so an unknown age is never
+    reported as a fresh read.
+    """
+    try:
+        a = time.mktime(time.strptime(read_at, "%Y-%m-%dT%H:%M:%S"))
+        b = time.mktime(time.strptime(now_at, "%Y-%m-%dT%H:%M:%S"))
+    except Exception:
+        return None
+    return round((b - a) / 3600.0, 1)
 
 
 def merge_store_pages(fresh, prev_pages):
@@ -608,6 +627,20 @@ def merge_store_pages(fresh, prev_pages):
         merged[pkg] = dict(rec, stale=False, source="fresh", read_at=fresh_at)
     if not merged:
         return None
+    # stale means "not from this build's own look", measured from the read time, not
+    # from the verdict merely being present in the artifact.
+    build_at = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+    for pkg, rec in merged.items():
+        age = _age_hours(rec.get("read_at") or "", build_at)
+        rec["age_hours"] = age
+        # carry "a 200 was once seen" forward: it separates a page that vanished
+        # from one that never existed, and the checker artifact is rebuilt from
+        # scratch on every run.
+        rec["ever_live"] = bool(rec.get("verdict") == "live"
+                                or (prev_apps.get(pkg) or {}).get("ever_live"))
+        if not rec.get("stale") and (age is None or age > STORE_PAGES_MAX_AGE_H):
+            rec["stale"] = True
+            rec["stale_reason"] = ("read_%sh_ago" % age) if age is not None else "read_time_unknown"
     gone = sorted(p for p, r in merged.items() if r.get("verdict") == "gone")
     unknown = sorted(p for p, r in merged.items() if r.get("verdict") not in ("gone", "live"))
     live = sorted(p for p, r in merged.items() if r.get("verdict") == "live")
@@ -623,46 +656,74 @@ def merge_store_pages(fresh, prev_pages):
 
 
 def store_page_finding(app, page):
-    """The item stays open until the store page answers 200.
+    """A 404 is only a finding when the app was published and is not visible now.
 
-    gone     every attempt answered 404: the page could not be seen, and the
-             console still calls the release published.
-    unknown  neither a 200 nor a clean run of 404s: the page could not be seen
-             or confirmed either.
-    live     a 200 was seen. Only this clears the item.
+    gone + never published   the page has never existed: "not launched yet",
+                             recorded quietly, never red. A draft app answers
+                             404 on its store page by design, and reddening that
+                             made sixteen unlaunched apps look like sixteen
+                             disappearances.
+    gone + published         the app is published in the console and its page
+                             answers 404: "vanished", red. This is the only 404
+                             worth an item.
+    unknown                  neither a 200 nor a clean run of 404s: still red.
+    live                     a 200 was seen. Only this clears the item.
+
+    Whether the app was ever published comes from its own release record in the
+    payload (play.state), never from a single fetch, and it is also satisfied by
+    a live verdict seen earlier (ever_live), so an app that is taken down stays
+    red even if the console later forgets its release.
     """
     if not page:
         return None
     verdict = page.get("verdict")
     if verdict == "live":
         return None
+    play = app.get("play") or {}
+    state = str(play.get("state") or "").lower()
+    published = state in ("completed", "production", "live") or bool(page.get("ever_live"))
     attempts = [a for a in (page.get("attempts") or []) if isinstance(a, dict)]
     statuses = [a.get("status") for a in attempts]
     regions = sorted({str(a.get("locale") or a.get("region") or "?") for a in attempts})
     stale = bool(page.get("stale"))
     read_at = page.get("read_at") or ""
+    age = page.get("age_hours")
     seen = ", ".join(str(s) for s in statuses) or "no attempt recorded"
     where = ", ".join(regions) or "the checked region"
+    when = read_at or "an unrecorded time"
+    if age is not None:
+        when = f"{when}, {age}h before this build"
+    evidence = dict(package=app.get("package"), verdict=verdict, statuses=statuses,
+                    regions=regions, attempts=len(attempts), stale=stale, read_at=read_at,
+                    age_hours=age, play_state=state or None, published=published)
+
+    if verdict == "gone" and not published:
+        return dict(id=f"{app['id']}:store_page_not_launched", kind="store_page_not_launched",
+                    severity="info", title="Not launched yet",
+                    detail=(f"Play console state is {state or 'no release record'}, so the store page "
+                            f"answering 404 ({seen} for {where}) is the expected answer, not a loss. "
+                            f"Read {when}. This becomes a finding only once a release is published and "
+                            "the page still does not answer 200."),
+                    rule="state: a store page exists once a release is published",
+                    owner="Musa/Muse", evidence=evidence, layer="quiet")
+
     if verdict == "gone":
-        title = "Could not see the store page"
-        detail = (f"Every one of {len(attempts)} checks answered 404 ({seen}) for {where}. "
-                  "The page could not be seen, which is not the same as fixed: the item stays "
-                  "open until a check answers 200.")
+        title = ("Store page vanished" if page.get("ever_live")
+                 else "Published app has no visible store page")
+        detail = (f"The app is published in the console ({state or 'no state recorded'}) and every one "
+                  f"of {len(attempts)} checks answered 404 ({seen}) for {where}. Read {when}. A published "
+                  "app whose page cannot be seen stays open until a check answers 200.")
     else:
         title = "Store page could not be verified"
-        detail = (f"The checks answered {seen} for {where}, so the page could be neither seen "
-                  "nor confirmed. The item stays open until a check answers 200.")
+        detail = (f"The checks answered {seen} for {where}, so the page could be neither seen nor "
+                  f"confirmed. Read {when}. The item stays open until a check answers 200.")
     if stale:
-        detail += (f" This is the last verdict we have, read {read_at or 'earlier'}; no fresh "
-                   "check covered this package in this run.")
+        detail += (" The verdict is older than one checker run, so no fresh check covered this package "
+                   "in this build.")
     return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
                 severity="high", title=title, detail=detail,
                 rule="compliance: a published app must have a store page that answers 200",
-                owner="Musa/Muse",
-                evidence=dict(package=app.get("package"), verdict=verdict, statuses=statuses,
-                              regions=regions, attempts=len(attempts), stale=stale,
-                              read_at=read_at),
-                layer="problem")
+                owner="Musa/Muse", evidence=evidence, layer="problem")
 
 
 # ---------------------------------------------------------------- RevenueCat
