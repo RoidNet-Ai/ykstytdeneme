@@ -1,7 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:yks_tyt_deneme/core/l10n/num_format.dart';
 
 void main() {
+  // A DateFormat built with a named locale needs that locale's data. The app
+  // gets it from MaterialApp's localizations; a bare test has to ask for it.
+  setUpAll(() async => initializeDateFormatting('en'));
+
   test('a trailing zero survives, with the language separator', () {
     expect(formatDecimal('tr', 13), '13,00');
     expect(formatDecimal('ar', 13), '13,00');
