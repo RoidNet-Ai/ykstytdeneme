@@ -19,6 +19,7 @@ jobs:
       - run: flutter pub get
       - name: Capture every language
         run: |
+          set -o pipefail
           set -e
           LANGS="$(bash tool/app_langs.sh)"
           echo "languages: $LANGS"
