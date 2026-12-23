@@ -26,5 +26,8 @@ String formatDayMonth(String lang, DateTime date) {
   // The locale is named rather than inherited: without it the digits follow
   // Intl.defaultLocale, which nothing sets, so the day something sets it every
   // date in the app changes digits with no commit that says so.
-  return DateFormat(pattern, _localeOf(lang)).format(date);
+  // 'en' explicitly: the pattern already carries the language's order, and
+  // only a locale whose data is loaded can be named here - a named 'tr' throws
+  // UninitializedLocaleData in a test that never calls initializeDateFormatting.
+  return DateFormat(pattern, 'en').format(date);
 }
