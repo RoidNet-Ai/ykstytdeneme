@@ -1,0 +1,37 @@
+name: Omar 2 board script tests
+
+# The test at .github/test_store_page_finding.py is the only thing standing between a
+# store-page verdict and a live failure sharing a severity again - which is exactly what
+# happened when two apps that answer 200 sat on the board for two days reading "no visible
+# store page" at severity high. A test that only runs when a person types the command is
+# right only on the day someone ran it.
+#
+# The path list is an allowlist, not a blocklist: it fires on a change to any collector
+# script or to this file, and it cannot fire on app source, docs or a workflow edit, because
+# none of those can change what the test asserts. App CI covers the rest.
+on:
+  push:
+    paths:
+      - '.github/*.py'
+      - '.github/workflows/omar2_board_tests.yml'
+  pull_request:
+    paths:
+      - '.github/*.py'
+      - '.github/workflows/omar2_board_tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: omar2-board-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  store-page-verdicts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Store-page verdicts - stale is quiet, fresh is red, live clears
+        run: python3 .github/test_store_page_finding.py
