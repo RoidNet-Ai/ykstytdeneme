@@ -140,7 +140,9 @@ void main() {
     addTearDown(tester.view.reset);
     final (store, bank) = (await tester.runAsync(() async {
       await _loadFonts();
-      final bank = await QuestionBank.load(_FileBundle());
+      // Pinned: the app permutes options per launch, and a golden has to be
+      // the same PNG twice or it cannot be compared.
+      final bank = await QuestionBank.load(_FileBundle(), 7);
       SharedPreferences.setMockInitialValues(_seed(bank, shotLang));
       return (ProgressStore(await SharedPreferences.getInstance()), bank);
     }))!;

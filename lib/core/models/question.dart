@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -47,6 +48,39 @@ class Question {
   final String explanation;
 
   static const letters = ['A', 'B', 'C', 'D', 'E'];
+
+  /// Options whose text points at another option keep their order, because
+  /// "hepsi" and "hicbiri" mean what they mean only where they were written.
+  static const _linked = [
+    'hepsi',
+    'hiçbiri',
+    'yukarıdaki',
+    'all of the above',
+    'none of the',
+    'both of the',
+    'neither of the',
+  ];
+
+  /// A copy with the options permuted by [rnd] and [answer] remapped to follow.
+  ///
+  /// The bank was shown in authored order, so any pattern among the wrong
+  /// options - a run of numbers, the answer always second - was visible on the
+  /// screen. A permutation per launch removes the pattern without touching the
+  /// question.
+  Question permuted(Random rnd) {
+    if (options.length < 2) return this;
+    if (options.any((o) => _linked.any(o.toLowerCase().contains))) return this;
+    final order = List<int>.generate(options.length, (i) => i)..shuffle(rnd);
+    return Question(
+      id: id,
+      subject: subject,
+      topic: topic,
+      text: text,
+      options: [for (final i in order) options[i]],
+      answer: order.indexOf(answer),
+      explanation: explanation,
+    );
+  }
 }
 
 /// The bundled question bank.
@@ -63,11 +97,18 @@ class QuestionBank {
     return list.map(Question.fromJson).toList();
   }
 
-  static Future<QuestionBank> load([AssetBundle? bundle]) async {
+  /// Loads the bank and permutes every question's options.
+  ///
+  /// The seed is for tests: production passes none, so each launch shows a
+  /// different order and a retake is not the same list twice. The screenshot
+  /// test pins it so the frames it writes are reproducible.
+  static Future<QuestionBank> load([AssetBundle? bundle, int? seed]) async {
     final raw = await (bundle ?? rootBundle).loadString(
       'assets/data/questions.json',
     );
-    return QuestionBank(await compute(_parseBank, raw));
+    final parsed = await compute(_parseBank, raw);
+    final rnd = Random(seed);
+    return QuestionBank([for (final q in parsed) q.permuted(rnd)]);
   }
 
   Question? byId(String id) => _byId[id];
