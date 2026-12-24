@@ -241,7 +241,9 @@ void main() {
     final days = exam.difference(DateTime(frameDay.year, frameDay.month,
             frameDay.day))
         .inDays;
-    await File('test/screenshots/frame_pin.json').writeAsString(
+    // Real file IO must run outside the fake-async zone or it never completes -
+    // this hung the capture for ten minutes before the timeout caught it.
+    await tester.runAsync(() => File('test/screenshots/frame_pin.json').writeAsString(
       const JsonEncoder.withIndent('  ').convert({
         'rendered': frameDay.toIso8601String().substring(0, 10),
         'examDate': exam.toIso8601String().substring(0, 10),
@@ -249,7 +251,7 @@ void main() {
         'note': 'the home frame prints this countdown; the suite refuses the set '
             'once the rendered date is more than thirty days old',
       }),
-    );
+    ));
     // ignore: avoid_print
     print('store shots: lang=$shotLang frames=$_frames dir=test/screenshots/$shotLang');
     // Ten frames a language is the set this app ships. A run that writes fewer
