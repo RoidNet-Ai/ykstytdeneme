@@ -8,7 +8,15 @@ name: Gates
 # behind the other.
 on:
   push:
+    paths-ignore:
+      - '.github/**'          # a workflow or collector change is not a gate change
+      - 'docs/**'
+      - '**.md'
   pull_request:
+    paths-ignore:
+      - '.github/**'
+      - 'docs/**'
+      - '**.md'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}

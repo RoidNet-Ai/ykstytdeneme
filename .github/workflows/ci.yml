@@ -7,13 +7,13 @@ on:
       - 'fastlane/**'
       - 'docs/**'
       - '**.md'
-      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/**'          # workflows, collector scripts, issue templates: not app source
   pull_request:
     paths-ignore:
       - 'fastlane/**'
       - 'docs/**'
       - '**.md'
-      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/**'
   workflow_dispatch:
 
 concurrency:
