@@ -47,8 +47,12 @@ class YksApp extends StatelessWidget {
 }
 
 class AppShell extends StatefulWidget {
-  const AppShell({super.key, this.initialTab = 0});
+  const AppShell({super.key, this.initialTab = 0, this.now});
   final int initialTab;
+
+  /// Pinned by the store-frame test so the countdown in the home frame is the
+  /// same number every run. Left null in the app, where it is today.
+  final DateTime? now;
 
   @override
   State<AppShell> createState() => _AppShellState();
@@ -79,7 +83,7 @@ class _AppShellState extends State<AppShell> {
       return OnboardingPage(onDone: store.completeOnboarding);
     }
     final pages = [
-      HomePage(onOpenTab: _goTo),
+      HomePage(onOpenTab: _goTo, now: widget.now),
       const TopicsPage(),
       const DenemePage(),
       const StatsPage(),

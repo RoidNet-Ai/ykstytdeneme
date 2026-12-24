@@ -177,7 +177,10 @@ void main() {
         bank.all.firstWhere((q) => q.text.contains(part));
 
     // Tabs
-    await show(const AppShell());
+    // The clock is pinned: the home frame carries a countdown, and a frame
+    // rendered from DateTime.now() says a different number every day it is
+    // rebuilt. Same date as the plan frame below.
+    await show(AppShell(now: DateTime(2026, 11, 28)));
     await _shot(tester, key, '01_home');
     expectShotLanguage(tester, shotLang);
     await tester.tap(findNav(1));
@@ -192,7 +195,8 @@ void main() {
 
     await show(PlanPage(now: DateTime(2026, 11, 28)));
     await _shot(tester, key, '09_plan');
-    await show(const AppShell(), brightness: Brightness.dark);
+    await show(AppShell(now: DateTime(2026, 11, 28)),
+        brightness: Brightness.dark);
     await _shot(tester, key, '10_dark_home');
 
     // Quiz states
