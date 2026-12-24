@@ -51,7 +51,7 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: scheme,
       fontFamily: 'PT Sans',
-      fontFamilyFallback: const ['Almarai'],
+      fontFamilyFallback: const ['Almarai', 'DejaVuSans'],
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
@@ -74,7 +74,7 @@ class AppTheme {
           ),
           textStyle: TextStyle(
             fontFamily: 'PT Sans',
-            fontFamilyFallback: ['Almarai'],
+            fontFamilyFallback: ['Almarai', 'DejaVuSans'],
             fontSize: 16,
             fontWeight: FontWeight.w700,
           ),

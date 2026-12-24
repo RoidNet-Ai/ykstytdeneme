@@ -55,6 +55,15 @@ flutter:
         - asset: assets/fonts/ptsans/PTSans-Regular.ttf
         - asset: assets/fonts/ptsans/PTSans-Bold.ttf
           weight: 700
+    # Neither shipped family carries the notation the maths questions are written
+    # in: the arrow of a morphology pair, the square root, subscripts and
+    # superscripts, the set symbols, omega and delta. Without a family that does,
+    # they draw as empty boxes on a phone. DejaVu Sans carries all of them in one
+    # face, which is why it is here rather than a maths-only face that would need
+    # a second family for the subscripts.
+    - family: DejaVuSans
+      fonts:
+        - asset: assets/fonts/dejavusans/DejaVuSans.ttf
   uses-material-design: true
   assets:
     - assets/data/questions.json
