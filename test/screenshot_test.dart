@@ -199,7 +199,9 @@ void main() {
     await tester.pumpAndSettle();
     await _shot(tester, key, '04_stats');
 
-    await show(PlanPage(now: DateTime(2026, 11, 28)));
+    // Same clock as the home frame: two frames in one set must not print two
+    // different countdowns to the same exam.
+    await show(PlanPage(now: frameDay));
     await _shot(tester, key, '09_plan');
     await show(AppShell(now: frameDay), brightness: Brightness.dark);
     await _shot(tester, key, '10_dark_home');
