@@ -89,15 +89,17 @@ class OptionTile extends StatelessWidget {
                     CircleAvatar(
                       radius: 16,
                       backgroundColor: badge,
-                      child: icon != null
-                          ? Icon(icon, size: 18, color: badgeText)
-                          : Text(
-                              letter,
-                              style: TextStyle(
-                                color: badgeText,
-                                fontWeight: FontWeight.w800,
-                              ),
-                            ),
+                      // The letter stays on the avatar in every state. It used to
+                      // be replaced by the tick, so a marked list read A, tick, C,
+                      // D, E - and a learner told "the answer is B" could not
+                      // find B on it.
+                      child: Text(
+                        letter,
+                        style: TextStyle(
+                          color: badgeText,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
                     ),
                     const SizedBox(width: 12),
                     Expanded(
@@ -109,6 +111,10 @@ class OptionTile extends StatelessWidget {
                             ?.copyWith(height: 1.3, fontSize: 17),
                       ),
                     ),
+                    if (icon != null) ...[
+                      const SizedBox(width: 8),
+                      Icon(icon, size: 20, color: badge),
+                    ],
                   ],
                 ),
               ),
