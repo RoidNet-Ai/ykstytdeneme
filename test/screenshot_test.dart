@@ -124,6 +124,8 @@ void expectShotLanguage(WidgetTester tester, String lang) {
 }
 
 void main() {
+  _stalenessGate();
+
   // DateFormat with a named locale needs that locale's data, and a bare test
   // never goes through MaterialApp to load it. Without this the capture throws
   // LocaleDataException from core/l10n/num_format.dart on the first screen that
@@ -177,10 +179,14 @@ void main() {
         bank.all.firstWhere((q) => q.text.contains(part));
 
     // Tabs
-    // The clock is pinned: the home frame carries a countdown, and a frame
-    // rendered from DateTime.now() says a different number every day it is
-    // rebuilt. Same date as the plan frame below.
-    await show(AppShell(now: DateTime(2026, 11, 28)));
+    // The home frame carries a countdown, so the clock it reads is the day the
+    // frame is produced - not a fixed date, which would put a number in the
+    // image that was never true on the day it shipped. What keeps it honest is
+    // the sidecar written below plus the staleness test at the end of this file:
+    // a frame older than thirty days fails the suite instead of quietly
+    // claiming a countdown from another month.
+    final frameDay = DateTime.now();
+    await show(AppShell(now: frameDay));
     await _shot(tester, key, '01_home');
     expectShotLanguage(tester, shotLang);
     await tester.tap(findNav(1));
@@ -195,8 +201,7 @@ void main() {
 
     await show(PlanPage(now: DateTime(2026, 11, 28)));
     await _shot(tester, key, '09_plan');
-    await show(AppShell(now: DateTime(2026, 11, 28)),
-        brightness: Brightness.dark);
+    await show(AppShell(now: frameDay), brightness: Brightness.dark);
     await _shot(tester, key, '10_dark_home');
 
     // Quiz states
@@ -229,6 +234,23 @@ void main() {
     // after the step that reads it. The other test files that print carry the
     // same ignore for the same reason.
     // ignore: avoid_print
+    // The sidecar says what the countdown in the image means, so the number can
+    // be checked without opening the frame: the day it was rendered, the exam
+    // date it counted to, and the days it printed.
+    final exam = store.examDate ?? DateTime(2027, 6, 19);
+    final days = exam.difference(DateTime(frameDay.year, frameDay.month,
+            frameDay.day))
+        .inDays;
+    await File('test/screenshots/frame_pin.json').writeAsString(
+      const JsonEncoder.withIndent('  ').convert({
+        'rendered': frameDay.toIso8601String().substring(0, 10),
+        'examDate': exam.toIso8601String().substring(0, 10),
+        'daysToExam': days,
+        'note': 'the home frame prints this countdown; the suite refuses the set '
+            'once the rendered date is more than thirty days old',
+      }),
+    );
+    // ignore: avoid_print
     print('store shots: lang=$shotLang frames=$_frames dir=test/screenshots/$shotLang');
     // Ten frames a language is the set this app ships. A run that writes fewer
     // has stopped early and must not read as a complete set.
@@ -239,3 +261,28 @@ void main() {
 }
 
 Finder findNav(int i) => find.byType(NavigationDestination).at(i);
+
+/// A frame that prints a countdown is only true on the day it was rendered.
+/// This refuses the committed set once it is more than thirty days old, so a
+/// stale countdown is a red test with the numbers in it rather than a listing
+/// quietly claiming a number from another month.
+void _stalenessGate() {
+  test('the committed frames are not more than thirty days old', () {
+    final f = File('test/screenshots/frame_pin.json');
+    if (!f.existsSync()) {
+      fail('no test/screenshots/frame_pin.json: the frames have no record of '
+          'the day their countdown was rendered');
+    }
+    final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+    final rendered = DateTime.parse(j['rendered'] as String);
+    final today = DateTime.now();
+    final age = DateTime(today.year, today.month, today.day)
+        .difference(DateTime(rendered.year, rendered.month, rendered.day))
+        .inDays;
+    expect(age.abs(), lessThanOrEqualTo(30),
+        reason: 'the frames were rendered on ${j['rendered']} and print '
+            '${j['daysToExam']} days to the exam; that number is now $age days '
+            'old. Re-render with: flutter test --update-goldens '
+            'test/screenshot_test.dart');
+  });
+}
