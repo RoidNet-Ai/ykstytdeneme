@@ -664,8 +664,11 @@ def store_page_finding(app, page):
                              made sixteen unlaunched apps look like sixteen
                              disappearances.
     gone + published         the app is published in the console and its page
-                             answers 404: "vanished", red. This is the only 404
-                             worth an item.
+                             answers 404: "vanished", red - but only when that 404
+                             was read recently. A stale verdict is not evidence of
+                             anything now: it becomes a quiet "unverified since"
+                             item instead of a red one, so a checker that has not
+                             run for two days cannot keep a live app red.
     unknown                  neither a 200 nor a clean run of 404s: still red.
     live                     a 200 was seen. Only this clears the item.
 
@@ -705,6 +708,19 @@ def store_page_finding(app, page):
                             f"Read {when}. This becomes a finding only once a release is published and "
                             "the page still does not answer 200."),
                     rule="state: a store page exists once a release is published",
+                    owner="Musa/Muse", evidence=evidence, layer="quiet")
+
+    if stale:
+        # A verdict older than one checker run is the last thing we know, not what is
+        # true now. It stays visible - never silently dropped - but it is not a problem
+        # until a fresh check confirms it.
+        return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
+                    severity="info", title="Store page unverified since the last check",
+                    detail=(f"The last check we have answered {seen} for {where} and was read {when}. "
+                            "That is older than one checker run, so it says nothing about the page now; "
+                            "the item clears when a fresh check answers 200 and becomes a problem if a "
+                            "fresh check answers 404."),
+                    rule="compliance: a published app must have a store page that answers 200",
                     owner="Musa/Muse", evidence=evidence, layer="quiet")
 
     if verdict == "gone":
