@@ -12,7 +12,7 @@ jobs:
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: |
           printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          python3 .github/play_state.py com.roidnet.dua.hajjumrah
+          python3 .github/play_state.py com.roidnet.dua.hajjumrah || true
           python3 - <<'PYEOF'
           import json
           from google.oauth2 import service_account
