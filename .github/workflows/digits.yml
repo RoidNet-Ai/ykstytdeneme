@@ -1,0 +1,38 @@
+name: Digits
+
+# Latin digits only, in every language - the rule the store frames are held to.
+#
+# The Arabic table carried Arabic-Indic numerals in four strings, so one frame
+# printed its day count in Latin beside a ten in Arabic-Indic. The test that
+# catches that is small and needs no emulator, so it gets its own workflow
+# rather than riding along in a capture run: a rule enforced by a test that no
+# workflow runs is a note, not a gate.
+on:
+  push:
+    paths:
+      - 'lib/core/l10n/**'
+      - 'test/latin_digits_test.dart'
+      - '.github/workflows/digits.yml'
+  pull_request:
+    paths:
+      - 'lib/core/l10n/**'
+      - 'test/latin_digits_test.dart'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  latin-digits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - run: flutter pub get
+      - name: Every number the app prints is Latin
+        run: flutter test test/latin_digits_test.dart
