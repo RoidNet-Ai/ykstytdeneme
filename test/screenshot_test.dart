@@ -8,6 +8,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yks_tyt_deneme/app.dart';
@@ -123,6 +124,12 @@ void expectShotLanguage(WidgetTester tester, String lang) {
 }
 
 void main() {
+  // DateFormat with a named locale needs that locale's data, and a bare test
+  // never goes through MaterialApp to load it. Without this the capture throws
+  // LocaleDataException from core/l10n/num_format.dart on the first screen that
+  // formats a date.
+  setUpAll(() async => initializeDateFormatting('en'));
+
   testWidgets('store screenshots', (tester) async {
     if (!_knownLangs.contains(shotLang)) {
       throw ArgumentError('SHOT_LANG=$shotLang is not a language this app '
@@ -211,6 +218,11 @@ void main() {
     ));
     await _shot(tester, key, '08_results');
 
+    // The capture workflow greps this exact line out of the log, so it stays a
+    // print: debugPrint goes through a throttle queue and can reach the log
+    // after the step that reads it. The other test files that print carry the
+    // same ignore for the same reason.
+    // ignore: avoid_print
     print('store shots: lang=$shotLang frames=$_frames dir=test/screenshots/$shotLang');
     // Ten frames a language is the set this app ships. A run that writes fewer
     // has stopped early and must not read as a complete set.
