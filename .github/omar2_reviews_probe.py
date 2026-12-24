@@ -101,7 +101,7 @@ for _a in _all:
     if st != 200:
         print("ASC REV " + _aid + " -> " + str(st) + " " + json.dumps((d or {}).get("error", ""), ensure_ascii=False)[:160]); continue
     _tot += len(rows)
-    _u = sum(1 for r in rows if not (((r.get("attributes") or {}).get("response") or {}).get("body")))
+    _u = sum(1 for r in rows if not (((r.get("attributes") or {}).get("response") or {}).get("responseBody") or ((r.get("attributes") or {}).get("response") or {}).get("body")))
     _unans += _u
     if rows:
         _with += 1
@@ -168,14 +168,14 @@ try:
         for _rv in _rows:
             _ra = _rv.get("attributes") or {}
             _resp = _ra.get("response") or {}
-            if not (_resp.get("body")):
+            if not (_resp.get("responseBody") or _resp.get("body")):
                 _rs, _rd = http(ASC + "/customerReviews/" + str(_rv.get("id")) + "/response", AH)
                 if _rs == 200:
                     _resp = ((_rd or {}).get("data") or {}).get("attributes") or {}
-                    print("RESP-REL", _rv.get("id"), "-> 200 body_len", len((_resp.get("body") or "")))
+                    print("RESP-REL", _rv.get("id"), "-> 200 state", _resp.get("state"), "body_len", len((_resp.get("responseBody") or _resp.get("body") or "")))
             _got.append(dict(id=_rv.get("id"), rating=_ra.get("rating"), title=_ra.get("title"),
                              body=_ra.get("body"), created=_ra.get("createdDate"), territory=_ra.get("territory"),
-                             reviewer=_ra.get("reviewerNickname"), reply=_resp.get("body"),
+                             reviewer=_ra.get("reviewerNickname"), reply=(_resp.get("responseBody") or _resp.get("body")),
                              reply_state=_resp.get("state"), reply_at=_resp.get("lastModifiedDate")))
         _tot += len(_got); _u = sum(1 for g in _got if not g["reply"]); _un += _u
         _out.append(dict(apple_id=_aid, name=_at.get("name"), bundle=_at.get("bundleId"),
