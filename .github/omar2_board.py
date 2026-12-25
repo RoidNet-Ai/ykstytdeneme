@@ -667,8 +667,14 @@ def page_screenshot_count(html):
     return None
 
 
-def play_page_read(pkg, hl="en", gl="US", timeout=30):
-    """One fresh read of a public store page: status, screenshot count, title."""
+def play_page_read(pkg, hl="en", gl="US", timeout=15, retries=1):
+    """One fresh read of a public store page: status, screenshot count, title.
+
+    A 200 that carries no screenshot block is almost never an app with no screenshots: it
+    is a throttle, a consent shell or an interstitial. So it is retried once, and if it is
+    still blockless the count comes back None with has_block False - "could not read",
+    which the caller must keep apart from "there are none".
+    """
     at = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
     url = (f"https://play.google.com/store/apps/details?id={urllib.parse.quote(str(pkg))}"
            f"&hl={hl}&gl={gl}&_cb={int(time.time() * 1000)}")
@@ -685,7 +691,13 @@ def play_page_read(pkg, hl="en", gl="US", timeout=30):
         return dict(status=0, count=None, title=None, at=at, error=repr(e)[:80])
     m = re.search(r'<meta property="og:title" content="([^"]*)"', html)
     from html import unescape
-    return dict(status=status, count=page_screenshot_count(html),
+    count = page_screenshot_count(html)
+    if status == 200 and count is None and retries > 0:
+        time.sleep(1.5)
+        again = play_page_read(pkg, hl, gl, timeout, retries - 1)
+        again["retried"] = True
+        return again
+    return dict(status=status, count=count, has_block=count is not None,
                 title=(unescape(m.group(1)) if m else None), at=at)
 
 
@@ -718,9 +730,13 @@ def refresh_play_shot_counts(pkg, play, target=8, limit=80, gap=1.2, reader=None
             shots["count"] = r["count"]
             shots["count_source"] = "store page"
             shots["count_read_at"] = r.get("at")
+            shots.pop("count_unread", None)
         else:
-            shots["count_source"] = "play api"
+            # the page could not be read: the number stays the API's, and the item says so
+            # rather than passing an unread count off as the page's
+            shots["count_source"] = "play api (page unread)"
             shots["count_read_at"] = None
+            shots["count_unread"] = True
         if gap:
             time.sleep(gap)
     play["shot_counts_read"] = did
@@ -744,7 +760,9 @@ def verify_store_pages(pages, reader=None, limit=200, gap=0.15):
     for pkg, rec in list(apps.items()):
         if not isinstance(rec, dict):
             continue
-        if rec.get("verdict") == "live" and not rec.get("stale"):
+        # a package with a live verdict carries no item: re-reading it cannot clear
+        # anything and cannot redden anything, so it is not read at all
+        if rec.get("verdict") == "live":
             continue
         if did >= limit:
             break
@@ -1062,13 +1080,18 @@ def findings_for(app, apple, play, admob, rc):
         if play_live and n < 8:
             src = shots.get("count_source") or "play api"
             read_at = shots.get("count_read_at") or play.get("read_at")
+            if src == "store page" and read_at:
+                where = f" (read from the store page at {read_at})"
+            elif shots.get("count_unread"):
+                where = " (from the Play API; the page itself could not be read, so this count is unverified)"
+            else:
+                where = ""
             add(f"play_shots_{lst['locale']}", "medium", f"Play screenshots below target ({lst['locale']})",
-                f"{n} phone screenshots in {lst['locale']}"
-                + (f" (read from the store page at {read_at})" if src == "store page" and read_at else "")
-                + "; the target is 8.",
+                f"{n} phone screenshots in {lst['locale']}" + where + "; the target is 8.",
                 "images: 8 phone screenshots per language on Google Play",
                 owner="Omar 1", evidence={"locale": lst["locale"], "count": n, "target": 8,
                                           "source": src, "read_at": read_at,
+                                          "unread": bool(shots.get("count_unread")),
                                           "api_count": shots.get("api_count")})
         if not (lst.get("images", {}).get("featureGraphic") or {}).get("count"):
             add(f"play_feature_{lst['locale']}", "medium", f"Play feature graphic missing ({lst['locale']})",

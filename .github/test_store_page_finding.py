@@ -193,6 +193,33 @@ check('an ANR item naming the version the data belongs to is exempt',
 check('a finding that agrees with its play block is silent',
       all(c['app'] != 'agrees' for c in conf), conf)
 
+# --- an unreadable page is never a count --------------------------------------
+def blank_reader(pkg, hl='en', gl='US', timeout=15, retries=1):
+    return dict(status=200, count=None, has_block=False, title='x', at='2026-12-25T01:00:00')
+
+
+play2 = dict(available=True, read_at='2026-12-25T00:40:00', listings=[
+    dict(locale='en-US', images={'phoneScreenshots': dict(count=7)}),
+])
+refresh_play_shot_counts('com.roidnet.invoice', play2, gap=0, reader=blank_reader)
+sh = play2['listings'][0]['images']['phoneScreenshots']
+check('a page with no screenshot block does not become a count of zero', sh['count'] == 7, sh)
+check('it is recorded as unread, not as the page number',
+      sh.get('count_unread') is True and sh['count_source'].startswith('play api'), sh)
+
+calls = []
+
+
+def counting_reader(pkg, hl='en', gl='US', timeout=15, retries=1):
+    calls.append(pkg)
+    return dict(status=200, count=6, title='x', at='2026-12-25T01:00:00')
+
+
+pages2 = dict(apps={'com.roidnet.a': page(verdict='live', stale=True),
+                    'com.roidnet.b': page(stale=True)}, summary=dict(packages=2, stale=2))
+verify_store_pages(pages2, reader=counting_reader)
+check('a stale live verdict is not re-read', calls == ['com.roidnet.b'], calls)
+
 print()
 print(f'{failed} failure(s)')
 sys.exit(1 if failed else 0)
