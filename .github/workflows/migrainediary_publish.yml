@@ -1,0 +1,304 @@
+name: Migrainediary publish (images + submit both stores)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, apple_images, submit_apple, submit_play, verify]
+        required: true
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      MODE: ${{ inputs.mode }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+      GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+      REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/migrainediary
+          ref: main
+          path: app-src
+          sparse-checkout: fastlane
+      - run: pip install --quiet pyjwt cryptography requests google-auth pillow
+      - name: Publish step
+        run: |
+          cat > /tmp/pub.py <<'PY'
+          import os,sys,time,json,hashlib,glob,re
+          import requests
+          MODE=os.environ["MODE"]; APP="6850186176"; PKG="com.roidnet.migrainediary"
+          SRC="app-src"
+          def log(*a): print(*a,flush=True)
+          # ---------- ASC ----------
+          import jwt
+          API="https://api.appstoreconnect.apple.com"
+          def tok():
+              now=int(time.time())
+              return jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},
+                  os.environ["ASC_KEY_P8"].strip(),algorithm="ES256",
+                  headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          def call(m,path,body=None,**params):
+              h={"Authorization":"Bearer "+tok()}
+              if body is not None: h["Content-Type"]="application/json"
+              r=requests.request(m,API+path,headers=h,params=params,
+                  data=None if body is None else json.dumps(body),timeout=180)
+              try: d=r.json() if r.content else {}
+              except Exception: d={"raw":r.text[:500]}
+              log("ASC",m,path,r.status_code)
+              if r.status_code>=400: log("ASC_ERR",json.dumps(d.get("errors") or d)[:1200])
+              return r.status_code,d
+          def getall(path,**params):
+              out,url,first=[],path,True
+              while url:
+                  if first: _,d=call("GET",url,**params); first=False
+                  else:
+                      rr=requests.get(url,headers={"Authorization":"Bearer "+tok()},timeout=180)
+                      d=rr.json() if rr.status_code==200 else {}
+                  out+=d.get("data",[]) if isinstance(d.get("data"),list) else []
+                  url=(d.get("links") or {}).get("next")
+              return out
+          def upload_parts(ops,data):
+              for op in ops or []:
+                  headers={h["name"]:h["value"] for h in op.get("requestHeaders",[])}
+                  chunk=data[op["offset"]:op["offset"]+op["length"]]
+                  r=requests.request(op["method"],op["url"],data=chunk,headers=headers,timeout=300)
+                  if r.status_code>=300: raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+          versions=getall(f"/v1/apps/{APP}/appStoreVersions",**{"filter[platform]":"IOS","limit":50})
+          ver=None
+          for v in versions:
+              a=v["attributes"]; log("ASC_VERSION",v["id"],a.get("versionString"),a.get("appStoreState"),"releaseType",a.get("releaseType"),"copyright",repr(a.get("copyright")))
+              if a.get("versionString")=="1.0": ver=v
+          VER=ver["id"]
+          _,d=call("GET",f"/v1/appStoreVersions/{VER}/build"); att=d.get("data") or {}
+          log("ASC_ATTACHED_BUILD",att.get("id"),(att.get("attributes") or {}).get("version"),(att.get("attributes") or {}).get("processingState"))
+          locs={l["attributes"]["locale"]:l["id"] for l in getall(f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations",limit=50)}
+          log("ASC_LOCALES",sorted(locs))
+          _,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+          rd=(d.get("data") or {}).get("attributes") or {}
+          log("ASC_REVIEW_NOTES_LEN",len(rd.get("notes") or ""),"contactPhone",bool(rd.get("contactPhone")),"contactEmail",bool(rd.get("contactEmail")))
+          _,d=call("GET",f"/v1/apps/{APP}/appAvailabilityV2")
+          if d.get("data"):
+              tas=getall(f"/v2/appAvailabilities/{d['data']['id']}/territoryAvailabilities",limit=200)
+              log("ASC_AVAILABILITY",len(tas),"available",sum(1 for x in tas if x["attributes"].get("available")))
+          iaps=getall(f"/v1/apps/{APP}/inAppPurchasesV2",limit=50)
+          for x in iaps: log("ASC_IAP",x["id"],x["attributes"].get("productId"),x["attributes"].get("state"))
+          def asc_sets_readback(tag):
+              for loc,loc_id in sorted(locs.items()):
+                  for st_ in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets",limit=50):
+                      shots=getall(f"/v1/appScreenshotSets/{st_['id']}/appScreenshots",limit=50)
+                      states=[(sh["attributes"].get("assetDeliveryState") or {}).get("state") for sh in shots]
+                      log(tag,"set",loc,st_["attributes"].get("screenshotDisplayType"),"count",len(shots),"complete",states.count("COMPLETE"),"names",[sh["attributes"].get("fileName") for sh in shots])
+                  pls=getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements",limit=50)
+                  log(tag,"placements",loc,sorted(p["attributes"].get("placementType") for p in pls))
+          # ---------- Play ----------
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request as GReq
+          raw=os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON") or ""
+          creds=service_account.Credentials.from_service_account_info(json.loads(raw),scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(GReq())
+          ps=requests.Session(); ps.headers["Authorization"]=f"Bearer {creds.token}"
+          B=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
+          UB=f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
+          def play_readback(tag):
+              r=ps.post(f"{B}/edits",json={}); eid=r.json()["id"]
+              try:
+                  r=ps.get(f"{B}/edits/{eid}/details"); log(tag,"DETAILS",r.status_code,json.dumps(r.json())[:400])
+                  r=ps.get(f"{B}/edits/{eid}/tracks")
+                  for tr in r.json().get("tracks",[]): log(tag,"TRACK",json.dumps(tr,ensure_ascii=False)[:900])
+                  r=ps.get(f"{B}/edits/{eid}/listings")
+                  for li in r.json().get("listings",[]):
+                      loc=li.get("language")
+                      log(tag,"LISTING",loc,li.get("title"),len(li.get("shortDescription") or ""),len(li.get("fullDescription") or ""))
+                      for typ in ["icon","featureGraphic","phoneScreenshots","sevenInchScreenshots","tenInchScreenshots"]:
+                          rr=ps.get(f"{B}/edits/{eid}/listings/{loc}/{typ}")
+                          log(tag,"IMAGES",loc,typ,len(rr.json().get("images",[])) if rr.status_code<400 else rr.status_code)
+              finally:
+                  ps.delete(f"{B}/edits/{eid}")
+              r=ps.get(f"{B}/oneTimeProducts",params={"pageSize":50})
+              for p in r.json().get("oneTimeProducts",[]):
+                  for o in p.get("purchaseOptions",[]):
+                      prices={c["regionCode"]:(c.get("price"),c.get("availability")) for c in o.get("regionalPricingAndAvailabilityConfigs",[]) if c.get("regionCode") in ("US","TR","SA")}
+                      log(tag,"PRODUCT",p.get("productId"),o.get("purchaseOptionId"),o.get("state"),prices)
+          def rc_readback(tag):
+              key=os.environ.get("REVENUECAT_DEV_KEY","").strip()
+              if not key: log(tag,"RC_NO_KEY"); return
+              H={"Authorization":"Bearer "+key}
+              def items(path):
+                  out,url=[],path
+                  while url:
+                      r=requests.get("https://api.revenuecat.com"+url,headers=H,timeout=90)
+                      if r.status_code>=400: log(tag,"RC_ERR",url,r.status_code,r.text[:300]); break
+                      d=r.json(); out+=d.get("items",[]); url=d.get("next_page")
+                  return out
+              pid="projcc3e4a4d"
+              prods=items(f"/v2/projects/{pid}/products?limit=100")
+              log(tag,"RC_PRODUCTS",sorted((p.get("store_identifier"),p.get("type")) for p in prods))
+              byid={p["id"]:p.get("store_identifier") for p in prods}
+              for e in items(f"/v2/projects/{pid}/entitlements?limit=100"):
+                  eps=items(f"/v2/projects/{pid}/entitlements/{e['id']}/products?limit=100")
+                  log(tag,"RC_ENTITLEMENT",e.get("lookup_key"),sorted(x.get("store_identifier") for x in eps))
+              for o in items(f"/v2/projects/{pid}/offerings?limit=100"):
+                  for x in items(f"/v2/projects/{pid}/offerings/{o['id']}/packages?limit=100"):
+                      att=items(f"/v2/projects/{pid}/packages/{x['id']}/products?limit=100")
+                      log(tag,"RC_OFFERING",o.get("lookup_key"),"current",o.get("is_current"),x.get("lookup_key"),
+                          sorted(byid.get((pp.get("product") or {}).get("id")) or (pp.get("product") or {}).get("store_identifier") for pp in att))
+          if MODE in ("audit","verify"):
+              asc_sets_readback("AUDIT_ASC"); play_readback("AUDIT_PLAY"); rc_readback("AUDIT")
+              subs=getall("/v1/reviewSubmissions",**{"filter[app]":APP,"filter[platform]":"IOS","limit":20})
+              for s in subs:
+                  log("AUDIT_REVSUB",s["id"],s["attributes"].get("state"),s["attributes"].get("submittedDate"))
+                  for it in getall(f"/v1/reviewSubmissions/{s['id']}/items",limit=50):
+                      log("AUDIT_REVITEM",s["id"],it["id"],it["attributes"].get("state"),
+                          json.dumps(it.get("relationships") or {})[:400])
+              sys.exit(0)
+          if MODE=="apple_images":
+              locmap={"en-US":"en-US","ar-SA":"ar"}
+              for asc_loc,dir_loc in locmap.items():
+                  if asc_loc not in locs: log("SKIP_LOCALE",asc_loc); continue
+                  loc_id=locs[asc_loc]
+                  for dev,dtype in [("apple-iphone","APP_IPHONE_67"),("apple-ipad","APP_IPAD_PRO_3GEN_129")]:
+                      files=sorted(glob.glob(f"{SRC}/fastlane/screenshots/{dir_loc}/{dev}/*.png"),
+                                   key=lambda p:int(re.match(r".*/(\d+)",p).group(1)))
+                      log("FILES",asc_loc,dev,len(files),[os.path.basename(f) for f in files])
+                      assert len(files)==10, files
+                      sets={s["attributes"].get("screenshotDisplayType"):s for s in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets",limit=50)}
+                      if dtype in sets: set_id=sets[dtype]["id"]
+                      else:
+                          st,d=call("POST","/v1/appScreenshotSets",{"data":{"type":"appScreenshotSets",
+                              "attributes":{"screenshotDisplayType":dtype},
+                              "relationships":{"appStoreVersionLocalization":{"data":{"type":"appStoreVersionLocalizations","id":loc_id}}}}})
+                          assert st<400, d; set_id=d["data"]["id"]
+                      for old in getall(f"/v1/appScreenshotSets/{set_id}/appScreenshots",limit=50):
+                          call("DELETE",f"/v1/appScreenshots/{old['id']}")
+                      ids=[]
+                      for f in files:
+                          data=open(f,"rb").read(); name=os.path.basename(f)
+                          st,d=call("POST","/v1/appScreenshots",{"data":{"type":"appScreenshots",
+                              "attributes":{"fileName":name,"fileSize":len(data)},
+                              "relationships":{"appScreenshotSet":{"data":{"type":"appScreenshotSets","id":set_id}}}}})
+                          assert st<400,(f,d)
+                          sid=d["data"]["id"]; upload_parts(d["data"]["attributes"].get("uploadOperations"),data)
+                          st,d=call("PATCH",f"/v1/appScreenshots/{sid}",{"data":{"type":"appScreenshots","id":sid,
+                              "attributes":{"uploaded":True,"sourceFileChecksum":hashlib.md5(data).hexdigest()}}})
+                          assert st<400,(f,d); ids.append(sid); log("SHOT_UPLOADED",asc_loc,dev,name,sid)
+                      st,d=call("PATCH",f"/v1/appScreenshotSets/{set_id}/relationships/appScreenshots",
+                          {"data":[{"type":"appScreenshots","id":i} for i in ids]})
+                      log("SET_ORDER",asc_loc,dev,st)
+              # creative header/search
+              _,d=call("GET",f"/v1/apps/{APP}/assetLibrary"); lib=d["data"]["id"]; log("LIBRARY",lib)
+              for asc_loc,dir_loc in locmap.items():
+                  if asc_loc not in locs: continue
+                  loc_id=locs[asc_loc]
+                  existing={p["attributes"].get("placementType"):p for p in getall(f"/v1/appStoreVersionLocalizations/{loc_id}/placements",limit=50)}
+                  for ptype,key in [("PRODUCT_PAGE_HEADER_ASSET","header"),("APP_STORE_SEARCH_RESULTS_ASSET","search")]:
+                      path=f"{SRC}/fastlane/screenshots/{dir_loc}/{key}.png"
+                      data=open(path,"rb").read()
+                      st,d=call("POST","/v1/appAssetLibraryImages",{"data":{"type":"appAssetLibraryImages",
+                          "attributes":{"fileName":f"migrainediary_{dir_loc}_{key}.png","fileSize":len(data),"category":"CREATIVE_ASSETS"},
+                          "relationships":{"assetLibrary":{"data":{"type":"appAssetLibraries","id":lib}}}}})
+                      assert st<400,d; iid=d["data"]["id"]
+                      upload_parts(d["data"]["attributes"].get("uploadOperations"),data)
+                      call("PATCH",f"/v1/appAssetLibraryImages/{iid}",{"data":{"type":"appAssetLibraryImages","id":iid,"attributes":{"uploaded":True}}})
+                      state=None
+                      for _ in range(30):
+                          _,g=call("GET",f"/v1/appAssetLibraryImages/{iid}"); state=g["data"]["attributes"].get("state")
+                          log("CREATIVE_STATE",asc_loc,key,iid,state)
+                          if state in ("PREPARE_FOR_SUBMISSION","APPROVED","READY_FOR_REVIEW","WAITING_FOR_REVIEW","IN_REVIEW"): break
+                          if state in ("UPLOAD_FAILED","REJECTED","INVALID"): raise RuntimeError(state)
+                          time.sleep(10)
+                      if ptype in existing:
+                          st,_=call("DELETE",f"/v1/appAssetLibraryPlacements/{existing[ptype]['id']}")
+                          log("PLACEMENT_OLD_DELETED",asc_loc,ptype,st)
+                      st,d=call("POST","/v1/appAssetLibraryPlacements",{"data":{"type":"appAssetLibraryPlacements",
+                          "attributes":{"placementType":ptype},
+                          "relationships":{"appStoreVersionLocalization":{"data":{"type":"appStoreVersionLocalizations","id":loc_id}},
+                                           "image":{"data":{"type":"appAssetLibraryImages","id":iid}}}}})
+                      log("PLACED",asc_loc,ptype,st,(d.get("data") or {}).get("id"))
+              time.sleep(20); asc_sets_readback("AFTER_ASC"); sys.exit(0)
+          if MODE=="submit_apple":
+              rc_readback("PRESUBMIT")
+              assert ver["attributes"].get("releaseType")=="AFTER_APPROVAL", ver["attributes"].get("releaseType")
+              assert len(rd.get("notes") or "")>500, "review notes thin"
+              asc_sets_readback("PRESUBMIT_ASC")
+              subs=getall("/v1/reviewSubmissions",**{"filter[app]":APP,"filter[platform]":"IOS","limit":20})
+              open_sub=[s for s in subs if s["attributes"].get("state") in ("READY_FOR_REVIEW","UNRESOLVED_ISSUES")]
+              if open_sub: sub_id=open_sub[0]["id"]; log("REVSUB_REUSE",sub_id,open_sub[0]["attributes"].get("state"))
+              else:
+                  st,d=call("POST","/v1/reviewSubmissions",{"data":{"type":"reviewSubmissions","attributes":{"platform":"IOS"},
+                      "relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+                  assert st<400,d; sub_id=d["data"]["id"]; log("REVSUB_CREATED",sub_id)
+              def add_item(rel_type,rel_key,rid):
+                  st,d=call("POST","/v1/reviewSubmissionItems",{"data":{"type":"reviewSubmissionItems","relationships":{
+                      "reviewSubmission":{"data":{"type":"reviewSubmissions","id":sub_id}},
+                      rel_key:{"data":{"type":rel_type,"id":rid}}}}})
+                  log("REVITEM_ADD",rel_key,rid,st,json.dumps(d.get("errors") or "")[:400])
+                  return st
+              add_item("appStoreVersions","appStoreVersion",VER)
+              for x in iaps:
+                  if x["attributes"].get("state") in ("READY_TO_SUBMIT","PREPARE_FOR_SUBMISSION"):
+                      add_item("inAppPurchases","inAppPurchaseV2",x["id"])
+                  else: log("IAP_NOT_ADDED_STATE",x["attributes"].get("productId"),x["attributes"].get("state"))
+              # creative assets in PREPARE_FOR_SUBMISSION must join submission
+              _,d=call("GET",f"/v1/apps/{APP}/assetLibrary"); lib=d["data"]["id"]
+              for im in getall(f"/v1/appAssetLibraries/{lib}/images",limit=100):
+                  if im["attributes"].get("state")=="PREPARE_FOR_SUBMISSION" and im["attributes"].get("category")=="CREATIVE_ASSETS":
+                      add_item("appAssetLibraryImages","appAssetLibraryImage",im["id"])
+              st,d=call("PATCH",f"/v1/reviewSubmissions/{sub_id}",{"data":{"type":"reviewSubmissions","id":sub_id,"attributes":{"submitted":True}}})
+              log("REVSUB_SUBMIT",sub_id,st,json.dumps(d)[:1500])
+              time.sleep(15)
+              _,d=call("GET",f"/v1/reviewSubmissions/{sub_id}")
+              log("REVSUB_AFTER",sub_id,(d.get("data") or {}).get("attributes"))
+              for it in getall(f"/v1/reviewSubmissions/{sub_id}/items",limit=50):
+                  log("REVITEM_AFTER",it["id"],it["attributes"].get("state"),json.dumps(it.get("relationships") or {})[:400])
+              _,d=call("GET",f"/v1/appStoreVersions/{VER}")
+              log("VERSION_AFTER",d["data"]["attributes"].get("appStoreState"),d["data"]["attributes"].get("releaseType"))
+              for x in getall(f"/v1/apps/{APP}/inAppPurchasesV2",limit=50):
+                  log("IAP_AFTER",x["attributes"].get("productId"),x["attributes"].get("state"))
+              sys.exit(0 if st<400 else 1)
+          if MODE=="submit_play":
+              rc_readback("PRESUBMIT")
+              notes=[{"language":"en-US","text":"🎉 Our First Release\n\n✅ Log a migraine attack in one tap, in under 20 seconds\n✅ Eight-week diary with a doctor-ready PDF report\n✅ Medicine counter and urgent-signs screen\n✅ Monthly analysis and MIDAS grade over months\n✅ Works offline, no account, your data stays on your phone\n⭐ Enjoying the app? Your rating helps us grow!"},
+                     {"language":"ar","text":"🎉 إصدارنا الأول\n\n✅ سجّل نوبة الصداع النصفي بلمسة واحدة، في أقل من 20 ثانية\n✅ مذكرة ثمانية أسابيع مع تقرير PDF جاهز للطبيب\n✅ عدّاد أدوية وشاشة علامات عاجلة\n✅ تحليل شهري ودرجة MIDAS عبر الأشهر\n✅ يعمل بلا إنترنت، بلا حساب، وبياناتك تبقى على هاتفك\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!"}]
+              log("NOTES_LEN",[(n["language"],len(n["text"])) for n in notes])
+              r=ps.post(f"{B}/edits",json={}); eid=r.json()["id"]; log("EDIT",eid)
+              ok=False
+              try:
+                  for loc in ["en-US","ar"]:
+                      base=f"{SRC}/fastlane/metadata/android/{loc}/images"
+                      plan=[("icon",[f"{base}/icon.png"]),("featureGraphic",[f"{base}/featureGraphic.png"]),
+                            ("phoneScreenshots",sorted(glob.glob(f"{base}/phoneScreenshots/*.png"),
+                                key=lambda p:int(re.match(r".*/(\d+)",p).group(1))))]
+                      for typ,files in plan:
+                          log("PLAY_FILES",loc,typ,len(files))
+                          r=ps.delete(f"{B}/edits/{eid}/listings/{loc}/{typ}")
+                          log("PLAY_DELETE_OLD",loc,typ,r.status_code,r.text[:200])
+                          for f in files:
+                              data=open(f,"rb").read()
+                              r=ps.post(f"{UB}/edits/{eid}/listings/{loc}/{typ}",
+                                  params={"uploadType":"media"},data=data,
+                                  headers={"Content-Type":"image/png"})
+                              log("PLAY_UPLOAD",loc,typ,os.path.basename(f),r.status_code,r.text[:300])
+                              assert r.status_code<400,(loc,typ,f,r.text[:500])
+                  r=ps.put(f"{B}/edits/{eid}/tracks/production",json={"track":"production","releases":[
+                      {"name":"1.0.0","versionCodes":["3"],"status":"draft","releaseNotes":notes}]})
+                  log("PROD_PUT",r.status_code,r.text[:1500]); assert r.status_code<400
+                  r=ps.post(f"{B}/edits/{eid}:validate",json={})
+                  log("VALIDATE",r.status_code,r.text[:3000]); assert r.status_code<400,r.text[:2000]
+                  r=ps.post(f"{B}/edits/{eid}:commit",json={})
+                  log("COMMIT_PLAIN_SEND",r.status_code,r.text[:3000])
+                  ok=r.status_code<400
+                  if ok: eid=None
+              finally:
+                  if eid:
+                      r=ps.delete(f"{B}/edits/{eid}"); log("EDIT_DELETE_UNCOMMITTED",r.status_code)
+              play_readback("AFTER_PLAY")
+              sys.exit(0 if ok else 1)
+          PY
+          python3 /tmp/pub.py
