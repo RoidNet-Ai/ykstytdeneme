@@ -228,8 +228,13 @@ jobs:
               assert len(rd.get("notes") or "")>500, "review notes thin"
               asc_sets_readback("PRESUBMIT_ASC")
               st,d=call("GET",f"/v1/apps/{APP}/appPriceSchedule")
-              log("APP_PRICE_SCHEDULE",st,bool(d.get("data")))
-              if st>=400 or not d.get("data"):
+              log("APP_PRICE_SCHEDULE",st,json.dumps(d.get("data"))[:500])
+              if d.get("data"):
+                  sid=d["data"]["id"]
+                  for rel in ("manualPrices","automaticPrices"):
+                      mp=getall(f"/v1/appPriceSchedules/{sid}/{rel}",limit=50,include="appPricePoint,territory")
+                      log("APP_PRICE_"+rel,len(mp),json.dumps(mp)[:800])
+              if True:
                   pts=getall(f"/v1/apps/{APP}/appPricePoints",**{"filter[territory]":"USA","limit":200})
                   free=[p for p in pts if str(p["attributes"].get("customerPrice")) in ("0","0.0","0.00")]
                   log("APP_PRICE_POINTS_USA",len(pts),"free",len(free))
@@ -242,6 +247,10 @@ jobs:
                           "relationships":{"appPricePoint":{"data":{"type":"appPricePoints","id":free[0]["id"]}},
                                            "territory":{"data":{"type":"territories","id":"USA"}}}}]})
                   log("APP_PRICE_SCHEDULE_CREATED",st,json.dumps(d)[:600]); assert st<400,d
+                  sid=(d.get("data") or {}).get("id")
+                  if sid:
+                      mp=getall(f"/v1/appPriceSchedules/{sid}/manualPrices",limit=50,include="appPricePoint,territory")
+                      log("APP_PRICE_manualPrices_AFTER",len(mp),json.dumps(mp)[:800])
               subs=getall("/v1/reviewSubmissions",**{"filter[app]":APP,"filter[platform]":"IOS","limit":20})
               open_sub=[s for s in subs if s["attributes"].get("state") in ("READY_FOR_REVIEW","UNRESOLVED_ISSUES")]
               if open_sub: sub_id=open_sub[0]["id"]; log("REVSUB_REUSE",sub_id,open_sub[0]["attributes"].get("state"))
