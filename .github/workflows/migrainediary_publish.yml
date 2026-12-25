@@ -227,6 +227,21 @@ jobs:
               assert ver["attributes"].get("releaseType")=="AFTER_APPROVAL", ver["attributes"].get("releaseType")
               assert len(rd.get("notes") or "")>500, "review notes thin"
               asc_sets_readback("PRESUBMIT_ASC")
+              st,d=call("GET",f"/v1/apps/{APP}/appPriceSchedule")
+              log("APP_PRICE_SCHEDULE",st,bool(d.get("data")))
+              if st>=400 or not d.get("data"):
+                  pts=getall(f"/v1/apps/{APP}/appPricePoints",**{"filter[territory]":"USA","limit":200})
+                  free=[p for p in pts if str(p["attributes"].get("customerPrice")) in ("0","0.0","0.00")]
+                  log("APP_PRICE_POINTS_USA",len(pts),"free",len(free))
+                  assert free,"no free price point"
+                  st,d=call("POST","/v1/appPriceSchedules",{"data":{"type":"appPriceSchedules","relationships":{
+                      "app":{"data":{"type":"apps","id":APP}},
+                      "baseTerritory":{"data":{"type":"territories","id":"USA"}},
+                      "manualPrices":{"data":[{"type":"appPrices","id":"${price1}"}]}}},
+                      "included":[{"type":"appPrices","id":"${price1}","attributes":{"startDate":None},
+                          "relationships":{"appPricePoint":{"data":{"type":"appPricePoints","id":free[0]["id"]}},
+                                           "territory":{"data":{"type":"territories","id":"USA"}}}}]})
+                  log("APP_PRICE_SCHEDULE_CREATED",st,json.dumps(d)[:600]); assert st<400,d
               subs=getall("/v1/reviewSubmissions",**{"filter[app]":APP,"filter[platform]":"IOS","limit":20})
               open_sub=[s for s in subs if s["attributes"].get("state") in ("READY_FOR_REVIEW","UNRESOLVED_ISSUES")]
               if open_sub: sub_id=open_sub[0]["id"]; log("REVSUB_REUSE",sub_id,open_sub[0]["attributes"].get("state"))
@@ -242,9 +257,10 @@ jobs:
                   return st
               add_item("appStoreVersions","appStoreVersion",VER)
               for x in iaps:
-                  if x["attributes"].get("state") in ("READY_TO_SUBMIT","PREPARE_FOR_SUBMISSION"):
-                      add_item("inAppPurchases","inAppPurchaseV2",x["id"])
-                  else: log("IAP_NOT_ADDED_STATE",x["attributes"].get("productId"),x["attributes"].get("state"))
+                  for iv in getall(f"/v2/inAppPurchases/{x['id']}/versions",limit=50):
+                      log("IAP_VERSION",x["attributes"].get("productId"),iv["id"],iv["attributes"].get("state"))
+                      if iv["attributes"].get("state") not in ("APPROVED","REJECTED"):
+                          add_item("inAppPurchaseVersions","inAppPurchaseVersion",iv["id"])
               # creative assets in PREPARE_FOR_SUBMISSION must join submission
               _,d=call("GET",f"/v1/apps/{APP}/assetLibrary"); lib=d["data"]["id"]
               for im in getall(f"/v1/appAssetLibraries/{lib}/images",limit=100):
