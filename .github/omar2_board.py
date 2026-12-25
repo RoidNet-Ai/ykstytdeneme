@@ -1290,22 +1290,26 @@ def main():
                             else (pages_reason or "absent"))
     if store_pages:
         by_pkg = {r.get("package"): r for r in out if r.get("package")}
+        # an item that was on the board last build and is gone now is a clear; a
+        # package that never had an item is not, or the count flatters itself
+        prev_by_pkg = {r.get("package"): r for r in ((prev or {}).get("apps") or []) if r.get("package")}
         opened = cleared = 0
         for pkg, page in (store_pages.get("apps") or {}).items():
             rec = by_pkg.get(pkg)
             if not rec:
                 continue
-            had = any(f.get("kind") == "store_page_unverified" for f in (rec.get("findings") or []))
+            had = any(f.get("kind") in ("store_page_unverified", "store_page_not_launched")
+                      for f in ((prev_by_pkg.get(pkg) or {}).get("findings") or []))
             rec["findings"] = [f for f in (rec.get("findings") or [])
                                if f.get("kind") != "store_page_unverified"]
             fd = store_page_finding(rec, page)
             if fd:
                 rec["findings"].append(fd)
                 opened += 1
-            elif had or page.get("source") == "inline":
+            elif had:
                 cleared += 1
         log(f"screenshot counts: {SHOT_READS[0]} read from the store page")
-        log(f"store pages: {opened} open, {cleared} cleared by a 200, "
+        log(f"store pages: {opened} open, {cleared} cleared (a 200 settled an item that was there), "
             f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}, "
             f"{store_pages['summary'].get('inline_checked', 0)} re-read at build time")
     else:
