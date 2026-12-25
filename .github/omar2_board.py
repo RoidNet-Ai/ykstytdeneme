@@ -1345,6 +1345,19 @@ def main():
     store_pages = verify_store_pages(store_pages)
     notes["store_pages"] = (("fresh" if fresh_pages else "carried_only") if store_pages
                             else (pages_reason or "absent"))
+    # What a store-page verdict is, in the payload and not only in this file: it is a
+    # fetch of the public page, so "live" means a shopper can open that page in the
+    # locale that was read. It is not a console state: an app on an internal track or a
+    # draft has no public page and reads 404 here, and an app with a public page can
+    # still be on a draft in the console. Anyone quoting a count of live pages as "apps
+    # on the store", or as a release state, is quoting the wrong thing.
+    notes["store_page_meaning"] = dict(
+        verdict_source="a public fetch of play.google.com/store/apps/details, cache-busted, with the read time recorded",
+        live="the page answered 200: a shopper can open it in the locale that was read",
+        gone="the page answered 404 on every attempt",
+        not_a_console_state=("an internal-track or draft release has no public page and reads 404 here; "
+                             "a public page does not by itself mean the console release is production"),
+        reddening="three spread-out 404s, or a build-time 404 agreeing with a carried 404")
     if store_pages:
         by_pkg = {r.get("package"): r for r in out if r.get("package")}
         # an item that was on the board last build and is gone now is a clear; a
