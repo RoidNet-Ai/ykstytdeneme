@@ -39,6 +39,7 @@ ALL_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/a
 ASC = "https://api.appstoreconnect.apple.com/v1"
 notes = {}
 SHOT_READS = [0]   # page reads for below-target screenshot counts, logged once
+SHOT_UNREAD = [0]  # of those, pages that came back without a screenshot block
 norm = lambda s: re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
@@ -1319,6 +1320,9 @@ def main():
         r = rc_for(app, rc)
         if p.get("shot_counts_read"):
             SHOT_READS[0] += p["shot_counts_read"]
+        for lst in (p.get("listings") or []):
+            if ((lst.get("images") or {}).get("phoneScreenshots") or {}).get("count_unread"):
+                SHOT_UNREAD[0] += 1
         rec.update(apple=a, play=p, admob=m, revenuecat=r)
         rec["findings"] = findings_for(app, a, p, m, r)
         rec["numbers"] = dict(
@@ -1440,7 +1444,8 @@ def main():
                 opened += 1
             elif had:
                 cleared += 1
-        log(f"screenshot counts: {SHOT_READS[0]} read from the store page")
+        log(f"screenshot counts: {SHOT_READS[0]} read from the store page, "
+        f"{SHOT_UNREAD[0]} came back without a block and are recorded unread")
         log(f"store pages: {opened} open, {cleared} cleared (a 200 settled an item that was there), "
             f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}, "
             f"{store_pages['summary'].get('inline_checked', 0)} re-read at build time")
