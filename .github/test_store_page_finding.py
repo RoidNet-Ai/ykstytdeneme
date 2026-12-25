@@ -33,19 +33,23 @@ import urllib.request
 HERE = pathlib.Path(__file__).resolve().parent
 SRC = (HERE / 'omar2_board.py').read_text()
 WANT = {'_age_hours', 'merge_store_pages', 'store_page_finding', 'page_screenshot_count',
-        'play_page_read', 'refresh_play_shot_counts', 'verify_store_pages'}
+        'play_page_read', 'refresh_play_shot_counts', 'verify_store_pages',
+        'version_mentions', 'version_text_conflicts'}
 
 tree = ast.parse(SRC)
 mod = ast.Module(body=[n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in WANT],
                  type_ignores=[])
 g = {'time': time, 'os': __import__('os'), 're': re, 'urllib': urllib,
      'STORE_PAGES_MAX_AGE_H': 6, 'STORE_PAGES_MIN_PASSES': 3,
-     'PAGE_UA': 'test-agent'}
+     'PAGE_UA': 'test-agent', 'VERSION_TEXT_EXEMPT': ('anr_rate',),
+     '_AR_DIGITS': '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'}
 exec(compile(mod, '<omar2_board>', 'exec'), g)
 store_page_finding = g['store_page_finding']
 page_screenshot_count = g['page_screenshot_count']
 refresh_play_shot_counts = g['refresh_play_shot_counts']
 verify_store_pages = g['verify_store_pages']
+version_mentions = g['version_mentions']
+version_text_conflicts = g['version_text_conflicts']
 
 APP_PUBLISHED = {'id': 'x', 'package': 'com.roidnet.x', 'play': {'state': 'completed', 'version': '4'}}
 APP_DRAFT = {'id': 'y', 'package': 'com.roidnet.y', 'play': {'state': 'draft', 'version': '4'}}
@@ -166,6 +170,28 @@ check('a below-target count comes from the page, stamped',
       en)
 check('the API number is kept beside it', en.get('api_count') == 7, en)
 check('a listing at target is left alone', ar['count'] == 8 and 'count_source' not in ar, ar)
+
+# --- a finding may not name a version its own play block contradicts ----------
+check('an Arabic version mention is read',
+      version_mentions('\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0663') == {'3'})
+check('a tagged build is read', version_mentions('sent v1.4.1-4 to production') == {'1.4.1-4'})
+
+apps = [
+    {'id': 'stale', 'play': {'version': '4'},
+     'findings': [{'kind': 'admob_policy', 'title': 't', 'detail': '\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0663'}]},
+    {'id': 'anr', 'play': {'version': '17'},
+     'findings': [{'kind': 'anr_rate', 'title': 't', 'detail': '\u0627\u0644\u0625\u0635\u062f\u0627\u0631 4'}]},
+    {'id': 'agrees', 'play': {'version': '6'},
+     'findings': [{'kind': 'play_shots', 'title': 't', 'detail': 'version 6'}]},
+    {'id': 'noversion', 'play': {'version': '9'},
+     'findings': [{'kind': 'play_shots', 'title': 't', 'detail': 'no version named here'}]},
+]
+conf = version_text_conflicts(apps)
+check('a stale version in the prose is named', [c['app'] for c in conf] == ['stale'], conf)
+check('an ANR item naming the version the data belongs to is exempt',
+      all(c['app'] != 'anr' for c in conf), conf)
+check('a finding that agrees with its play block is silent',
+      all(c['app'] != 'agrees' for c in conf), conf)
 
 print()
 print(f'{failed} failure(s)')

@@ -738,6 +738,46 @@ def verify_store_pages(pages, reader=None, limit=200, gap=0.15):
     return pages
 
 
+# ---------------------------------------------------------------- version text check
+# A finding whose prose names a version its own play block contradicts sends whoever
+# reads it to fix something that is already fixed: dua.hajjumrah's item said "last
+# update 21 June, version 3, never touched" while the same payload recorded version 4
+# in production. The prose is written by a different generator than the play block, so
+# the two can drift; this check names the drift at build time instead of leaving it to
+# whoever notices. ANR items are exempt: they name the version the crash data belongs
+# to, which is legitimately older than production.
+VERSION_TEXT_EXEMPT = ("anr_rate",)
+_AR_DIGITS = "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"
+
+
+def version_mentions(text):
+    """The version numbers a piece of prose names, as strings."""
+    t = "".join(str(_AR_DIGITS.index(c)) if c in _AR_DIGITS else c for c in (text or ""))
+    out = set()
+    for m in re.finditer(r"(?:\u0627\u0644\u0625\u0635\u062f\u0627\u0631|\u0627\u0644\u0627\u0635\u062f\u0627\u0631|version)\s*([0-9]+(?:\.[0-9]+)*)", t, re.I):
+        out.add(m.group(1))
+    for m in re.finditer(r"\bv([0-9]+\.[0-9.]+-[0-9]+)\b", t):
+        out.add(m.group(1))
+    return out
+
+
+def version_text_conflicts(apps):
+    """Findings whose prose names a version the app's own play block does not have."""
+    out = []
+    for a in apps:
+        pv = ((a.get("play") or {}).get("version"))
+        if not pv:
+            continue
+        for f in (a.get("findings") or []):
+            if f.get("kind") in VERSION_TEXT_EXEMPT:
+                continue
+            said = version_mentions((f.get("title") or "") + " " + (f.get("detail") or ""))
+            if said and str(pv) not in said:
+                out.append(dict(app=a.get("id"), kind=f.get("kind"), text_versions=sorted(said),
+                                play_version=str(pv)))
+    return out
+
+
 def merge_store_pages(fresh, prev_pages):
     """Last known verdict per package, labelled stale when no fresh one arrived.
 
@@ -1280,6 +1320,14 @@ def main():
             rec["carried"] = took
             carried += 1
     log(f"carried forward {carried} apps from the previous payload")
+
+    # ---- version text: a finding whose prose names a version its own play block
+    # contradicts sends whoever reads it to fix what is already fixed
+    conflicts = version_text_conflicts(out)
+    notes["version_text_conflicts"] = conflicts
+    for c in conflicts:
+        log(f"version text conflict: {c['app']} {c['kind']} says {','.join(c['text_versions'])} "
+            f"while its play block says {c['play_version']}")
 
     # ---- store pages: a verdict that did not arrive this run does not clear an
     # item. The last known verdict is kept and labelled stale; only a 200 clears.
