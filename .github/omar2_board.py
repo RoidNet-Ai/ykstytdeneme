@@ -1325,6 +1325,15 @@ def main():
     # contradicts sends whoever reads it to fix what is already fixed
     conflicts = version_text_conflicts(out)
     notes["version_text_conflicts"] = conflicts
+    # say the rule out loud in the payload, not only in the code: a reader who sees
+    # "version 4" beside a production 17 is looking at the version the data belongs
+    # to, and nothing in the item says so
+    notes["version_text_rules"] = dict(
+        checked="every finding whose text names a version, against that app's own play.version",
+        exempt=list(VERSION_TEXT_EXEMPT),
+        exempt_reason=("anr_rate names the versionCode the crash data belongs to, which can be "
+                       "older than the version in production: its number is data, not the "
+                       "current release"))
     for c in conflicts:
         log(f"version text conflict: {c['app']} {c['kind']} says {','.join(c['text_versions'])} "
             f"while its play block says {c['play_version']}")
