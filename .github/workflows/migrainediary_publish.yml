@@ -255,17 +255,24 @@ jobs:
                       rel_key:{"data":{"type":rel_type,"id":rid}}}}})
                   log("REVITEM_ADD",rel_key,rid,st,json.dumps(d.get("errors") or "")[:400])
                   return st
+              # creative assets placed on the version ride with it; as standalone
+              # items they lock the version (BLOCKED_BY_STANDALONE_REVIEW) - remove
+              st,d=call("GET",f"/v1/reviewSubmissions/{sub_id}/items",limit=50,include="appAssetLibraryImage")
+              creative_ids={i["id"] for i in (d.get("included") or []) if i["type"]=="appAssetLibraryImages"}
+              for it in d.get("data") or []:
+                  rel=(it.get("relationships") or {}).get("appAssetLibraryImage",{}).get("data") or {}
+                  if rel.get("id") in creative_ids or creative_ids:
+                      st2,_=call("DELETE",f"/v1/reviewSubmissionItems/{it['id']}")
+                      log("REVITEM_CREATIVE_REMOVED",it["id"],rel.get("id"),st2)
               add_item("appStoreVersions","appStoreVersion",VER)
               for x in iaps:
                   for iv in getall(f"/v2/inAppPurchases/{x['id']}/versions",limit=50):
                       log("IAP_VERSION",x["attributes"].get("productId"),iv["id"],iv["attributes"].get("state"))
                       if iv["attributes"].get("state") not in ("APPROVED","REJECTED"):
                           add_item("inAppPurchaseVersions","inAppPurchaseVersion",iv["id"])
-              # creative assets in PREPARE_FOR_SUBMISSION must join submission
               _,d=call("GET",f"/v1/apps/{APP}/assetLibrary"); lib=d["data"]["id"]
               for im in getall(f"/v1/appAssetLibraries/{lib}/images",limit=100):
-                  if im["attributes"].get("state")=="PREPARE_FOR_SUBMISSION" and im["attributes"].get("category")=="CREATIVE_ASSETS":
-                      add_item("appAssetLibraryImages","appAssetLibraryImage",im["id"])
+                  log("LIBRARY_IMAGE",im["id"],im["attributes"].get("fileName"),im["attributes"].get("state"))
               st,d=call("PATCH",f"/v1/reviewSubmissions/{sub_id}",{"data":{"type":"reviewSubmissions","id":sub_id,"attributes":{"submitted":True}}})
               log("REVSUB_SUBMIT",sub_id,st,json.dumps(d)[:1500])
               time.sleep(15)
