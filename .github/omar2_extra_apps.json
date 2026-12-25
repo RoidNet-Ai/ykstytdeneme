@@ -1,0 +1,17 @@
+{
+  "note": "Live apps on a RoidNet developer page that the dashboard's index does not list, so the board never audited them. Found 25 Dec 2026 by rendering the developer page in a browser: RoidNet's page shows 39 apps, the catalogue had 35. Read here rather than added to the dashboard index, so that adding an app to the audit does not put a card on a page he reads. An entry whose package is not com.roidnet.* is recorded with its reason and skipped by the identity guard, so the exclusion stays visible instead of silent.",
+  "apps": [
+    {"id": "sarieapp.orderdelivery", "package": "com.roidnet.sarieapp.orderdelivery",
+     "name": "سريع - توصيل طلبات طعام", "name_ar": "سريع - توصيل طلبات طعام",
+     "why": "live on the RoidNet developer page, absent from the dashboard index"},
+    {"id": "Istanbul.Travel.Smart.Guide", "package": "com.roidnet.Istanbul.Travel.Smart.Guide",
+     "name": "Istanbul Travel Guide Smart AI", "name_ar": "Istanbul Travel Guide Smart AI",
+     "why": "live on the RoidNet developer page, absent from the dashboard index"},
+    {"id": "afif.restaurant.resort", "package": "com.roidnet.afif.restaurant.resort",
+     "name": "مطعم وشاليهات العفيف", "name_ar": "مطعم وشاليهات العفيف",
+     "why": "live on the RoidNet developer page, absent from the dashboard index"},
+    {"id": "medicalcosmeticskw.commerce", "package": "com.medicalcosmeticskw.commerce",
+     "name": "Medical Cosmetics Gulf", "name_ar": "ميدكال كوزماتيك جلف",
+     "why": "live on the RoidNet developer page; not a com.roidnet package, so the identity guard keeps it out of the board until that rule is changed on purpose"}
+  ]
+}

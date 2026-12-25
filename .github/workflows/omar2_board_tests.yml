@@ -35,3 +35,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Store-page verdicts - stale is quiet, fresh is red, live clears
         run: python3 .github/test_store_page_finding.py
+      - name: Catalogue supplement - an unlisted live app reaches the board, a guarded one says so
+        run: python3 .github/test_extra_apps.py

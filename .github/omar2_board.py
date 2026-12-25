@@ -81,6 +81,34 @@ def http(method, url, headers=None, body=None, raw=False):
 
 
 # ---------------------------------------------------------------- app list
+EXTRA_APPS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "omar2_extra_apps.json")
+
+
+def load_extra_apps(path=None):
+    """Live apps the dashboard index does not list, from the collector's own file.
+
+    Kept out of the dashboard index on purpose: adding an app to the audit must not put a
+    card on a page he reads. The identity guard still applies, and a package it rejects is
+    returned with its reason so the exclusion is reported instead of dropped quietly.
+    """
+    path = path or EXTRA_APPS
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception as e:
+        return [], [dict(package=None, why="supplement unreadable: " + repr(e)[:60])]
+    kept, skipped = [], []
+    for row in (data.get("apps") or []):
+        if not isinstance(row, dict):
+            continue
+        pkg = str(row.get("package") or "")
+        if not pkg.startswith("com.roidnet."):
+            skipped.append(dict(package=pkg, why=row.get("why") or "not a com.roidnet package"))
+            continue
+        kept.append(row)
+    return kept, skipped
+
+
 def load_apps(apple=None, admob=None):
     """The board covers every app we actually have: the dashboard index plus
     whatever the AdMob and Apple accounts report (com.roidnet.* only)."""
@@ -106,6 +134,17 @@ def load_apps(apple=None, admob=None):
     if isinstance(idx, list):
         for row in idx:
             add(row.get("package") or "", row.get("name"), row.get("ar"), row.get("current"))
+
+    # apps the dashboard index does not carry: live on a developer page, watched by nobody
+    extra, skipped_extra = load_extra_apps()
+    for row in extra:
+        add(row.get("package") or "", row.get("name"), row.get("name_ar"))
+    notes["extra_apps"] = dict(added=[r.get("package") for r in extra],
+                               skipped=skipped_extra)
+    for row in extra:
+        log(f"extra app in the catalogue: {row.get('package')}")
+    for row in skipped_extra:
+        log(f"extra app skipped by the identity guard: {row.get('package')}")
 
     # Apple: every bundle we sell, plus the numeric id -> bundle map for AdMob
     id_to_bundle = {}
