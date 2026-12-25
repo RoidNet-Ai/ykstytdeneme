@@ -38,6 +38,7 @@ INDEX_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main
 ALL_URL = "https://raw.githubusercontent.com/RoidNet-Ai/roidnet-dashboard/main/apps/data/all.json"
 ASC = "https://api.appstoreconnect.apple.com/v1"
 notes = {}
+SHOT_READS = [0]   # page reads for below-target screenshot counts, logged once
 norm = lambda s: re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
@@ -687,7 +688,7 @@ def refresh_play_shot_counts(pkg, play, target=8, limit=80, gap=1.2, reader=None
     return play
 
 
-def verify_store_pages(pages, reader=None, limit=40):
+def verify_store_pages(pages, reader=None, limit=200, gap=0.15):
     """Retry, at build time, every package whose verdict is stale or unread.
 
     The nightly checker is the only thing that reads these pages, so a package it
@@ -710,6 +711,8 @@ def verify_store_pages(pages, reader=None, limit=40):
             break
         r = reader(pkg)
         did += 1
+        if gap:
+            time.sleep(gap)
         rec["inline_verify"] = r
         st = r.get("status")
         if st == 200:
@@ -1212,6 +1215,8 @@ def main():
             p = dict(available=False, reason="test_failure")
         m = admob_for(app, admob)
         r = rc_for(app, rc)
+        if p.get("shot_counts_read"):
+            SHOT_READS[0] += p["shot_counts_read"]
         rec.update(apple=a, play=p, admob=m, revenuecat=r)
         rec["findings"] = findings_for(app, a, p, m, r)
         rec["numbers"] = dict(
@@ -1297,8 +1302,9 @@ def main():
             if fd:
                 rec["findings"].append(fd)
                 opened += 1
-            elif had:
+            elif had or page.get("source") == "inline":
                 cleared += 1
+        log(f"screenshot counts: {SHOT_READS[0]} read from the store page")
         log(f"store pages: {opened} open, {cleared} cleared by a 200, "
             f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}, "
             f"{store_pages['summary'].get('inline_checked', 0)} re-read at build time")
