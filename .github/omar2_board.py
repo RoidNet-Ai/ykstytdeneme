@@ -600,6 +600,141 @@ def _age_hours(read_at, now_at):
     return round((b - a) / 3600.0, 1)
 
 
+# ---------------------------------------------------------------- store page reads
+# Two facts used to be blurred into one item. "We could not read the page" and "the
+# page is not there" are different claims, and only the second is about the app: a
+# read that never happened must never sit where a real disappearance sits, or the
+# next real disappearance reads as another soft caution. Every read is also
+# cache-busted, because Play serves a CDN copy that can lag by minutes and a lagged
+# count looks exactly like a failed upload.
+PAGE_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+           "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+
+def page_screenshot_count(html):
+    """How many phone screenshots the page shows, from the page's own words.
+
+    The carousel labels every shot "Screenshot 3 of 6", which is the page stating its
+    own total; the indices are the fallback if that wording changes. None when the
+    page carries neither, so an unread count is never reported as zero.
+    """
+    of = re.findall(r"Screenshot\s+\d+\s+of\s+(\d+)", html or "", re.I)
+    if of:
+        return max(int(x) for x in of)
+    idx = re.findall(r'data-screenshot-index="(\d+)"', html or "")
+    if idx:
+        return max(int(i) for i in idx) + 1
+    return None
+
+
+def play_page_read(pkg, hl="en", gl="US", timeout=30):
+    """One fresh read of a public store page: status, screenshot count, title."""
+    at = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+    url = (f"https://play.google.com/store/apps/details?id={urllib.parse.quote(str(pkg))}"
+           f"&hl={hl}&gl={gl}&_cb={int(time.time() * 1000)}")
+    req = urllib.request.Request(url, headers={
+        "User-Agent": PAGE_UA, "Accept-Language": f"{hl},en;q=0.9",
+        "Cache-Control": "no-cache", "Pragma": "no-cache"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            html = r.read().decode("utf-8", "replace")
+            status = r.status
+    except urllib.error.HTTPError as e:
+        return dict(status=e.code, count=None, title=None, at=at)
+    except Exception as e:
+        return dict(status=0, count=None, title=None, at=at, error=repr(e)[:80])
+    m = re.search(r'<meta property="og:title" content="([^"]*)"', html)
+    from html import unescape
+    return dict(status=status, count=page_screenshot_count(html),
+                title=(unescape(m.group(1)) if m else None), at=at)
+
+
+def refresh_play_shot_counts(pkg, play, target=8, limit=80, gap=1.2, reader=None):
+    """One number per fact: a below-target screenshot count comes from the page.
+
+    The listing count is read from the Play API, which lags the store by up to a day,
+    while the screenshot item on the board is read from the page. Two numbers for one
+    fact is worse than one wrong number, because nobody knows which to distrust. So
+    when a listing is below target the page count becomes the count, and both are
+    kept with when each was read.
+    """
+    if not play or not play.get("available") or not pkg:
+        return play
+    reader = reader or play_page_read
+    play.setdefault("read_at", time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime()))
+    did = 0
+    for lst in play.get("listings") or []:
+        shots = (lst.get("images") or {}).get("phoneScreenshots") or {}
+        if (shots.get("count") or 0) >= target:
+            continue
+        if did >= limit:
+            break
+        loc = str(lst.get("locale") or "en").split("-")[0].lower()
+        r = reader(pkg, loc)
+        did += 1
+        shots["api_count"] = shots.get("count")
+        shots["api_read_at"] = play.get("read_at")
+        if r.get("status") == 200 and r.get("count") is not None:
+            shots["count"] = r["count"]
+            shots["count_source"] = "store page"
+            shots["count_read_at"] = r.get("at")
+        else:
+            shots["count_source"] = "play api"
+            shots["count_read_at"] = None
+        if gap:
+            time.sleep(gap)
+    play["shot_counts_read"] = did
+    return play
+
+
+def verify_store_pages(pages, reader=None, limit=40):
+    """Retry, at build time, every package whose verdict is stale or unread.
+
+    The nightly checker is the only thing that reads these pages, so a package it
+    missed keeps a verdict from an older day. One fresh read here settles it: a 200
+    clears the item (the finding was our read, not the listing), a 404 that agrees
+    with a carried 404 makes the item a live problem, and anything else is recorded
+    as a failed read rather than as a verdict about the app.
+    """
+    if not pages:
+        return pages
+    reader = reader or play_page_read
+    apps = pages.get("apps") or {}
+    did = 0
+    for pkg, rec in list(apps.items()):
+        if not isinstance(rec, dict):
+            continue
+        if rec.get("verdict") == "live" and not rec.get("stale"):
+            continue
+        if did >= limit:
+            break
+        r = reader(pkg)
+        did += 1
+        rec["inline_verify"] = r
+        st = r.get("status")
+        if st == 200:
+            rec.update(verdict="live", stale=False, read_at=r.get("at"), source="inline")
+            rec.pop("stale_reason", None)
+            rec["ever_live"] = True
+            rec.pop("read_failed", None)
+        elif st == 404:
+            rec.pop("read_failed", None)
+            if rec.get("verdict") == "gone":
+                rec.update(stale=False, read_at=r.get("at"), source="inline")
+                rec.pop("stale_reason", None)
+        else:
+            rec["read_failed"] = dict(status=st, at=r.get("at"), error=r.get("error"))
+    gone = sorted(k for k, r in apps.items() if isinstance(r, dict) and r.get("verdict") == "gone")
+    live = sorted(k for k, r in apps.items() if isinstance(r, dict) and r.get("verdict") == "live")
+    unknown = sorted(k for k, r in apps.items()
+                     if isinstance(r, dict) and r.get("verdict") not in ("gone", "live"))
+    stale = sorted(k for k, r in apps.items() if isinstance(r, dict) and r.get("stale"))
+    s = pages.setdefault("summary", {})
+    s.update(gone=len(gone), live=len(live), unknown=len(unknown), stale=len(stale),
+             fresh=len(apps) - len(stale), inline_checked=did)
+    return pages
+
+
 def merge_store_pages(fresh, prev_pages):
     """Last known verdict per package, labelled stale when no fresh one arrived.
 
@@ -656,26 +791,18 @@ def merge_store_pages(fresh, prev_pages):
 
 
 def store_page_finding(app, page):
-    """A 404 is only a finding when the app was published and is not visible now.
+    """What we know about a store page, and whose fact it is.
 
-    gone + never published   the page has never existed: "not launched yet",
-                             recorded quietly, never red. A draft app answers
-                             404 on its store page by design, and reddening that
-                             made sixteen unlaunched apps look like sixteen
-                             disappearances.
-    gone + published         the app is published in the console and its page
-                             answers 404: "vanished", red - but only when that 404
-                             was read recently. A stale verdict is not evidence of
-                             anything now: it becomes a quiet "unverified since"
-                             item instead of a red one, so a checker that has not
-                             run for two days cannot keep a live app red.
-    unknown                  neither a 200 nor a clean run of 404s: still red.
-    live                     a 200 was seen. Only this clears the item.
-
-    Whether the app was ever published comes from its own release record in the
-    payload (play.state), never from a single fetch, and it is also satisfied by
-    a live verdict seen earlier (ever_live), so an app that is taken down stays
-    red even if the console later forgets its release.
+    live                     a 200 was seen: the item clears.
+    gone + never published   the page has never existed: "not launched yet", quiet.
+    gone + published + fresh the app is published and the page answers 404: red.
+    gone + stale             the last check answered 404 and nothing has re-checked
+                             since: quiet, and worded as the age of our check rather
+                             than as a claim about the app.
+    read failed              our check could not read the page at all (timeout, 429,
+                             5xx): quiet, and worded as our failure. A read that never
+                             happened says nothing about the page, so it must never sit
+                             where a real disappearance sits.
     """
     if not page:
         return None
@@ -696,9 +823,26 @@ def store_page_finding(app, page):
     when = read_at or "an unrecorded time"
     if age is not None:
         when = f"{when}, {age}h before this build"
+    inline = page.get("inline_verify") or {}
+    failed = page.get("read_failed") or {}
     evidence = dict(package=app.get("package"), verdict=verdict, statuses=statuses,
                     regions=regions, attempts=len(attempts), stale=stale, read_at=read_at,
-                    age_hours=age, play_state=state or None, published=published)
+                    age_hours=age, play_state=state or None, published=published,
+                    inline_status=inline.get("status"), inline_at=inline.get("at"),
+                    inline_title=inline.get("title"))
+
+    # our own read failed: the item is about the check, never about the app
+    if verdict not in ("gone", "live") or failed:
+        why = (f"a read at build time returned {failed.get('status')}" if failed
+               else "no attempt could be completed")
+        return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
+                    severity="info", title="Store page check could not read the page",
+                    detail=(f"Our check could not read the store page: {seen} for {where}, last tried "
+                            f"{when}, and {why}. That says nothing about the page itself - a read that "
+                            "did not happen is not evidence that the page is gone. The item clears on a "
+                            "200 and becomes a problem only when a check reads 404."),
+                    rule="compliance: a published app must have a store page that answers 200",
+                    owner="Musa/Muse", evidence=dict(evidence, about="collector"), layer="quiet")
 
     if verdict == "gone" and not published:
         return dict(id=f"{app['id']}:store_page_not_launched", kind="store_page_not_launched",
@@ -711,31 +855,26 @@ def store_page_finding(app, page):
                     owner="Musa/Muse", evidence=evidence, layer="quiet")
 
     if stale:
-        # A verdict older than one checker run is the last thing we know, not what is
-        # true now. It stays visible - never silently dropped - but it is not a problem
-        # until a fresh check confirms it.
+        # The verdict is older than one checker run, so it is the last thing we know
+        # rather than what is true now. It stays visible - never silently dropped -
+        # and it says out loud that it is about our check, not about the app.
         return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
-                    severity="info", title="Store page unverified since the last check",
-                    detail=(f"The last check we have answered {seen} for {where} and was read {when}. "
-                            "That is older than one checker run, so it says nothing about the page now; "
-                            "the item clears when a fresh check answers 200 and becomes a problem if a "
+                    severity="info",
+                    title=f"Store page not re-checked since {read_at or 'the last run'}",
+                    detail=(f"The last check we have answered {seen} for {where} at {when}, and nothing "
+                            "has re-checked this package since. This item is the age of our check, not a "
+                            "statement about the app: it clears on a 200 and becomes a problem when a "
                             "fresh check answers 404."),
                     rule="compliance: a published app must have a store page that answers 200",
-                    owner="Musa/Muse", evidence=evidence, layer="quiet")
+                    owner="Musa/Muse", evidence=dict(evidence, about="check age"), layer="quiet")
 
-    if verdict == "gone":
-        title = ("Store page vanished" if page.get("ever_live")
-                 else "Published app has no visible store page")
-        detail = (f"The app is published in the console ({state or 'no state recorded'}) and every one "
-                  f"of {len(attempts)} checks answered 404 ({seen}) for {where}. Read {when}. A published "
-                  "app whose page cannot be seen stays open until a check answers 200.")
-    else:
-        title = "Store page could not be verified"
-        detail = (f"The checks answered {seen} for {where}, so the page could be neither seen nor "
-                  f"confirmed. Read {when}. The item stays open until a check answers 200.")
-    if stale:
-        detail += (" The verdict is older than one checker run, so no fresh check covered this package "
-                   "in this build.")
+    title = ("Store page vanished" if page.get("ever_live")
+             else "Published app has no visible store page")
+    detail = (f"The app is published in the console ({state or 'no state recorded'}) and every one "
+              f"of {len(attempts)} checks answered 404 ({seen}) for {where}. Read {when}. A published "
+              "app whose page cannot be seen stays open until a check answers 200.")
+    if inline.get("status") == 404:
+        detail += " A read at build time also answered 404."
     return dict(id=f"{app['id']}:store_page_unverified", kind="store_page_unverified",
                 severity="high", title=title, detail=detail,
                 rule="compliance: a published app must have a store page that answers 200",
@@ -836,12 +975,19 @@ def findings_for(app, apple, play, admob, rc):
 
     # Play screenshots: 8 per language
     for lst in play.get("listings") or []:
-        n = (lst.get("images", {}).get("phoneScreenshots") or {}).get("count", 0)
+        shots = (lst.get("images", {}).get("phoneScreenshots") or {})
+        n = shots.get("count", 0)
         if play_live and n < 8:
+            src = shots.get("count_source") or "play api"
+            read_at = shots.get("count_read_at") or play.get("read_at")
             add(f"play_shots_{lst['locale']}", "medium", f"Play screenshots below target ({lst['locale']})",
-                f"{n} phone screenshots in {lst['locale']}; the target is 8.",
+                f"{n} phone screenshots in {lst['locale']}"
+                + (f" (read from the store page at {read_at})" if src == "store page" and read_at else "")
+                + "; the target is 8.",
                 "images: 8 phone screenshots per language on Google Play",
-                owner="Omar 1", evidence={"locale": lst["locale"], "count": n, "target": 8})
+                owner="Omar 1", evidence={"locale": lst["locale"], "count": n, "target": 8,
+                                          "source": src, "read_at": read_at,
+                                          "api_count": shots.get("api_count")})
         if not (lst.get("images", {}).get("featureGraphic") or {}).get("count"):
             add(f"play_feature_{lst['locale']}", "medium", f"Play feature graphic missing ({lst['locale']})",
                 "Google Play requires a feature graphic in every language listing.",
@@ -1060,6 +1206,7 @@ def main():
             app["apple_id"] = a.get("id")
             rec["apple_id"] = a.get("id")
         p = play_for(app, playH)
+        p = refresh_play_shot_counts(app.get("package"), p)
         _fail = [x.strip() for x in (os.environ.get("OMAR2_TEST_FAIL_APPS") or "").split(",") if x.strip()]
         if _fail and app.get("package") in _fail:
             p = dict(available=False, reason="test_failure")
@@ -1133,6 +1280,7 @@ def main():
     # item. The last known verdict is kept and labelled stale; only a 200 clears.
     fresh_pages, pages_reason = load_store_pages()
     store_pages = merge_store_pages(fresh_pages, (prev or {}).get("store_pages"))
+    store_pages = verify_store_pages(store_pages)
     notes["store_pages"] = (("fresh" if fresh_pages else "carried_only") if store_pages
                             else (pages_reason or "absent"))
     if store_pages:
@@ -1152,7 +1300,8 @@ def main():
             elif had:
                 cleared += 1
         log(f"store pages: {opened} open, {cleared} cleared by a 200, "
-            f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}")
+            f"{store_pages['summary']['stale']} stale verdict(s) of {store_pages['summary']['packages']}, "
+            f"{store_pages['summary'].get('inline_checked', 0)} re-read at build time")
     else:
         log(f"store pages: no verdicts ({notes['store_pages']}); nothing cleared")
 
