@@ -1,4 +1,5 @@
 import 'package:intl/intl.dart';
+import '../format.dart';
 
 /// Numbers follow the reader's language: Turkish and Arabic write a decimal
 /// comma, English writes a point. One place, so a score cannot be formatted
@@ -29,5 +30,5 @@ String formatDayMonth(String lang, DateTime date) {
   // 'en' explicitly: the pattern already carries the language's order, and
   // only a locale whose data is loaded can be named here - a named 'tr' throws
   // UninitializedLocaleData in a test that never calls initializeDateFormatting.
-  return DateFormat(pattern, 'en').format(date);
+  return formatDate(date, 'en', pattern: pattern);
 }
