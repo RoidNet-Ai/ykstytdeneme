@@ -197,12 +197,24 @@ for bundle in APPS:
         print('TERRITORIES total=', len(tas), 'available=', len(avail))
     if MODE == 'submit':
         stp, ps = call('GET', f'/v1/apps/{app}/appPriceSchedule')
-        print('PRICE_SCHEDULE get ->', stp)
-        if stp >= 300:
+        sched_id = ((ps.get('data') or {}).get('id')) if stp < 300 else None
+        print('PRICE_SCHEDULE get ->', stp, sched_id)
+        manual = []
+        if sched_id:
+            manual = getall(f'/v1/appPriceSchedules/{sched_id}/manualPrices', **{'limit': 50})
+            print('PRICE_MANUAL existing=', [(m['id'], (m.get('attributes') or {}).get('startDate')) for m in manual])
+        if not manual:
             pps = getall(f'/v1/apps/{app}/appPricePoints', **{'filter[territory]': 'USA', 'limit': 200})
             free = [x for x in pps if str((x.get('attributes') or {}).get('customerPrice')) in ('0', '0.0', '0.00')]
             print('PRICE_POINTS usa=', len(pps), 'free=', [x['id'] for x in free])
-            if free:
+            if free and sched_id:
+                body = {'data': {'type': 'appPrices', 'attributes': {'startDate': None},
+                                 'relationships': {
+                                     'appPriceSchedule': {'data': {'type': 'appPriceSchedules', 'id': sched_id}},
+                                     'appPricePoint': {'data': {'type': 'appPricePoints', 'id': free[0]['id']}}}}}
+                stp, ps = call('POST', '/v1/appPrices', body)
+                print('PRICE_MANUAL create ->', stp, str(ps)[:400])
+            elif free:
                 body = {'data': {'type': 'appPriceSchedules', 'relationships': {
                             'app': {'data': {'type': 'apps', 'id': app}},
                             'baseTerritory': {'data': {'type': 'territories', 'id': 'USA'}},
@@ -211,9 +223,11 @@ for bundle in APPS:
                                       'attributes': {'startDate': None},
                                       'relationships': {'appPricePoint': {'data': {'type': 'appPricePoints', 'id': free[0]['id']}}}}]}
                 stp, ps = call('POST', '/v1/appPriceSchedules', body)
-                print('PRICE_SCHEDULE create ->', stp, str(ps)[:300])
-                stp, ps = call('GET', f'/v1/apps/{app}/appPriceSchedule')
-                print('PRICE_SCHEDULE readback ->', stp, ((ps.get('data') or {}).get('id')))
+                print('PRICE_SCHEDULE create ->', stp, str(ps)[:400])
+            stp, ps = call('GET', f'/v1/apps/{app}/appPriceSchedule')
+            sched_id = ((ps.get('data') or {}).get('id')) if stp < 300 else None
+            manual = getall(f'/v1/appPriceSchedules/{sched_id}/manualPrices', **{'limit': 50}) if sched_id else []
+            print('PRICE_READBACK schedule=', sched_id, 'manual=', [m['id'] for m in manual])
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
     rda = (rd.get('data') or {}).get('attributes') or {}
     notes_len = len(rda.get('notes') or '')
