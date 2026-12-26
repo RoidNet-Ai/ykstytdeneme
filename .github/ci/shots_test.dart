@@ -785,6 +785,7 @@ void main() {
           await pumpFor(t, 2000);
           await shotScreen('answer', note: answerNote);
           var done = false;
+          final notes = <String>[];
           for (var q = 0; q < 16 && !done; q++) {
             // The first question is already answered for the answer frame. The
             // next seven are answered right and the last two deliberately wrong,
@@ -792,6 +793,9 @@ void main() {
             // list: a perfect score leaves that screen nearly empty, and a bad
             // one sells nothing.
             final o = await optionFinder(t, bank, right: q <= 7);
+            if (o == null) {
+              notes.add('question $q: no option matched the question on screen');
+            }
             if (o != null) {
               await t.ensureVisible(o.finder);
               await pumpFor(t, 300);
@@ -799,13 +803,22 @@ void main() {
               await pumpFor(t, 1400);
             }
             final next = bottomButton(t);
-            if (next == null) break;
+            if (next == null) {
+              // Name the step that was missing instead of breaking silently: on 26
+              // December this walk threw 'the round never reached its result page'
+              // and nothing said whether the option, the button or the title was
+              // the thing not found, so a 45-minute run taught nothing.
+              notes.add('question $q: no bottom button on screen');
+              break;
+            }
             await t.tapAt(next);
             await pumpFor(t, 1300);
             done = resultsShown(t);
           }
           if (!done) {
-            throw StateError('the round never reached its result page after 16 questions');
+            throw StateError(
+                'the round never reached its result page after 16 questions'
+                "${notes.isEmpty ? '' : '; ' + notes.join('; ')}");
           }
           debugPrint('STEP results');
           await shotScreen('results');
