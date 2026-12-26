@@ -32,7 +32,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 SRC = (HERE / 'omar2_board.py').read_text()
 
 WANT_FN = {'page_ads_declaration', 'admob_record_verdict', 'apple_shot_shortfall'}
-WANT_CONST = {'ADS_DECLARATIONS', 'ADS_OWNED'}
+WANT_CONST = {'ADS_DECLARATIONS', 'ADS_OWNED', 'NO_ADS_SDK'}
 
 tree = ast.parse(SRC)
 body = []
@@ -131,6 +131,12 @@ check('the feature-graphic family is still in the code', fg is not None, fg)
 check('and it is marked info, not medium', fg and fg.group(1) == '"info"', fg and fg.group(1))
 check('and it is layered quiet so it is out of the problem count',
       'evidence={"locale": lst["locale"], "verifiable": False}, layer="quiet"' in SRC)
+
+# ---- 5. a listing that declares ads for a build with none is a listing error -------
+check('virtualsim is recorded as a build with no ads SDK',
+      'com.roidnet.virtualsim.tempnumber.american' in g['NO_ADS_SDK'], g['NO_ADS_SDK'])
+check('and the source routes it to a listing item, not to the AdMob family',
+      'play_ads_declaration_wrong' in SRC and 'NO_ADS_SDK' in SRC)
 
 print()
 print('%d failure(s)' % len(FAILS))

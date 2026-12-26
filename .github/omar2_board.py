@@ -697,6 +697,13 @@ ADS_OWNED = {
     "com.roidnet.masarif.MoneyManager.SpendingTracker",
 }
 
+# Apps whose build carries no ads SDK at all, read in the repo rather than guessed. A
+# listing that declares ads for one of these is a listing error - the declaration is
+# what needs fixing - and it must not be turned into a missing-AdMob-record item.
+NO_ADS_SDK = {
+    "com.roidnet.virtualsim.tempnumber.american",  # in-app purchase only, no ads SDK in the tree
+}
+
 
 def admob_record_verdict(contains_ads, page_status=None, owned=True):
     """What an absent AdMob record means, decided by the listing's own declaration.
@@ -1295,8 +1302,20 @@ def findings_for(app, apple, play, admob, rc):
                 play["contains_ads_read_at"] = r.get("at")
                 play["contains_ads_status"] = r.get("status")
                 time.sleep(1.2)
-            verdict = admob_record_verdict(flag, play.get("contains_ads_status"),
-                                           owned=str(app.get("package") or "") in ADS_OWNED)
+            _pkg = str(app.get("package") or "")
+            if flag is True and _pkg in NO_ADS_SDK:
+                # Nothing in the build can serve an ad, so the ads declaration is the defect.
+                add("play_ads_declaration_wrong", "medium",
+                    "Listing declares ads, the build carries none",
+                    "The store listing says the app contains ads and the app's build carries no ads "
+                    "SDK - it monetises through in-app purchase - so the declaration is what needs "
+                    "fixing, not a missing AdMob record.",
+                    "listing: the ads declaration must match what the build does", owner="Omar 1",
+                    evidence={"contains_ads": True, "ads_sdk": False})
+                verdict = None
+            else:
+                verdict = admob_record_verdict(flag, play.get("contains_ads_status"),
+                                               owned=_pkg in ADS_OWNED)
             if verdict:
                 add(verdict["kind"], verdict["severity"], verdict["title"], verdict["detail"],
                     "ads: AdMob records linked to the correct store app", layer=verdict["layer"],
