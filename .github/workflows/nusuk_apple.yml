@@ -1,4 +1,9 @@
 name: nusuk.hajj.omra Apple (inspect/prepare/submit)
+# Guarded to com.roidnet.nusuk.hajj.omra / app 6760889643 in the tool.
+# inspect is read-only. prepare creates/fixes version 2.0.5 + IAP and is
+# idempotent. submit gates hard, then sends ONE review submission
+# (version + IAP version) and reads back WAITING_FOR_REVIEW.
+# Release is always AFTER_APPROVAL, never MANUAL. No certificates.
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +15,19 @@ on:
         default: '2.0.5'
       build:
         default: '1057'
+      iap_screenshot_path:
+        description: 'Repo path to IAP review screenshot (prepare only)'
+        required: false
+        default: ''
+      iap_screenshot_url:
+        description: 'URL of IAP review screenshot (prepare only)'
+        required: false
+        default: ''
+      allow_territory_gap:
+        description: 'Submit even if a territory is unavailable (explicit owner decision only)'
+        type: boolean
+        required: false
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -32,5 +50,8 @@ jobs:
           MODE: ${{ inputs.mode }}
           VERSION: ${{ inputs.version }}
           BUILD: ${{ inputs.build }}
+          IAP_SCREENSHOT_PATH: ${{ inputs.iap_screenshot_path }}
+          IAP_SCREENSHOT_URL: ${{ inputs.iap_screenshot_url }}
+          ALLOW_TERRITORY_GAP: ${{ inputs.allow_territory_gap == true && '1' || '0' }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 tools/nusuk_apple.py
