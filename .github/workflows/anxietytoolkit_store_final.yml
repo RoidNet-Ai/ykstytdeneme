@@ -690,9 +690,7 @@ jobs:
                                              "relationships": {
                                                  "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
                                                  "inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": x["id"]}}}}})
-                      call("PATCH", f"/v1/reviewSubmissions/{sub_id}",
-                           {"data": {"type": "reviewSubmissions", "id": sub_id,
-                                     "attributes": {"submitted": True}}})
+                      raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
                       log("FINAL_ASC review submission sent", sub_id)
 
               # ---- read back ----
