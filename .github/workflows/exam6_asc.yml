@@ -1,4 +1,10 @@
 name: Exam six ASC inspect/submit (asvabprep ielts nclexrn realestateprep satprep pmpprep)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 
 # Muhammad urgent 2026-12-22: build/upload iOS for six exam apps, submit any
 # actually ready. inspect = read-only ASC + Play + RevenueCat state.
@@ -14,7 +20,7 @@ on:
         required: true
         default: inspect
         type: choice
-        options: [inspect, submit]
+        options: [inspect]
       slugs:
         description: 'comma-separated slugs (empty = all six)'
         required: false
