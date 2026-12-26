@@ -207,14 +207,7 @@ for bundle in APPS:
             pps = getall(f'/v1/apps/{app}/appPricePoints', **{'filter[territory]': 'USA', 'limit': 200})
             free = [x for x in pps if str((x.get('attributes') or {}).get('customerPrice')) in ('0', '0.0', '0.00')]
             print('PRICE_POINTS usa=', len(pps), 'free=', [x['id'] for x in free])
-            if free and sched_id:
-                body = {'data': {'type': 'appPrices', 'attributes': {'startDate': None},
-                                 'relationships': {
-                                     'appPriceSchedule': {'data': {'type': 'appPriceSchedules', 'id': sched_id}},
-                                     'appPricePoint': {'data': {'type': 'appPricePoints', 'id': free[0]['id']}}}}}
-                stp, ps = call('POST', '/v1/appPrices', body)
-                print('PRICE_MANUAL create ->', stp, str(ps)[:400])
-            elif free:
+            if free:
                 body = {'data': {'type': 'appPriceSchedules', 'relationships': {
                             'app': {'data': {'type': 'apps', 'id': app}},
                             'baseTerritory': {'data': {'type': 'territories', 'id': 'USA'}},
