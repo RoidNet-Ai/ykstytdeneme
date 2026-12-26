@@ -36,6 +36,11 @@ void main() {
     final lines = entity.readAsLinesSync();
     for (var i = 0; i < lines.length; i++) {
       final line = lines[i];
+      // A comment is not shipped text, and this guard is about shipped text.
+      final t = line.trimLeft();
+      if (t.startsWith('//') || t.startsWith('/*') || t.startsWith('*')) {
+        continue;
+      }
       if (_arabic.allMatches(line).length < 3) continue;
       if (_latinRun.hasMatch(line.replaceAll(_exempt, ''))) {
         final locale = _urduOrPersian.hasMatch(path) ? 'Urdu/Persian (۰۱۲۳۴۵۶۷۸۹)' : 'Arabic (٠١٢٣٤٥٦٧٨٩)';
