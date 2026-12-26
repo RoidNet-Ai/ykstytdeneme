@@ -640,7 +640,7 @@ jobs:
                       print('sub versions query failed',s['attributes'].get('productId'))
           item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
           print('ITEM',item['id'],item['attributes'].get('state'))
-          call('PATCH',f"/v1/reviewSubmissions/{sub['id']}",{'data':{'type':'reviewSubmissions','id':sub['id'],'attributes':{'submitted':True}}})
+          raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
           print('SUBMITTED',sub['id'])
           sub2=call('GET',f"/v1/reviewSubmissions/{sub['id']}")['data']
           print('READBACK submission',sub2['id'],sub2['attributes'].get('state'),sub2['attributes'].get('submittedDate'))
