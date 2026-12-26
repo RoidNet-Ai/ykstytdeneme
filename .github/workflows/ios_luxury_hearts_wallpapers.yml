@@ -1,4 +1,10 @@
 name: iOS luxury.hearts.wallpapers (state/apply/submit)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 # Host workflow: RoidNet-Projects has no ASC_KEY_P8/IOS_KEY_A/IOS_KEY_B
 # secrets, so this runs in RoidNet-Ai/ykstytdeneme where the org secrets
 # exist (same pattern as ios_pinkwallpaper.yml). It checks out
@@ -9,7 +15,7 @@ name: iOS luxury.hearts.wallpapers (state/apply/submit)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state, apply, submit or verify', required: true, default: 'state', type: choice, options: [state, apply, publish, submit, verify]}
+      mode: {description: 'state, apply or verify', required: true, default: 'state', type: choice, options: [state, apply, publish, verify]}
       version_name: {description: 'Version name', required: false, default: '1.0.8'}
       build_number: {description: 'Build number (higher than every existing Apple build)', required: false, default: '17'}
       artifact_run_id: {description: 'publish mode: host run id holding luxury-hearts-ipa artifact', required: false, default: '50026733561'}
