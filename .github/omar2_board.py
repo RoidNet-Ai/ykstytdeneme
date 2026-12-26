@@ -687,7 +687,18 @@ def page_ads_declaration(html):
     return False
 
 
-def admob_record_verdict(contains_ads, page_status=None):
+# Apps whose ads are his to monetise. An absent AdMob record on one of these is a gap.
+# On anything else it is a question, not a verdict: an app that is not his has no record
+# here by design, and the board must not claim ownership it cannot establish. Adding a
+# package to this set is a statement about who owns the app, so it is kept as one line
+# each rather than derived from a name or an org it happens to sit in.
+ADS_OWNED = {
+    "com.roidnet.hifzalquranalkareem",
+    "com.roidnet.masarif.MoneyManager.SpendingTracker",
+}
+
+
+def admob_record_verdict(contains_ads, page_status=None, owned=True):
     """What an absent AdMob record means, decided by the listing's own declaration.
 
     An app whose listing declares ads and has no AdMob record is worth opening:
@@ -697,6 +708,19 @@ def admob_record_verdict(contains_ads, page_status=None):
     quiet - and a 404 from the US storefront is recorded as exactly that, because a
     regional app is far more often country-restricted than removed.
     """
+    if contains_ads is True and not owned:
+        # Declares ads, no record, and it is not one of his apps: that is a question for
+        # him, not a problem on his board. Worded so an answer brings it straight back.
+        tail = ""
+        if page_status == 404:
+            tail = (" The US storefront does not list this package either, which for a regional "
+                    "app is more likely a country restriction than a removed app.")
+        return dict(kind="admob_ownership_question", severity="low", layer="quiet",
+                    title="Declares ads, no AdMob record in your account - if it is yours, say so",
+                    detail=("The store listing declares that this app contains ads and there is no "
+                            "AdMob record for it in the account. If the app is yours it is missing "
+                            "its record and comes back as a problem; if it is a client's, its ads "
+                            "are not yours to track and this stays quiet." + tail))
     if contains_ads is True:
         return dict(kind="admob_missing", severity="high", layer="problem",
                     title="No AdMob record for an app whose listing shows ads",
@@ -1271,7 +1295,8 @@ def findings_for(app, apple, play, admob, rc):
                 play["contains_ads_read_at"] = r.get("at")
                 play["contains_ads_status"] = r.get("status")
                 time.sleep(1.2)
-            verdict = admob_record_verdict(flag, play.get("contains_ads_status"))
+            verdict = admob_record_verdict(flag, play.get("contains_ads_status"),
+                                           owned=str(app.get("package") or "") in ADS_OWNED)
             if verdict:
                 add(verdict["kind"], verdict["severity"], verdict["title"], verdict["detail"],
                     "ads: AdMob records linked to the correct store app", layer=verdict["layer"],

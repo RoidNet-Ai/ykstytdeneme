@@ -32,7 +32,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 SRC = (HERE / 'omar2_board.py').read_text()
 
 WANT_FN = {'page_ads_declaration', 'admob_record_verdict', 'apple_shot_shortfall'}
-WANT_CONST = {'ADS_DECLARATIONS'}
+WANT_CONST = {'ADS_DECLARATIONS', 'ADS_OWNED'}
 
 tree = ast.parse(SRC)
 body = []
@@ -75,20 +75,30 @@ check('the Arabic declaration is recognised', page_ads_declaration(AR_WITH_ADS) 
       page_ads_declaration(AR_WITH_ADS))
 
 # ---- 2. what the absence of an AdMob record means ----------------------------
-v = admob_record_verdict(True)
-check('ads declared and no record is a problem item', v and v['kind'] == 'admob_missing'
+v = admob_record_verdict(True, owned=True)
+check('ads declared and no record on one of his apps is a problem item', v and v['kind'] == 'admob_missing'
       and v['severity'] == 'high' and v['layer'] == 'problem', v)
 check('and it says something is serving that is not this account',
       v and 'another network' in v['detail'] and 'deleted' in v['detail'], v)
 
-check('ads not declared and no record is not an item at all', admob_record_verdict(False) is None,
-      admob_record_verdict(False))
+check('ads not declared and no record is not an item at all', admob_record_verdict(False, owned=True) is None,
+      admob_record_verdict(False, owned=True))
 
-v = admob_record_verdict(None)
+# an app that is not his: the same facts are a question, never a problem
+v = admob_record_verdict(True, owned=False)
+check('ads declared, no record, not his app: quiet', v and v['layer'] == 'quiet' and v['severity'] == 'low', v)
+check('and it asks him whether the app is his', v and 'if it is yours' in v['title'], v)
+check('and it says an answer brings it back', v and 'comes back as a problem' in v['detail'], v)
+check('a client app with no ads declared stays silent',
+      admob_record_verdict(False, owned=False) is None, admob_record_verdict(False, owned=False))
+v = admob_record_verdict(True, 404, owned=False)
+check('and a 404 is still named as a likely country restriction', v and 'country restriction' in v['detail'], v)
+
+v = admob_record_verdict(None, owned=True)
 check('an unread page is quiet, not a problem', v and v['layer'] == 'quiet' and v['severity'] == 'low', v)
 check('and it says the question is unknown', v and 'unknown' in v['detail'], v)
 
-v = admob_record_verdict(None, 404)
+v = admob_record_verdict(None, 404, owned=True)
 check('a 404 from the US storefront says exactly that', v and 'US storefront' in v['title'], v)
 check('and calls it a likely country restriction, not a missing app',
       v and 'country restriction' in v['detail'], v)
