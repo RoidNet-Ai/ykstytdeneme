@@ -217,15 +217,18 @@ def load_versions(app):
               'releaseType=', a.get('releaseType'),
               'copyright=', a.get('copyright'), v['id'])
         if a.get('appStoreState') == 'READY_FOR_SALE':
-            live = v
+            key = tuple(int(x) if x.isdigit() else 0
+                        for x in (a.get('versionString') or '0').split('.'))
+            if live is None or key > live[0]:
+                live = (key, v)
         if a.get('versionString') == VERSION:
             target = v
-    return versions, live, target
+    return versions, (live[1] if live else None), target
 
 
 def load_builds(app):
     builds = getall(f'/v1/apps/{app}/builds',
-                    **{'limit': 25, 'sort': '-uploadedDate'})
+                    **{'limit': 25})
     for b in builds:
         a = b['attributes']
         print('BUILD', a.get('version'), a.get('processingState'),
@@ -497,7 +500,7 @@ def ensure_version_locs(target, live):
                  for l in version_locs(live['id'])} if live else {}
     target_locs = {l['attributes'].get('locale'): l
                    for l in version_locs(target['id'])}
-    for locale in sorted(set(live_locs) | set(WHATS_NEW)):
+    for locale in sorted(live_locs or WHATS_NEW):
         src = (live_locs.get(locale) or {}).get('attributes') or {}
         loc = target_locs.get(locale)
         if loc is None:
@@ -550,12 +553,21 @@ def ensure_appinfo_locs(app):
         return
     ai, locs = editable[0]
     by_locale = {l['attributes'].get('locale'): l for l in locs}
-    for locale, subtitle in SUBTITLES.items():
+    # Only locales the app already lists in (ar-SA); creating a brand-new
+    # store locale needs a name/description/screenshots decision, not a
+    # silent side effect of prepare.
+    known = {l['attributes'].get('locale')
+             for _ai, ls in infos for l in ls}
+    names = {l['attributes'].get('locale'): l['attributes'].get('name')
+             for _ai, ls in infos for l in ls}
+    for locale in sorted(known):
+        subtitle = SUBTITLES.get(locale, '')
         loc = by_locale.get(locale)
         if loc is None:
             st, d = call('POST', '/v1/appInfoLocalizations', {'data': {
                 'type': 'appInfoLocalizations',
                 'attributes': {'locale': locale, 'subtitle': subtitle,
+                               'name': names.get(locale),
                                'privacyPolicyUrl': PRIVACY_URL},
                 'relationships': {'appInfo': {'data': {
                     'type': 'appInfos', 'id': ai['id']}}}}})
@@ -566,7 +578,7 @@ def ensure_appinfo_locs(app):
             continue
         cur = loc['attributes']
         attrs = {}
-        if not cur.get('subtitle'):
+        if subtitle and not cur.get('subtitle'):
             attrs['subtitle'] = subtitle
         if cur.get('privacyPolicyUrl') != PRIVACY_URL:
             attrs['privacyPolicyUrl'] = PRIVACY_URL
