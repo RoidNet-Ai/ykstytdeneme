@@ -25,6 +25,7 @@ for _loc in ("en-US", "ar-SA", "es-MX"):
         (_loc, _loc, "sevenInchScreenshots", f"{_loc}/play-7in", 8, (1200, 1920)),
         (_loc, _loc, "tenInchScreenshots", f"{_loc}/play-10in", 8, (1600, 2560)),
         (_loc, _loc, "featureGraphic", f"{_loc}/play-feature/feature.png", 1, (1024, 500)),
+        (_loc, _loc, "icon", "../../current/play/en/icon.png", 1, (512, 512)),
     ]
 
 def files_for(rel, count, size):
@@ -160,6 +161,17 @@ def play(probe):
     st, det = call("GET", f"{API}/edits/{eid}/details")
     print("DETAILS", st, json.dumps(det)[:400], flush=True)
     assert "en-US" in langs, langs
+    if not probe:
+        folder = {"en-US": "en-US", "ar-SA": "ar", "es-MX": "es-ES"}
+        for loc, fold in folder.items():
+            base = f"art/store/fastlane/metadata/android/{fold}"
+            body = {"language": loc,
+                    "title": open(base + "/title.txt").read().strip(),
+                    "shortDescription": open(base + "/short_description.txt").read().strip(),
+                    "fullDescription": open(base + "/full_description.txt").read().strip()}
+            st, d = call("PUT", f"{API}/edits/{eid}/listings/{loc}", body)
+            print("LISTING_PUT", loc, st, body["title"], d if st != 200 else "", flush=True)
+            assert st == 200, d
     for locale, lang, typ, rel, count, size in PLAY:
         st, d = call("GET", f"{API}/edits/{eid}/listings/{locale}/{typ}")
         print("BEFORE", locale, typ, st, "count", len(d.get("images") or []), flush=True)
