@@ -459,7 +459,17 @@ void main() {
     addTearDown(() => ErrorWidget.builder = savedErrorBuilder);
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    // Which device kind this set was drawn on. The verifier matches a set to a
+    // table row by this line, and without it the whole set is unmeasurable: a
+    // complete capture that nothing can compare, which is what happened on the
+    // first dispatch. The workflow declares the kind because it booted the
+    // simulator and cannot be wrong about it, and there is deliberately no
+    // default here - a run that forgot to say which device writes no line at
+    // all, and the verifier keeps refusing that set rather than filing it under
+    // a guess.
+    const shotKind = String.fromEnvironment('SHOT_KIND');
+    File('$dirPath/manifest.txt')
+        .writeAsStringSync(shotKind.isEmpty ? '' : '# kind: $shotKind\n');
     // package_info_plus has no host implementation inside `flutter test`, and the
     // settings screen asks it for the version. On a device the plugin answers; in
     // the dry walk the future never settles, lands as an unhandled
