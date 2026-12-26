@@ -524,7 +524,7 @@ jobs:
           print('SUBMISSION',sub['id'],sub['attributes'].get('state'))
           item=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub['id']}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':vid}}}}})['data']
           print('ITEM',item['id'],item['attributes'].get('state'))
-          call('PATCH',f"/v1/reviewSubmissions/{sub['id']}",{'data':{'type':'reviewSubmissions','id':sub['id'],'attributes':{'submitted':True}}})
+          raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
           print('SUBMITTED')
           v2=call('GET',f'/v1/appStoreVersions/{vid}')['data']
           print('READBACK version',v2['attributes'].get('versionString'),v2['attributes'].get('appStoreState'),v2['attributes'].get('releaseType'))
