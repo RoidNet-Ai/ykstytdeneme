@@ -198,6 +198,20 @@ for bundle in APPS:
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
     rda = (rd.get('data') or {}).get('attributes') or {}
     notes_len = len(rda.get('notes') or '')
+    if MODE == 'submit' and 'App Tracking Transparency' in (rda.get('notes') or ''):
+        fixed = rda['notes'].replace(
+            'Google AdMob with UMP consent and App Tracking Transparency (personalized ads only with consent; otherwise non-personalized)',
+            'Google AdMob with UMP consent; ads are non-personalized and the app does not track users')
+        if fixed != rda['notes']:
+            rd_id = (rd.get('data') or {}).get('id')
+            stn, _ = call('PATCH', f'/v1/appStoreReviewDetails/{rd_id}',
+                          {'data': {'type': 'appStoreReviewDetails', 'id': rd_id,
+                                    'attributes': {'notes': fixed}}})
+            print('NOTES_ATT_FIX patch ->', stn)
+            stn, rd2 = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
+            notes2 = ((rd2.get('data') or {}).get('attributes') or {}).get('notes') or ''
+            print('NOTES_READBACK len=', len(notes2), 'att_mentioned=', 'App Tracking Transparency' in notes2)
+            notes_len = len(notes2)
     print('REVIEW_DETAIL notes_len=', notes_len,
           'contact=', rda.get('contactFirstName'), rda.get('contactEmail'), rda.get('contactPhone'),
           'demoRequired=', rda.get('demoAccountRequired'))
