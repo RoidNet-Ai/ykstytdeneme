@@ -1,0 +1,73 @@
+name: realestateprep images upload (en-US full set, no submit)
+# Upload + prepare only. Apple submission is staggered after nclexrn:
+# nclexrn was still PREPARE_FOR_SUBMISSION at inspect run 51970275074
+# (2026-12-26), so this must not submit realestateprep in the same moment.
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        type: boolean
+        default: true
+      stage:
+        type: choice
+        options: [all, play, header]
+        default: all
+      art_ref:
+        description: realestateprep art branch/commit
+        required: true
+        default: store-art/en-us-pro-20261226
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout realestateprep approved art
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/realestateprep
+          ref: ${{ inputs.art_ref }}
+          path: art
+          sparse-checkout: |
+            store/art/en-US
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow google-auth
+      - name: Upload Apple iPhone+iPad and Play phone/7in/10in/feature/icon (no submit)
+        if: inputs.stage != 'header'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_SA_JSON2: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="--probe"; fi
+          if [ "${{ inputs.stage }}" = "play" ]; then ARGS="$ARGS --only play"; fi
+          python3 tools/realestateprep_images_upload.py $ARGS
+      - name: Upload+place Apple header/search
+        if: inputs.probe == false && inputs.stage != 'play'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          BUNDLE_ID: com.roidnet.realestateprep
+          ASSET_MAP: '{"en-US":{"header":"art/store/art/en-US/header.png","search":"art/store/art/en-US/search.png"}}'
+        run: python3 tools/asc_creative_generic.py --force
+      - name: Probe Apple header/search placements
+        if: inputs.probe == true && inputs.stage != 'play'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          BUNDLE_ID: com.roidnet.realestateprep
+          ASSET_MAP: '{"en-US":{"header":"art/store/art/en-US/header.png","search":"art/store/art/en-US/search.png"}}'
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob
+          for f in sorted(glob.glob("art/store/art/en-US/**/*.png", recursive=True)):
+              print(f, Image.open(f).size)
+          PY
+          python3 tools/asc_creative_generic.py --probe
