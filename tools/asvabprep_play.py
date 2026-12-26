@@ -70,7 +70,7 @@ assert all(cnt[l]["phoneScreenshots"]>=8 and cnt[l]["featureGraphic"]>=1 and cnt
 # production release highest bundle
 r=s.get(f"{B}/edits/{eid}/bundles"); codes=[b["versionCode"] for b in r.json().get("bundles",[])]; code=max(codes)
 print("PRODUCTION_CODE",code,flush=True)
-body={"track":"production","releases":[{"name":f"1.3.0 ({code})","versionCodes":[str(code)],"status":"completed",
+body={"track":"production","releases":[{"name":f"1.3.0 ({code})","versionCodes":[str(code)],"status":"draft",
  "releaseNotes":[{"language":k,"text":v} for k,v in NOTES.items()]}]}
 r=s.put(f"{B}/edits/{eid}/tracks/production",json=body); print("TRACK_PUT",r.status_code,r.text[:500],flush=True); assert r.ok
 r=s.post(f"{B}/edits/{eid}:validate"); print("VALIDATE",r.status_code,r.text[:500],flush=True)
