@@ -394,6 +394,36 @@ class StackTop {
 // When pages is empty the stack is read from the routes themselves. A route is on
 // the stack while it is active, and the one on top is the current one, so counting
 // the active routes is the depth and naming the current route is the top.
+/// Which screen the frame just taken is on: the current route, and the first
+/// real title drawn near the top of it.
+///
+/// The verifier refuses a manifest that names two ids without saying which
+/// screen each one is, because two ids on one screen is padding and filenames
+/// cannot tell that apart from two screens. So the walker states it from the
+/// tree it is standing on rather than from the label it chose.
+String screenMarker(WidgetTester t) {
+  final top = stackTop(t)?.top ?? '';
+  final route = top.replaceFirst(RegExp(r'#[^#]*$'), '');
+  final size = t.view.physicalSize / t.view.devicePixelRatio;
+  final cutoff = size.height * 0.22;
+  final looksNumeric = RegExp(r'^[0-9:.,/ %+-]+$');
+  var title = '';
+  var bestY = double.infinity;
+  for (final e in find.byType(Text).evaluate().take(40)) {
+    final w = e.widget as Text;
+    final s = (w.data ?? w.textSpan?.toPlainText() ?? '').trim();
+    if (s.length < 4 || looksNumeric.hasMatch(s)) continue;
+    final ro = e.renderObject;
+    if (ro is! RenderBox || !ro.hasSize) continue;
+    final y = ro.localToGlobal(Offset.zero).dy;
+    if (y > cutoff || y >= bestY) continue;
+    bestY = y;
+    title = s.length > 48 ? s.substring(0, 48) : s;
+  }
+  if (title.isEmpty) return route;
+  return route.isEmpty ? title : '$route :: $title';
+}
+
 StackTop? stackTop(WidgetTester t) {
   final f = find.byType(Navigator);
   if (f.evaluate().isEmpty) return null;
@@ -459,7 +489,17 @@ void main() {
     addTearDown(() => ErrorWidget.builder = savedErrorBuilder);
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    // Which device kind this set was drawn on. The verifier matches a set to a
+    // table row by this line, and without it the whole set is unmeasurable: a
+    // complete capture that nothing can compare, which is what happened on the
+    // first dispatch. The workflow declares the kind because it booted the
+    // simulator and cannot be wrong about it, and there is deliberately no
+    // default here - a run that forgot to say which device writes no line at
+    // all, and the verifier keeps refusing that set rather than filing it under
+    // a guess.
+    const shotKind = String.fromEnvironment('SHOT_KIND');
+    File('$dirPath/manifest.txt')
+        .writeAsStringSync(shotKind.isEmpty ? '' : '# kind: $shotKind\n');
     // package_info_plus has no host implementation inside `flutter test`, and the
     // settings screen asks it for the version. On a device the plugin answers; in
     // the dry walk the future never settles, lands as an unhandled
@@ -520,9 +560,14 @@ void main() {
         capturedBytes.add(bytes);
         final p = '$dirPath/${(++n).toString().padLeft(2, '0')}.png';
         File(p).writeAsBytesSync(bytes);
-        // The guard reads this: which screen each file is.
+        // The guard reads this: which screen each file is. The marker is the
+        // screen's own title or route, read from the widget tree at the moment
+        // the frame was taken, because a set that names two ids on one screen
+        // cannot be told from two screens by its filenames alone.
+        final mk = screenMarker(t);
         File('$dirPath/manifest.txt').writeAsStringSync(
-            '$p $label#$n${note == null ? '' : ' $note'}\n',
+            '$p $label#$n${mk.isEmpty ? '' : ' marker=$mk'}'
+            '${note == null ? '' : ' $note'}\n',
             mode: FileMode.append);
         debugPrint('SHOT $n $label');
         return true;
@@ -740,6 +785,7 @@ void main() {
           await pumpFor(t, 2000);
           await shotScreen('answer', note: answerNote);
           var done = false;
+          final notes = <String>[];
           for (var q = 0; q < 16 && !done; q++) {
             // The first question is already answered for the answer frame. The
             // next seven are answered right and the last two deliberately wrong,
@@ -747,6 +793,9 @@ void main() {
             // list: a perfect score leaves that screen nearly empty, and a bad
             // one sells nothing.
             final o = await optionFinder(t, bank, right: q <= 7);
+            if (o == null) {
+              notes.add('question $q: no option matched the question on screen');
+            }
             if (o != null) {
               await t.ensureVisible(o.finder);
               await pumpFor(t, 300);
@@ -754,13 +803,38 @@ void main() {
               await pumpFor(t, 1400);
             }
             final next = bottomButton(t);
-            if (next == null) break;
+            if (next == null) {
+              // Name the step that was missing instead of breaking silently: on 26
+              // December this walk threw 'the round never reached its result page'
+              // and nothing said whether the option, the button or the title was
+              // the thing not found, so a 45-minute run taught nothing.
+              notes.add('question $q: no bottom button on screen');
+              break;
+            }
             await t.tapAt(next);
             await pumpFor(t, 1300);
             done = resultsShown(t);
           }
+          // WHY THIS THROW COSTS TEN MINUTES INSTEAD OF NONE.
+          // The process does not exit when this throws: the step sits until its
+          // timeout. Two mechanisms fit, and NEITHER IS PROVED - they are recorded
+          // here as hypotheses so the next person starts where this left off:
+          //   1. IntegrationTestWidgetsFlutterBinding.ensureInitialized() (line 482)
+          //      keeps the engine and the driver channel alive past a test failure,
+          //      and the process only exits when the runner tells it to.
+          //   2. takeScreenshot (line 551) is a platform-channel round trip, so a
+          //      response still in flight when this throws leaves the isolate with
+          //      work to do and nothing to end it.
+          // Ruled out by reading this file: no Timer, no Completer, no
+          // StreamSubscription, no addPostFrameCallback.
+          // Proving either needs one run with the walk forced to throw, comparing
+          // this harness with one that tears the binding down. Until that run
+          // happens the Capture step carries a ten-minute timeout, which is a
+          // bound and not a fix.
           if (!done) {
-            throw StateError('the round never reached its result page after 16 questions');
+            throw StateError(
+                'the round never reached its result page after 16 questions'
+                "${notes.isEmpty ? '' : '; ' + notes.join('; ')}");
           }
           debugPrint('STEP results');
           await shotScreen('results');
