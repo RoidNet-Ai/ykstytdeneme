@@ -1,4 +1,10 @@
 name: iOS islamic-wallpapers (host)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 
 # Host workflow for RoidNet-Projects/islamic-wallpapers (same pattern as
 # ios_pinkwallpaper.yml): the ASC/signing secrets live as RoidNet-Ai org
@@ -20,7 +26,7 @@ on:
         required: true
         default: 'state'
         type: choice
-        options: [state, apply, store, submit, verify, cancel]
+        options: [state, apply, store, verify, cancel]
       version_name:
         description: 'App Store version'
         required: false
