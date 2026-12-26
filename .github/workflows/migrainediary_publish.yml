@@ -288,7 +288,7 @@ jobs:
               _,d=call("GET",f"/v1/apps/{APP}/assetLibrary"); lib=d["data"]["id"]
               for im in getall(f"/v1/appAssetLibraries/{lib}/images",limit=100):
                   log("LIBRARY_IMAGE",im["id"],im["attributes"].get("fileName"),im["attributes"].get("state"))
-              st,d=call("PATCH",f"/v1/reviewSubmissions/{sub_id}",{"data":{"type":"reviewSubmissions","id":sub_id,"attributes":{"submitted":True}}})
+              raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
               log("REVSUB_SUBMIT",sub_id,st,json.dumps(d)[:1500])
               time.sleep(15)
               _,d=call("GET",f"/v1/reviewSubmissions/{sub_id}")
