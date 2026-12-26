@@ -25,7 +25,10 @@ jobs:
           repository: RoidNet-Ai/pmpprep
           ref: ${{ inputs.ref }}
           path: art
-          sparse-checkout: store/art/final-2026-12-26
+          sparse-checkout: |
+            store/art/final-2026-12-26
+            store/art/current/play/en
+            store/fastlane/metadata/android
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install --quiet pyjwt cryptography requests google-auth pillow
