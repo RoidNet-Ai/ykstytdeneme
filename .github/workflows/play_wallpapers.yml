@@ -76,7 +76,7 @@ jobs:
           body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':os.environ.get('RSTATUS') or 'draft','releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
           r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code)
-          r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false'); print('COMMIT_SEND_REVIEW',r.status_code,r.text[:500])
+          raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
           if r.status_code>=400:
               # fallback: commit as not sent so upload is not lost, report clearly
               r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_NOT_SENT_FALLBACK',r2.status_code,r2.text[:500]); assert r2.status_code<400
