@@ -7,7 +7,7 @@ on:
       - '.github/workflows/omar2_store_pages.yml'
   workflow_dispatch:
   schedule:
-    - cron: "20 23 * * *"
+    - cron: "20 21 * * *"
 permissions:
   contents: read
 jobs:

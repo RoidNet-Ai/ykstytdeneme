@@ -602,11 +602,12 @@ def play_for(app, H):
 # saw is kept and labelled stale, so the item stays open until a 200 clears it.
 STORE_PAGES_FILE = os.environ.get("OMAR2_STORE_PAGES") or "store_pages.json"
 STORE_PAGES_MIN_PASSES = 3
-# A verdict is only "fresh" when it was read recently. The checker runs nightly at
-# 23:20 UTC and the board builds about an hour later, so a fresh verdict is ~1-2h old
-# and a missed checker run shows up as ~24h. Anything older is a verdict from a
-# previous day: it is labelled stale instead of passed off as a fresh look.
-STORE_PAGES_MAX_AGE_H = 6
+# A verdict is only "fresh" when it was read since the last board build. The checker
+# runs once a night and the board once a night, so a real fresh read is a few hours
+# old and a missed checker run shows up as ~24h or more. The threshold is 14 hours:
+# it covers a checker run that GitHub queues late, and anything older than that is a
+# verdict from a previous day, labelled stale instead of passed off as a fresh look.
+STORE_PAGES_MAX_AGE_H = 14
 
 
 def load_store_pages():
