@@ -273,6 +273,9 @@ def territories(asc):
     unavail = sorted(c for c, r in rows.items() if not r["available"])
     print(f"TERRITORIES total={len(rows)} available={avail} unavailable={unavail}")
     print(f"CHN {rows.get('CHN')}")
+    print(f"USA {rows.get('USA')}")
+    from collections import Counter as _C
+    print("CONTENT_STATUS_COUNTER", dict(_C(tuple(sorted(r["contentStatuses"] or [])) for r in rows.values())))
     return rows
 
 
@@ -309,6 +312,18 @@ def main():
         print("STOP version not found"); return 1
     va = target.get("attributes") or {}
     vid = target["id"]
+    st, d = asc.call("GET", f"/v1/appStoreVersions/{vid}/build")
+    bd = d.get("data") or {}
+    ba = bd.get("attributes") or {}
+    print(f"ATTACHED_BUILD status={st} id={bd.get('id')} version={ba.get('version')} "
+          f"state={ba.get('processingState')} expired={ba.get('expired')} "
+          f"usesNonExemptEncryption={ba.get('usesNonExemptEncryption')} uploaded={ba.get('uploadedDate')}")
+    if bd.get("id"):
+        tbuild = ba
+    st, blist, _ = asc.all(f"/v1/builds?filter[app]={APP_ID}&limit=10&sort=-uploadedDate"
+                           "&fields[builds]=version,processingState,expired,uploadedDate,usesNonExemptEncryption")
+    for b in blist:
+        print(f"BUILD {b['id']} {(b.get('attributes') or {})}")
 
     st, d = asc.call("GET", f"/v1/appStoreVersions/{vid}/appStoreReviewDetail")
     rd = (d.get("data") or {}).get("attributes") or {}
@@ -363,14 +378,20 @@ def main():
     play = play_matrix()
     rc_by_store, rc_ent = rc_matrix()
 
-    apple_ids = set(apple); play_ids = set(play)
+    def norm(pid):
+        x = (pid or "").split(":")[0]
+        x = x.replace(BUNDLE + ".", "")
+        x = x.replace("discount.", "")
+        return x
+    apple_norm = {norm(k): v for k, v in apple.items()}
+    apple_ids = set(apple_norm); play_ids = set(play)
     rc_apple = set()
     rc_play = set()
     for store, ids in rc_by_store.items():
         if store and "app_store" in str(store):
-            rc_apple |= ids
+            rc_apple |= {norm(i) for i in ids}
         elif store and "play" in str(store):
-            rc_play |= ids
+            rc_play |= {norm(i) for i in ids}
         else:
             print("RC unknown store type", store, ids)
     print("MATRIX apple_ids", sorted(apple_ids))
@@ -379,7 +400,7 @@ def main():
     print("MATRIX rc_play_ids", sorted(rc_play))
     price_mismatch = []
     for pid in sorted(apple_ids & play_ids):
-        au, pu = apple[pid][0], play[pid]
+        au, pu = apple_norm[pid][0], play[pid]
         print(f"PRICE {pid} apple_usa={au} play_usd={pu}")
         if au is None or pu is None or abs(au - pu) > 0.005:
             price_mismatch.append(pid)
@@ -390,6 +411,16 @@ def main():
         print("RESULT INSPECT_DONE")
         return 0
 
+    if MODE == "submit" and tbuild.get("processingState") != "VALID":
+        # attach newest VALID non-expired build for this version if unattached
+        cand = [b for b in blist if (b.get("attributes") or {}).get("processingState") == "VALID"
+                and not (b.get("attributes") or {}).get("expired")]
+        if cand and not bd.get("id"):
+            st, d = asc.call("PATCH", f"/v1/appStoreVersions/{vid}/relationships/build",
+                             {"data": {"type": "builds", "id": cand[0]["id"]}})
+            print("attach_build", cand[0]["id"], st, err(d) if st >= 400 else "ok")
+            if st < 400:
+                tbuild = cand[0].get("attributes") or {}
     # ---- hard gates ----
     gates = []
     if va.get("appStoreState") not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED",
@@ -404,7 +435,7 @@ def main():
     chn = rows.get("CHN") or {}
     if not chn.get("available") or "CANNOT_SELL" in json.dumps(chn.get("contentStatuses")):
         gates.append(f"CHN not sellable {chn}")
-    if len(apple_ids) != 6:
+    if len(apple) != 6:
         gates.append(f"apple products {len(apple_ids)} != 6")
     bad_states = {k: v[1] for k, v in apple.items()
                   if v[1] not in ("READY_TO_SUBMIT", "APPROVED")}
