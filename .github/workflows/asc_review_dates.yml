@@ -1,0 +1,18 @@
+name: ASC review dates (read-only)
+# When did each of the six in-review apps enter review? Apple's submittedDate is the
+# only record of the moment; the who is not in Apple's record at all.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Read review submission dates
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 .github/asc_review_dates.py
