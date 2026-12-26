@@ -1,4 +1,10 @@
 name: ASC submit three (smallbusinessdeductions, sleepresetcoach, anxietytoolkit)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 
 # Muhammad completed his manual Apple steps 2026-12-21 14:46
 # (App Privacy Publish x3, medical-device No x2). Standing order:
@@ -12,11 +18,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'inspect | submit'
+        description: 'inspect'
         required: true
         default: inspect
         type: choice
-        options: [inspect, submit]
+        options: [inspect]
 
 permissions:
   contents: read
