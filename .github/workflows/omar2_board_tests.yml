@@ -37,3 +37,5 @@ jobs:
         run: python3 .github/test_store_page_finding.py
       - name: Catalogue supplement - an unlisted live app reaches the board, a guarded one says so
         run: python3 .github/test_extra_apps.py
+      - name: Finding gates - an absent AdMob record and an absent Apple set are not findings by themselves
+        run: python3 .github/test_finding_gates.py

@@ -669,6 +669,71 @@ def page_screenshot_count(html):
     return None
 
 
+ADS_DECLARATIONS = ("Contains ads", "\u064a\u062d\u062a\u0648\u064a \u0639\u0644\u0649 \u0625\u0639\u0644\u0627\u0646\u0627\u062a", "Reklam i\u00e7erir")
+
+
+def page_ads_declaration(html):
+    """Does the listing say the app contains ads, from the page's own words?
+
+    True when the declaration is on the page, False when the page was read and it is
+    not, None when there is no page to read. The three answers are different facts and
+    only the first one makes an absent AdMob record a gap.
+    """
+    if not html:
+        return None
+    for phrase in ADS_DECLARATIONS:
+        if phrase in html:
+            return True
+    return False
+
+
+def admob_record_verdict(contains_ads, page_status=None):
+    """What an absent AdMob record means, decided by the listing's own declaration.
+
+    An app whose listing declares ads and has no AdMob record is worth opening:
+    something is serving, and it is not this account's inventory. An app that declares
+    no ads has no AdMob record to miss, and saying otherwise reddens every ad-free app
+    the day it is added. A page that could not be read settles nothing, so it stays
+    quiet - and a 404 from the US storefront is recorded as exactly that, because a
+    regional app is far more often country-restricted than removed.
+    """
+    if contains_ads is True:
+        return dict(kind="admob_missing", severity="high", layer="problem",
+                    title="No AdMob record for an app whose listing shows ads",
+                    detail=("The store listing declares that the app contains ads and no AdMob app "
+                            "record matches it: either the ads are served by another network or an "
+                            "account this report cannot see, or the record was deleted while the app "
+                            "kept serving."))
+    if contains_ads is False:
+        return None
+    if page_status == 404:
+        return dict(kind="admob_unverified", severity="low", layer="quiet",
+                    title="No AdMob record; the US storefront does not list this package",
+                    detail=("No AdMob app record matches this app and the US storefront returns 404 "
+                            "for it, which for a regional app is more likely a country restriction "
+                            "than a removed app. Whether it is meant to earn cannot be settled from "
+                            "the page."))
+    return dict(kind="admob_unverified", severity="low", layer="quiet",
+                title="No AdMob record; the listing could not be read",
+                detail=("No AdMob app record matches this app and the store listing could not be "
+                        "read, so whether the app is meant to earn is unknown and this is not a "
+                        "finding."))
+
+
+def apple_shot_shortfall(sets, target=10):
+    """The largest iPhone screenshot set, or None when the locale has none of its own.
+
+    A locale with no set of its own inherits the primary language's screenshots, which
+    is what the store shows; turning that into 0 invents a shortfall in a language that
+    is not short. Only a set that exists and is under target is one.
+    """
+    iphone = [s for s in (sets or []) if "IPHONE" in (s.get("type") or "").upper()]
+    biggest = max([s.get("count", 0) for s in iphone], default=0)
+    if not biggest or biggest >= target:
+        return None
+    return biggest
+
+
 def play_page_read(pkg, hl="en", gl="US", timeout=15, retries=1):
     """One fresh read of a public store page: status, screenshot count, title.
 
@@ -700,6 +765,7 @@ def play_page_read(pkg, hl="en", gl="US", timeout=15, retries=1):
         again["retried"] = True
         return again
     return dict(status=status, count=count, has_block=count is not None,
+                contains_ads=page_ads_declaration(html if status == 200 else ""),
                 title=(unescape(m.group(1)) if m else None), at=at)
 
 
@@ -726,6 +792,9 @@ def refresh_play_shot_counts(pkg, play, target=8, limit=80, gap=1.2, reader=None
         loc = str(lst.get("locale") or "en").split("-")[0].lower()
         r = reader(pkg, loc)
         did += 1
+        if r.get("contains_ads") is not None and play.get("contains_ads") is None:
+            play["contains_ads"] = r["contains_ads"]
+            play["contains_ads_read_at"] = r.get("at")
         shots["api_count"] = shots.get("count")
         shots["api_read_at"] = play.get("read_at")
         if r.get("status") == 200 and r.get("count") is not None:
@@ -1096,10 +1165,16 @@ def findings_for(app, apple, play, admob, rc):
                                           "unread": bool(shots.get("count_unread")),
                                           "api_count": shots.get("api_count")})
         if not (lst.get("images", {}).get("featureGraphic") or {}).get("count"):
-            add(f"play_feature_{lst['locale']}", "medium", f"Play feature graphic missing ({lst['locale']})",
-                "Google Play requires a feature graphic in every language listing.",
+            # Kept, not deleted, and out of the problem count: Play serves the default
+            # graphic in a language that has none, and the public page does not expose
+            # the per-language graphic at all, so nothing outside the console can settle
+            # it. If the console ever becomes readable here, this is one switch.
+            add(f"play_feature_{lst['locale']}", "info",
+                f"Play feature graphic not set for this language ({lst['locale']}, not verifiable from outside)",
+                "This language listing has no feature graphic of its own, so Play shows the default "
+                "one. The store page does not expose it, so it is not counted as a problem.",
                 "images: feature graphic per language", owner="Omar 1",
-                evidence={"locale": lst["locale"]})
+                evidence={"locale": lst["locale"], "verifiable": False}, layer="quiet")
         if lst.get("full_len", 0) < 80:
             add(f"play_desc_{lst['locale']}", "medium", f"Play description too short ({lst['locale']})",
                 f"Full description is {lst.get('full_len', 0)} characters.",
@@ -1109,13 +1184,12 @@ def findings_for(app, apple, play, admob, rc):
     # Apple screenshots: 10 in the main iPhone set, 2 in a second set
     for loc in apple.get("locales") or []:
         sets = loc.get("sets") or []
-        iphone = [s for s in sets if "IPHONE" in (s.get("type") or "").upper()]
-        biggest = max([s.get("count", 0) for s in iphone], default=0)
-        if apple_live and biggest < 10:
+        short = apple_shot_shortfall(sets)
+        if apple_live and short is not None:
             add(f"apple_shots_{loc['locale']}", "medium", f"Apple screenshots below target ({loc['locale']})",
-                f"Largest iPhone set has {biggest}; the target is 10 plus 2.",
+                f"Largest iPhone set has {short}; the target is 10 plus 2.",
                 "images: 10 screenshots plus 2 on Apple", owner="Omar 1",
-                evidence={"locale": loc["locale"], "count": biggest, "target": 10})
+                evidence={"locale": loc["locale"], "count": short, "target": 10})
         if not loc.get("support_url") or not loc.get("marketing_url"):
             add(f"apple_urls_{loc['locale']}", "medium", f"Apple support/marketing URL missing ({loc['locale']})",
                 "Support and marketing URLs are required fields on the App Store version.",
@@ -1186,9 +1260,24 @@ def findings_for(app, apple, play, admob, rc):
                 admob.get("reason") or "AdMob could not be read.", "ads: AdMob record linked to the app",
                 layer="quiet")
         elif not admob.get("matched"):
-            add("admob_missing", "high", "No AdMob record for a live app",
-                "The app is live on a store but no AdMob app record matches it.",
-                "ads: AdMob records linked to the correct store app")
+            flag = play.get("contains_ads")
+            if flag is None and play.get("available") and app.get("package"):
+                # The only question this item asks is whether the app is meant to earn,
+                # and the listing answers it in its own words. Read it here, once, and
+                # only for the apps where the answer decides something.
+                r = play_page_read(app["package"], "en", "US")
+                flag = r.get("contains_ads")
+                play["contains_ads"] = flag
+                play["contains_ads_read_at"] = r.get("at")
+                play["contains_ads_status"] = r.get("status")
+                time.sleep(1.2)
+            verdict = admob_record_verdict(flag, play.get("contains_ads_status"))
+            if verdict:
+                add(verdict["kind"], verdict["severity"], verdict["title"], verdict["detail"],
+                    "ads: AdMob records linked to the correct store app", layer=verdict["layer"],
+                    evidence={"contains_ads": flag,
+                              "read_at": play.get("contains_ads_read_at"),
+                              "page_status": play.get("contains_ads_status")})
         elif admob.get("units", 0) == 0:
             add("admob_no_units", "high", "AdMob app has no ad units",
                 "The AdMob record exists but has zero ad units, so the app cannot serve ads.",
