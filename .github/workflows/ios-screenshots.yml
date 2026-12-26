@@ -39,7 +39,16 @@ jobs:
       - name: Block ad hosts
         run: |
           sudo sh -c 'printf "127.0.0.1 googleads.g.doubleclick.net\n127.0.0.1 pagead2.googlesyndication.com\n127.0.0.1 googleads4.g.doubleclick.net\n127.0.0.1 www.googleadservices.com\n127.0.0.1 admob-gmats.uc.r.appspot.com\n127.0.0.1 fundingchoicesmessages.google.com\n127.0.0.1 api.revenuecat.com\n" >> /etc/hosts'
+      # A BOUND, NOT A FIX. On 26 December two runs failed the walk at
+      # integration_test/shots_test.dart:808 and then sat in this step until the
+      # job's own 45-minute timeout killed them, so a failure known at minute two
+      # cost three quarters of an hour of macOS runner before it was reported.
+      # Ten minutes is comfortably longer than a working capture takes and short
+      # enough that a hung walk reports itself. The hang itself is still there:
+      # the process does not exit after the test throws, and that is a separate
+      # fix. When it lands, delete this timeout rather than raising it.
       - name: Capture
+        timeout-minutes: 10
         id: capture
         env:
           LANG_CODE: ${{ github.event.inputs.lang }}
