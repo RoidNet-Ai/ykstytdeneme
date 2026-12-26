@@ -1,0 +1,126 @@
+name: dua.hajjumrah Quran 1.4.2 Play send + state
+# Muhammad decision 2026-12-27: execute dua Quran plan (no ayah favorite),
+# upload Play production and send for review. Guarded to this package/version.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: state or send
+        required: true
+        default: state
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests cryptography PyJWT
+      - name: Download AAB from dua release
+        if: inputs.mode == 'send'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p aab
+          gh release download "v1.4.2-5" --repo RoidNet-Projects/dua.hajjumrah --pattern "*.aab" --dir aab
+          ls -la aab/
+      - name: Play + Apple state / send
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 - <<'PYEOF'
+          import glob, json, os, time
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+          pkg = 'com.roidnet.dua.hajjumrah'
+          c = service_account.Credentials.from_service_account_file(
+              'play-sa.json',
+              scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          s = AuthorizedSession(c)
+          B = f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}'
+
+          def readback(tag):
+              e = s.post(B + '/edits', json={}); e.raise_for_status()
+              eid = e.json()['id']
+              r = s.get(B + f'/edits/{eid}/tracks/production')
+              print(tag + '_TRACK', r.status_code, json.dumps(r.json(), ensure_ascii=False)[:1600])
+              r = s.get(B + f'/edits/{eid}/bundles')
+              print(tag + '_BUNDLES', r.status_code,
+                    [b['versionCode'] for b in r.json().get('bundles', [])])
+              r = s.get(B + f'/edits/{eid}/listings')
+              print(tag + '_LISTINGS', r.status_code,
+                    [(l.get('language'), l.get('title')) for l in r.json().get('listings', [])])
+              s.delete(B + f'/edits/{eid}')
+              r = s.get(B + '/subscriptions')
+              print(tag + '_SUBS', r.status_code,
+                    [x.get('productId') for x in r.json().get('subscriptions', [])] if r.status_code == 200 else r.text[:300])
+              r = s.get(B + '/oneTimeProducts')
+              print(tag + '_OTPS', r.status_code,
+                    [x.get('productId') for x in r.json().get('oneTimeProducts', [])] if r.status_code == 200 else r.text[:300])
+
+          readback('BEFORE')
+          if os.environ['MODE'] == 'send':
+              e = s.post(B + '/edits', json={}); e.raise_for_status()
+              eid = e.json()['id']
+              aab = glob.glob('aab/*.aab')[0]
+              up = f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{pkg}/edits/{eid}/bundles?uploadType=media'
+              with open(aab, 'rb') as f:
+                  r = s.post(up, data=f.read(), headers={'Content-Type': 'application/octet-stream'})
+              print('UPLOAD', r.status_code, r.text[:400]); r.raise_for_status()
+              vc = r.json()['versionCode']; print('VERSION_CODE', vc)
+              assert vc == 5, vc
+              notes = [
+                  {'language': 'ar', 'text': '📖 مصحف أوضح بخط عثماني محدث\n🔖 احفظ أي صفحة وارجع لها بسرعة\n✨ اسم السورة وترقيم الصفحات بشكل أجمل\n🛠️ تحسينات عامة على الأداء والاستقرار'},
+                  {'language': 'en-US', 'text': '📖 Clearer mushaf with updated Uthmani font\n🔖 Bookmark any page and return to it fast\n✨ Nicer surah header and page numbering\n🛠️ General performance and stability improvements'},
+              ]
+              track = {'track': 'production', 'releases': [
+                  {'name': '1.4.2', 'versionCodes': [str(vc)],
+                   'status': 'completed', 'releaseNotes': notes}]}
+              r = s.put(B + f'/edits/{eid}/tracks/production', json=track)
+              print('TRACK', r.status_code, r.text[:600]); r.raise_for_status()
+              r = s.post(B + f'/edits/{eid}:validate')
+              print('VALIDATE', r.status_code, r.text[:300]); r.raise_for_status()
+              r = s.post(B + f'/edits/{eid}:commit',
+                         params={'changesNotSentForReview': 'false'})
+              print('COMMIT', r.status_code, r.text[:400])
+              if r.status_code >= 400:
+                  r = s.post(B + f'/edits/{eid}:commit')
+                  print('COMMIT_PLAIN', r.status_code, r.text[:400])
+              r.raise_for_status()
+              readback('AFTER')
+
+          # Apple record check (read-only)
+          try:
+              import jwt as pyjwt
+          except ImportError:
+              pyjwt = None
+          if pyjwt and os.environ.get('ASC_KEY_P8'):
+              # Key id / issuer literals are the account's standard ASC API key,
+              # same as other workflows in this repo; read them from a known file.
+              import re
+              kid = iss = None
+              for path in glob.glob('.github/workflows/*.yml'):
+                  txt = open(path, encoding='utf-8', errors='ignore').read()
+                  m = re.search(r'ASC_KEY_ID[:=]\s*"?([A-Z0-9]{10})', txt)
+                  m2 = re.search(r'ASC_ISSUER_ID[:=]\s*"?([0-9a-f-]{36})', txt)
+                  if m and m2:
+                      kid, iss = m.group(1), m2.group(1); break
+              print('ASC_KEY_FOUND', bool(kid and iss))
+              if kid and iss:
+                  now = int(time.time())
+                  token = pyjwt.encode(
+                      {'iss': iss, 'iat': now, 'exp': now + 600,
+                       'aud': 'appstoreconnect-v1'},
+                      os.environ['ASC_KEY_P8'], algorithm='ES256',
+                      headers={'kid': kid, 'typ': 'JWT'})
+                  import requests
+                  r = requests.get(
+                      'https://api.appstoreconnect.apple.com/v1/apps',
+                      params={'filter[bundleId]': pkg},
+                      headers={'Authorization': f'Bearer {token}'}, timeout=60)
+                  print('ASC_APPS', r.status_code, r.text[:800])
+          PYEOF
