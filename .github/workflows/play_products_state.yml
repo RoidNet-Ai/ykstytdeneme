@@ -1,0 +1,21 @@
+name: Play products state (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: 'package'
+        required: true
+        default: 'com.roidnet.islamicquiz'
+permissions:
+  contents: read
+jobs:
+  products:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PROBE_PKG: ${{ inputs.package }}
+        run: python3 .github/play_products_state.py
