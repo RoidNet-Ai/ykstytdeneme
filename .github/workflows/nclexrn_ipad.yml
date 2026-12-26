@@ -1,0 +1,66 @@
+name: nclexrn iPad upload + Apple submit (guarded, combined, AFTER_APPROVAL)
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        type: boolean
+        default: true
+      submit:
+        type: boolean
+        default: false
+      art_ref:
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: nclexrn-ipad
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout nclexrn iPad art
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/nclexrn
+          ref: ${{ inputs.art_ref }}
+          path: art
+          sparse-checkout: |
+            store/art/ipad-2026-12-26
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow google-auth
+      - name: Upload Apple iPad screenshots (en-GB + ar-SA, phone unchanged)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="--probe"; fi
+          python3 tools/nclexrn_ipad_upload.py $ARGS
+      - name: Submit combined version+products+group (gated, read-back)
+        if: inputs.submit == true && inputs.probe == false
+        env:
+          MODE: submit
+          SLUGS: nclexrn
+          MIN_SHOTS: '10'
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/nclexrn_submit.py
+      - name: Inspect read-back (products matched, territories, notes)
+        if: inputs.probe == false
+        env:
+          MODE: inspect
+          SLUGS: nclexrn
+          MIN_SHOTS: '10'
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/nclexrn_submit.py
