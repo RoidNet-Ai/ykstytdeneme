@@ -1,0 +1,16 @@
+name: toddlerspeech restore China territory
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Restore CHN availability (toddlerspeech only, no submission)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 .github/toddlerspeech_china_restore.py
