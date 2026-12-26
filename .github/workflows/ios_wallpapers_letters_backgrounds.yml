@@ -1,8 +1,14 @@
 name: iOS wallpapers.letters.backgrounds (state/apply)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, verify, fixmeta, apply, submit, withdraw]}
+      mode: {description: 'state only (publishing is a human decision)', required: true, default: 'state', type: choice, options: [state, verify, fixmeta, apply, withdraw]}
       version_name: {description: 'Version name', required: false, default: '1.0.3'}
       build_number: {description: 'Build number', required: false, default: '6'}
 permissions: {contents: read}
