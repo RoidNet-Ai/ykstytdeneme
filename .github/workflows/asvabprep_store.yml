@@ -37,6 +37,7 @@ jobs:
           sparse-checkout: |
             fastlane/screenshots
             fastlane/metadata/android
+            ios/Runner/Assets.xcassets/AppIcon.appiconset
       - run: pip install --quiet pyjwt cryptography requests pillow google-auth
       - name: Upload Apple phone+iPad (en-US ar-SA es-MX)
         env:
