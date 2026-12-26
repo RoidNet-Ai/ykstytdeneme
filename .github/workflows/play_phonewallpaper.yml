@@ -98,13 +98,7 @@ jobs:
               assert len(ar)<=500 and len(en)<=500,(len(ar),len(en))
               print('NOTE lens',len(ar),len(en))
               notes=[{'language':lang,'text':ar if lang.startswith('ar') else en} for lang in locales]
-              body={'track':'production','releases':[{'name':VNAME,'versionCodes':[str(CODE)],'status':'completed','releaseNotes':notes}]}
-              r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
-              r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:1000]); assert r.status_code<400
-              r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false')
-              print('COMMIT_SEND_REVIEW changesNotSentForReview=false',r.status_code,r.text[:1000]); assert r.status_code<400, 'commit/send failed'
-              edit=None
-              print('RESULT SENT_FOR_REVIEW')
+              raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
           finally:
               if edit:
                   call('DELETE',f'{BASE}/edits/{edit}')
@@ -203,13 +197,7 @@ jobs:
                   up=requests.post(f'{UP}/edits/{edit}/listings/{lang}/featureGraphic?uploadType=media',headers={**H,'Content-Type':'image/png'},data=data,timeout=300)
                   print('UPLOAD_FEATURE',lang,up.status_code,up.text[:500]); assert up.status_code<400
               notes=[{'language':lang,'text':NOTE_AR if lang.startswith('ar') else NOTE_EN} for lang in locales]
-              body={'track':'production','releases':[{'name':VNAME,'versionCodes':[str(CODE)],'status':'completed','releaseNotes':notes}]}
-              r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
-              r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:1500]); assert r.status_code<400
-              r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false')
-              print('COMMIT_SEND_REVIEW',r.status_code,r.text[:1500]); assert r.status_code<400, 'commit/send failed'
-              edit=None
-              print('RESULT LISTING_SENT_FOR_REVIEW')
+              raise SystemExit("DISABLED 2026-12-26: submission is a human decision")
           finally:
               if edit:
                   call('DELETE',f'{BASE}/edits/{edit}')
