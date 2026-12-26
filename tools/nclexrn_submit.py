@@ -7,7 +7,7 @@ Submit gates: SLUGS filter, build VALID attached, notes filled, territories
 175, every locale has an iPhone screenshot set with >= MIN_SHOTS COMPLETE.
 Inspect also prints Play products and RevenueCat products for matching.
 No certificates touched, no allowProvisioningUpdates anywhere."""
-import os, sys, time, json
+import os, sys, time, json, re
 import jwt, requests
 
 MODE = os.environ.get('MODE', 'inspect')
@@ -195,13 +195,33 @@ for bundle in APPS:
         avail = [t for t in tas if (t.get('attributes') or {}).get('available')]
         terr_ok = len(avail) >= 175
         print('TERRITORIES total=', len(tas), 'available=', len(avail))
+    if MODE == 'submit':
+        stp, ps = call('GET', f'/v1/apps/{app}/appPriceSchedule')
+        print('PRICE_SCHEDULE get ->', stp)
+        if stp >= 300:
+            pps = getall(f'/v1/apps/{app}/appPricePoints', **{'filter[territory]': 'USA', 'limit': 200})
+            free = [x for x in pps if str((x.get('attributes') or {}).get('customerPrice')) in ('0', '0.0', '0.00')]
+            print('PRICE_POINTS usa=', len(pps), 'free=', [x['id'] for x in free])
+            if free:
+                body = {'data': {'type': 'appPriceSchedules', 'relationships': {
+                            'app': {'data': {'type': 'apps', 'id': app}},
+                            'baseTerritory': {'data': {'type': 'territories', 'id': 'USA'}},
+                            'manualPrices': {'data': [{'type': 'appPrices', 'id': '${price1}'}]}}},
+                        'included': [{'type': 'appPrices', 'id': '${price1}',
+                                      'attributes': {'startDate': None},
+                                      'relationships': {'appPricePoint': {'data': {'type': 'appPricePoints', 'id': free[0]['id']}}}}]}
+                stp, ps = call('POST', '/v1/appPriceSchedules', body)
+                print('PRICE_SCHEDULE create ->', stp, str(ps)[:300])
+                stp, ps = call('GET', f'/v1/apps/{app}/appPriceSchedule')
+                print('PRICE_SCHEDULE readback ->', stp, ((ps.get('data') or {}).get('id')))
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
     rda = (rd.get('data') or {}).get('attributes') or {}
     notes_len = len(rda.get('notes') or '')
     if MODE == 'submit' and 'App Tracking Transparency' in (rda.get('notes') or ''):
-        fixed = rda['notes'].replace(
-            'Google AdMob with UMP consent and App Tracking Transparency (personalized ads only with consent; otherwise non-personalized)',
-            'Google AdMob with UMP consent; ads are non-personalized and the app does not track users')
+        fixed = re.sub(r'Google AdMob with UMP\s+consent and App Tracking Transparency \(personalized ads only with\s+consent; otherwise non-personalized\)',
+                       'Google AdMob with UMP consent; ads are non-personalized and the app does not track users',
+                       rda['notes'])
+        print('NOTES_ATT_FIX changed=', fixed != rda['notes'])
         if fixed != rda['notes']:
             rd_id = (rd.get('data') or {}).get('id')
             stn, _ = call('PATCH', f'/v1/appStoreReviewDetails/{rd_id}',
