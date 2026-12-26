@@ -1,13 +1,19 @@
 name: Anxietytoolkit store final (prices 29.99/19.99, submit guarded)
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: audit | apply (prices+legacy+verify, NO review submission) | submit (ONLY after Muhammad tests new build and orders sending)
+        description: audit | apply (prices+legacy+verify, NO review submission) 
         required: true
         default: audit
         type: choice
-        options: [audit, apply, submit]
+        options: [audit, apply]
       confirm:
         description: submit only - type SEND_AFTER_MUHAMMAD_TEST
         required: false
