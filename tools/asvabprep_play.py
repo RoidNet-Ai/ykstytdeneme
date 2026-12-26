@@ -32,6 +32,23 @@ e=s.post(B+"/edits",json={}); e.raise_for_status(); eid=e.json()["id"]; print("E
 state(eid,"BEFORE")
 if MODE=="audit":
  s.delete(f"{B}/edits/{eid}"); print("RESULT audit-ok"); raise SystemExit
+# listings + contact + icon
+for loc in LOCALES:
+ base=f"art/fastlane/metadata/android/{loc}"
+ body={"language":loc,"title":open(f"{base}/title.txt").read().strip(),
+  "shortDescription":open(f"{base}/short_description.txt").read().strip(),
+  "fullDescription":open(f"{base}/full_description.txt").read().strip()}
+ r=s.put(f"{B}/edits/{eid}/listings/{loc}",json=body); print("LISTING_PUT",loc,r.status_code,r.text[:300],flush=True); assert r.ok
+r=s.patch(f"{B}/edits/{eid}/details",json={"contactEmail":"info@roidnet.com","contactWebsite":"https://roidnet.com","contactPhone":"+905510185488","defaultLanguage":"en-US"})
+print("DETAILS_PATCH",r.status_code,r.text[:300],flush=True)
+from PIL import Image
+import io
+im=Image.open("art/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png").convert("RGB").resize((512,512))
+buf=io.BytesIO(); im.save(buf,format="PNG"); icon=buf.getvalue()
+for loc in LOCALES:
+ s.delete(f"{B}/edits/{eid}/listings/{loc}/icon")
+ r=s.post(f"{U}/edits/{eid}/listings/{loc}/icon?uploadType=media",data=icon,headers={"Content-Type":"image/png"})
+ print("ICON",loc,r.status_code,r.text[:200],flush=True)
 # apply images
 for loc in LOCALES:
  base=f"art/fastlane/metadata/android/{loc}/images"
