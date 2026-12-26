@@ -130,6 +130,7 @@ void main() {
   // formats a date.
   setUpAll(() async => initializeDateFormatting('en'));
 
+  setUpAll(_loadDeclaredFonts);
   testWidgets('store screenshots', (tester) async {
     if (!_knownLangs.contains(shotLang)) {
       throw ArgumentError('SHOT_LANG=$shotLang is not a language this app '
@@ -233,3 +234,28 @@ void main() {
 }
 
 Finder findNav(int i) => find.byType(NavigationDestination).at(i);
+
+/// Register every family the app declares in pubspec.yaml.
+///
+/// The loader above lists families by hand, so a family the theme names but that
+/// list never mentions renders as Ahem in a headless capture: a solid block where
+/// the text should be, with nothing failing. This walks pubspec instead, so a
+/// family added to the theme is registered the moment it is declared.
+Future<void> _loadDeclaredFonts() async {
+  final lines = File('pubspec.yaml').readAsLinesSync();
+  String? family;
+  for (final line in lines) {
+    final fam = RegExp(r'^\s*-\s*family:\s*(\S+)').firstMatch(line);
+    if (fam != null) {
+      family = fam.group(1);
+      continue;
+    }
+    final asset = RegExp(r'^\s*-\s*asset:\s*(\S+)').firstMatch(line);
+    if (asset != null && family != null) {
+      final loader = FontLoader(family);
+      loader.addFont(Future.value(
+          File(asset.group(1)!).readAsBytesSync().buffer.asByteData()));
+      await loader.load();
+    }
+  }
+}
