@@ -1,0 +1,35 @@
+name: toddlerspeech Apple submit
+# Muhammad order 2026-12-26 (China SECURITY + AI-generated-content forms
+# Active Dec 26 2026): submit toddlerspeech 1.1.0 to Apple NOW.
+# inspect = live matrix only. submit = gated combined submission
+# (version + 6 products + group), AFTER_APPROVAL, read-back.
+# Guarded to com.roidnet.toddlerspeech in the tool. No certificates.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect or submit'
+        required: true
+        default: inspect
+        type: choice
+        options: [inspect, submit]
+permissions:
+  contents: read
+concurrency:
+  group: toddlerspeech-apple-submit
+  cancel-in-progress: false
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - name: toddlerspeech ${{ inputs.mode }}
+        env:
+          MODE: ${{ inputs.mode }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/toddlerspeech_submit.py
