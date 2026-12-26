@@ -815,6 +815,22 @@ void main() {
             await pumpFor(t, 1300);
             done = resultsShown(t);
           }
+          // WHY THIS THROW COSTS TEN MINUTES INSTEAD OF NONE.
+          // The process does not exit when this throws: the step sits until its
+          // timeout. Two mechanisms fit, and NEITHER IS PROVED - they are recorded
+          // here as hypotheses so the next person starts where this left off:
+          //   1. IntegrationTestWidgetsFlutterBinding.ensureInitialized() (line 482)
+          //      keeps the engine and the driver channel alive past a test failure,
+          //      and the process only exits when the runner tells it to.
+          //   2. takeScreenshot (line 551) is a platform-channel round trip, so a
+          //      response still in flight when this throws leaves the isolate with
+          //      work to do and nothing to end it.
+          // Ruled out by reading this file: no Timer, no Completer, no
+          // StreamSubscription, no addPostFrameCallback.
+          // Proving either needs one run with the walk forced to throw, comparing
+          // this harness with one that tears the binding down. Until that run
+          // happens the Capture step carries a ten-minute timeout, which is a
+          // bound and not a fix.
           if (!done) {
             throw StateError(
                 'the round never reached its result page after 16 questions'
