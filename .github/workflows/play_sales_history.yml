@@ -1,0 +1,25 @@
+name: Play sales history (read-only)
+# Has any order ever been placed for this package? Play's own sales reports are the only
+# record of completed orders; the Developer API knows a purchase only by its token.
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: 'package to look for'
+        required: true
+        default: 'com.roidnet.islamicquiz'
+permissions:
+  contents: read
+jobs:
+  sales:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography
+      - name: Scan sales reports
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_REPORTS_BUCKET: ${{ vars.PLAY_REPORTS_BUCKET }}
+          PROBE_PKG: ${{ inputs.package }}
+        run: python3 .github/play_sales_history.py
