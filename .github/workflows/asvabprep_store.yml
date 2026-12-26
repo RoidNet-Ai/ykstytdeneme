@@ -1,0 +1,79 @@
+name: asvabprep Apple upload+submit and Play send (guarded, AFTER_APPROVAL)
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        type: boolean
+        default: true
+      submit:
+        type: boolean
+        default: false
+      play:
+        type: choice
+        options: [audit, apply, skip]
+        default: audit
+      art_ref:
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: asvabprep-store
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/asvabprep
+          ref: ${{ inputs.art_ref }}
+          path: art
+          sparse-checkout: |
+            fastlane/screenshots
+            fastlane/metadata/android
+      - run: pip install --quiet pyjwt cryptography requests pillow google-auth
+      - name: Upload Apple phone+iPad (en-US ar-SA es-MX)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.probe }}" = "true" ]; then ARGS="--probe"; fi
+          python3 tools/asvabprep_upload.py $ARGS
+      - name: Play images + production send
+        if: inputs.play != 'skip' && inputs.probe == false
+        env:
+          MODE: ${{ inputs.play }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: python3 tools/asvabprep_play.py
+      - name: Play audit
+        if: inputs.play == 'audit' && inputs.probe == true
+        env:
+          MODE: audit
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: python3 tools/asvabprep_play.py
+      - name: Submit Apple combined (gated, read-back)
+        if: inputs.submit == true && inputs.probe == false
+        env:
+          MODE: submit
+          SLUGS: asvabprep
+          MIN_SHOTS: '10'
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/nclexrn_submit.py
+      - name: Inspect read-back
+        if: inputs.probe == false
+        env:
+          MODE: inspect
+          SLUGS: asvabprep
+          MIN_SHOTS: '10'
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/nclexrn_submit.py
