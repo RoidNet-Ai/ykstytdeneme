@@ -1,70 +1,35 @@
-name: dua.hajjumrah Play production send
+name: Play production send - DISABLED (a human sends)
+
+# 2026-12-26: the submit/release value is removed from this workflow's mode
+# list. On 25 Dec a dispatch of a publish workflow sent migrainediary to App
+# Store review without Muhammad's word, and his standing rule is that nothing
+# is published or submitted for review without it. A lane cannot supply a human
+# decision, so the value is gone rather than guarded: a dispatch carrying it is
+# rejected by GitHub before the job starts. A human submits in the store console.
+#
+# What it did: upload the AAB and send the production release for review in one dispatch.
+#
+# A human does this in the store console, not a lane:
+#   Play Console > the app > Production > Releases.
+#   The draft release is built by play_upload.yml; read it, then Save.
+#   Send for review only when Muhammad has said so for this release.
+
 on:
   workflow_dispatch:
-    inputs:
-      tag:
-        description: 'GitHub release tag in dua repo'
-        required: true
-        default: 'v1.4.1-4'
+
 permissions:
   contents: read
+
 jobs:
-  send:
+  disabled:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@v4
-      - name: Download AAB
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refuse, and name the human path
         run: |
-          mkdir -p aab
-          gh release download "${{ inputs.tag }}" --repo RoidNet-Projects/dua.hajjumrah --pattern "*.aab" --dir aab
-          ls -la aab/
-      - run: pip install google-auth requests
-      - name: Upload production and send for review
-        env:
-          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
-        run: |
-          printf '%s' "$PLAY_SA_JSON" > play-sa.json
-          python3 - <<'PYEOF'
-          import glob, json
-          from google.oauth2 import service_account
-          from google.auth.transport.requests import AuthorizedSession
-          pkg='com.roidnet.dua.hajjumrah'
-          c=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher'])
-          s=AuthorizedSession(c)
-          B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}'
-          e=s.post(B+'/edits',json={}); print('EDIT',e.status_code,e.text[:300]); e.raise_for_status()
-          eid=e.json()['id']
-          aab=glob.glob('aab/*.aab')[0]
-          up=f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{pkg}/edits/{eid}/bundles?uploadType=media'
-          with open(aab,'rb') as f:
-              r=s.post(up,data=f.read(),headers={'Content-Type':'application/octet-stream'})
-          print('UPLOAD',r.status_code,r.text[:500]); r.raise_for_status()
-          vc=r.json()['versionCode']; print('VERSION_CODE',vc)
-          notes=[
-            {'language':'ar','text':'✨ تحسينات عامة على الأداء والاستقرار\n🛠️ إصلاح مشكلة في عرض الإعلانات\n📱 تجربة أسرع وأوضح داخل التطبيق\n⭐ إذا أعجبك التطبيق قيّمنا، رأيك يساعدنا'},
-            {'language':'en-US','text':'✨ General performance and stability improvements\n🛠️ Fixed an ad display issue\n📱 A faster, clearer in-app experience\n⭐ If you like the app, please rate us'},
-          ]
-          track={'track':'production','releases':[{'name':'1.4.1','versionCodes':[str(vc)],'status':'completed','releaseNotes':notes}]}
-          r=s.put(B+f'/edits/{eid}/tracks/production',json=track)
-          print('TRACK',r.status_code,r.text[:800])
-          if r.status_code>=400:
-              # retry with ar only if en-US listing absent
-              track['releases'][0]['releaseNotes']=notes[:1]
-              r=s.put(B+f'/edits/{eid}/tracks/production',json=track)
-              print('TRACK_AR_ONLY',r.status_code,r.text[:800])
-          r.raise_for_status()
-          r=s.post(B+f'/edits/{eid}:validate'); print('VALIDATE',r.status_code,r.text[:500])
-          r=s.post(B+f'/edits/{eid}:commit',params={'changesNotSentForReview':'false'})
-          print('COMMIT',r.status_code,r.text[:800])
-          if r.status_code>=400:
-              r=s.post(B+f'/edits/{eid}:commit'); print('COMMIT_PLAIN',r.status_code,r.text[:800])
-          r.raise_for_status()
-          # read back
-          e2=s.post(B+'/edits',json={}); eid2=e2.json()['id']
-          r=s.get(B+f'/edits/{eid2}/tracks/production'); print('READBACK_TRACK',r.status_code,json.dumps(r.json(),ensure_ascii=False)[:1500])
-          r=s.get(B+f'/edits/{eid2}/bundles'); print('READBACK_BUNDLES',r.status_code,json.dumps(r.json())[:800])
-          s.delete(B+f'/edits/{eid2}')
-          PYEOF
+          echo "::error::DISABLED: this workflow no longer publishes or submits anything."
+          echo "Play Console > the app > Production > Releases."
+          echo "The draft release is built by play_upload.yml; read it, then Save."
+          echo "Send for review only when Muhammad has said so for this release."
+          echo "Nothing was sent to Google Play."
+          exit 1
