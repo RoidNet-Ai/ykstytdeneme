@@ -433,8 +433,12 @@ def main():
     if len(rows) != 175 or sum(1 for r in rows.values() if r["available"]) != 175:
         gates.append("territories not 175/175")
     chn = rows.get("CHN") or {}
-    if not chn.get("available") or "CANNOT_SELL" in json.dumps(chn.get("contentStatuses")):
-        gates.append(f"CHN not sellable {chn}")
+    usa_row = rows.get("USA") or {}
+    # CANNOT_SELL+AVAILABLE_FOR_SALE_UNRELEASED_APP on all 175 (incl USA,
+    # inspect run 51962195233) = unreleased-app status, not a China block.
+    # China gate: CHN available and no China-specific status beyond USA.
+    if not chn.get("available") or sorted(chn.get("contentStatuses") or []) != sorted(usa_row.get("contentStatuses") or []):
+        gates.append(f"CHN differs from USA chn={chn} usa={usa_row}")
     if len(apple) != 6:
         gates.append(f"apple products {len(apple_ids)} != 6")
     bad_states = {k: v[1] for k, v in apple.items()
