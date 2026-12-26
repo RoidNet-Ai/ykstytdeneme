@@ -459,7 +459,22 @@ void main() {
     addTearDown(() => ErrorWidget.builder = savedErrorBuilder);
     // A retried run writes into the same directory; start from an empty manifest
     // so no screen id is recorded twice.
-    File('$dirPath/manifest.txt').writeAsStringSync('');
+    // The verifier refuses to infer the device kind from the frames, because a
+    // guess is wrong exactly when a capture runs at a size nobody expected - and
+    // then the rows land under the wrong kind. So the walker states it, from the
+    // surface it is actually rendering into: physicalSize is the device's own
+    // pixel size, which is the number the verifier reads back out of the PNGs.
+    // A size that matches neither known kind claims no kind at all, and the
+    // verifier keeps refusing that set instead of comparing it against a table
+    // it may not belong to.
+    final shotPixels =
+        '${t.view.physicalSize.width.toInt()}'
+        'x${t.view.physicalSize.height.toInt()}';
+    final shotKind = const {'727x1580': 'phone', '928x1238': 'pad'}[shotPixels];
+    File('$dirPath/manifest.txt').writeAsStringSync(
+      '# size: $shotPixels\n'
+      '${shotKind == null ? '' : '# kind: $shotKind\n'}',
+    );
     // package_info_plus has no host implementation inside `flutter test`, and the
     // settings screen asks it for the version. On a device the plugin answers; in
     // the dry walk the future never settles, lands as an unhandled
