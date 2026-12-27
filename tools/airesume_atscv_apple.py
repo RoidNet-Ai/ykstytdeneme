@@ -41,6 +41,9 @@ for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
     print(' PRIMARY_CATEGORY',(cat.get('data') or {}).get('id'))
     st,ard=call('GET',f"/v1/appInfos/{ai['id']}/ageRatingDeclaration")
     print(' AGE_RATING',st,json.dumps((ard.get('data') or {}).get('attributes'))[:1500])
+for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
+    for loc in getall(f"/v1/appInfos/{ai['id']}/appInfoLocalizations",**{'limit':50}):
+        la=loc['attributes']; print('APPINFO_LOC',la.get('locale'),'name=',repr(la.get('name')),'subtitle=',repr(la.get('subtitle')),'privacyUrl=',la.get('privacyPolicyUrl'),'privacyText_len=',len(la.get('privacyPolicyText') or ''))
 versions=getall(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':20})
 ver=None
 for v in versions:
