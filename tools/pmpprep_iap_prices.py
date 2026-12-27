@@ -7,7 +7,7 @@ r=requests.get(B+"/v1/apps/6848823969/inAppPurchasesV2?limit=50",headers=H,timeo
 print("IAPS",r.status_code)
 for iap in r.json().get("data",[]):
     pid=iap["attributes"].get("productId"); iid=iap["id"]
-    r2=requests.get(f"{B}/v2/inAppPurchases/{iid}/iapPriceSchedule?include=manualPrices,baseTerritory",headers=H,timeout=60)
+    r2=requests.get(f"{B}/v2/inAppPurchases/{iid}/iapPriceSchedule?include=manualPrices,automaticPrices,baseTerritory",headers=H,timeout=60)
     print("IAP",pid,iid,"schedule",r2.status_code)
     d=r2.json()
     for inc in d.get("included",[]):
