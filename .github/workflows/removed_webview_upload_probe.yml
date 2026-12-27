@@ -10,16 +10,16 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - name: Build probe bundles signed with fleet keystore
+      - name: Build probe bundles signed with new upload keystore
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
-          KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
-          KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
+          KEYSTORE_BASE64: ${{ secrets.REMOVED_UPLOAD_KEYSTORE_B64 }}
+          KEYSTORE_STORE_PASSWORD: ${{ secrets.REMOVED_UPLOAD_STORE_PASSWORD }}
+          KEYSTORE_KEY_ALIAS: ${{ secrets.REMOVED_UPLOAD_KEY_ALIAS }}
+          KEYSTORE_KEY_PASSWORD: ${{ secrets.REMOVED_UPLOAD_KEY_PASSWORD }}
         run: |
-          printf '%s' "$KEYSTORE_BASE64" | base64 -d > /tmp/ks.jks
-          export KS_PATH=/tmp/ks.jks
-          keytool -list -v -keystore /tmp/ks.jks -storepass "$KEYSTORE_STORE_PASSWORD" | grep -E 'Alias name|SHA256' || true
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > /tmp/ks.p12
+          export KS_PATH=/tmp/ks.p12
+          keytool -list -v -keystore /tmp/ks.p12 -storepass "$KEYSTORE_STORE_PASSWORD" | grep -E 'Alias name|SHA256' || true
           cd probe && gradle :app:bundleAzyaonaRelease :app:bundleMousaRelease :app:bundleOrientRelease --no-daemon -q && find app/build/outputs/bundle -name '*.aab'
       - run: pip install google-auth requests
       - name: Try upload into edit, never commit
