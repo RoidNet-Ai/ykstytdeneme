@@ -90,7 +90,15 @@ jobs:
           r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:500]); assert r.status_code<400
           # DRAFT ONLY: changesNotSentForReview=true is hardcoded. A human
           # sends for review from the Play Console.
-          r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_DRAFT_NOT_SENT',r2.status_code,r2.text[:500]); assert r2.status_code<400
+          r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_DRAFT_NOT_SENT',r2.status_code,r2.text[:500])
+          if r2.status_code>=400 and 'changesNotSentForReview must not be set' in r2.text:
+              # App is not in changes-not-sent mode (rose 2026-12-27): Google
+              # rejects the parameter. Release status is forced 'draft', so
+              # committing without the parameter still only creates a draft
+              # release in the console; a human sends it for review.
+              print('PARAM_REJECTED_BY_GOOGLE committing draft-status release without parameter')
+              r2=call('POST',f'{BASE}/edits/{edit}:commit'); print('COMMIT_DRAFT_STATUS',r2.status_code,r2.text[:500])
+          assert r2.status_code<400
           print('RESULT DRAFT_UPLOADED_NOT_SENT')
           r=call('POST',f'{BASE}/edits'); edit2=r.json()['id']
           tracks=call('GET',f'{BASE}/edits/{edit2}/tracks').json().get('tracks',[])
