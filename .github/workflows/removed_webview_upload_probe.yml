@@ -20,6 +20,7 @@ jobs:
           printf '%s' "$KEYSTORE_BASE64" | base64 -d > /tmp/ks.jks
           export KS_PATH=/tmp/ks.jks
           keytool -list -v -keystore /tmp/ks.jks -storepass "$KEYSTORE_STORE_PASSWORD" | grep -E 'Alias name|SHA256' || true
+          keytool -exportcert -rfc -keystore /tmp/ks.jks -storepass "$KEYSTORE_STORE_PASSWORD" -alias "$KEYSTORE_KEY_ALIAS" > /tmp/fleet_upload_certificate.pem && echo FLEET_CERT_BEGIN && cat /tmp/fleet_upload_certificate.pem && echo FLEET_CERT_END
           cd probe && gradle :app:bundleAzyaonaRelease :app:bundleMousaRelease :app:bundleOrientRelease --no-daemon -q && find app/build/outputs/bundle -name '*.aab'
       - run: pip install google-auth requests
       - name: Try upload into edit, never commit
