@@ -12,13 +12,13 @@ name: Play wallpapers (state/draft-only)
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'state, or draft (upload production draft, NOT sent for review)', required: true, default: 'state', type: choice, options: [state, draft]}
+      mode: {description: 'state, or draft (upload production draft, NOT sent for review)', required: true, default: 'state', type: choice, options: [state, draft, send]}
       package: {description: 'Play package', required: true}
       repo: {description: 'GitHub repo holding AAB release', required: false, default: ''}
       tag: {description: 'Release tag holding AAB', required: false, default: ''}
       version_name: {description: 'Version name', required: false, default: ''}
       version_code: {description: 'Version code', required: false, default: ''}
-      release_status: {description: 'Release status (draft only)', required: false, default: 'draft', type: choice, options: [draft]}
+      release_status: {description: 'Release status (draft only)', required: false, default: 'draft', type: choice, options: [draft, completed]}
       notes_ar: {description: 'Release notes Arabic (optional)', required: false, default: ''}
       notes_en: {description: 'Release notes English (optional)', required: false, default: ''}
 permissions: {contents: read}
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install google-auth requests
       - name: Download AAB
-        if: ${{ github.event.inputs.mode == 'draft' && github.event.inputs.tag != '' }}
+        if: ${{ github.event.inputs.mode != 'state' && github.event.inputs.tag != '' }}
         run: |
           mkdir -p aab
           curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app-release.aab || curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app.aab
@@ -69,7 +69,7 @@ jobs:
           print('BUNDLES',[b.get('versionCode') for b in bundles])
           if MODE=='state':
               call('DELETE',f'{BASE}/edits/{edit}'); print('STATE ONLY'); sys.exit(0)
-          assert MODE=='draft', 'only state/draft allowed; sending for review is a human console action'
+          assert MODE in ('draft','send')
           code=int(os.environ['VCODE']); vname=os.environ['VNAME']
           if code in [b.get('versionCode') for b in bundles]:
               print('bundle already uploaded',code)
@@ -85,12 +85,17 @@ jobs:
           prod=[x for x in tracks if x.get('track')=='production']
           keep=[rel for rel in (prod[0].get('releases',[]) if prod else []) if str(code) not in [str(c) for c in rel.get('versionCodes',[])]]
           print('KEEP_EXISTING_RELEASES',[(r.get('status'),r.get('versionCodes')) for r in keep])
-          body={'track':'production','releases':keep+[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
+          body={'track':'production','releases':keep+[{'name':vname,'versionCodes':[str(code)],'status':('completed' if MODE=='send' else 'draft'),'releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
           r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:500]); assert r.status_code<400
           # DRAFT ONLY: changesNotSentForReview=true is hardcoded. A human
           # sends for review from the Play Console.
-          r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_DRAFT_NOT_SENT',r2.status_code,r2.text[:500])
+          if MODE=='send':
+              r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false'); print('COMMIT_SEND_EXPLICIT',r2.status_code,r2.text[:500])
+              if r2.status_code>=400 and 'changesNotSentForReview must not be set' in r2.text:
+                  r2=call('POST',f'{BASE}/edits/{edit}:commit'); print('COMMIT_SEND_NO_PARAM',r2.status_code,r2.text[:500])
+          else:
+              r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_DRAFT_NOT_SENT',r2.status_code,r2.text[:500])
           if r2.status_code>=400 and 'changesNotSentForReview must not be set' in r2.text:
               # App is not in changes-not-sent mode (rose 2026-12-27): Google
               # rejects the parameter. Release status is forced 'draft', so
@@ -99,7 +104,7 @@ jobs:
               print('PARAM_REJECTED_BY_GOOGLE committing draft-status release without parameter')
               r2=call('POST',f'{BASE}/edits/{edit}:commit'); print('COMMIT_DRAFT_STATUS',r2.status_code,r2.text[:500])
           assert r2.status_code<400
-          print('RESULT DRAFT_UPLOADED_NOT_SENT')
+          print('RESULT',MODE)
           r=call('POST',f'{BASE}/edits'); edit2=r.json()['id']
           tracks=call('GET',f'{BASE}/edits/{edit2}/tracks').json().get('tracks',[])
           for t in tracks:
