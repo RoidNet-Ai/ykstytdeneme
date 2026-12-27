@@ -23,6 +23,12 @@ jobs:
           path: dash
           sparse-checkout: |
             apps/data-safety/nclexrn.csv
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/nclexrn
+          path: app
+          sparse-checkout: |
+            fastlane/metadata/android
       - run: pip install --quiet google-auth requests
       - name: nclexrn Play audit / production send / readback
         env:
