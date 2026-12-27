@@ -25,7 +25,7 @@ for _loc in ("en-US", "ar-SA", "es-MX"):
         (_loc, _loc, "sevenInchScreenshots", f"{_loc}/play-7in", 8, (1200, 1920)),
         (_loc, _loc, "tenInchScreenshots", f"{_loc}/play-10in", 8, (1600, 2560)),
         (_loc, _loc, "featureGraphic", f"{_loc}/play-feature/feature.png", 1, (1024, 500)),
-        (_loc, _loc, "icon", "../../current/play/en/icon.png", 1, (512, 512)),
+        (_loc, _loc, "icon", "../current/play/en/icon.png", 1, (512, 512)),
     ]
 
 def files_for(rel, count, size):
