@@ -19,13 +19,13 @@ APPLE = [
     ("es-MX", "es-MX", "APP_IPAD_PRO_3GEN_129", "es-MX/apple-ipad", (2048, 2732)),
 ]
 PLAY = []
-for _loc in ("en-US", "ar-SA", "es-MX"):
+for _loc, _play in (("en-US", "en-US"), ("ar-SA", "ar"), ("es-MX", "es-419")):
     PLAY += [
-        (_loc, _loc, "phoneScreenshots", f"{_loc}/play-phone", 8, (1080, 1920)),
-        (_loc, _loc, "sevenInchScreenshots", f"{_loc}/play-7in", 8, (1200, 1920)),
-        (_loc, _loc, "tenInchScreenshots", f"{_loc}/play-10in", 8, (1600, 2560)),
-        (_loc, _loc, "featureGraphic", f"{_loc}/play-feature/feature.png", 1, (1024, 500)),
-        (_loc, _loc, "icon", "../current/play/en/icon.png", 1, (512, 512)),
+        (_play, _loc, "phoneScreenshots", f"{_loc}/play-phone", 8, (1080, 1920)),
+        (_play, _loc, "sevenInchScreenshots", f"{_loc}/play-7in", 8, (1200, 1920)),
+        (_play, _loc, "tenInchScreenshots", f"{_loc}/play-10in", 8, (1600, 2560)),
+        (_play, _loc, "featureGraphic", f"{_loc}/play-feature/feature.png", 1, (1024, 500)),
+        (_play, _loc, "icon", "../current/play/en/icon.png", 1, (512, 512)),
     ]
 
 def files_for(rel, count, size):
@@ -162,7 +162,7 @@ def play(probe):
     print("DETAILS", st, json.dumps(det)[:400], flush=True)
     assert "en-US" in langs, langs
     if not probe:
-        folder = {"en-US": "en-US", "ar-SA": "ar", "es-MX": "es-ES"}
+        folder = {"en-US": "en-US", "ar": "ar", "es-419": "es-ES"}
         for loc, fold in folder.items():
             base = f"art/store/fastlane/metadata/android/{fold}"
             body = {"language": loc,
