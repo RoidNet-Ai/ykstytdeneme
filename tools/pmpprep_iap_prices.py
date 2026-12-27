@@ -9,7 +9,7 @@ for iap in r.json().get("data",[]):
     pid=iap["attributes"].get("productId"); iid=iap["id"]
     r2=requests.get(f"{B}/v2/inAppPurchases/{iid}/iapPriceSchedule?include=manualPrices,automaticPrices,baseTerritory",headers=H,timeout=60)
     print("IAP",pid,iid,"schedule",r2.status_code)
-    d=r2.json()
+    d=r2.json(); print("SCHED",pid,json.dumps(d)[:1500])
     for inc in d.get("included",[]):
         if inc["type"]=="inAppPurchasePrices":
             pp=(inc.get("relationships",{}).get("inAppPurchasePricePoint",{}).get("data") or {}).get("id")
