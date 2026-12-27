@@ -144,9 +144,9 @@ st,d=call("PATCH",f"{API}/edits/{eid}/details",{"contactEmail":"info@roidnet.com
 print("DETAILS_PATCH",st,json.dumps(d)[:400],flush=True); assert st<400,(st,d)
 
 notes=[{"language":l,"text":NOTES.get(l,NOTES["en-US"])} for l in langs]
-body={"track":"production","releases":[{"name":f"1.4.0 ({code})","versionCodes":[str(code)],"status":"completed","releaseNotes":notes}]}
+body={"track":"production","releases":[{"name":f"1.4.0 ({code})","versionCodes":[str(code)],"status":"draft","releaseNotes":notes}]}
 st,d=call("PUT",f"{API}/edits/{eid}/tracks/production",body)
-print("TRACK_PUT_PRODUCTION_COMPLETED",st,json.dumps(d,ensure_ascii=False)[:800],flush=True); assert st<400,(st,d)
+print("TRACK_PUT_PRODUCTION_DRAFT_first_release",st,json.dumps(d,ensure_ascii=False)[:800],flush=True); assert st<400,(st,d)
 st,d=call("POST",f"{API}/edits/{eid}:validate",{})
 print("VALIDATE",st,json.dumps(d)[:800],flush=True); assert st==200,(st,d)
 st,d=call("POST",f"{API}/edits/{eid}:commit?changesNotSentForReview=false",{})
@@ -162,8 +162,8 @@ langs2,_,det2,codes2,tracks2,images2=state(eid2,"AFTER")
 products("AFTER")
 call("DELETE",f"{API}/edits/{eid2}")
 prod=tracks2.get("production") or []
-ok=[r for r in prod if r.get("status")=="completed" and str(code) in [str(c) for c in r.get("versionCodes") or []]]
+ok=[r for r in prod if r.get("status") in ("draft","completed") and str(code) in [str(c) for c in r.get("versionCodes") or []]]
 note_langs={n.get("language") for r in ok for n in r.get("releaseNotes") or [] if (n.get("text") or "").strip()}
 print("READBACK_PRODUCTION",[(r.get("name"),r.get("status"),r.get("versionCodes")) for r in prod],"note_langs",sorted(note_langs),flush=True)
 assert ok and set(langs2)<=note_langs,(prod,note_langs,langs2)
-print("RESULT play production sent completed code",code,"notes",sorted(note_langs),flush=True)
+print("RESULT play production sent (draft-status first release, commit sent) code",code,"notes",sorted(note_langs),flush=True)
