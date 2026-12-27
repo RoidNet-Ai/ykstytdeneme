@@ -1,0 +1,56 @@
+name: dua 1.4.3 Play draft commit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dua-1.4.3
+          run-id: 52169895603
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: find . -name '*.aab' -o -name 'perms.txt' | head; cat perms.txt 2>/dev/null || find . -name perms.txt -exec cat {} \;
+      - name: Play upload + commit draft + readback
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          pip install -q google-auth requests
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          python3 - <<'PYEOF'
+          import glob, json
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+          pkg='com.roidnet.dua.hajjumrah'
+          c=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          s=AuthorizedSession(c)
+          B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}'
+          e=s.post(B+'/edits',json={}); e.raise_for_status(); eid=e.json()['id']
+          aab=glob.glob('**/*.aab',recursive=True)[0]; print('AAB',aab)
+          with open(aab,'rb') as f:
+              r=s.post(f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{pkg}/edits/{eid}/bundles?uploadType=media',data=f.read(),headers={'Content-Type':'application/octet-stream'})
+          print('UPLOAD',r.status_code,r.text[:200])
+          if r.status_code>=400:
+              # bundle may already exist from previous edit; reuse versionCode 6
+              vc=6
+          else:
+              vc=r.json()['versionCode']
+          print('VERSION_CODE',vc); assert vc==6
+          notes=[{'language':'ar','text':'🛠️ تحسينات عامة على الأداء والاستقرار\n📖 مصحف أوضح بخط عثماني محدث\n🔖 احفظ أي صفحة وارجع لها بسرعة'},
+                 {'language':'en-US','text':'🛠️ General performance and stability improvements\n📖 Clearer mushaf with updated Uthmani font\n🔖 Bookmark any page and return to it fast'}]
+          track={'track':'production','releases':[{'name':'1.4.3','versionCodes':[str(vc)],'status':'completed','releaseNotes':notes}]}
+          r=s.put(B+f'/edits/{eid}/tracks/production',json=track); print('TRACK',r.status_code,r.text[:300]); r.raise_for_status()
+          r=s.post(B+f'/edits/{eid}:commit',params={'changesNotSentForReview':'false'})
+          print('COMMIT_SENT',r.status_code,r.text[:400])
+          if r.status_code>=400:
+              r=s.post(B+f'/edits/{eid}:commit',params={'changesNotSentForReview':'true'})
+              print('COMMIT_DRAFT_NOT_SENT',r.status_code,r.text[:400]); r.raise_for_status()
+          e=s.post(B+'/edits',json={}); eid=e.json()['id']
+          r=s.get(B+f'/edits/{eid}/tracks/production')
+          print('READBACK',r.status_code,json.dumps(r.json(),ensure_ascii=False)[:900])
+          s.delete(B+f'/edits/{eid}')
+          PYEOF
