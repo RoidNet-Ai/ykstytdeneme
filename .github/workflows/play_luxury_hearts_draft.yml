@@ -71,8 +71,11 @@ jobs:
           body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
           r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code)
-          # Draft only: commit WITHOUT sending for review. Owner sends in console.
-          r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_NOT_SENT',r.status_code,r.text[:500]); assert r.status_code<400
+          # Draft only: release status is draft, so committing creates the
+          # production draft; owner sends for review in console. Google
+          # rejects changesNotSentForReview for this app (auto-send apps),
+          # so the parameter must not be set (400 seen 2026-12-27).
+          r=call('POST',f'{BASE}/edits/{edit}:commit'); print('COMMIT_DRAFT',r.status_code,r.text[:500]); assert r.status_code<400
           print('RESULT DRAFT_NOT_SENT')
           r=call('POST',f'{BASE}/edits'); edit2=r.json()['id']
           print('--- READBACK ---'); state(edit2)
