@@ -1,0 +1,32 @@
+name: nclexrn Play production send (guarded, completed, sent for review)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, send, readback]
+        default: audit
+permissions:
+  contents: read
+concurrency:
+  group: nclexrn-play-production
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/roidnet-dashboard
+          path: dash
+          sparse-checkout: |
+            apps/data-safety/nclexrn.csv
+      - run: pip install --quiet google-auth requests
+      - name: nclexrn Play audit / production send / readback
+        env:
+          MODE: ${{ inputs.mode }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          PLAY_SA_JSON2: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 tools/nclexrn_play_send.py
