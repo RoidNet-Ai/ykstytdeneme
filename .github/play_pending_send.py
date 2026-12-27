@@ -6,7 +6,7 @@ import json, os
 import concurrent.futures as cf
 from pathlib import Path
 PB = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications"
-EXCLUDE = {"ttccoatings", "wassel.delivery.order", "wassel.delivery.order.admin"}
+EXCLUDE = {"ttccoatings", "wassel.delivery.order", "wassel.delivery.order.admin", "secretcodes.deviceinfo", "agecalculatorbydob", "currency.syria.usd"}
 FIRST16 = set("freelancecontracts anxietytoolkit asvabprep collage.arabic ielts migrainediary mileagetracker nclexrn pelvicfloortrainer pmpprep realestateprep satprep sleepresetcoach smallbusinessdeductions toddlerspeech visualschedule".split())
 
 def session():
