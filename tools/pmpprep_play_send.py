@@ -72,13 +72,13 @@ if st >= 400 and "already" not in json.dumps(bundle).lower():
 
 NOTES = {
  "en-US": "✨ Clearer study screens, a real tablet layout, and smoother practice sessions with instant explanations.",
- "ar-SA": "✨ شاشات دراسة أوضح، وتخطيط حقيقي للأجهزة اللوحية، وجلسات تدريب أسهل مع شرح فوري.",
- "es-MX": "✨ Pantallas de estudio más claras, diseño real para tableta y práctica más fluida con explicaciones al instante.",
+ "ar": "✨ شاشات دراسة أوضح، وتخطيط حقيقي للأجهزة اللوحية، وجلسات تدريب أسهل مع شرح فوري.",
+ "es-419": "✨ Pantallas de estudio más claras, diseño real para tableta y práctica más fluida con explicaciones al instante.",
 }
 notes = [{"language": l, "text": NOTES.get(l, NOTES["en-US"])} for l in langs]
 st, tr = call("PUT", f"{API}/edits/{eid}/tracks/production",
               {"track": "production", "releases": [{
-                  "name": "1.3.1", "versionCodes": [CODE], "status": "completed",
+                  "name": "1.3.1", "versionCodes": [CODE], "status": "draft",
                   "releaseNotes": notes}]})
 print("TRACK_PRODUCTION", st, json.dumps(tr)[:600], flush=True); assert st < 400, tr
 st, d = call("POST", f"{API}/edits/{eid}:validate", {})
