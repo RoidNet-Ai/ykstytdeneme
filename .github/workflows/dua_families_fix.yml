@@ -31,16 +31,17 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-key.jks
           KP="$KEYSTORE_KEY_PASSWORD"; [ -z "$KP" ] && KP="$KEYSTORE_STORE_PASSWORD"
           printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=upload-key.jks\n' "$KEYSTORE_STORE_PASSWORD" "$KP" "$KEYSTORE_KEY_ALIAS" > android/key.properties
-          grep -q 'AD_ID" tools:node="remove"' android/app/src/main/AndroidManifest.xml && echo MANIFEST_AAID_REMOVED
+          grep -q 'ACCESS_FINE_LOCATION" tools:node="remove"' android/app/src/main/AndroidManifest.xml && echo MANIFEST_FINE_REMOVED
       - run: flutter pub get
       - run: flutter build appbundle --release
       - run: flutter build apk --release --target-platform android-arm64
-      - name: Verify no AAID permission in APK
+      - name: Verify AAID present, no fine location
         run: |
           AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt2 | tail -1)
           $AAPT dump permissions build/app/outputs/flutter-apk/app-release.apk | tee perms.txt
-          if grep -q AD_ID perms.txt; then echo AAID_STILL_PRESENT; exit 1; fi
-          echo AAID_ABSENT_OK
+          grep -q AD_ID perms.txt && echo AAID_PRESENT_ADS_OK
+          if grep -q ACCESS_FINE_LOCATION perms.txt; then echo FINE_STILL_PRESENT; exit 1; fi
+          echo FINE_ABSENT_OK
       - name: Emulator smoke
         uses: reactivecircus/android-emulator-runner@v2
         with:
