@@ -1,0 +1,81 @@
+name: Play luxury.hearts.wallpapers draft (state/apply)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'state or apply', required: true, default: 'state', type: choice, options: [state, apply]}
+      repo: {description: 'GitHub repo holding AAB release', required: false, default: 'RoidNet-Projects/luxury.hearts.wallpapers'}
+      tag: {description: 'Release tag holding AAB', required: false, default: 'v1.0.9-18'}
+      version_name: {description: 'Version name', required: false, default: '1.0.9'}
+      version_code: {description: 'Version code', required: false, default: '18'}
+permissions: {contents: read}
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install google-auth requests
+      - name: Download AAB
+        if: ${{ github.event.inputs.mode == 'apply' }}
+        run: |
+          mkdir -p aab
+          curl -fL "https://github.com/${{ github.event.inputs.repo }}/releases/download/${{ github.event.inputs.tag }}/app-release.aab" -o aab/app-release.aab
+          ls -la aab/
+      - name: Play API draft only (never sends for review)
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          MODE: ${{ github.event.inputs.mode }}
+          PKG: com.roidnet.luxury.hearts.wallpapers
+          VNAME: ${{ github.event.inputs.version_name }}
+          VCODE: ${{ github.event.inputs.version_code }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          cat > play_draft.py <<'PY'
+          import json,os,sys,requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG=os.environ['PKG']; MODE=os.environ['MODE']
+          assert PKG=='com.roidnet.luxury.hearts.wallpapers'
+          creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
+          H={'Authorization':f'Bearer {creds.token}'}; BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
+          def call(m,url,**kw):
+              r=requests.request(m,url,headers=H,timeout=300,**kw); print(m,url.split(PKG)[-1],r.status_code)
+              if r.status_code>=400: print(r.text[:2000])
+              return r
+          def state(edit):
+              listings=call('GET',f'{BASE}/edits/{edit}/listings').json().get('listings',[])
+              print('LOCALES',[l.get('language') for l in listings])
+              tracks=call('GET',f'{BASE}/edits/{edit}/tracks').json().get('tracks',[])
+              for t in tracks:
+                  for rel in t.get('releases',[]): print('TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),rel.get('releaseNotes'))
+              bundles=call('GET',f'{BASE}/edits/{edit}/bundles').json().get('bundles',[])
+              print('BUNDLES',[b.get('versionCode') for b in bundles])
+              return listings,bundles
+          r=call('POST',f'{BASE}/edits'); assert r.status_code<400
+          edit=r.json()['id']; print('edit',edit)
+          listings,bundles=state(edit)
+          if MODE=='state':
+              call('DELETE',f'{BASE}/edits/{edit}'); print('STATE ONLY'); sys.exit(0)
+          code=int(os.environ['VCODE']); vname=os.environ['VNAME']
+          if code in [b.get('versionCode') for b in bundles]:
+              print('bundle already uploaded',code)
+          else:
+              data=open('aab/app-release.aab','rb').read(); print('AAB bytes',len(data))
+              up=requests.post(f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}/edits/{edit}/bundles?uploadType=media',headers={**H,'Content-Type':'application/octet-stream'},data=data,timeout=600)
+              print('UPLOAD',up.status_code,up.text[:500]); assert up.status_code<400; assert up.json()['versionCode']==code
+          locales=[l.get('language') for l in listings] or ['en-US','ar']
+          notes=[]
+          for lang in locales:
+              txt=('🎉 تحديث جديد\n⚡ فتح أسرع وأداء أفضل\n🖼️ تصفح الخلفيات بسلاسة أكبر\n✅ تعيين الخلفية وحفظها بثبات أفضل\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!') if lang.startswith('ar') else ('🎉 New Update\n⚡ Faster startup and better performance\n🖼️ Smoother wallpaper browsing\n✅ More reliable set and save\n⭐ If you like the app, your rating supports us!')
+              notes.append({'language':lang,'text':txt})
+          body={'track':'production','releases':[{'name':vname,'versionCodes':[str(code)],'status':'draft','releaseNotes':notes}]}
+          r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
+          r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code)
+          # Draft only: commit WITHOUT sending for review. Owner sends in console.
+          r=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=true'); print('COMMIT_NOT_SENT',r.status_code,r.text[:500]); assert r.status_code<400
+          print('RESULT DRAFT_NOT_SENT')
+          r=call('POST',f'{BASE}/edits'); edit2=r.json()['id']
+          print('--- READBACK ---'); state(edit2)
+          call('DELETE',f'{BASE}/edits/{edit2}'); print('APPLY DONE')
+          PY
+          python3 play_draft.py
