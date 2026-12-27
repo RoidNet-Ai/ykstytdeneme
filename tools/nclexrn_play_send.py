@@ -100,12 +100,25 @@ assert codes, "no bundle uploaded; cannot promote"
 code=max(codes)
 assert set(langs)>={"en-US","ar"}, langs
 for l in listings:
-    assert (l.get("title") or "").strip() and len(l.get("shortDescription") or "")>=10 and len(l.get("fullDescription") or "")>=100, l.get("language")
+    assert (l.get("title") or "").strip(), l.get("language")
 for loc in langs:
     im=images[loc]
     assert im["icon"]>=1 and im["featureGraphic"]>=1 and im["phoneScreenshots"]>=8, (loc,im)
     print("IMAGE_GATE_OK",loc,im,flush=True)
 
+# listings from app repo metadata (en-US short/full were empty live, audit 52082895402)
+for loc in langs:
+    base=f"app/fastlane/metadata/android/{loc}"
+    body={"language":loc,
+          "title":open(f"{base}/title.txt",encoding="utf-8").read().strip(),
+          "shortDescription":open(f"{base}/short_description.txt",encoding="utf-8").read().strip(),
+          "fullDescription":open(f"{base}/full_description.txt",encoding="utf-8").read().strip()}
+    assert body["title"] and len(body["shortDescription"])>=10 and len(body["fullDescription"])>=100,(loc,body)
+    st,d=call("PUT",f"{API}/edits/{eid}/listings/{loc}",body)
+    print("LISTING_PUT",loc,st,"short_len",len(body["shortDescription"]),"full_len",len(body["fullDescription"]),flush=True)
+    assert st<400,(loc,st,d)
+langs,listings,det,codes,tracks,images=state(eid,"PRE_SEND")
+assert max(codes)==code
 # Data Safety: validate selected types have explicit ephemeral, then POST (write-only, 204 = evidence)
 csv_path="dash/apps/data-safety/nclexrn.csv"
 csv_text=open(csv_path,encoding="utf-8").read()
@@ -131,7 +144,7 @@ st,d=call("PATCH",f"{API}/edits/{eid}/details",{"contactEmail":"info@roidnet.com
 print("DETAILS_PATCH",st,json.dumps(d)[:400],flush=True); assert st<400,(st,d)
 
 notes=[{"language":l,"text":NOTES.get(l,NOTES["en-US"])} for l in langs]
-body={"track":"production","releases":[{"name":f"1.4.1 ({code})","versionCodes":[str(code)],"status":"completed","releaseNotes":notes}]}
+body={"track":"production","releases":[{"name":f"1.4.0 ({code})","versionCodes":[str(code)],"status":"completed","releaseNotes":notes}]}
 st,d=call("PUT",f"{API}/edits/{eid}/tracks/production",body)
 print("TRACK_PUT_PRODUCTION_COMPLETED",st,json.dumps(d,ensure_ascii=False)[:800],flush=True); assert st<400,(st,d)
 st,d=call("POST",f"{API}/edits/{eid}:validate",{})
