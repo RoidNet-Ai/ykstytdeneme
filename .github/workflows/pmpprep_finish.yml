@@ -4,7 +4,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [inspect, submit]
+        options: [inspect, submit, prices]
         default: inspect
 permissions:
   contents: read
@@ -29,4 +29,5 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
           REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
-        run: python3 tools/nclexrn_submit.py
+        run: |
+          if [ "${{ inputs.mode }}" = "prices" ]; then python3 tools/pmpprep_iap_prices.py; else python3 tools/nclexrn_submit.py; fi
