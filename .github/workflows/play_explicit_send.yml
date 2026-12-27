@@ -1,0 +1,21 @@
+
+name: Play explicit send for review (guarded com.roidnet)
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          PACKAGES: ${{ inputs.packages }}
+        run: python3 tools/play_explicit_send.py
