@@ -53,7 +53,27 @@ jobs:
             gh run download "$(cat run_id.txt)" -n omar2-store-pages -D store-pages || true
             ls -l store-pages || true
           else
-            echo "no successful store-page run in the last 8 hours; the collector carries the last verdicts"
+            # A sweep that only happens if GitHub's cron fires is a gap that shows up
+            # as a wrong board. When no fresh verdicts exist, ask the checker to run
+            # now and wait for it, so the board never carries a day-old look by default.
+            echo "no fresh store-page verdicts; dispatching the checker now"
+            gh workflow run omar2_store_pages.yml --ref main || true
+            for i in $(seq 1 30); do
+              sleep 20
+              gh run list --workflow omar2_store_pages.yml --limit 10 \
+                --json databaseId,createdAt,status \
+                --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 900)][0].databaseId // empty' \
+                > run_id.txt
+              [ -s run_id.txt ] && break
+            done
+            if [ -s run_id.txt ]; then
+              echo "checker dispatched as run $(cat run_id.txt); waiting for it"
+              gh run watch "$(cat run_id.txt)" --exit-status --interval 20 || true
+              gh run download "$(cat run_id.txt)" -n omar2-store-pages -D store-pages || true
+              ls -l store-pages || true
+            else
+              echo "could not dispatch or find the checker; the collector carries the last verdicts"
+            fi
           fi
       - name: Collect audit + money data
         env:
