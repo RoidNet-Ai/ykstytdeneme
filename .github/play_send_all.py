@@ -40,7 +40,7 @@ def tracks(s,pkg,eid):
     st,tr=req(s,"GET",f"{PB}/{pkg}/edits/{eid}/tracks")
     out={}
     for t in tr.get("tracks",[]) if isinstance(tr,dict) else []:
-        out[t.get("track")]=[{"status":r.get("status"),"name":r.get("name"),"versionCodes":r.get("versionCodes") or [],"notes":sorted(x.get("language") for x in r.get("releaseNotes",[]))} for r in t.get("releases",[])]
+        out[t.get("track")]=[{"status":r.get("status"),"name":r.get("name"),"versionCodes":r.get("versionCodes") or [],"notes":sorted(x.get("language") for x in r.get("releaseNotes",[])),"releaseNotes":r.get("releaseNotes",[])} for r in t.get("releases",[])]
     return st,out
 def one(s,slug,pkg,mode):
     o={"slug":slug,"package":pkg}
@@ -54,9 +54,16 @@ def one(s,slug,pkg,mode):
     if mode=="send":
         completed=[r for r in prod if r["status"] in ("completed","inProgress","halted")]
         empty_drafts=[r for r in prod if r["status"]=="draft" and not r["versionCodes"]]
-        if completed and empty_drafts:
+        drafts=[r for r in prod if r["status"]=="draft" and r["versionCodes"]]
+        if drafts:
+            # promote newest draft to completed, drop older completed + empty drafts
+            d=max(drafts,key=lambda r:max(int(c) for c in r["versionCodes"]))
+            rel={"status":"completed","name":d["name"],"versionCodes":[str(c) for c in d["versionCodes"]],"releaseNotes":d.get("releaseNotes",[])}
+            st2,d2=req(s,"PUT",f"{PB}/{pkg}/edits/{eid}/tracks/production",{"track":"production","releases":[rel]})
+            o["promote_draft"]={"status":st2,"error":err(d2) if st2>=400 else "","release":rel}
+        elif completed and empty_drafts:
             keep=[r for r in prod if not (r["status"]=="draft" and not r["versionCodes"])]
-            body={"track":"production","releases":[{"status":r["status"],"name":r["name"],"versionCodes":[str(c) for c in r["versionCodes"]]} for r in keep]}
+            body={"track":"production","releases":[{"status":r["status"],"name":r["name"],"versionCodes":[str(c) for c in r["versionCodes"]],"releaseNotes":r.get("releaseNotes",[])} for r in keep]}
             st2,d2=req(s,"PUT",f"{PB}/{pkg}/edits/{eid}/tracks/production",body)
             o["drop_empty_draft"]={"status":st2,"error":err(d2) if st2>=400 else ""}
     st,vd=req(s,"POST",f"{PB}/{pkg}/edits/{eid}:validate",{})
@@ -65,7 +72,8 @@ def one(s,slug,pkg,mode):
     if mode=="send" and st<400:
         st,cd=req(s,"POST",f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=false",{})
         o["commit"]=st
-        if st>=400: o["commit_error"]=err(cd)
+        if st>=400:
+            o["commit_error"]=err(cd); req(s,"DELETE",f"{PB}/{pkg}/edits/{eid}")
         else:
             st2,ed2=req(s,"POST",f"{PB}/{pkg}/edits",{})
             if st2<400 and "id" in ed2:
