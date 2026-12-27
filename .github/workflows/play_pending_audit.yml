@@ -1,6 +1,10 @@
-name: Play pending submissions audit (read-only)
+name: Play pending changes probe/send
 on:
   workflow_dispatch:
+    inputs:
+      slugs:
+        type: string
+        default: "yds"
 permissions:
   contents: read
 jobs:
@@ -10,7 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet google-auth requests
-      - name: Audit production state all worked apps
+      - name: Probe/send pending changes
         env:
           PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-        run: python3 .github/play_pending_audit.py
+          SLUGS: ${{ inputs.slugs }}
+        run: python3 .github/play_pending_send.py
