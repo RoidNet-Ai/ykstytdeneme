@@ -1,0 +1,59 @@
+name: ANR vitals four apps (read-only)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  vitals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: pip install -q google-auth requests
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          cat > vitals.py <<'PY'
+          import json, os, datetime, requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          creds=service_account.Credentials.from_service_account_info(json.loads(os.environ['PLAY_SA_JSON']), scopes=['https://www.googleapis.com/auth/playdeveloperreporting'])
+          creds.refresh(Request()); H={'Authorization':'Bearer '+creds.token,'Content-Type':'application/json'}
+          BASE='https://playdeveloperreporting.googleapis.com/v1beta1'
+          pkgs=['com.roidnet.luxury.hearts.wallpapers','com.roidnet.rose.flower.wallpapers','com.roidnet.wallpapers.letters.backgrounds','com.roidnet.secretcodes.deviceinfo']
+          end=datetime.date.today()-datetime.timedelta(days=1); start=end-datetime.timedelta(days=27)
+          spec={'aggregationPeriod':'DAILY','startTime':{'year':start.year,'month':start.month,'day':start.day},'endTime':{'year':end.year,'month':end.month,'day':end.day}}
+          print('WINDOW',start,end)
+          for pkg in pkgs:
+              print('\n===',pkg)
+              for ms,metrics in [('anrRateMetricSet',['anrRate','userPerceivedAnrRate','distinctUsers']),('crashRateMetricSet',['crashRate','userPerceivedCrashRate','distinctUsers'])]:
+                  r=requests.post(f'{BASE}/apps/{pkg}/{ms}:query',headers=H,json={'timelineSpec':spec,'dimensions':['versionCode'],'metrics':metrics,'pageSize':1000},timeout=60)
+                  print(ms,r.status_code)
+                  if r.status_code!=200: print(r.text[:1000]); continue
+                  rows=r.json().get('rows',[])
+                  # aggregate by version and print daily tail compactly
+                  agg={}
+                  daily=[]
+                  for row in rows:
+                      dims={d.get('dimension'):d.get('stringValue',d.get('intValue',d.get('value'))) for d in row.get('dimensions',[])}
+                      mets={}
+                      for m in row.get('metrics',[]):
+                          v=m.get('decimalValue') or m.get('doubleValue') or m.get('intValue') or m.get('value')
+                          if isinstance(v,dict): v=v.get('value')
+                          mets[m.get('metric')]=v
+                      ver=str(dims.get('versionCode')); users=float(mets.get('distinctUsers') or 0)
+                      rate=float(mets.get(metrics[0]) or 0); up=float(mets.get(metrics[1]) or 0)
+                      a=agg.setdefault(ver,[0,0,0]); a[0]+=rate*users; a[1]+=up*users; a[2]+=users
+                      st=row.get('startTime',{})
+                      daily.append((st.get('year'),st.get('month'),st.get('day'),ver,round(rate*100,3),round(up*100,3),users))
+                  for ver,a in sorted(agg.items()):
+                      print('AGG',ms,'version',ver,'rate%',round(100*a[0]/a[2],3) if a[2] else None,'userPerceived%',round(100*a[1]/a[2],3) if a[2] else None,'userDays',round(a[2]))
+                  print('DAILY_TAIL',daily[-20:])
+              # Error issue clusters (ANR + crash), several parameter spellings tried read-only
+              params={
+               'interval.startTime.year':start.year,'interval.startTime.month':start.month,'interval.startTime.day':start.day,
+               'interval.endTime.year':end.year,'interval.endTime.month':end.month,'interval.endTime.day':end.day,
+               'orderBy':'errorReportCount desc','pageSize':20}
+              r=requests.get(f'{BASE}/apps/{pkg}/errorIssues:search',headers=H,params=params,timeout=60)
+              print('errorIssues:search',r.status_code)
+              print(r.text[:12000])
+          PY
+          python3 vitals.py
