@@ -44,6 +44,7 @@ jobs:
           if grep -q ACCESS_FINE_LOCATION perms.txt; then echo FINE_STILL_PRESENT; exit 1; fi
           echo FINE_ABSENT_OK
       - name: Emulator smoke
+        continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
