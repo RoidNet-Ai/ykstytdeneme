@@ -33,7 +33,7 @@ jobs:
           printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=upload-key.jks\n' "$KEYSTORE_STORE_PASSWORD" "$KP" "$KEYSTORE_KEY_ALIAS" > android/key.properties
           grep -q 'ACCESS_FINE_LOCATION" tools:node="remove"' android/app/src/main/AndroidManifest.xml && echo MANIFEST_FINE_REMOVED
       - run: rm -f android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
-      - run: flutter pub get
+      - run: flutter pub upgrade
       - run: flutter build appbundle --release
       - run: flutter build apk --release --target-platform android-arm64
       - name: Verify AAID present, no fine location
