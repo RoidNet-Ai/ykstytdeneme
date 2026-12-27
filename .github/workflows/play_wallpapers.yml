@@ -83,7 +83,7 @@ jobs:
               txt=(os.environ.get('NOTES_AR') or '🎉 تحديث جديد\n⚡ تحميل أسرع وأداء أفضل\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!') if lang.startswith('ar') else (os.environ.get('NOTES_EN') or '🎉 New Update\n⚡ Faster loading and better performance\n⭐ If you like the app, your rating supports us!')
               notes.append({'language':lang,'text':txt})
           prod=[x for x in tracks if x.get('track')=='production']
-          keep=[rel for rel in (prod[0].get('releases',[]) if prod else []) if str(code) not in [str(c) for c in rel.get('versionCodes',[])]]
+          keep=[rel for rel in (prod[0].get('releases',[]) if prod else []) if str(code) not in [str(c) for c in rel.get('versionCodes',[])] and not (MODE=='send' and rel.get('status')=='completed')]
           print('KEEP_EXISTING_RELEASES',[(r.get('status'),r.get('versionCodes')) for r in keep])
           body={'track':'production','releases':keep+[{'name':vname,'versionCodes':[str(code)],'status':('completed' if MODE=='send' else 'draft'),'releaseNotes':notes}]}
           r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
