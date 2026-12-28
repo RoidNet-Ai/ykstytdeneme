@@ -28,6 +28,12 @@ jobs:
           ref: main
           path: app-src
           sparse-checkout: store
+      - name: Download signed AAB 1.2.0+7 (app repo public during submission window)
+        if: ${{ inputs.mode == 'play' }}
+        run: |
+          curl -fL --retry 3 -o app-release.aab https://github.com/RoidNet-Projects/airesumebuilder.atscv/releases/download/v1.2.0-7/app-release.aab
+          ls -l app-release.aab
+          echo "AAB_PATH=$PWD/app-release.aab" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install --quiet pyjwt cryptography requests google-auth
