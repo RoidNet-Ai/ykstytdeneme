@@ -81,13 +81,19 @@ def rc_items(path):
 
 
 # product id -> (type per store, display name, designed price note)
+# (logical id, kind, display name, Play store_identifier)
+# RevenueCat rejects bare Play subscription identifiers (422:
+# must follow 'subscriptionId:basePlanId'); base plan ids follow the
+# fleet convention (pro_yearly:yearly, pro_yearly_discount:yearly-discount).
 PRODUCTS = [
-    ("pro_weekly", "subscription", "Pro Weekly"),
-    ("pro_monthly", "subscription", "Pro Monthly"),
-    ("pro_yearly", "subscription", "Pro Yearly"),
-    ("pro_lifetime", "lifetime", "Pro Lifetime"),
-    ("pro_yearly_discount", "subscription", "Pro Yearly Discount"),
-    ("pro_lifetime_discount", "lifetime", "Pro Lifetime Discount"),
+    ("pro_weekly", "subscription", "Pro Weekly", "pro_weekly:weekly"),
+    ("pro_monthly", "subscription", "Pro Monthly", "pro_monthly:monthly"),
+    ("pro_yearly", "subscription", "Pro Yearly", "pro_yearly:yearly"),
+    ("pro_lifetime", "lifetime", "Pro Lifetime", "pro_lifetime"),
+    ("pro_yearly_discount", "subscription", "Pro Yearly Discount",
+     "pro_yearly_discount:yearly-discount"),
+    ("pro_lifetime_discount", "lifetime", "Pro Lifetime Discount",
+     "pro_lifetime_discount"),
 ]
 OFFERINGS = {
     "default": [("$rc_weekly", "pro_weekly"),
@@ -283,30 +289,32 @@ def main():
                      and p.get("store_identifier") == identifier), None)
 
     created = {}  # (store, identifier) -> product
-    for identifier, kind, display in PRODUCTS:
+    for identifier, kind, display, play_identifier in PRODUCTS:
         for store in ("play_store", "app_store"):
             if kind == "subscription":
                 typ = "subscription"
             else:
                 typ = "one_time" if store == "play_store" \
                     else "non_consumable"
-            prod = find_product(store, identifier)
+            store_identifier = (play_identifier if store == "play_store"
+                                else identifier)
+            prod = find_product(store, store_identifier)
             if prod:
                 log("PRODUCT_EXISTS", store, identifier, prod["id"],
                     prod.get("type"), prod.get("state"))
                 created[(store, identifier)] = prod
                 continue
             if not APPLY:
-                log("PLAN_CREATE_PRODUCT", store, identifier, typ)
+                log("PLAN_CREATE_PRODUCT", store, store_identifier, typ)
                 continue
             st, data = rc("POST", f"/projects/{pid}/products", {
-                "store_identifier": identifier,
+                "store_identifier": store_identifier,
                 "app_id": store_app[store]["id"],
                 "type": typ, "display_name": display})
-            log("PRODUCT_CREATE", store, identifier, typ, st,
+            log("PRODUCT_CREATE", store, store_identifier, typ, st,
                 (data or {}).get("id"))
             if st >= 400 or not (data or {}).get("id"):
-                ERRORS.append(f"create product {store} {identifier} "
+                ERRORS.append(f"create product {store} {store_identifier} "
                               f"failed {st}: {json.dumps(data)[:400]}")
             else:
                 products.append(data)
@@ -483,8 +491,8 @@ def main():
     }
     log("RESULT", json.dumps(result, ensure_ascii=False))
     if APPLY:
-        want_products = {(s, i) for i, _, _ in PRODUCTS
-                         for s in ("play_store", "app_store")}
+        want_products = ({("play_store", p) for _, _, _, p in PRODUCTS}
+                         | {("app_store", i) for i, _, _, _ in PRODUCTS})
         have_products = {(store_of.get(p.get("app_id")),
                           p.get("store_identifier"))
                          for p in products_now}
@@ -499,7 +507,9 @@ def main():
             got = off_now.get(off_key, {}).get("packages", {})
             for pkg_key, identifier in pkgs:
                 refs = {(r[0], r[1]) for r in got.get(pkg_key, [])}
-                if refs != {("play_store", identifier),
+                play_id = next(p for i, _, _, p in PRODUCTS
+                               if i == identifier)
+                if refs != {("play_store", play_id),
                             ("app_store", identifier)}:
                     log("PACKAGE_INCOMPLETE", off_key, pkg_key, refs)
                     return 1
