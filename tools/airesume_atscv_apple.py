@@ -1,139 +1,764 @@
 #!/usr/bin/env python3
-"""airesumebuilder.atscv Apple inspect/submit, guarded to exact bundle.
-inspect read-only; submit = combined submission (version+IAP versions+
-subscription versions+group versions not APPROVED), AFTER_APPROVAL only,
-verbatim ASC errors, independent read-back. No certificates."""
-import os, sys, time, json
+"""airesumebuilder.atscv final store submission, guarded bundle
+com.roidnet.airesumebuilder.atscv / Apple ID 6825751601.
+Modes: inspect | prepare | submit | play | products.
+prepare: version 1.2.0 AFTER_APPROVAL copyright, categories
+Productivity/Business, age rating advertising, content rights,
+EN+AR localizations from app-src/store/metadata.json, review notes,
+screenshots 10/locale (6.9+6.5+iPad13), header+search placed,
+group+4 subs (yearly 7d trial)+2 non-consumables bare pro_* IDs at
+plan USD, EN+AR locs, review screenshots, availability verify.
+submit: ONE review submission version+group+subs+IAPs, read back.
+play: probe; absent -> exit 2 with manual item; present -> listings,
+images, contact, Data Safety POST, products/base plans, production
+1.2.0 code 7 explicit send changesNotSentForReview=false, read back.
+products: Apple/Play/RC read-back table. 429 hard stop, no secrets printed.
+"""
+import os, sys, time, json, hashlib, glob, re
 import jwt, requests
 MODE=os.environ.get('MODE','inspect')
-BUNDLE='com.roidnet.airesumebuilder.atscv'
+BUNDLE='com.roidnet.airesumebuilder.atscv'; APP_ID='6825751601'
+VERSION='1.2.0'; BUILD='7'; SRC=os.environ.get('APP_SRC','app-src')
 API='https://api.appstoreconnect.apple.com'
 EDITABLE={'PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED','INVALID_BINARY','WAITING_FOR_EXPORT_COMPLIANCE'}
+PRIVACY='https://roidnet.com/links/app-privacy.html'; SUPPORT='https://roidnet.com'
+EMAIL='info@roidnet.com'; PHONE='+905510185488'; COPYRIGHT='2026 RoidNet'
+PRODUCTS={
+ 'pro_weekly':('sub','ONE_WEEK','3.99','Pro Weekly','برو أسبوعي'),
+ 'pro_monthly':('sub','ONE_MONTH','7.99','Pro Monthly','برو شهري'),
+ 'pro_yearly':('sub','ONE_YEAR','34.99','Pro Yearly','برو سنوي'),
+ 'pro_yearly_discount':('sub','ONE_YEAR','24.99','Pro Yearly Offer','عرض برو السنوي'),
+ 'pro_lifetime':('iap',None,'49.99','Pro Lifetime','برو مدى الحياة'),
+ 'pro_lifetime_discount':('iap',None,'34.99','Pro Lifetime Offer','عرض برو مدى الحياة')}
+DESC={'en-US':'Unlimited resumes, all 60 templates, AI writing, no ads.',
+ 'ar-SA':'سير ذاتية بلا حدود، كل القوالب الستين، كتابة بالذكاء الاصطناعي، بلا إعلانات.'}
+FAIL=[]
 def token():
     now=int(time.time())
     return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'},
-        os.environ['ASC_KEY_P8'],algorithm='ES256',headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
-def call(method,path,body=None,**params):
+        os.environ['ASC_KEY_P8'].strip(),algorithm='ES256',headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+def call(method,path,body=None,quiet=False,**params):
     h={'Authorization':'Bearer '+token()}
     if body is not None: h['Content-Type']='application/json'
-    r=requests.request(method,API+path,headers=h,params=params,json=body,timeout=60)
+    r=requests.request(method,API+path,headers=h,params=params,json=body,timeout=180)
     try: d=r.json() if r.content else {}
     except Exception: d={'raw':r.text[:500]}
-    print(method,path,'->',r.status_code,flush=True)
-    if r.status_code>=300: print(json.dumps(d)[:4000],flush=True)
+    if not quiet or r.status_code>=300: print(method,path,'->',r.status_code,flush=True)
+    if r.status_code>=300: print(json.dumps(d)[:3000],flush=True)
     if r.status_code==429: print('429 HARD STOP'); sys.exit(3)
     return r.status_code,d
 def getall(path,**params):
     out,url,first=[],path,True
     while url:
-        if first: _,d=call('GET',url,**params); first=False
-        else: d=requests.get(url,headers={'Authorization':'Bearer '+token()},timeout=60).json()
+        if first: _,d=call('GET',url,quiet=True,**params); first=False
+        else:
+            r=requests.get(url,headers={'Authorization':'Bearer '+token()},timeout=180)
+            if r.status_code==429: print('429 HARD STOP'); sys.exit(3)
+            d=r.json() if r.content else {}
         out+=d.get('data',[]) if isinstance(d.get('data'),list) else []
         url=(d.get('links') or {}).get('next')
     return out
-apps=getall('/v1/apps',**{'filter[bundleId]':BUNDLE})
-print('APP_LOOKUP count=',len(apps))
-assert len(apps)==1,'identity guard: exactly one app for '+BUNDLE
-app=apps[0]['id']; print('APP',app,apps[0]['attributes'].get('name'),'sku=',apps[0]['attributes'].get('sku'),'primaryLocale=',apps[0]['attributes'].get('primaryLocale'))
-for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
-    print('APPINFO',ai['id'],json.dumps(ai['attributes'])[:1200])
-    st,cat=call('GET',f"/v1/appInfos/{ai['id']}/primaryCategory")
-    print(' PRIMARY_CATEGORY',(cat.get('data') or {}).get('id'))
-    st,ard=call('GET',f"/v1/appInfos/{ai['id']}/ageRatingDeclaration")
-    print(' AGE_RATING',st,json.dumps((ard.get('data') or {}).get('attributes'))[:1500])
-for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
-    for loc in getall(f"/v1/appInfos/{ai['id']}/appInfoLocalizations",**{'limit':50}):
-        la=loc['attributes']; print('APPINFO_LOC',la.get('locale'),'name=',repr(la.get('name')),'subtitle=',repr(la.get('subtitle')),'privacyUrl=',la.get('privacyPolicyUrl'),'privacyText_len=',len(la.get('privacyPolicyText') or ''))
-versions=getall(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':20})
-ver=None
-for v in versions:
-    a=v['attributes']; print('VERSION',a.get('versionString'),a.get('appStoreState'),'releaseType=',a.get('releaseType'),'copyright=',a.get('copyright'),v['id'],'created=',a.get('createdDate'))
-    if a.get('appStoreState') in EDITABLE and ver is None: ver=v
-if ver is None:
-    print('RESULT no-editable-version'); sys.exit(0)
-va=ver['attributes']; print('TARGET',va.get('versionString'),va.get('appStoreState'),ver['id'])
-st,bd=call('GET',f"/v1/appStoreVersions/{ver['id']}/build")
-bdata=bd.get('data') or {}; ba=bdata.get('attributes') or {}
-print('BUILD attached id=',bdata.get('id'),'version=',ba.get('version'),'processingState=',ba.get('processingState'),'expired=',ba.get('expired'),'uploaded=',ba.get('uploadedDate'),'minOs=',ba.get('minOsVersion'))
-builds=getall(f'/v1/builds',**{'filter[app]':app,'limit':10,'sort':'-uploadedDate'})
-for b in builds[:5]:
-    x=b['attributes']; print(' BUILD_CANDIDATE',b['id'],'version=',x.get('version'),x.get('processingState'),'expired=',x.get('expired'),'uploaded=',x.get('uploadedDate'))
-st,av=call('GET',f'/v1/apps/{app}/appAvailabilityV2')
-if st<300:
-    avid=(av.get('data') or {}).get('id')
-    tas=getall(f'/v2/appAvailabilities/{avid}/territoryAvailabilities',**{'limit':200})
-    avail=[t for t in tas if (t.get('attributes') or {}).get('available')]
-    print('TERRITORIES total=',len(tas),'available=',len(avail),'newTerr=',((av.get('data') or {}).get('attributes') or {}).get('availableInNewTerritories'))
-else: print('TERRITORIES read failed',st)
-st,rd=call('GET',f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
-rda=(rd.get('data') or {}).get('attributes') or {}
-print('REVIEW_DETAIL id=',(rd.get('data') or {}).get('id'),'notes_len=',len(rda.get('notes') or ''),'contact=',rda.get('contactFirstName'),rda.get('contactLastName'),rda.get('contactEmail'),rda.get('contactPhone'),'demoUser=',bool(rda.get('demoAccountName')))
-print('REVIEW_NOTES_HEAD',repr((rda.get('notes') or '')[:600]))
-for loc in getall(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations",**{'limit':50}):
-    la=loc['attributes']; locale=la.get('locale'); desc=la.get('description') or ''
-    sets=getall(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets",**{'limit':50})
-    summary=[]
-    for sset in sets:
-        shots=getall(f"/v1/appScreenshotSets/{sset['id']}/appScreenshots",**{'limit':50})
-        complete=sum(1 for s in shots if ((s['attributes'].get('assetDeliveryState') or {}).get('state')=='COMPLETE'))
-        for s in shots:
-            ads=s['attributes'].get('assetDeliveryState') or {}
-            if ads.get('state')!='COMPLETE': print(' SHOT_NOT_COMPLETE',locale,sset['attributes'].get('screenshotDisplayType'),s['id'],json.dumps(ads)[:600],s['attributes'].get('fileName'))
-        summary.append(f"{sset['attributes'].get('screenshotDisplayType')}:{complete}/{len(shots)}")
-    print('LOC',locale,'desc_len=',len(desc),'keywords=',repr(la.get('keywords')),'support=',la.get('supportUrl'),'marketing=',la.get('marketingUrl'),'promo_len=',len(la.get('promotionalText') or ''),'whatsnew_len=',len(la.get('whatsNew') or ''),'terms_in_desc=',('Terms of Use' in desc or 'EULA' in desc),'privacy_in_desc=',('Privacy' in desc),'shots=',summary)
-items=[('appStoreVersion',ver['id'],va.get('versionString'))]
-for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2',**{'limit':50}):
-    pid=iap['attributes']['productId']; print('IAP',pid,iap['attributes'].get('state'),iap['attributes'].get('inAppPurchaseType'),'name=',iap['attributes'].get('name'))
-    for iv in getall(f"/v2/inAppPurchases/{iap['id']}/versions",**{'limit':50}):
-        print(' IAPVERSION',iv['id'],iv['attributes'].get('state'),'ver=',iv['attributes'].get('version'))
-        if iv['attributes'].get('state') not in ('APPROVED','REJECTED'): items.append(('inAppPurchaseVersion',iv['id'],pid))
-for g in getall(f'/v1/apps/{app}/subscriptionGroups',**{'limit':50}):
-    print('GROUP',g['id'],g['attributes'].get('referenceName'))
-    for gv in getall(f"/v1/subscriptionGroups/{g['id']}/versions",**{'limit':50}):
-        print(' GROUPVERSION',gv['id'],gv['attributes'].get('state'),'ver=',gv['attributes'].get('version'))
-        if gv['attributes'].get('state') not in ('APPROVED','REJECTED'): items.append(('subscriptionGroupVersion',gv['id'],'group'))
-    for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions",**{'limit':50}):
-        pid=sub['attributes']['productId']; print(' SUB',pid,sub['attributes'].get('state'),'period=',sub['attributes'].get('subscriptionPeriod'),'name=',sub['attributes'].get('name'))
-        for sv in getall(f"/v1/subscriptions/{sub['id']}/versions",**{'limit':50}):
-            print('  SUBVERSION',sv['id'],sv['attributes'].get('state'),'ver=',sv['attributes'].get('version'))
-            if sv['attributes'].get('state') not in ('APPROVED','REJECTED'): items.append(('subscriptionVersion',sv['id'],pid))
-draft_items={}
-subs=getall(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20})
-for s in subs:
-    print('REVIEW_SUBMISSION',s['id'],s['attributes'].get('state'),'submitted=',s['attributes'].get('submittedDate'))
-    if s['attributes'].get('state') in ('READY_FOR_REVIEW','UNRESOLVED_ISSUES','WAITING_FOR_REVIEW'):
-        st,d=call('GET',f"/v1/reviewSubmissions/{s['id']}/items",**{'limit':50,'include':'appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion'})
-        draft_items[s['id']]=[(i['type'],i['id']) for i in (d.get('included') or [])]
-        print(' ITEMS',s['id'],draft_items[s['id']],'count=',len(d.get('data') or []))
-print('ITEMS_TO_SUBMIT',items)
-if MODE!='submit':
-    print('RESULT inspected'); sys.exit(0)
-# submit gates
-assert ba.get('processingState')=='VALID' and not ba.get('expired'),'gate: attached build not VALID'
-assert len(rda.get('notes') or '')>=300,'gate: review notes too short'
-if va.get('releaseType')!='AFTER_APPROVAL':
-    print('FIX releaseType -> AFTER_APPROVAL was',va.get('releaseType'))
-    st,_=call('PATCH',f"/v1/appStoreVersions/{ver['id']}",{'data':{'type':'appStoreVersions','id':ver['id'],'attributes':{'releaseType':'AFTER_APPROVAL'}}})
-    assert st<300,'releaseType patch failed'
-drafts=[s for s in subs if s['attributes'].get('state')=='READY_FOR_REVIEW']
-draft=max(drafts,key=lambda s:len(draft_items.get(s['id'],[])),default=None)
-for s in drafts:
-    if draft and s['id']!=draft['id'] and not draft_items.get(s['id']):
-        st,_=call('DELETE',f"/v1/reviewSubmissions/{s['id']}"); print('DELETE_EMPTY_DRAFT',s['id'],st)
-if draft: sub_id=draft['id']; print('REUSE_DRAFT',sub_id)
-else:
-    st,d=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
-    assert st<300,'create submission failed'
-    sub_id=d['data']['id']; print('CREATED_SUBMISSION',sub_id)
-for kind,rid,label in items:
-    body={'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},kind:{'data':{'type':kind+'s','id':rid}}}}}
-    st,d=call('POST','/v1/reviewSubmissionItems',body)
-    print('ADD_ITEM',kind,label,rid,'->',st,json.dumps(d)[:1500] if st>=300 else '')
-st,d=call('PATCH',f'/v1/reviewSubmissions/{sub_id}',{'data':{'type':'reviewSubmissions','id':sub_id,'attributes':{'submitted':True}}})
-print('SUBMIT_PATCH',st,json.dumps(d)[:3000])
-st,d=call('GET',f'/v1/reviewSubmissions/{sub_id}')
-print('READBACK_SUBMISSION',sub_id,(d.get('data') or {}).get('attributes'))
-st,d=call('GET',f"/v1/appStoreVersions/{ver['id']}")
-a=(d.get('data') or {}).get('attributes') or {}
-print('READBACK_VERSION',a.get('versionString'),a.get('appStoreState'),a.get('releaseType'))
-print('RESULT submit-patch',st,'sub=',sub_id)
+def upload_parts(ops,data):
+    for op in ops or []:
+        headers={h['name']:h['value'] for h in op.get('requestHeaders',[])}
+        r=requests.request(op['method'],op['url'],data=data[op['offset']:op['offset']+op['length']],headers=headers,timeout=300)
+        if r.status_code>=300: raise RuntimeError(f"upload part {r.status_code} {r.text[:300]}")
+def load_meta():
+    with open(os.path.join(SRC,'store/metadata.json')) as f: return json.load(f)
+def guard_app():
+    apps=getall('/v1/apps',**{'filter[bundleId]':BUNDLE})
+    assert len(apps)==1,f'identity guard {len(apps)} apps'
+    assert apps[0]['id']==APP_ID,f"identity guard {apps[0]['id']}"
+    print('APP',APP_ID,apps[0]['attributes'].get('name'),'primaryLocale=',apps[0]['attributes'].get('primaryLocale'))
+    return APP_ID
+def editable_version(app):
+    ver=None
+    for v in getall(f'/v1/apps/{app}/appStoreVersions',**{'filter[platform]':'IOS','limit':20}):
+        a=v['attributes']
+        print('VERSION',a.get('versionString'),a.get('appStoreState'),'releaseType=',a.get('releaseType'),'copyright=',a.get('copyright'),v['id'])
+        if a.get('appStoreState') in EDITABLE and ver is None: ver=v
+    return ver
+def territories(): return [t['id'] for t in getall('/v1/territories',**{'limit':200})]
+def prepare_version(app,ver):
+    va=ver['attributes']; attrs={}
+    if va.get('versionString')!=VERSION: attrs['versionString']=VERSION
+    if va.get('releaseType')!='AFTER_APPROVAL': attrs['releaseType']='AFTER_APPROVAL'
+    if va.get('copyright')!=COPYRIGHT: attrs['copyright']=COPYRIGHT
+    if attrs:
+        st,d=call('PATCH',f"/v1/appStoreVersions/{ver['id']}",{'data':{'type':'appStoreVersions','id':ver['id'],'attributes':attrs}})
+        assert st<300,'version patch failed'; print('VERSION_PATCHED',attrs)
+    st,d=call('GET',f'/v1/apps/{app}',quiet=True)
+    cr=(d.get('data') or {}).get('attributes',{}).get('contentRightsDeclaration')
+    print('CONTENT_RIGHTS before',cr)
+    if cr!='DOES_NOT_USE_THIRD_PARTY_CONTENT':
+        st,d=call('PATCH',f'/v1/apps/{app}',{'data':{'type':'apps','id':app,'attributes':{'contentRightsDeclaration':'DOES_NOT_USE_THIRD_PARTY_CONTENT'}}})
+        print('CONTENT_RIGHTS patch ->',st)
+        if st>=300: FAIL.append('content rights')
+    st,d=call('GET',f'/v1/apps/{app}',quiet=True)
+    print('CONTENT_RIGHTS after',(d.get('data') or {}).get('attributes',{}).get('contentRightsDeclaration'))
+def prepare_app_info(app,meta):
+    for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
+        print('APPINFO',ai['id'],json.dumps(ai['attributes'])[:400])
+        _,cat=call('GET',f"/v1/appInfos/{ai['id']}/primaryCategory",quiet=True)
+        _,cat2=call('GET',f"/v1/appInfos/{ai['id']}/secondaryCategory",quiet=True)
+        prim=(cat.get('data') or {}).get('id'); sec=(cat2.get('data') or {}).get('id')
+        print(' CATEGORIES before',prim,sec)
+        if prim!='PRODUCTIVITY' or sec!='BUSINESS':
+            st,d=call('PATCH',f"/v1/appInfos/{ai['id']}",{'data':{'type':'appInfos','id':ai['id'],'relationships':{
+                'primaryCategory':{'data':{'type':'appCategories','id':'PRODUCTIVITY'}},
+                'secondaryCategory':{'data':{'type':'appCategories','id':'BUSINESS'}}}}})
+            print(' CATEGORIES patch ->',st)
+            if st>=300: FAIL.append('categories')
+        _,cat=call('GET',f"/v1/appInfos/{ai['id']}/primaryCategory",quiet=True)
+        _,cat2=call('GET',f"/v1/appInfos/{ai['id']}/secondaryCategory",quiet=True)
+        print(' CATEGORIES after',(cat.get('data') or {}).get('id'),(cat2.get('data') or {}).get('id'))
+        st,ard=call('GET',f"/v1/appInfos/{ai['id']}/ageRatingDeclaration",quiet=True)
+        decl=ard.get('data')
+        if decl:
+            print(' AGE_RATING before',json.dumps(decl['attributes'])[:700])
+            want={'advertising':True,'ageAssurance':False,'gambling':False,'lootBox':False,
+             'messagingAndChat':False,'parentalControls':False,'sharedLocation':False,
+             'socialMedia':False,'socialMediaAgeRestricted':False,'unrestrictedWebAccess':False,
+             'userGeneratedContent':False,'healthOrWellnessTopics':False}
+            for k in ('alcoholTobaccoOrDrugUseOrReferences','contests','datingAndRelationships',
+             'gamblingSimulated','gunsOrOtherWeapons','horrorOrFearThemes','matureOrSuggestiveThemes',
+             'medicalOrTreatmentInformation','profanityOrCrudeHumor','sexualContentGraphicAndNudity',
+             'sexualContentOrNudity','violenceCartoonOrFantasy','violenceRealistic',
+             'violenceRealisticProlongedGraphicOrSadistic'): want[k]='NONE'
+            attrs={k:v for k,v in want.items() if k in decl['attributes']}
+            for attempt in range(12):
+                st,d=call('PATCH',f"/v1/ageRatingDeclarations/{decl['id']}",
+                    {'data':{'type':'ageRatingDeclarations','id':decl['id'],'attributes':attrs}})
+                if st<400: break
+                err=(d.get('errors') or [{}])[0]
+                m=re.search(r"attribute '([^']+)'\. Expected a (BOOLEAN|STRING)",err.get('detail') or '')
+                if not m: FAIL.append('age rating'); break
+                attrs[m.group(1)]=False if m.group(2)=='BOOLEAN' else 'NONE'
+            st,ard=call('GET',f"/v1/appInfos/{ai['id']}/ageRatingDeclaration",quiet=True)
+            print(' AGE_RATING after',json.dumps((ard.get('data') or {}).get('attributes'))[:700])
+        locs={l['attributes']['locale']:l for l in getall(f"/v1/appInfos/{ai['id']}/appInfoLocalizations",**{'limit':50})}
+        for loc,t in meta['apple']['locales'].items():
+            attrs={'name':t['name'],'subtitle':t['subtitle'],'privacyPolicyUrl':PRIVACY}
+            if loc in locs:
+                st,d=call('PATCH',f"/v1/appInfoLocalizations/{locs[loc]['id']}",
+                    {'data':{'type':'appInfoLocalizations','id':locs[loc]['id'],'attributes':attrs}})
+                if st>=400:
+                    attrs2={k:v for k,v in attrs.items() if k!='name'}
+                    st,d=call('PATCH',f"/v1/appInfoLocalizations/{locs[loc]['id']}",
+                        {'data':{'type':'appInfoLocalizations','id':locs[loc]['id'],'attributes':attrs2}})
+                    print(' APPINFO_LOC name kept existing',loc)
+            else:
+                st,d=call('POST','/v1/appInfoLocalizations',{'data':{'type':'appInfoLocalizations',
+                    'attributes':dict(attrs,locale=loc),
+                    'relationships':{'appInfo':{'data':{'type':'appInfos','id':ai['id']}}}}})
+            print(' APPINFO_LOC',loc,st)
+            if st>=400: FAIL.append(f'appInfo loc {loc}')
+def prepare_version_locs(ver,meta):
+    locs={l['attributes']['locale']:l for l in getall(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations",**{'limit':50})}
+    out={}
+    for loc,t in meta['apple']['locales'].items():
+        attrs={'description':t['description'],'keywords':t['keywords'],
+         'promotionalText':t['promotionalText'],'supportUrl':SUPPORT,'marketingUrl':SUPPORT}
+        if loc in locs:
+            st,d=call('PATCH',f"/v1/appStoreVersionLocalizations/{locs[loc]['id']}",
+                {'data':{'type':'appStoreVersionLocalizations','id':locs[loc]['id'],
+                         'attributes':dict(attrs,whatsNew=t['whatsNew'])}})
+            if st>=400:
+                st,d=call('PATCH',f"/v1/appStoreVersionLocalizations/{locs[loc]['id']}",
+                    {'data':{'type':'appStoreVersionLocalizations','id':locs[loc]['id'],'attributes':attrs}})
+                print(' VLOC whatsNew rejected, set without',loc,st)
+            out[loc]=locs[loc]['id']
+        else:
+            st,d=call('POST','/v1/appStoreVersionLocalizations',{'data':{'type':'appStoreVersionLocalizations',
+                'attributes':dict(attrs,locale=loc,whatsNew=t['whatsNew']),
+                'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':ver['id']}}}}})
+            if st>=400:
+                st,d=call('POST','/v1/appStoreVersionLocalizations',{'data':{'type':'appStoreVersionLocalizations',
+                    'attributes':dict(attrs,locale=loc),
+                    'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':ver['id']}}}}})
+                print(' VLOC whatsNew rejected, created without',loc,st)
+            out[loc]=(d.get('data') or {}).get('id')
+        print(' VLOC',loc,out[loc])
+        if not out[loc]: FAIL.append(f'version loc {loc}')
+    return out
+def prepare_review_detail(ver):
+    notes=open(os.path.join(SRC,'store/app_review_notes.txt')).read().strip()
+    st,rd=call('GET',f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail",quiet=True)
+    data=rd.get('data')
+    attrs={'notes':notes,'contactFirstName':'Muhammad','contactLastName':'RoidNet',
+     'contactEmail':EMAIL,'contactPhone':PHONE,'demoAccountRequired':False}
+    if data:
+        for k in ('contactFirstName','contactLastName'):
+            if data['attributes'].get(k): attrs[k]=data['attributes'][k]
+        st,d=call('PATCH',f"/v1/appStoreReviewDetails/{data['id']}",
+            {'data':{'type':'appStoreReviewDetails','id':data['id'],'attributes':attrs}})
+    else:
+        st,d=call('POST','/v1/appStoreReviewDetails',{'data':{'type':'appStoreReviewDetails',
+            'attributes':attrs,'relationships':{'appStoreVersion':{'data':{'type':'appStoreVersions','id':ver['id']}}}}})
+    print('REVIEW_DETAIL ->',st,'notes_len',len(notes))
+    if st>=400: FAIL.append('review detail')
+    st,rd=call('GET',f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail",quiet=True)
+    rda=(rd.get('data') or {}).get('attributes') or {}
+    print('REVIEW_DETAIL readback notes_len',len(rda.get('notes') or ''),'contact',rda.get('contactEmail'),rda.get('contactPhone'))
+def prepare_screenshots(vlocs):
+    plan=[('APP_IPHONE_69','apple-6.9'),('APP_IPHONE_65','apple-6.5'),('APP_IPAD_PRO_3GEN_129','apple-ipad-13')]
+    for loc,dirloc in (('en-US','en'),('ar-SA','ar')):
+        loc_id=vlocs.get(loc)
+        if not loc_id: continue
+        sets={s['attributes'].get('screenshotDisplayType'):s for s in
+              getall(f'/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets',**{'limit':50})}
+        for dtype,folder in plan:
+            files=sorted(glob.glob(os.path.join(SRC,'store/images',folder,dirloc,'*.png')))
+            assert len(files)==10,(folder,dirloc,len(files))
+            if dtype in sets:
+                set_id=sets[dtype]['id']
+                existing=getall(f'/v1/appScreenshotSets/{set_id}/appScreenshots',**{'limit':50})
+                complete=[s for s in existing if (s['attributes'].get('assetDeliveryState') or {}).get('state')=='COMPLETE']
+                names=sorted(s['attributes'].get('fileName') for s in complete)
+                want=sorted(f'{loc}-{dtype}-{i:02d}.png' for i in range(1,11))
+                if len(complete)==10 and names==want:
+                    print(' SHOTS already complete',loc,dtype); continue
+                for old in existing: call('DELETE',f"/v1/appScreenshots/{old['id']}",quiet=True)
+            else:
+                st,d=call('POST','/v1/appScreenshotSets',{'data':{'type':'appScreenshotSets',
+                    'attributes':{'screenshotDisplayType':dtype},
+                    'relationships':{'appStoreVersionLocalization':{'data':{'type':'appStoreVersionLocalizations','id':loc_id}}}}})
+                assert st<400,d; set_id=d['data']['id']
+            ids=[]
+            for i,f in enumerate(files,1):
+                data=open(f,'rb').read(); name=f'{loc}-{dtype}-{i:02d}.png'
+                st,d=call('POST','/v1/appScreenshots',{'data':{'type':'appScreenshots',
+                    'attributes':{'fileName':name,'fileSize':len(data)},
+                    'relationships':{'appScreenshotSet':{'data':{'type':'appScreenshotSets','id':set_id}}}}},quiet=True)
+                assert st<400,(f,d); sid=d['data']['id']
+                upload_parts(d['data']['attributes'].get('uploadOperations'),data)
+                st,d=call('PATCH',f'/v1/appScreenshots/{sid}',{'data':{'type':'appScreenshots','id':sid,
+                    'attributes':{'uploaded':True,'sourceFileChecksum':hashlib.md5(data).hexdigest()}}},quiet=True)
+                assert st<400,(f,d); ids.append(sid)
+            st,d=call('PATCH',f'/v1/appScreenshotSets/{set_id}/relationships/appScreenshots',
+                {'data':[{'type':'appScreenshots','id':i} for i in ids]},quiet=True)
+            print(' SHOTS uploaded',loc,dtype,len(ids),'order',st)
+def prepare_creative(app,vlocs):
+    st,d=call('GET',f'/v1/apps/{app}/assetLibrary',quiet=True)
+    lib=(d.get('data') or {}).get('id'); print('ASSET_LIBRARY',lib)
+    if not lib: FAIL.append('asset library'); return
+    for loc,dirloc in (('en-US','en'),('ar-SA','ar')):
+        loc_id=vlocs.get(loc)
+        if not loc_id: continue
+        existing={p['attributes'].get('placementType'):p for p in
+                  getall(f'/v1/appStoreVersionLocalizations/{loc_id}/placements',**{'limit':50})}
+        for ptype,key in (('PRODUCT_PAGE_HEADER_ASSET','header'),('APP_STORE_SEARCH_RESULTS_ASSET','search')):
+            path=os.path.join(SRC,f'store/images/apple-{key}-{dirloc}.png')
+            data=open(path,'rb').read(); fname=f'airesumebuilder-{dirloc}-{key}.png'; iid=None
+            for im in getall(f'/v1/appAssetLibraries/{lib}/images',**{'limit':100}):
+                if im['attributes'].get('fileName')==fname:
+                    iid=im['id']; print(' CREATIVE reuse',loc,key,iid,im['attributes'].get('state')); break
+            if not iid:
+                st,d=call('POST','/v1/appAssetLibraryImages',{'data':{'type':'appAssetLibraryImages',
+                    'attributes':{'fileName':fname,'fileSize':len(data),'category':'CREATIVE_ASSETS'},
+                    'relationships':{'assetLibrary':{'data':{'type':'appAssetLibraries','id':lib}}}}})
+                assert st<400,d; iid=d['data']['id']
+                upload_parts(d['data']['attributes'].get('uploadOperations'),data)
+                call('PATCH',f'/v1/appAssetLibraryImages/{iid}',
+                    {'data':{'type':'appAssetLibraryImages','id':iid,'attributes':{'uploaded':True}}},quiet=True)
+                for _ in range(30):
+                    st,g=call('GET',f'/v1/appAssetLibraryImages/{iid}',quiet=True)
+                    state=g['data']['attributes'].get('state')
+                    print(' CREATIVE_STATE',loc,key,iid,state)
+                    if state in ('PREPARE_FOR_SUBMISSION','APPROVED','READY_FOR_REVIEW','WAITING_FOR_REVIEW','IN_REVIEW'): break
+                    if state in ('UPLOAD_FAILED','REJECTED','INVALID'):
+                        FAIL.append(f'creative {loc} {key} {state}'); break
+                    time.sleep(10)
+            if ptype in existing:
+                st,pd=call('GET',f"/v1/appAssetLibraryPlacements/{existing[ptype]['id']}/image",quiet=True)
+                if (pd.get('data') or {}).get('id')==iid:
+                    print(' PLACEMENT already',loc,ptype,iid); continue
+                st,_=call('DELETE',f"/v1/appAssetLibraryPlacements/{existing[ptype]['id']}")
+                print(' PLACEMENT old deleted',loc,ptype,st)
+            st,d=call('POST','/v1/appAssetLibraryPlacements',{'data':{'type':'appAssetLibraryPlacements',
+                'attributes':{'placementType':ptype},
+                'relationships':{'appStoreVersionLocalization':{'data':{'type':'appStoreVersionLocalizations','id':loc_id}},
+                                 'image':{'data':{'type':'appAssetLibraryImages','id':iid}}}}})
+            print(' PLACED',loc,ptype,st,(d.get('data') or {}).get('id'))
+            if st>=400: FAIL.append(f'placement {loc} {ptype}')
+def review_image():
+    for cand in ('store/images/paywall-en.png','store/images/apple-6.9/en/01.png'):
+        p=os.path.join(SRC,cand)
+        if os.path.exists(p): print('REVIEW_IMAGE',cand); return open(p,'rb').read()
+    raise SystemExit('no review image')
+def upload_review_shot(kind,rel,rel_type,rid,img,get_path):
+    st,cur=call('GET',get_path,quiet=True); curd=cur.get('data')
+    if curd and (curd['attributes'].get('assetDeliveryState') or {}).get('state')=='COMPLETE':
+        print(' REVIEW_SHOT already',kind,rid); return
+    if curd: call('DELETE',f'/v1/{kind}/{curd["id"]}',quiet=True)
+    st,d=call('POST',f'/v1/{kind}',{'data':{'type':kind,
+        'attributes':{'fileName':'paywall-review.png','fileSize':len(img)},
+        'relationships':{rel:{'data':{'type':rel_type,'id':rid}}}}})
+    if st>=400: FAIL.append(f'review shot {rid}'); return
+    sid=d['data']['id']; upload_parts(d['data']['attributes'].get('uploadOperations'),img)
+    st,d=call('PATCH',f'/v1/{kind}/{sid}',{'data':{'type':kind,'id':sid,
+        'attributes':{'uploaded':True,'sourceFileChecksum':hashlib.md5(img).hexdigest()}}})
+    print(' REVIEW_SHOT uploaded',kind,rid,st)
+def sub_usa_price(sid):
+    st,d=call('GET',f'/v1/subscriptions/{sid}/prices',quiet=True,
+        **{'filter[territory]':'USA','limit':10,'include':'subscriptionPricePoint'})
+    inc={i['id']:i for i in d.get('included') or []}
+    for row in d.get('data') or []:
+        pp=(((row.get('relationships') or {}).get('subscriptionPricePoint') or {}).get('data') or {})
+        if pp.get('id') in inc: return inc[pp['id']]['attributes'].get('customerPrice')
+    return None
+def iap_usa_price(iid):
+    st,d=call('GET',f'/v2/inAppPurchases/{iid}/iapPriceSchedule',quiet=True)
+    sched=d.get('data')
+    if not sched: return None
+    st,d=call('GET',f"/v1/inAppPurchasePriceSchedules/{sched['id']}/manualPrices",quiet=True,
+        **{'limit':50,'include':'inAppPurchasePricePoint,territory'})
+    inc={i['id']:i for i in d.get('included') or []}
+    for row in d.get('data') or []:
+        terr=(((row.get('relationships') or {}).get('territory') or {}).get('data') or {}).get('id')
+        pp=(((row.get('relationships') or {}).get('inAppPurchasePricePoint') or {}).get('data') or {}).get('id')
+        if terr in (None,'USA') and pp in inc: return inc[pp]['attributes'].get('customerPrice')
+    return None
+def prepare_products(app):
+    terr=territories(); print('TERRITORIES total',len(terr)); img=review_image()
+    groups=getall(f'/v1/apps/{app}/subscriptionGroups',**{'limit':50})
+    if groups: group=groups[0]; print('GROUP existing',group['id'],group['attributes'].get('referenceName'))
+    else:
+        st,d=call('POST','/v1/subscriptionGroups',{'data':{'type':'subscriptionGroups',
+            'attributes':{'referenceName':'Pro'},
+            'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
+        assert st<400,d; group=d['data']; print('GROUP created',group['id'])
+    gid=group['id']
+    glocs={l['attributes']['locale'] for l in getall(f'/v1/subscriptionGroups/{gid}/subscriptionGroupLocalizations',**{'limit':50})}
+    for loc,name in (('en-US','Pro'),('ar-SA','برو')):
+        if loc not in glocs:
+            st,d=call('POST','/v1/subscriptionGroupLocalizations',{'data':{'type':'subscriptionGroupLocalizations',
+                'attributes':{'locale':loc,'name':name},
+                'relationships':{'subscriptionGroup':{'data':{'type':'subscriptionGroups','id':gid}}}}})
+            print(' GROUP_LOC',loc,st)
+    subs={s['attributes']['productId']:s for s in getall(f'/v1/subscriptionGroups/{gid}/subscriptions',**{'limit':50})}
+    print('existing subs',sorted(subs))
+    for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
+        if kind!='sub': continue
+        sub=subs.get(pid)
+        if not sub:
+            st,d=call('POST','/v1/subscriptions',{'data':{'type':'subscriptions',
+                'attributes':{'name':en,'productId':pid,'subscriptionPeriod':period,'groupLevel':1,'familySharable':False},
+                'relationships':{'group':{'data':{'type':'subscriptionGroups','id':gid}}}}})
+            if st>=400: print('SUB_CREATE_FAILED bare id',pid,st); FAIL.append(f'sub create {pid}'); continue
+            sub=d['data']
+        sid=sub['id']; print('SUB',pid,sid,sub['attributes'].get('state'))
+        locs={l['attributes']['locale'] for l in getall(f'/v1/subscriptions/{sid}/subscriptionLocalizations',**{'limit':50})}
+        for loc,name in (('en-US',en),('ar-SA',ar)):
+            if loc not in locs:
+                st,d=call('POST','/v1/subscriptionLocalizations',{'data':{'type':'subscriptionLocalizations',
+                    'attributes':{'locale':loc,'name':name,'description':DESC[loc]},
+                    'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}}}}})
+                print(' SUB_LOC',pid,loc,st)
+        st,av=call('GET',f'/v1/subscriptions/{sid}/subscriptionAvailability',quiet=True)
+        need=True
+        if av.get('data'):
+            cur=getall(f"/v1/subscriptionAvailabilities/{av['data']['id']}/availableTerritories",**{'limit':200})
+            print(' SUB_AVAIL',pid,len(cur)); need=len(cur)<len(terr)
+        if need:
+            st,d=call('POST','/v1/subscriptionAvailabilities',{'data':{'type':'subscriptionAvailabilities',
+                'attributes':{'availableInNewTerritories':True},
+                'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}},
+                 'availableTerritories':{'data':[{'type':'territories','id':t} for t in terr]}}}})
+            print(' SUB_AVAIL_POST',pid,st)
+        usa=sub_usa_price(sid); print(' SUB_USA_PRICE',pid,usa,'plan',usd)
+        if usa!=usd:
+            points=getall(f'/v1/subscriptions/{sid}/pricePoints',**{'filter[territory]':'USA','limit':200})
+            point=next((p for p in points if p['attributes'].get('customerPrice')==usd),None)
+            if point:
+                st,d=call('POST','/v1/subscriptionPrices',{'data':{'type':'subscriptionPrices',
+                    'attributes':{'preserveCurrentPrice':False},
+                    'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}},
+                     'subscriptionPricePoint':{'data':{'type':'subscriptionPricePoints','id':point['id']}}}}})
+                print(' SUB_PRICE_POST',pid,st)
+                if st>=400: FAIL.append(f'sub price {pid}')
+            else: print(' SUB_PRICE_POINT_NOT_FOUND',pid,usd); FAIL.append(f'sub price point {pid}')
+        print(' SUB_PRICE_ROWS',pid,len(getall(f'/v1/subscriptions/{sid}/prices',**{'limit':200})),'usa_now',sub_usa_price(sid))
+        if pid=='pro_yearly':
+            offers=getall(f'/v1/subscriptions/{sid}/introductoryOffers',**{'limit':200})
+            print(' INTRO_OFFERS existing',len(offers))
+            if not any(o['attributes'].get('offerMode')=='FREE_TRIAL' and o['attributes'].get('duration')=='ONE_WEEK' for o in offers):
+                st,d=call('POST','/v1/subscriptionIntroductoryOffers',{'data':{'type':'subscriptionIntroductoryOffers',
+                    'attributes':{'duration':'ONE_WEEK','offerMode':'FREE_TRIAL','numberOfPeriods':1},
+                    'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}}}}})
+                print(' INTRO_TRIAL global ->',st)
+                if st>=400:
+                    ok=0
+                    for t in terr:
+                        st2,d2=call('POST','/v1/subscriptionIntroductoryOffers',{'data':{'type':'subscriptionIntroductoryOffers',
+                            'attributes':{'duration':'ONE_WEEK','offerMode':'FREE_TRIAL','numberOfPeriods':1},
+                            'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}},
+                                             'territory':{'data':{'type':'territories','id':t}}}}},quiet=True)
+                        if st2<400: ok+=1
+                        else: print('  trial fail',t,st2,json.dumps(d2)[:400]); break
+                        time.sleep(0.35)
+                    print(' INTRO_TRIAL territories ok',ok,'/',len(terr))
+                    if ok<len(terr): FAIL.append('intro trial')
+            print(' INTRO_OFFERS after',len(getall(f'/v1/subscriptions/{sid}/introductoryOffers',**{'limit':200})))
+        upload_review_shot('subscriptionAppStoreReviewScreenshots','subscription','subscriptions',sid,img,
+            f'/v1/subscriptions/{sid}/appStoreReviewScreenshot')
+    iaps={i['attributes']['productId']:i for i in getall(f'/v1/apps/{app}/inAppPurchasesV2',**{'limit':50})}
+    print('existing iaps',sorted(iaps))
+    for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
+        if kind!='iap': continue
+        iap=iaps.get(pid)
+        if not iap:
+            st,d=call('POST','/v2/inAppPurchases',{'data':{'type':'inAppPurchases',
+                'attributes':{'name':en,'productId':pid,'inAppPurchaseType':'NON_CONSUMABLE','familySharable':False},
+                'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
+            if st>=400: print('IAP_CREATE_FAILED bare id',pid,st); FAIL.append(f'iap create {pid}'); continue
+            iap=d['data']
+        iid=iap['id']; print('IAP',pid,iid,iap['attributes'].get('state'))
+        locs={l['attributes']['locale'] for l in getall(f'/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations',**{'limit':50})}
+        for loc,name in (('en-US',en),('ar-SA',ar)):
+            if loc not in locs:
+                st,d=call('POST','/v1/inAppPurchaseLocalizations',{'data':{'type':'inAppPurchaseLocalizations',
+                    'attributes':{'locale':loc,'name':name,'description':DESC[loc]},
+                    'relationships':{'inAppPurchaseV2':{'data':{'type':'inAppPurchases','id':iid}}}}})
+                print(' IAP_LOC',pid,loc,st)
+        st,av=call('GET',f'/v2/inAppPurchases/{iid}/inAppPurchaseAvailability',quiet=True)
+        need=True
+        if av.get('data'):
+            cur=getall(f"/v1/inAppPurchaseAvailabilities/{av['data']['id']}/availableTerritories",**{'limit':200})
+            print(' IAP_AVAIL',pid,len(cur)); need=len(cur)<len(terr)
+        if need:
+            st,d=call('POST','/v1/inAppPurchaseAvailabilities',{'data':{'type':'inAppPurchaseAvailabilities',
+                'attributes':{'availableInNewTerritories':True},
+                'relationships':{'inAppPurchase':{'data':{'type':'inAppPurchases','id':iid}},
+                 'availableTerritories':{'data':[{'type':'territories','id':t} for t in terr]}}}})
+            print(' IAP_AVAIL_POST',pid,st)
+        usa=iap_usa_price(iid); print(' IAP_USA_PRICE',pid,usa,'plan',usd)
+        if usa!=usd:
+            points=getall(f'/v2/inAppPurchases/{iid}/pricePoints',**{'filter[territory]':'USA','limit':200})
+            point=next((p for p in points if p['attributes'].get('customerPrice')==usd),None)
+            if point:
+                st,d=call('POST','/v1/inAppPurchasePriceSchedules',{'data':{'type':'inAppPurchasePriceSchedules',
+                    'relationships':{'inAppPurchase':{'data':{'type':'inAppPurchases','id':iid}},
+                     'baseTerritory':{'data':{'type':'territories','id':'USA'}},
+                     'manualPrices':{'data':[{'type':'inAppPurchasePrices','id':'${newprice}'}]}}},
+                 'included':[{'type':'inAppPurchasePrices','id':'${newprice}',
+                    'attributes':{'startDate':None},
+                    'relationships':{'inAppPurchasePricePoint':{'data':{'type':'inAppPurchasePricePoints','id':point['id']}}}}]})
+                print(' IAP_PRICE_POST',pid,st)
+                if st>=400: FAIL.append(f'iap price {pid}')
+            else: print(' IAP_PRICE_POINT_NOT_FOUND',pid,usd); FAIL.append(f'iap price point {pid}')
+        print(' IAP_USA_PRICE after',pid,iap_usa_price(iid))
+        upload_review_shot('inAppPurchaseAppStoreReviewScreenshots','inAppPurchaseV2','inAppPurchases',iid,img,
+            f'/v2/inAppPurchases/{iid}/appStoreReviewScreenshot')
+def app_price_free(app):
+    st,d=call('GET',f'/v1/apps/{app}/appPriceSchedule',quiet=True)
+    print('APP_PRICE_SCHEDULE',st,bool(d.get('data')))
+    if d.get('data'): return
+    pts=getall(f'/v1/apps/{app}/appPricePoints',**{'filter[territory]':'USA','limit':200})
+    free=[p for p in pts if str(p['attributes'].get('customerPrice')) in ('0','0.0','0.00')]
+    print('APP_PRICE_POINTS_USA',len(pts),'free',len(free))
+    if not free: FAIL.append('no free price point'); return
+    st,d=call('POST','/v1/appPriceSchedules',{'data':{'type':'appPriceSchedules',
+        'relationships':{'app':{'data':{'type':'apps','id':app}},
+         'baseTerritory':{'data':{'type':'territories','id':'USA'}},
+         'manualPrices':{'data':[{'type':'appPrices','id':'${price1}'}]}}},
+     'included':[{'type':'appPrices','id':'${price1}','attributes':{'startDate':None},
+        'relationships':{'appPricePoint':{'data':{'type':'appPricePoints','id':free[0]['id']}},
+                         'territory':{'data':{'type':'territories','id':'USA'}}}}]})
+    print('APP_PRICE_SCHEDULE_CREATED',st)
+    if st>=400: FAIL.append('app price schedule')
+def availability_verify(app):
+    st,av=call('GET',f'/v1/apps/{app}/appAvailabilityV2',quiet=True)
+    if st<300 and av.get('data'):
+        tas=getall(f"/v2/appAvailabilities/{av['data']['id']}/territoryAvailabilities",**{'limit':200})
+        avail=[t for t in tas if (t.get('attributes') or {}).get('available')]
+        print('TERRITORIES total=',len(tas),'available=',len(avail))
+        if len(avail)<len(tas): FAIL.append(f'availability {len(avail)}/{len(tas)}')
+    else: print('TERRITORIES read failed',st); FAIL.append('availability read')
+def collect_items(app,ver):
+    items=[('appStoreVersion',ver['id'],ver['attributes'].get('versionString'))]
+    for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2',**{'limit':50}):
+        pid=iap['attributes']['productId']
+        print('IAP',pid,iap['attributes'].get('state'),'usa=',iap_usa_price(iap['id']))
+        for iv in getall(f"/v2/inAppPurchases/{iap['id']}/versions",**{'limit':50}):
+            print(' IAPVERSION',iv['id'],iv['attributes'].get('state'))
+            if iv['attributes'].get('state') not in ('APPROVED','REJECTED'):
+                items.append(('inAppPurchaseVersion',iv['id'],pid))
+    for g in getall(f'/v1/apps/{app}/subscriptionGroups',**{'limit':50}):
+        print('GROUP',g['id'],g['attributes'].get('referenceName'))
+        for gv in getall(f"/v1/subscriptionGroups/{g['id']}/versions",**{'limit':50}):
+            print(' GROUPVERSION',gv['id'],gv['attributes'].get('state'))
+            if gv['attributes'].get('state') not in ('APPROVED','REJECTED'):
+                items.append(('subscriptionGroupVersion',gv['id'],'group'))
+        for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions",**{'limit':50}):
+            pid=sub['attributes']['productId']
+            print(' SUB',pid,sub['attributes'].get('state'),'period=',sub['attributes'].get('subscriptionPeriod'),'usa=',sub_usa_price(sub['id']))
+            for sv in getall(f"/v1/subscriptions/{sub['id']}/versions",**{'limit':50}):
+                print('  SUBVERSION',sv['id'],sv['attributes'].get('state'))
+                if sv['attributes'].get('state') not in ('APPROVED','REJECTED'):
+                    items.append(('subscriptionVersion',sv['id'],pid))
+    return items
+def inspect(app,ver):
+    if ver is None: print('RESULT no-editable-version'); return
+    print('TARGET',ver['attributes'].get('versionString'),ver['attributes'].get('appStoreState'),ver['id'])
+    st,bd=call('GET',f"/v1/appStoreVersions/{ver['id']}/build",quiet=True)
+    ba=(bd.get('data') or {}).get('attributes') or {}
+    print('BUILD attached',(bd.get('data') or {}).get('id'),'version=',ba.get('version'),
+          ba.get('processingState'),'expired=',ba.get('expired'),'encryption=',ba.get('usesNonExemptEncryption'))
+    availability_verify(app)
+    st,rd=call('GET',f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail",quiet=True)
+    rda=(rd.get('data') or {}).get('attributes') or {}
+    print('REVIEW_DETAIL notes_len=',len(rda.get('notes') or ''),'contact=',rda.get('contactEmail'),rda.get('contactPhone'))
+    for loc in getall(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations",**{'limit':50}):
+        la=loc['attributes']; summary=[]
+        for sset in getall(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets",**{'limit':50}):
+            shots=getall(f"/v1/appScreenshotSets/{sset['id']}/appScreenshots",**{'limit':50})
+            complete=sum(1 for s in shots if (s['attributes'].get('assetDeliveryState') or {}).get('state')=='COMPLETE')
+            summary.append(f"{sset['attributes'].get('screenshotDisplayType')}:{complete}/{len(shots)}")
+        pls=getall(f"/v1/appStoreVersionLocalizations/{loc['id']}/placements",**{'limit':50})
+        print('LOC',la.get('locale'),'desc_len=',len(la.get('description') or ''),'keywords=',repr(la.get('keywords')),
+              'support=',la.get('supportUrl'),'promo_len=',len(la.get('promotionalText') or ''),
+              'whatsnew_len=',len(la.get('whatsNew') or ''),'shots=',summary,
+              'placements=',sorted(p['attributes'].get('placementType') for p in pls))
+    for ai in getall(f'/v1/apps/{app}/appInfos',**{'limit':10}):
+        _,cat=call('GET',f"/v1/appInfos/{ai['id']}/primaryCategory",quiet=True)
+        _,cat2=call('GET',f"/v1/appInfos/{ai['id']}/secondaryCategory",quiet=True)
+        print('APPINFO',ai['id'],'primary=',(cat.get('data') or {}).get('id'),'secondary=',(cat2.get('data') or {}).get('id'))
+        for loc in getall(f"/v1/appInfos/{ai['id']}/appInfoLocalizations",**{'limit':50}):
+            la=loc['attributes']
+            print(' APPINFO_LOC',la.get('locale'),repr(la.get('name')),repr(la.get('subtitle')),la.get('privacyPolicyUrl'))
+    print('ITEMS_TO_SUBMIT',collect_items(app,ver))
+    for s in getall(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20}):
+        print('REVIEW_SUBMISSION',s['id'],s['attributes'].get('state'),'submitted=',s['attributes'].get('submittedDate'))
+def submit(app,ver):
+    assert ver is not None,'no editable version'
+    assert ver['attributes'].get('versionString')==VERSION,ver['attributes'].get('versionString')
+    st,bd=call('GET',f"/v1/appStoreVersions/{ver['id']}/build",quiet=True)
+    ba=(bd.get('data') or {}).get('attributes') or {}
+    print('SUBMIT_GATE build',ba.get('version'),ba.get('processingState'),'expired',ba.get('expired'),'encryption',ba.get('usesNonExemptEncryption'))
+    assert ba.get('version')==BUILD and ba.get('processingState')=='VALID' and not ba.get('expired'),'gate build'
+    if ba.get('usesNonExemptEncryption') is not False:
+        bid=bd['data']['id']
+        st,d=call('PATCH',f'/v1/builds/{bid}',{'data':{'type':'builds','id':bid,'attributes':{'usesNonExemptEncryption':False}}})
+        print('ENCRYPTION set false ->',st)
+    st,rd=call('GET',f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail",quiet=True)
+    assert len(((rd.get('data') or {}).get('attributes') or {}).get('notes') or '')>=300,'gate notes'
+    if ver['attributes'].get('releaseType')!='AFTER_APPROVAL':
+        st,_=call('PATCH',f"/v1/appStoreVersions/{ver['id']}",
+            {'data':{'type':'appStoreVersions','id':ver['id'],'attributes':{'releaseType':'AFTER_APPROVAL'}}})
+        assert st<300
+    items=collect_items(app,ver); print('ITEMS_TO_SUBMIT',items)
+    subs=getall(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20})
+    for s in subs:
+        print('REVIEW_SUBMISSION existing',s['id'],s['attributes'].get('state'))
+        if s['attributes'].get('state') in ('WAITING_FOR_REVIEW','IN_REVIEW'):
+            print('RESULT already in review',s['id']); return
+    drafts=[s for s in subs if s['attributes'].get('state')=='READY_FOR_REVIEW']
+    if drafts:
+        sub_id=drafts[0]['id']; print('REUSE_DRAFT',sub_id)
+        st,d=call('GET',f'/v1/reviewSubmissions/{sub_id}/items',quiet=True,**{'limit':50,'include':'appAssetLibraryImage'})
+        creative={i['id'] for i in d.get('included') or [] if i['type']=='appAssetLibraryImages'}
+        for it in d.get('data') or []:
+            rel=((it.get('relationships') or {}).get('appAssetLibraryImage',{}).get('data') or {})
+            if rel.get('id') in creative:
+                st2,_=call('DELETE',f"/v1/reviewSubmissionItems/{it['id']}")
+                print('REVITEM_CREATIVE_REMOVED',it['id'],st2)
+    else:
+        st,d=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions',
+            'attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
+        assert st<300,d; sub_id=d['data']['id']; print('CREATED_SUBMISSION',sub_id)
+    for kind,rid,label in items:
+        st,d=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems',
+            'relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
+                             kind:{'data':{'type':kind+'s','id':rid}}}}})
+        print('ADD_ITEM',kind,label,rid,'->',st)
+    st,d=call('PATCH',f'/v1/reviewSubmissions/{sub_id}',
+        {'data':{'type':'reviewSubmissions','id':sub_id,'attributes':{'submitted':True}}})
+    print('SUBMIT_PATCH',st,json.dumps(d)[:3000]); time.sleep(15)
+    st,d=call('GET',f'/v1/reviewSubmissions/{sub_id}',quiet=True)
+    print('READBACK_SUBMISSION',sub_id,(d.get('data') or {}).get('attributes'))
+    st,d=call('GET',f"/v1/appStoreVersions/{ver['id']}",quiet=True)
+    a=(d.get('data') or {}).get('attributes') or {}
+    print('READBACK_VERSION',a.get('versionString'),a.get('appStoreState'),a.get('releaseType'))
+    st,d=call('GET',f'/v1/reviewSubmissions/{sub_id}/items',quiet=True,**{'limit':50})
+    for it in d.get('data') or []: print(' READBACK_ITEM',it['id'],it['attributes'].get('state'))
+    if a.get('appStoreState') not in ('WAITING_FOR_REVIEW','IN_REVIEW'):
+        FAIL.append(f"submit state {a.get('appStoreState')}")
+def play_session():
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request as GReq
+    raw=os.environ.get('GOOGLE_PLAY_SERVICE_ACCOUNT_JSON') or os.environ.get('FIREBASE_SA_JSON') or ''
+    assert raw,'no Play SA secret'
+    creds=service_account.Credentials.from_service_account_info(json.loads(raw),
+        scopes=['https://www.googleapis.com/auth/androidpublisher'])
+    creds.refresh(GReq()); ps=requests.Session(); ps.headers['Authorization']=f'Bearer {creds.token}'
+    return ps
+def play_probe(ps):
+    B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{BUNDLE}'
+    r=ps.post(f'{B}/edits',json={}); print('PLAY_PROBE edits insert ->',r.status_code,r.text[:800])
+    if r.status_code>=400: return None
+    eid=r.json()['id']; ps.delete(f'{B}/edits/{eid}'); return eid
+def money(usd): return {'currencyCode':'USD','units':usd.split('.')[0],'nanos':int(usd.split('.')[1])*10000000}
+def play_products(ps,B):
+    base={'pro_weekly':('weekly','P1W'),'pro_monthly':('monthly','P1M'),
+          'pro_yearly':('yearly','P1Y'),'pro_yearly_discount':('yearly-discount','P1Y')}
+    for pid,(bp,period) in base.items():
+        usd=PRODUCTS[pid][2]
+        body={'packageName':BUNDLE,'productId':pid,
+         'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
+                     {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
+         'basePlans':[{'basePlanId':bp,'state':'ACTIVE',
+            'autoRenewingBasePlanType':{'billingPeriodDuration':period},
+            'regionalConfigs':[{'regionCode':'US','newSubscriberAvailability':True,'price':money(usd)}]}]}
+        if pid=='pro_yearly':
+            body['basePlans'][0]['offers']=[{'offerId':'free-trial-7d','state':'ACTIVE',
+                'phases':[{'recurrenceCount':1,'duration':'P7D','freeTrial':{}}],
+                'newSubscriberAvailability':True,
+                'regionalConfigs':[{'regionCode':'US','newSubscriberAvailability':True}]}]
+        r=ps.get(f'{B}/subscriptions/{pid}'); print('PLAY_SUB get',pid,r.status_code)
+        if r.status_code==404:
+            r=ps.post(f'{B}/subscriptions',params={'productId':pid},json=body)
+            print('PLAY_SUB create',pid,r.status_code,r.text[:1000])
+        else:
+            r=ps.patch(f'{B}/subscriptions/{pid}',params={'updateMask':'listings,basePlans'},json=body)
+            print('PLAY_SUB patch',pid,r.status_code,r.text[:1000])
+        if r.status_code>=400: FAIL.append(f'play sub {pid}')
+    for pid in ('pro_lifetime','pro_lifetime_discount'):
+        usd=PRODUCTS[pid][2]
+        body={'packageName':BUNDLE,'productId':pid,
+         'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
+                     {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
+         'purchaseOptions':[{'purchaseOptionId':'buy','state':'ACTIVE',
+            'buyOption':{'legacyCompatible':True},
+            'regionalPricingAndAvailabilityConfigs':[{'regionCode':'US','availability':'AVAILABLE','price':money(usd)}]}]}
+        r=ps.get(f'{B}/oneTimeProducts/{pid}'); print('PLAY_OTP get',pid,r.status_code)
+        if r.status_code==404:
+            r=ps.post(f'{B}/oneTimeProducts',params={'productId':pid},json=body)
+            print('PLAY_OTP create',pid,r.status_code,r.text[:1000])
+        else:
+            r=ps.patch(f'{B}/oneTimeProducts/{pid}',params={'updateMask':'listings,purchaseOptions'},json=body)
+            print('PLAY_OTP patch',pid,r.status_code,r.text[:1000])
+        if r.status_code>=400: FAIL.append(f'play otp {pid}')
+def play_readback(ps,B):
+    r=ps.post(f'{B}/edits',json={})
+    if r.status_code>=400: print('PLAY_READBACK no edit',r.status_code,r.text[:500]); return
+    eid=r.json()['id']
+    try:
+        r=ps.get(f'{B}/edits/{eid}/tracks')
+        for tr in r.json().get('tracks',[]): print('PLAY_TRACK',json.dumps(tr,ensure_ascii=False)[:900])
+        r=ps.get(f'{B}/edits/{eid}/listings')
+        for li in r.json().get('listings',[]): print('PLAY_LISTING_RB',li.get('language'),li.get('title'))
+        r=ps.get(f'{B}/edits/{eid}/details'); print('PLAY_DETAILS_RB',r.status_code,r.text[:500])
+    finally: ps.delete(f'{B}/edits/{eid}')
+    r=ps.get(f'{B}/subscriptions',params={'pageSize':50})
+    for s in r.json().get('subscriptions',[]):
+        print('PLAY_SUB_RB',s.get('productId'),[(bp.get('basePlanId'),bp.get('state')) for bp in s.get('basePlans',[])])
+    r=ps.get(f'{B}/oneTimeProducts',params={'pageSize':50})
+    for p in r.json().get('oneTimeProducts',[]):
+        print('PLAY_OTP_RB',p.get('productId'),[(o.get('purchaseOptionId'),o.get('state')) for o in p.get('purchaseOptions',[])])
+def play_mode():
+    meta=load_meta(); ps=play_session()
+    B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{BUNDLE}'
+    UB=f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{BUNDLE}'
+    if play_probe(ps) is None:
+        print('RESULT play-record-absent: API cannot create Play record. Manual: create app '
+              '"AI Resume Builder: ATS CV" package com.roidnet.airesumebuilder.atscv, rerun mode=play.')
+        sys.exit(2)
+    r=ps.post(f'{B}/edits',json={}); assert r.status_code<400,r.text[:500]
+    eid=r.json()['id']; print('PLAY_EDIT',eid); committed=False
+    try:
+        aab=os.environ.get('AAB_PATH','')
+        if aab and os.path.exists(aab):
+            r=ps.post(f'{UB}/edits/{eid}/bundles',params={'uploadType':'media'},
+                data=open(aab,'rb').read(),headers={'Content-Type':'application/octet-stream'},timeout=900)
+            print('PLAY_AAB_UPLOAD',r.status_code,r.text[:600]); assert r.status_code<400
+        else: print('PLAY_AAB none provided; expecting code 7 already uploaded')
+        for loc,t in meta['play']['locales'].items():
+            r=ps.put(f'{B}/edits/{eid}/listings/{loc}',json={'language':loc,'title':t['title'],
+                'shortDescription':t['shortDescription'],'fullDescription':t['fullDescription']})
+            print('PLAY_LISTING',loc,r.status_code,r.text[:300])
+            dirloc='en' if loc=='en-US' else 'ar'
+            plan=[('icon',[os.path.join(SRC,'store/images/play-icon-512.png')]),
+                  ('featureGraphic',[os.path.join(SRC,f'store/images/play-feature-graphic-{dirloc}.png')]),
+                  ('phoneScreenshots',sorted(glob.glob(os.path.join(SRC,f'store/images/play-phone/{dirloc}/*.png'))))]
+            for typ,files in plan:
+                r=ps.delete(f'{B}/edits/{eid}/listings/{loc}/{typ}')
+                print('PLAY_IMG_DELETE',loc,typ,r.status_code)
+                for f in files:
+                    r=ps.post(f'{UB}/edits/{eid}/listings/{loc}/{typ}',params={'uploadType':'media'},
+                        data=open(f,'rb').read(),headers={'Content-Type':'image/png'})
+                    print('PLAY_IMG',loc,typ,os.path.basename(f),r.status_code)
+                    assert r.status_code<400,r.text[:500]
+        r=ps.get(f'{B}/edits/{eid}/details'); det=r.json() if r.status_code<400 else {}
+        det.update({'contactEmail':EMAIL,'contactWebsite':SUPPORT,'contactPhone':PHONE,'defaultLanguage':'en-US'})
+        r=ps.put(f'{B}/edits/{eid}/details',json=det); print('PLAY_DETAILS',r.status_code,r.text[:500])
+        notes=[{'language':loc,'text':t['whatsNew']} for loc,t in meta['play']['locales'].items()]
+        r=ps.put(f'{B}/edits/{eid}/tracks/production',json={'track':'production','releases':[{
+            'name':VERSION,'versionCodes':[BUILD],'status':'completed','releaseNotes':notes}]})
+        print('PLAY_TRACK_PUT',r.status_code,r.text[:1000]); assert r.status_code<400
+        r=ps.post(f'{B}/edits/{eid}:validate',json={}); print('PLAY_VALIDATE',r.status_code,r.text[:2000])
+        r=ps.post(f'{B}/edits/{eid}:commit',params={'changesNotSentForReview':'false'},json={})
+        print('PLAY_COMMIT_SEND',r.status_code,r.text[:2000]); committed=r.status_code<400
+        if not committed: FAIL.append('play commit')
+    finally:
+        if not committed:
+            r=ps.delete(f'{B}/edits/{eid}'); print('PLAY_EDIT_DELETE_UNCOMMITTED',r.status_code)
+    csv_data=open(os.path.join(SRC,'store/data_safety.csv'),'rb').read()
+    r=ps.post(f'{B}/dataSafety',files={'safetyLabels':('data_safety.csv',csv_data,'text/csv')})
+    print('PLAY_DATA_SAFETY_POST',r.status_code,r.text[:800])
+    if r.status_code!=204: FAIL.append(f'data safety {r.status_code}')
+    play_products(ps,B); play_readback(ps,B)
+def products_mode(app):
+    print('=== APPLE ==='); seen={}
+    for g in getall(f'/v1/apps/{app}/subscriptionGroups',**{'limit':50}):
+        for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions",**{'limit':50}):
+            seen[sub['attributes']['productId']]=(sub['attributes'].get('state'),sub_usa_price(sub['id']))
+    for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2',**{'limit':50}):
+        seen[iap['attributes']['productId']]=(iap['attributes'].get('state'),iap_usa_price(iap['id']))
+    for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
+        print('APPLE_PRODUCT',pid,'plan',usd,'live',seen.get(pid))
+    print('=== PLAY ===')
+    ps=play_session(); B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{BUNDLE}'
+    if play_probe(ps) is None: print('PLAY_PRODUCT pending-record (record absent)')
+    else: play_readback(ps,B)
+    print('=== REVENUECAT ===')
+    key=os.environ.get('REVENUECAT_DEV_KEY','').strip()
+    if not key: print('RC no key'); return
+    H={'Authorization':'Bearer '+key}
+    def items(path):
+        out,url=[],path
+        while url:
+            r=requests.get('https://api.revenuecat.com'+url,headers=H,timeout=90)
+            if r.status_code>=400: print('RC_ERR',url,r.status_code,r.text[:300]); break
+            d=r.json(); out+=d.get('items',[]); url=d.get('next_page')
+        return out
+    proj='proj3aeecff2'; prods=items(f'/v2/projects/{proj}/products?limit=100')
+    for p in sorted(prods,key=lambda x:x.get('store_identifier') or ''):
+        print('RC_PRODUCT',p.get('store_identifier'),p.get('type'),'app',p.get('app_id'))
+    byid={p['id']:p.get('store_identifier') for p in prods}
+    for e in items(f'/v2/projects/{proj}/entitlements?limit=100'):
+        eps=items(f"/v2/projects/{proj}/entitlements/{e['id']}/products?limit=100")
+        print('RC_ENTITLEMENT',e.get('lookup_key'),sorted(x.get('store_identifier') for x in eps))
+    for o in items(f'/v2/projects/{proj}/offerings?limit=100'):
+        for x in items(f"/v2/projects/{proj}/offerings/{o['id']}/packages?limit=100"):
+            att=items(f"/v2/projects/{proj}/packages/{x['id']}/products?limit=100")
+            print('RC_OFFERING',o.get('lookup_key'),'current',o.get('is_current'),x.get('lookup_key'),
+                  sorted(byid.get((pp.get('product') or {}).get('id')) or (pp.get('product') or {}).get('store_identifier') for pp in att))
+def main():
+    print('MODE',MODE)
+    if MODE=='play':
+        play_mode(); print('FAILURES',FAIL); return 1 if FAIL else 0
+    app=guard_app(); ver=editable_version(app)
+    if MODE=='inspect': inspect(app,ver)
+    elif MODE=='prepare':
+        assert ver is not None,'no editable version'; meta=load_meta()
+        prepare_version(app,ver); prepare_app_info(app,meta)
+        vlocs=prepare_version_locs(ver,meta); prepare_review_detail(ver)
+        prepare_screenshots(vlocs); prepare_creative(app,vlocs)
+        prepare_products(app); app_price_free(app); availability_verify(app)
+        print('--- read-back ---'); inspect(app,editable_version(app))
+    elif MODE=='submit': submit(app,ver)
+    elif MODE=='products': products_mode(app)
+    else: raise SystemExit(f'unknown MODE {MODE}')
+    print('FAILURES',FAIL); return 1 if FAIL else 0
+if __name__=='__main__': sys.exit(main())
