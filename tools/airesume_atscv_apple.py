@@ -670,7 +670,7 @@ def play_products(ps,B):
         if r.status_code>=400: FAIL.append(f'play sub {pid}')
         if pid=='pro_yearly':
             r=ps.get(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers')
-            offers=[o.get('offerId') for o in (r.json().get('subscriptionOffers',[]) if r.status_code<400 else [])]
+            offers=[o.get('offerId') for o in ((r.json().get('subscriptionOffers',[]) if r.text.strip() else []) if r.status_code<400 else [])]
             print('PLAY_OFFERS',pid,r.status_code,offers)
             if 'free-trial-7d' not in offers:
                 conv,other=play_convert(ps,B,usd)
@@ -757,7 +757,7 @@ def play_readback(ps,B):
             for bp in s_.get('basePlans',[]):
                 rr=ps.get(f"{B}/subscriptions/pro_yearly/basePlans/{bp['basePlanId']}/offers")
                 print('PLAY_OFFERS_RB',rr.status_code,
-                      [(o.get('offerId'),o.get('state'),o.get('phases')) for o in (rr.json().get('subscriptionOffers',[]) if rr.status_code<400 else [])])
+                      [(o.get('offerId'),o.get('state'),o.get('phases')) for o in ((rr.json().get('subscriptionOffers',[]) if rr.text.strip() else []) if rr.status_code<400 else [])])
     r=ps.get(f'{B}/oneTimeProducts',params={'pageSize':50})
     for p_ in r.json().get('oneTimeProducts',[]):
         for o in p_.get('purchaseOptions',[]):
@@ -777,7 +777,12 @@ def play_mode():
     eid=r.json()['id']; print('PLAY_EDIT',eid); committed=False
     try:
         aab=os.environ.get('AAB_PATH','')
-        if aab and os.path.exists(aab):
+        _rb=ps.get(f'{B}/edits/{eid}/bundles')
+        _codes=[b.get('versionCode') for b in (_rb.json().get('bundles') or [])] if _rb.status_code<400 else []
+        print('PLAY_BUNDLES_EXISTING',_codes)
+        if BUILD in _codes or str(BUILD) in [str(c) for c in _codes]:
+            print('PLAY_AAB already uploaded code',BUILD,'skip upload')
+        elif aab and os.path.exists(aab):
             r=ps.post(f'{UB}/edits/{eid}/bundles',params={'uploadType':'media'},
                 data=open(aab,'rb').read(),headers={'Content-Type':'application/octet-stream'},timeout=900)
             print('PLAY_AAB_UPLOAD',r.status_code,r.text[:600]); assert r.status_code<400
@@ -803,7 +808,7 @@ def play_mode():
         r=ps.put(f'{B}/edits/{eid}/details',json=det); print('PLAY_DETAILS',r.status_code,r.text[:500])
         notes=[{'language':loc,'text':t['whatsNew']} for loc,t in meta['play']['locales'].items()]
         r=ps.put(f'{B}/edits/{eid}/tracks/production',json={'track':'production','releases':[{
-            'name':VERSION,'versionCodes':[BUILD],'status':'completed','releaseNotes':notes}]})
+            'name':VERSION,'versionCodes':[BUILD],'status':'draft','releaseNotes':notes}]})
         print('PLAY_TRACK_PUT',r.status_code,r.text[:1000]); assert r.status_code<400
         r=ps.post(f'{B}/edits/{eid}:validate',json={}); print('PLAY_VALIDATE',r.status_code,r.text[:2000])
         r=ps.post(f'{B}/edits/{eid}:commit',params={'changesNotSentForReview':'false'},json={})
@@ -820,7 +825,7 @@ def play_mode():
     _blank=[t for t in _types if not any(r['Question ID (machine readable)']==f'PSL_DATA_USAGE_RESPONSES:{t}:PSL_DATA_USAGE_EPHEMERAL' and r['Response value'].strip() for r in _rows)]
     print('DATA_SAFETY selected_types',_types,'blank_ephemeral',len(_blank),_blank)
     assert not _blank,'blank ephemeral for selected type'
-    r=ps.post(f'{B}/dataSafety',files={'safetyLabels':('data_safety.csv',csv_data,'text/csv')})
+    r=ps.post(f'{B}/dataSafety',json={'safetyLabels':csv_data.decode('utf-8')})
     print('PLAY_DATA_SAFETY_POST',r.status_code,r.text[:800])
     if r.status_code!=204: FAIL.append(f'data safety {r.status_code}')
     play_products(ps,B); play_readback(ps,B)
