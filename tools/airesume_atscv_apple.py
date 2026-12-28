@@ -30,8 +30,9 @@ PRODUCTS={
  'pro_yearly_discount':('sub','ONE_YEAR','24.99','Pro Yearly Offer','عرض برو السنوي'),
  'pro_lifetime':('iap',None,'49.99','Pro Lifetime','برو مدى الحياة'),
  'pro_lifetime_discount':('iap',None,'34.99','Pro Lifetime Offer','عرض برو مدى الحياة')}
-DESC={'en-US':'Unlimited resumes, all 60 templates, AI writing, no ads.',
- 'ar-SA':'سير ذاتية بلا حدود، كل القوالب الستين، كتابة بالذكاء الاصطناعي، بلا إعلانات.'}
+DESC={'en-US':'All templates, AI writing, no ads.',
+ 'ar-SA':'كل القوالب، ذكاء اصطناعي، بلا إعلانات.'}
+def apple_pid(pid): return BUNDLE+'.'+pid
 FAIL=[]
 def token():
     now=int(time.time())
@@ -337,15 +338,22 @@ def prepare_products(app):
                 'relationships':{'subscriptionGroup':{'data':{'type':'subscriptionGroups','id':gid}}}}})
             print(' GROUP_LOC',loc,st)
     subs={s['attributes']['productId']:s for s in getall(f'/v1/subscriptionGroups/{gid}/subscriptions',**{'limit':50})}
+    # bare pro_yearly_discount was created before duplicate-ID discovery; remove it so all Apple IDs are prefixed
+    bare=subs.get('pro_yearly_discount')
+    if bare:
+        st,d=call('DELETE',f"/v1/subscriptions/{bare['id']}")
+        print('BARE_DISCOUNT_DELETE',st)
+        if st<400: subs.pop('pro_yearly_discount',None)
+        else: FAIL.append('bare discount delete')
     print('existing subs',sorted(subs))
     for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
         if kind!='sub': continue
-        sub=subs.get(pid)
+        sub=subs.get(apple_pid(pid))
         if not sub:
             st,d=call('POST','/v1/subscriptions',{'data':{'type':'subscriptions',
-                'attributes':{'name':en,'productId':pid,'subscriptionPeriod':period,'groupLevel':1,'familySharable':False},
+                'attributes':{'name':en,'productId':apple_pid(pid),'subscriptionPeriod':period,'groupLevel':1,'familySharable':False},
                 'relationships':{'group':{'data':{'type':'subscriptionGroups','id':gid}}}}})
-            if st>=400: print('SUB_CREATE_FAILED bare id',pid,st); FAIL.append(f'sub create {pid}'); continue
+            if st>=400: print('SUB_CREATE_FAILED',apple_pid(pid),st); FAIL.append(f'sub create {pid}'); continue
             sub=d['data']
         sid=sub['id']; print('SUB',pid,sid,sub['attributes'].get('state'))
         locs={l['attributes']['locale'] for l in getall(f'/v1/subscriptions/{sid}/subscriptionLocalizations',**{'limit':50})}
@@ -406,12 +414,12 @@ def prepare_products(app):
     print('existing iaps',sorted(iaps))
     for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
         if kind!='iap': continue
-        iap=iaps.get(pid)
+        iap=iaps.get(apple_pid(pid))
         if not iap:
             st,d=call('POST','/v2/inAppPurchases',{'data':{'type':'inAppPurchases',
-                'attributes':{'name':en,'productId':pid,'inAppPurchaseType':'NON_CONSUMABLE','familySharable':False},
+                'attributes':{'name':en,'productId':apple_pid(pid),'inAppPurchaseType':'NON_CONSUMABLE','familySharable':False},
                 'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
-            if st>=400: print('IAP_CREATE_FAILED bare id',pid,st); FAIL.append(f'iap create {pid}'); continue
+            if st>=400: print('IAP_CREATE_FAILED',apple_pid(pid),st); FAIL.append(f'iap create {pid}'); continue
             iap=d['data']
         iid=iap['id']; print('IAP',pid,iid,iap['attributes'].get('state'))
         locs={l['attributes']['locale'] for l in getall(f'/v2/inAppPurchases/{iid}/inAppPurchaseLocalizations',**{'limit':50})}
@@ -716,7 +724,7 @@ def products_mode(app):
     for iap in getall(f'/v1/apps/{app}/inAppPurchasesV2',**{'limit':50}):
         seen[iap['attributes']['productId']]=(iap['attributes'].get('state'),iap_usa_price(iap['id']))
     for pid,(kind,period,usd,en,ar) in PRODUCTS.items():
-        print('APPLE_PRODUCT',pid,'plan',usd,'live',seen.get(pid))
+        print('APPLE_PRODUCT',apple_pid(pid),'plan',usd,'live',seen.get(apple_pid(pid)))
     print('=== PLAY ===')
     ps=play_session(); B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{BUNDLE}'
     if play_probe(ps) is None: print('PLAY_PRODUCT pending-record (record absent)')

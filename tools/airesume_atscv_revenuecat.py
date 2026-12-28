@@ -296,8 +296,10 @@ def main():
             else:
                 typ = "one_time" if store == "play_store" \
                     else "non_consumable"
+            # ASC rejected bare pro_* (duplicate in team, prepare run
+            # 52262844149); Apple IDs are bundle-prefixed fleet-wide.
             store_identifier = (play_identifier if store == "play_store"
-                                else identifier)
+                                else f"{PKG}.{identifier}")
             prod = find_product(store, store_identifier)
             if prod:
                 log("PRODUCT_EXISTS", store, identifier, prod["id"],
@@ -433,6 +435,36 @@ def main():
             else:
                 log("PACKAGE_ATTACH_OK", off_key, pkg_key)
 
+    # ---- detach/delete superseded bare App Store products -------------
+    if APPLY:
+        old_bare = [p for p in products
+                    if p.get("app_id") == store_app["app_store"]["id"]
+                    and p.get("store_identifier") in
+                    {i for i, _, _, _ in PRODUCTS}]
+        if old_bare and ent:
+            st, data = rc("POST",
+                f"/projects/{pid}/entitlements/{ent['id']}"
+                "/actions/detach_products",
+                {"product_ids": [p["id"] for p in old_bare]})
+            log("OLD_BARE_ENTITLEMENT_DETACH", st,
+                [p["store_identifier"] for p in old_bare])
+        for off_key, pkgs in OFFERINGS.items():
+            off = off_by_key.get(off_key)
+            if not off or not old_bare:
+                continue
+            existing_pkgs, _ = rc_items(
+                f"/projects/{pid}/offerings/{off['id']}/packages?limit=100")
+            for pkg in existing_pkgs:
+                st, data = rc("POST",
+                    f"/projects/{pid}/packages/{pkg['id']}"
+                    "/actions/detach_products",
+                    {"product_ids": [p["id"] for p in old_bare]})
+                log("OLD_BARE_PACKAGE_DETACH", off_key,
+                    pkg.get("lookup_key"), st)
+        for p in old_bare:
+            st, data = rc("DELETE", f"/projects/{pid}/products/{p['id']}")
+            log("OLD_BARE_PRODUCT_DELETE", p["store_identifier"], st)
+
     # ---- independent read-back --------------------------------------
     apps_now, _ = rc_items(f"/projects/{pid}/apps?limit=100")
     for a in apps_now:
@@ -492,7 +524,8 @@ def main():
     log("RESULT", json.dumps(result, ensure_ascii=False))
     if APPLY:
         want_products = ({("play_store", p) for _, _, _, p in PRODUCTS}
-                         | {("app_store", i) for i, _, _, _ in PRODUCTS})
+                         | {("app_store", f"{PKG}.{i}")
+                            for i, _, _, _ in PRODUCTS})
         have_products = {(store_of.get(p.get("app_id")),
                           p.get("store_identifier"))
                          for p in products_now}
