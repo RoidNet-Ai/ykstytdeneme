@@ -483,8 +483,10 @@ def prepare_products(app):
             f'/v2/inAppPurchases/{iid}/appStoreReviewScreenshot')
 def app_price_free(app):
     st,d=call('GET',f'/v1/apps/{app}/appPriceSchedule',quiet=True)
-    print('APP_PRICE_SCHEDULE',st,bool(d.get('data')))
-    if d.get('data'): return
+    sched=(d.get('data') or {}).get('id')
+    manual=getall(f'/v1/appPriceSchedules/{sched}/manualPrices',**{'limit':50}) if sched else []
+    print('APP_PRICE_SCHEDULE',st,sched,'manual',len(manual))
+    if sched and manual: return
     pts=getall(f'/v1/apps/{app}/appPricePoints',**{'filter[territory]':'USA','limit':200})
     free=[p for p in pts if str(p['attributes'].get('customerPrice')) in ('0','0.0','0.00')]
     print('APP_PRICE_POINTS_USA',len(pts),'free',len(free))
