@@ -1,10 +1,10 @@
-name: airesumebuilder.atscv Apple (inspect/submit guarded)
+name: airesumebuilder.atscv store (inspect/prepare/submit/play/products)
 on:
   workflow_dispatch:
     inputs:
       mode:
         type: choice
-        options: [inspect, submit]
+        options: [inspect, prepare, submit, play, products]
         default: inspect
 permissions:
   contents: read
@@ -14,16 +14,27 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       ASC_KEY_ID: XNCL6YSP92
       ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      APP_SRC: app-src
     steps:
       - uses: actions/checkout@v4
+      - name: Checkout app store assets (public during submission window)
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/airesumebuilder.atscv
+          ref: main
+          path: app-src
+          sparse-checkout: store
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install --quiet pyjwt cryptography requests
+      - run: pip install --quiet pyjwt cryptography requests google-auth
       - env:
           MODE: ${{ inputs.mode }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
         run: python3 tools/airesume_atscv_apple.py
