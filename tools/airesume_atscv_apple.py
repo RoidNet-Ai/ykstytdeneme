@@ -632,63 +632,139 @@ def play_probe(ps):
     if r.status_code>=400: return None
     eid=r.json()['id']; ps.delete(f'{B}/edits/{eid}'); return eid
 def money(usd): return {'currencyCode':'USD','units':usd.split('.')[0],'nanos':int(usd.split('.')[1])*10000000}
+def play_convert(ps,B,usd):
+    r=ps.post(f'{B}/pricing:convertRegionPrices',json={'price':money(usd)})
+    print('PLAY_CONVERT',usd,r.status_code)
+    if r.status_code>=400: return {},{}
+    d=r.json(); return d.get('convertedRegionPrices',{}),d.get('convertedOtherRegionsPrice',{})
 def play_products(ps,B):
     base={'pro_weekly':('weekly','P1W'),'pro_monthly':('monthly','P1M'),
           'pro_yearly':('yearly','P1Y'),'pro_yearly_discount':('yearly-discount','P1Y')}
     for pid,(bp,period) in base.items():
         usd=PRODUCTS[pid][2]
-        body={'packageName':BUNDLE,'productId':pid,
-         'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
-                     {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
-         'basePlans':[{'basePlanId':bp,'state':'ACTIVE',
-            'autoRenewingBasePlanType':{'billingPeriodDuration':period},
-            'regionalConfigs':[{'regionCode':'US','newSubscriberAvailability':True,'price':money(usd)}]}]}
-        if pid=='pro_yearly':
-            body['basePlans'][0]['offers']=[{'offerId':'free-trial-7d','state':'ACTIVE',
-                'phases':[{'recurrenceCount':1,'duration':'P7D','freeTrial':{}}],
-                'newSubscriberAvailability':True,
-                'regionalConfigs':[{'regionCode':'US','newSubscriberAvailability':True}]}]
         r=ps.get(f'{B}/subscriptions/{pid}'); print('PLAY_SUB get',pid,r.status_code)
         if r.status_code==404:
-            r=ps.post(f'{B}/subscriptions',params={'productId':pid},json=body)
-            print('PLAY_SUB create',pid,r.status_code,r.text[:1000])
-        else:
-            r=ps.patch(f'{B}/subscriptions/{pid}',params={'updateMask':'listings,basePlans'},json=body)
-            print('PLAY_SUB patch',pid,r.status_code,r.text[:1000])
+            conv,other=play_convert(ps,B,usd)
+            regional=[{'regionCode':rc,'newSubscriberAvailability':True,
+                       'price':(v.get('price') if isinstance(v,dict) and 'price' in v else v)}
+                      for rc,v in conv.items()]
+            if not any(x['regionCode']=='US' for x in regional):
+                regional.append({'regionCode':'US','newSubscriberAvailability':True,'price':money(usd)})
+            for x in regional:
+                if x['regionCode']=='US': x['price']=money(usd)
+            body={'packageName':BUNDLE,'productId':pid,
+             'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
+                         {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
+             'basePlans':[{'basePlanId':bp,
+                'autoRenewingBasePlanType':{'billingPeriodDuration':period,
+                    'gracePeriodDuration':'P3D','resubscribeState':'RESUBSCRIBE_STATE_ACTIVE'},
+                'regionalConfigs':regional,
+                'otherRegionsConfig':{'usdPrice':(other or {}).get('usdPrice',money(usd)),
+                    'eurPrice':(other or {}).get('eurPrice',{'currencyCode':'EUR','units':str(int(float(usd)*0.92)),'nanos':0}),
+                    'newSubscriberAvailability':True}}]}
+            r=ps.post(f'{B}/subscriptions',params={'productId':pid,'regionsVersion.version':'2026/01'},json=body)
+            print('PLAY_SUB create',pid,r.status_code,r.text[:1200])
+            if r.status_code<400:
+                r2=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}:activate',json={})
+                print('PLAY_SUB activate',pid,bp,r2.status_code,r2.text[:400])
         if r.status_code>=400: FAIL.append(f'play sub {pid}')
+        if pid=='pro_yearly':
+            r=ps.get(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers')
+            offers=[o.get('offerId') for o in (r.json().get('subscriptionOffers',[]) if r.status_code<400 else [])]
+            print('PLAY_OFFERS',pid,r.status_code,offers)
+            if 'free-trial-7d' not in offers:
+                conv,other=play_convert(ps,B,usd)
+                rcfg=[{'regionCode':rc,'newSubscriberAvailability':True} for rc in conv]
+                if not any(x['regionCode']=='US' for x in rcfg):
+                    rcfg.append({'regionCode':'US','newSubscriberAvailability':True})
+                obody={'packageName':BUNDLE,'productId':pid,'basePlanId':bp,
+                 'offerId':'free-trial-7d',
+                 'phases':[{'recurrenceCount':1,'duration':'P7D','freeTrial':{}}],
+                 'regionalConfigs':rcfg,
+                 'otherRegionsConfig':{'otherRegionsNewSubscriberAvailability':True}}
+                r=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers',
+                          params={'offerId':'free-trial-7d','regionsVersion.version':'2026/01'},json=obody)
+                print('PLAY_OFFER create free-trial-7d',r.status_code,r.text[:1200])
+                if r.status_code<400:
+                    r2=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers/free-trial-7d:activate',json={})
+                    print('PLAY_OFFER activate',r2.status_code,r2.text[:400])
+                else: FAIL.append('play yearly trial offer')
     for pid in ('pro_lifetime','pro_lifetime_discount'):
         usd=PRODUCTS[pid][2]
-        body={'packageName':BUNDLE,'productId':pid,
-         'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
-                     {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
-         'purchaseOptions':[{'purchaseOptionId':'buy','state':'ACTIVE',
-            'buyOption':{'legacyCompatible':True},
-            'regionalPricingAndAvailabilityConfigs':[{'regionCode':'US','availability':'AVAILABLE','price':money(usd)}]}]}
         r=ps.get(f'{B}/oneTimeProducts/{pid}'); print('PLAY_OTP get',pid,r.status_code)
         if r.status_code==404:
-            r=ps.post(f'{B}/oneTimeProducts',params={'productId':pid},json=body)
-            print('PLAY_OTP create',pid,r.status_code,r.text[:1000])
-        else:
-            r=ps.patch(f'{B}/oneTimeProducts/{pid}',params={'updateMask':'listings,purchaseOptions'},json=body)
-            print('PLAY_OTP patch',pid,r.status_code,r.text[:1000])
+            conv,other=play_convert(ps,B,usd)
+            regional=[{'regionCode':rc,'availability':'AVAILABLE',
+                       'price':(v.get('price') if isinstance(v,dict) and 'price' in v else v)}
+                      for rc,v in conv.items()]
+            if not any(x['regionCode']=='US' for x in regional):
+                regional.append({'regionCode':'US','availability':'AVAILABLE','price':money(usd)})
+            for x in regional:
+                if x['regionCode']=='US': x['price']=money(usd)
+            body={'packageName':BUNDLE,'productId':pid,
+             'listings':[{'languageCode':'en-US','title':PRODUCTS[pid][3],'description':DESC['en-US']},
+                         {'languageCode':'ar','title':PRODUCTS[pid][4],'description':DESC['ar-SA']}],
+             'purchaseOptions':[{'purchaseOptionId':'buy',
+                'buyOption':{'legacyCompatible':True},
+                'regionalPricingAndAvailabilityConfigs':regional,
+                'newRegionsConfig':{'usdPrice':(other or {}).get('usdPrice',money(usd)),
+                    'eurPrice':(other or {}).get('eurPrice',{'currencyCode':'EUR','units':str(int(float(usd)*0.92)),'nanos':0}),
+                    'availability':'AVAILABLE'}}]}
+            r=ps.post(f'{B}/oneTimeProducts:batchUpdate',json={'requests':[{
+                'oneTimeProduct':body,'updateMask':'listings,purchaseOptions',
+                'regionsVersion':{'version':'2026/01'},'allowMissing':True,
+                'latencyTolerance':'PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT'}]})
+            print('PLAY_OTP create',pid,r.status_code,r.text[:1200])
+            if r.status_code<400:
+                r2=ps.post(f'{B}/oneTimeProducts/{pid}/purchaseOptions:batchUpdateStates',
+                    json={'requests':[{'activatePurchaseOptionRequest':{
+                        'packageName':BUNDLE,'productId':pid,'purchaseOptionId':'buy'}}]})
+                print('PLAY_OTP activate',pid,r2.status_code,r2.text[:400])
         if r.status_code>=400: FAIL.append(f'play otp {pid}')
+def _usprice(cfgs):
+    for c in cfgs or []:
+        if c.get('regionCode')=='US':
+            pr=c.get('price') or {}
+            return f"{pr.get('currencyCode')} {pr.get('units')}.{int(pr.get('nanos',0))//10000000:02d}"
+    return None
 def play_readback(ps,B):
     r=ps.post(f'{B}/edits',json={})
     if r.status_code>=400: print('PLAY_READBACK no edit',r.status_code,r.text[:500]); return
     eid=r.json()['id']
     try:
         r=ps.get(f'{B}/edits/{eid}/tracks')
-        for tr in r.json().get('tracks',[]): print('PLAY_TRACK',json.dumps(tr,ensure_ascii=False)[:900])
+        for tr in r.json().get('tracks',[]): print('PLAY_TRACK_RB',json.dumps(tr,ensure_ascii=False)[:1200])
         r=ps.get(f'{B}/edits/{eid}/listings')
-        for li in r.json().get('listings',[]): print('PLAY_LISTING_RB',li.get('language'),li.get('title'))
-        r=ps.get(f'{B}/edits/{eid}/details'); print('PLAY_DETAILS_RB',r.status_code,r.text[:500])
+        for li in r.json().get('listings',[]):
+            loc=li.get('language')
+            print('PLAY_LISTING_RB',loc,li.get('title'),'short_len',len(li.get('shortDescription') or ''),
+                  'full_len',len(li.get('fullDescription') or ''))
+            for typ in ('icon','featureGraphic','phoneScreenshots'):
+                rr=ps.get(f'{B}/edits/{eid}/listings/{loc}/{typ}')
+                imgs=(rr.json().get('images') or []) if rr.status_code<400 else []
+                print('PLAY_IMAGES_RB',loc,typ,rr.status_code,len(imgs))
+        r=ps.get(f'{B}/edits/{eid}/details'); print('PLAY_DETAILS_RB',r.status_code,r.text[:600])
+        r=ps.get(f'{B}/edits/{eid}/bundles')
+        print('PLAY_BUNDLES_RB',r.status_code,[(b.get('versionCode')) for b in (r.json().get('bundles') or [])] if r.status_code<400 else r.text[:300])
     finally: ps.delete(f'{B}/edits/{eid}')
     r=ps.get(f'{B}/subscriptions',params={'pageSize':50})
-    for s in r.json().get('subscriptions',[]):
-        print('PLAY_SUB_RB',s.get('productId'),[(bp.get('basePlanId'),bp.get('state')) for bp in s.get('basePlans',[])])
+    for s_ in r.json().get('subscriptions',[]):
+        for bp in s_.get('basePlans',[]):
+            print('PLAY_SUB_RB',s_.get('productId'),bp.get('basePlanId'),bp.get('state'),
+                  'US',_usprice(bp.get('regionalConfigs')),'regions',len(bp.get('regionalConfigs') or []),
+                  'listings',[l.get('languageCode') for l in s_.get('listings',[])])
+        if s_.get('productId')=='pro_yearly':
+            for bp in s_.get('basePlans',[]):
+                rr=ps.get(f"{B}/subscriptions/pro_yearly/basePlans/{bp['basePlanId']}/offers")
+                print('PLAY_OFFERS_RB',rr.status_code,
+                      [(o.get('offerId'),o.get('state'),o.get('phases')) for o in (rr.json().get('subscriptionOffers',[]) if rr.status_code<400 else [])])
     r=ps.get(f'{B}/oneTimeProducts',params={'pageSize':50})
-    for p in r.json().get('oneTimeProducts',[]):
-        print('PLAY_OTP_RB',p.get('productId'),[(o.get('purchaseOptionId'),o.get('state')) for o in p.get('purchaseOptions',[])])
+    for p_ in r.json().get('oneTimeProducts',[]):
+        for o in p_.get('purchaseOptions',[]):
+            print('PLAY_OTP_RB',p_.get('productId'),o.get('purchaseOptionId'),o.get('state'),
+                  'US',_usprice(o.get('regionalPricingAndAvailabilityConfigs')),
+                  'regions',len(o.get('regionalPricingAndAvailabilityConfigs') or []),
+                  'listings',[l.get('languageCode') for l in p_.get('listings',[])])
 def play_mode():
     meta=load_meta(); ps=play_session()
     B=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{BUNDLE}'
@@ -705,7 +781,7 @@ def play_mode():
             r=ps.post(f'{UB}/edits/{eid}/bundles',params={'uploadType':'media'},
                 data=open(aab,'rb').read(),headers={'Content-Type':'application/octet-stream'},timeout=900)
             print('PLAY_AAB_UPLOAD',r.status_code,r.text[:600]); assert r.status_code<400
-        else: print('PLAY_AAB none provided; expecting code 7 already uploaded')
+        else: raise SystemExit('PLAY_AAB missing: AAB_PATH not set/found, refusing track put')
         for loc,t in meta['play']['locales'].items():
             r=ps.put(f'{B}/edits/{eid}/listings/{loc}',json={'language':loc,'title':t['title'],
                 'shortDescription':t['shortDescription'],'fullDescription':t['fullDescription']})
@@ -736,7 +812,14 @@ def play_mode():
     finally:
         if not committed:
             r=ps.delete(f'{B}/edits/{eid}'); print('PLAY_EDIT_DELETE_UNCOMMITTED',r.status_code)
+    import csv as _csv,io as _io
     csv_data=open(os.path.join(SRC,'store/data_safety.csv'),'rb').read()
+    _rows=list(_csv.DictReader(_io.StringIO(csv_data.decode('utf-8'))))
+    _sel={r['Response ID (machine readable)'] for r in _rows if r['Response value'].strip().lower()=='true' and r['Response ID (machine readable)'].startswith('PSL_') and 'PSL_DATA_TYPES' not in r['Question ID (machine readable)']}
+    _types=[r['Response ID (machine readable)'] for r in _rows if 'PSL_DATA_TYPES' in r['Question ID (machine readable)'] and r['Response value'].strip().lower()=='true']
+    _blank=[t for t in _types if not any(r['Question ID (machine readable)']==f'PSL_DATA_USAGE_RESPONSES:{t}:PSL_DATA_USAGE_EPHEMERAL' and r['Response value'].strip() for r in _rows)]
+    print('DATA_SAFETY selected_types',_types,'blank_ephemeral',len(_blank),_blank)
+    assert not _blank,'blank ephemeral for selected type'
     r=ps.post(f'{B}/dataSafety',files={'safetyLabels':('data_safety.csv',csv_data,'text/csv')})
     print('PLAY_DATA_SAFETY_POST',r.status_code,r.text[:800])
     if r.status_code!=204: FAIL.append(f'data safety {r.status_code}')
