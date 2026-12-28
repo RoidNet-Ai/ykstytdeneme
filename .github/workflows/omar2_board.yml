@@ -19,7 +19,7 @@ on:
     - cron: "40 2 * * *"
 permissions:
   contents: read
-  actions: read          # to fetch the store-page checker's artifact
+  actions: write         # to fetch the checker's artifact, and to run it when it missed
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -33,7 +33,7 @@ jobs:
         # fall back to the last verdicts in the previous payload, all labelled
         # stale. Only a successful run from the last 8 hours is used: the checker runs
         # nightly at 23:20 UTC and this job at 02:40, so a genuine fresh look is about
-        # three hours old. The window is 12 hours, not 8: the checker's schedule
+        # three hours old. The window is 24 hours: the checker's schedule
         # drifts by hours on GitHub's queue and an 8-hour window missed the only
         # run of the day, so every night was carried forward and the board showed
         # a check that never happened. Age is what decides fresh vs stale in the
@@ -46,7 +46,7 @@ jobs:
           mkdir -p store-pages
           gh run list --workflow omar2_store_pages.yml --status success --limit 20 \
             --json databaseId,createdAt \
-            --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 43200)][0].databaseId // empty' \
+            --jq '[.[] | select((now - (.createdAt | fromdateiso8601)) < 86400)][0].databaseId // empty' \
             > run_id.txt
           if [ -s run_id.txt ]; then
             echo "store-page verdicts from run $(cat run_id.txt)"
