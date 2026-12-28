@@ -543,7 +543,7 @@ def main():
                 play_id = next(p for i, _, _, p in PRODUCTS
                                if i == identifier)
                 if refs != {("play_store", play_id),
-                            ("app_store", identifier)}:
+                            ("app_store", f"{PKG}.{identifier}")}:
                     log("PACKAGE_INCOMPLETE", off_key, pkg_key, refs)
                     return 1
         if not off_now.get("default", {}).get("is_current"):
