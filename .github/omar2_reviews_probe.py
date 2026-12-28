@@ -206,6 +206,10 @@ if _os.environ.get("REPLY") == "1":
             "Grazie per avercelo scritto. Che l'app si chiuda dopo pochi secondi non va bene: stiamo verificando la chiusura sull'ultima versione e ti rispondiamo qui se ci serve un dettaglio.",
         "00000192-f38d-7303-77fc-cfbe00000000":
             "شكراً لك، ويسعدنا أن المصحف وصل معك بهالشكل. أي ملاحظة على التلاوة أو البحث، احنا هون.",
+        # نسك الحج والعمرة, 1 star, EGY, 26 Dec 2026: "does not work on my phone"
+        "00000192-fafd-2b03-7b9f-ed9f00000000":
+            "آسفين إن التطبيق ما اشتغل عندك. منشان نعرف وين المشكلة، ابعتلنا نوع الجهاز وإصدار أندرويد، "
+            "وشو بيصير بالضبط لما تفتح التطبيق: بيوقف على شاشة معينة أو بيسكّر من أول لحظة؟",
     }
     # rules version this run is bound to, plus the anti-repetition check
     try:
@@ -234,7 +238,11 @@ if _os.environ.get("REPLY") == "1":
             raise SystemExit(0)
     print("REPLY CHECK ok: length follows each review")
 
+    _answered = {_rv["id"] for _a in _out for _rv in _a["reviews"] if _rv.get("reply")}
     for _rid, _txt in _REPLIES.items():
+        if _rid in _answered:
+            print("REPLY skip", _rid, "already has a published response")
+            continue
         _body = json.dumps({"data": {"type": "customerReviewResponses",
                                      "attributes": {"responseBody": _txt},
                                      "relationships": {"review": {"data": {"type": "customerReviews", "id": _rid}}}}})
