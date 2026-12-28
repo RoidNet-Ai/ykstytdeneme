@@ -201,7 +201,7 @@ def prepare_review_detail(ver):
     rda=(rd.get('data') or {}).get('attributes') or {}
     print('REVIEW_DETAIL readback notes_len',len(rda.get('notes') or ''),'contact',rda.get('contactEmail'),rda.get('contactPhone'))
 def prepare_screenshots(vlocs):
-    plan=[('APP_IPHONE_69','apple-6.9'),('APP_IPHONE_65','apple-6.5'),('APP_IPAD_PRO_3GEN_129','apple-ipad-13')]
+    plan=[('APP_IPHONE_67','apple-6.9'),('APP_IPHONE_65','apple-6.5'),('APP_IPAD_PRO_3GEN_129','apple-ipad-13')]
     for loc,dirloc in (('en-US','en'),('ar-SA','ar')):
         loc_id=vlocs.get(loc)
         if not loc_id: continue
