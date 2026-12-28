@@ -674,17 +674,25 @@ def play_products(ps,B):
             print('PLAY_OFFERS',pid,r.status_code,offers)
             if 'free-trial-7d' not in offers:
                 conv,other=play_convert(ps,B,usd)
-                rcfg=[{'regionCode':rc,'newSubscriberAvailability':True} for rc in conv]
-                if not any(x['regionCode']=='US' for x in rcfg):
-                    rcfg.append({'regionCode':'US','newSubscriberAvailability':True})
-                obody={'packageName':BUNDLE,'productId':pid,'basePlanId':bp,
-                 'offerId':'free-trial-7d',
-                 'phases':[{'recurrenceCount':1,'duration':'P7D','freeTrial':{}}],
-                 'regionalConfigs':rcfg,
-                 'otherRegionsConfig':{'otherRegionsNewSubscriberAvailability':True}}
-                r=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers',
-                          params={'offerId':'free-trial-7d','regionsVersion.version':'2026/01'},json=obody)
-                print('PLAY_OFFER create free-trial-7d',r.status_code,r.text[:1200])
+                regions=[rc for rc in conv]
+                if 'US' not in regions: regions.append('US')
+                for attempt in range(12):
+                    obody={'packageName':BUNDLE,'productId':pid,'basePlanId':bp,
+                     'offerId':'free-trial-7d','state':'DRAFT',
+                     'targeting':{'acquisitionRule':{'scope':{'thisSubscription':{}}}},
+                     'regionalConfigs':[{'regionCode':rc,'newSubscriberAvailability':True} for rc in regions],
+                     'otherRegionsConfig':{'otherRegionsNewSubscriberAvailability':True},
+                     'phases':[{'recurrenceCount':1,'duration':'P1W',
+                                'regionalConfigs':[{'regionCode':rc,'free':{}} for rc in regions],
+                                'otherRegionsConfig':{'free':{}}}]}
+                    r=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers',
+                              params={'offerId':'free-trial-7d','regionsVersion.version':'2026/01'},json=obody)
+                    print('PLAY_OFFER create free-trial-7d attempt',attempt,r.status_code,r.text[:800])
+                    if r.status_code<400: break
+                    import re as _re
+                    m=_re.search(r'Region code ([A-Z]{2}) is not billable',r.text)
+                    if not m or m.group(1) not in regions: break
+                    regions.remove(m.group(1)); print('PLAY_OFFER excluded region',m.group(1))
                 if r.status_code<400:
                     r2=ps.post(f'{B}/subscriptions/{pid}/basePlans/{bp}/offers/free-trial-7d:activate',json={})
                     print('PLAY_OFFER activate',r2.status_code,r2.text[:400])
