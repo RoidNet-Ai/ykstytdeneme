@@ -386,7 +386,30 @@ def prepare_products(app):
                 print(' SUB_PRICE_POST',pid,st)
                 if st>=400: FAIL.append(f'sub price {pid}')
             else: print(' SUB_PRICE_POINT_NOT_FOUND',pid,usd); FAIL.append(f'sub price point {pid}')
-        print(' SUB_PRICE_ROWS',pid,len(getall(f'/v1/subscriptions/{sid}/prices',**{'limit':200})),'usa_now',sub_usa_price(sid))
+        # Equalize price to all available territories (availability 175
+        # with USA-only price leaves sub MISSING_METADATA).
+        rows=getall(f'/v1/subscriptions/{sid}/prices',**{'limit':200,'include':'subscriptionPricePoint'})
+        print(' SUB_PRICE_ROWS',pid,len(rows),'usa_now',sub_usa_price(sid))
+        if len(rows)<len(terr):
+            points=getall(f'/v1/subscriptions/{sid}/pricePoints',**{'filter[territory]':'USA','limit':200})
+            point=next((pp for pp in points if pp['attributes'].get('customerPrice')==usd),None)
+            if point:
+                eq=getall(f"/v1/subscriptionPricePoints/{point['id']}/equalizations",**{'limit':200})
+                have=set()
+                for row in rows:
+                    ppid=(((row.get('relationships') or {}).get('subscriptionPricePoint') or {}).get('data') or {}).get('id')
+                    if ppid: have.add(ppid)
+                done=0
+                for e in eq:
+                    if e['id'] in have: continue
+                    st2,d2=call('POST','/v1/subscriptionPrices',{'data':{'type':'subscriptionPrices',
+                        'attributes':{'preserveCurrentPrice':False},
+                        'relationships':{'subscription':{'data':{'type':'subscriptions','id':sid}},
+                         'subscriptionPricePoint':{'data':{'type':'subscriptionPricePoints','id':e['id']}}}}},quiet=True)
+                    if st2<300: done+=1
+                    else: print('  equalize fail',pid,st2,json.dumps(d2)[:300]); break
+                    time.sleep(0.2)
+                print(' SUB_EQUALIZED',pid,done,'rows_now',len(getall(f'/v1/subscriptions/{sid}/prices',**{'limit':200})))
         if pid=='pro_yearly':
             offers=getall(f'/v1/subscriptions/{sid}/introductoryOffers',**{'limit':200})
             print(' INTRO_OFFERS existing',len(offers))
