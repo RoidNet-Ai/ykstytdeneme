@@ -157,13 +157,13 @@ def main():
         la = l["attributes"]; patch = {}
         if locale in KEYWORDS and len(la.get("keywords") or "") < len(KEYWORDS[locale]):
             patch["keywords"] = KEYWORDS[locale]
-        if locale in WHATS_NEW and not (la.get("whatsNew") or "").strip():
-            patch["whatsNew"] = WHATS_NEW[locale]
+        # whatsNew is not editable on a first version (409 STATE_ERROR,
+        # run 52572383670); only patch keywords here.
         if patch:
             code, d = try_call(c, "PATCH", f"/v1/appStoreVersionLocalizations/{l['id']}",
                 {"data": {"type": "appStoreVersionLocalizations", "id": l["id"], "attributes": patch}})
             say("patched", f"vloc {locale} {list(patch)} kwLen={len(patch.get('keywords',''))} code={code}")
-            if code: FAIL.append(f"vloc {locale} {d}")
+            if code not in (0,200,201): FAIL.append(f"vloc {locale} {d}")
     # screenshots iPhone 1320x2868 x10 per locale
     for locale, lang in (("en-US","en"), ("ar-SA","ar")):
         assert locale in st["locs"], f"missing locale {locale}"
@@ -173,7 +173,7 @@ def main():
         loc_id = st["locs"][locale]["id"]
         sets = {s["attributes"].get("screenshotDisplayType"): s for s in
                 c.all(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50)}
-        dtype = "APP_IPHONE_69"
+        dtype = "APP_IPHONE_67"  # 1320x2868 accepted here; APP_IPHONE_69 is not a valid enum (409 run 52572383670)
         if dtype in sets:
             set_id = sets[dtype]["id"]
             for sh in c.all(f"/v1/appScreenshotSets/{set_id}/appScreenshots", limit=50):
@@ -235,7 +235,7 @@ def main():
                     "appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": loc_id}},
                     "image": {"data": {"type": "appAssetLibraryImages", "id": iid}}}}})
             say("placed", f"{locale} {ptype} image={iid} state={state} code={code} placement={(d.get('data') or {}).get('id')}")
-            if code: FAIL.append(f"placement {locale} {ptype} {d}")
+            if code not in (0,200,201): FAIL.append(f"placement {locale} {ptype} {d}")
     # product review screenshots (Settings Pro frame, en 10)
     review_img = f"{ART}/app-store/en/10.png"
     data = open(review_img,"rb").read()
