@@ -97,6 +97,8 @@ jobs:
           if [ -n "$ADMOB_APP_ID_IOS" ]; then sed -i '' "s|^ADMOB_APPLICATION_ID=.*|ADMOB_APPLICATION_ID=$ADMOB_APP_ID_IOS|" ios/Flutter/Release.xcconfig; else echo "::warning::no ADMOB_APP_ID_IOS secret, test app id kept"; fi
           grep ADMOB_APPLICATION_ID ios/Flutter/Release.xcconfig | sed 's|=.*|=<set>|'
       - run: flutter pub get
+      - name: Compliance guard (no ATT, privacy manifest, EULA links)
+        run: flutter test test/compliance_test.dart
       - name: Say which ad placements this build will not have
         # A release build with an empty ADMOB_* define now shows NO ad for that
         # placement: no test unit is substituted, because a shipped test creative
@@ -138,6 +140,45 @@ jobs:
       - name: Verify RevenueCat key is in the binary
         run: |
           unzip -p build/ios/ipa/*.ipa 'Payload/Runner.app/Frameworks/App.framework/App' | strings | grep -c 'appl_' 
+      - name: IPA proof (no ATT, privacy manifest 9 types, no tracking)
+        run: |
+          python3 - <<'PY'
+          import glob,plistlib,zipfile,sys
+          ipa=glob.glob("build/ios/ipa/*.ipa")[0]
+          z=zipfile.ZipFile(ipa)
+          names=z.namelist()
+          bad=[]
+          for n in names:
+              if n.endswith("Info.plist") or ".lproj/" in n:
+                  if b"NSUserTrackingUsageDescription" in z.read(n):
+                      bad.append(n+": NSUserTrackingUsageDescription")
+          app=[n for n in names if n.count("/")==2 and n.endswith(".app/Info.plist")]
+          print("IPA",ipa,"app plist",app)
+          info=plistlib.loads(z.read(app[0]))
+          print("CFBundleShortVersionString",info.get("CFBundleShortVersionString"),"CFBundleVersion",info.get("CFBundleVersion"))
+          mans=[n for n in names if n.endswith("PrivacyInfo.xcprivacy") and n.count("/")<=3]
+          print("manifests",mans)
+          ok=False
+          for n in mans:
+              m=plistlib.loads(z.read(n))
+              types=m.get("NSPrivacyCollectedDataTypes",[])
+              print(n,"tracking",m.get("NSPrivacyTracking"),"domains",m.get("NSPrivacyTrackingDomains"),"types",len(types),
+                    [(t.get("NSPrivacyCollectedDataType"),t.get("NSPrivacyCollectedDataTypeLinked"),t.get("NSPrivacyCollectedDataTypeTracking")) for t in types])
+              if m.get("NSPrivacyTracking") is False and not m.get("NSPrivacyTrackingDomains") and len(types)==9 and all(t.get("NSPrivacyCollectedDataTypeLinked") is False and t.get("NSPrivacyCollectedDataTypeTracking") is False for t in types):
+                  ok=True
+          if not ok: bad.append("no 9-type no-tracking PrivacyInfo.xcprivacy in app bundle")
+          # ATT framework linkage: scan app + frameworks binaries for the symbol
+          hits=[n for n in names if "tracking" in n.lower()]
+          for n in names:
+              if n.endswith((".app/Runner","App.framework/App")):
+                  if b"requestTrackingAuthorization" in z.read(n):
+                      hits.append(n+":requestTrackingAuthorization")
+          print("ATT symbol hits",hits)
+          if hits: bad.append("ATT symbols in "+",".join(hits))
+          if bad:
+              print("IPA_PROOF_FAIL",bad); sys.exit(1)
+          print("IPA_PROOF_OK")
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: ipa
