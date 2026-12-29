@@ -1295,6 +1295,31 @@ def revenuecat():
                     FAIL.append(f"rc package attach {off_key}/{pkg_key}")
             else:
                 log("RC_PACKAGE_ATTACH_OK", off_key, pkg_key)
+    if APPLY:
+        # Replace superseded bare App Store products (pro_lifetime) with
+        # bundle-prefixed IDs, as on the rest of the fleet.
+        products_now, _ = items(f"/projects/{RC_PROJECT}/products?limit=100")
+        old_bare = [p for p in products_now
+                    if p.get("app_id") == apple_app["id"]
+                    and p.get("store_identifier") in PRODUCTS]
+        if old_bare and ent:
+            st, d = rc("POST", f"/projects/{RC_PROJECT}/entitlements/{ent['id']}/actions/detach_products",
+                       {"product_ids": [p["id"] for p in old_bare]})
+            log("RC_OLD_BARE_ENTITLEMENT_DETACH", st, [p["store_identifier"] for p in old_bare])
+        for off_key in offerings_def:
+            off = off_by_key.get(off_key)
+            if not off or not old_bare:
+                continue
+            pkgs_now, _ = items(f"/projects/{RC_PROJECT}/offerings/{off['id']}/packages?limit=100")
+            for pkg in pkgs_now:
+                st, d = rc("POST", f"/projects/{RC_PROJECT}/packages/{pkg['id']}/actions/detach_products",
+                           {"product_ids": [p["id"] for p in old_bare]})
+                log("RC_OLD_BARE_PACKAGE_DETACH", off_key, pkg.get("lookup_key"), st)
+        for p in old_bare:
+            st, d = rc("DELETE", f"/projects/{RC_PROJECT}/products/{p['id']}")
+            log("RC_OLD_BARE_PRODUCT_DELETE", p["store_identifier"], st)
+            if st >= 400:
+                FAIL.append(f"rc bare delete {p['store_identifier']}")
     # read-back
     apps_now, _ = items(f"/projects/{RC_PROJECT}/apps?limit=100")
     store_of = {a["id"]: a["type"] for a in apps_now}
