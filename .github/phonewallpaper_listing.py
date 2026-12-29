@@ -359,8 +359,12 @@ def do_apple(apply):
     print("=== ASC READBACK ===")
     app_id2, infos3, info_locs3, versions3, ver_locs3 = apple_state()
     ok = True
+    newest_live_id = next((v["id"] for v in versions3
+                           if v["attributes"].get("appStoreState") in LIVE), None)
     for v in versions3:
         stt = v["attributes"].get("appStoreState")
+        if stt in LIVE and v["id"] != newest_live_id:
+            continue  # old replaced versions keep historical promo
         for l in ver_locs3[v["id"]]:
             k = lang_key(l["attributes"].get("locale") or "")
             if not k: continue
