@@ -108,6 +108,55 @@ void main() {
       }
     }
 
+
+    // The ATT plugin itself links the AppTrackingTransparency framework
+    // even when never called (Apple rejection 2026-12-29, Guideline 2.1):
+    // the dependency must not be in pubspec at all.
+    if (pubspec.existsSync() &&
+        pubspec.readAsStringSync().contains('app_tracking_transparency')) {
+      offenders.add('pubspec.yaml: app_tracking_transparency dependency');
+    }
+    final runner = Directory('ios/Runner');
+    if (runner.existsSync()) {
+      for (final f in runner.listSync(recursive: true).whereType<File>()) {
+        if (f.path.contains('.lproj') &&
+            f.readAsStringSync().contains('NSUserTrackingUsageDescription')) {
+          offenders.add('${f.path}: NSUserTrackingUsageDescription');
+        }
+      }
+    }
+    if (manifest.existsSync()) {
+      final m = manifest.readAsStringSync();
+      final types = RegExp(r'NSPrivacyCollectedDataType[A-Za-z]+</string>')
+          .allMatches(m)
+          .length;
+      if (types != 9) {
+        offenders.add('PrivacyInfo.xcprivacy: $types collected types, want 9');
+      }
+      final domains = RegExp(
+              r'<key>NSPrivacyTrackingDomains</key>\s*<array>([\s\S]*?)</array>')
+          .firstMatch(m);
+      if (domains != null && domains.group(1)!.contains('<string>')) {
+        offenders.add('PrivacyInfo.xcprivacy: tracking domains not empty');
+      }
+      if (m.contains('<key>NSPrivacyCollectedDataTypeLinked</key>') &&
+          RegExp(r'NSPrivacyCollectedDataTypeLinked</key>\s*<true')
+              .hasMatch(m)) {
+        offenders.add('PrivacyInfo.xcprivacy: a type is Linked');
+      }
+    }
+    // Guideline 3.1.2(c): every locale description carries labeled Terms
+    // of Use (EULA) and Privacy links.
+    for (final locale in ['en-US', 'tr', 'ar-SA']) {
+      final desc = File('fastlane/metadata/ios/$locale/description.txt');
+      if (!desc.existsSync()) continue;
+      final t = desc.readAsStringSync();
+      if (!t.contains('https://roidnet.com/links/app-terms.html') ||
+          !t.contains('https://roidnet.com/links/app-privacy.html')) {
+        offenders.add('$locale description: Terms/Privacy link missing');
+      }
+    }
+
     expect(offenders, isEmpty, reason: offenders.join('\n'));
   });
 }
