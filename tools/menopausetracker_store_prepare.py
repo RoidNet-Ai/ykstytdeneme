@@ -332,7 +332,7 @@ def play():
         rr = ps.get(f"{B}/subscriptions", params={"pageSize": 50})
         log(tag, "subs list", rr.status_code)
         seen = {}
-        for s_ in rr.json().get("subscriptions", []):
+        for s_ in (rr.json().get("subscriptions", []) if rr.content else []):
             for bp in s_.get("basePlans", []):
                 log(tag, "SUB", s_.get("productId"), bp.get("basePlanId"), bp.get("state"),
                     "US", us_price(bp.get("regionalConfigs")),
@@ -341,7 +341,7 @@ def play():
                 seen[s_.get("productId")] = bp
         rr = ps.get(f"{B}/oneTimeProducts", params={"pageSize": 50})
         log(tag, "otp list", rr.status_code)
-        for p_ in rr.json().get("oneTimeProducts", []):
+        for p_ in (rr.json().get("oneTimeProducts", []) if rr.content else []):
             for o in p_.get("purchaseOptions", []):
                 log(tag, "OTP", p_.get("productId"), o.get("purchaseOptionId"), o.get("state"),
                     "US", us_price(o.get("regionalPricingAndAvailabilityConfigs")),
@@ -1086,10 +1086,20 @@ def revenuecat():
             if url and url.startswith("https://api.revenuecat.com/v2"):
                 url = url[len("https://api.revenuecat.com/v2"):]
         return out, 200
-    st, proj = rc("GET", f"/projects/{RC_PROJECT}")
-    log("RC_PROJECT", st, proj.get("id"), proj.get("name"))
-    if st >= 400:
+    projects, pst = items("/projects?limit=100")
+    log("RC_PROJECTS total", len(projects), pst,
+        [(p["id"], p.get("name")) for p in projects
+         if p["id"] == RC_PROJECT or "menopause" in (p.get("name") or "").lower()])
+    proj = next((p for p in projects if p["id"] == RC_PROJECT), None)
+    if proj is None:
+        proj = next((p for p in projects
+                     if (p.get("name") or "").strip().lower() == "menopausetracker"), None)
+        if proj:
+            log("RC_PROJECT_ID_DIFFERS task", RC_PROJECT, "live", proj["id"], proj.get("name"))
+    log("RC_PROJECT", proj and proj.get("id"), proj and proj.get("name"))
+    if proj is None:
         FAIL.append("rc project"); return
+    globals()["RC_PROJECT"] = proj["id"]
     apps, _ = items(f"/projects/{RC_PROJECT}/apps?limit=100")
     for a in apps:
         det = a.get(a["type"]) or {}
