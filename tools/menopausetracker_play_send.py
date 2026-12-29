@@ -14,7 +14,7 @@ Modes (MODE env): audit | internal | prepare | send | verify
   flag must not be set), then independent read-back in a fresh edit.
 - audit/verify: read-only Play + RevenueCat read-back.
 Images from APP_SRC (checkout of RoidNet-Ai/menopausetracker):
-icon store/icon/play-512.png, feature store/screenshots/graphics/{en,ar}/feature.png,
+icon store/final-2026-12-29/icons/play-512.png, feature store/screenshots/graphics/{en,ar}/feature.png,
 phone store/screenshots/google-play/{en,ar}/01..08.png (exactly 8 required),
 tablet store/screenshots/ipad/{en,ar}/*.png attempted for seven/ten inch.
 429 = hard stop. Secrets from CI env only, never printed.
@@ -330,11 +330,11 @@ def png_size(path):
 def upload_images(ps, eid):
     jobs = []
     for loc, lang in (("en-US", "en"), ("ar", "ar")):
-        phone = sorted(glob.glob(f"{APP_SRC}/store/screenshots/google-play/{lang}/[0-9][0-9].png"))
-        tablet = sorted(glob.glob(f"{APP_SRC}/store/screenshots/ipad/{lang}/[0-9][0-9].png"))
+        phone = sorted(glob.glob(f"{APP_SRC}/store/final-2026-12-29/google-play/{lang}/[0-9][0-9].png"))
+        tablet = sorted(glob.glob(f"{APP_SRC}/store/final-2026-12-29/ipad/{lang}/[0-9][0-9].png"))[:8]
         jobs += [
-            (loc, "icon", [f"{APP_SRC}/store/icon/play-512.png"], True),
-            (loc, "featureGraphic", [f"{APP_SRC}/store/screenshots/graphics/{lang}/feature.png"], True),
+            (loc, "icon", [f"{APP_SRC}/store/final-2026-12-29/icons/play-512.png"], True),
+            (loc, "featureGraphic", [f"{APP_SRC}/store/final-2026-12-29/graphics/{lang}/feature.png"], True),
             (loc, "phoneScreenshots", phone, True),
             (loc, "sevenInchScreenshots", tablet, False),
             (loc, "tenInchScreenshots", tablet, False),
