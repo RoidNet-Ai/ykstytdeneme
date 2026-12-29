@@ -1,0 +1,41 @@
+name: menopausetracker Apple images + metadata gaps (no submission)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'audit or apply'
+        required: true
+        default: 'audit'
+      art_ref:
+        description: 'menopausetracker ref holding store/apple-omar-2026-12-29'
+        required: false
+        default: 'main'
+      target_version:
+        description: 'ASC versionString to align (empty = keep)'
+        required: false
+        default: '1.1.3'
+permissions:
+  contents: read
+concurrency:
+  group: menopausetracker-apple-images
+  cancel-in-progress: false
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/menopausetracker
+          ref: ${{ inputs.art_ref }}
+          path: art
+          sparse-checkout: store/apple-omar-2026-12-29
+      - run: pip install -q pyjwt cryptography requests pillow
+      - name: Audit/apply Apple (guarded com.roidnet.menopausetracker, no submission, no iPad)
+        env:
+          MODE: ${{ inputs.mode }}
+          TARGET_VERSION: ${{ inputs.target_version }}
+          ART_ROOT: art/store/apple-omar-2026-12-29
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/menopausetracker_apple_images.py
