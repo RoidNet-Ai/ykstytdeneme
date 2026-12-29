@@ -185,7 +185,7 @@ def main():
                 "attributes": {"screenshotDisplayType": dtype},
                 "relationships": {"appStoreVersionLocalization": {
                     "data": {"type": "appStoreVersionLocalizations", "id": loc_id}}}}})
-            if code:
+            if code not in (0,200,201):
                 say("blocked", f"{locale} create set {dtype} code={code} {d}")
                 FAIL.append(f"screenshot set {locale}"); continue
             set_id = d["data"]["id"]; say("set-created", f"{locale} {dtype} {set_id}")
