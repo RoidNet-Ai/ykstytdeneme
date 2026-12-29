@@ -183,9 +183,20 @@ for bundle in APPS:
         sub_id = d['data']['id']; print('CREATED_SUBMISSION', sub_id)
     existing = getall(f'/v1/reviewSubmissions/{sub_id}/items', **{'limit': 50})
     print('EXISTING_ITEMS', [(i['id'], (i.get('relationships') or {}).keys()) for i in existing])
+    add_results = {}
     for kind, rid, label in items:
         st, d = rel_item(sub_id, kind, rid)
+        add_results[(kind, rid)] = st
         print('ADD_ITEM', kind, label, rid, '->', st, json.dumps(d)[:1200] if st >= 300 else '')
+    # Guard: never submit unless version+all products+group are in the draft
+    st, d = call('GET', f"/v1/reviewSubmissions/{sub_id}/items",
+                 **{'limit': 50, 'include': 'appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion'})
+    in_draft = {(i['type'], i['id']) for i in (d.get('included') or [])}
+    print('DRAFT_BEFORE_SUBMIT', sorted(in_draft), 'count=', len(d.get('data') or []))
+    missing = [(k, r, l) for k, r, l in items if (k + 's', r) not in in_draft]
+    if missing:
+        print('ABORT_SUBMIT missing items', missing)
+        results[bundle] = f'aborted-missing-{missing} sub={sub_id}'; continue
     st, d = call('PATCH', f'/v1/reviewSubmissions/{sub_id}',
                  {'data': {'type': 'reviewSubmissions', 'id': sub_id,
                            'attributes': {'submitted': True}}})
@@ -194,6 +205,10 @@ for bundle in APPS:
     # independent read-back
     st, d = call('GET', f'/v1/reviewSubmissions/{sub_id}')
     print('READBACK_SUBMISSION', sub_id, (d.get('data') or {}).get('attributes'))
+    st, d = call('GET', f"/v1/reviewSubmissions/{sub_id}/items",
+                 **{'limit': 50, 'include': 'appStoreVersion,inAppPurchaseVersion,subscriptionVersion,subscriptionGroupVersion'})
+    print('READBACK_ITEMS', [(i['type'], i['id'], (i.get('attributes') or {}).get('state')) for i in (d.get('included') or [])],
+          'itemcount=', len(d.get('data') or []))
     st, d = call('GET', f"/v1/appStoreVersions/{ver['id']}")
     print('READBACK_VERSION', (d.get('data') or {}).get('attributes', {}).get('versionString'),
           (d.get('data') or {}).get('attributes', {}).get('appStoreState'),
