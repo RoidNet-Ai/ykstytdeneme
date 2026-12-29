@@ -1,0 +1,103 @@
+name: Telegram session setup
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: request or signin
+        required: true
+        default: request
+      target:
+        description: claude or workflows
+        required: true
+        default: claude
+      state_run_id:
+        description: run id holding encrypted state artifact (signin)
+        required: false
+        default: ""
+concurrency:
+  group: telegram-session-setup-${{ inputs.target }}
+  cancel-in-progress: false
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install telethon
+      - name: Download encrypted state
+        if: inputs.phase == 'signin'
+        uses: actions/download-artifact@v4
+        with:
+          name: telegram-setup-state-${{ inputs.target }}
+          run-id: ${{ inputs.state_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Decrypt state
+        if: inputs.phase == 'signin'
+        env:
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json.enc -out state.json
+      - name: Telegram ${{ inputs.phase }}
+        env:
+          PHASE: ${{ inputs.phase }}
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_PHONE: ${{ secrets.TELEGRAM_PHONE }}
+          TELEGRAM_LOGIN_CODE: ${{ secrets.TELEGRAM_LOGIN_CODE }}
+        run: |
+          cat > tg_setup.py <<'PYEOF'
+          import os, json, asyncio
+          from telethon import TelegramClient
+          from telethon.sessions import StringSession
+          async def main():
+              phase=os.environ["PHASE"]
+              api_id=int(os.environ["TELEGRAM_API_ID"]); api_hash=os.environ["TELEGRAM_API_HASH"]
+              phone=os.environ["TELEGRAM_PHONE"]
+              if phase=="request":
+                  client=TelegramClient(StringSession(),api_id,api_hash)
+                  await client.connect()
+                  sent=await client.send_code_request(phone)
+                  state={"session":client.session.save(),"phone_code_hash":sent.phone_code_hash}
+                  open("state.json","w").write(json.dumps(state))
+                  print("CODE_SENT type="+type(sent.type).__name__)
+                  await client.disconnect()
+              else:
+                  state=json.load(open("state.json"))
+                  client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
+                  await client.connect()
+                  await client.sign_in(phone=phone,code=os.environ["TELEGRAM_LOGIN_CODE"],phone_code_hash=state["phone_code_hash"])
+                  me=await client.get_me()
+                  open("session.txt","w").write(client.session.save())
+                  print("SIGNED_IN id="+str(me.id))
+                  await client.disconnect()
+          asyncio.run(main())
+          PYEOF
+          python tg_setup.py
+      - name: Encrypt state
+        if: inputs.phase == 'request'
+        env:
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+        run: |
+          openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json -out state.json.enc
+          rm -f state.json
+      - name: Upload encrypted state
+        if: inputs.phase == 'request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: telegram-setup-state-${{ inputs.target }}
+          path: state.json.enc
+          retention-days: 1
+      - name: Encrypt session
+        if: inputs.phase == 'signin'
+        env:
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+        run: |
+          openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in session.txt -out session.txt.enc
+          rm -f session.txt state.json
+      - name: Upload encrypted session
+        if: inputs.phase == 'signin'
+        uses: actions/upload-artifact@v4
+        with:
+          name: telegram-session-${{ inputs.target }}
+          path: session.txt.enc
+          retention-days: 1
