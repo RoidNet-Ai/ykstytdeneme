@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       phase:
-        description: request, resend or signin
+        description: request, resend, signin or qr
         required: true
         default: request
       target:
@@ -20,20 +20,25 @@ concurrency:
 jobs:
   setup:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        if: inputs.phase == 'qr'
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install telethon
       - name: Download encrypted state
-        if: inputs.phase != 'request'
+        if: inputs.phase == 'resend' || inputs.phase == 'signin'
         uses: actions/download-artifact@v4
         with:
           name: telegram-setup-state-${{ inputs.target }}
           run-id: ${{ inputs.state_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Decrypt state
-        if: inputs.phase != 'request'
+        if: inputs.phase == 'resend' || inputs.phase == 'signin'
         env:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json.enc -out state.json
@@ -44,6 +49,8 @@ jobs:
           TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
           TELEGRAM_PHONE: ${{ secrets.TELEGRAM_PHONE }}
           TELEGRAM_LOGIN_CODE: ${{ secrets.TELEGRAM_LOGIN_CODE }}
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+          TARGET: ${{ inputs.target }}
         run: |
           cat > tg_setup.py <<'PYEOF'
           import os, json, asyncio
@@ -70,6 +77,40 @@ jobs:
                   open("state.json","w").write(json.dumps(state))
                   print("CODE_SENT type="+type(sent.type).__name__)
                   await client.disconnect()
+              elif phase=="qr":
+                  import subprocess, time
+                  client=TelegramClient(StringSession(),api_id,api_hash)
+                  await client.connect()
+                  qr=await client.qr_login()
+                  deadline=time.time()+600
+                  while True:
+                      payload=json.dumps({"url":qr.url,"ts":int(time.time())})
+                      open("qr.json","w").write(payload)
+                      subprocess.run("openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in qr.json -out qr.txt.enc && rm -f qr.json",shell=True,check=True,env=os.environ)
+                      branch="telegram-qr-"+os.environ["TARGET"]
+                      script=f"""
+                      git config user.email ci@roidnet.local
+                      git config user.name ci
+                      git checkout --orphan {branch} 2>/dev/null || git checkout {branch}
+                      git rm -rf --cached . >/dev/null 2>&1 || true
+                      git add -f qr.txt.enc
+                      git commit -q -m qr || true
+                      git push -f origin {branch}
+                      """
+                      subprocess.run(script,shell=True,check=False)
+                      print("QR_READY",flush=True)
+                      try:
+                          await qr.wait(timeout=25)
+                          break
+                      except Exception as e:
+                          if time.time()>deadline:
+                              print("QR_TIMEOUT")
+                              raise
+                          await qr.recreate()
+                  me=await client.get_me()
+                  open("session.txt","w").write(client.session.save())
+                  print("SIGNED_IN id="+str(me.id))
+                  await client.disconnect()
               else:
                   state=json.load(open("state.json"))
                   client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
@@ -83,28 +124,28 @@ jobs:
           PYEOF
           python tg_setup.py
       - name: Encrypt state
-        if: inputs.phase != 'signin'
+        if: inputs.phase == 'request' || inputs.phase == 'resend'
         env:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: |
           openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json -out state.json.enc
           rm -f state.json
       - name: Upload encrypted state
-        if: inputs.phase != 'signin'
+        if: inputs.phase == 'request' || inputs.phase == 'resend'
         uses: actions/upload-artifact@v4
         with:
           name: telegram-setup-state-${{ inputs.target }}
           path: state.json.enc
           retention-days: 1
       - name: Encrypt session
-        if: inputs.phase == 'signin'
+        if: inputs.phase == 'signin' || inputs.phase == 'qr'
         env:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: |
           openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in session.txt -out session.txt.enc
           rm -f session.txt state.json
       - name: Upload encrypted session
-        if: inputs.phase == 'signin'
+        if: inputs.phase == 'signin' || inputs.phase == 'qr'
         uses: actions/upload-artifact@v4
         with:
           name: telegram-session-${{ inputs.target }}
