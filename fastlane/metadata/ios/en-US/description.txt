@@ -18,3 +18,6 @@ ABOUT THE CONTENT
 Questions and explanations are written for this app. They are not OSYM or MEB questions. Exam structure and dates follow OSYM announcements. This app is not affiliated with OSYM. See osym.gov.tr for official information.
 
 The first release has 22,043 questions (5,605 Turkish, 6,106 Social Sciences, 2,937 Math, 7,395 Science); new questions will be added in updates.
+
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html

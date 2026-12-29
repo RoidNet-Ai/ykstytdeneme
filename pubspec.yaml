@@ -1,7 +1,7 @@
 name: yks_tyt_deneme
 description: "YKS TYT hazırlık: Türkçe ve Matematik soru bankası, açıklamalı çözümler, mini deneme sınavları ve ilerleme takibi."
 publish_to: 'none'
-version: 1.0.3+18
+version: 1.0.3+19
 environment:
   sdk: ^3.14.0
 
@@ -19,7 +19,6 @@ dependencies:
     sdk: flutter
   google_mobile_ads: ^9.2.0
   purchases_flutter: ^12.0.0
-  app_tracking_transparency: ^2.0.7
   flutter_local_notifications: ^23.0.4
   timezone: ^0.11.2
   flutter_timezone: ^5.1.1
@@ -74,3 +73,4 @@ flutter_launcher_icons:
   ios: true
   image_path: "assets/icon/icon.png"
   remove_alpha_ios: true
+

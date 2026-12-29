@@ -14,8 +14,17 @@ import '../../core/services/pro_service.dart';
 import '../paywall/paywall_page.dart';
 import '../../core/services/reminder_service.dart';
 
-class SettingsPage extends StatelessWidget {
+class SettingsPage extends StatefulWidget {
   const SettingsPage({super.key});
+
+  @override
+  State<SettingsPage> createState() => _SettingsPageState();
+}
+
+class _SettingsPageState extends State<SettingsPage> {
+  final Future<bool> _consentRequired =
+      AdService.isConsentPrivacySettingsRequired;
+  final Future<PackageInfo> _packageInfo = PackageInfo.fromPlatform();
 
   Future<void> _open(String url) =>
       launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
@@ -50,7 +59,7 @@ class SettingsPage extends StatelessWidget {
             ),
           ),
           FutureBuilder<bool>(
-            future: AdService.isConsentPrivacySettingsRequired,
+            future: _consentRequired,
             builder: (context, snap) => snap.data == true
                 ? Card(
                     child: ListTile(
@@ -283,7 +292,7 @@ class SettingsPage extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   FutureBuilder<PackageInfo>(
-                    future: PackageInfo.fromPlatform(),
+                    future: _packageInfo,
                     builder: (c, s) => Text(
                       s.hasData
                           ? '${tx.t('uygulama_adi')} ${s.data!.version}'
