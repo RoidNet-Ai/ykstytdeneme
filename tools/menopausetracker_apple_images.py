@@ -214,6 +214,58 @@ def main():
         say("verify", f"{locale} {dtype} count={len(shots)} states={states}")
         if not (len(shots) == 10 and all(s == "COMPLETE" for s in states)):
             FAIL.append(f"screenshots {locale}")
+    # iPad screenshots only if complete approved 10/lang present in art
+    import glob as _glob
+    for locale, lang in (("en-US","en"), ("ar-SA","ar")):
+        files = sorted(_glob.glob(f"{ART}/ipad/{lang}/*.png"))
+        if len(files) != 10:
+            say("ipad-skip", f"{locale} files={len(files)} (need 10)"); continue
+        for f in files:
+            im = Image.open(f); assert im.size in ((2064,2752),(2048,2732)), (f, im.size)
+        loc_id = st["locs"][locale]["id"]
+        sets = {x["attributes"].get("screenshotDisplayType"): x for x in
+                c.all(f"/v1/appStoreVersionLocalizations/{loc_id}/appScreenshotSets", limit=50)}
+        set_id = None
+        for dtype in ("APP_IPAD_PRO_3GEN_129","APP_IPAD_PRO_129"):
+            if dtype in sets:
+                set_id = sets[dtype]["id"]
+                for sh in c.all(f"/v1/appScreenshotSets/{set_id}/appScreenshots", limit=50):
+                    call(c, "DELETE", f"/v1/appScreenshots/{sh['id']}")
+                break
+            code, d = try_call(c, "POST", "/v1/appScreenshotSets", {"data": {
+                "type": "appScreenshotSets",
+                "attributes": {"screenshotDisplayType": dtype},
+                "relationships": {"appStoreVersionLocalization": {
+                    "data": {"type": "appStoreVersionLocalizations", "id": loc_id}}}}})
+            say("ipad-set", f"{locale} {dtype} code={code}")
+            if code in (0,200,201):
+                set_id = d["data"]["id"]; break
+        if not set_id:
+            FAIL.append(f"ipad set {locale}"); continue
+        ids = []
+        for f in files:
+            data = open(f,"rb").read()
+            ids.append(upload_bytes(c, "/v1/appScreenshots", {"data": {
+                "type": "appScreenshots",
+                "attributes": {"fileName": os.path.basename(f), "fileSize": len(data)},
+                "relationships": {"appScreenshotSet": {
+                    "data": {"type": "appScreenshotSets", "id": set_id}}}}},
+                "appScreenshots", data, f"ipad {locale} {os.path.basename(f)}"))
+        try:
+            call(c, "PATCH", f"/v1/appScreenshotSets/{set_id}/relationships/appScreenshots",
+                 {"data": [{"type": "appScreenshots", "id": i} for i in ids]})
+        except RuntimeError as e:
+            say("ipad-order-skip", f"{locale} {e}")
+        for _ in range(30):
+            shots = c.all(f"/v1/appScreenshotSets/{set_id}/appScreenshots", limit=50)
+            states = [(x["attributes"].get("assetDeliveryState") or {}).get("state") for x in shots]
+            if len(shots) == 10 and all(x == "COMPLETE" for x in states): break
+            time.sleep(10)
+        shots = c.all(f"/v1/appScreenshotSets/{set_id}/appScreenshots", limit=50)
+        states = [(x["attributes"].get("assetDeliveryState") or {}).get("state") for x in shots]
+        say("ipad-verify", f"{locale} count={len(shots)} states={states}")
+        if not (len(shots) == 10 and all(x == "COMPLETE" for x in states)):
+            FAIL.append(f"ipad screenshots {locale}")
     # header/search placements (replace)
     lib = call(c, "GET", f"/v1/apps/{APP_ID}/assetLibrary")["data"]["id"]
     say("library", lib)
