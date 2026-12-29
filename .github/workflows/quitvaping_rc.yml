@@ -1,0 +1,61 @@
+name: QuitVaping RevenueCat probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RC_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+    steps:
+      - run: pip install --quiet requests
+      - name: RevenueCat quitvaping products
+        run: |
+          cat > /tmp/rc.py <<'PY'
+          import os,json,requests,sys
+          H={"Authorization":"Bearer "+os.environ["RC_KEY"].strip(),"Content-Type":"application/json"}
+          API="https://api.revenuecat.com/v2"
+          def call(path):
+              r=requests.get(API+path,headers=H,timeout=60)
+              print("GET",path,"->",r.status_code,flush=True)
+              if r.status_code>=300: print(r.text[:800])
+              return r.json() if r.content else {}
+          projects=[]; url="/projects?limit=100"
+          while url:
+              d=call(url); projects+=d.get("items",[]); url=d.get("next_page")
+              if url and url.startswith("http"): url=url.replace(API,"")
+          print("PROJECTS",len(projects))
+          target=None
+          for p in projects:
+              if "quit" in p.get("name","").lower() or "vape" in p.get("name","").lower():
+                  print("CANDIDATE",p); target=p
+          if not target:
+              # scan apps for bundle/package
+              for p in projects:
+                  d=call(f"/projects/{p['id']}/apps?limit=20")
+                  for a in d.get("items",[]):
+                      s=json.dumps(a)
+                      if "quitvaping" in s:
+                          print("FOUND_APP",p["id"],p.get("name"),s[:600]); target=p; break
+                  if target: break
+          if not target: print("RC_PROJECT_NOT_FOUND"); sys.exit(2)
+          pid=target["id"]; print("RC_PROJECT",pid,target.get("name"))
+          d=call(f"/projects/{pid}/apps?limit=20")
+          for a in d.get("items",[]): print("RC_APP",json.dumps(a)[:700])
+          d=call(f"/projects/{pid}/products?limit=100")
+          for pr in d.get("items",[]): print("RC_PRODUCT",json.dumps(pr)[:700])
+          d=call(f"/projects/{pid}/entitlements?limit=50")
+          for e in d.get("items",[]):
+              print("RC_ENTITLEMENT",json.dumps(e)[:500])
+              d2=call(f"/projects/{pid}/entitlements/{e['id']}/products?limit=50")
+              for pr in d2.get("items",[]): print("RC_ENT_PRODUCT",e.get("lookup_key"),pr.get("store_identifier"),pr.get("app_id"))
+          d=call(f"/projects/{pid}/offerings?limit=50")
+          for o in d.get("items",[]):
+              print("RC_OFFERING",json.dumps(o)[:500])
+              d2=call(f"/projects/{pid}/offerings/{o['id']}/packages?limit=50")
+              for pk in d2.get("items",[]): print("RC_PACKAGE",json.dumps(pk)[:700])
+          print("RC_DONE")
+          PY
+          python3 /tmp/rc.py
