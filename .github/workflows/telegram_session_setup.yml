@@ -49,6 +49,7 @@ jobs:
           TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
           TELEGRAM_PHONE: ${{ secrets.TELEGRAM_PHONE }}
           TELEGRAM_LOGIN_CODE: ${{ secrets.TELEGRAM_LOGIN_CODE }}
+          TELEGRAM_2FA_PASSWORD: ${{ secrets.TELEGRAM_2FA_PASSWORD }}
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
           TARGET: ${{ inputs.target }}
         run: |
@@ -56,6 +57,7 @@ jobs:
           import os, json, asyncio
           from telethon import TelegramClient
           from telethon.sessions import StringSession
+          from telethon.errors import SessionPasswordNeededError
           async def main():
               phase=os.environ["PHASE"]
               api_id=int(os.environ["TELEGRAM_API_ID"]); api_hash=os.environ["TELEGRAM_API_HASH"]
@@ -115,7 +117,11 @@ jobs:
                   state=json.load(open("state.json"))
                   client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
                   await client.connect()
-                  await client.sign_in(phone=phone,code=os.environ["TELEGRAM_LOGIN_CODE"],phone_code_hash=state["phone_code_hash"])
+                  try:
+                      await client.sign_in(phone=phone,code=os.environ["TELEGRAM_LOGIN_CODE"],phone_code_hash=state["phone_code_hash"])
+                  except SessionPasswordNeededError:
+                      print("NEEDS_2FA_PASSWORD",flush=True)
+                      await client.sign_in(password=os.environ["TELEGRAM_2FA_PASSWORD"])
                   me=await client.get_me()
                   open("session.txt","w").write(client.session.save())
                   print("SIGNED_IN id="+str(me.id))
