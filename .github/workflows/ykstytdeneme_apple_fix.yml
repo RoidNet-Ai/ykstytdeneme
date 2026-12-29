@@ -1,0 +1,27 @@
+name: ykstytdeneme Apple rejection fix (inspect/cancel/prepare/submit/verify)
+# Rejection 2026-12-29: 2.1(b) products not submitted, 2.1 ATT framework,
+# 3.1.2(c) Terms EULA link. Guarded to com.roidnet.ykstytdeneme only.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect, cancel, prepare, submit or verify'
+        required: true
+        default: 'inspect'
+        type: choice
+        options: [inspect, cancel, prepare, submit, verify]
+permissions: {contents: read}
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: ykstytdeneme Apple ${{ inputs.mode }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ykstytdeneme_apple_fix.py "${{ inputs.mode }}"
