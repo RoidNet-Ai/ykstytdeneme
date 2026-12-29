@@ -392,6 +392,19 @@ def send(ps):
         FAIL.append("production track"); return
     r = call(ps, "POST", f"{B}/edits/{eid}:validate", json={})
     log("VALIDATE", r.status_code, r.text[:1500] if r.status_code >= 400 else "")
+    if r.status_code == 400 and "status draft may be created on draft app" in r.text:
+        # First release on a draft app: production release stays draft,
+        # the send commit (changesNotSentForReview=false) submits it.
+        r = call(ps, "PUT", f"{B}/edits/{eid}/tracks/production", json={
+            "track": "production",
+            "releases": [{"name": VNAME, "versionCodes": [CODE],
+                          "status": "draft", "releaseNotes": notes}]})
+        log("TRACK production PUT draft (draft app)", r.status_code,
+            r.text[:800] if r.status_code >= 400 else "")
+        if r.status_code >= 400:
+            FAIL.append("production draft track"); return
+        r = call(ps, "POST", f"{B}/edits/{eid}:validate", json={})
+        log("VALIDATE draft", r.status_code, r.text[:1500] if r.status_code >= 400 else "")
     if r.status_code >= 400:
         FAIL.append("validate"); return
     r = call(ps, "POST", f"{B}/edits/{eid}:commit",
