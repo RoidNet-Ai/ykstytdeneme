@@ -1,0 +1,110 @@
+name: QuitVaping ASC probe fix submit
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: probe, fix, attach, submit, verify
+        required: true
+        default: probe
+      build_number:
+        description: build number to attach (attach/submit)
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  asc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      MODE: ${{ inputs.mode }}
+      BUILD_NUMBER: ${{ inputs.build_number }}
+    steps:
+      - run: pip install --quiet pyjwt requests cryptography
+      - name: ASC quitvaping
+        run: |
+          cat > /tmp/asc.py <<'PY'
+          import os,time,json,base64,sys
+          import jwt,requests
+          API="https://api.appstoreconnect.apple.com"
+          BUNDLE="com.roidnet.quitvaping.vapefree"
+          MODE=os.environ.get("MODE","probe")
+          key=os.environ["ASC_KEY_P8"].strip()
+          if "BEGIN PRIVATE KEY" not in key:
+              try: key=base64.b64decode(key).decode()
+              except Exception: key=key.replace("\\n","\n")
+          def tok():
+              now=int(time.time())
+              return jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          def call(m,path,body=None,**params):
+              r=requests.request(m,API+path,headers={"Authorization":"Bearer "+tok(),"Content-Type":"application/json"},params=params or None,data=None if body is None else json.dumps(body),timeout=60)
+              print(m,path,"->",r.status_code,flush=True)
+              if r.status_code>=300: print(r.text[:1200],flush=True)
+              try: return r.status_code,(r.json() if r.content else {})
+              except Exception: return r.status_code,{}
+          st,d=call("GET","/v1/apps",**{"filter[bundleId]":BUNDLE})
+          apps=d.get("data",[])
+          print("APPS",json.dumps(apps)[:800])
+          if not apps: sys.exit("app not found")
+          APP=apps[0]["id"]; print("APP_ID",APP,apps[0]["attributes"].get("name"))
+          st,d=call("GET",f"/v1/apps/{APP}/appStoreVersions",**{"limit":20})
+          versions=d.get("data",[])
+          for v in versions:
+              a=v["attributes"]; print("VERSION",v["id"],a.get("versionString"),a.get("appStoreState"),a.get("appVersionState"),"releaseType=",a.get("releaseType"),"created=",a.get("createdDate"))
+          st,d=call("GET","/v1/builds",**{"filter[app]":APP,"limit":30,"sort":"-uploadedDate","include":"preReleaseVersion"})
+          builds=d.get("data",[]); inc={x["id"]:x for x in d.get("included",[])}
+          for b in builds:
+              a=b["attributes"]; rel=(b.get("relationships",{}).get("preReleaseVersion",{}).get("data") or {})
+              pv=inc.get(rel.get("id"),{}).get("attributes",{}).get("version")
+              print("BUILD",b["id"],"num=",a.get("version"),"preRelease=",pv,a.get("processingState"),a.get("uploadedDate"),"expired=",a.get("expired"),"enc=",a.get("usesNonExemptEncryption"))
+          st,d=call("GET",f"/v1/apps/{APP}/reviewSubmissions",**{"limit":20,"include":"items"})
+          subs=d.get("data",[])
+          for s in subs:
+              a=s["attributes"]; print("SUBMISSION",s["id"],a.get("state"),a.get("submittedDate"),a.get("platform"))
+          for x in d.get("included",[]):
+              print("SUB_ITEM",x["id"],x["type"],json.dumps(x.get("attributes",{}))[:300],json.dumps(x.get("relationships",{}))[:500])
+          st,d=call("GET",f"/v1/apps/{APP}/appInfos",**{"include":"ageRatingDeclaration,appInfoLocalizations","limit":10})
+          for i in d.get("data",[]):
+              print("APPINFO",i["id"],json.dumps(i["attributes"])[:600])
+          for x in d.get("included",[]):
+              print("INCLUDED",x["type"],x["id"],json.dumps(x.get("attributes",{}))[:900])
+          # editable version = first not READY_FOR_SALE
+          ver=None
+          for v in versions:
+              if v["attributes"].get("appStoreState")!="READY_FOR_SALE": ver=v; break
+          if ver is None and versions: ver=versions[0]
+          VER=ver["id"] if ver else None
+          print("TARGET_VERSION",VER,ver["attributes"].get("versionString") if ver else None)
+          if VER:
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}/build")
+              print("ATTACHED_BUILD",json.dumps(d.get("data"))[:500])
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              print("REVIEW_DETAIL",json.dumps(d.get("data"))[:2500])
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations",**{"limit":20})
+              for l in d.get("data",[]):
+                  a=l["attributes"]; print("LOCALE",a.get("locale"),"name=",a.get("name"))
+          st,d=call("GET",f"/v1/apps/{APP}/inAppPurchasesV2",**{"limit":50})
+          iaps=d.get("data",[])
+          for p in iaps:
+              a=p["attributes"]; print("IAP",p["id"],a.get("productId"),a.get("name"),a.get("state"),a.get("inAppPurchaseType"))
+              st2,d2=call("GET",f"/v2/inAppPurchases/{p['id']}/iapPriceSchedule")
+              print("IAP_PRICE_SCHED",p["id"],st2,json.dumps(d2)[:700])
+          st,d=call("GET",f"/v1/apps/{APP}/subscriptionGroups",**{"limit":20,"include":"subscriptions"})
+          groups=d.get("data",[])
+          for g in groups: print("SUB_GROUP",g["id"],g["attributes"].get("referenceName"))
+          for x in d.get("included",[]):
+              a=x.get("attributes",{}); print("SUBSCRIPTION",x["id"],a.get("productId"),a.get("name"),a.get("state"),a.get("subscriptionPeriod"))
+              st2,d2=call("GET",f"/v1/subscriptions/{x['id']}/prices",**{"limit":10,"include":"subscriptionPricePoint,territory"})
+              for pr in d2.get("data",[]):
+                  print("SUB_PRICE",x["id"],json.dumps(pr.get("attributes",{}))[:300],json.dumps(pr.get("relationships",{}))[:400])
+              for incx in d2.get("included",[]):
+                  print("SUB_PRICE_INC",incx["type"],incx["id"],json.dumps(incx.get("attributes",{}))[:300])
+          st,d=call("GET",f"/v1/apps/{APP}/appAvailabilityV2")
+          print("AVAILABILITY",st,json.dumps(d)[:600])
+          if MODE=="probe":
+              print("PROBE_DONE"); sys.exit(0)
+          PY
+          python3 /tmp/asc.py
