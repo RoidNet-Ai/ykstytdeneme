@@ -2,7 +2,7 @@
 """menopausetracker Apple prep: audit/apply metadata gaps + Omar iPhone
 screenshots + header/search placements + product review screenshots.
 Guarded to com.roidnet.menopausetracker / app 6853551078 only.
-NO submission, NO iPad upload (7/lang incomplete), NO certificates.
+NO submission; final set incl. iPad 10/lang, NO certificates.
 429 = hard stop (asc_creative_generic C raises; checked here)."""
 import hashlib, json, os, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
@@ -274,7 +274,7 @@ def main():
         existing = {p["attributes"].get("placementType"): p for p in placements(c, loc_id)}
         for ptype, path, size in (
             ("PRODUCT_PAGE_HEADER_ASSET", f"{ART}/header/{lang}/header.png", (3840,1646)),
-            ("APP_STORE_SEARCH_RESULTS_ASSET", f"{ART}/search/{lang}/search.png", (3840,2560))):
+            ("APP_STORE_SEARCH_RESULTS_ASSET", f"{ART}/search-ads/{lang}/search.png", (3840,2560))):
             im = Image.open(path); assert im.size == size, (path, im.size)
             iid, state = lib_upload(c, lib, path)
             if ptype in existing:
