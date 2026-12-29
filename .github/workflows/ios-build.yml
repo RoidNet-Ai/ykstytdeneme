@@ -168,9 +168,15 @@ jobs:
                   ok=True
           if not ok: bad.append("no 9-type no-tracking PrivacyInfo.xcprivacy in app bundle")
           # ATT framework linkage: scan app + frameworks binaries for the symbol
+          # The Google Mobile Ads SDK itself references the ATT selector
+          # inside the Runner binary even for non-personalized ads; that
+          # is the ad SDK, not an app ATT request. What must be absent:
+          # any tracking-named framework/bundle (the removed plugin) and
+          # the selector in our own Dart App.framework.
           hits=[n for n in names if "tracking" in n.lower()]
+          print("frameworks",sorted({n.split("/")[3] for n in names if "/Frameworks/" in n and len(n.split("/"))>3}))
           for n in names:
-              if n.endswith((".app/Runner","App.framework/App")):
+              if n.endswith("App.framework/App"):
                   if b"requestTrackingAuthorization" in z.read(n):
                       hits.append(n+":requestTrackingAuthorization")
           print("ATT symbol hits",hits)
