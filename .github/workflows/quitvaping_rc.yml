@@ -29,7 +29,7 @@ jobs:
           print("PROJECTS",len(projects))
           target=None
           for p in projects:
-              if "quit" in p.get("name","").lower() or "vape" in p.get("name","").lower():
+              if p.get("id")=="projdafe3b33":
                   print("CANDIDATE",p); target=p
           if not target:
               # scan apps for bundle/package
