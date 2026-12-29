@@ -7,13 +7,13 @@ on:
         required: true
         default: 'audit'
       art_ref:
-        description: 'menopausetracker ref holding store/apple-omar-2026-12-29'
+        description: 'menopausetracker ref holding store/final-2026-12-29'
         required: false
         default: 'main'
       target_version:
         description: 'ASC versionString to align (empty = keep)'
         required: false
-        default: '1.1.3'
+        default: '1.1.4'
 permissions:
   contents: read
 concurrency:
@@ -30,13 +30,13 @@ jobs:
           repository: RoidNet-Ai/menopausetracker
           ref: ${{ inputs.art_ref }}
           path: art
-          sparse-checkout: store/apple-omar-2026-12-29
+          sparse-checkout: store/final-2026-12-29
       - run: pip install -q pyjwt cryptography requests pillow
-      - name: Audit/apply Apple (guarded com.roidnet.menopausetracker, no submission, no iPad)
+      - name: Audit/apply Apple (guarded com.roidnet.menopausetracker, no submission, final iPhone+iPad+header/search)
         env:
           MODE: ${{ inputs.mode }}
           TARGET_VERSION: ${{ inputs.target_version }}
-          ART_ROOT: art/store/apple-omar-2026-12-29
+          ART_ROOT: art/store/final-2026-12-29
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           ASC_KEY_ID: XNCL6YSP92
           ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
