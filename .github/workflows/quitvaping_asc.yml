@@ -9,13 +9,13 @@ on:
       build_number:
         description: build number to attach (attach/submit)
         required: false
-        default: ""
+        default: "12"
 permissions:
   contents: read
 jobs:
   asc:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     env:
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       ASC_KEY_ID: XNCL6YSP92
@@ -32,6 +32,8 @@ jobs:
           API="https://api.appstoreconnect.apple.com"
           BUNDLE="com.roidnet.quitvaping.vapefree"
           MODE=os.environ.get("MODE","probe")
+          BUILD_NUMBER=os.environ.get("BUILD_NUMBER","12")
+          NOTES='Quit Vaping Tracker: VapeFree is a self-help tracker for adults who vape and want to quit or cut down. It is not a medical device, does not diagnose or treat any condition, and health milestones are general information with an in-app disclaimer (Health tab and Settings > Medical notice). The app frequently references vaping, nicotine and tobacco use because helping the user quit vaping is its whole purpose, which is why the age rating declares Alcohol, Tobacco or Drug Use or References as Frequent.\n\nNo account or login is needed, and no demo account is required. Onboarding asks what the user used to vape, its cost and the quit time (all stored only on the device), then the free home screen shows the vape-free timer, money, puffs and nicotine avoided, craving SOS, health milestones, daily check-in and lessons. 11 of 31 lessons are free; a rewarded ad unlocks one more lesson, and Pro unlocks all lessons, the journal, the savings goal and the full taper plan. Closing the first paywall shows a one-time discount offer; closing that returns home. Restore Purchases is on the paywall and in Settings.\n\nPurchases are handled by RevenueCat. Pro Weekly, Pro Monthly, Pro Yearly and Pro Yearly Welcome are auto-renewable subscriptions, and Pro Lifetime is a one-time purchase; each unlocks the same Pro features (all lessons, journal, savings goal, full taper plan, no ads). Pro Lifetime is priced at $49.99 in the United States, and that price is intended. A separate one-time Remove Ads purchase removes ads only and does not unlock Pro lessons. Prices are shown in the app from the App Store before purchase.\n\nExternal services: RevenueCat for purchases and Google AdMob for ads (banner, interstitial, app-open, native and rewarded). The app does not track users: it does not request App Tracking Transparency, there is no tracking usage description, the privacy manifest declares NSPrivacyTracking=false with no tracking domains, and every ad request is non-personalized. There is no Firebase or analytics collection in this build, no account system, and no user content is uploaded; journal entries and quit data stay on the device. Content is the same in all regions. Languages: English, Arabic, Turkish, Spanish, German and French.\n'
           key=os.environ["ASC_KEY_P8"].strip()
           if "BEGIN PRIVATE KEY" not in key:
               try: key=base64.b64decode(key).decode()
@@ -42,69 +44,141 @@ jobs:
           def call(m,path,body=None,**params):
               r=requests.request(m,API+path,headers={"Authorization":"Bearer "+tok(),"Content-Type":"application/json"},params=params or None,data=None if body is None else json.dumps(body),timeout=60)
               print(m,path,"->",r.status_code,flush=True)
-              if r.status_code>=300: print(r.text[:1200],flush=True)
+              if r.status_code>=300: print(r.text[:1500],flush=True)
               try: return r.status_code,(r.json() if r.content else {})
               except Exception: return r.status_code,{}
+          def getall(path,**params):
+              out=[]; url=path; first=True
+              while url:
+                  if first: st,d=call("GET",url,**params); first=False
+                  else:
+                      r=requests.get(url,headers={"Authorization":"Bearer "+tok()},timeout=60); d=r.json() if r.content else {}
+                  out+=d.get("data",[]) if isinstance(d.get("data"),list) else []
+                  url=(d.get("links") or {}).get("next")
+              return out
           st,d=call("GET","/v1/apps",**{"filter[bundleId]":BUNDLE})
-          apps=d.get("data",[])
-          print("APPS",json.dumps(apps)[:800])
-          if not apps: sys.exit("app not found")
-          APP=apps[0]["id"]; print("APP_ID",APP,apps[0]["attributes"].get("name"))
-          st,d=call("GET",f"/v1/apps/{APP}/appStoreVersions",**{"limit":20})
-          versions=d.get("data",[])
+          APP=d["data"][0]["id"]; print("APP_ID",APP,d["data"][0]["attributes"].get("name"))
+          versions=getall(f"/v1/apps/{APP}/appStoreVersions",**{"limit":20})
           for v in versions:
-              a=v["attributes"]; print("VERSION",v["id"],a.get("versionString"),a.get("appStoreState"),a.get("appVersionState"),"releaseType=",a.get("releaseType"),"created=",a.get("createdDate"))
-          st,d=call("GET","/v1/builds",**{"filter[app]":APP,"limit":30,"sort":"-uploadedDate","include":"preReleaseVersion"})
-          builds=d.get("data",[]); inc={x["id"]:x for x in d.get("included",[])}
+              a=v["attributes"]; print("VERSION",v["id"],a.get("versionString"),a.get("appStoreState"),"releaseType=",a.get("releaseType"))
+          ver=next((v for v in versions if v["attributes"].get("appStoreState")!="READY_FOR_SALE"),versions[0])
+          VER=ver["id"]; print("TARGET_VERSION",VER,ver["attributes"].get("versionString"))
+          builds=getall("/v1/builds",**{"filter[app]":APP,"limit":30,"sort":"-uploadedDate"})
           for b in builds:
-              a=b["attributes"]; rel=(b.get("relationships",{}).get("preReleaseVersion",{}).get("data") or {})
-              pv=inc.get(rel.get("id"),{}).get("attributes",{}).get("version")
-              print("BUILD",b["id"],"num=",a.get("version"),"preRelease=",pv,a.get("processingState"),a.get("uploadedDate"),"expired=",a.get("expired"),"enc=",a.get("usesNonExemptEncryption"))
-          st,d=call("GET",f"/v1/apps/{APP}/reviewSubmissions",**{"limit":20,"include":"items"})
-          subs=d.get("data",[])
-          for s in subs:
-              a=s["attributes"]; print("SUBMISSION",s["id"],a.get("state"),a.get("submittedDate"),a.get("platform"))
+              a=b["attributes"]; print("BUILD",b["id"],"num=",a.get("version"),a.get("processingState"),a.get("uploadedDate"),"expired=",a.get("expired"),"enc=",a.get("usesNonExemptEncryption"))
+          st,d=call("GET",f"/v1/apps/{APP}/appInfos",**{"include":"ageRatingDeclaration","limit":10})
+          age=None
           for x in d.get("included",[]):
-              print("SUB_ITEM",x["id"],x["type"],json.dumps(x.get("attributes",{}))[:300],json.dumps(x.get("relationships",{}))[:500])
-          st,d=call("GET",f"/v1/apps/{APP}/appInfos",**{"include":"ageRatingDeclaration,appInfoLocalizations","limit":10})
-          for i in d.get("data",[]):
-              print("APPINFO",i["id"],json.dumps(i["attributes"])[:600])
-          for x in d.get("included",[]):
-              print("INCLUDED",x["type"],x["id"],json.dumps(x.get("attributes",{}))[:900])
-          # editable version = first not READY_FOR_SALE
-          ver=None
-          for v in versions:
-              if v["attributes"].get("appStoreState")!="READY_FOR_SALE": ver=v; break
-          if ver is None and versions: ver=versions[0]
-          VER=ver["id"] if ver else None
-          print("TARGET_VERSION",VER,ver["attributes"].get("versionString") if ver else None)
-          if VER:
-              st,d=call("GET",f"/v1/appStoreVersions/{VER}/build")
-              print("ATTACHED_BUILD",json.dumps(d.get("data"))[:500])
-              st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
-              print("REVIEW_DETAIL",json.dumps(d.get("data"))[:2500])
-              st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreVersionLocalizations",**{"limit":20})
-              for l in d.get("data",[]):
-                  a=l["attributes"]; print("LOCALE",a.get("locale"),"name=",a.get("name"))
-          st,d=call("GET",f"/v1/apps/{APP}/inAppPurchasesV2",**{"limit":50})
-          iaps=d.get("data",[])
+              if x["type"]=="ageRatingDeclarations":
+                  age=x; print("AGE",x["id"],json.dumps(x["attributes"]))
+          for i in d.get("data",[]): print("APPINFO",i["id"],i["attributes"].get("state"),i["attributes"].get("appStoreAgeRating"))
+          st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+          detail=d.get("data") or {}; print("REVIEW_DETAIL",detail.get("id"),json.dumps(detail.get("attributes",{}))[:800])
+          st,d=call("GET",f"/v1/appStoreVersions/{VER}/build")
+          print("ATTACHED_BUILD",(d.get("data") or {}).get("id"),((d.get("data") or {}).get("attributes") or {}).get("version"))
+          iaps=getall(f"/v1/apps/{APP}/inAppPurchasesV2",**{"limit":50})
           for p in iaps:
-              a=p["attributes"]; print("IAP",p["id"],a.get("productId"),a.get("name"),a.get("state"),a.get("inAppPurchaseType"))
-              st2,d2=call("GET",f"/v2/inAppPurchases/{p['id']}/iapPriceSchedule")
-              print("IAP_PRICE_SCHED",p["id"],st2,json.dumps(d2)[:700])
-          st,d=call("GET",f"/v1/apps/{APP}/subscriptionGroups",**{"limit":20,"include":"subscriptions"})
-          groups=d.get("data",[])
-          for g in groups: print("SUB_GROUP",g["id"],g["attributes"].get("referenceName"))
-          for x in d.get("included",[]):
-              a=x.get("attributes",{}); print("SUBSCRIPTION",x["id"],a.get("productId"),a.get("name"),a.get("state"),a.get("subscriptionPeriod"))
-              st2,d2=call("GET",f"/v1/subscriptions/{x['id']}/prices",**{"limit":10,"include":"subscriptionPricePoint,territory"})
+              a=p["attributes"]; print("IAP",p["id"],a.get("productId"),a.get("state"))
+              st2,d2=call("GET",f"/v1/inAppPurchasePriceSchedules/{p['id']}/manualPrices",**{"include":"inAppPurchasePricePoint,territory","limit":50})
+              for inc in d2.get("included",[]):
+                  if inc["type"]=="inAppPurchasePricePoints": print("IAP_USA_PRICE_CANDIDATE",a.get("productId"),inc["attributes"].get("customerPrice"))
               for pr in d2.get("data",[]):
-                  print("SUB_PRICE",x["id"],json.dumps(pr.get("attributes",{}))[:300],json.dumps(pr.get("relationships",{}))[:400])
-              for incx in d2.get("included",[]):
-                  print("SUB_PRICE_INC",incx["type"],incx["id"],json.dumps(incx.get("attributes",{}))[:300])
-          st,d=call("GET",f"/v1/apps/{APP}/appAvailabilityV2")
-          print("AVAILABILITY",st,json.dumps(d)[:600])
-          if MODE=="probe":
-              print("PROBE_DONE"); sys.exit(0)
+                  rel=pr.get("relationships",{}); terr=((rel.get("territory") or {}).get("data") or {}).get("id")
+                  if terr=="USA": print("IAP_MANUAL_USA",a.get("productId"),json.dumps(rel)[:300])
+          groups=getall(f"/v1/apps/{APP}/subscriptionGroups",**{"limit":20})
+          subs_all=[]
+          for g in groups:
+              print("SUB_GROUP",g["id"],g["attributes"].get("referenceName"))
+              for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions",**{"limit":50}):
+                  subs_all.append(sub); a=sub["attributes"]; print("SUBSCRIPTION",sub["id"],a.get("productId"),a.get("state"),a.get("subscriptionPeriod"))
+                  st2,d2=call("GET",f"/v1/subscriptions/{sub['id']}/prices",**{"filter[territory]":"USA","include":"subscriptionPricePoint","limit":10})
+                  for inc in d2.get("included",[]): print("SUB_USA_PRICE",a.get("productId"),inc["attributes"].get("customerPrice"))
+          subs_rs=getall(f"/v1/apps/{APP}/reviewSubmissions",**{"filter[platform]":"IOS","limit":20})
+          for s in subs_rs: print("SUBMISSION",s["id"],s["attributes"].get("state"),s["attributes"].get("submittedDate"))
+          st,d=call("GET",f"/v2/appAvailabilities/{APP}/territoryAvailabilities",**{"limit":200})
+          print("TERRITORIES",len(d.get("data",[])))
+          if MODE in ("probe","verify"):
+              print("DONE",MODE); sys.exit(0)
+          if MODE=="fix":
+              # age rating Frequent (try new enum, fallback old)
+              for val in ("FREQUENT","FREQUENT_OR_INTENSE"):
+                  st,d=call("PATCH",f"/v1/ageRatingDeclarations/{age['id']}",{"data":{"type":"ageRatingDeclarations","id":age["id"],"attributes":{"alcoholTobaccoOrDrugUseOrReferences":val}}})
+                  if st<300: print("AGE_SET",val); break
+              # version string to match build 1.1.1 + releaseType
+              st,d=call("PATCH",f"/v1/appStoreVersions/{VER}",{"data":{"type":"appStoreVersions","id":VER,"attributes":{"versionString":"1.1.1","releaseType":"AFTER_APPROVAL"}}})
+              print("VERSION_PATCH",st)
+              # review notes, preserve contact
+              if detail.get("id"):
+                  st,d=call("PATCH",f"/v1/appStoreReviewDetails/{detail['id']}",{"data":{"type":"appStoreReviewDetails","id":detail["id"],"attributes":{"notes":NOTES}}})
+                  print("NOTES_PATCH",st)
+              # read back
+              st,d=call("GET",f"/v1/apps/{APP}/appInfos",**{"include":"ageRatingDeclaration","limit":10})
+              for x in d.get("included",[]):
+                  if x["type"]=="ageRatingDeclarations": print("AGE_READBACK",x["attributes"].get("alcoholTobaccoOrDrugUseOrReferences"))
+              for i in d.get("data",[]): print("APPINFO_READBACK",i["attributes"].get("state"),i["attributes"].get("appStoreAgeRating"))
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}")
+              a=d["data"]["attributes"]; print("VERSION_READBACK",a.get("versionString"),a.get("appStoreState"),a.get("releaseType"))
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}/appStoreReviewDetail")
+              n=(d.get("data") or {}).get("attributes",{}).get("notes",""); print("NOTES_READBACK_LEN",len(n),"lifetime49=",("49.99" in n),"noATT=",("does not request App Tracking Transparency" in n))
+              print("FIX_DONE"); sys.exit(0)
+          if MODE in ("attach","submit"):
+              target=None
+              for b in builds:
+                  if str(b["attributes"].get("version"))==str(BUILD_NUMBER) and b["attributes"].get("processingState")=="VALID": target=b
+              if not target: print("BLOCKER build",BUILD_NUMBER,"not VALID yet"); sys.exit(2)
+              if target["attributes"].get("usesNonExemptEncryption") is None:
+                  st,d=call("PATCH",f"/v1/builds/{target['id']}",{"data":{"type":"builds","id":target["id"],"attributes":{"usesNonExemptEncryption":False}}})
+                  print("BUILD_ENCRYPTION_PATCH",st)
+              st,d=call("PATCH",f"/v1/appStoreVersions/{VER}/relationships/build",{"data":{"type":"builds","id":target["id"]}})
+              print("ATTACH_BUILD",st,target["id"])
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}/build")
+              print("ATTACHED_READBACK",(d.get("data") or {}).get("id"),((d.get("data") or {}).get("attributes") or {}).get("version"))
+              if MODE=="attach": print("ATTACH_DONE"); sys.exit(0)
+          if MODE=="submit":
+              for rs in subs_rs:
+                  if rs["attributes"].get("state")=="UNRESOLVED_ISSUES":
+                      st,d=call("PATCH",f"/v1/reviewSubmissions/{rs['id']}",{"data":{"type":"reviewSubmissions","id":rs["id"],"attributes":{"canceled":True}}})
+                      print("CANCEL_UNRESOLVED",rs["id"],st)
+              for i in range(30):
+                  time.sleep(10)
+                  cur=getall(f"/v1/apps/{APP}/reviewSubmissions",**{"filter[platform]":"IOS","limit":20})
+                  states=[s["attributes"].get("state") for s in cur]; print("SUB_STATES",states)
+                  if "UNRESOLVED_ISSUES" not in states: break
+              items=[("appStoreVersion","appStoreVersions",VER,"version")]
+              for p in iaps:
+                  for iv in getall(f"/v2/inAppPurchases/{p['id']}/versions"):
+                      print("IAPVERSION",p["attributes"].get("productId"),iv["id"],iv["attributes"])
+                      if iv["attributes"].get("state") not in ("APPROVED",): items.append(("inAppPurchaseVersion","inAppPurchaseVersions",iv["id"],p["attributes"].get("productId")))
+              for g in groups:
+                  for gv in getall(f"/v1/subscriptionGroups/{g['id']}/versions"):
+                      print("GROUPVERSION",gv["id"],gv["attributes"])
+                      if gv["attributes"].get("state") not in ("APPROVED",): items.append(("subscriptionGroupVersion","subscriptionGroupVersions",gv["id"],"group"))
+                  for sub in subs_all:
+                      for sv in getall(f"/v1/subscriptions/{sub['id']}/versions"):
+                          print("SUBVERSION",sub["attributes"].get("productId"),sv["id"],sv["attributes"])
+                          if sv["attributes"].get("state") not in ("APPROVED",): items.append(("subscriptionVersion","subscriptionVersions",sv["id"],sub["attributes"].get("productId")))
+              print("ITEMS",[(i[0],i[3]) for i in items])
+              st,d=call("POST","/v1/reviewSubmissions",{"data":{"type":"reviewSubmissions","attributes":{"platform":"IOS"},"relationships":{"app":{"data":{"type":"apps","id":APP}}}}})
+              if st>=300: sys.exit(1)
+              rs_id=d["data"]["id"]; print("CREATED_SUBMISSION",rs_id)
+              failed=0
+              for rel,typ,rid,label in items:
+                  st,d=call("POST","/v1/reviewSubmissionItems",{"data":{"type":"reviewSubmissionItems","relationships":{"reviewSubmission":{"data":{"type":"reviewSubmissions","id":rs_id}},rel:{"data":{"type":typ,"id":rid}}}}})
+                  print("ADD_ITEM",rel,label,st)
+                  if st>=300: failed+=1
+              print("ADD_FAILED",failed)
+              if failed: print("BLOCKER items failed, not submitting"); sys.exit(3)
+              st,d=call("PATCH",f"/v1/reviewSubmissions/{rs_id}",{"data":{"type":"reviewSubmissions","id":rs_id,"attributes":{"submitted":True}}})
+              print("SUBMIT_PATCH",st,json.dumps((d.get("data") or {}).get("attributes",{})))
+              time.sleep(15)
+              st,d=call("GET",f"/v1/reviewSubmissions/{rs_id}",**{"include":"items"})
+              print("FINAL_SUBMISSION",json.dumps((d.get("data") or {}).get("attributes",{})))
+              for x in d.get("included",[]): print("FINAL_ITEM",x["id"],x["attributes"])
+              st,d=call("GET",f"/v1/appStoreVersions/{VER}")
+              a=d["data"]["attributes"]; print("FINAL_VERSION",a.get("versionString"),a.get("appStoreState"),a.get("releaseType"))
+              for p in getall(f"/v1/apps/{APP}/inAppPurchasesV2",**{"limit":50}): print("FINAL_IAP",p["attributes"].get("productId"),p["attributes"].get("state"))
+              for g in groups:
+                  for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions",**{"limit":50}): print("FINAL_SUB",sub["attributes"].get("productId"),sub["attributes"].get("state"))
+              print("SUBMIT_DONE")
           PY
           python3 /tmp/asc.py
