@@ -63,7 +63,7 @@ jobs:
               if phase=="request":
                   client=TelegramClient(StringSession(),api_id,api_hash)
                   await client.connect()
-                  sent=await client.send_code_request(phone)
+                  sent=await client.send_code_request(phone,force_sms=True)
                   state={"session":client.session.save(),"phone_code_hash":sent.phone_code_hash}
                   open("state.json","w").write(json.dumps(state))
                   print("CODE_SENT type="+type(sent.type).__name__)
@@ -72,7 +72,7 @@ jobs:
                   state=json.load(open("state.json"))
                   client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
                   await client.connect()
-                  sent=await client.resend_code_request(phone,state["phone_code_hash"])
+                  sent=await client.send_code_request(phone,force_sms=True)
                   state={"session":client.session.save(),"phone_code_hash":sent.phone_code_hash}
                   open("state.json","w").write(json.dumps(state))
                   print("CODE_SENT type="+type(sent.type).__name__)
