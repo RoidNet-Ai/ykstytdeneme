@@ -576,6 +576,19 @@ def play_for(app, H):
                     rows = (imgs or {}).get("images") or []
                     item["images"][kind] = dict(count=len(rows), urls=[r.get("url") for r in rows[:12] if r.get("url")])
                 out["listings"].append(item)
+            # which countries the production track is actually published in. A page
+            # that answers 404 outside the app's own market is not a missing app;
+            # without this list the only country we ever read was the reader's own.
+            sca, ca = http("GET", f"{base}/edits/{eid}/countryAvailability/production", H)
+            if sca == 200 and isinstance(ca, dict):
+                _ct = ca.get("countryTargets") or {}
+                out["countries"] = dict(
+                    status=sca,
+                    rest_of_world=bool(ca.get("restOfWorld")),
+                    countries=[c for c in (_ct.get("countries") or []) if c],
+                    regions=[r for r in (_ct.get("regions") or []) if r])
+            else:
+                out["countries"] = dict(status=sca, reason=(ca or {}).get("error", {}).get("message") if isinstance(ca, dict) else None)
             st, tracks = http("GET", f"{base}/edits/{eid}/tracks", H)
             if st == 200:
                 for tr in ((tracks or {}).get("tracks") or []):
