@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       phase:
-        description: request or signin
+        description: request, resend or signin
         required: true
         default: request
       target:
@@ -26,14 +26,14 @@ jobs:
           python-version: "3.12"
       - run: pip install telethon
       - name: Download encrypted state
-        if: inputs.phase == 'signin'
+        if: inputs.phase != 'request'
         uses: actions/download-artifact@v4
         with:
           name: telegram-setup-state-${{ inputs.target }}
           run-id: ${{ inputs.state_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Decrypt state
-        if: inputs.phase == 'signin'
+        if: inputs.phase != 'request'
         env:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json.enc -out state.json
@@ -61,6 +61,15 @@ jobs:
                   open("state.json","w").write(json.dumps(state))
                   print("CODE_SENT type="+type(sent.type).__name__)
                   await client.disconnect()
+              elif phase=="resend":
+                  state=json.load(open("state.json"))
+                  client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
+                  await client.connect()
+                  sent=await client.resend_code_request(phone,state["phone_code_hash"])
+                  state={"session":client.session.save(),"phone_code_hash":sent.phone_code_hash}
+                  open("state.json","w").write(json.dumps(state))
+                  print("CODE_SENT type="+type(sent.type).__name__)
+                  await client.disconnect()
               else:
                   state=json.load(open("state.json"))
                   client=TelegramClient(StringSession(state["session"]),api_id,api_hash)
@@ -74,14 +83,14 @@ jobs:
           PYEOF
           python tg_setup.py
       - name: Encrypt state
-        if: inputs.phase == 'request'
+        if: inputs.phase != 'signin'
         env:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: |
           openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json -out state.json.enc
           rm -f state.json
       - name: Upload encrypted state
-        if: inputs.phase == 'request'
+        if: inputs.phase != 'signin'
         uses: actions/upload-artifact@v4
         with:
           name: telegram-setup-state-${{ inputs.target }}
