@@ -1,0 +1,25 @@
+YKS TYT 2027 Quiz & Mock Exams - App Review notes
+
+Purpose and audience: a Turkish university entrance exam (YKS TYT) question bank for students preparing for the exam, with explanations, topic practice, mini mock exams and progress tracking. The interface is in Turkish, English and Arabic. All questions and explanations were written for this app; they are not OSYM or MEB questions, and the app is not affiliated with OSYM. Exam structure and dates follow public OSYM announcements.
+
+Access: no account, login or demo credentials are needed. Everything can be reviewed from a fresh install. The first 35% of every topic (capped at 100 questions per topic) is free with explanations, plus 25 practice answers a day and 1 mini mock exam a day. Locked questions show the paywall. Watching a rewarded ad unlocks 10 more questions. Paid content stays locked if purchase validation is unavailable; free content stays open.
+
+In-app purchases (all submitted with this version for review):
+- com.roidnet.ykstytdeneme.pro_weekly - Pro weekly subscription, USD 1.99. Unlocks the full question bank, unlimited practice and mock exams, mistakes retry, and removes all ads. Renews weekly.
+- com.roidnet.ykstytdeneme.pro_monthly - Pro monthly subscription, USD 4.99. Same Pro unlock. Renews monthly.
+- com.roidnet.ykstytdeneme.pro_yearly - Pro yearly subscription, USD 34.99. Same Pro unlock. Renews yearly.
+- com.roidnet.ykstytdeneme.pro_yrdisc - Pro yearly special offer subscription, USD 22.99. Same Pro unlock at a lower price, shown once when the first paywall is closed. Renews yearly.
+- com.roidnet.ykstytdeneme.pro_lifetime - Pro lifetime, one-time USD 69.99. Same Pro unlock forever.
+- com.roidnet.ykstytdeneme.pro_lifetime_discount - Pro lifetime special offer, one-time USD 46.99. Same Pro unlock forever at a lower price, shown once when the first paywall is closed.
+- com.roidnet.ykstytdeneme.remove_ads - Remove Ads, one-time USD 4.99. Removes all ads forever; it does not unlock questions.
+Prices in other territories are the local equivalents set in App Store Connect; the paywall always shows the live store price, the subscription length, and functional Privacy Policy and Terms of Use (EULA) links. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and can be cancelled in App Store settings. Restore Purchases is on the paywall and in Settings.
+
+Tracking: this app does not track users. There is no App Tracking Transparency request and no NSUserTrackingUsageDescription, because no tracking happens. Ads are non-personalized only (every ad request sets nonPersonalizedAds). The privacy manifest declares NSPrivacyTracking false with no tracking domains. In the previous build an unused tracking plugin was linked but never called; it has been removed in this build, so no ATT framework is used and no permission prompt should appear.
+
+External services: RevenueCat validates purchases and restore (anonymous app user id, no account). Google AdMob serves non-personalized ads (banner, interstitial, app-open, native labelled as ad, rewarded) to free users only; any Pro purchase or Remove Ads removes all ads. No analytics or crash SDK, no user content is sent to a server, and question content is bundled in the app.
+
+Metadata: every localization description ends with labeled Terms of Use (EULA) and Privacy Policy links:
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html
+
+Regional differences: none in features. Prices are localized by territory. The exam content is Turkish; the interface language can be switched in Settings.
