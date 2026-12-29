@@ -1,0 +1,39 @@
+name: QuitVaping Play prices
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - run: pip install -q google-auth requests
+      - name: Play US prices
+        run: |
+          cat > /tmp/p.py <<'PY'
+          import os,json,requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request as GReq
+          creds=service_account.Credentials.from_service_account_info(json.loads(os.environ["PLAY_SA_JSON"]),scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(GReq()); H={"Authorization":"Bearer "+creds.token}
+          BASE="https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.roidnet.quitvaping.vapefree"
+          def get(path):
+              r=requests.get(BASE+path,headers=H,timeout=60); print(path,r.status_code); return r.json()
+          d=get("/subscriptions?pageSize=100")
+          for s in d.get("subscriptions",[]):
+              for b in s.get("basePlans",[]):
+                  for rc in b.get("regionalConfigs",[]):
+                      if rc.get("regionCode")=="US":
+                          pr=rc.get("price",{}); print("PLAY_SUB_US",s.get("productId"),b.get("basePlanId"),b.get("state"),pr.get("currencyCode"),int(pr.get("units",0))+int(pr.get("nanos",0))/1e9)
+          d=get("/oneTimeProducts?pageSize=100")
+          for p in d.get("oneTimeProducts",[]):
+              for o in p.get("purchaseOptions",[]):
+                  for rc in o.get("regionalPricingAndAvailabilityConfigs",[]):
+                      if rc.get("regionCode")=="US":
+                          pr=rc.get("price",{}); print("PLAY_OTP_US",p.get("productId"),o.get("purchaseOptionId"),o.get("state"),pr.get("currencyCode"),int(pr.get("units",0))+int(pr.get("nanos",0))/1e9)
+          print("PLAY_PRICES_DONE")
+          PY
+          python3 /tmp/p.py
