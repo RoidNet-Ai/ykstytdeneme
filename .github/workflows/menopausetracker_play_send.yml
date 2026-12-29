@@ -1,0 +1,53 @@
+name: menopausetracker Play send (guarded, no Apple)
+# Muhammad upload/send order. Play only: internal draft AAB upload,
+# products/listings/contact/Data Safety/RC prepare, then explicit
+# production send for review with independent read-back. No Apple writes.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, internal, prepare, send, verify]
+        default: audit
+      version_name:
+        default: '1.1.4'
+      version_code:
+        default: '7'
+      tag:
+        description: 'App repo release tag holding the AAB (internal mode)'
+        default: 'v1.1.4-7'
+      app_ref:
+        description: 'App repo ref for store images (send mode)'
+        default: 'main'
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/menopausetracker
+          ref: ${{ inputs.app_ref }}
+          path: app-src
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests google-auth
+      - name: Download AAB from app release (internal mode)
+        if: inputs.mode == 'internal'
+        run: |
+          mkdir -p aab
+          curl -fsSL -o aab/app-release.aab "https://github.com/RoidNet-Ai/menopausetracker/releases/download/${{ inputs.tag }}/app-release.aab"
+          ls -la aab/
+      - env:
+          PLAY_MODE: ${{ inputs.mode }}
+          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ inputs.version_code }}
+          AAB_PATH: aab/app-release.aab
+          APP_SRC: app-src
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/menopausetracker_play_send.py
