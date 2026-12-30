@@ -8,7 +8,7 @@ Secrets from CI env only, never printed.
 import argparse, base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-PHONE = "+963933025098"  # Syrian WhatsApp number, same as in-app (Muhammad 2026-12-30)
+PHONE = "+905510185488"  # Turkish store-contact number ONLY; in-app Syrian WhatsApp (Muhammad corrected 2026-12-30)
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
 EXCLUDE = {"com.roidnet.ai.math.solver.tutor.camera.exercise","com.roidnet.currency.syria.usd","com.roidnet.godoctory","com.roidnet.hemma.challenge","com.roidnet.mental.math.battle","com.roidnet.percentagediscount.calculator","com.roidnet.virtualsim.tempnumber.american","com.roidnet.wassel.delivery.order","com.roidnet.wassel.delivery.order.admin"}
@@ -194,7 +194,7 @@ def main():
     apple=apple_all(apps,apply)
     def cnt(rows,key): return sum(1 for r in rows if r.get(key))
     summary={
-      "mode":args.mode,"phone":"+963***","worked_apps":len(apps),
+      "mode":args.mode,"phone":"+90***","worked_apps":len(apps),
       "play":{"exists":cnt(play,"exists"),"needs_fix":cnt(play,"needs_fix"),
               "empty_before":sum(1 for r in play if r.get("exists") and not r.get("phone_before")),
               "different_before":sum(1 for r in play if r.get("exists") and r.get("phone_before") and r.get("phone_before")!=PHONE),
