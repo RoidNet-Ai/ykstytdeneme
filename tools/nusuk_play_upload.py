@@ -5,7 +5,7 @@ uploads to Play, production release with notes, explicit send, read-back."""
 import json, os, sys, urllib.error, urllib.parse, urllib.request
 from google.oauth2 import service_account
 from google.auth.transport.requests import Request as GReq
-PKG="com.roidnet.nusuk.hajj.omra"; CODE=1057; TAG="v2.0.5-1057"
+PKG="com.roidnet.nusuk.hajj.omra"; CODE=int(os.environ.get("CODE","1058")); TAG=os.environ.get("TAG","v2.0.6-1058"); VERSION=os.environ.get("VERSION","2.0.6")
 MODE=sys.argv[1] if len(sys.argv)>1 else "state"
 creds=service_account.Credentials.from_service_account_info(json.loads(os.environ["PLAY_SA_JSON"]),
     scopes=["https://www.googleapis.com/auth/androidpublisher"])
@@ -57,10 +57,10 @@ langs=readback("BEFORE")
 st,ed=call("POST",API+"/edits",{}); print("EDIT",st); assert st==200,ed; eid=ed["id"]
 st,up=call("POST",f"{UP}/edits/{eid}/bundles?uploadType=media",headers={**H,"Content-Type":"application/octet-stream"},data=aab)
 print("UPLOAD_BUNDLE",st,up); assert st==200 and up.get("versionCode")==CODE,up
-notes={"ar":"✨ جديد: إزالة الإعلانات مدى الحياة بشراء واحد\n🕋 كل محتوى الحج والعمرة مفتوح للجميع\n🔧 تحسينات وإصلاحات عامة",
-       "en-US":"✨ New: remove ads for life with one purchase\n🕋 All Hajj and Umrah content stays open to everyone\n🔧 General improvements and fixes"}
+notes={"ar":"🕋 إصلاح شاشة البداية\n✨ تحسين تحميل الإعلانات وإضافة دعاء اختياري\n🔧 تحسينات وإصلاحات عامة",
+       "en-US":"🕋 Splash screen fix\n✨ Ad loading improvements and an optional rewarded dua\n🔧 General improvements and fixes"}
 rn=[{"language":l,"text":notes.get(l,notes["en-US"])} for l in (langs or ["ar"])]
-body={"track":"production","releases":[{"name":"2.0.5","versionCodes":[str(CODE)],"status":"completed","releaseNotes":rn}]}
+body={"track":"production","releases":[{"name":VERSION,"versionCodes":[str(CODE)],"status":"completed","releaseNotes":rn}]}
 st,tr=call("PUT",f"{API}/edits/{eid}/tracks/production",body); print("TRACK_PUT",st,tr if st!=200 else "ok"); assert st==200,tr
 st,v=call("POST",f"{API}/edits/{eid}:validate",{}); print("VALIDATE",st,v if st!=200 else ""); assert st==200,v
 st,c=call("POST",f"{API}/edits/{eid}:commit?changesNotSentForReview=false",{})
