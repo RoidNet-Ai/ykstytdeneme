@@ -161,7 +161,14 @@ def main():
                 if not os.path.exists(path):
                     say("missing", path); failures += 1; continue
                 try:
-                    iid, stt = upload(c, lib, path)
+                    want = path.replace("/", "_")
+                    hits = [im for im in c.all(f"/v1/appAssetLibraries/{lib}/images", limit=200)
+                            if im["attributes"].get("fileName") == want and im["attributes"].get("state") in ("PREPARE_FOR_SUBMISSION","APPROVED","READY_FOR_REVIEW","WAITING_FOR_REVIEW","IN_REVIEW")]
+                    if hits:
+                        iid, stt = hits[0]["id"], hits[0]["attributes"].get("state")
+                        say("reuse", f"{locale} {ptype} image={iid} state={stt}")
+                    else:
+                        iid, stt = upload(c, lib, path)
                     body = {"data": {"type": "appAssetLibraryPlacements",
                         "attributes": {"placementType": ptype},
                         "relationships": {"appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": loc}},
@@ -172,6 +179,75 @@ def main():
                     say("blocked", f"{locale} {ptype}: {e}"); failures += 1
         inspect_version(c, target, "after")
         inspect_library(c, app)
+        say("result", f"failures={failures}")
+        return 1 if failures else 0
+
+    if mode == "submit-assets":
+        imgs = [im for im in c.all(f"/v1/appAssetLibraries/{lib}/images", limit=200)
+                if im["attributes"].get("state") == "PREPARE_FOR_SUBMISSION"
+                and im["attributes"].get("category") == "CREATIVE_ASSETS"
+                and "apple-complete" in (im["attributes"].get("fileName") or "")]
+        say("submit-assets", f"{len(imgs)} creative images PREPARE_FOR_SUBMISSION")
+        for im in imgs:
+            say("asset", f"{im['id']} {im['attributes'].get('fileName')}")
+        if not imgs:
+            return 0
+        subs = c.all("/v1/reviewSubmissions", **{"filter[app]": app, "filter[platform]": "IOS", "limit": 20})
+        for s_ in subs:
+            say("revsub", f"{s_['id']} state={s_['attributes'].get('state')}")
+        open_sub = [s_ for s_ in subs if s_["attributes"].get("state") in ("READY_FOR_REVIEW", "UNRESOLVED_ISSUES")]
+        if open_sub:
+            sub = open_sub[0]["id"]; say("revsub", f"reusing {sub}")
+        else:
+            sub = c.call("POST", "/v1/reviewSubmissions", {"data": {"type": "reviewSubmissions",
+                "attributes": {"platform": "IOS"},
+                "relationships": {"app": {"data": {"type": "apps", "id": app}}}}})["data"]["id"]
+            say("revsub", f"created {sub}")
+        for im in imgs:
+            try:
+                item = c.call("POST", "/v1/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems",
+                    "relationships": {"reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub}},
+                                      "appAssetLibraryImage": {"data": {"type": "appAssetLibraryImages", "id": im["id"]}}}}})["data"]
+                say("revitem", f"{im['attributes'].get('fileName')} item={item['id']}")
+            except RuntimeError as e:
+                say("blocked", f"revitem {im['id']} {e}")
+        try:
+            r = c.call("PATCH", f"/v1/reviewSubmissions/{sub}",
+                       {"data": {"type": "reviewSubmissions", "id": sub, "attributes": {"submitted": True}}})["data"]
+            say("revsub", f"submitted {sub} state={r['attributes'].get('state')}")
+        except RuntimeError as e:
+            say("blocked", f"submit {sub} {e}")
+            return 1
+        return 0
+    if mode == "place-live":
+        if not live:
+            say("error", "no live version"); return 1
+        state = inspect_version(c, live[0], "live-before")
+        failures = 0
+        lib_imgs = c.all(f"/v1/appAssetLibraries/{lib}/images", limit=200)
+        for locale in LOCALES:
+            loc = state[locale]["loc"]
+            have = {p["attributes"].get("placementType") for p in placements(c, loc)}
+            for ptype, fname in [("PRODUCT_PAGE_HEADER_ASSET", "header.png"),
+                                 ("APP_STORE_SEARCH_RESULTS_ASSET", "search.png")]:
+                if ptype in have:
+                    say("exists", f"{locale} {ptype}"); continue
+                want = f"store_apple-complete_{locale}_{fname}"
+                hits = [im for im in lib_imgs if im["attributes"].get("fileName") == want]
+                if not hits:
+                    say("missing", want); failures += 1; continue
+                im = hits[0]
+                say("asset", f"{locale} {ptype} image={im['id']} state={im['attributes'].get('state')}")
+                try:
+                    body = {"data": {"type": "appAssetLibraryPlacements",
+                        "attributes": {"placementType": ptype},
+                        "relationships": {"appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": loc}},
+                                          "image": {"data": {"type": "appAssetLibraryImages", "id": im["id"]}}}}}
+                    pid = c.call("POST", "/v1/appAssetLibraryPlacements", body)["data"]["id"]
+                    say("placed", f"{locale} {ptype} placement={pid}")
+                except RuntimeError as e:
+                    say("blocked", f"{locale} {ptype}: {e}"); failures += 1
+        inspect_version(c, live[0], "live-after")
         say("result", f"failures={failures}")
         return 1 if failures else 0
     say("error", f"unknown mode {mode}")

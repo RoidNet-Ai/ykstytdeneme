@@ -7,7 +7,7 @@ on:
         required: true
         default: 'inspect'
         type: choice
-        options: [inspect, prepare, apply, verify]
+        options: [inspect, prepare, apply, verify, submit-assets, place-live]
 permissions: {contents: read}
 jobs:
   apple:
