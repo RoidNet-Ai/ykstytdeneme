@@ -153,6 +153,19 @@ WELCOME = {
              "com.roidnet.mealplan.grocerylist.pro_lifetime_discount",
              "non_consumable"),
             ("play_store", "pro_lifetime_discount", "one_time")]},
+    # Muhammad approved 2026-12-30: petrecords 9.99/6.99,
+    # renewalguard 7.99/4.99, homevault 9.99/6.99 (USD lifetime/discount).
+    # RevenueCat holds no price; store products carry these prices once
+    # store records exist. Discount is a real separate product.
+    "petrecords": {"$rc_lifetime": [
+        ("app_store", "com.roidnet.petrecords.pro_lifetime_discount", "non_consumable"),
+        ("play_store", "pro_lifetime_discount", "one_time")]},
+    "renewalguard": {"$rc_lifetime": [
+        ("app_store", "com.roidnet.renewalguard.pro_lifetime_discount", "non_consumable"),
+        ("play_store", "pro_lifetime_discount", "one_time")]},
+    "homevault": {"$rc_lifetime": [
+        ("app_store", "com.roidnet.homevault.pro_lifetime_discount", "non_consumable"),
+        ("play_store", "pro_lifetime_discount", "one_time")]},
 }
 # Inactive orphan products eligible for deletion after evidence checks:
 # slug -> [(store, store_identifier), ...]
@@ -182,7 +195,8 @@ LINK = {
 }
 PREP_NO_STORE = {
     "attendance", "citation", "ibsdiary", "kneerehab",
-    "medicationreminder", "menopausetracker", "petrecords",
+    "homevault", "medicationreminder", "menopausetracker", "petrecords",
+    "renewalguard",
     "quduratprep", "renovationledger", "weddingledger"}
 
 
@@ -605,6 +619,7 @@ class App:
                     identifier.rsplit(".", 1)[-1].replace("_", " ").title())
                 if prod:
                     prods.append(prod)
+            self.attach_entitlement(state, "pro", prods)
             self.attach_package(state, "welcome", package_key, prods)
 
     def op_link(self, state):
