@@ -225,6 +225,7 @@ def play_apply(pt):
         # replace any premium line with the canonical feature line
         lines = [ln for ln in full.split("\n")
                  if "بريميوم يزيل" not in ln and "Premium removes" not in ln
+                 and "النسخة المميزة يزيل" not in ln and "Choose weekly" not in ln
                  and "إزالة الإعلانات" not in ln and "Remove Ads" not in ln]
         # insert before support line
         idx = next((i for i, ln in enumerate(lines) if ln.startswith("للدعم") or ln.startswith("Support")), len(lines))
