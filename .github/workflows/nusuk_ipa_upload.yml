@@ -1,0 +1,40 @@
+name: nusuk IPA upload existing artifact
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        default: '52840406915'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BUNDLE_ID: com.roidnet.nusuk.hajj.omra
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      BUILD_NAME: '2.0.6'
+      BUILD_NUMBER: '1058'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/nusuk.hajj.omra
+          ref: main
+          path: app
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: Download IPA artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "${{ inputs.run_id }}" --repo RoidNet-Ai/ykstytdeneme --name ipa --dir ipa
+          ls -la ipa/
+      - name: Upload build to ASC and attach to version
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          IPA=$(ls ipa/*.ipa | head -1)
+          python3 app/tools/ios/asc_upload_build.py --ipa "$IPA" --short-version "$BUILD_NAME"
