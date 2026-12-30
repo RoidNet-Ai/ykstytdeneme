@@ -165,6 +165,7 @@ def apple_sub_state(at, sub):
             "tur_current": (cur.get("TUR") or {}).get("price"), "tur_future": (future.get("TUR") or {}).get("price"),
             "tur_future_start": (future.get("TUR") or {}).get("startDate"),
             "future_start_dates": sorted({e.get("startDate") for e in future.values() if e.get("startDate")}),
+            "future_missing_territories": sorted(set(cur) - set(future)),
             "_cur": cur, "_future": future}
 
 def apple_iap_state(at, iap):
