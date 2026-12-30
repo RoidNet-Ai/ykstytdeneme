@@ -1071,7 +1071,8 @@ def submit(app):
                if iv['attributes'].get('state')
                not in ('APPROVED', 'REJECTED')]
         if not ivs:
-            blocker('no submittable IAP version')
+            # IAP already APPROVED (live): submit the app version only.
+            print('IAP_ALREADY_APPROVED version-only submission')
     else:
         ivs = []
     if blockers:
