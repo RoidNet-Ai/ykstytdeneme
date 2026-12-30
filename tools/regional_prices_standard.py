@@ -314,6 +314,31 @@ def apple_iap(tok, iap, apply):
             if t in ("USA", "TUR"):
                 rec[f"automatic_{t.lower()}"] = (apoints.get(ppid) or {}).get("customerPrice")
         rec["failure"] += f" automatic_status={rec.get('automatic_status')} automatic_rows={rec.get('automatic_rows')} auto_usa={rec.get('automatic_usa')} auto_tur={rec.get('automatic_tur')}"
+        rec["usd"] = float(rec["automatic_usa"]) if rec.get("automatic_usa") else None
+        rec["diff_territories"] = 1
+        if apply and rec.get("automatic_usa"):
+            pts, _, pst = asc_all(tok, f"/v2/inAppPurchases/{iid}/pricePoints?filter[territory]=USA&limit=200")
+            point = next((x for x in pts if str((x.get("attributes") or {}).get("customerPrice")) in (str(rec["automatic_usa"]), f"{float(rec['automatic_usa']):.2f}")), None)
+            if not point:
+                rec["failure"] += f" usa point not found pst={pst}"; return rec
+            st, d = http("POST", f"{ASC}/v1/inAppPurchasePriceSchedules", tok, {"data": {
+                "type": "inAppPurchasePriceSchedules",
+                "relationships": {"inAppPurchase": {"data": {"type": "inAppPurchases", "id": iid}},
+                                  "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                                  "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${newprice}"}]}}},
+                "included": [{"type": "inAppPurchasePrices", "id": "${newprice}",
+                              "attributes": {"startDate": None},
+                              "relationships": {"inAppPurchasePricePoint": {"data": {
+                                  "type": "inAppPurchasePricePoints", "id": point["id"]}}}}]})
+            rec["post_status"] = st
+            if st >= 300:
+                rec["failure"] += f" post {st} {json.dumps(d)[:300]}"
+            else:
+                rec["changed"] = True; rec.pop("failure", None)
+                time.sleep(1)
+                rb = apple_iap(tok, iap, False)
+                rec["readback_diff_territories"] = rb.get("diff_territories")
+                rec["readback_manual_rows"] = rb.get("manual_rows")
         return rec
     rec["usd"] = float(points.get(usa_ppid, {}).get("customerPrice") or 0) or None
     rec["try_before"] = (points.get(cur.get("TUR"), {}) or {}).get("customerPrice")
