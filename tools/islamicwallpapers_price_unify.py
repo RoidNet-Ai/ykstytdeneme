@@ -211,18 +211,18 @@ def apple_read(at):
             "releaseType": a.get("releaseType"), "platform": a.get("platform"),
             "createdDate": a.get("createdDate"), "build": (builds.get(bid) or {}).get("version")})
     # availability / territories
-    for path in (f"/v1/apps/{aid}/appAvailabilityV2?include=territoryAvailabilities&limit%5BterritoryAvailabilities%5D=200",
-                 f"/v1/apps/{aid}/appAvailability"):
-        st, d = http("GET", ASC + path, at)
-        if st < 400 and d.get("data"):
-            inc = d.get("included") or []
-            tas = [i for i in inc if i.get("type") == "territoryAvailabilities"]
-            avail = [i for i in tas if (i.get("attributes") or {}).get("available")]
-            rec["availability"] = {"endpoint": path.split("?")[0], "territory_rows": len(tas),
-                "available_count": len(avail),
-                "available_in_new_territories": (d["data"].get("attributes") or {}).get("availableInNewTerritories")}
-            break
-        rec.setdefault("availability_probe", []).append([path.split("?")[0], st])
+    st, d = http("GET", f"{ASC}/v1/apps/{aid}/appAvailabilityV2", at)
+    if st < 400 and d.get("data"):
+        av_id = d["data"]["id"]
+        tas, _, tst = asc_all(at, f"/v2/appAvailabilities/{av_id}/territoryAvailabilities?limit=200")
+        if tst >= 400:
+            tas, _, tst = asc_all(at, f"/v1/appAvailabilities/{av_id}/territoryAvailabilities?limit=200")
+        avail = [i for i in tas if (i.get("attributes") or {}).get("available")]
+        rec["availability"] = {"id": av_id, "territory_rows": len(tas), "available_count": len(avail),
+            "territories_http": tst,
+            "available_in_new_territories": (d["data"].get("attributes") or {}).get("availableInNewTerritories")}
+    else:
+        rec["availability_probe"] = [["appAvailabilityV2", st]]
     groups, _, st = asc_all(at, f"/v1/apps/{aid}/subscriptionGroups?limit=50")
     for g in groups:
         subs, _, st = asc_all(at, f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
