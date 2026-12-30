@@ -270,7 +270,7 @@ def submit(slug):
             ra['notes'] = notes; changed.append('notes')
         if ra.get('contactPhone') != '+905510185488':
             ra['contactPhone'] = '+905510185488'; changed.append('contactPhone')
-        if not ra.get('contactEmail'):
+        if ra.get('contactEmail') != 'info@roidnet.com':
             ra['contactEmail'] = 'info@roidnet.com'; changed.append('contactEmail')
         if changed:
             call('PATCH', f"/v1/appStoreReviewDetails/{rd['id']}",
