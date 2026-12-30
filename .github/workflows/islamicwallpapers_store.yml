@@ -7,7 +7,7 @@ on:
         required: true
         default: inspect
         type: choice
-        options: [inspect, apply, verify]
+        options: [inspect, apply, verify, product]
 permissions: {contents: read}
 jobs:
   store:
