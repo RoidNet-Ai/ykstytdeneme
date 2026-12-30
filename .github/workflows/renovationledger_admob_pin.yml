@@ -1,0 +1,21 @@
+name: renovationledger AdMob pin (host)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/renovationledger
+          ref: main
+      - name: Fetch exact-name AdMob ids and set renovationledger repo secrets (masked)
+        env:
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.BOARD_GH_TOKEN }}
+          GITHUB_REPOSITORY: RoidNet-Ai/renovationledger
+        run: python3 .github/admob_pin.py
