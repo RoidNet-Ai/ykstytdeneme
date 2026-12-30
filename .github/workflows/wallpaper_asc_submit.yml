@@ -1,0 +1,35 @@
+name: Wallpaper fleet ASC submit (host)
+# Muhammad ordered upload/send 2026-12-31: finish Apple submissions for
+# wallpaper ads-fix versions. Version-only submission, AFTER_APPROVAL.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [inspect, submit, verify]
+        default: inspect
+      app:
+        type: choice
+        options: [offline, luxury, pink, letters, phone, rose]
+        default: offline
+permissions: {contents: read}
+concurrency:
+  group: wallpaper-asc-submit
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: ASC inspect/submit/verify
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/wallpaper_asc_submit.py "${{ inputs.mode }}" "${{ inputs.app }}"
