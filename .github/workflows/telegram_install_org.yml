@@ -1,0 +1,64 @@
+name: Telegram install org session
+on:
+  workflow_dispatch:
+concurrency:
+  group: telegram-account
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pynacl
+      - uses: actions/download-artifact@v4
+        with:
+          name: telegram-session-workflows
+          run-id: 52704880155
+          github-token: ${{ github.token }}
+      - name: Decrypt session in workflow
+        env:
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in session.txt.enc -out session.txt
+      - name: Install org secret
+        env:
+          BOARD_GH_TOKEN: ${{ secrets.BOARD_GH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > install.py <<'PYEOF'
+          import os, json, base64, urllib.request, urllib.error
+          from nacl import encoding, public
+          session=open("session.txt").read().strip()
+          print("SESSION_LEN", len(session))
+          def call(token, method, path, body=None):
+              req=urllib.request.Request("https://api.github.com"+path,
+                  data=json.dumps(body).encode() if body else None, method=method,
+                  headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+                           "X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"})
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as r:
+                      raw=r.read(); return r.status, (json.loads(raw) if raw else {})
+              except urllib.error.HTTPError as e:
+                  raw=e.read().decode("utf-8","replace")
+                  try: return e.code, json.loads(raw)
+                  except Exception: return e.code, {"message":raw[:200]}
+          ok=False
+          for label,token in [("board",os.environ.get("BOARD_GH_TOKEN","")),("github",os.environ.get("GH_TOKEN",""))]:
+              if not token:
+                  print(label,"no token"); continue
+              for org in ["RoidNet-Ai","RoidNet-Projects"]:
+                  s,d=call(token,"GET",f"/orgs/{org}/actions/secrets/public-key")
+                  print(label,org,"public-key",s,d.get("message",""))
+                  if s>=400: continue
+                  pk=public.PublicKey(d["key"].encode(),encoding.Base64Encoder())
+                  sealed=public.SealedBox(pk).encrypt(session.encode())
+                  body={"encrypted_value":base64.b64encode(sealed).decode(),"key_id":d["key_id"],"visibility":"all"}
+                  s2,d2=call(token,"PUT",f"/orgs/{org}/actions/secrets/TELEGRAM_SESSION",body)
+                  print(label,org,"PUT",s2,d2.get("message",""))
+                  if s2<300: ok=True
+          print("ORG_INSTALL_OK" if ok else "ORG_INSTALL_FAILED")
+          PYEOF
+          python install.py
+          rm -f session.txt session.txt.enc
