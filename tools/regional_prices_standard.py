@@ -112,13 +112,14 @@ def play_app(ptok, slug, pkg, apply):
     if 429 in (s1, s2): rec["status"] = "throttled"; return rec
     sub_reqs, otp_reqs = [], []
     for sub in subs:
-        pid = sub.get("productId"); nd = copy.deepcopy(sub); diffs = 0; usd = None; try_before = try_after = None
+        pid = sub.get("productId"); nd = copy.deepcopy(sub); diffs = 0; usd = None; try_before = try_after = None; conv_rv = None
         for bp in nd.get("basePlans") or []:
             cfgs = bp.get("regionalConfigs") or []
             us = next((c for c in cfgs if c.get("regionCode") == "US"), None)
             if not us or not us.get("price"): continue
             usd = val(us["price"]); conv = convert(ptok, pkg, usd)
             if not conv: rec["failures"].append(f"convert {pid} {usd}"); continue
+            conv_rv = conv.get("regionVersion") or conv_rv
             converted = conv.get("convertedRegionPrices") or {}
             for cfg in cfgs:
                 rc = cfg["regionCode"]
@@ -139,7 +140,7 @@ def play_app(ptok, slug, pkg, apply):
                                 "try_before": try_before, "try_standard": try_after})
         rec["diff_regions"] += diffs
         if apply and diffs:
-            rv = sub.get("regionsVersion")
+            rv = conv_rv or sub.get("regionsVersion")
             sub_reqs.append({"subscription": nd, "updateMask": "basePlans",
                              "regionsVersion": rv, "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"})
     for p in otps:
@@ -246,16 +247,22 @@ def apple_sub(tok, sub, apply):
     rec["try_before"] = (points.get(cur.get("TUR"), {}) or {}).get("customerPrice")
     rec["try_standard"] = (eq_attrs.get("TUR") or {}).get("customerPrice") or rec["try_before"]
     if apply and diffs:
-        # Re-post USA point without territory: Apple re-equalizes all
-        # available territories (fleet-proven, store_fix_products).
-        st, d = http("POST", f"{ASC}/v1/subscriptionPrices", tok, {"data": {
-            "type": "subscriptionPrices", "attributes": {"preserveCurrentPrice": False},
-            "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
-                              "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": usa_ppid}}}}})
-        rec["post_status"] = st
-        if st >= 300:
-            rec["failure"] = f"post {st} {json.dumps(d)[:300]}"
-        else:
+        # Post equalized point per differing territory only (approved subs
+        # reject initial-price recreation; per-territory is fleet-proven).
+        ok = 0; fails = []
+        for t in diffs:
+            st, d = http("POST", f"{ASC}/v1/subscriptionPrices", tok, {"data": {
+                "type": "subscriptionPrices", "attributes": {"preserveCurrentPrice": False},
+                "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
+                                  "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": target[t]}},
+                                  "territory": {"data": {"type": "territories", "id": t}}}}})
+            if st < 300: ok += 1
+            else: fails.append(f"{t} {st} {json.dumps(d)[:200]}")
+            if "api.appstoreconnect.apple.com" in STOPPED: break
+            time.sleep(0.35)
+        rec["post_ok"] = ok; rec["post_total"] = len(diffs)
+        if fails: rec["failure"] = "; ".join(fails[:3])
+        if ok:
             rec["changed"] = True
             time.sleep(1)
             rb = apple_sub(tok, sub, False)
