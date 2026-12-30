@@ -1,0 +1,33 @@
+name: ykstytdeneme extra store screens (settings + mistakes)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Capture settings and mistakes in every language
+        run: |
+          set -o pipefail
+          for LANG in tr en ar; do
+            flutter test test/extra_shots_test.dart --dart-define=SHOT_LANG=$LANG 2>&1 | tee /tmp/extra_$LANG.log
+            grep -q "extra shots: lang=$LANG frames=2" /tmp/extra_$LANG.log
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ykstytdeneme-extra-screens
+          path: |
+            test/screenshots/tr/11_settings.png
+            test/screenshots/tr/12_mistakes.png
+            test/screenshots/en/11_settings.png
+            test/screenshots/en/12_mistakes.png
+            test/screenshots/ar/11_settings.png
+            test/screenshots/ar/12_mistakes.png
