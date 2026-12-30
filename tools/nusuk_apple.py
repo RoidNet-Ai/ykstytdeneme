@@ -1078,8 +1078,10 @@ def submit(app):
     if blockers:
         print('SUBMIT_REFUSED blockers=', blockers)
         return 1
-    items = [('appStoreVersion', target['id'], VERSION),
-             ('inAppPurchaseVersion', ivs[0]['id'], IAP_PRODUCT_ID)]
+    items = [('appStoreVersion', target['id'], VERSION)]
+    if ivs:
+        items.append(('inAppPurchaseVersion', ivs[0]['id'],
+                      IAP_PRODUCT_ID))
     subs = submissions(app)
     drafts = [s for s in subs
               if s['attributes'].get('state') == 'READY_FOR_REVIEW']
