@@ -21,473 +21,195 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
           cat > /tmp/probe.py <<'PY'
-          import collections, csv, gzip, io, json, os, time, urllib.parse, zipfile
-          from datetime import date, timedelta, datetime, timezone
+          import collections, csv, io, json, os, time, urllib.parse, zipfile
+          from datetime import date, timedelta
           import requests
-
-          APPS = [
-           ("islamicwallpapers","com.roidnet.islamicwallpapers"),
-           ("phonewallpaper","com.roidnet.phonewallpaper"),
-           ("pinkwallpaper","com.roidnet.pinkwallpaper"),
-           ("luxury.hearts.wallpapers","com.roidnet.luxury.hearts.wallpapers"),
-           ("rose.flower.wallpapers","com.roidnet.rose.flower.wallpapers"),
-           ("wallpapers.backgrounds.offline","com.roidnet.wallpapers.backgrounds.offline"),
-           ("wallpapers.letters.backgrounds","com.roidnet.wallpapers.letters.backgrounds"),
-          ]
-          PKGS = {p:s for s,p in APPS}
-          def out(section, obj):
-              print("RESULT", section, json.dumps(obj, ensure_ascii=False, default=str), flush=True)
-          def safe(section, fn):
-              try: fn()
-              except Exception as e: out(section+"_ERROR", {"type":type(e).__name__,"msg":str(e)[:300]})
+          APPS=[("islamicwallpapers","com.roidnet.islamicwallpapers"),("phonewallpaper","com.roidnet.phonewallpaper"),("pinkwallpaper","com.roidnet.pinkwallpaper"),("luxury.hearts.wallpapers","com.roidnet.luxury.hearts.wallpapers"),("rose.flower.wallpapers","com.roidnet.rose.flower.wallpapers"),("wallpapers.backgrounds.offline","com.roidnet.wallpapers.backgrounds.offline"),("wallpapers.letters.backgrounds","com.roidnet.wallpapers.letters.backgrounds")]
+          PKGS={p:s for s,p in APPS}
+          def out(s,o): print("RESULT",s,json.dumps(o,ensure_ascii=False,default=str),flush=True)
           def num(v):
               try: return float(str(v).replace(",",""))
               except Exception: return 0.0
-          def agg_windows(series):
-              # series: dict date->value ; returns last7/last28 by latest available date
+          def agg(series):
               if not series: return {}
-              days=sorted(series); latest=days[-1]
-              r={"latest_day":str(latest),"days_available":len(days)}
+              days=sorted(series); latest=days[-1]; r={"latest_day":str(latest)}
               for n in (7,28):
-                  sel=[d for d in days if latest-timedelta(days=n-1) <= d <= latest]
-                  tot=sum(series[d] for d in sel)
-                  r[f"last{n}"]={"from":str(min(sel)),"to":str(max(sel)),"days":len(sel),"total":round(tot,2),"per_day":round(tot/len(sel),2) if sel else None}
-              r["daily_last14"]={str(d):round(series[d],2) for d in days[-14:]}
+                  sel=[d for d in days if latest-timedelta(days=n-1)<=d<=latest]; tot=sum(series[d] for d in sel)
+                  r[f"last{n}"]={"from":str(min(sel)),"to":str(max(sel)),"total":round(tot,2),"per_day":round(tot/len(sel),2)}
+              r["daily_last7"]={str(d):series[d] for d in days[-7:]}
               return r
-
-          # ---------- Google auth helpers ----------
           from google.oauth2 import service_account
           from google.auth.transport.requests import Request as GReq
-          def gtoken(raw, scope):
-              creds=service_account.Credentials.from_service_account_info(json.loads(raw), scopes=[scope])
-              creds.refresh(GReq()); return creds.token
-          SA_FIREBASE=os.environ.get("PLAY_SA_FIREBASE") or ""
-          SA_PLAY=os.environ.get("PLAY_SA_JSON") or ""
-
-          # ---------- Play Publisher API ----------
-          def play_publisher():
-              tok=None; used=None
-              for label,raw in [("FIREBASE_SA_JSON",SA_FIREBASE),("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON",SA_PLAY)]:
-                  if not raw: continue
-                  try:
-                      t=gtoken(raw,"https://www.googleapis.com/auth/androidpublisher")
-                      r=requests.get("https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.roidnet.islamicwallpapers/subscriptions",headers={"Authorization":"Bearer "+t},timeout=60)
-                      out("play_publisher_auth",{"sa":label,"probe_status":r.status_code})
-                      if r.status_code==200: tok,used=t,label; break
-                  except Exception as e: out("play_publisher_auth",{"sa":label,"error":str(e)[:200]})
-              if not tok: return
-              H={"Authorization":"Bearer "+tok}
-              for slug,pkg in APPS:
-                  B=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}"
-                  info={"slug":slug,"pkg":pkg,"sa":used}
-                  r=requests.post(B+"/edits",headers=H,json={},timeout=60); info["edit_status"]=r.status_code
-                  if r.status_code==200:
-                      eid=r.json()["id"]
-                      try:
-                          tr=requests.get(f"{B}/edits/{eid}/tracks",headers=H,timeout=60)
-                          info["tracks_status"]=tr.status_code; info["tracks"]=[]
-                          for t in tr.json().get("tracks",[]):
-                              rels=[]
-                              for rel in t.get("releases",[]):
-                                  ct=rel.get("countryTargeting") or {}
-                                  rels.append({"name":rel.get("name"),"status":rel.get("status"),"versionCodes":rel.get("versionCodes"),"userFraction":rel.get("userFraction"),"countries":ct.get("countries"),"includeRestOfWorld":ct.get("includeRestOfWorld")})
-                              info["tracks"].append({"track":t.get("track"),"releases":rels})
-                          li=requests.get(f"{B}/edits/{eid}/listings",headers=H,timeout=60)
-                          info["listings_status"]=li.status_code
-                          info["listings"]=[{"language":x.get("language"),"title":x.get("title"),"short_len":len(x.get("shortDescription") or ""),"full_len":len(x.get("fullDescription") or "")} for x in li.json().get("listings",[])]
-                          de=requests.get(f"{B}/edits/{eid}/details",headers=H,timeout=60)
-                          info["details_status"]=de.status_code
-                          if de.status_code==200:
-                              d=de.json(); info["details"]={"defaultLanguage":d.get("defaultLanguage"),"contactEmail":d.get("contactEmail"),"contactWebsite":d.get("contactWebsite"),"contactPhone_present":bool(d.get("contactPhone"))}
-                      finally:
-                          dr=requests.delete(f"{B}/edits/{eid}",headers=H,timeout=60); info["edit_delete_status"]=dr.status_code
-                  # products
-                  r=requests.get(B+"/subscriptions",headers=H,timeout=60); info["subs_status"]=r.status_code; info["subs"]=[]
-                  for s in (r.json().get("subscriptions",[]) if r.status_code==200 else []):
-                      bps=[]
-                      for bp in s.get("basePlans",[]):
-                          regs=bp.get("regionalConfigs",[]) or []
-                          us=[x for x in regs if x.get("regionCode")=="US"]
-                          price=None
-                          if us and us[0].get("price"):
-                              p=us[0]["price"]; price=f"{p.get('currencyCode')} {int(p.get('units') or 0)+int(p.get('nanos') or 0)/1e9:.2f}"
-                          bps.append({"basePlanId":bp.get("basePlanId"),"state":bp.get("state"),"regions":len(regs),"us_price":price,"billingPeriod":(bp.get("autoRenewingBasePlanType") or {}).get("billingPeriod") or (bp.get("prepaidBasePlanType") or {}).get("billingPeriod")})
-                      info["subs"].append({"productId":s.get("productId"),"basePlans":bps})
-                  r=requests.get(B+"/oneTimeProducts",headers=H,timeout=60); info["otp_status"]=r.status_code; info["oneTimeProducts"]=[]
-                  for s in (r.json().get("oneTimeProducts",[]) if r.status_code==200 else []):
-                      opts=[]
-                      for o in s.get("purchaseOptions",[]):
-                          regs=o.get("regionalPricingAndAvailabilityConfigs",[]) or []
-                          us=[x for x in regs if x.get("regionCode")=="US"]
-                          price=None
-                          if us and us[0].get("price"):
-                              p=us[0]["price"]; price=f"{p.get('currencyCode')} {int(p.get('units') or 0)+int(p.get('nanos') or 0)/1e9:.2f}"
-                          opts.append({"purchaseOptionId":o.get("purchaseOptionId"),"state":o.get("state"),"regions":len(regs),"us_price":price})
-                      info["oneTimeProducts"].append({"productId":s.get("productId"),"purchaseOptions":opts})
-                  # reviews (recent only, no aggregate endpoint)
-                  r=requests.get(B+"/reviews",headers=H,params={"maxResults":100},timeout=60)
-                  info["reviews_status"]=r.status_code
-                  if r.status_code==200:
-                      revs=r.json().get("reviews",[])
-                      stars=[]
-                      for rv in revs:
-                          for c in rv.get("comments",[]):
-                              uc=c.get("userComment") or {}
-                              if uc.get("starRating"): stars.append(uc["starRating"])
-                      info["reviews_recent100"]={"returned":len(revs),"star_count":len(stars),"avg_star":round(sum(stars)/len(stars),2) if stars else None,"dist":dict(collections.Counter(stars)),"has_next_page":bool((r.json().get("tokenPagination") or {}).get("nextPageToken"))}
-                  out("play_app",info)
-          safe("play_publisher",play_publisher)
-
-          # ---------- Play reports bucket: installs / ratings / country / sales ----------
-          def bucket_token():
-              for label,raw in [("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON",SA_PLAY),("FIREBASE_SA_JSON",SA_FIREBASE)]:
-                  if not raw: continue
-                  try:
-                      t=gtoken(raw,"https://www.googleapis.com/auth/devstorage.read_only")
-                      return label,t
-                  except Exception as e: out("bucket_auth",{"sa":label,"error":str(e)[:200]})
-              return None,None
-          BUCKETS=[]
-          for b in [os.environ.get("PLAY_REPORTS_BUCKET"),"pubsite_prod_4902784816999063741","pubsite_prod_7938101893388220242"]:
-              if b and b not in BUCKETS: BUCKETS.append(b)
-          def bucket_list(H,bucket,prefix):
-              r=requests.get(f"https://storage.googleapis.com/storage/v1/b/{bucket}/o",headers=H,params={"prefix":prefix,"maxResults":1000},timeout=120)
-              if r.status_code!=200: return r.status_code,[]
-              return 200,r.json().get("items",[])
-          def bucket_get(H,bucket,name):
-              r=requests.get(f"https://storage.googleapis.com/storage/v1/b/{bucket}/o/{urllib.parse.quote(name,safe='')}?alt=media",headers=H,timeout=180)
-              return r
-          def decode_csv(content):
+          def gtoken(raw,scope):
+              c=service_account.Credentials.from_service_account_info(json.loads(raw),scopes=[scope]); c.refresh(GReq()); return c.token
+          BUCKETS=["pubsite_prod_4902784816999063741","pubsite_prod_7938101893388220242"]
+          def blist(H,b,prefix,delimiter=None):
+              params={"prefix":prefix,"maxResults":1000}
+              if delimiter: params["delimiter"]=delimiter
+              r=requests.get(f"https://storage.googleapis.com/storage/v1/b/{b}/o",headers=H,params=params,timeout=120)
+              return r.status_code,(r.json() if r.status_code==200 else {})
+          def bget(H,b,name):
+              return requests.get(f"https://storage.googleapis.com/storage/v1/b/{b}/o/{urllib.parse.quote(name,safe='')}?alt=media",headers=H,timeout=180)
+          def dec(content):
               for enc in ("utf-16","utf-8-sig","utf-8"):
                   try:
-                      text=content.decode(enc)
-                      if "," in text[:2000]: return text
+                      t=content.decode(enc)
+                      if "," in t[:2000]: return t
                   except Exception: pass
               return content.decode("utf-8","replace")
-          def play_bucket():
-              label,tok=bucket_token(); out("bucket_auth",{"sa":label,"buckets":BUCKETS})
-              if not tok: return
-              H={"Authorization":"Bearer "+tok}
-              working=None
-              for bucket in BUCKETS:
-                  st,items=bucket_list(H,bucket,"stats/installs/installs_com.roidnet.islamicwallpapers_2026")
-                  out("bucket_probe",{"bucket":bucket,"status":st,"items":len(items),"files":[i["name"] for i in items][-6:]})
-                  if st==200 and items: working=bucket; break
-              if not working: return
-              for slug,pkg in APPS:
-                  info={"slug":slug,"pkg":pkg}
-                  for kind in ("installs","ratings"):
-                      st,items=bucket_list(H,working,f"stats/{kind}/{kind}_{pkg}_2026")
-                      info[kind+"_files"]=[i["name"].split("/")[-1] for i in items]
-                      rows_all=[]
-                      for it in items:
-                          name=it["name"]
-                          if not name.endswith("_overview.csv"): continue
-                          if not any(m in name for m in ("_202611_","_202612_")): continue
-                          r=bucket_get(H,working,name)
-                          if r.status_code!=200: continue
-                          rows_all+=list(csv.DictReader(io.StringIO(decode_csv(r.content))))
-                      if kind=="installs" and rows_all:
-                          def series(col):
-                              s={}
-                              for row in rows_all:
-                                  try: d=date.fromisoformat((row.get("Date") or "")[:10])
-                                  except Exception: continue
-                                  s[d]=num(row.get(col))
-                              return s
-                          info["cols"]=list(rows_all[0].keys())
-                          info["device_installs"]=agg_windows(series("Daily Device Installs"))
-                          info["user_installs"]=agg_windows(series("Daily User Installs"))
-                          info["device_uninstalls"]=agg_windows(series("Daily Device Uninstalls"))
-                          act=series("Active Device Installs"); tot=series("Total User Installs")
-                          if act: info["active_devices_latest"]={"day":str(max(act)),"value":act[max(act)],"28d_ago_value":act.get(max(act)-timedelta(days=27))}
-                          if tot: info["total_user_installs_latest"]={"day":str(max(tot)),"value":tot[max(tot)]}
-                      if kind=="ratings" and rows_all:
-                          rows_all.sort(key=lambda x:x.get("Date") or "")
-                          info["ratings_cols"]=list(rows_all[0].keys())
-                          info["ratings_latest"]=rows_all[-1]
-                          info["ratings_28d_ago"]=rows_all[-28] if len(rows_all)>=28 else rows_all[0]
-                  # country breakdown Dec (+Nov if Dec sparse)
-                  st,items=bucket_list(H,working,f"stats/installs/installs_{pkg}_202612_country.csv")
-                  crows=[]
-                  for it in items:
-                      r=bucket_get(H,working,it["name"])
-                      if r.status_code==200: crows+=list(csv.DictReader(io.StringIO(decode_csv(r.content))))
-                  if crows:
-                      days=sorted({(x.get("Date") or "")[:10] for x in crows if x.get("Date")})
-                      latest=date.fromisoformat(days[-1]); agg=collections.Counter(); agg7=collections.Counter()
-                      for x in crows:
-                          try: d=date.fromisoformat((x.get("Date") or "")[:10])
-                          except Exception: continue
-                          if latest-timedelta(days=27) <= d <= latest: agg[x.get("Country")]+=num(x.get("Daily Device Installs"))
-                          if latest-timedelta(days=6) <= d <= latest: agg7[x.get("Country")]+=num(x.get("Daily Device Installs"))
-                      info["country_latest_day"]=str(latest)
-                      info["top_countries_28d"]=agg.most_common(10)
-                      info["top_countries_7d"]=agg7.most_common(5)
-                      info["countries_with_installs_28d"]=len([k for k,v in agg.items() if v>0])
-                  out("play_bucket_app",info)
-              # sales reports (revenue) Nov+Dec 2026
-              st,items=bucket_list(H,working,"sales/")
-              out("bucket_sales_list",{"status":st,"files":[i["name"] for i in items][-8:]})
-              for it in items:
-                  name=it["name"]
-                  if not any(m in name for m in ("202611","202612")): continue
-                  r=bucket_get(H,working,name)
-                  out("bucket_sales_file",{"name":name,"status":r.status_code,"bytes":len(r.content)})
-                  if r.status_code!=200: continue
-                  try: z=zipfile.ZipFile(io.BytesIO(r.content))
-                  except Exception as e: out("bucket_sales_file",{"name":name,"zip_error":str(e)[:150]}); continue
-                  for member in z.namelist():
-                      if not member.lower().endswith(".csv"): continue
-                      text=z.read(member).decode("utf-8-sig","replace")
-                      rows=list(csv.DictReader(io.StringIO(text)))
-                      if not rows: continue
-                      cols=list(rows[0].keys())
-                      per={}
-                      for row in rows:
-                          pkg=(row.get("Package ID") or "").strip()
-                          if pkg not in PKGS: continue
-                          slug=PKGS[pkg]
-                          amt=num(row.get("Charged Amount") or row.get("Item Price"))
-                          cur=(row.get("Currency of Proceeds") or row.get("Currency of Sale") or row.get("Buyer Currency") or "?").strip()
-                          status=(row.get("Financial Status") or "").strip().lower()
-                          d=per.setdefault(slug,{"tx":0,"by_currency":{},"by_product":{},"refunds":0,"dates":[]})
-                          if status in ("charge refunded","chargeback","cancelled","canceled"):
-                              d["refunds"]+=1; continue
-                          d["tx"]+=1; d["by_currency"][cur]=round(d["by_currency"].get(cur,0)+amt,2)
-                          prod=(row.get("Product ID") or row.get("Product Title") or "?").strip()
-                          d["by_product"][prod]=d["by_product"].get(prod,0)+1
-                          if row.get("Charged Date"): d["dates"].append(row["Charged Date"][:10])
-                      for slug,d in per.items():
-                          if d["dates"]: d["date_range"]=[min(d["dates"]),max(d["dates"])]; del d["dates"]
-                      out("play_sales",{"file":name,"member":member,"cols":cols,"total_rows":len(rows),"wallpaper":per})
-              st,items=bucket_list(H,working,"earnings/")
-              out("bucket_earnings_list",{"status":st,"files":[i["name"] for i in items][-6:]})
-          safe("play_bucket",play_bucket)
-
-          # ---------- Play Developer Reporting API (vitals; installs/retention?) ----------
-          def play_reporting():
-              label=None; tok=None
-              for lab,raw in [("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON",SA_PLAY),("FIREBASE_SA_JSON",SA_FIREBASE)]:
+          def main_bucket():
+              for label,raw in [("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON",os.environ.get("PLAY_SA_JSON")),("FIREBASE_SA_JSON",os.environ.get("PLAY_SA_FIREBASE"))]:
                   if not raw: continue
-                  try: tok=gtoken(raw,"https://www.googleapis.com/auth/playdeveloperreporting"); label=lab; break
-                  except Exception as e: out("reporting_auth",{"sa":lab,"error":str(e)[:200]})
-              out("reporting_auth",{"sa":label})
-              if not tok: return
-              H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
-              BASE="https://playdeveloperreporting.googleapis.com/v1beta1"
-              # document that no installs metric set exists
-              for ms in ("installsMetricSet","retentionMetricSet","ratingsMetricSet"):
-                  r=requests.get(f"{BASE}/apps/com.roidnet.islamicwallpapers/{ms}",headers=H,timeout=60)
-                  out("reporting_metricset_probe",{"metricSet":ms,"status":r.status_code,"body":r.text[:250]})
-              for slug,pkg in APPS:
-                  info={"slug":slug}
-                  for ms,metrics in [("crashRateMetricSet",["crashRate","userPerceivedCrashRate","distinctUsers"]),("anrRateMetricSet",["anrRate","userPerceivedAnrRate","distinctUsers"])]:
-                      r=requests.get(f"{BASE}/apps/{pkg}/{ms}",headers=H,timeout=60)
-                      entry={"describe_status":r.status_code}
-                      fresh={}
-                      if r.status_code==200:
-                          fresh=r.json().get("freshnessInfo") or {}; entry["freshness"]=fresh
-                          entry["supported_metrics"]=r.json().get("supportedMetrics")
-                          entry["supported_dimensions"]=r.json().get("supportedDimensions")
-                      # query window ending at freshness latestEndTime if present else 2026-12-28
-                      end=date(2026,12,28)
-                      try:
-                          le=(fresh.get("latestEndTime") or {})
-                          if le.get("year"): end=date(le["year"],le["month"],le["day"])
-                      except Exception: pass
-                      start=end-timedelta(days=34)
-                      body={"timelineSpec":{"aggregationPeriod":"DAILY","startTime":{"year":start.year,"month":start.month,"day":start.day},"endTime":{"year":end.year,"month":end.month,"day":end.day}},"metrics":metrics,"pageSize":100}
-                      q=requests.post(f"{BASE}/apps/{pkg}/{ms}:query",headers=H,json=body,timeout=60)
-                      entry["query_status"]=q.status_code; entry["window"]=[str(start),str(end)]
-                      if q.status_code==200:
-                          rows=q.json().get("rows",[]); entry["rows"]=len(rows)
-                          users={}; rates={}
-                          for row in rows:
-                              st_=(row.get("startTime") or {})
-                              try: d=date(st_["year"],st_["month"],st_["day"])
-                              except Exception: continue
-                              mv={m.get("metric"):m.get("decimalValue",{}).get("value") if isinstance(m.get("decimalValue"),dict) else m.get("decimalValue") for m in row.get("metrics",[])}
-                              # metric values may be int64Value/decimalValue
-                              mv2={}
-                              for m in row.get("metrics",[]):
-                                  v=m.get("int64Value")
-                                  if v is None and isinstance(m.get("decimalValue"),dict): v=m["decimalValue"].get("value")
-                                  mv2[m.get("metric")]=num(v)
-                              if "distinctUsers" in mv2: users[d]=mv2["distinctUsers"]
-                              rk=metrics[1]
-                              if rk in mv2: rates[d]=mv2[rk]
-                          entry["distinct_users"]=agg_windows(users)
-                          if rates:
-                              vals=[rates[d] for d in sorted(rates)[-28:]]
-                              entry[metrics[1]+"_avg_last28"]=round(sum(vals)/len(vals),6) if vals else None
-                              entry[metrics[1]+"_latest"]=rates[max(rates)]
-                      else:
-                          entry["query_error"]=q.text[:300]
-                      info[ms]=entry
-                  out("play_reporting_app",info)
-          safe("play_reporting",play_reporting)
-
-          # ---------- Apple ASC ----------
+                  try:
+                      tok=gtoken(raw,"https://www.googleapis.com/auth/devstorage.read_only"); H={"Authorization":"Bearer "+tok}
+                  except Exception as e:
+                      out("auth",{"sa":label,"error":str(e)[:200]}); continue
+                  out("auth",{"sa":label})
+                  for bucket in BUCKETS:
+                      st,d=blist(H,bucket,"stats/",delimiter="/")
+                      out("bucket_stats_prefixes",{"bucket":bucket,"status":st,"prefixes":d.get("prefixes"),"items":len(d.get("items",[]))})
+                      st,d=blist(H,bucket,"",delimiter="/")
+                      out("bucket_top_prefixes",{"bucket":bucket,"status":st,"prefixes":d.get("prefixes")})
+                  for slug,pkg in APPS:
+                      for bucket in BUCKETS:
+                          st,d=blist(H,bucket,f"stats/installs/installs_{pkg}_202612")
+                          items=d.get("items",[])
+                          if st!=200 or not items:
+                              out("bucket_app_probe",{"slug":slug,"bucket":bucket,"status":st,"items":len(items)}); continue
+                          info={"slug":slug,"bucket":bucket,"files":[i["name"].split("/")[-1] for i in items]}
+                          # overview Nov+Dec
+                          rows=[]
+                          for mon in ("202611","202612"):
+                              r=bget(H,bucket,f"stats/installs/installs_{pkg}_{mon}_overview.csv")
+                              if r.status_code==200: rows+=list(csv.DictReader(io.StringIO(dec(r.content))))
+                          if rows:
+                              rows.sort(key=lambda x:x.get("Date") or "")
+                              info["overview_last_row"]=rows[-1]
+                              def series(col):
+                                  s={}
+                                  for row in rows:
+                                      try: dd=date.fromisoformat((row.get("Date") or "")[:10])
+                                      except Exception: continue
+                                      if (row.get(col) or "").strip()!="": s[dd]=num(row.get(col))
+                                  return s
+                              for col in ("Daily Device Installs","Daily User Installs","Daily Device Uninstalls","Daily User Uninstalls","Install events","Uninstall events","Update events","Daily Device Upgrades"):
+                                  info[col]=agg(series(col))
+                              act=series("Active Device Installs"); tot=series("Total User Installs")
+                              if act: info["active_latest"]={"day":str(max(act)),"value":act[max(act)],"28d_ago":act.get(max(act)-timedelta(days=27))}
+                              if tot: info["total_user_latest"]={"day":str(max(tot)),"value":tot[max(tot)]}
+                          # ratings overview
+                          rrows=[]
+                          for mon in ("202611","202612"):
+                              r=bget(H,bucket,f"stats/ratings/ratings_{pkg}_{mon}_overview.csv")
+                              if r.status_code==200: rrows+=list(csv.DictReader(io.StringIO(dec(r.content))))
+                          if rrows:
+                              rrows.sort(key=lambda x:x.get("Date") or ""); info["ratings_latest"]=rrows[-1]; info["ratings_28d_ago"]=rrows[-28] if len(rrows)>=28 else rrows[0]
+                          # country + language Dec
+                          for dim,key in (("country","Country"),("language","Language")):
+                              r=bget(H,bucket,f"stats/installs/installs_{pkg}_202612_{dim}.csv")
+                              if r.status_code!=200: continue
+                              crows=list(csv.DictReader(io.StringIO(dec(r.content))))
+                              if not crows: continue
+                              days=sorted({(x.get("Date") or "")[:10] for x in crows if x.get("Date")})
+                              latest=date.fromisoformat(days[-1]); a28=collections.Counter(); a7=collections.Counter()
+                              for x in crows:
+                                  try: dd=date.fromisoformat((x.get("Date") or "")[:10])
+                                  except Exception: continue
+                                  if latest-timedelta(days=27)<=dd<=latest: a28[x.get(key)]+=num(x.get("Daily Device Installs"))
+                                  if latest-timedelta(days=6)<=dd<=latest: a7[x.get(key)]+=num(x.get("Daily Device Installs"))
+                              info[dim]={"latest_day":str(latest),"distinct_28d":len([k for k,v in a28.items() if v>0]),"top28":a28.most_common(10),"top7":a7.most_common(5)}
+                          out("bucket_app",info)
+                  # sales both buckets, correct columns
+                  for bucket in BUCKETS:
+                      st,d=blist(H,bucket,"sales/")
+                      out("sales_list",{"bucket":bucket,"status":st,"files":[i["name"] for i in d.get("items",[])][-4:]})
+                      for it in d.get("items",[]):
+                          name=it["name"]
+                          if not any(m in name for m in ("202611","202612")): continue
+                          r=bget(H,bucket,name)
+                          if r.status_code!=200: out("sales_file",{"bucket":bucket,"name":name,"status":r.status_code}); continue
+                          try: z=zipfile.ZipFile(io.BytesIO(r.content))
+                          except Exception as e: out("sales_file",{"bucket":bucket,"name":name,"zip_error":str(e)[:120]}); continue
+                          for member in z.namelist():
+                              if not member.lower().endswith(".csv"): continue
+                              rows=list(csv.DictReader(io.StringIO(z.read(member).decode("utf-8-sig","replace"))))
+                              per={}
+                              for row in rows:
+                                  pkg=(row.get("Package ID") or "").strip()
+                                  if pkg not in PKGS: continue
+                                  slug=PKGS[pkg]; dd=per.setdefault(slug,{"tx":0,"refunds":0,"by_currency":{},"by_sku":{},"dates":[]})
+                                  if (row.get("Financial Status") or "").strip().lower() in ("charge refunded","chargeback","cancelled","canceled"):
+                                      dd["refunds"]+=1; continue
+                                  dd["tx"]+=1
+                                  cur=(row.get("Currency of Sale") or "?").strip()
+                                  dd["by_currency"][cur]=round(dd["by_currency"].get(cur,0)+num(row.get("Charged Amount")),2)
+                                  sku=(row.get("SKU ID") or "?").strip(); dd["by_sku"][sku]=dd["by_sku"].get(sku,0)+1
+                                  if row.get("Order Charged Date"): dd["dates"].append(row["Order Charged Date"][:10])
+                              for slug,dd in per.items():
+                                  if dd["dates"]: dd["date_range"]=[min(dd["dates"]),max(dd["dates"])]; del dd["dates"]
+                              out("sales",{"bucket":bucket,"file":name,"total_rows":len(rows),"wallpaper":per})
+                  break
+          try: main_bucket()
+          except Exception as e: out("bucket_ERROR",{"type":type(e).__name__,"msg":str(e)[:300]})
+          # Apple availability variants + letters reporting retry
           import jwt as pyjwt
-          ASC_KEY_ID=os.environ.get("ASC_KEY_ID",""); ASC_ISSUER=os.environ.get("ASC_ISSUER_ID",""); VENDOR=os.environ.get("VENDOR","")
           def asc_tok():
               now=int(time.time())
-              return pyjwt.encode({"iss":ASC_ISSUER,"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},(os.environ.get("ASC_KEY_P8") or "").strip(),algorithm="ES256",headers={"kid":ASC_KEY_ID,"typ":"JWT"})
-          def asc_get(path,params=None):
-              r=requests.get("https://api.appstoreconnect.apple.com"+path,headers={"Authorization":"Bearer "+asc_tok()},params=params or {},timeout=90)
-              try: body=r.json()
-              except Exception: body={"raw":r.text[:300]}
-              return r.status_code,body
-          apple_ids={}
-          def apple_apps():
-              for slug,pkg in APPS:
-                  info={"slug":slug,"bundleId":pkg}
-                  st,d=asc_get("/v1/apps",{"filter[bundleId]":pkg,"fields[apps]":"name,bundleId,primaryLocale,sku"})
-                  info["apps_status"]=st
-                  data=d.get("data",[]) if isinstance(d,dict) else []
-                  if not data:
-                      info["error"]=str(d)[:300]; out("apple_app",info); continue
-                  app=data[0]; aid=app["id"]; apple_ids[aid]=slug
-                  info["apple_id"]=aid; info["attributes"]=app.get("attributes")
-                  st,d=asc_get(f"/v1/apps/{aid}/appStoreVersions",{"limit":10,"fields[appStoreVersions]":"versionString,appStoreState,appVersionState,releaseType,createdDate,platform"})
-                  info["versions_status"]=st
-                  vers=[{"id":v["id"],**v.get("attributes",{})} for v in d.get("data",[])] if st==200 else []
-                  info["versions"]=vers
-                  live=[v for v in vers if v.get("appStoreState")=="READY_FOR_SALE" or v.get("appVersionState")=="READY_FOR_SALE"]
-                  info["live_version"]=live[0] if live else None
-                  st,d=asc_get(f"/v1/apps/{aid}/appInfos",{"limit":5})
-                  info["appInfos_status"]=st; info["localizations"]=[]
-                  for ai in (d.get("data",[]) if st==200 else []):
-                      st2,d2=asc_get(f"/v1/appInfos/{ai['id']}/appInfoLocalizations",{"limit":50,"fields[appInfoLocalizations]":"locale,name,subtitle"})
-                      for loc in (d2.get("data",[]) if st2==200 else []):
-                          info["localizations"].append({"appInfoState":ai.get("attributes",{}).get("appStoreState"),**loc.get("attributes",{})})
-                  if live:
-                      st,d=asc_get(f"/v1/appStoreVersions/{live[0]['id']}/appStoreVersionLocalizations",{"limit":50,"fields[appStoreVersionLocalizations]":"locale,description,keywords,promotionalText,supportUrl,marketingUrl"})
-                      info["live_version_localizations_status"]=st
-                      info["live_version_localizations"]=[{"locale":x.get("attributes",{}).get("locale"),"desc_len":len(x.get("attributes",{}).get("description") or ""),"keywords":x.get("attributes",{}).get("keywords"),"promo_len":len(x.get("attributes",{}).get("promotionalText") or "")} for x in (d.get("data",[]) if st==200 else [])]
-                  st,d=asc_get(f"/v1/apps/{aid}/appAvailabilityV2",{"include":"territoryAvailabilities","limit[territoryAvailabilities]":200})
-                  info["availability_status"]=st
-                  if st==200:
-                      terr=[x for x in d.get("included",[]) if x.get("type")=="territoryAvailabilities"]
-                      info["territories_total"]=len(terr)
-                      info["territories_available"]=len([x for x in terr if x.get("attributes",{}).get("available")])
-                      info["territories_unavailable"]=[(x.get("relationships",{}).get("territory",{}).get("data") or {}).get("id") for x in terr if not x.get("attributes",{}).get("available")][:20]
-                  # IAPs
-                  st,d=asc_get(f"/v1/apps/{aid}/inAppPurchasesV2",{"limit":50,"fields[inAppPurchases]":"name,productId,state,inAppPurchaseType"})
-                  info["iap_status"]=st; info["iaps"]=[]
-                  for iap in (d.get("data",[]) if st==200 else []):
-                      entry={"id":iap["id"],**iap.get("attributes",{})}
-                      st2,d2=asc_get(f"/v2/inAppPurchases/{iap['id']}/iapPriceSchedule",{"include":"manualPrices,automaticPrices,manualPrices.inAppPurchasePricePoint,automaticPrices.inAppPurchasePricePoint","limit[manualPrices]":200,"limit[automaticPrices]":200})
-                      entry["price_schedule_status"]=st2
-                      if st2==200:
-                          pts={x["id"]:x.get("attributes",{}) for x in d2.get("included",[]) if x.get("type")=="inAppPurchasePricePoints"}
-                          prices=[]
-                          for x in d2.get("included",[]):
-                              if x.get("type")!="inAppPurchasePrices": continue
-                              rel=(x.get("relationships",{}).get("inAppPurchasePricePoint",{}).get("data") or {}).get("id")
-                              terr=(x.get("relationships",{}).get("territory",{}).get("data") or {}).get("id")
-                              pa=pts.get(rel,{})
-                              prices.append({"territory":terr,"customerPrice":pa.get("customerPrice"),"proceeds":pa.get("proceeds")})
-                          entry["price_territories"]=len(prices)
-                          entry["us_price"]=[p for p in prices if p["territory"]=="USA"]
-                      info["iaps"].append(entry)
-                  # subscriptions
-                  st,d=asc_get(f"/v1/apps/{aid}/subscriptionGroups",{"limit":20})
-                  info["sub_groups_status"]=st; info["subscriptions"]=[]
-                  for g in (d.get("data",[]) if st==200 else []):
-                      st2,d2=asc_get(f"/v1/subscriptionGroups/{g['id']}/subscriptions",{"limit":50,"fields[subscriptions]":"name,productId,state,subscriptionPeriod"})
-                      for s in (d2.get("data",[]) if st2==200 else []):
-                          entry={"group":g.get("attributes",{}).get("referenceName"),"id":s["id"],**s.get("attributes",{})}
-                          st3,d3=asc_get(f"/v1/subscriptions/{s['id']}/prices",{"include":"subscriptionPricePoint,territory","limit":200})
-                          entry["prices_status"]=st3
-                          if st3==200:
-                              pts={x["id"]:x.get("attributes",{}) for x in d3.get("included",[]) if x.get("type")=="subscriptionPricePoints"}
-                              us=[]
-                              for x in d3.get("data",[]):
-                                  terr=(x.get("relationships",{}).get("territory",{}).get("data") or {}).get("id")
-                                  rel=(x.get("relationships",{}).get("subscriptionPricePoint",{}).get("data") or {}).get("id")
-                                  if terr=="USA": us.append({"customerPrice":pts.get(rel,{}).get("customerPrice"),"proceeds":pts.get(rel,{}).get("proceeds"),"startDate":x.get("attributes",{}).get("startDate")})
-                              entry["price_territories"]=len(d3.get("data",[])); entry["us_prices"]=us
-                          info["subscriptions"].append(entry)
-                  # reviews recent (no aggregate rating endpoint)
-                  st,d=asc_get(f"/v1/apps/{aid}/customerReviews",{"limit":200,"sort":"-createdDate","fields[customerReviews]":"rating,createdDate,territory,title"})
-                  info["reviews_status"]=st
-                  if st==200:
-                      revs=[x.get("attributes",{}) for x in d.get("data",[])]
-                      ratings=[x["rating"] for x in revs if x.get("rating")]
-                      info["reviews_recent200"]={"returned":len(revs),"avg_rating":round(sum(ratings)/len(ratings),2) if ratings else None,"dist":dict(collections.Counter(ratings)),"latest":revs[0].get("createdDate") if revs else None,"oldest_returned":revs[-1].get("createdDate") if revs else None,"has_next":bool((d.get("links") or {}).get("next"))}
-                  out("apple_app",info)
-              out("apple_ids",apple_ids)
-          safe("apple_apps",apple_apps)
-
-          def apple_analytics_existing():
-              for aid,slug in apple_ids.items():
-                  if slug!="islamicwallpapers": continue
-                  st,d=asc_get(f"/v1/apps/{aid}/analyticsReportRequests",{"limit":10})
-                  out("apple_analytics_requests_existing",{"slug":slug,"status":st,"count":len(d.get("data",[])) if isinstance(d,dict) else None,"note":"read-only; creating a request would be a change and reports take 24-48h to generate"})
-          safe("apple_analytics",apple_analytics_existing)
-
-          def apple_sales():
-              if not apple_ids: out("apple_sales",{"error":"no apple ids"}); return
-              per_day={slug:collections.defaultdict(lambda: collections.Counter()) for slug in apple_ids.values()}
-              proceeds={slug:collections.defaultdict(float) for slug in apple_ids.values()}
-              iap_units={slug:collections.Counter() for slug in apple_ids.values()}
-              iap_proceeds={slug:collections.defaultdict(float) for slug in apple_ids.values()}
-              countries={slug:collections.Counter() for slug in apple_ids.values()}
-              country_days={}
-              statuses={}
-              day=date(2026,11,25); end=date(2026,12,29)
-              rows_by_day={}
-              while day<=end:
-                  q=urllib.parse.urlencode({"filter[frequency]":"DAILY","filter[reportDate]":str(day),"filter[reportSubType]":"SUMMARY","filter[reportType]":"SALES","filter[vendorNumber]":VENDOR})
-                  r=requests.get(f"https://api.appstoreconnect.apple.com/v1/salesReports?{q}",headers={"Authorization":"Bearer "+asc_tok(),"Accept":"application/a-gzip"},timeout=120)
-                  statuses[str(day)]=r.status_code
+              return pyjwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},(os.environ.get("ASC_KEY_P8") or "").strip(),algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          IDS={"islamicwallpapers":"6761366387","phonewallpaper":"6447482174","pinkwallpaper":"6762129447","luxury.hearts.wallpapers":"6762037962","rose.flower.wallpapers":"6762045863","wallpapers.backgrounds.offline":"6761616010","wallpapers.letters.backgrounds":"6761933198"}
+          for slug,aid in IDS.items():
+              for path,params in [(f"/v1/apps/{aid}/appAvailabilityV2",{}),(f"/v1/apps/{aid}/appAvailabilityV2",{"include":"territoryAvailabilities"})]:
+                  r=requests.get("https://api.appstoreconnect.apple.com"+path,headers={"Authorization":"Bearer "+asc_tok()},params=params,timeout=90)
+                  info={"slug":slug,"params":params,"status":r.status_code}
                   if r.status_code==200:
-                      text=gzip.decompress(r.content).decode("utf-8","replace")
-                      rows=list(csv.DictReader(io.StringIO(text),delimiter="\t"))
-                      rows_by_day[day]=rows
-                  day+=timedelta(days=1)
-              avail=sorted(rows_by_day)
-              out("apple_sales_status",{"statuses":statuses,"available_days":[str(d) for d in avail],"cols":list(rows_by_day[avail[-1]][0].keys()) if avail and rows_by_day[avail[-1]] else []})
-              if not avail: return
-              latest=avail[-1]
-              for day,rows in rows_by_day.items():
-                  for row in rows:
-                      aid=str(row.get("Apple Identifier") or "")
-                      slug=apple_ids.get(aid)
-                      # IAP rows: Apple Identifier is parent app id, SKU is product id
-                      if not slug: continue
-                      ptype=row.get("Product Type Identifier") or "?"
-                      units=num(row.get("Units")); proc=num(row.get("Developer Proceeds"))*units
-                      cur=row.get("Currency of Proceeds") or "?"
-                      per_day[slug][day][ptype]+=units
-                      if proc: proceeds[slug][(day,cur)]+=proc
-                      if ptype.startswith("IA") or ptype.startswith("FI"):
-                          iap_units[slug][row.get("SKU")]+=units
-                          iap_proceeds[slug][(row.get("SKU"),cur)]+=proc
-                      if ptype in ("1F","1T","1AY","1E","1EP","1EU") and latest-timedelta(days=27) <= day <= latest:
-                          countries[slug][row.get("Country Code")]+=units
-              for slug in apple_ids.values():
-                  info={"slug":slug,"latest_day":str(latest)}
-                  types=sorted({t for d in per_day[slug].values() for t in d})
-                  info["units_by_type"]={}
-                  for t in types:
-                      series={d:per_day[slug][d].get(t,0) for d in avail}
-                      info["units_by_type"][t]=agg_windows(series)
-                  new_series={d:sum(per_day[slug][d].get(t,0) for t in ("1F","1T","1AY","1E","1EP","1EU")) for d in avail}
-                  info["new_downloads_1F_etc"]=agg_windows(new_series)
-                  for n in (7,28):
-                      sel=[d for d in avail if latest-timedelta(days=n-1) <= d <= latest]
-                      agg=collections.Counter()
-                      for (d,cur),v in proceeds[slug].items():
-                          if d in sel: agg[cur]+=v
-                      info[f"proceeds_last{n}"]={k:round(v,2) for k,v in agg.items()}
-                  info["iap_units_35d"]=dict(iap_units[slug])
-                  info["iap_proceeds_35d"]={f"{k[0]}|{k[1]}":round(v,2) for k,v in iap_proceeds[slug].items()}
-                  info["top_countries_new_28d"]=countries[slug].most_common(10)
-                  out("apple_sales_app",info)
-          safe("apple_sales",apple_sales)
-          print("PROBE_DONE",flush=True)
+                      d=r.json(); terr=[x for x in d.get("included",[]) if x.get("type")=="territoryAvailabilities"]
+                      info["data_type"]=(d.get("data") or {}).get("type"); info["attributes"]=(d.get("data") or {}).get("attributes")
+                      info["included_territories"]=len(terr)
+                      info["available"]=len([x for x in terr if x.get("attributes",{}).get("available")])
+                      info["unavailable_ids"]=[(x.get("relationships",{}).get("territory",{}).get("data") or {}).get("id") for x in terr if not x.get("attributes",{}).get("available")][:25]
+                      # relationship link to fetch all territory availabilities
+                      rel=((d.get("data") or {}).get("relationships") or {}).get("territoryAvailabilities") or {}
+                      info["rel_links"]=rel.get("links"); info["rel_data_count"]=len(rel.get("data") or [])
+                      link=(rel.get("links") or {}).get("related")
+                      if link:
+                          url=link if link.startswith("http") else "https://api.appstoreconnect.apple.com"+link
+                          # paginate
+                          total=0; avail=0; unavail=[]; pages=0
+                          while url and pages<5:
+                              rr=requests.get(url,headers={"Authorization":"Bearer "+asc_tok()},params={"limit":200} if pages==0 else {},timeout=90)
+                              if rr.status_code!=200: info["terr_page_status"]=rr.status_code; break
+                              dd=rr.json(); items=dd.get("data",[]); total+=len(items)
+                              avail+=len([x for x in items if x.get("attributes",{}).get("available")])
+                              unavail+=[(x.get("relationships",{}).get("territory",{}).get("data") or {}).get("id") for x in items if not x.get("attributes",{}).get("available")]
+                              url=(dd.get("links") or {}).get("next"); pages+=1
+                          info["territories_total_paged"]=total; info["territories_available_paged"]=avail; info["unavailable_paged"]=unavail[:25]
+                  else:
+                      info["body"]=r.text[:400]
+                  out("apple_availability",info)
+                  if r.status_code==200: break
+          # reporting retry letters + pink
+          try:
+              tok=gtoken(os.environ["PLAY_SA_JSON"],"https://www.googleapis.com/auth/playdeveloperreporting")
+              H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+              for slug,pkg in APPS:
+                  if slug not in ("wallpapers.letters.backgrounds","pinkwallpaper"): continue
+                  for ms,metrics in [("crashRateMetricSet",["crashRate","userPerceivedCrashRate","distinctUsers"]),("anrRateMetricSet",["anrRate","userPerceivedAnrRate","distinctUsers"])]:
+                      body={"timelineSpec":{"aggregationPeriod":"DAILY","startTime":{"year":2026,"month":11,"day":24},"endTime":{"year":2026,"month":12,"day":28}},"metrics":metrics,"pageSize":100}
+                      q=requests.post(f"https://playdeveloperreporting.googleapis.com/v1beta1/apps/{pkg}/{ms}:query",headers=H,json=body,timeout=60)
+                      info={"slug":slug,"metricSet":ms,"status":q.status_code}
+                      if q.status_code==200:
+                          rows=q.json().get("rows",[]); info["rows"]=len(rows)
+                          users={}
+                          for row in rows:
+                              st_=(row.get("startTime") or {})
+                              try: dd=date(st_["year"],st_["month"],st_["day"])
+                              except Exception: continue
+                              for m in row.get("metrics",[]):
+                                  if m.get("metric")=="distinctUsers": users[dd]=num(m.get("int64Value"))
+                          info["distinct_users"]=agg(users)
+                      else: info["body"]=q.text[:300]
+                      out("reporting_retry",info)
+          except Exception as e: out("reporting_retry_ERROR",{"msg":str(e)[:300]})
+          print("PROBE2_DONE",flush=True)
           PY
           python3 /tmp/probe.py
