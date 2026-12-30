@@ -82,7 +82,7 @@ def play_one(sess,slug,pkg,apply):
     for t in tr.get("tracks",[]) if isinstance(tr,dict) else []:
         for rel in t.get("releases",[]):
             track_info.append(f"{t.get('track')}:{rel.get('status')}")
-            if rel.get("status")=="draft": draft=True
+            if rel.get("status")=="draft" and t.get("track")=="production": draft=True
     out["tracks"]=track_info
     body=dict(det); body["contactPhone"]=PHONE
     st2,det2=play_req(sess,"PATCH",f"{PB}/{pkg}/edits/{eid}/details",body)
