@@ -1,0 +1,24 @@
+name: islamicwallpapers store texts+product (omar2-audit 38)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: inspect, apply or verify
+        required: true
+        default: inspect
+        type: choice
+        options: [inspect, apply, verify]
+permissions: {contents: read}
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth
+      - env:
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/islamicwallpapers_store.py "${{ inputs.mode }}"
