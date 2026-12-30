@@ -14,7 +14,7 @@ Modes: audit (read-only diff vs standard), apply (write + read-back),
 verify (read-only, same as audit). On HTTP 429 a provider is stopped for
 the rest of the run (hard stop, no retry). Secrets from CI env, never printed.
 """
-import argparse, base64, copy, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, base64, copy, datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 EXCLUDE = {"com.roidnet.ai.math.solver.tutor.camera.exercise","com.roidnet.currency.syria.usd",
@@ -219,12 +219,15 @@ def apple_sub(tok, sub, apply):
     rows, inc, st = asc_all(tok, f"/v1/subscriptions/{sid}/prices?include=subscriptionPricePoint,territory&limit=200")
     if st >= 400: rec["failure"] = f"prices {st}"; return rec
     points = {i["id"]: i.get("attributes") or {} for i in inc if i.get("type") == "subscriptionPricePoints"}
-    cur = {}
+    cur = {}; future = {}
+    today = datetime.date.today().isoformat()
     for row in rows:
-        if (row.get("attributes") or {}).get("startDate"): continue
         ppid = (((row.get("relationships") or {}).get("subscriptionPricePoint") or {}).get("data") or {}).get("id")
         t = terr_of(row, inc)
-        if t and ppid: cur[t] = ppid
+        if not (t and ppid): continue
+        sd = (row.get("attributes") or {}).get("startDate")
+        if sd and sd > today: future[t] = ppid
+        elif not sd or sd <= today: cur[t] = ppid
     rec["price_rows"] = len(rows); rec["territories"] = len(cur)
     usa_ppid = cur.get("USA")
     if not usa_ppid:
@@ -242,7 +245,8 @@ def apple_sub(tok, sub, apply):
                 t = json.loads(base64.urlsafe_b64decode(e["id"] + pad)).get("t")
             except Exception: t = None
         if t: target[t] = e["id"]; eq_attrs[t] = e.get("attributes") or {}
-    diffs = [t for t, pp in target.items() if t in cur and cur[t] != pp]
+    diffs = [t for t, pp in target.items() if t in cur and cur[t] != pp and future.get(t) != pp]
+    rec["scheduled_standard"] = sum(1 for t, pp in target.items() if t in cur and cur[t] != pp and future.get(t) == pp)
     rec["diff_territories"] = len(diffs)
     rec["try_before"] = (points.get(cur.get("TUR"), {}) or {}).get("customerPrice")
     rec["try_standard"] = (eq_attrs.get("TUR") or {}).get("customerPrice") or rec["try_before"]
@@ -251,8 +255,9 @@ def apple_sub(tok, sub, apply):
         # reject initial-price recreation; per-territory is fleet-proven).
         ok = 0; fails = []
         for t in diffs:
+            start = (datetime.date.today() + datetime.timedelta(days=3)).isoformat()
             st, d = http("POST", f"{ASC}/v1/subscriptionPrices", tok, {"data": {
-                "type": "subscriptionPrices", "attributes": {"preserveCurrentPrice": False},
+                "type": "subscriptionPrices", "attributes": {"preserveCurrentPrice": False, "startDate": start},
                 "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sid}},
                                   "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": target[t]}},
                                   "territory": {"data": {"type": "territories", "id": t}}}}})
