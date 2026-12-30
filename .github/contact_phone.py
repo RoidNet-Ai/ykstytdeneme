@@ -8,9 +8,10 @@ Secrets from CI env only, never printed.
 import argparse, base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-PHONE = "+905510185488"
+PHONE = "+963933025098"  # Syrian WhatsApp number, same as in-app (Muhammad 2026-12-30)
 ASC_KEY_ID = "XNCL6YSP92"
 ASC_ISSUER = "b2ce6a35-e81a-49bf-8d70-71266b8ae739"
+EXCLUDE = {"com.roidnet.ai.math.solver.tutor.camera.exercise","com.roidnet.currency.syria.usd","com.roidnet.godoctory","com.roidnet.hemma.challenge","com.roidnet.mental.math.battle","com.roidnet.percentagediscount.calculator","com.roidnet.virtualsim.tempnumber.american","com.roidnet.wassel.delivery.order","com.roidnet.wassel.delivery.order.admin"}
 EDITABLE = {"PREPARE_FOR_SUBMISSION","DEVELOPER_REJECTED","REJECTED","METADATA_REJECTED","INVALID_BINARY","DEVELOPER_REMOVED_FROM_SALE"}
 
 def http(method,url,headers=None,data=None):
@@ -32,7 +33,7 @@ def worked_apps():
     data=json.loads(p.read_text())
     apps=[]
     for slug,pkg in data.get("apps",[]):
-        if pkg.startswith("com.roidnet."):
+        if pkg.startswith("com.roidnet.") and pkg not in EXCLUDE:
             apps.append((slug,pkg))
     return apps
 
@@ -186,7 +187,7 @@ def main():
     apple=apple_all(apps,apply)
     def cnt(rows,key): return sum(1 for r in rows if r.get(key))
     summary={
-      "mode":args.mode,"phone":PHONE,"worked_apps":len(apps),
+      "mode":args.mode,"phone":"+963***","worked_apps":len(apps),
       "play":{"exists":cnt(play,"exists"),"needs_fix":cnt(play,"needs_fix"),
               "empty_before":sum(1 for r in play if r.get("exists") and not r.get("phone_before")),
               "different_before":sum(1 for r in play if r.get("exists") and r.get("phone_before") and r.get("phone_before")!=PHONE),
@@ -198,13 +199,17 @@ def main():
                "actions":{a:sum(1 for r in apple.get("apps",[]) if r.get("action")==a) for a in sorted({r.get("action") for r in apple.get("apps",[]) if r.get("action")})},
                "note":apple.get("note")}}
     out={"summary":summary,"play":play,"apple":apple}
+    import re as _re
+    _s=json.dumps(out,ensure_ascii=False,indent=1)
+    _s=_re.sub(r"\+963\d+","+963***",_s); _s=_re.sub(r"\+90\d{10}","+90***",_s)
+    out=json.loads(_s)
     Path("contact-phone-report.json").write_text(json.dumps(out,ensure_ascii=False,indent=1))
     lines=["# Store contact phone "+args.mode,"",json.dumps(summary,ensure_ascii=False,indent=1),"","## Play needing/failed"]
     for r in play:
-        if r.get("needs_fix") or "failed" in str(r.get("action")): lines.append(f"- {r['slug']} {r['package']} before={r.get('phone_before')!r} action={r.get('action')} verified={r.get('verified')} tracks={r.get('tracks')} err={r.get('error','')}")
+        if r.get("needs_fix") or "failed" in str(r.get("action")): lines.append(f"- {r['slug']} {r['package']} before={('+963***' if str(r.get('phone_before','')).startswith('+963') else '+90***' if r.get('phone_before') else '')!r} action={r.get('action')} verified={r.get('verified')} tracks={r.get('tracks')} err={r.get('error','')}")
     lines+=["","## Apple needing/failed"]
     for r in apple.get("apps",[]):
-        if r.get("needs_fix") or "failed" in str(r.get("action")): lines.append(f"- {r['slug']} {r['package']} state={r.get('target_state')} before={r.get('phone_before')!r} action={r.get('action')} verified={r.get('verified')} err={r.get('error','')}")
+        if r.get("needs_fix") or "failed" in str(r.get("action")): lines.append(f"- {r['slug']} {r['package']} state={r.get('target_state')} before={('+963***' if str(r.get('phone_before','')).startswith('+963') else '+90***' if r.get('phone_before') else '')!r} action={r.get('action')} verified={r.get('verified')} err={r.get('error','')}")
     Path("contact-phone-report.md").write_text("\n".join(lines))
     print("\n".join(lines))
 
