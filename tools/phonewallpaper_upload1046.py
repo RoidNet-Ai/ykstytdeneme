@@ -235,8 +235,8 @@ def apple_images():
             body = {'data': {'type': 'appAssetLibraryImages',
                              'attributes': {'fileName': os.path.basename(path),
                                             'fileSize': len(data), 'referenceName': ref,
-                                            'imageType': 'CREATIVE_ASSETS'},
-                             'relationships': {'appAssetLibrary': {
+                                            'category': 'CREATIVE_ASSETS'},
+                             'relationships': {'assetLibrary': {
                                  'data': {'type': 'appAssetLibraries', 'id': app}}}}}
             up = call('POST', '/v1/appAssetLibraryImages', body)['data']
             for op in up['attributes'].get('uploadOperations', []):
@@ -251,9 +251,9 @@ def apple_images():
             # wait until usable
             for i in range(30):
                 img = call('GET', f"/v1/appAssetLibraryImages/{up['id']}")['data']
-                st = (img['attributes'].get('assetDeliveryState') or {}).get('state')
+                st = img['attributes'].get('state') or (img['attributes'].get('assetDeliveryState') or {}).get('state')
                 print('CREATIVE state', locale, ptype, st)
-                if st in ('COMPLETE', 'APPROVED'):
+                if st in ('COMPLETE', 'APPROVED', 'PREPARE_FOR_SUBMISSION'):
                     break
                 time.sleep(10)
             # delete old placements of this type, then place new
@@ -262,9 +262,9 @@ def apple_images():
                     call('DELETE', f"/v1/appAssetLibraryPlacements/{pl['id']}")
                     print('PLACEMENT deleted old', locale, ptype, pl['id'])
             body = {'data': {'type': 'appAssetLibraryPlacements',
-                             'attributes': {'mediaType': 'IMAGE', 'placementType': ptype},
+                             'attributes': {'placementType': ptype},
                              'relationships': {
-                                 'appAssetLibraryImage': {'data': {
+                                 'image': {'data': {
                                      'type': 'appAssetLibraryImages', 'id': up['id']}},
                                  'appStoreVersionLocalization': {'data': {
                                      'type': 'appStoreVersionLocalizations',
