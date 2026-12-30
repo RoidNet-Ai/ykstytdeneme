@@ -155,8 +155,21 @@ def apply():
   want=[prod_by[(t,s)]["id"] for t,s,r,l in DESIRED if l==lookup and (t,s) in prod_by]
   miss=[i for i in want if i not in att_ids]
   if miss:
-   st,d=rc("POST",f"/projects/{pid}/packages/{pk['id']}/actions/attach_products",{"product_ids":miss})
+   st,d=rc("POST",f"/projects/{pid}/packages/{pk['id']}/actions/attach_products",{"products":[{"product_id":i,"eligibility_criteria":"all"} for i in miss]})
    print("RC_ATTACH_PKG",lookup,st,json.dumps(d)[:400])
+
+ # store credentials push (flags only in log)
+ def pem(v):
+  v=v.strip(); return v if "BEGIN" in v else "-----BEGIN PRIVATE KEY-----\n"+v+"\n-----END PRIVATE KEY-----"
+ ios=app_by["app_store"]; play=app_by["play_store"]
+ if os.environ.get("ASC_KEY_P8"):
+  body={"app_store":{"bundle_id":PKG,"app_store_connect_api_key":pem(os.environ["ASC_KEY_P8"]),"app_store_connect_api_key_id":os.environ.get("ASC_KEY_ID","XNCL6YSP92"),"app_store_connect_api_key_issuer":os.environ.get("ASC_ISSUER_ID","b2ce6a35-e81a-49bf-8d70-71266b8ae739"),"app_store_connect_vendor_number":"91129713"}}
+  if os.environ.get("ASC_SUBSCRIPTION_KEY_P8"):
+   body["app_store"].update({"subscription_private_key":pem(os.environ["ASC_SUBSCRIPTION_KEY_P8"]),"subscription_key_id":os.environ.get("ASC_SUBSCRIPTION_KEY_ID"),"subscription_key_issuer":os.environ.get("ASC_SUBSCRIPTION_ISSUER_ID")})
+  st,d=rc("POST",f"/projects/{pid}/apps/{ios['id']}",body); print("RC_IOS_CREDS",st,json.dumps(d)[:300])
+ raw=os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON")
+ if raw:
+  st,d=rc("POST",f"/projects/{pid}/apps/{play['id']}",{"play_store":{"package_name":PKG,"play_service_account_credentials_json":raw}}); print("RC_PLAY_CREDS",st,json.dumps(d)[:300])
  print("APPLY_DONE project",pid); describe(pid)
 play_read()
 if MODE=="apply": apply()
