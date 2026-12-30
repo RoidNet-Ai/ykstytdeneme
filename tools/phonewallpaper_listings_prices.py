@@ -7,19 +7,29 @@ PKG="com.roidnet.phonewallpaper"
 MODE=os.environ.get("MODE","inspect")
 def b64u(b): return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
 def token():
-    raw=""
+    errs=[]
     for n in ("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON","FIREBASE_SA_JSON","PLAY_SA_JSON"):
-        if os.environ.get(n,"").strip(): raw=os.environ[n].strip(); print("PLAY_SA_FROM",n); break
-    sa=json.loads(raw); now=int(time.time())
-    h=b64u(json.dumps({"alg":"RS256","typ":"JWT"}).encode())
-    c=b64u(json.dumps({"iss":sa["client_email"],"scope":"https://www.googleapis.com/auth/androidpublisher","aud":"https://oauth2.googleapis.com/token","iat":now,"exp":now+3600}).encode())
-    from cryptography.hazmat.primitives import hashes, serialization
-    from cryptography.hazmat.primitives.asymmetric import padding
-    k=serialization.load_pem_private_key(sa["private_key"].encode(),password=None)
-    sig=k.sign(f"{h}.{c}".encode(),padding.PKCS1v15(),hashes.SHA256())
-    body=urllib.parse.urlencode({"grant_type":"urn:ietf:params:jwt-bearer","assertion":f"{h}.{c}.{b64u(sig)}"}).encode()
-    with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=body,method="POST"),timeout=60) as r:
-        return json.loads(r.read())["access_token"]
+        raw=os.environ.get(n,"").strip()
+        if not raw: continue
+        try:
+            try: sa=json.loads(raw)
+            except Exception: sa=json.loads(base64.b64decode(raw))
+            now=int(time.time())
+            h=b64u(json.dumps({"alg":"RS256","typ":"JWT"}).encode())
+            c=b64u(json.dumps({"iss":sa["client_email"],"scope":"https://www.googleapis.com/auth/androidpublisher","aud":"https://oauth2.googleapis.com/token","iat":now,"exp":now+3600}).encode())
+            from cryptography.hazmat.primitives import hashes, serialization
+            from cryptography.hazmat.primitives.asymmetric import padding
+            pk=sa["private_key"].replace("\\n","\n")
+            k=serialization.load_pem_private_key(pk.encode(),password=None)
+            sig=k.sign(f"{h}.{c}".encode(),padding.PKCS1v15(),hashes.SHA256())
+            body=urllib.parse.urlencode({"grant_type":"urn:ietf:params:jwt-bearer","assertion":f"{h}.{c}.{b64u(sig)}"}).encode()
+            with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=body,method="POST"),timeout=60) as r:
+                print("PLAY_SA_FROM",n); return json.loads(r.read())["access_token"]
+        except urllib.error.HTTPError as e:
+            errs.append((n,e.code,e.read().decode(errors="replace")[:300]))
+        except Exception as e:
+            errs.append((n,type(e).__name__,str(e)[:300]))
+    raise SystemExit(f"SA token failed {errs}")
 T=token(); B=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
 def http(m,url,body=None):
     req=urllib.request.Request(url,data=json.dumps(body).encode() if body is not None else None,method=m,headers={"Authorization":f"Bearer {T}","Content-Type":"application/json"})
