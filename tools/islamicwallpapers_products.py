@@ -7,7 +7,7 @@ Deactivate remove_ads (created 2026-12-30, never purchasable in app) both stores
 unlink from RevenueCat entitlement/offering. Never touch waiting Apple version
 or Play release. Modes: audit | apply | verify. 429 = hard stop.
 """
-import base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter
 
 PKG = "com.roidnet.islamicwallpapers"
@@ -353,6 +353,45 @@ def apple_upsert_locs(at, sub, key):
                                    "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sub["id"]}}}}})
             print("ASC_LOC_CREATE", key, locale, st, "" if st in (200, 201) else json.dumps(d)[:400])
 
+def apple_ensure_review_shot(at, weekly, monthly):
+    st, d = http("GET", f"{ASC}/v1/subscriptions/{weekly['id']}/appStoreReviewScreenshot", at)
+    shot = d.get("data") or {}
+    state = ((shot.get("attributes") or {}).get("assetDeliveryState") or {}).get("state")
+    print("ASC_WEEKLY_SHOT_EXISTING", st, shot.get("id"), state)
+    if state == "COMPLETE": return
+    if shot.get("id"):
+        st, d = http("DELETE", f"{ASC}/v1/subscriptionAppStoreReviewScreenshots/{shot['id']}", at)
+        print("ASC_WEEKLY_SHOT_DELETE_INCOMPLETE", st)
+    st, d = http("GET", f"{ASC}/v1/subscriptions/{monthly['id']}/appStoreReviewScreenshot", at)
+    asset = ((d.get("data") or {}).get("attributes") or {}).get("imageAsset") or {}
+    url = (asset.get("templateUrl") or "").replace("{w}", str(asset.get("width") or 1290)) \
+        .replace("{h}", str(asset.get("height") or 2796)).replace("{f}", "jpg")
+    print("ASC_MONTHLY_SHOT_SOURCE", st, bool(url), asset.get("width"), asset.get("height"))
+    assert url
+    with urllib.request.urlopen(url, timeout=90) as r: data = r.read()
+    print("ASC_SHOT_BYTES", len(data))
+    st, d = http("POST", ASC + "/v1/subscriptionAppStoreReviewScreenshots", at, {"data": {
+        "type": "subscriptionAppStoreReviewScreenshots",
+        "attributes": {"fileName": "premium-weekly.jpg", "fileSize": len(data)},
+        "relationships": {"subscription": {"data": {"type": "subscriptions", "id": weekly["id"]}}}}})
+    print("ASC_WEEKLY_SHOT_RESERVE", st, json.dumps(d)[:400]); assert st in (200, 201), d
+    shot = d["data"]
+    for op in (shot.get("attributes") or {}).get("uploadOperations") or []:
+        off, ln = op["offset"], op["length"]
+        headers = {h["name"]: h["value"] for h in op.get("requestHeaders") or []}
+        req = urllib.request.Request(op["url"], data=data[off:off+ln], method=op["method"], headers=headers)
+        with urllib.request.urlopen(req, timeout=120) as r: print("ASC_SHOT_CHUNK", off, ln, r.status)
+    st, d = http("PATCH", f"{ASC}/v1/subscriptionAppStoreReviewScreenshots/{shot['id']}", at, {"data": {
+        "type": "subscriptionAppStoreReviewScreenshots", "id": shot["id"],
+        "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(data).hexdigest()}}})
+    print("ASC_WEEKLY_SHOT_COMMIT", st, json.dumps(d)[:400]); assert st == 200, d
+    for i in range(12):
+        time.sleep(5)
+        st, d = http("GET", f"{ASC}/v1/subscriptions/{weekly['id']}/appStoreReviewScreenshot", at)
+        state = (((d.get("data") or {}).get("attributes") or {}).get("assetDeliveryState") or {}).get("state")
+        print("ASC_WEEKLY_SHOT_POLL", i, state)
+        if state in ("COMPLETE", "FAILED"): break
+
 def apple_apply(at):
     app_id, groups, subs, iaps = apple_state(at)
     by_pid = {s["attributes"].get("productId"): s for s in subs}
@@ -390,6 +429,7 @@ def apple_apply(at):
     apple_upsert_locs(at, weekly, "weekly")
     apple_upsert_locs(at, by_pid[MONTHLY_APPLE], "monthly")
     apple_upsert_locs(at, by_pid[YEARLY_APPLE], "yearly")
+    apple_ensure_review_shot(at, weekly, by_pid[MONTHLY_APPLE])
     # remove_ads: take off sale = availability with zero territories. Never delete record.
     for i in iaps:
         if i["attributes"].get("productId") != REMOVE_ADS: continue
