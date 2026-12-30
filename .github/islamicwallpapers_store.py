@@ -165,3 +165,184 @@ if MODE in ("inspect", "verify"):
     at = asc_token(); apple_read(at)
     rc_read()
     print("DONE", MODE)
+
+# ---------------------------------------------------------------- apply
+REMOVE_ADS_ID = "com.roidnet.islamicwallpapers.remove_ads"
+PLAY_LISTINGS = {
+  "ar": {
+    "language": "ar",
+    "title": "خلفيات إسلامية فخمة | بدون نت",
+    "shortDescription": "خلفيات إسلامية بجودة 4K تعمل بدون نت، مع صور رمضان والعيد والجمعة",
+    "fullDescription": """خلفيات إسلامية جميلة لهاتفك، تعمل بدون اتصال بالإنترنت.
+
+في التطبيق أكثر من 1000 خلفية بجودة عالية 4K، اختر منها ما يعجبك واجعلها خلفية لشاشة القفل أو الشاشة الرئيسية بضغطة واحدة.
+
+ماذا ستجد في التطبيق؟
+✅ خلفيات رمضان والعيد ويوم الجمعة
+✅ صور مكة المكرمة والمدينة المنورة والمساجد
+✅ آيات قرآنية وأدعية يومية
+✅ خط عربي جميل وتصاميم هادئة بسيطة
+✅ قسم المفضلة لحفظ الخلفيات التي تحبها
+✅ حفظ الصورة في هاتفك أو مشاركتها مع من تحب
+
+يعمل التطبيق بدون نت، فالخلفيات معك في أي وقت وأي مكان، ولا تحتاج إلى اتصال لتصفحها أو تعيينها.
+
+الاشتراك في بريميوم يزيل الإعلانات ويفتح كل الخلفيات المدفوعة بدون حدود.
+
+للدعم والتواصل: info@roidnet.com
+
+شروط الاستخدام: https://roidnet.com/links/app-terms.html
+سياسة الخصوصية: https://roidnet.com/links/app-privacy.html""",
+  },
+  "en-US": {
+    "language": "en-US",
+    "title": "Islamic Wallpapers Offline 4K",
+    "shortDescription": "Islamic wallpapers in 4K that work offline. Ramadan, Eid and Jumuah images",
+    "fullDescription": """Beautiful Islamic wallpapers for your phone, working fully offline.
+
+The app has more than 1000 high-quality 4K wallpapers. Pick the one you like and set it as your lock screen or home screen wallpaper with one tap.
+
+Inside the app:
+✅ Ramadan, Eid and Jumuah wallpapers
+✅ Makkah, Madinah and mosque photos
+✅ Quran verses and daily dua
+✅ Elegant Arabic calligraphy and calm, simple designs
+✅ Favorites to keep the wallpapers you love
+✅ Save any image to your phone or share it with family and friends
+
+Everything works without internet, so your wallpapers are with you anytime and anywhere. No connection is needed to browse or set a wallpaper.
+
+Premium removes all ads and unlocks the full premium collection without limits.
+
+Support: info@roidnet.com
+
+Terms of Use (EULA): https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html""",
+  },
+}
+
+def play_apply_listings(pt):
+    for lang, item in PLAY_LISTINGS.items():
+        assert len(item["title"]) <= 30, (lang, len(item["title"]))
+        assert len(item["shortDescription"]) <= 80, (lang, len(item["shortDescription"]))
+        assert len(item["fullDescription"]) <= 4000
+        assert "2026" not in item["fullDescription"]
+    st, edit = http("POST", PLAY + "/edits", pt, {})
+    print("PLAY_APPLY_EDIT", st); assert st == 200, edit
+    eid = edit["id"]
+    for lang, item in PLAY_LISTINGS.items():
+        st, d = http("PUT", f"{PLAY}/edits/{eid}/listings/{lang}", pt, item)
+        print("PLAY_LISTING_PUT", lang, st, d.get("title") if st == 200 else json.dumps(d)[:500])
+        assert st == 200, d
+    st, d = http("POST", f"{PLAY}/edits/{eid}:validate", pt, {})
+    print("PLAY_VALIDATE", st, "" if st == 200 else json.dumps(d)[:500]); assert st == 200, d
+    st, d = http("POST", f"{PLAY}/edits/{eid}:commit?changesNotSentForReview=false", pt, {})
+    print("PLAY_COMMIT_SEND_FOR_REVIEW", st, d.get("id") if st == 200 else json.dumps(d)[:800])
+    assert st == 200, d
+
+def play_create_remove_ads(pt):
+    st, d = http("GET", f"{PLAY}/oneTimeProducts/{REMOVE_ADS_ID}", pt)
+    print("PLAY_REMOVE_ADS_EXISTING", st)
+    if st == 200:
+        print("PLAY_REMOVE_ADS_ALREADY_EXISTS", json.dumps(d, ensure_ascii=False)[:800]); return
+    # standard regional conversion from USD 1.99 base
+    st, conv = http("POST", PLAY + "/pricing:convertRegionPrices", pt,
+                    {"price": {"currencyCode": "USD", "units": "1", "nanos": 990000000}})
+    print("PLAY_CONVERT_PRICES", st, "regions", len(conv.get("convertedRegionPrices") or {}))
+    assert st == 200, conv
+    configs = []
+    for region, info in (conv.get("convertedRegionPrices") or {}).items():
+        price = info.get("price") or info
+        configs.append({"regionCode": region, "price": price, "availability": "AVAILABLE"})
+    body = {
+        "packageName": PKG,
+        "productId": REMOVE_ADS_ID,
+        "listings": [
+            {"languageCode": "en-US", "title": "Remove Ads",
+             "description": "Remove all ads from Islamic Wallpapers forever with one payment."},
+            {"languageCode": "ar", "title": "إزالة الإعلانات",
+             "description": "أزل كل الإعلانات من تطبيق خلفيات إسلامية للأبد بدفعة واحدة."},
+        ],
+        "purchaseOptions": [{
+            "purchaseOptionId": "remove-ads",
+            "state": "ACTIVE",
+            "buyOption": {"legacyCompatible": True, "multiQuantityEnabled": False},
+            "regionalPricingAndAvailabilityConfigs": configs,
+        }],
+        "regionsVersion": conv.get("regionVersion") or {"version": "2022/02"},
+    }
+    st, d = http("POST", PLAY + "/oneTimeProducts?regionsVersion.version=" +
+                 urllib.parse.quote((conv.get("regionVersion") or {}).get("version", "2022/02")), pt, body)
+    print("PLAY_REMOVE_ADS_CREATE", st, json.dumps(d, ensure_ascii=False)[:1000])
+    assert st == 200, d
+
+def apple_create_remove_ads(at, app_id):
+    st, d = http("GET", f"{ASC}/v1/apps/{app_id}/inAppPurchasesV2?limit=200", at)
+    for i in d.get("data") or []:
+        if i["attributes"].get("productId") == REMOVE_ADS_ID:
+            print("ASC_REMOVE_ADS_ALREADY_EXISTS", i["id"], i["attributes"].get("state")); return i["id"]
+    body = {"data": {"type": "inAppPurchases", "attributes": {
+        "name": "Remove Ads", "productId": REMOVE_ADS_ID,
+        "inAppPurchaseType": "NON_CONSUMABLE", "familySharable": False,
+        "reviewNote": "One-time purchase that removes all ads in the app forever. "
+                      "It appears on the premium screen. No account is needed."},
+        "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}}
+    st, d = http("POST", ASC + "/v2/inAppPurchases", at, body)
+    print("ASC_REMOVE_ADS_CREATE", st, json.dumps(d)[:800]); assert st in (200, 201), d
+    iap_id = d["data"]["id"]
+    for locale, name, desc in [("en-US", "Remove Ads", "Remove all ads forever, one payment."),
+                               ("ar-SA", "إزالة الإعلانات", "أزل كل الإعلانات للأبد بدفعة واحدة.")]:
+        st, d = http("POST", ASC + "/v1/inAppPurchaseLocalizations", at,
+                     {"data": {"type": "inAppPurchaseLocalizations",
+                               "attributes": {"locale": locale, "name": name, "description": desc},
+                               "relationships": {"inAppPurchaseV2": {"data": {"type": "inAppPurchases", "id": iap_id}}}}})
+        print("ASC_IAP_LOC", locale, st, "" if st in (200, 201) else json.dumps(d)[:500])
+    # USA price point 1.99
+    st, d = http("GET", f"{ASC}/v2/inAppPurchases/{iap_id}/pricePoints?filter[territory]=USA&limit=200", at)
+    print("ASC_PRICE_POINTS", st, len(d.get("data") or []))
+    pp = None
+    for p in d.get("data") or []:
+        if str(p["attributes"].get("customerPrice")) in ("1.99",):
+            pp = p["id"]; break
+    print("ASC_PRICE_POINT_1.99", pp)
+    if pp:
+        body = {"data": {"type": "inAppPurchasePriceSchedules",
+                         "relationships": {
+                             "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iap_id}},
+                             "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                             "manualPrices": {"data": [{"type": "inAppPurchasePrices", "id": "${price1}"}]}},
+                         },
+                "included": [{"type": "inAppPurchasePrices", "id": "${price1}",
+                              "attributes": {"startDate": None},
+                              "relationships": {
+                                  "inAppPurchasePricePoint": {"data": {"type": "inAppPurchasePricePoints", "id": pp}},
+                                  "territory": {"data": {"type": "territories", "id": "USA"}}}}]}
+        st, d = http("POST", ASC + "/v1/inAppPurchasePriceSchedules", at, body)
+        print("ASC_IAP_PRICE_SCHEDULE", st, "" if st in (200, 201) else json.dumps(d)[:800])
+    # availability: all territories
+    st, d = http("GET", ASC + "/v1/territories?limit=200", at)
+    terr = [{"type": "territories", "id": t["id"]} for t in d.get("data") or []]
+    print("ASC_TERRITORIES", st, len(terr))
+    body = {"data": {"type": "inAppPurchaseAvailabilities",
+                     "attributes": {"availableInNewTerritories": True},
+                     "relationships": {
+                         "inAppPurchase": {"data": {"type": "inAppPurchases", "id": iap_id}},
+                         "availableTerritories": {"data": terr}}}}
+    st, d = http("POST", ASC + "/v1/inAppPurchaseAvailabilities", at, body)
+    print("ASC_IAP_AVAILABILITY", st, "" if st in (200, 201) else json.dumps(d)[:800])
+    return iap_id
+
+if MODE == "apply":
+    pt = play_token()
+    play_apply_listings(pt)
+    errors = []
+    try: play_create_remove_ads(pt)
+    except Exception as e: errors.append(f"play_product: {e}"); print("ERROR play_product", e)
+    at = asc_token()
+    st, d = http("GET", ASC + "/v1/apps?filter[bundleId]=" + PKG, at)
+    app_id = d["data"][0]["id"]
+    try: apple_create_remove_ads(at, app_id)
+    except Exception as e: errors.append(f"apple_product: {e}"); print("ERROR apple_product", e)
+    print("APPLY_ERRORS", errors)
+    print("DONE apply")
+    if errors: raise SystemExit(1)
