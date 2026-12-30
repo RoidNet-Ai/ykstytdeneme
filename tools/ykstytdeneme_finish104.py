@@ -382,6 +382,38 @@ def main():
         ver, live = load(); describe(ver)
         print("SUBMITTED", sub, ver["attributes"].get("appStoreState"),
               ver["attributes"].get("releaseType"), flush=True)
+    elif MODE == "cancel-assets":
+        # The 6 header/search assets sit in a standalone asset-review
+        # submission; Apple then refuses to add the version (409
+        # BLOCKED_BY_STANDALONE_REVIEW, run 52786505782). Cancel that
+        # standalone submission so the version itself can be submitted with
+        # the placements attached; assets are then reviewed with the version.
+        for s_ in getall(f"/v1/apps/{APP}/reviewSubmissions",
+                         **{"filter[platform]": "IOS", "limit": 20}):
+            state_ = s_["attributes"].get("state")
+            its = getall(f"/v1/reviewSubmissions/{s_['id']}/items", limit=50)
+            print("SUBMISSION", s_["id"], state_, "items=", len(its), flush=True)
+            if state_ not in ("WAITING_FOR_REVIEW", "IN_REVIEW", "READY_FOR_REVIEW"):
+                continue
+            # Only cancel a submission whose items are creative assets only:
+            # item ids encode the asset id; version/product submissions were
+            # already COMPLETE, and our empty draft has 0 items.
+            if len(its) != 6:
+                print("SKIP not the 6-asset submission", flush=True); continue
+            st, dd = call("PATCH", f"/v1/reviewSubmissions/{s_['id']}", {"data": {
+                "type": "reviewSubmissions", "id": s_["id"],
+                "attributes": {"canceled": True}}})
+            print("CANCEL_PATCH", s_["id"], st, flush=True)
+            for i in range(40):
+                st, dd = call("GET", f"/v1/reviewSubmissions/{s_['id']}")
+                state_ = ((dd.get("data") or {}).get("attributes") or {}).get("state")
+                print("CANCEL_POLL", i, state_, flush=True)
+                if state_ == "COMPLETE":
+                    break
+                time.sleep(15)
+            else:
+                raise SystemExit("asset submission cancel did not reach COMPLETE")
+        ver, live = load(); describe(ver)
     elif MODE == "verify":
         state = describe(ver)
         print("READBACK", VERSION, ver["attributes"].get("appStoreState"),
