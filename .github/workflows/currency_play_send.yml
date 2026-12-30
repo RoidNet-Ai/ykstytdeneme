@@ -1,0 +1,28 @@
+name: currency.syria.usd Play production send
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'verify or send', required: true, default: 'verify'}
+permissions: {contents: read}
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth
+      - name: Download AAB from currency release
+        if: inputs.mode == 'send'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir -p aab
+          gh release download v1.0.1-4 --repo RoidNet-Projects/currency.syria.usd --pattern '*.aab' --dir aab
+          ls -la aab/
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ "${{ inputs.mode }}" = "send" ]; then
+            python3 .github/currency_play_send.py send "$(ls aab/*.aab | head -1)"
+          else
+            python3 .github/currency_play_send.py verify
+          fi
