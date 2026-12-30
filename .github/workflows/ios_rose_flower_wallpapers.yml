@@ -1,0 +1,305 @@
+name: iOS rose.flower.wallpapers (host)
+# Host workflow for RoidNet-Projects/rose.flower.wallpapers, cloned from the
+# proven sibling wallpaper host ios_islamicwallpapers.yml: ASC/signing secrets
+# are RoidNet-Ai org secrets and do not reach RoidNet-Projects, so this repo
+# hosts the run and checks out the app repo (public only during the build,
+# returned to private and verified after).
+# Muhammad ordered the fleet ads-fix build + send for 1.0.6 build 8+.
+# Signing MANUAL pinned to existing distribution certificate ZJCMV85R8V.
+# Never create/revoke certificates, never allowProvisioningUpdates/automatic.
+# Modes: state/verify read-only; apply = build IPA macos-26 + prepare version
+# 1.0.6 AFTER_APPROVAL + whatsNew + review notes + upload VALID + attach;
+# submit = review submission with appStoreVersion item ONLY (approved
+# subscriptions excluded) + read-back WAITING_FOR_REVIEW.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'state, apply, submit or verify'
+        required: true
+        default: 'state'
+        type: choice
+        options: [state, apply, submit, verify]
+      version_name:
+        description: 'App Store version'
+        required: false
+        default: '1.0.6'
+      build_number:
+        description: 'Build number (higher than any previous Apple build)'
+        required: false
+        default: '8'
+
+permissions: {contents: read, actions: read}
+
+env:
+  BUNDLE_ID: com.roidnet.rose.flower.wallpapers
+  PROFILE_NAME: com.roidnet.rose.flower.wallpapers appstore ci
+  TEAM_ID: SPCFH8PB8L
+  ASC_KEY_ID: XNCL6YSP92
+  ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+  PINNED_CERT_ID: ZJCMV85R8V
+  VERSION: ${{ inputs.version_name }}
+  BUILD_NUMBER: ${{ inputs.build_number }}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ios:
+    runs-on: ${{ inputs.mode == 'apply' && 'macos-26' || 'ubuntu-latest' }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: pip3 install --quiet --break-system-packages pyjwt cryptography requests pillow || pip3 install --quiet pyjwt cryptography requests pillow
+
+      - name: ASC state / submit / verify (host tool)
+        if: ${{ inputs.mode != 'apply' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/rose_flower_wallpapers_asc.py "${{ inputs.mode }}"
+
+      - name: Checkout rose.flower.wallpapers (public during build)
+        if: ${{ inputs.mode == 'apply' }}
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/rose.flower.wallpapers
+          path: app
+
+      - name: Guard version, PrivacyInfo 9 types no tracking, no ATT
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          grep -E '^version:' pubspec.yaml
+          grep -q "^version: $VERSION+$BUILD_NUMBER" pubspec.yaml || { echo "::error::pubspec version is not $VERSION+$BUILD_NUMBER"; exit 1; }
+          python3 - <<'PY'
+          import glob, plistlib
+          with open('ios/Runner/PrivacyInfo.xcprivacy','rb') as f: m=plistlib.load(f)
+          assert m.get('NSPrivacyTracking') is False, m.get('NSPrivacyTracking')
+          assert not m.get('NSPrivacyTrackingDomains'), m.get('NSPrivacyTrackingDomains')
+          types=m.get('NSPrivacyCollectedDataTypes') or []
+          names=sorted(t['NSPrivacyCollectedDataType'] for t in types)
+          expected=sorted('NSPrivacyCollectedDataType'+x for x in ['DeviceID','AdvertisingData','ProductInteraction','CoarseLocation','PerformanceData','CrashData','OtherDiagnosticData','UserID','PurchaseHistory'])
+          assert names==expected, names
+          for t in types:
+              assert t.get('NSPrivacyCollectedDataTypeLinked') is False, t
+              assert t.get('NSPrivacyCollectedDataTypeTracking') is False, t
+          with open('ios/Runner/Info.plist','rb') as f: info=plistlib.load(f)
+          assert 'NSUserTrackingUsageDescription' not in info
+          for s in glob.glob('ios/Runner/*.lproj/InfoPlist.strings'):
+              assert b'NSUserTrackingUsageDescription' not in open(s,'rb').read(), s
+          print('GUARD OK PrivacyInfo 9 types not linked tracking no, no ATT key')
+          PY
+
+      - uses: subosito/flutter-action@v2
+        if: ${{ inputs.mode == 'apply' }}
+        with: {channel: stable, cache: true}
+
+      - name: Select Xcode 26
+        if: ${{ inputs.mode == 'apply' }}
+        run: |
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Certificate inventory BEFORE (pinned must exist)
+        if: ${{ inputs.mode == 'apply' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ios/asc_cert_snapshot.py snapshot "$RUNNER_TEMP/certs-before.json"
+
+      - name: Install pinned distribution certificate and profile (never create/revoke certs)
+        if: ${{ inputs.mode == 'apply' }}
+        env:
+          KEY_A: ${{ secrets.IOS_KEY_A }}
+          KEY_B: ${{ secrets.IOS_KEY_B }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          test -n "$KEY_A" && test -n "$KEY_B" || { echo "::error::IOS_KEY_A/B secrets absent; stopping, no certificate will be created"; exit 1; }
+          test -n "$ASC_KEY_P8" || { echo "::error::ASC_KEY_P8 secret absent"; exit 1; }
+          python3 - <<'PY'
+          import os,base64,time
+          import jwt,requests
+          from cryptography import x509
+          PINNED_CERT_ID=os.environ['PINNED_CERT_ID']
+          now=int(time.time())
+          key=os.environ["ASC_KEY_P8"].strip()
+          if "BEGIN PRIVATE KEY" not in key:
+              try: key=base64.b64decode(key).decode()
+              except Exception: key=key.replace("\\n","\n")
+          tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          H={"Authorization":"Bearer "+tok,"Content-Type":"application/json"}
+          API="https://api.appstoreconnect.apple.com"
+          r=requests.get(API+"/v1/certificates/"+PINNED_CERT_ID,headers=H,timeout=60)
+          assert r.status_code==200, ("pinned certificate read failed",r.status_code)
+          cert=r.json()["data"]; attrs=cert["attributes"]
+          assert attrs.get("certificateType") in ("DISTRIBUTION","IOS_DISTRIBUTION"), attrs.get("certificateType")
+          content=attrs.get("certificateContent"); assert content, "pinned certificate content missing"
+          der=base64.b64decode(content)
+          cert_obj=x509.load_der_x509_certificate(der)
+          a=(os.environ["KEY_A"]+os.environ["KEY_B"]).strip()
+          p=int.from_bytes(base64.urlsafe_b64decode(a+"="*(-len(a)%4)),"big")
+          assert cert_obj.public_key().public_numbers().n % p == 0, "IOS_KEY_A/B do not belong to the pinned certificate"
+          open(os.environ["RUNNER_TEMP"]+"/cert.der","wb").write(der)
+          print("pinned certificate reused:",cert["id"],attrs.get("certificateType"),"expires",attrs.get("expirationDate"))
+          bids=requests.get(API+"/v1/bundleIds",headers=H,params={"filter[identifier]":os.environ["BUNDLE_ID"],"limit":10},timeout=60).json()["data"]
+          assert bids, "bundle id not registered"
+          bid=bids[0]["id"]
+          profs=requests.get(API+"/v1/profiles",headers=H,params={"filter[profileType]":"IOS_APP_STORE","filter[profileState]":"ACTIVE","limit":200,"include":"bundleId"},timeout=60).json()
+          prof=None
+          for pr in profs.get("data",[]):
+              rel=((pr.get("relationships") or {}).get("bundleId") or {}).get("data") or {}
+              if rel.get("id")==bid and pr["attributes"].get("name")==os.environ["PROFILE_NAME"]:
+                  prof=pr; break
+          if not prof:
+              body={"data":{"type":"profiles","attributes":{"name":os.environ["PROFILE_NAME"],"profileType":"IOS_APP_STORE"},"relationships":{"bundleId":{"data":{"type":"bundleIds","id":bid}},"certificates":{"data":[{"type":"certificates","id":cert["id"]}]}}}}
+              rr=requests.post(API+"/v1/profiles",headers=H,json=body,timeout=60)
+              print("create profile (once, reused after):",rr.status_code)
+              assert rr.status_code in (200,201), rr.text[:300]
+              prof=rr.json()["data"]
+          open(os.environ["RUNNER_TEMP"]+"/p.mobileprovision","wb").write(base64.b64decode(prof["attributes"]["profileContent"]))
+          print("profile ready:",prof["id"],os.environ["PROFILE_NAME"])
+          PY
+          P12_PASSWORD=$(openssl rand -hex 16)
+          echo "::add-mask::$P12_PASSWORD"
+          python3 - <<'PY'
+          import os,base64
+          from cryptography import x509
+          from cryptography.hazmat.primitives import serialization as S
+          from cryptography.hazmat.primitives.asymmetric import rsa
+          t=os.environ["RUNNER_TEMP"]
+          der=open(t+"/cert.der","rb").read()
+          cert_obj=x509.load_der_x509_certificate(der)
+          open(t+"/cert.pem","wb").write(cert_obj.public_bytes(S.Encoding.PEM))
+          N=cert_obj.public_key().public_numbers().n
+          a=(os.environ["KEY_A"]+os.environ["KEY_B"]).strip()
+          p=int.from_bytes(base64.urlsafe_b64decode(a+"="*(-len(a)%4)),"big")
+          assert N%p==0
+          q=N//p; e=65537
+          d=pow(e,-1,(p-1)*(q-1))
+          k=rsa.RSAPrivateNumbers(p,q,d,d%(p-1),d%(q-1),pow(q,-1,p),rsa.RSAPublicNumbers(e,N)).private_key()
+          open(t+"/key.pem","wb").write(k.private_bytes(S.Encoding.PEM,S.PrivateFormat.TraditionalOpenSSL,S.NoEncryption()))
+          PY
+          /usr/bin/openssl pkcs12 -export -inkey "$RUNNER_TEMP/key.pem" -in "$RUNNER_TEMP/cert.pem" -out "$RUNNER_TEMP/dist.p12" -passout pass:"$P12_PASSWORD"
+          rm -f "$RUNNER_TEMP/key.pem"
+          KC="$RUNNER_TEMP/build.keychain-db"
+          security create-keychain -p ci "$KC"
+          security set-keychain-settings -lut 21600 "$KC"
+          security unlock-keychain -p ci "$KC"
+          security import "$RUNNER_TEMP/dist.p12" -k "$KC" -P "$P12_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k ci "$KC"
+          security list-keychains -d user -s "$KC" login.keychain-db
+          mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+          UUID=$(security cms -D -i "$RUNNER_TEMP/p.mobileprovision" | plutil -extract UUID raw -)
+          cp "$RUNNER_TEMP/p.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$UUID.mobileprovision"
+          security find-identity -v -p codesigning "$KC"
+
+      - name: Manual signing settings (pinned certificate)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          python3 - <<'PY'
+          import re,os
+          p="ios/Runner.xcodeproj/project.pbxproj"
+          s=open(p).read()
+          b=os.environ["BUNDLE_ID"]; t=os.environ["TEAM_ID"]; n=os.environ["PROFILE_NAME"]
+          def fix(m):
+              blk=m.group(0)
+              if "PRODUCT_BUNDLE_IDENTIFIER = %s;"%b not in blk: return blk
+              blk=re.sub(r'\n\s*(CODE_SIGN_STYLE|DEVELOPMENT_TEAM|PROVISIONING_PROFILE_SPECIFIER|"?CODE_SIGN_IDENTITY(\[sdk=iphoneos\*\])?"?) = [^;]*;','',blk)
+              add='\n\t\t\t\tCODE_SIGN_STYLE = Manual;\n\t\t\t\tDEVELOPMENT_TEAM = %s;\n\t\t\t\tPROVISIONING_PROFILE_SPECIFIER = "%s";\n\t\t\t\t"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";'%(t,n)
+              return blk.replace("buildSettings = {","buildSettings = {"+add,1)
+          s2=re.sub(r'buildSettings = \{.*?\n\t\t\t\};',fix,s,flags=re.S)
+          assert s2.count("CODE_SIGN_STYLE = Manual;")>=3, "manual signing patch did not apply"
+          open(p,"w").write(s2)
+          print("manual signing set on Runner configs")
+          PY
+          cat > ExportOptions.plist <<PL
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+          <key>method</key><string>app-store-connect</string>
+          <key>teamID</key><string>$TEAM_ID</string>
+          <key>signingStyle</key><string>manual</string>
+          <key>signingCertificate</key><string>iPhone Distribution</string>
+          <key>provisioningProfiles</key><dict><key>$BUNDLE_ID</key><string>$PROFILE_NAME</string></dict>
+          <key>uploadSymbols</key><true/>
+          <key>manageAppVersionAndBuildNumber</key><false/>
+          <key>destination</key><string>export</string>
+          </dict></plist>
+          PL
+
+      - name: Build IPA (archive + export, manual signing)
+        if: ${{ inputs.mode == 'apply' }}
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter build ios --release --no-codesign --build-name="$VERSION" --build-number="$BUILD_NUMBER"
+          sed -i '' "s|^FLUTTER_BUILD_NAME=.*|FLUTTER_BUILD_NAME=$VERSION|" ios/Flutter/Generated.xcconfig
+          sed -i '' "s|^FLUTTER_BUILD_NUMBER=.*|FLUTTER_BUILD_NUMBER=$BUILD_NUMBER|" ios/Flutter/Generated.xcconfig
+          grep -E '^FLUTTER_BUILD_(NAME|NUMBER)=' ios/Flutter/Generated.xcconfig
+          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Runner.xcarchive" archive
+          mkdir -p build/ios/ipa
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Runner.xcarchive" -exportPath build/ios/ipa -exportOptionsPlist ExportOptions.plist
+          ls -la build/ios/ipa
+          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          test -n "$IPA" || { echo "::error::no .ipa exported"; exit 1; }
+          rm -rf "$RUNNER_TEMP/ipa_check" && mkdir -p "$RUNNER_TEMP/ipa_check"
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa_check"
+          APP=$(ls -d "$RUNNER_TEMP"/ipa_check/Payload/*.app | head -1)
+          echo "app: $APP"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")" = "$BUNDLE_ID"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "$VERSION"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")" = "$BUILD_NUMBER"
+          GAD_ID=$(/usr/libexec/PlistBuddy -c 'Print :GADApplicationIdentifier' "$APP/Info.plist")
+          echo "GADApplicationIdentifier: $GAD_ID"
+          test "$GAD_ID" = "ca-app-pub-1953373847953177~7320298450" || { echo "::error::AdMob app id wrong/test"; exit 1; }
+          codesign -dv "$APP" 2>&1 | grep -E 'Authority|TeamIdentifier|Identifier' || true
+          python3 - "$APP" <<'PY'
+          import glob, os, plistlib, sys
+          app=sys.argv[1]
+          with open(os.path.join(app,'Info.plist'),'rb') as f: info=plistlib.load(f)
+          assert 'NSUserTrackingUsageDescription' not in info
+          for s in glob.glob(os.path.join(app,'*.lproj','InfoPlist.strings')):
+              assert b'NSUserTrackingUsageDescription' not in open(s,'rb').read(), s
+          mp=os.path.join(app,'PrivacyInfo.xcprivacy')
+          assert os.path.exists(mp), 'PrivacyInfo missing from IPA'
+          with open(mp,'rb') as f: m=plistlib.load(f)
+          assert m.get('NSPrivacyTracking') is False
+          types=m.get('NSPrivacyCollectedDataTypes') or []
+          names=sorted(t['NSPrivacyCollectedDataType'] for t in types)
+          expected=sorted('NSPrivacyCollectedDataType'+x for x in ['DeviceID','AdvertisingData','ProductInteraction','CoarseLocation','PerformanceData','CrashData','OtherDiagnosticData','UserID','PurchaseHistory'])
+          assert names==expected, names
+          for t in types:
+              assert t.get('NSPrivacyCollectedDataTypeLinked') is False
+              assert t.get('NSPrivacyCollectedDataTypeTracking') is False
+          print('IPA PROOF OK bundle/version/build, PrivacyInfo 9 types no tracking, no ATT')
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.mode == 'apply' }}
+        with: {name: rose-flower-wallpapers-ipa, path: app/build/ios/ipa/*.ipa, retention-days: 7}
+
+      - name: Prepare ASC version AFTER_APPROVAL + whatsNew + review notes
+        if: ${{ inputs.mode == 'apply' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/rose_flower_wallpapers_asc.py prepare
+
+      - name: Upload build to ASC, wait VALID, attach to version
+        if: ${{ inputs.mode == 'apply' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          IPA=$(ls app/build/ios/ipa/*.ipa | head -1)
+          python3 tools/ios/asc_upload_build.py --ipa "$IPA" --short-version "$VERSION"
+
+      - name: Certificate inventory AFTER (must be unchanged)
+        if: ${{ always() && inputs.mode == 'apply' }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ios/asc_cert_snapshot.py verify "$RUNNER_TEMP/certs-before.json"
