@@ -151,6 +151,13 @@ def inspect(slug):
                 print('  ITEMS', len(items),
                       [(i['attributes'].get('state'),
                         list((i.get('relationships') or {}).keys())) for i in items])
+                inc = call('GET', f"/v1/reviewSubmissions/{s['id']}/items",
+                           limit=50, include='appStoreVersion,subscriptionVersion,subscriptionGroupVersion,inAppPurchaseVersion')
+                print('  ITEMS_INCLUDED',
+                      [(x['type'], x['id'],
+                        (x.get('attributes') or {}).get('versionString') or
+                        (x.get('attributes') or {}).get('productId'))
+                       for x in inc.get('included', [])])
             except SystemExit:
                 print('  ITEMS query failed')
     # territories
@@ -303,47 +310,68 @@ def submit(slug):
                       s['attributes'].get('state'))
     except SystemExit:
         print('SUBS query failed (non-fatal)')
-    # cancel old draft submissions
+    # old draft submissions: READY_FOR_REVIEW drafts are not cancellable
+    # (409 ENTITY_STATE_INVALID). Reuse the draft already holding the
+    # version item; DELETE empty drafts where Apple allows.
+    reuse = None
     for s in subs:
         st = s['attributes'].get('state')
         if st in ('COMPLETE', 'CANCELING', 'WAITING_FOR_REVIEW', 'IN_REVIEW'):
             continue
-        code, _ = call('PATCH', f"/v1/reviewSubmissions/{s['id']}",
-                       {'data': {'type': 'reviewSubmissions', 'id': s['id'],
-                                 'attributes': {'canceled': True}}}, soft=True)
-        print('OLD_DRAFT cancel', s['id'], st, '->', code)
-    # create submission, version item only, submit
-    sub = call('POST', '/v1/reviewSubmissions',
-               {'data': {'type': 'reviewSubmissions',
-                         'attributes': {'platform': 'IOS'},
-                         'relationships': {'app': {
-                             'data': {'type': 'apps', 'id': app_id}}}}})['data']
-    print('SUBMISSION created', sub['id'], sub['attributes'].get('state'))
-    code, item = call('POST', '/v1/reviewSubmissionItems',
-                      {'data': {'type': 'reviewSubmissionItems',
-                                'relationships': {
-                                    'reviewSubmission': {'data': {
-                                        'type': 'reviewSubmissions',
-                                        'id': sub['id']}},
-                                    'appStoreVersion': {'data': {
-                                        'type': 'appStoreVersions',
-                                        'id': vid}}}}}, soft=True)
-    if code >= 300:
-        print('BLOCKER item add failed, canceling draft', sub['id'])
-        call('PATCH', f"/v1/reviewSubmissions/{sub['id']}",
-             {'data': {'type': 'reviewSubmissions', 'id': sub['id'],
-                       'attributes': {'canceled': True}}}, soft=True)
-        raise SystemExit(f'BLOCKER {slug}: version item add -> {code}')
-    print('ITEM version only', item['data']['id'],
-          item['data']['attributes'].get('state'))
+        inc = call('GET', f"/v1/reviewSubmissions/{s['id']}/items", limit=50,
+                   include='appStoreVersion,subscriptionVersion,subscriptionGroupVersion,inAppPurchaseVersion')
+        items = inc.get('data', [])
+        included = [(x['type'], x['id'],
+                     (x.get('attributes') or {}).get('versionString'))
+                    for x in inc.get('included', [])]
+        print('DRAFT', s['id'], st, 'items=', len(items), 'included=', included)
+        has_version = any(t == 'appStoreVersions' and vs == cfg['version']
+                          for t, _i, vs in included)
+        if has_version and reuse is None:
+            # remove any non-version items so submission is version-only
+            ver_item_ids = set()
+            for it in items:
+                rel = (it.get('relationships') or {}).get('appStoreVersion') or {}
+                if (rel.get('data') or {}).get('id'):
+                    ver_item_ids.add(it['id'])
+            for it in items:
+                if ver_item_ids and it['id'] not in ver_item_ids:
+                    code, _ = call('DELETE', f"/v1/reviewSubmissionItems/{it['id']}",
+                                   soft=True)
+                    print('DRAFT extra item delete', it['id'], '->', code)
+            reuse = s
+            print('DRAFT reuse for submit', s['id'])
+        elif len(items) == 0:
+            code, _ = call('DELETE', f"/v1/reviewSubmissions/{s['id']}", soft=True)
+            print('EMPTY_DRAFT delete', s['id'], '->', code)
+        else:
+            print('DRAFT left untouched (items not target version)', s['id'])
+    if reuse is not None:
+        sub = reuse
+    else:
+        sub = call('POST', '/v1/reviewSubmissions',
+                   {'data': {'type': 'reviewSubmissions',
+                             'attributes': {'platform': 'IOS'},
+                             'relationships': {'app': {
+                                 'data': {'type': 'apps', 'id': app_id}}}}})['data']
+        print('SUBMISSION created', sub['id'], sub['attributes'].get('state'))
+        code, item = call('POST', '/v1/reviewSubmissionItems',
+                          {'data': {'type': 'reviewSubmissionItems',
+                                    'relationships': {
+                                        'reviewSubmission': {'data': {
+                                            'type': 'reviewSubmissions',
+                                            'id': sub['id']}},
+                                        'appStoreVersion': {'data': {
+                                            'type': 'appStoreVersions',
+                                            'id': vid}}}}}, soft=True)
+        if code >= 300:
+            raise SystemExit(f'BLOCKER {slug}: version item add -> {code}')
+        print('ITEM version only', item['data']['id'],
+              item['data']['attributes'].get('state'))
     code, _ = call('PATCH', f"/v1/reviewSubmissions/{sub['id']}",
                    {'data': {'type': 'reviewSubmissions', 'id': sub['id'],
                              'attributes': {'submitted': True}}}, soft=True)
     if code >= 300:
-        print('BLOCKER submit failed, canceling draft', sub['id'])
-        call('PATCH', f"/v1/reviewSubmissions/{sub['id']}",
-             {'data': {'type': 'reviewSubmissions', 'id': sub['id'],
-                       'attributes': {'canceled': True}}}, soft=True)
         raise SystemExit(f'BLOCKER {slug}: submit PATCH -> {code} (see ASC error above)')
     print('SUBMITTED', slug, sub['id'])
     # independent read-back
