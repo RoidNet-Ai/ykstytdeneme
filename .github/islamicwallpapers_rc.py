@@ -138,7 +138,7 @@ def apply():
  offs=items(f"/projects/{pid}/offerings?limit=100")
  off=[o for o in offs if o.get("lookup_key")=="default"]
  if not off:
-  st,d=rc("POST",f"/projects/{pid}/offerings",{"lookup_key":"default","display_name":"Default","is_current":True}); print("RC_CREATE_OFF",st,json.dumps(d)[:300]); assert st in (200,201),d; off=[d]
+  st,d=rc("POST",f"/projects/{pid}/offerings",{"lookup_key":"default","display_name":"Default"}); print("RC_CREATE_OFF",st,json.dumps(d)[:300]); assert st in (200,201),d; off=[d]
  off=off[0]
  if not off.get("is_current"):
   st,d=rc("POST",f"/projects/{pid}/offerings/{off['id']}",{"is_current":True}); print("RC_SET_CURRENT",st,json.dumps(d)[:300])
