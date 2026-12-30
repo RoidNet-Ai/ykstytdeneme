@@ -47,6 +47,11 @@ def http(method, url, token=None, body=None):
         return 0, {"error": type(e).__name__}
 
 def b64u(b): return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+_TOK = [None, 0]
+def fresh_tok():
+    if not _TOK[0] or time.time() > _TOK[1] - 120:
+        _TOK[0] = asc_token(); _TOK[1] = time.time() + 1200
+    return _TOK[0]
 def asc_token():
     from cryptography.hazmat.primitives import hashes, serialization
     from cryptography.hazmat.primitives.asymmetric import ec, utils
@@ -214,6 +219,7 @@ def terr_of(row, inc):
     return None
 
 def apple_sub(tok, sub, apply):
+    tok = fresh_tok()
     sid, pid = sub["id"], (sub.get("attributes") or {}).get("productId")
     rec = {"id": pid, "kind": "sub", "asc_id": sid, "state": (sub.get("attributes") or {}).get("state")}
     rows, inc, st = asc_all(tok, f"/v1/subscriptions/{sid}/prices?include=subscriptionPricePoint,territory&limit=200")
@@ -276,6 +282,7 @@ def apple_sub(tok, sub, apply):
     return rec
 
 def apple_iap(tok, iap, apply):
+    tok = fresh_tok()
     iid, pid = iap["id"], (iap.get("attributes") or {}).get("productId")
     rec = {"id": pid, "kind": "iap", "asc_id": iid, "state": (iap.get("attributes") or {}).get("state")}
     st, d = http("GET", f"{ASC}/v2/inAppPurchases/{iid}/iapPriceSchedule?include=manualPrices,baseTerritory", tok)
@@ -324,6 +331,7 @@ def apple_iap(tok, iap, apply):
     return rec
 
 def apple_app(tok, slug, pkg, app_rec, apply):
+    tok = fresh_tok()
     rec = {"slug": slug, "package": pkg, "products": [], "changed": 0, "diff_territories": 0, "failures": []}
     if not app_rec: rec["status"] = "no_record"; return rec
     aid = app_rec["id"]; rec["app_id"] = aid
