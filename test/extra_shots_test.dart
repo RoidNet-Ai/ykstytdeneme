@@ -11,7 +11,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:yks_tyt_deneme/app.dart';
 import 'package:yks_tyt_deneme/core/models/question.dart';
 import 'package:yks_tyt_deneme/core/store/progress_store.dart';
 import 'package:yks_tyt_deneme/core/theme/app_theme.dart';

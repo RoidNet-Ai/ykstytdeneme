@@ -1,1 +1,1 @@
-İlk sürüm: TYT Türkçe, Matematik, Sosyal ve Fen soruları, açıklamalı çözümler, mini deneme, yanlışlarım ve istatistik.
+Küçük güncelleme: geri ve çıkış davranışı daha net, mağaza görselleri yenilendi ve genel düzeltmeler yapıldı. TYT çalışmanda başarılar!
