@@ -209,7 +209,7 @@ def apple_read(at):
             "releaseType": a.get("releaseType"), "platform": a.get("platform"),
             "createdDate": a.get("createdDate"), "build": (builds.get(bid) or {}).get("version")})
     # availability / territories
-    for path in (f"/v1/apps/{aid}/appAvailabilityV2?include=territoryAvailabilities",
+    for path in (f"/v1/apps/{aid}/appAvailabilityV2?include=territoryAvailabilities&limit[territoryAvailabilities]=200",
                  f"/v1/apps/{aid}/appAvailability"):
         st, d = http("GET", ASC + path, at)
         if st < 400 and d.get("data"):
@@ -308,35 +308,21 @@ def rc_read():
     if not key: return {"error": "no REVENUECAT_DEV_KEY in env"}
     st, d = http("GET", "https://api.revenuecat.com/v2/projects?limit=100", key)
     rec = {"projects_http": st, "projects_count": len(d.get("items") or []), "matches": []}
+    rec["scanned_projects"] = 0
     for p in d.get("items") or []:
         name = p.get("name") or ""
-        if "islamic" not in name.lower() and "wallpaper" not in name.lower(): continue
+        st2, d2 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/apps?limit=50", key)
+        rec["scanned_projects"] += 1
+        apps = d2.get("items") or []
+        exact = [a for a in apps if (a.get("app_store") or {}).get("bundle_id") == PKG
+                 or (a.get("play_store") or {}).get("package_name") == PKG]
+        if not exact: continue
         m = {"project_id": p.get("id"), "project_name": name, "apps": [], "products": [],
              "entitlements": [], "offerings": []}
-        st2, d2 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/apps?limit=50", key)
-        for a in d2.get("items") or []:
+        for a in apps:
             m["apps"].append({"id": a.get("id"), "name": a.get("name"), "type": a.get("type"),
                 "bundle_id": (a.get("app_store") or {}).get("bundle_id"),
                 "package_name": (a.get("play_store") or {}).get("package_name")})
-        st3, d3 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/products?limit=100", key)
-        for pr in d3.get("items") or []:
-            m["products"].append({"id": pr.get("id"), "store_identifier": pr.get("store_identifier"),
-                "type": pr.get("type"), "app_id": pr.get("app_id"),
-                "subscription": pr.get("subscription")})
-        st4, d4 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/entitlements?limit=100", key)
-        for e in d4.get("items") or []:
-            m["entitlements"].append({"id": e.get("id"), "lookup_key": e.get("lookup_key"),
-                                      "display_name": e.get("display_name")})
-        st5, d5 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/offerings?limit=100", key)
-        for o in d5.get("items") or []:
-            off = {"id": o.get("id"), "lookup_key": o.get("lookup_key"), "is_current": o.get("is_current"), "packages": []}
-            st6, d6 = http("GET", f"https://api.revenuecat.com/v2/projects/{p['id']}/offerings/{o['id']}/packages?limit=100", key)
-            for pk in d6.get("items") or []:
-                off["packages"].append({"id": pk.get("id"), "lookup_key": pk.get("lookup_key"),
-                    "products": [{"product_id": x.get("product_id"),
-                                  "eligibility_criteria": x.get("eligibility_criteria")}
-                                 for x in (pk.get("products") or [])]})
-            m["offerings"].append(off)
         rec["matches"].append(m)
     return rec
 
