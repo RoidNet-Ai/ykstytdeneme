@@ -265,10 +265,13 @@ def apple_state(at):
             locs, _ = asc_all(at, f"/v1/subscriptions/{s['id']}/subscriptionLocalizations?limit=50")
             print("ASC_SUB", s["id"], a.get("productId"), a.get("name"), a.get("state"),
                   a.get("subscriptionPeriod"), "locs",
-                  [(l["attributes"].get("locale"), l["attributes"].get("name")) for l in locs])
+                  [(l["attributes"].get("locale"), l["attributes"].get("name"),
+                    l["attributes"].get("state"), l["attributes"].get("description")) for l in locs])
             s["_locs"] = locs
-            prices, _ = asc_all(at, f"/v1/subscriptions/{s['id']}/prices?filter[territory]=USA&include=subscriptionPricePoint&limit=10")
-            print("  USA_PRICE_ROWS", len(prices))
+            prices, _ = asc_all(at, f"/v1/subscriptions/{s['id']}/prices?include=subscriptionPricePoint,territory&limit=200")
+            usa = [r for r in prices if (((r.get("relationships") or {}).get("territory") or {}).get("data") or {}).get("id") == "USA"]
+            print("  PRICE_ROWS", len(prices), "USA_ROWS", len(usa),
+                  [(r.get("attributes") or {}).get("startDate") for r in usa])
     iaps, _ = asc_all(at, f"/v1/apps/{app_id}/inAppPurchasesV2?limit=200")
     for i in iaps:
         a = i["attributes"]
