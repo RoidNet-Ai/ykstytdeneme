@@ -503,10 +503,14 @@ def app_price_free(app):
 def availability_verify(app):
     st,av=call('GET',f'/v1/apps/{app}/appAvailabilityV2',quiet=True)
     if st<300 and av.get('data'):
-        tas=getall(f"/v2/appAvailabilities/{av['data']['id']}/territoryAvailabilities",**{'limit':200})
+        tas=getall(f"/v2/appAvailabilities/{av['data']['id']}/territoryAvailabilities",**{'limit':200,'include':'territory'})
         avail=[t for t in tas if (t.get('attributes') or {}).get('available')]
-        print('TERRITORIES total=',len(tas),'available=',len(avail))
-        if len(avail)<len(tas): FAIL.append(f'availability {len(avail)}/{len(tas)}')
+        chn=[t for t in tas if (((t.get('relationships') or {}).get('territory') or {}).get('data') or {}).get('id')=='CHN']
+        print('TERRITORIES total=',len(tas),'available=',len(avail),
+              'CHN=',[(c['id'],(c.get('attributes') or {}).get('available')) for c in chn])
+        missing=[t for t in tas if not (t.get('attributes') or {}).get('available')]
+        non_chn=[t for t in missing if t not in chn]
+        if non_chn: FAIL.append(f'availability {len(avail)}/{len(tas)} non-CHN missing {len(non_chn)}')
     else: print('TERRITORIES read failed',st); FAIL.append('availability read')
 def collect_items(app,ver):
     items=[('appStoreVersion',ver['id'],ver['attributes'].get('versionString'))]
@@ -563,6 +567,41 @@ def inspect(app,ver):
     print('ITEMS_TO_SUBMIT',collect_items(app,ver))
     for s in getall(f'/v1/apps/{app}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20}):
         print('REVIEW_SUBMISSION',s['id'],s['attributes'].get('state'),'submitted=',s['attributes'].get('submittedDate'))
+def remove_china(app):
+    """Remove mainland China (CHN) availability only, to unblock submission
+    when China SECURITY/AIGC compliance forms are PENDING_COLLECT."""
+    st,av=call('GET',f'/v1/apps/{app}/appAvailabilityV2',quiet=True)
+    assert st<300 and av.get('data'),f'appAvailabilityV2 read {st}'
+    avid=av['data']['id']
+    tas=getall(f'/v2/appAvailabilities/{avid}/territoryAvailabilities',**{'limit':200,'include':'territory'})
+    chn=[t for t in tas if (((t.get('relationships') or {}).get('territory') or {}).get('data') or {}).get('id')=='CHN']
+    print('CHINA entries',[(c['id'],c.get('attributes')) for c in chn])
+    if not chn:
+        print('CHINA no CHN territoryAvailability entry'); return False
+    entry=chn[0]
+    if not (entry.get('attributes') or {}).get('available'):
+        print('CHINA already unavailable'); return True
+    st,d=call('PATCH',f"/v1/territoryAvailabilities/{entry['id']}",
+        {'data':{'type':'territoryAvailabilities','id':entry['id'],
+                 'attributes':{'available':False}}})
+    print('CHINA_PATCH',st,json.dumps(d)[:1500])
+    if st>=400:
+        # Fallback: recreate app availability without CHN (v2, included)
+        keep=[t for t in tas if t['id']!=entry['id']]
+        included=[{'type':'territoryAvailabilities','id':f'${i}',
+                   'attributes':{'available':bool((t.get('attributes') or {}).get('available'))},
+                   'relationships':{'territory':{'data':{'type':'territories',
+                       'id':(((t.get('relationships') or {}).get('territory') or {}).get('data') or {}).get('id')}}}}
+                  for i,t in enumerate(keep)]
+        st,d=call('POST','/v2/appAvailabilities',{'data':{'type':'appAvailabilities',
+            'attributes':{'availableInNewTerritories':True},
+            'relationships':{'app':{'data':{'type':'apps','id':app}},
+                'territoryAvailabilities':{'data':[{'type':'territoryAvailabilities','id':x['id']} for x in included]}}},
+            'included':included})
+        print('CHINA_RECREATE',st,json.dumps(d)[:1500])
+    availability_verify(app)
+    return st<300
+
 def submit(app,ver):
     assert ver is not None,'no editable version'
     assert ver['attributes'].get('versionString')==VERSION,ver['attributes'].get('versionString')
@@ -600,11 +639,24 @@ def submit(app,ver):
         st,d=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions',
             'attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':app}}}}})
         assert st<300,d; sub_id=d['data']['id']; print('CREATED_SUBMISSION',sub_id)
-    for kind,rid,label in items:
+    def add_item(kind,rid,label):
         st,d=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems',
             'relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sub_id}},
                              kind:{'data':{'type':kind+'s','id':rid}}}}})
         print('ADD_ITEM',kind,label,rid,'->',st)
+        return st,d
+    version_status=None
+    for kind,rid,label in items:
+        st,d=add_item(kind,rid,label)
+        if kind=='appStoreVersion': version_status=st
+    if version_status is not None and version_status>=400:
+        print('VERSION_ADD_BLOCKED',version_status,'- trying mainland China removal')
+        if remove_china(app):
+            time.sleep(10)
+            st,d=add_item('appStoreVersion',ver['id'],ver['attributes'].get('versionString'))
+            print('VERSION_ADD_AFTER_CHINA_REMOVAL',st)
+        else:
+            print('CHINA_REMOVAL_FAILED')
     st,d=call('PATCH',f'/v1/reviewSubmissions/{sub_id}',
         {'data':{'type':'reviewSubmissions','id':sub_id,'attributes':{'submitted':True}}})
     print('SUBMIT_PATCH',st,json.dumps(d)[:3000]); time.sleep(15)

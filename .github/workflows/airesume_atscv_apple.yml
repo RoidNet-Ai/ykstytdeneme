@@ -21,7 +21,8 @@ jobs:
       APP_SRC: app-src
     steps:
       - uses: actions/checkout@v4
-      - name: Checkout app store assets (public during submission window)
+      - name: Checkout app store assets (prepare/play only; inspect/submit need no app files)
+        if: ${{ inputs.mode == 'prepare' || inputs.mode == 'play' }}
         uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/airesumebuilder.atscv
