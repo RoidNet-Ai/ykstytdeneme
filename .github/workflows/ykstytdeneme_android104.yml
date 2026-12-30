@@ -1,0 +1,133 @@
+name: ykstytdeneme 1.0.4 Android (release build, emulator double-back proof, Play send)
+# Code changed for 1.0.4, so Play gets the matching update. Emulator proof
+# gates the Play send: first back stays + notice, second back exits.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'proof-only or play-send'
+        required: true
+        default: 'proof-only'
+        type: choice
+        options: [proof-only, play-send, play-audit, play-readback]
+permissions: {contents: read}
+concurrency:
+  group: ykstytdeneme-android104
+  cancel-in-progress: false
+jobs:
+  build:
+    if: inputs.mode == 'proof-only' || inputs.mode == 'play-send'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '17'}
+      - uses: subosito/flutter-action@v2
+        with: {channel: stable, flutter-version: 3.50.3, cache: true}
+      - run: flutter pub get
+      - name: Guard + back tests
+        run: flutter test test/double_back_exit_guard_test.dart test/onboarding_back_test.dart
+      - name: Signing from CI secrets (required for Play AAB)
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 || secrets.KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD || secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS || secrets.KEYSTORE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD || secrets.KEYSTORE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ] || [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ]; then
+            echo "::error::signing secrets missing"; exit 1
+          fi
+          if [ -z "$KEY_PASSWORD" ]; then KEY_PASSWORD="$STORE_PASSWORD"; fi
+          printf '%s' "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/upload-keystore.jks"
+          {
+            echo "storePassword=$STORE_PASSWORD"
+            echo "keyPassword=$KEY_PASSWORD"
+            echo "keyAlias=$KEY_ALIAS"
+            echo "storeFile=$RUNNER_TEMP/upload-keystore.jks"
+          } > android/key.properties
+          echo "release signing configured"
+      - name: Build release APK (arm64+x64) + AAB 1.0.4+20
+        env:
+          ADMOB_APP_ID_ANDROID: ${{ secrets.ADMOB_APP_ID_ANDROID }}
+          RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
+          ADMOB_BANNER_ANDROID: ${{ secrets.ADMOB_BANNER_ANDROID }}
+          ADMOB_INTERSTITIAL_ANDROID: ${{ secrets.ADMOB_INTERSTITIAL_ANDROID }}
+          ADMOB_APPOPEN_ANDROID: ${{ secrets.ADMOB_APPOPEN_ANDROID }}
+          ADMOB_REWARDED_ANDROID: ${{ secrets.ADMOB_REWARDED_ANDROID }}
+          ADMOB_NATIVE_ANDROID: ${{ secrets.ADMOB_NATIVE_ANDROID }}
+        run: |
+          grep '^version:' pubspec.yaml
+          DEFINES="--dart-define=RC_ANDROID_KEY=$RC_ANDROID_KEY --dart-define=ADMOB_BANNER_ANDROID=$ADMOB_BANNER_ANDROID --dart-define=ADMOB_INTERSTITIAL_ANDROID=$ADMOB_INTERSTITIAL_ANDROID --dart-define=ADMOB_APPOPEN_ANDROID=$ADMOB_APPOPEN_ANDROID --dart-define=ADMOB_REWARDED_ANDROID=$ADMOB_REWARDED_ANDROID --dart-define=ADMOB_NATIVE_ANDROID=$ADMOB_NATIVE_ANDROID"
+          flutter build apk --release --target-platform android-arm64,android-x64 -PADMOB_APP_ID_ANDROID="$ADMOB_APP_ID_ANDROID" $DEFINES
+          flutter build appbundle --release -PADMOB_APP_ID_ANDROID="$ADMOB_APP_ID_ANDROID" $DEFINES
+          ls -la build/app/outputs/flutter-apk/ build/app/outputs/bundle/release/
+          sha256sum build/app/outputs/flutter-apk/app-release.apk build/app/outputs/bundle/release/app-release.aab
+          unzip -l build/app/outputs/flutter-apk/app-release.apk | grep -iE 'ic_launcher|mipmap' | head -20 || true
+      - uses: actions/upload-artifact@v4
+        with: {name: ykstytdeneme-104-apk, path: build/app/outputs/flutter-apk/app-release.apk, if-no-files-found: error}
+      - uses: actions/upload-artifact@v4
+        with: {name: ykstytdeneme-104-aab, path: build/app/outputs/bundle/release/app-release.aab, if-no-files-found: error}
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: ykstytdeneme-104-apk, path: proven}
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Fresh install + double-back proof on release build
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-boot-timeout: 600
+          emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect
+          script: bash tool/ykstytdeneme_emulator.sh proven/app-release.apk release-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: ykstytdeneme-104-emulator, path: release-out/, if-no-files-found: warn}
+  play:
+    needs: [build, emulator]
+    if: inputs.mode == 'play-send'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/roidnet-dashboard
+          path: dash
+          sparse-checkout: |
+            apps/data-safety/ykstytdeneme.csv
+      - uses: actions/download-artifact@v4
+        with: {name: ykstytdeneme-104-aab, path: aab}
+      - run: pip install --quiet google-auth requests
+      - name: Play production send 1.0.4 code 20 + read-back
+        env:
+          MODE: send
+          AAB_PATH: aab/app-release.aab
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 tools/ykstytdeneme_play104.py
+  play_readonly:
+    if: inputs.mode == 'play-audit' || inputs.mode == 'play-readback'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Play ${{ inputs.mode }}
+        env:
+          MODE: ${{ inputs.mode == 'play-audit' && 'audit' || 'readback' }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 tools/ykstytdeneme_play104.py
