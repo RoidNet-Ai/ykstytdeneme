@@ -66,11 +66,10 @@ SHOT_DIMS = {(1179, 2556), (1290, 2796), (1242, 2688), (1284, 2778),
 SUBTITLES = {'ar-SA': 'مناسك وأدعية الحج والعمرة',
              'en-US': 'Hajj and Umrah Guide'}
 WHATS_NEW = {
-    'ar-SA': ('جديد: إزالة كل الإعلانات للأبد بشراء واحد من الإعدادات. '
-              'المحتوى كله مفتوح للجميع كما هو، مع تحسينات عامة.'),
-    'en-US': ('New: remove all ads forever with one purchase in Settings. '
-              'All content stays open to everyone, plus general '
-              'improvements.'),
+    'ar-SA': ('إصلاح شاشة البداية وتحسين تحميل الإعلانات. '
+              'المحتوى كله مفتوح للجميع كما هو.'),
+    'en-US': ('Splash screen fix and ad loading improvements. '
+              'All content stays open to everyone.'),
 }
 FOOTERS = {
     'ar-SA': (f'\n\nشروط الاستخدام: {TERMS_URL}'
@@ -94,9 +93,12 @@ Access: No account, login, or demo credentials are needed. Open the app
 and all content is available immediately and free for everyone; nothing
 is locked behind the purchase. There is no age gate and no user content.
 
-What changed in this version: a single optional lifetime remove-ads
-purchase was added. Content and navigation are otherwise the same as
-the live version.
+What changed in this version: the launch (splash) screen icon is no
+longer clipped on Android 12+, iOS native ads now load through a
+registered native ad factory, and an optional rewarded ad entry was
+added on the home screen (watch a short ad to open a bonus dua;
+nothing is locked behind it). Content and navigation are otherwise
+the same as the live version.
 
 In-app purchase: com.roidnet.nusuk.hajj.omra.remove_ads_lifetime
 (Remove Ads for Life, USD 4.99, one-time, non-consumable). It removes
