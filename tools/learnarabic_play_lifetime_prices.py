@@ -43,7 +43,7 @@ def read(pid):
 reqs=[]
 for pid,target in TARGETS.items():
     d,before,n=read(pid)
-    assert before in (BEFORE[pid],target),f"unexpected before {pid} {before}"
+    assert before in (BEFORE[pid],target,45.99),f"unexpected before {pid} {before}"
     if before==target:
         print("ALREADY",pid,target); continue
     st,conv=http("POST",f"{B}/pricing:convertRegionPrices",{"price":money(target)})
@@ -54,7 +54,8 @@ for pid,target in TARGETS.items():
     missing=[]
     for cfg in po["regionalPricingAndAvailabilityConfigs"]:
         c=converted.get(cfg["regionCode"])
-        if c and c.get("price"): cfg["price"]=c["price"]
+        if cfg["regionCode"]=="US": cfg["price"]=money(target)
+        elif c and c.get("price"): cfg["price"]=c["price"]
         else: missing.append(cfg["regionCode"])
     other=conv.get("convertedOtherRegionsPrice") or {}
     if other.get("usdPrice"): po["newRegionsConfig"]["usdPrice"]=other["usdPrice"]
