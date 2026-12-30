@@ -1,16 +1,39 @@
-YKS'nin ilk oturumu olan TYT'ye tüm derslerden hazırlan.
+TYT deneme çözmek, yanlışlarını görmek ve netlerini takip etmek için tek uygulama: YKS TYT Deneme Soru Bankası.
 
-Türkçe, Matematik, Fen ve Sosyal bölümleri için soru bankası.
+YKS'nin ilk oturumu olan TYT'ye hazırlanıyorsan bu uygulama senin için. TYT soru bankası içinde Türkçe, Matematik, Fen Bilimleri ve Sosyal Bilimler sorularını konu konu çözersin. Her sorunun açıklamalı çözümü var. Yanlış yaptığında nedenini hemen okursun ve aynı hatayı sınavda tekrarlamazsın.
 
-- Her soruda açıklamalı çözüm
-- Kısa mini deneme sınavları
-- İlerleme ve net takibi
-- Hesap yok, internetsiz çalışır
+NELER VAR?
+• TYT Türkçe soru bankası: sözcükte anlam, cümlede anlam, paragraf, ses bilgisi, yazım kuralları, noktalama, sözcük türleri, cümle bilgisi ve anlatım bozukluğu
+• TYT Matematik soru bankası: temel kavramlar, sayı basamakları, EBOB-EKOK, üslü ve köklü sayılar, mutlak değer, oran-orantı, yüzde, problemler, kümeler, permütasyon, olasılık, fonksiyonlar ve geometri
+• TYT Sosyal Bilimler soru bankası: tarih, coğrafya, felsefe ve din kültürü
+• TYT Fen Bilimleri soru bankası: fizik, kimya ve biyoloji
+• Mini deneme: 10 Türkçe, 5 Sosyal, 10 Matematik ve 5 Fen sorusu, 35 dakika süre; sınav bitince net hesabı
+• Net hesabı, 4 yanlışın 1 doğruyu götürmesi kuralına göre yapılır
+• Yanlışlarım: yanlış yaptığın soruları tekrar çöz, doğru çözünce listeden çıksın
+• Aralıklı tekrar: yanlışların 1, 3, 7 ve 14 gün sonra tekrar önüne gelir
+• Otomatik çalışma planı: sınav tarihine ve zayıf konularına göre bugünün görevleri
+• Günlük hedef ve isteğe bağlı günlük hatırlatıcı
+• Derse göre net analizi: Türkçe, Sosyal, Matematik ve Fen netlerini ayrı ayrı izle
+• İstatistik: günlük çözüm sayın, doğru oranın ve konu konu ilerlemen
+• YKS geri sayımı: ÖSYM tarihi otomatik gelir, yılını seç; açıklanmamış yıllarda tarihi kendin gir
+• Kaldığın yerden devam: uygulamayı kapatsan bile soru ve deneme tam kaldığın yerden açılır
+• İnternet gerekmez, hesap açman gerekmez; verilerin telefonunda kalır
+• Koyu tema
 
+NASIL ÇALIŞIRSIN?
+Konu seç, soru çöz, açıklamalı çözümü oku. Zayıf olduğun konularda daha çok pratik yap. Her gün kısa bir mini deneme çözerek süre yönetimini öğren. Deneme çözmek tek başına yetmez; yanlışlarını görmek ve tekrar etmek netlerini yükseltir. Bu uygulama ikisini de kolaylaştırır.
+
+ÜCRETSİZ VE PRO
 Ücretsiz: her konunun %35'i (en fazla 100 soru) açıklamalarıyla, günde 25 soru cevaplama ve günde 1 mini deneme; reklamlı. Pro: tüm soru bankası, sınırsız soru çözme ve mini deneme, yanlışları tekrar çözme ve tüm reklamların kaldırılması.
 
 Uygulamada reklamlar bulunur (Google AdMob); reklamlar cihazınızın reklam kimliğini kullanabilir. Herhangi bir satın alma tüm reklamları kaldırır.
 
 Pro abonelikleri (haftalık, aylık veya yıllık) yenilenme tarihinden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; Google Play abonelikleri bölümünden yönetilebilir veya iptal edilebilir. Tek seferlik ömür boyu Pro satın alma seçeneği de vardır.
 
-Sorular özgündür. ÖSYM ile bağlantılı değildir.
+İÇERİK HAKKINDA
+Sorular özgündür; ÖSYM veya MEB soruları değildir. Sınav yapısı ve tarihler ÖSYM duyurularına göre düzenlenir. Bu uygulama ÖSYM ile bağlantılı değildir. Resmî bilgiler için osym.gov.tr adresini ziyaret edin.
+
+Uygulamada 22.000'den fazla soru bulunur ve güncellemelerle yeni sorular eklenir. YKS hazırlığında düzenli soru çözmek, deneme çözmek ve yanlışlarını takip etmek isteyen her öğrenci için uygundur.
+
+Kullanım Şartları: https://roidnet.com/links/app-terms.html
+Gizlilik Politikası: https://roidnet.com/links/app-privacy.html
