@@ -1,0 +1,90 @@
+name: nusuk store 2.0.6 (audit/play/apple/verify)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, play, apple_prepare, apple_submit, verify]
+        default: audit
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      VERSION: '2.0.6'
+      BUILD: '1058'
+      CODE: '1058'
+      TAG: 'v2.0.6-1058'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests google-auth
+      - name: Play state (audit/verify)
+        if: inputs.mode == 'audit' || inputs.mode == 'verify'
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          test -n "$PLAY_SA_JSON" || PLAY_SA_JSON="${{ secrets.PLAY_SA_JSON }}"
+          PLAY_SA_JSON="$PLAY_SA_JSON" python3 tools/nusuk_play_upload.py state
+      - name: Play products + RevenueCat match (audit/verify)
+        if: inputs.mode == 'audit' || inputs.mode == 'verify'
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json,os,requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request as GReq
+          raw=os.environ.get("PLAY_SA_JSON") or ""
+          creds=service_account.Credentials.from_service_account_info(json.loads(raw),scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          creds.refresh(GReq()); h={"Authorization":"Bearer "+creds.token}
+          pkg="com.roidnet.nusuk.hajj.omra"
+          r=requests.get(f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}/inappproducts",headers=h,timeout=60)
+          print("PLAY_IAP_LIST",r.status_code)
+          for p in r.json().get("inappproduct",[]):
+              print("PLAY_IAP",p.get("sku"),p.get("status"),json.dumps(p.get("defaultPrice"))[:220],json.dumps(p.get("prices"))[:300])
+          key=os.environ.get("REVENUECAT_DEV_KEY","")
+          print("RC_KEY_PRESENT",bool(key))
+          if key:
+              rh={"Authorization":"Bearer "+key}
+              base="https://api.revenuecat.com/v2/projects/projeb1034ed"
+              for path in ["/apps?limit=50","/products?limit=100","/entitlements?limit=50","/offerings?limit=50"]:
+                  r=requests.get(base+path,headers=rh,timeout=60)
+                  print("RC",path,r.status_code)
+                  if r.status_code==200:
+                      for it in r.json().get("items",[]):
+                          print("RC_ITEM",path.split("?")[0],json.dumps(it)[:500])
+          PY
+      - name: Apple inspect (audit/verify)
+        if: inputs.mode == 'audit' || inputs.mode == 'verify'
+        env:
+          MODE: inspect
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+        run: python3 tools/nusuk_apple.py
+      - name: Play upload + explicit send + read-back
+        if: inputs.mode == 'play'
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 tools/nusuk_play_upload.py apply
+      - name: Apple prepare (version, notes, build, AFTER_APPROVAL)
+        if: inputs.mode == 'apple_prepare'
+        env:
+          MODE: prepare
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+        run: python3 tools/nusuk_apple.py
+      - name: Apple submit + read-back
+        if: inputs.mode == 'apple_submit'
+        env:
+          MODE: submit
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+        run: python3 tools/nusuk_apple.py
