@@ -286,7 +286,13 @@ def apple_set_sub_price(at, sub_id, usd):
     eq, _ = asc_all(at, f"/v1/subscriptionPricePoints/{point['id']}/equalizations?limit=200&include=territory")
     target = {}
     for e in eq:
-        t = (e.get("attributes") or {}).get("territory")
+        t = (e.get("attributes") or {}).get("territory") or \
+            ((((e.get("relationships") or {}).get("territory") or {}).get("data") or {}).get("id"))
+        if not t:
+            try:
+                pad = "=" * (-len(e["id"]) % 4)
+                t = json.loads(base64.urlsafe_b64decode(e["id"] + pad)).get("t")
+            except Exception: t = None
         if t: target[t] = e["id"]
     target["USA"] = point["id"]
     print("ASC_EQUALIZED_TERRITORIES", len(target))
@@ -322,6 +328,12 @@ def apple_upsert_locs(at, sub, key):
                          {"data": {"type": "subscriptionLocalizations", "id": lid,
                                    "attributes": {"name": name, "description": desc}}})
             print("ASC_LOC_EDIT", key, locale, st, "" if st == 200 else json.dumps(d)[:400])
+            if st == 409:
+                st, d = http("POST", ASC + "/v1/subscriptionLocalizations", at,
+                             {"data": {"type": "subscriptionLocalizations",
+                                       "attributes": {"locale": locale, "name": name, "description": desc},
+                                       "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sub["id"]}}}}})
+                print("ASC_LOC_NEW_VERSION", key, locale, st, "" if st in (200, 201) else json.dumps(d)[:400])
         else:
             st, d = http("POST", ASC + "/v1/subscriptionLocalizations", at,
                          {"data": {"type": "subscriptionLocalizations",
@@ -361,7 +373,7 @@ def apple_apply(at):
             "relationships": {"subscription": {"data": {"type": "subscriptions", "id": weekly["id"]}},
                               "availableTerritories": {"data": [{"type": "territories", "id": t["id"]} for t in terr]}}}})
         print("ASC_WEEKLY_AVAILABILITY", st, len(terr), "" if st in (200, 201) else json.dumps(d)[:500])
-        apple_set_sub_price(at, weekly["id"], PRICES["weekly"])
+    apple_set_sub_price(at, weekly["id"], PRICES["weekly"])
     # rename/edit localizations on existing products themselves
     apple_upsert_locs(at, weekly, "weekly")
     apple_upsert_locs(at, by_pid[MONTHLY_APPLE], "monthly")
