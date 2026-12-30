@@ -17,3 +17,10 @@ for d in sorted(os.listdir(M)):
     else: print(f'LOCALE {code}: REJECTED {r.status_code} {r.text[:300]!r}')
 r=s.post(f'{B}/edits/{eid}:commit')
 print('COMMIT',r.status_code,r.text[:300].replace('\n',' '))
+
+# Independent read-back in a fresh edit: print live listing lengths.
+e=s.post(B+'/edits',json={}); eid=e.json()['id']
+r=s.get(B+f'/edits/{eid}/listings')
+for item in r.json().get('listings',[]):
+    print('READBACK',item.get('language'),'title',len(item.get('title') or ''),'short',len(item.get('shortDescription') or ''),'full',len(item.get('fullDescription') or ''))
+s.delete(B+f'/edits/{eid}')
