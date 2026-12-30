@@ -9,7 +9,7 @@ on:
         required: true
         default: 'inspect'
         type: choice
-        options: [inspect, prepare, submit, verify]
+        options: [inspect, prepare, submit, verify, cancel-assets]
 permissions: {contents: read}
 concurrency:
   group: ykstytdeneme-finish104-apple
