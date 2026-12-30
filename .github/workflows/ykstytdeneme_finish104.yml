@@ -1,0 +1,30 @@
+name: ykstytdeneme finish 1.0.4 Apple (inspect/prepare/submit/verify)
+# Muhammad 2026-12-30: never leave anything stuck. Guarded to
+# com.roidnet.ykstytdeneme 1.0.4 build 20, AFTER_APPROVAL, combined submit.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect, prepare, submit or verify'
+        required: true
+        default: 'inspect'
+        type: choice
+        options: [inspect, prepare, submit, verify]
+permissions: {contents: read}
+concurrency:
+  group: ykstytdeneme-finish104-apple
+  cancel-in-progress: false
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: ykstytdeneme Apple 1.0.4 ${{ inputs.mode }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ykstytdeneme_finish104.py "${{ inputs.mode }}"
