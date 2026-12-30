@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       phase:
-        description: request, resend, signin or qr
+        description: request, resend, signin, qr or publish
         required: true
         default: request
       target:
@@ -43,6 +43,7 @@ jobs:
           SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
         run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json.enc -out state.json
       - name: Telegram ${{ inputs.phase }}
+        if: inputs.phase != 'publish'
         env:
           PHASE: ${{ inputs.phase }}
           TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
@@ -168,3 +169,43 @@ jobs:
           name: telegram-session-${{ inputs.target }}
           path: session.txt.enc
           retention-days: 1
+      - name: Download encrypted session
+        if: inputs.phase == 'publish'
+        uses: actions/download-artifact@v4
+        with:
+          name: telegram-session-${{ inputs.target }}
+          run-id: ${{ inputs.state_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish organisation secret
+        if: inputs.phase == 'publish'
+        env:
+          SETUP_KEY: ${{ secrets.TELEGRAM_SETUP_KEY }}
+          ORG_SECRETS_TOKEN: ${{ secrets.ORG_SECRETS_TOKEN }}
+        run: |
+          pip install --quiet pynacl
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in session.txt.enc -out session.txt
+          cat > publish_secret.py <<'PYEOF'
+          import base64, json, os, urllib.request
+          from nacl import encoding, public
+          tok = os.environ["ORG_SECRETS_TOKEN"]
+          org = "RoidNet-Ai"
+          name = "TELEGRAM_SESSION"
+          value = open("session.txt", encoding="utf-8").read().strip()
+          def req(method, url, data=None):
+              body = json.dumps(data).encode() if data is not None else None
+              r = urllib.request.Request(url, data=body, method=method)
+              r.add_header("Authorization", "Bearer " + tok)
+              r.add_header("Accept", "application/vnd.github+json")
+              if body:
+                  r.add_header("Content-Type", "application/json")
+              with urllib.request.urlopen(r) as resp:
+                  return resp.status, resp.read()
+          st, body = req("GET", "https://api.github.com/orgs/" + org + "/actions/secrets/public-key")
+          key = json.loads(body)
+          sealed = public.SealedBox(public.PublicKey(key["key"].encode(), encoding.Base64Encoder())).encrypt(value.encode())
+          st, _ = req("PUT", "https://api.github.com/orgs/" + org + "/actions/secrets/" + name,
+                      {"encrypted_value": base64.b64encode(sealed).decode(), "key_id": key["key_id"], "visibility": "all"})
+          print("ORG_SECRET_PUT", st)
+          PYEOF
+          python publish_secret.py
+          rm -f session.txt
