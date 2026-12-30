@@ -92,6 +92,13 @@ def play_one(sess,slug,pkg,apply):
         play_req(sess,"DELETE",f"{PB}/{pkg}/edits/{eid}"); return out
     not_sent = draft  # do not send a draft release just for a phone number
     st3,com=play_req(sess,"POST",f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview={'true' if not_sent else 'false'}",{})
+    # First-release apps already sent for review read as production:draft, but
+    # Google rejects changesNotSentForReview for them ("sent automatically").
+    # Retry without the parameter: Google auto-sends only this details change;
+    # the release itself was already sent (menopausetracker, 2026-12-30).
+    if st3==400 and "must not be set" in str(com):
+        st3,com=play_req(sess,"POST",f"{PB}/{pkg}/edits/{eid}:commit",{})
+        not_sent=False; out["commit_retry"]="auto-sent"
     out["commit_status"]=st3; out["changes_not_sent"]=not_sent
     if st3>=400:
         out["action"]="commit-failed"; out["error"]=str(com)[:300]
