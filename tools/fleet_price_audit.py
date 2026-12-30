@@ -18,8 +18,20 @@ STOPPED = R.STOPPED
 http = R.http
 
 def norm(pid, pkg):
-    p = pid or ""
+    p = (pid or "").split(":")[0]  # RevenueCat Play id: product:basePlan
     if p.startswith(pkg + "."): p = p[len(pkg) + 1:]
+    elif p.startswith("com.roidnet."):
+        for tok in (".pro_", ".premium_", ".remove_ads", ".disable_ads"):
+            i = p.find(tok)
+            if i >= 0: p = p[i + 1:]; break
+    for pre in ("discount.", "offer.", "nq."):
+        if p.startswith(pre): p = p[len(pre):]
+    p = p.replace("_yr_welcome", "_yearly_welcome").replace("_discount_offer", "_discount")
+    if p.endswith("_offer"): p = p[:-6] + "_discount"
+    p = {"pro_yrdisc": "pro_yearly_discount", "pro_lifetime_pack": "pro_lifetime",
+         "access_90day_nr": "access_90day", "premium_monthly": "pro_monthly",
+         "premium_yearly": "pro_yearly", "roidnet.wallpaper.monthly": "pro_monthly",
+         "roidnet.wallpaper.yearly": "pro_yearly"}.get(p, p)
     return p
 
 # ---------------- Play raw ----------------
@@ -163,7 +175,7 @@ def rc_fleet(pkgs):
 
 # ---------------- analysis ----------------
 def base_of(nid):
-    for suf in ("_discount", "_offer", "_welcome", "_disc", "_promo"):
+    for suf in ("_discount", "_offer", "_welcome", "_disc", "_promo", ".discount"):
         if nid.endswith(suf): return nid[:-len(suf)]
     if nid.endswith("yrdisc"): return nid[:-6] + "yearly"
     if nid.endswith("_yrdisc"): return nid[:-7] + "_yearly"
