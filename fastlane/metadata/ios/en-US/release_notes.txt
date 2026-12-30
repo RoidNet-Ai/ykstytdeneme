@@ -1,1 +1,1 @@
-First release: TYT question bank, mini mock exams, mistakes notebook, spaced review and YKS countdown.
+Small update: clearer back and exit behavior, refreshed store images, and general fixes. Good luck with your TYT practice!
