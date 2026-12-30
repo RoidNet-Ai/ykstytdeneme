@@ -1,0 +1,15 @@
+name: currency.syria.usd store inspect (read-only)
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth pyjwt
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          RC_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/currency_store_inspect.py
