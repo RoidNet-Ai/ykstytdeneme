@@ -566,7 +566,7 @@ def reprice():
             if bp.get("otherRegionsConfig") is not None:
                 if other.get("usdPrice"): bp["otherRegionsConfig"]["usdPrice"]=other["usdPrice"]
                 if other.get("eurPrice"): bp["otherRegionsConfig"]["eurPrice"]=other["eurPrice"]
-        reqs.append({"subscription":s,"updateMask":"basePlans","regionsVersion":s.get("regionsVersion"),"latencyTolerance":"PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"})
+        reqs.append({"subscription":s,"updateMask":"basePlans","regionsVersion":conv.get("regionsVersion") or s.get("regionsVersion"),"latencyTolerance":"PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"})
         print("REPRICE_SUB",pid,usd,"TRY",TRY[pid])
     st,d=http("POST",f"{B}/subscriptions:batchUpdate",{"requests":reqs})
     print("SUBS_BATCH",st,json.dumps(d)[:800]); assert st==200,d
@@ -582,7 +582,7 @@ def reprice():
     if po.get("newRegionsConfig") is not None:
         if other.get("usdPrice"): po["newRegionsConfig"]["usdPrice"]=other["usdPrice"]
         if other.get("eurPrice"): po["newRegionsConfig"]["eurPrice"]=other["eurPrice"]
-    st,d=http("POST",f"{B}/oneTimeProducts:batchUpdate",{"requests":[{"oneTimeProduct":s,"updateMask":"purchaseOptions","regionsVersion":s.get("regionsVersion"),"allowMissing":False,"latencyTolerance":"PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+    st,d=http("POST",f"{B}/oneTimeProducts:batchUpdate",{"requests":[{"oneTimeProduct":s,"updateMask":"purchaseOptions","regionsVersion":conv.get("regionsVersion") or s.get("regionsVersion"),"allowMissing":False,"latencyTolerance":"PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
     print("OTP_BATCH",st,json.dumps(d)[:800]); assert st==200,d
 def apply_listings():
     st,ed=http("POST",f"{B}/edits",{}); assert st==200,ed; eid=ed["id"]
