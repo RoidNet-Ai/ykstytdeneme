@@ -1,0 +1,44 @@
+name: Regional prices standard conversion (worked apps only)
+# Muhammad 2026-12-30: unify regional prices on stores' standard
+# conversion/equalization from USD base; USD unchanged; external excluded.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "audit, apply or verify"
+        required: true
+        default: "audit"
+      slugs:
+        description: "Comma-separated slugs (empty = all worked apps)"
+        required: false
+        default: ""
+      store:
+        description: "both, play or apple"
+        required: false
+        default: "both"
+permissions: {contents: read}
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth
+      - name: Regional prices standard conversion
+        env:
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -o pipefail
+          python3 tools/regional_prices_standard.py --mode "${{ inputs.mode }}" --slugs "${{ inputs.slugs }}" --store "${{ inputs.store }}" | tee regional-prices-log.txt
+          cat regional-prices-report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regional-prices-${{ inputs.mode }}-${{ inputs.store }}
+          path: |
+            regional-prices-report.md
+            regional-prices-report.json
+            regional-prices-log.txt
+          retention-days: 14
