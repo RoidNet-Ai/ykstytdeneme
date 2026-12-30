@@ -303,7 +303,18 @@ def apple_iap(tok, iap, apply):
     rec["manual_rows"] = len(rows); rec["base_territory"] = base_t
     usa_ppid = cur.get("USA")
     if not usa_ppid:
-        rec["failure"] = "no USA manual price"; return rec
+        rec["failure"] = f"no USA manual price base={base_t} manual_rows={len(rows)} territories={sorted(cur)[:10]} points={[(points.get(v) or {}).get('customerPrice') for v in list(cur.values())[:5]]}"
+        # Automatic prices may carry the standard equalization already:
+        arows, ainc, ast = asc_all(tok, f"/v1/inAppPurchasePriceSchedules/{sched['id']}/automaticPrices?include=inAppPurchasePricePoint,territory&limit=200")
+        rec["automatic_status"] = ast; rec["automatic_rows"] = len(arows)
+        apoints = {i["id"]: i.get("attributes") or {} for i in ainc if i.get("type") == "inAppPurchasePricePoints"}
+        for row in arows:
+            ppid = (((row.get("relationships") or {}).get("inAppPurchasePricePoint") or {}).get("data") or {}).get("id")
+            t = terr_of(row, ainc)
+            if t in ("USA", "TUR"):
+                rec[f"automatic_{t.lower()}"] = (apoints.get(ppid) or {}).get("customerPrice")
+        rec["failure"] += f" automatic_status={rec.get('automatic_status')} automatic_rows={rec.get('automatic_rows')} auto_usa={rec.get('automatic_usa')} auto_tur={rec.get('automatic_tur')}"
+        return rec
     rec["usd"] = float(points.get(usa_ppid, {}).get("customerPrice") or 0) or None
     rec["try_before"] = (points.get(cur.get("TUR"), {}) or {}).get("customerPrice")
     # Standard = base USA + only USA manual price (Apple equalizes rest).
