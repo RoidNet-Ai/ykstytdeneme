@@ -4,7 +4,7 @@ Purpose and audience: a Turkish university entrance exam (YKS TYT) question bank
 
 Access: no account, login or demo credentials are needed. Everything can be reviewed from a fresh install. The first 35% of every topic (capped at 100 questions per topic) is free with explanations, plus 25 practice answers a day and 1 mini mock exam a day. Locked questions show the paywall. Watching a rewarded ad unlocks 10 more questions. Paid content stays locked if purchase validation is unavailable; free content stays open.
 
-In-app purchases (already approved and live from the previous version; any new product version Apple shows is submitted together with this version):
+In-app purchases (already approved and live):
 - com.roidnet.ykstytdeneme.pro_weekly - Pro weekly subscription, USD 1.99. Unlocks the full question bank, unlimited practice and mock exams, mistakes retry, and removes all ads. Renews weekly.
 - com.roidnet.ykstytdeneme.pro_monthly - Pro monthly subscription, USD 4.99. Same Pro unlock. Renews monthly.
 - com.roidnet.ykstytdeneme.pro_yearly - Pro yearly subscription, USD 34.99. Same Pro unlock. Renews yearly.
@@ -18,10 +18,6 @@ Tracking: this app does not track users. There is no App Tracking Transparency r
 
 External services: RevenueCat validates purchases and restore (anonymous app user id, no account). Google AdMob serves non-personalized ads (banner, interstitial, app-open, native labelled as ad, rewarded) to free users only; any Pro purchase or Remove Ads removes all ads. No analytics or crash SDK, no user content is sent to a server, and question content is bundled in the app.
 
-What changed in 1.0.4: clearer Android back/exit behavior (first back press on the home screen shows a notice and stays, a second press within 2 seconds exits; back from another tab returns home first), refreshed store screenshots and header/search assets, and general fixes. No feature, price or content change.
-
-Metadata: every localization description ends with labeled Terms of Use (EULA) and Privacy Policy links:
-Terms of Use (EULA): https://roidnet.com/links/app-terms.html
-Privacy Policy: https://roidnet.com/links/app-privacy.html
+What changed in 1.0.4: clearer Android back/exit behavior, refreshed store images, general fixes. No feature, price or content change. Every description ends with labeled Terms of Use (EULA) and Privacy Policy links (roidnet.com/links/app-terms.html and app-privacy.html).
 
 Regional differences: none in features. Prices are localized by territory. The exam content is Turkish; the interface language can be switched in Settings.
