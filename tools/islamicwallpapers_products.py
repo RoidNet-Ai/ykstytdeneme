@@ -268,6 +268,10 @@ def apple_state(at):
                   [(l["attributes"].get("locale"), l["attributes"].get("name"),
                     l["attributes"].get("state"), l["attributes"].get("description")) for l in locs])
             s["_locs"] = locs
+            st4, shot = http("GET", f"{ASC}/v1/subscriptions/{s['id']}/appStoreReviewScreenshot", at)
+            sd = shot.get("data") or {}
+            print("  REVIEW_SHOT", st4, sd.get("id"),
+                  ((sd.get("attributes") or {}).get("assetDeliveryState") or {}).get("state"))
             prices, _ = asc_all(at, f"/v1/subscriptions/{s['id']}/prices?include=subscriptionPricePoint,territory&limit=200")
             usa = [r for r in prices if (((r.get("relationships") or {}).get("territory") or {}).get("data") or {}).get("id") == "USA"]
             print("  PRICE_ROWS", len(prices), "USA_ROWS", len(usa),
@@ -324,7 +328,11 @@ def apple_set_sub_price(at, sub_id, usd):
     print("ASC_PRICE_SET_DONE created", created, "deleted", deleted)
 
 def apple_upsert_locs(at, sub, key):
-    locs = {l["attributes"].get("locale"): l for l in sub.get("_locs") or []}
+    locs = {}
+    for l in sub.get("_locs") or []:
+        loc = l["attributes"].get("locale")
+        if loc not in locs or l["attributes"].get("state") != "APPROVED":
+            locs[loc] = l
     for locale, name, desc in APPLE_LOCS[key]:
         if locale in locs:
             lid = locs[locale]["id"]
