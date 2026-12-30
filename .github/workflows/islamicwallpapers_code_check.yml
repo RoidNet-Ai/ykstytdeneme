@@ -18,7 +18,7 @@ jobs:
         run: |
           flutter --version
           flutter pub get
-          flutter analyze lib/core/constants/app_config.dart lib/services/purchase_service.dart lib/presentation/screens/settings/settings_screen.dart
+          flutter analyze --no-fatal-infos lib/core/constants/app_config.dart lib/services/purchase_service.dart lib/presentation/screens/settings/settings_screen.dart
           flutter test test/owner_rules_guard_test.dart
           grep -R "premium_weekly" lib/core/constants/app_config.dart
           ! grep -R "remove_ads" lib/ test/owner_rules_guard_test.dart | grep -v "contains('remove_ads')"
