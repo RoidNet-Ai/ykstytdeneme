@@ -90,8 +90,8 @@ def describe(pid):
  print("RC_ACTIVE_ENT checked",checked,dict(active)); print("RC_CUST_SUBS",dict(subs))
  return apps,prods
 # desired: (platform type, store_identifier, rc type, package lookup)
-DESIRED=[("play_store","roidnet.wallpaper.monthly","subscription","$rc_monthly"),
-("play_store","roidnet.wallpaper.yearly","subscription","$rc_annual"),
+DESIRED=[("play_store","roidnet.wallpaper.monthly:premium-monthly-plan","subscription","$rc_monthly"),
+("play_store","roidnet.wallpaper.yearly:premium-yearly-plan","subscription","$rc_annual"),
 ("play_store","com.roidnet.islamicwallpapers.remove_ads","one_time","remove_ads"),
 ("app_store","com.roidnet.islamicwallpapers.premium_monthly","subscription","$rc_monthly"),
 ("app_store","com.roidnet.islamicwallpapers.premium_yearly","subscription","$rc_annual"),
