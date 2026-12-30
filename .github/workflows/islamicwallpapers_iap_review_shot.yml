@@ -1,0 +1,165 @@
+name: islamicwallpapers remove_ads IAP review screenshot (host)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [fix, verify]
+        default: fix
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      BUNDLE_ID: com.roidnet.islamicwallpapers
+      APP_ID: '6761366387'
+      IAP_VERSION_ID: 2f56981b-493b-4729-962a-756bb8b2ee3c
+      WAITING_SUBMISSION: b0229cd8-8c84-4615-8c50-bb4ef07faa7d
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/islamic-wallpapers
+          path: app
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: IAP review screenshot fix/verify
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          cat > /tmp/fix.py <<'PY'
+          import os,sys,time,json,hashlib
+          import jwt,requests
+          from PIL import Image
+          MODE=os.environ.get('MODE','fix')
+          API='https://api.appstoreconnect.apple.com'
+          APP=os.environ['APP_ID']; IAPVER=os.environ['IAP_VERSION_ID']
+          def token():
+              now=int(time.time())
+              return jwt.encode({'iss':os.environ['ASC_ISSUER_ID'],'iat':now,'exp':now+900,'aud':'appstoreconnect-v1'},os.environ['ASC_KEY_P8'],algorithm='ES256',headers={'kid':os.environ['ASC_KEY_ID'],'typ':'JWT'})
+          def call(m,path,body=None,**params):
+              h={'Authorization':'Bearer '+token()}
+              if body is not None: h['Content-Type']='application/json'
+              r=requests.request(m,API+path,headers=h,params=params or None,json=body,timeout=90)
+              d=r.json() if r.content else {}
+              print(m,path,'->',r.status_code,flush=True)
+              if r.status_code>=300: print('ERROR_BODY',json.dumps(d)[:6000],flush=True)
+              return r.status_code,d
+          def getall(path,**params):
+              out=[]; url=path; p=dict(params)
+              while url:
+                  s,d=call('GET',url,**p); p={}
+                  if s>=300: break
+                  out+=d.get('data',[]) if isinstance(d.get('data'),list) else ([d['data']] if d.get('data') else [])
+                  nxt=(d.get('links') or {}).get('next')
+                  url=nxt.replace(API,'') if nxt else None
+              return out
+          def state_report(tag):
+              print('=== READBACK',tag,'===')
+              s,d=call('GET',f'/v1/apps/{APP}')
+              print('APP',(d.get('data') or {}).get('id'),((d.get('data') or {}).get('attributes') or {}))
+              for v in getall(f'/v1/apps/{APP}/appStoreVersions',**{'filter[platform]':'IOS','limit':20}):
+                  a=v['attributes']
+                  if a.get('versionString')=='1.0.8':
+                      print('VERSION 1.0.8',a.get('appStoreState'),a.get('appVersionState'),'releaseType=',a.get('releaseType'),'id=',v['id'])
+                      s,bd=call('GET',f"/v1/appStoreVersions/{v['id']}/build")
+                      ba=(bd.get('data') or {}).get('attributes') or {}
+                      print('BUILD',(bd.get('data') or {}).get('id'),'version=',ba.get('version'),ba.get('processingState'))
+              iap=None
+              for x in getall(f'/v1/apps/{APP}/inAppPurchasesV2',**{'limit':50}):
+                  a=x['attributes']; print('IAP',a.get('productId'),a.get('state'),a.get('inAppPurchaseType'),'id=',x['id'])
+                  if str(a.get('productId','')).endswith('remove_ads'): iap=x
+                  for iv in getall(f"/v2/inAppPurchases/{x['id']}/versions",**{'limit':20}):
+                      print(' IAPVERSION',iv['id'],iv['attributes'])
+              if iap:
+                  s,d=call('GET',f"/v2/inAppPurchases/{iap['id']}/appStoreReviewScreenshot")
+                  print('REVIEW_SCREENSHOT',s,json.dumps(d.get('data'))[:2000] if d.get('data') else d)
+              for rs in getall(f'/v1/apps/{APP}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20}):
+                  print('REVIEW_SUBMISSION',rs['id'],rs['attributes'])
+                  for it in getall(f"/v1/reviewSubmissions/{rs['id']}/items",**{'limit':50}):
+                      rels={k:(v.get('data') or {}).get('id') for k,v in (it.get('relationships') or {}).items() if (v.get('data') or {}).get('id')}
+                      print(' ITEM',it['id'],it['attributes'],rels)
+              return iap
+          iap=state_report('BEFORE' if MODE=='fix' else 'VERIFY')
+          if MODE!='fix':
+              print('RESULT verify-only done'); sys.exit(0)
+          if not iap:
+              print('BLOCKER remove_ads IAP not found'); sys.exit(1)
+          # Upload review screenshot if missing/incomplete
+          s,d=call('GET',f"/v2/inAppPurchases/{iap['id']}/appStoreReviewScreenshot")
+          shot=d.get('data') if s<300 else None
+          complete=False
+          if shot:
+              a=shot.get('attributes') or {}
+              st=(a.get('assetDeliveryState') or {}).get('state')
+              print('EXISTING_SCREENSHOT',shot['id'],a.get('fileName'),a.get('fileSize'),'delivery=',st,'errors=',(a.get('assetDeliveryState') or {}).get('errors'))
+              complete=(st=='COMPLETE')
+              if not complete:
+                  ds,dd=call('DELETE',f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}")
+                  print('DELETE_INCOMPLETE_SCREENSHOT',ds)
+          if not complete:
+              path='app/store/ios/screenshots/en-US/APP_IPHONE_67/01.jpg'
+              data=open(path,'rb').read()
+              im=Image.open(path); print('SOURCE_SCREENSHOT',path,'bytes=',len(data),'size=',im.size,'format=',im.format)
+              assert len(data)>50000 and im.size[0]>500
+              s,d=call('POST','/v1/inAppPurchaseAppStoreReviewScreenshots',{'data':{'type':'inAppPurchaseAppStoreReviewScreenshots','attributes':{'fileName':'01.jpg','fileSize':len(data)},'relationships':{'inAppPurchaseV2':{'data':{'type':'inAppPurchases','id':iap['id']}}}}})
+              if s>=300:
+                  print('RESULT screenshot reserve failed'); sys.exit(1)
+              shot=d['data']; print('RESERVED_SCREENSHOT',shot['id'])
+              for op in (shot.get('attributes') or {}).get('uploadOperations',[]):
+                  off,ln=op['offset'],op['length']
+                  headers={h['name']:h['value'] for h in op.get('requestHeaders',[])}
+                  r=requests.request(op['method'],op['url'],headers=headers,data=data[off:off+ln],timeout=120)
+                  print('CHUNK',off,ln,'->',r.status_code)
+                  if r.status_code>=300: print(r.text[:1000]); sys.exit(1)
+              s,d=call('PATCH',f"/v1/inAppPurchaseAppStoreReviewScreenshots/{shot['id']}",{'data':{'type':'inAppPurchaseAppStoreReviewScreenshots','id':shot['id'],'attributes':{'uploaded':True,'sourceFileChecksum':hashlib.md5(data).hexdigest()}}})
+              print('COMMIT_SCREENSHOT',s,json.dumps((d.get('data') or {}).get('attributes'))[:2000])
+              if s>=300: sys.exit(1)
+              for i in range(12):
+                  time.sleep(10)
+                  s,d=call('GET',f"/v2/inAppPurchases/{iap['id']}/appStoreReviewScreenshot")
+                  a=(d.get('data') or {}).get('attributes') or {}
+                  st=(a.get('assetDeliveryState') or {}).get('state')
+                  print('SCREENSHOT_POLL',i,st,a.get('fileName'),a.get('imageAsset'))
+                  if st=='COMPLETE': complete=True; break
+                  if st=='FAILED': break
+          print('SCREENSHOT_COMPLETE',complete)
+          # Try submit IAP version alone; never touch waiting submission
+          submit_result='not-attempted'
+          already=False
+          for rs in getall(f'/v1/apps/{APP}/reviewSubmissions',**{'filter[platform]':'IOS','limit':20}):
+              for it in getall(f"/v1/reviewSubmissions/{rs['id']}/items",**{'limit':50}):
+                  for k,v in (it.get('relationships') or {}).items():
+                      if (v.get('data') or {}).get('id')==IAPVER:
+                          print('IAP_VERSION_ALREADY_IN_SUBMISSION',rs['id'],rs['attributes']); already=True
+          if already:
+              submit_result='already-in-submission'
+          elif complete:
+              s,d=call('POST','/v1/reviewSubmissions',{'data':{'type':'reviewSubmissions','attributes':{'platform':'IOS'},'relationships':{'app':{'data':{'type':'apps','id':APP}}}}})
+              if s>=300:
+                  submit_result=f'create-submission-failed-{s}'
+              else:
+                  rs_id=d['data']['id']; print('CREATED_IAP_ONLY_SUBMISSION',rs_id,d['data']['attributes'])
+                  s2,d2=call('POST','/v1/reviewSubmissionItems',{'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':rs_id}},'inAppPurchaseVersion':{'data':{'type':'inAppPurchaseVersions','id':IAPVER}}}}})
+                  print('ADD_IAP_ITEM',s2)
+                  if s2>=300:
+                      submit_result=f'add-item-failed-{s2}'
+                      ds,dd=call('DELETE',f'/v1/reviewSubmissions/{rs_id}')
+                      print('DELETE_EMPTY_DRAFT_SUBMISSION',ds)
+                  else:
+                      s3,d3=call('PATCH',f'/v1/reviewSubmissions/{rs_id}',{'data':{'type':'reviewSubmissions','id':rs_id,'attributes':{'submitted':True}}})
+                      print('SUBMIT_IAP_ONLY',s3,(d3.get('data') or {}).get('attributes'))
+                      submit_result=f'submitted-{s3}' if s3<300 else f'submit-failed-{s3}'
+                      if s3>=300:
+                          ds,dd=call('DELETE',f'/v1/reviewSubmissions/{rs_id}')
+                          print('DELETE_FAILED_DRAFT_SUBMISSION',ds)
+          print('SUBMIT_RESULT',submit_result)
+          state_report('AFTER')
+          print('RESULT screenshot_complete=',complete,'submit=',submit_result)
+          sys.exit(0 if complete else 1)
+          PY
+          python3 /tmp/fix.py
