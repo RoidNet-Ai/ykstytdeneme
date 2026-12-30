@@ -1,0 +1,48 @@
+name: ibsdiary store probe (temporary read-only)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: pip install -q google-auth requests pyjwt cryptography
+      - name: Play edits insert + ASC bundle check (read-only, edit deleted)
+        env:
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+        run: |
+          python3 - <<'PY'
+          import os, json, time, urllib.parse
+          import requests, jwt
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+          pkg="com.roidnet.ibsdiary"
+          info=json.loads(os.environ["GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"])
+          creds=service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/androidpublisher"])
+          s=AuthorizedSession(creds)
+          B=f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{pkg}"
+          r=s.post(f"{B}/edits", json={}, timeout=60)
+          print("PLAY edits_insert status", r.status_code)
+          print("PLAY edits_insert body", r.text[:500])
+          if r.status_code==200:
+              eid=r.json()["id"]
+              for rel in ["details","listings","tracks"]:
+                  rr=s.get(f"{B}/edits/{eid}/{rel}", timeout=60)
+                  print("PLAY",rel,rr.status_code,rr.text[:800])
+              rr=s.delete(f"{B}/edits/{eid}", timeout=60)
+              print("PLAY edit_delete status", rr.status_code)
+          now=int(time.time())
+          tok=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+900,"aud":"appstoreconnect-v1"}, os.environ["ASC_KEY_P8"], algorithm="ES256", headers={"kid":os.environ["ASC_KEY_ID"],"typ":"JWT"})
+          h={"Authorization":"Bearer "+tok}
+          for path,params in [("/v1/apps",{"filter[bundleId]":pkg,"limit":"5"}),("/v1/bundleIds",{"filter[identifier]":pkg,"limit":"5"})]:
+              rr=requests.get("https://api.appstoreconnect.apple.com"+path, headers=h, params=params, timeout=60)
+              try: data=rr.json().get("data",[])
+              except Exception: data=[]
+              print("ASC",path,"status",rr.status_code,"count",len(data))
+              for d in data: print("ASC row",d.get("id"),json.dumps(d.get("attributes",{}))[:400])
+              if rr.status_code!=200: print("ASC body",rr.text[:500])
+          PY
