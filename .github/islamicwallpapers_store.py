@@ -245,7 +245,6 @@ def play_create_remove_ads(pt):
     print("PLAY_REMOVE_ADS_EXISTING", st)
     if st == 200:
         print("PLAY_REMOVE_ADS_ALREADY_EXISTS", json.dumps(d, ensure_ascii=False)[:800]); return
-    # standard regional conversion from USD 1.99 base
     st, conv = http("POST", PLAY + "/pricing:convertRegionPrices", pt,
                     {"price": {"currencyCode": "USD", "units": "1", "nanos": 990000000}})
     print("PLAY_CONVERT_PRICES", st, "regions", len(conv.get("convertedRegionPrices") or {}))
@@ -254,29 +253,38 @@ def play_create_remove_ads(pt):
     for region, info in (conv.get("convertedRegionPrices") or {}).items():
         price = info.get("price") or info
         configs.append({"regionCode": region, "price": price, "availability": "AVAILABLE"})
-    body = {
-        "packageName": PKG,
-        "productId": REMOVE_ADS_ID,
-        "listings": [
-            {"languageCode": "en-US", "title": "Remove Ads",
-             "description": "Remove all ads from Islamic Wallpapers forever with one payment."},
-            {"languageCode": "ar", "title": "إزالة الإعلانات",
-             "description": "أزل كل الإعلانات من تطبيق خلفيات إسلامية للأبد بدفعة واحدة."},
-        ],
-        "purchaseOptions": [{
-            "purchaseOptionId": "remove-ads",
-            "state": "ACTIVE",
-            "buyOption": {"legacyCompatible": True, "multiQuantityEnabled": False},
-            "regionalPricingAndAvailabilityConfigs": configs,
-        }],
-        "regionsVersion": conv.get("regionVersion") or {"version": "2022/02"},
-    }
-    rv = (conv.get("regionVersion") or {}).get("version", "2022/02")
-    st, d = http("PATCH", PLAY + f"/oneTimeProducts/{REMOVE_ADS_ID}?allowMissing=true"
-                 f"&regionsVersion.version={urllib.parse.quote(rv)}"
-                 "&updateMask=listings,purchaseOptions", pt, body)
+    if not any(c["regionCode"] == "US" for c in configs):
+        configs.append({"regionCode": "US",
+                        "price": {"currencyCode": "USD", "units": "1", "nanos": 990000000},
+                        "availability": "AVAILABLE"})
+    other = conv.get("convertedOtherRegionsPrice") or {}
+    body = {"packageName": PKG, "productId": REMOVE_ADS_ID,
+            "listings": [
+                {"languageCode": "en-US", "title": "Remove Ads",
+                 "description": "Remove all ads from Islamic Wallpapers forever with one payment."},
+                {"languageCode": "ar", "title": "إزالة الإعلانات",
+                 "description": "أزل كل الإعلانات من تطبيق خلفيات إسلامية للأبد بدفعة واحدة."}],
+            "purchaseOptions": [{
+                "purchaseOptionId": "buy",
+                "buyOption": {"legacyCompatible": True},
+                "regionalPricingAndAvailabilityConfigs": configs,
+                "newRegionsConfig": {
+                    "usdPrice": other.get("usdPrice", {"currencyCode": "USD", "units": "1", "nanos": 990000000}),
+                    "eurPrice": other.get("eurPrice", {"currencyCode": "EUR", "units": "1", "nanos": 830000000}),
+                    "availability": "AVAILABLE"}}]}
+    st, d = http("POST", PLAY + "/oneTimeProducts:batchUpdate", pt,
+                 {"requests": [{"oneTimeProduct": body,
+                                "updateMask": "listings,purchaseOptions",
+                                "regionsVersion": {"version": "2026/01"},
+                                "allowMissing": True,
+                                "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
     print("PLAY_REMOVE_ADS_CREATE", st, json.dumps(d, ensure_ascii=False)[:1000])
     assert st == 200, d
+    st, d = http("POST", f"{PLAY}/oneTimeProducts/{REMOVE_ADS_ID}/purchaseOptions:batchUpdateStates", pt,
+                 {"requests": [{"activatePurchaseOptionRequest": {
+                     "packageName": PKG, "productId": REMOVE_ADS_ID,
+                     "purchaseOptionId": "buy"}}]})
+    print("PLAY_REMOVE_ADS_ACTIVATE", st, json.dumps(d)[:500])
 
 def apple_create_remove_ads(at, app_id):
     st, d = http("GET", f"{ASC}/v1/apps/{app_id}/inAppPurchasesV2?limit=200", at)
