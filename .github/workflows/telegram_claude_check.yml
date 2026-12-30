@@ -1,0 +1,38 @@
+name: Telegram Claude session check
+on:
+  workflow_dispatch:
+concurrency:
+  group: telegram-claude-session
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install telethon
+      - env:
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION_CLAUDE: ${{ secrets.TELEGRAM_SESSION_CLAUDE }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          cat > check.py <<'PYEOF'
+          import os, asyncio
+          from telethon import TelegramClient
+          from telethon.sessions import StringSession
+          async def main():
+              c=TelegramClient(StringSession(os.environ["TELEGRAM_SESSION_CLAUDE"]),int(os.environ["TELEGRAM_API_ID"]),os.environ["TELEGRAM_API_HASH"])
+              await c.connect()
+              me=await c.get_me()
+              print("CLAUDE_SESSION_OK id="+str(me.id))
+              chat=int(os.environ["TELEGRAM_CHAT_ID"])
+              n=0
+              async for m in c.iter_messages(chat,limit=5): n+=1
+              print("CHAT_READ_OK count="+str(n))
+              await c.disconnect()
+          asyncio.run(main())
+          PYEOF
+          python check.py
