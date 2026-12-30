@@ -1,7 +1,7 @@
-name: nusuk.hajj.omra iOS publish host (build + upload, no submission)
+name: nusuk iOS publish host (build + upload, no submission)
 
 # Builds the iOS release on a macOS runner and uploads it to App Store
-# Connect / TestFlight, attached to version 2.0.5 with releaseType AFTER_APPROVAL (automatic).
+# Connect / TestFlight, attached to version 2.0.6 with releaseType AFTER_APPROVAL (automatic).
 # It NEVER submits for review; submission is a separate decision after
 # Muhammad's test.
 #
@@ -27,11 +27,11 @@ on:
       build_name:
         description: 'CFBundleShortVersionString (ASC version)'
         required: false
-        default: '2.0.5'
+        default: '2.0.6'
       build_number:
         description: 'CFBundleVersion (build number)'
         required: false
-        default: '1057'
+        default: '1058'
       upload:
         description: 'Upload to ASC/TestFlight after building (false: build + verify only)'
         type: boolean
@@ -47,7 +47,7 @@ concurrency:
 
 jobs:
   ios:
-    runs-on: macos-26  # iOS 26 SDK / Xcode 26 (Apple 90725 lesson)
+    runs-on: macos-latest
     timeout-minutes: 90
     env:
       BUNDLE_ID: com.roidnet.nusuk.hajj.omra
@@ -58,13 +58,14 @@ jobs:
       BUILD_NAME: ${{ inputs.build_name }}
       BUILD_NUMBER: ${{ inputs.build_number }}
     steps:
-      # Host route: macos-26 runners do not pick up jobs in the
-      # RoidNet-Projects org (queued then cancelled 2026-12-26, run
-      # 52022702235); build the public nusuk repo from here instead.
+      - uses: actions/checkout@v4
+        with:
+          path: host
       - uses: actions/checkout@v4
         with:
           repository: RoidNet-Projects/nusuk.hajj.omra
           ref: main
+          path: app
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -84,7 +85,7 @@ jobs:
       - name: Certificate inventory BEFORE (pinned must exist)
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-        run: python3 tools/ios/asc_cert_snapshot.py snapshot "$RUNNER_TEMP/certs-before.json"
+        run: python3 app/tools/ios/asc_cert_snapshot.py snapshot "$RUNNER_TEMP/certs-before.json"
 
       - name: Install pinned distribution certificate and profile (never create/revoke)
         env:
@@ -180,7 +181,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re,os
-          p="ios/Runner.xcodeproj/project.pbxproj"
+          p="app/ios/Runner.xcodeproj/project.pbxproj"
           s=open(p).read()
           b=os.environ["BUNDLE_ID"]; t=os.environ["TEAM_ID"]; n=os.environ["PROFILE_NAME"]
           def fix(m):
@@ -195,7 +196,7 @@ jobs:
           open(p,"w").write(s2)
           print("manual signing set on Runner configs")
           PY
-          cat > ExportOptions.plist <<PL
+          cat > app/ExportOptions.plist <<PL
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict>
@@ -211,8 +212,10 @@ jobs:
           PL
 
       - run: flutter pub get
+        working-directory: app
 
       - name: Build iOS app (unsigned; Xcode archives and signs next)
+        working-directory: app
         run: |
           flutter build ios --release --no-codesign \
             --build-name="$BUILD_NAME" --build-number="$BUILD_NUMBER"
@@ -226,7 +229,7 @@ jobs:
       - name: Archive with pinned manual signing (no provisioning updates)
         run: |
           xcodebuild \
-            -workspace ios/Runner.xcworkspace \
+            -workspace app/ios/Runner.xcworkspace \
             -scheme Runner \
             -configuration Release \
             -sdk iphoneos \
@@ -236,16 +239,16 @@ jobs:
 
       - name: Export IPA
         run: |
-          mkdir -p build/ios/ipa
+          mkdir -p app/build/ios/ipa
           xcodebuild -exportArchive \
             -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
-            -exportPath build/ios/ipa \
-            -exportOptionsPlist ExportOptions.plist
-          ls -la build/ios/ipa
+            -exportPath app/build/ios/ipa \
+            -exportOptionsPlist app/ExportOptions.plist
+          ls -la app/build/ios/ipa
 
       - name: Verify IPA identity, version, AdMob and RevenueCat key
         run: |
-          IPA=$(ls build/ios/ipa/*.ipa | head -1)
+          IPA=$(ls app/build/ios/ipa/*.ipa | head -1)
           test -n "$IPA" || { echo "::error::no .ipa exported"; exit 1; }
           rm -rf "$RUNNER_TEMP/ipa_check" && mkdir -p "$RUNNER_TEMP/ipa_check"
           unzip -q "$IPA" -d "$RUNNER_TEMP/ipa_check"
@@ -308,7 +311,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ipa
-          path: build/ios/ipa/*.ipa
+          path: app/build/ios/ipa/*.ipa
           retention-days: 3
 
       - name: Upload build to ASC/TestFlight and attach to version (no submission)
@@ -316,11 +319,11 @@ jobs:
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
-          IPA=$(ls build/ios/ipa/*.ipa | head -1)
-          python3 tools/ios/asc_upload_build.py --ipa "$IPA" --short-version "$BUILD_NAME"
+          IPA=$(ls app/build/ios/ipa/*.ipa | head -1)
+          python3 app/tools/ios/asc_upload_build.py --ipa "$IPA" --short-version "$BUILD_NAME"
 
       - name: Certificate inventory AFTER (must be unchanged)
         if: always()
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-        run: python3 tools/ios/asc_cert_snapshot.py verify "$RUNNER_TEMP/certs-before.json"
+        run: python3 app/tools/ios/asc_cert_snapshot.py verify "$RUNNER_TEMP/certs-before.json"
