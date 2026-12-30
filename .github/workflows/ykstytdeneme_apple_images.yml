@@ -1,0 +1,25 @@
+name: ykstytdeneme Apple images (inspect/prepare/apply/verify, no submission)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'inspect, prepare, apply or verify'
+        required: true
+        default: 'inspect'
+        type: choice
+        options: [inspect, prepare, apply, verify]
+permissions: {contents: read}
+jobs:
+  apple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: ykstytdeneme Apple images ${{ inputs.mode }}
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/ykstytdeneme_apple_images.py "${{ inputs.mode }}"
