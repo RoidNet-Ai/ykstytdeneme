@@ -145,8 +145,9 @@ jobs:
         run: |
           openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in state.json -out state.json.enc
           rm -f state.json
+          touch state.ready
       - name: Upload encrypted state
-        if: inputs.phase == 'request' || inputs.phase == 'resend' || (inputs.phase == 'signin' && hashFiles('session.txt') == '')
+        if: hashFiles('state.ready') != ''
         uses: actions/upload-artifact@v4
         with:
           name: telegram-setup-state-${{ inputs.target }}
@@ -159,8 +160,9 @@ jobs:
         run: |
           openssl enc -aes-256-cbc -pbkdf2 -pass env:SETUP_KEY -in session.txt -out session.txt.enc
           rm -f session.txt state.json
+          touch session.ready
       - name: Upload encrypted session
-        if: (inputs.phase == 'signin' || inputs.phase == 'qr') && hashFiles('session.txt') != ''
+        if: (inputs.phase == 'signin' || inputs.phase == 'qr') && hashFiles('session.ready') != ''
         uses: actions/upload-artifact@v4
         with:
           name: telegram-session-${{ inputs.target }}
