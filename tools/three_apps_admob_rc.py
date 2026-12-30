@@ -411,6 +411,63 @@ def revenuecat():
                 state["products"].append(data)
 
         if APPLY and prods:
+            # Superseded bare App Store product (pro_lifetime): ASC IDs are
+            # bundle-prefixed fleet-wide and a package cannot hold two
+            # products from the same app. Detach+delete the bare record
+            # only with zero customer references (airesume precedent).
+            bare = [x for x in state["products"]
+                    if x.get("app_id") == apple_app["id"]
+                    and x.get("store_identifier") == "pro_lifetime"]
+            prefixed = [x for x in prods
+                        if x.get("store_identifier") == f"{pkg}.pro_lifetime"]
+            if bare and prefixed:
+                customers, cst = rc_items(
+                    f"/projects/{pid}/customers?limit=100")
+                refs = []
+                for cust in customers:
+                    cid = urllib.parse.quote(str(cust.get("id")), safe="")
+                    for kind in ("subscriptions", "purchases"):
+                        rows, _ = rc_items(
+                            f"/projects/{pid}/customers/{cid}/{kind}"
+                            "?limit=100")
+                        refs += [r for r in rows
+                                 if r.get("product_id") == bare[0]["id"]]
+                log("BARE_EVIDENCE", slug, "customers", len(customers),
+                    "refs", len(refs))
+                if cst >= 400 or refs:
+                    ERRORS.append(f"{slug} bare product kept refs={len(refs)}")
+                else:
+                    ent0 = state["entitlements"].get("pro")
+                    if ent0:
+                        st, _ = rc(
+                            "POST",
+                            f"/projects/{pid}/entitlements/{ent0['id']}"
+                            "/actions/detach_products",
+                            {"product_ids": [bare[0]["id"]]})
+                        log("BARE_ENTITLEMENT_DETACH", slug, st)
+                    for off_key, off in state["offerings"].items():
+                        for pk_key, package in off["packages"].items():
+                            if ["app_store", "pro_lifetime"] in \
+                                    package["products"]:
+                                st, _ = rc(
+                                    "POST",
+                                    f"/projects/{pid}/packages/"
+                                    f"{package['id']}/actions/detach_products",
+                                    {"product_ids": [bare[0]["id"]]})
+                                log("BARE_PACKAGE_DETACH", slug, off_key,
+                                    pk_key, st)
+                                package["products"] = [
+                                    r for r in package["products"]
+                                    if r != ["app_store", "pro_lifetime"]]
+                    st, _ = rc("DELETE",
+                               f"/projects/{pid}/products/{bare[0]['id']}")
+                    log("BARE_PRODUCT_DELETE", slug, st)
+                    if st >= 400:
+                        ERRORS.append(f"{slug} bare delete {st}")
+                    if ent0:
+                        ent0["products"] = [
+                            r for r in ent0["products"]
+                            if r != ["app_store", "pro_lifetime"]]
             # entitlement pro
             ent = state["entitlements"].get("pro")
             if not ent:
