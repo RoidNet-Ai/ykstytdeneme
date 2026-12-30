@@ -22,7 +22,7 @@ def token():
             pk=sa["private_key"].replace("\\n","\n")
             k=serialization.load_pem_private_key(pk.encode(),password=None)
             sig=k.sign(f"{h}.{c}".encode(),padding.PKCS1v15(),hashes.SHA256())
-            body=urllib.parse.urlencode({"grant_type":"urn:ietf:params:jwt-bearer","assertion":f"{h}.{c}.{b64u(sig)}"}).encode()
+            body=urllib.parse.urlencode({"grant_type":"urn:ietf:params:oauth:grant-type:jwt-bearer","assertion":f"{h}.{c}.{b64u(sig)}"}).encode()
             with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token",data=body,method="POST"),timeout=60) as r:
                 print("PLAY_SA_FROM",n); return json.loads(r.read())["access_token"]
         except urllib.error.HTTPError as e:
