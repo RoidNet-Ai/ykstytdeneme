@@ -149,7 +149,7 @@ def apple_sub_state(at, sub):
         t = terr_of(row, inc)
         if not (t and ppid): continue
         sd = (row.get("attributes") or {}).get("startDate")
-        entry = {"ppid": ppid, "price": (points.get(ppid) or {}).get("customerPrice"),
+        entry = {"row_id": row.get("id"), "ppid": ppid, "price": (points.get(ppid) or {}).get("customerPrice"),
                  "currency": (points.get(ppid) or {}).get("currency"), "startDate": sd,
                  "preserved": (row.get("attributes") or {}).get("preserved")}
         if sd and sd > today:
@@ -163,6 +163,8 @@ def apple_sub_state(at, sub):
             "usd_future_start": (future.get("USA") or {}).get("startDate"),
             "territories_current": len(cur), "territories_future": len(future),
             "tur_current": (cur.get("TUR") or {}).get("price"), "tur_future": (future.get("TUR") or {}).get("price"),
+            "tur_future_start": (future.get("TUR") or {}).get("startDate"),
+            "future_start_dates": sorted({e.get("startDate") for e in future.values() if e.get("startDate")}),
             "_cur": cur, "_future": future}
 
 def apple_iap_state(at, iap):
@@ -209,7 +211,7 @@ def apple_read(at):
             "releaseType": a.get("releaseType"), "platform": a.get("platform"),
             "createdDate": a.get("createdDate"), "build": (builds.get(bid) or {}).get("version")})
     # availability / territories
-    for path in (f"/v1/apps/{aid}/appAvailabilityV2?include=territoryAvailabilities&limit[territoryAvailabilities]=200",
+    for path in (f"/v1/apps/{aid}/appAvailabilityV2?include=territoryAvailabilities&limit%5BterritoryAvailabilities%5D=200",
                  f"/v1/apps/{aid}/appAvailability"):
         st, d = http("GET", ASC + path, at)
         if st < 400 and d.get("data"):
@@ -267,8 +269,13 @@ def apply_apple(at, play_products, apple_products):
                      if (future.get(t) or {}).get("ppid") != pp and (t in cur or t == "USA")
                      and not (t not in future and (cur.get(t) or {}).get("ppid") == pp)]
             act["equalized_territories"] = len(target); act["diff_territories"] = len(diffs); act["startDate"] = start
-            ok, fails = 0, []
+            ok, fails = 0, []; deleted = []
             for t in diffs:
+                ex = future.get(t)
+                if ex and ex.get("row_id") and ex.get("ppid") != target[t]:
+                    dst, dd = http("DELETE", f"{ASC}/v1/subscriptionPrices/{ex['row_id']}", at)
+                    deleted.append([t, dst, ex.get("startDate"), ex.get("price")])
+                    time.sleep(0.3)
                 st, d = http("POST", f"{ASC}/v1/subscriptionPrices", at, {"data": {
                     "type": "subscriptionPrices",
                     "attributes": {"preserveCurrentPrice": False, "startDate": start},
@@ -276,9 +283,9 @@ def apply_apple(at, play_products, apple_products):
                                       "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": target[t]}},
                                       "territory": {"data": {"type": "territories", "id": t}}}}})
                 if st < 300: ok += 1
-                else: fails.append(f"{t} {st} {json.dumps(d)[:220]}")
+                else: fails.append(f"{t} {st} {json.dumps(d)[:450]}")
                 time.sleep(0.3)
-            act["posted_ok"] = ok; act["posted_total"] = len(diffs); act["fails"] = fails[:5]
+            act["deleted_future"] = deleted; act["posted_ok"] = ok; act["posted_total"] = len(diffs); act["fails"] = fails[:5]
             act["result"] = "scheduled" if ok == len(diffs) else "partial/failed"
         else:
             if effective is not None and abs(effective - tgt) < 0.001:
