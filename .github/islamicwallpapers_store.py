@@ -10,7 +10,7 @@ import base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 PKG = "com.roidnet.islamicwallpapers"
 MODE = sys.argv[1] if len(sys.argv) > 1 else "inspect"
-assert MODE in ("inspect", "apply", "verify"), MODE
+assert MODE in ("inspect", "apply", "verify", "product"), MODE
 ASC = "https://api.appstoreconnect.apple.com"
 ASC_KEY_ID = os.environ.get("ASC_KEY_ID", "XNCL6YSP92")
 ASC_ISSUER_ID = os.environ.get("ASC_ISSUER_ID", "b2ce6a35-e81a-49bf-8d70-71266b8ae739")
@@ -271,8 +271,10 @@ def play_create_remove_ads(pt):
         }],
         "regionsVersion": conv.get("regionVersion") or {"version": "2022/02"},
     }
-    st, d = http("POST", PLAY + "/oneTimeProducts?regionsVersion.version=" +
-                 urllib.parse.quote((conv.get("regionVersion") or {}).get("version", "2022/02")), pt, body)
+    rv = (conv.get("regionVersion") or {}).get("version", "2022/02")
+    st, d = http("PATCH", PLAY + f"/oneTimeProducts/{REMOVE_ADS_ID}?allowMissing=true"
+                 f"&regionsVersion.version={urllib.parse.quote(rv)}"
+                 "&updateMask=listings,purchaseOptions", pt, body)
     print("PLAY_REMOVE_ADS_CREATE", st, json.dumps(d, ensure_ascii=False)[:1000])
     assert st == 200, d
 
@@ -331,6 +333,9 @@ def apple_create_remove_ads(at, app_id):
     st, d = http("POST", ASC + "/v1/inAppPurchaseAvailabilities", at, body)
     print("ASC_IAP_AVAILABILITY", st, "" if st in (200, 201) else json.dumps(d)[:800])
     return iap_id
+
+if MODE == "product":
+    pt = play_token(); play_create_remove_ads(pt); print("DONE product")
 
 if MODE == "apply":
     pt = play_token()
