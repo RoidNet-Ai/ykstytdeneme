@@ -302,4 +302,5 @@ jobs:
         if: ${{ always() && inputs.mode == 'apply' }}
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-        run: python3 tools/ios/asc_cert_snapshot.py verify "$RUNNER_TEMP/certs-before.json"
+        run: |
+          if [ -f "$RUNNER_TEMP/certs-before.json" ]; then python3 tools/ios/asc_cert_snapshot.py verify "$RUNNER_TEMP/certs-before.json"; else echo "no cert snapshot (earlier step failed); nothing built"; fi
