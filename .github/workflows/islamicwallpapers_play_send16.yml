@@ -1,0 +1,93 @@
+name: islamicwallpapers Play send 1.0.8 code 16
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'inspect, send, or verify', required: true, default: 'inspect', type: choice, options: [inspect, send, verify]}
+permissions: {contents: read}
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Download AAB
+        if: ${{ inputs.mode == 'send' }}
+        run: |
+          mkdir -p aab
+          curl -fL "https://github.com/RoidNet-Projects/islamic-wallpapers/releases/download/v1.0.8-16/app-release.aab" -o aab/app-release.aab
+          ls -la aab/; sha256sum aab/app-release.aab
+      - name: Play API
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          cat > play16.py <<'PY'
+          import json,os,sys,requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          PKG='com.roidnet.islamicwallpapers'; CODE=16; VNAME='1.0.8'; MODE=os.environ['MODE']
+          creds=service_account.Credentials.from_service_account_file('play-sa.json',scopes=['https://www.googleapis.com/auth/androidpublisher']); creds.refresh(Request())
+          H={'Authorization':f'Bearer {creds.token}'}; BASE=f'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}'
+          def call(m,url,**kw):
+              r=requests.request(m,url,headers=H,timeout=300,**kw); print(m,url.split(PKG)[-1],r.status_code,flush=True)
+              if r.status_code>=400: print(r.text[:3000],flush=True)
+              return r
+          NOTES={
+           'ar':'🎉 تحديث جديد\n🖼️ خلفيات إسلامية أجمل وتجربة أسرع\n⚡ إصلاحات وتحسينات في الأداء\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!',
+           'en':'🎉 New Update\n🖼️ Beautiful Islamic wallpapers, faster experience\n⚡ Performance fixes and improvements\n⭐ If you like the app, your rating supports us!',
+           'tr':'🎉 Yeni Güncelleme\n🖼️ Güzel İslami duvar kağıtları, daha hızlı deneyim\n⚡ Performans düzeltmeleri ve iyileştirmeler\n⭐ Uygulamayı beğendiyseniz değerlendirmeniz bizi destekler!'}
+          for k,v in NOTES.items(): assert len(v)<=500, (k,len(v))
+          def snapshot(label):
+              r=call('POST',f'{BASE}/edits'); assert r.status_code<400; edit=r.json()['id']; print(label,'edit',edit)
+              listings=call('GET',f'{BASE}/edits/{edit}/listings').json().get('listings',[])
+              print(label,'LOCALES',[l.get('language') for l in listings])
+              for l in listings: print(label,'LISTING',l.get('language'),'title=',l.get('title'),'short_len=',len(l.get('shortDescription') or ''),'full_len=',len(l.get('fullDescription') or ''))
+              for l in listings:
+                  lang=l.get('language'); counts={}
+                  for typ in ['icon','featureGraphic','phoneScreenshots','sevenInchScreenshots','tenInchScreenshots','tvScreenshots','wearScreenshots']:
+                      rr=call('GET',f'{BASE}/edits/{edit}/listings/{lang}/{typ}')
+                      counts[typ]=len(rr.json().get('images',[])) if rr.status_code<400 else f'ERR{rr.status_code}'
+                  print(label,'IMAGES',lang,counts)
+              tracks=call('GET',f'{BASE}/edits/{edit}/tracks').json().get('tracks',[])
+              for t in tracks:
+                  for rel in t.get('releases',[]): print(label,'TRACK',t.get('track'),rel.get('status'),rel.get('versionCodes'),rel.get('name'),'notes=',json.dumps(rel.get('releaseNotes'),ensure_ascii=False))
+              bundles=call('GET',f'{BASE}/edits/{edit}/bundles').json().get('bundles',[])
+              print(label,'BUNDLES',[b.get('versionCode') for b in bundles])
+              return edit,listings,tracks,bundles
+          if MODE in ('inspect','verify'):
+              edit,_,_,_=snapshot(MODE.upper()); call('DELETE',f'{BASE}/edits/{edit}'); print(MODE.upper(),'DONE'); sys.exit(0)
+          assert MODE=='send'
+          edit,listings,tracks,bundles=snapshot('BEFORE')
+          if CODE in [b.get('versionCode') for b in bundles]: print('bundle already uploaded',CODE)
+          else:
+              data=open('aab/app-release.aab','rb').read(); print('AAB bytes',len(data))
+              up=requests.post(f'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}/edits/{edit}/bundles?uploadType=media',headers={**H,'Content-Type':'application/octet-stream'},data=data,timeout=600)
+              print('UPLOAD',up.status_code,up.text[:1000]); assert up.status_code<400, up.text[:1000]; assert up.json()['versionCode']==CODE
+          locales=[l.get('language') for l in listings] or ['en-US']
+          notes=[{'language':lang,'text':NOTES['ar'] if lang.startswith('ar') else NOTES['tr'] if lang.startswith('tr') else NOTES['en']} for lang in locales]
+          print('NOTES_LOCALES',[n['language'] for n in notes])
+          prod=[x for x in tracks if x.get('track')=='production']
+          keep=[rel for rel in (prod[0].get('releases',[]) if prod else []) if str(CODE) not in [str(c) for c in rel.get('versionCodes',[])] and rel.get('status')!='completed']
+          print('KEEP',[(r.get('status'),r.get('versionCodes')) for r in keep])
+          body={'track':'production','releases':keep+[{'name':VNAME,'versionCodes':[str(CODE)],'status':'completed','releaseNotes':notes}]}
+          r=call('PUT',f'{BASE}/edits/{edit}/tracks/production',json=body); assert r.status_code<400
+          r=call('POST',f'{BASE}/edits/{edit}:validate'); print('VALIDATE',r.status_code,r.text[:1000]); assert r.status_code<400
+          r2=call('POST',f'{BASE}/edits/{edit}:commit?changesNotSentForReview=false'); print('COMMIT_SEND_EXPLICIT_false',r2.status_code,r2.text[:1000])
+          if r2.status_code>=400 and 'changesNotSentForReview must not be set' in r2.text:
+              r2=call('POST',f'{BASE}/edits/{edit}:commit'); print('COMMIT_SEND_NO_PARAM',r2.status_code,r2.text[:1000])
+          assert r2.status_code<400, r2.text[:1000]
+          print('SEND_COMMITTED')
+          edit2,_,tracks2,_=snapshot('READBACK')
+          ok=False
+          for t in tracks2:
+              if t.get('track')=='production':
+                  for rel in t.get('releases',[]):
+                      if str(CODE) in [str(c) for c in rel.get('versionCodes',[])] and rel.get('status')=='completed': ok=True
+          print('READBACK_PROD_CODE16_COMPLETED',ok)
+          call('DELETE',f'{BASE}/edits/{edit2}')
+          assert ok
+          print('RESULT send OK')
+          PY
+          python3 play16.py
