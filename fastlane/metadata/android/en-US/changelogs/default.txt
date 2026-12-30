@@ -1,1 +1,6 @@
-First release.
+🎉 Small update
+
+✅ Clearer back and exit behavior
+🖼️ Refreshed store images
+🛠️ General fixes and polish
+⭐ Enjoying the app? Your rating helps us grow!
