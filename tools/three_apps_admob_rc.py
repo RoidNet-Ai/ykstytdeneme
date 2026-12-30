@@ -395,6 +395,13 @@ def revenuecat():
                 "store_identifier": identifier,
                 "app_id": store_app[store]["id"], "type": typ,
                 "display_name": "Pro Lifetime"})
+            if st == 409:
+                # Same app already has a (bare-id) "Pro Lifetime" product;
+                # display_name must be unique per app in RevenueCat.
+                st, data = rc("POST", f"/projects/{pid}/products", {
+                    "store_identifier": identifier,
+                    "app_id": store_app[store]["id"], "type": typ,
+                    "display_name": f"Pro Lifetime {slug}"})
             log("PRODUCT_CREATE", slug, store, identifier, typ, st,
                 (data or {}).get("id"))
             if st >= 400 or not (data or {}).get("id"):
