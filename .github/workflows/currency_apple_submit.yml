@@ -1,0 +1,18 @@
+name: currency_apple_submit
+on:
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/currency.syria.usd
+          ref: main
+      - run: pip install --quiet pyjwt
+      - name: Submit 1.0.1 AFTER_APPROVAL and verify
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          test -n "$ASC_KEY_P8" || { echo "::error::ASC_KEY_P8 empty"; exit 1; }
+          python3 tools/ios/currency_asc.py submit
