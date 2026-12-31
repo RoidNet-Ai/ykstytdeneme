@@ -1,0 +1,31 @@
+name: Four apps store apply (one app, no submission)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [giftplanner, coparenting, citation, kneerehab]
+permissions:
+  contents: read
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/${{ inputs.slug }}
+          path: app-src
+      - run: pip install --quiet requests pyjwt cryptography google-auth pillow
+      - name: Fill listings images products prices DataSafety review notes (no submission)
+        env:
+          SLUG: ${{ inputs.slug }}
+          APP_SRC: app-src
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/four_apps_apply.py
