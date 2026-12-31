@@ -1,0 +1,41 @@
+name: nusuk store host (Play send + Apple submit)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [play, apple, verify, audit]
+        default: play
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/nusuk.hajj.omra
+          ref: main
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests google-auth
+      - name: Download AAB
+        if: inputs.mode == 'play'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p aab
+          gh release download v2.0.8-1060 --repo RoidNet-Projects/nusuk.hajj.omra --pattern '*.aab' --dir aab
+          ls -la aab/
+          for f in aab/*.aab; do [ "$f" = aab/app-release.aab ] || mv "$f" aab/app-release.aab; done
+      - env:
+          MODE: ${{ inputs.mode }}
+          VERSION_NAME: '2.0.8'
+          VERSION_CODE: '1060'
+          AAB_PATH: aab/app-release.aab
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: XNCL6YSP92
+          ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/store_submit.py
