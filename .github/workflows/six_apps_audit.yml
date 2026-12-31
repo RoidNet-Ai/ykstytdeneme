@@ -1,0 +1,153 @@
+name: Six apps store audit (wedding/moving/emergency/pet/renewal/home, read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests google-auth
+      - name: Audit ASC + Play + RevenueCat (read-only)
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, time, requests
+          import jwt as pyjwt
+          APPS = ["weddingledger","movingday","emergencybinder","petrecords","renewalguard","homevault"]
+          # ---------- ASC ----------
+          def asc_token():
+              return pyjwt.encode({"iss": os.environ["ASC_ISSUER_ID"], "iat": int(time.time()),
+                  "exp": int(time.time()) + 900, "aud": "appstoreconnect-v1"},
+                  os.environ["ASC_KEY_P8"], algorithm="ES256",
+                  headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"})
+          AH = {"Authorization": "Bearer " + asc_token()}
+          def asc(path):
+              r = requests.get("https://api.appstoreconnect.apple.com" + path, headers=AH, timeout=60)
+              return r.status_code, (r.json() if r.headers.get("content-type","").find("json") >= 0 else {})
+          for slug in APPS:
+              bundle = f"com.roidnet.{slug}"
+              s, d = asc(f"/v1/apps?filter[bundleId]={bundle}&limit=5")
+              apps = d.get("data") or []
+              print(f"\n=== ASC {slug} {bundle} status={s} apps={len(apps)}")
+              if not apps:
+                  continue
+              app = apps[0]; aid = app["id"]
+              print(" appId", aid, "name", (app.get("attributes") or {}).get("name"), "sku", (app.get("attributes") or {}).get("sku"))
+              s, d = asc(f"/v1/apps/{aid}/appStoreVersions?limit=10")
+              for v in d.get("data") or []:
+                  a = v.get("attributes") or {}
+                  print(" version", v["id"], a.get("versionString"), a.get("appStoreState"), a.get("releaseType"), a.get("platform"))
+                  s2, d2 = asc(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations?limit=20")
+                  for loc in d2.get("data") or []:
+                      la = loc.get("attributes") or {}
+                      s3, d3 = asc(f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets?limit=20")
+                      sets = []
+                      for ss in d3.get("data") or []:
+                          sa = ss.get("attributes") or {}
+                          s4, d4 = asc(f"/v1/appScreenshotSets/{ss['id']}/appScreenshots?limit=20")
+                          sets.append(f"{sa.get('screenshotDisplayType')}:{len(d4.get('data') or [])}")
+                      print("  loc", la.get("locale"), "desc", len(la.get("description") or ""), "keywords", len(la.get("keywords") or ""),
+                            "support", bool(la.get("supportUrl")), "marketing", bool(la.get("marketingUrl")), "shots", sets)
+                  s2, d2 = asc(f"/v1/appStoreVersions/{v['id']}/build")
+                  b = d2.get("data") or {}
+                  print("  build", b.get("id"), (b.get("attributes") or {}).get("version"), (b.get("attributes") or {}).get("processingState"))
+                  s2, d2 = asc(f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")
+                  rd = (d2.get("data") or {}).get("attributes") or {}
+                  print("  reviewDetail notes", len(rd.get("notes") or ""), "contactEmail", bool(rd.get("contactEmail")))
+              s, d = asc(f"/v1/apps/{aid}/appInfos?limit=5")
+              for info in d.get("data") or []:
+                  s2, d2 = asc(f"/v1/appInfos/{info['id']}/appInfoLocalizations?limit=20")
+                  for loc in d2.get("data") or []:
+                      la = loc.get("attributes") or {}
+                      print(" appInfoLoc", la.get("locale"), "name", la.get("name"), "subtitle", la.get("subtitle"), "privacy", bool(la.get("privacyPolicyUrl")))
+              s, d = asc(f"/v1/apps/{aid}/inAppPurchasesV2?limit=50")
+              print(" iaps", s, [(x.get("attributes") or {}).get("productId") + ":" + str((x.get("attributes") or {}).get("state")) for x in d.get("data") or []])
+              s, d = asc(f"/v1/apps/{aid}/subscriptionGroups?limit=10")
+              for g in d.get("data") or []:
+                  s2, d2 = asc(f"/v1/subscriptionGroups/{g['id']}/subscriptions?limit=50")
+                  print(" subs", [(x.get("attributes") or {}).get("productId") + ":" + str((x.get("attributes") or {}).get("state")) for x in d2.get("data") or []])
+              s, d = asc(f"/v1/apps/{aid}/builds?limit=10&sort=-uploadedDate")
+              print(" builds", [((x.get("attributes") or {}).get("version"), (x.get("attributes") or {}).get("processingState"), (x.get("attributes") or {}).get("expired")) for x in d.get("data") or []])
+          # ---------- Play ----------
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request as GReq
+          raw = os.environ.get("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON") or os.environ.get("FIREBASE_SA_JSON") or ""
+          print("\n=== PLAY service account present:", bool(raw))
+          if raw:
+              creds = service_account.Credentials.from_service_account_info(json.loads(raw),
+                  scopes=["https://www.googleapis.com/auth/androidpublisher"])
+              creds.refresh(GReq())
+              PH = {"Authorization": "Bearer " + creds.token}
+              PB = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications"
+              for slug in APPS:
+                  pkg = f"com.roidnet.{slug}"
+                  r = requests.post(f"{PB}/{pkg}/edits", headers=PH, json={}, timeout=60)
+                  print(f"\n=== PLAY {slug} {pkg} edit status={r.status_code}")
+                  if r.status_code != 200:
+                      print(" ", r.text[:300]); continue
+                  eid = r.json()["id"]
+                  def pget(path):
+                      rr = requests.get(f"{PB}/{pkg}/edits/{eid}{path}", headers=PH, timeout=60)
+                      return rr.status_code, (rr.json() if rr.headers.get("content-type","").find("json") >= 0 else {})
+                  s, d = pget("/listings")
+                  for loc in d.get("listings") or []:
+                      print(" listing", loc.get("language"), "title", loc.get("title"), "short", len(loc.get("shortDescription") or ""), "full", len(loc.get("fullDescription") or ""))
+                      for itype in ["icon","featureGraphic","phoneScreenshots","sevenInchScreenshots","tenInchScreenshots"]:
+                          s2, d2 = pget(f"/listings/{loc.get('language')}/{itype}")
+                          print("  images", itype, s2, len(d2.get("images") or []))
+                  s, d = pget("/details")
+                  print(" details", s, {k: d.get(k) for k in ["defaultLanguage","contactEmail","contactWebsite","contactPhone"]})
+                  s, d = pget("/tracks")
+                  for tr in d.get("tracks") or []:
+                      print(" track", tr.get("track"), [(rel.get("name"), rel.get("status"), rel.get("versionCodes")) for rel in tr.get("releases") or []])
+                  s, d = pget("/bundles")
+                  print(" bundles", s, [b.get("versionCode") for b in d.get("bundles") or []])
+                  requests.delete(f"{PB}/{pkg}/edits/{eid}", headers=PH, timeout=60)
+                  r = requests.get(f"{PB}/{pkg}/inappproducts?maxResults=100", headers=PH, timeout=60)
+                  print(" inappproducts", r.status_code, [(x.get("sku"), x.get("status")) for x in (r.json().get("inappproduct") or [])] if r.status_code == 200 else r.text[:200])
+                  r = requests.get(f"{PB}/{pkg}/subscriptions?maxResults=100", headers=PH, timeout=60)
+                  print(" subscriptions", r.status_code, [x.get("productId") for x in (r.json().get("subscriptions") or [])] if r.status_code == 200 else r.text[:200])
+          # ---------- RevenueCat ----------
+          dev = (os.environ.get("REVENUECAT_DEV_KEY") or "").strip()
+          print("\n=== RC dev key present:", bool(dev))
+          if dev:
+              RH = {"Authorization": "Bearer " + dev}
+              def rget(url):
+                  rr = requests.get(url, headers=RH, timeout=60)
+                  return rr.status_code, (rr.json() if rr.headers.get("content-type","").find("json") >= 0 else {})
+              projects, url = [], "https://api.revenuecat.com/v2/projects?limit=100"
+              while url:
+                  s, d = rget(url); projects += d.get("items") or []
+                  url = d.get("next_page")
+                  if url and url.startswith("/"): url = "https://api.revenuecat.com" + url
+              print(" projects", len(projects))
+              for slug in APPS:
+                  bundle = f"com.roidnet.{slug}"
+                  hits = []
+                  for proj in projects:
+                      s, d = rget(f"https://api.revenuecat.com/v2/projects/{proj['id']}/apps?limit=100")
+                      for a in d.get("items") or []:
+                          b = (a.get("app_store") or {}).get("bundle_id") or (a.get("play_store") or {}).get("package_name") or ""
+                          if b == bundle:
+                              hits.append((proj["id"], proj.get("name"), a["id"], a.get("type"), b))
+                  print(f" RC {slug}", hits)
+                  for proj_id, *_ in hits:
+                      s, d = rget(f"https://api.revenuecat.com/v2/projects/{proj_id}/products?limit=100")
+                      print("  products", [(x.get("store_identifier"), x.get("type")) for x in d.get("items") or []])
+                      s, d = rget(f"https://api.revenuecat.com/v2/projects/{proj_id}/entitlements?limit=100")
+                      print("  entitlements", [x.get("lookup_key") for x in d.get("items") or []])
+                      s, d = rget(f"https://api.revenuecat.com/v2/projects/{proj_id}/offerings?limit=100")
+                      print("  offerings", [(x.get("lookup_key"), x.get("is_current")) for x in d.get("items") or []])
+                      break
+          PY
