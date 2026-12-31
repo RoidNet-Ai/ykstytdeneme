@@ -34,7 +34,13 @@ try:
         call("POST",f"{U}/edits/{edit}/listings/{loc}/icon?uploadType=media",raw=data,ctype="image/png")
     # validate then commit not sent for review
     call("POST",f"{B}/edits/{edit}:validate")
-    out=call("POST",f"{B}/edits/{edit}:commit",params={"changesNotSentForReview":"true"})
+    try:
+        out=call("POST",f"{B}/edits/{edit}:commit",params={"changesNotSentForReview":"true"})
+    except SystemExit:
+        # Apps with automatic send reject changesNotSentForReview (400);
+        # established four_apps_apply behaviour: commit plainly.
+        print("auto-send app: committing without changesNotSentForReview")
+        out=call("POST",f"{B}/edits/{edit}:commit")
     print("committed",out.get("id"))
 except BaseException:
     try: call("DELETE",f"{B}/edits/{edit}")
