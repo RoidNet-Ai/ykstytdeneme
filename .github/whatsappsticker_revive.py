@@ -259,7 +259,9 @@ def copy_images(ptok, eid):
             url = img.get("url")
             if not url:
                 continue
-            raw = urllib.request.urlopen(url, timeout=60).read()
+            base = url.split("=")[0]
+            raw = urllib.request.urlopen(base + "=w2048-h2048", timeout=60).read()
+            print("IMAGE src", typ, len(raw), raw[:4])
             up = (f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
                   f"{PKG}/edits/{eid}/listings/en-US/{typ}?uploadType=media")
             req = urllib.request.Request(up, data=raw, method="POST",
