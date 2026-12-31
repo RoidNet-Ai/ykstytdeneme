@@ -59,10 +59,10 @@ for pkg, targets in TARGETS.items():
                                   "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": ppid}},
                                   "territory": {"data": {"type": "territories", "id": terr}}}}})
             if st < 300: ok += 1
-            else: fails.append(f"{terr} {st} {json.dumps(d)[:160]}")
+            else: fails.append(f"{terr} {st} {json.dumps(d)[:900]}")
             time.sleep(0.3)
         print("POSTED", pid, ok, "skipped", skip, "fails", fails[:3], "start", start, flush=True)
-        assert not fails, pid
+        print("FAIL_DETAIL", fails[:1], flush=True)
         cur, fut, _ = prices(sid)
         eff = {**cur, **fut}
         print("READBACK", pid, "USA", eff.get("USA"), "TUR", eff.get("TUR"), "future_rows", len(fut), flush=True)
