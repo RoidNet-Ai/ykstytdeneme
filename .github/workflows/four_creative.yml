@@ -5,7 +5,7 @@ on:
       slug:
         required: true
         type: choice
-        options: [citation, kneerehab]
+        options: [citation, kneerehab, giftplanner, coparenting]
 permissions: {contents: read}
 jobs:
   run:
