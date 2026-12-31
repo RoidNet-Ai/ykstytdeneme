@@ -32,7 +32,14 @@ FULL = {"com.roidnet.pinkwallpaper", "com.roidnet.travel.packinglist",
         "com.roidnet.virtualsim.tempnumber.american"}
 
 def listings(pkg):
-    st, edit = http("POST", f"{PB}/{pkg}/edits", ptok, {}); assert st == 200, (pkg, edit)
+    import time
+    for attempt in range(6):
+        st, edit = http("POST", f"{PB}/{pkg}/edits", ptok, {})
+        if st == 200:
+            break
+        print("EDIT_RETRY", pkg, st, attempt, flush=True)
+        time.sleep(10)
+    assert st == 200, (pkg, edit)
     eid = edit["id"]
     st, det = http("GET", f"{PB}/{pkg}/edits/{eid}/details", ptok)
     st, lst = http("GET", f"{PB}/{pkg}/edits/{eid}/listings", ptok)
