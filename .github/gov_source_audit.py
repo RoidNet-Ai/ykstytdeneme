@@ -23,9 +23,10 @@ SOURCES={
  "satprep":"https://satsuite.collegeboard.org/sat",
  "securityplusprep":"https://www.comptia.org/certifications/security",
  "series7series63":"https://www.finra.org/registration-exams-ce/qualification-exams",
+ "ykstytdeneme":"https://www.osym.gov.tr",
  "awscloudpractitioner":"https://aws.amazon.com/certification/certified-cloud-practitioner/",
 }
-DISCLAIMER="This app does not represent a government entity and is not affiliated with or endorsed by any government agency or exam authority."
+DISCLAIMER="This app does not represent a government entity and is not affiliated with any government agency or exam authority."
 GOV_RE=re.compile(r'\b(government|gov\.|USCIS|HUD|EPA|CFPB|Department of|ministry|ÖSYM|OSYM|MEB|official exam|licen[cs]e exam|citizenship test|ASVAB|CDL|KPSS|DGS|YDS|ehliyet|Qudurat|real estate license)\b',re.I)
 def session():
  from google.oauth2 import service_account
@@ -67,6 +68,12 @@ for slug,pkg in worked():
     # insert after first paragraph
     parts=full.split("\n\n",1)
     new=parts[0]+"\n\n"+add+(parts[1] if len(parts)>1 else "")
+    if len(new)>4000:
+     new=new.replace("Terms of Use (EULA):","Terms:").replace("Privacy Policy:","Privacy:")
+     new=re.sub(r"\n{3,}","\n\n",new)
+    if len(new)>4000:
+     # collapse blank lines only in over-limit descriptions
+     new=new.replace("\n\n","\n")
     if len(new)<=4000:
      st2,d2=req(s,"PUT",f"{PB}/{pkg}/edits/{eid}/listings/{x['language']}",{"language":x["language"],"title":x.get("title"),"shortDescription":x.get("shortDescription"),"fullDescription":new})
      print(" PUT",st2,flush=True); changed=changed or st2==200
