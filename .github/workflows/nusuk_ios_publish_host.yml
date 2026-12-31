@@ -1,7 +1,7 @@
 name: nusuk iOS publish host (build + upload, no submission)
 
 # Builds the iOS release on a macOS runner and uploads it to App Store
-# Connect / TestFlight, attached to version 2.0.6 with releaseType AFTER_APPROVAL (automatic).
+# Connect / TestFlight, attached to version 2.0.7 with releaseType AFTER_APPROVAL (automatic).
 # It NEVER submits for review; submission is a separate decision after
 # Muhammad's test.
 #
@@ -27,11 +27,11 @@ on:
       build_name:
         description: 'CFBundleShortVersionString (ASC version)'
         required: false
-        default: '2.0.6'
+        default: '2.0.7'
       build_number:
         description: 'CFBundleVersion (build number)'
         required: false
-        default: '1058'
+        default: '1059'
       upload:
         description: 'Upload to ASC/TestFlight after building (false: build + verify only)'
         type: boolean
