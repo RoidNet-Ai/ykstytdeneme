@@ -18,11 +18,19 @@ def apple_prices(pkg):
             pid = (s.get("attributes") or {}).get("productId")
             rows, inc, _ = R.asc_all(R.fresh_tok(), f"/v1/subscriptions/{s['id']}/prices?include=subscriptionPricePoint,territory&limit=200")
             points = {i["id"]: i.get("attributes") or {} for i in inc if i.get("type") == "subscriptionPricePoints"}
-            regs = {}
+            regs = {}; raw = {}
             for row in rows:
                 ppid = (((row.get("relationships") or {}).get("subscriptionPricePoint") or {}).get("data") or {}).get("id")
                 terr = R.terr_of(row, inc)
-                if terr and ppid: regs[terr] = float(points.get(ppid, {}).get("customerPrice") or 0)
+                if terr and ppid:
+                    raw.setdefault(terr, []).append(((row.get("attributes") or {}).get("startDate"),
+                        float(points.get(ppid, {}).get("customerPrice") or 0)))
+            for terr, vals in raw.items():
+                vals.sort(key=lambda x: x[0] or "")
+                regs[terr] = vals[-1][1]
+            multi = {k: v for k, v in raw.items() if len(v) > 1}
+            print("APPLE_ROWS", pid, "rows", len(rows), "multi_territories", len(multi),
+                  "sample", dict(list(multi.items())[:3]), flush=True)
             out[pid] = regs
             print("APPLE_VERIFY", pid, "USA", regs.get("USA"), "territories", len(regs), flush=True)
     return out
