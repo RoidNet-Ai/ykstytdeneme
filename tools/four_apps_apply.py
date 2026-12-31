@@ -80,7 +80,9 @@ def play_apply():
    for f in files[:8]:
     play("POST",f"/edits/{eid}/listings/{loc}/{kind}?uploadType=media",raw=f.read_bytes(),ctype="image/png",base=f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}")
  s,d=play("POST",f"/edits/{eid}:commit?changesNotSentForReview=true",{})
- log("PLAY_LISTINGS_COMMIT_NOT_SENT",s)
+ if s>=400:
+  s,d=play("POST",f"/edits/{eid}:commit",{})
+ log("PLAY_LISTINGS_COMMIT",s)
  # products
  for pid,price,kind,name,desc in CFG["prods"]:
   conv,other=convert(price)
@@ -162,7 +164,7 @@ def asc_apply():
   # screenshots
   if lid:
    sets={x["attributes"]["screenshotDisplayType"]:x for x in asc_all(f"/v1/appStoreVersionLocalizations/{lid}/appScreenshotSets?limit=20")}
-   for pat,dtype in [(f"store/screenshots/app-store/{lang}/*.png","APP_IPHONE_69"),(f"store/screenshots/ipad/{lang}/*.png","APP_IPAD_PRO_3GEN_129")]:
+   for pat,dtype in [(f"store/screenshots/app-store/{lang}/*.png","APP_IPHONE_67"),(f"store/screenshots/ipad/{lang}/*.png","APP_IPAD_PRO_3GEN_129")]:
     files=sorted(SRC.glob(pat)); log("ASC_SHOT_FILES",loc,dtype,len(files))
     if not files: continue
     if dtype in sets: set_id=sets[dtype]["id"]
