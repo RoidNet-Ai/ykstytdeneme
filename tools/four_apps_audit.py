@@ -81,9 +81,9 @@ for slug,(proj,prods) in APPS.items():
       s5,shots,e=asc_all(f"/appScreenshotSets/{st['id']}/appScreenshots?limit=20")
       log("ASC shots",a.get("locale"),st["attributes"].get("screenshotDisplayType"),len(shots),[x["attributes"].get("assetDeliveryState",{}).get("state") for x in shots])
     s3,d3=asc(f"/appStoreVersions/{v['id']}/appStoreReviewDetail")
-    log("ASC reviewDetail",s3,json.dumps(d3.get("data",{}).get("attributes",d3))[:900])
+    log("ASC reviewDetail",s3,json.dumps((d3.get("data") or {}).get("attributes",d3))[:900])
     s3,d3=asc(f"/appStoreVersions/{v['id']}/build")
-    log("ASC build",s3,json.dumps(d3.get("data",{}).get("attributes",d3))[:500])
+    log("ASC build",s3,json.dumps((d3.get("data") or {}).get("attributes",d3))[:500])
   s2,groups,e=asc_all(f"/apps/{aid}/subscriptionGroups?limit=10")
   for g in groups:
    s3,subs,e=asc_all(f"/subscriptionGroups/{g['id']}/subscriptions?limit=50")
