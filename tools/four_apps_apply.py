@@ -257,7 +257,18 @@ def asc_apply():
    for p in asc_all(f"/v1/subscriptions/{sid}/pricePoints?filter[territory]=USA&limit=200"):
     if p["attributes"].get("customerPrice")==f"{price:.2f}": pp=p["id"]; break
    log("ASC_SUB_PP",full_pid,price,pp)
-   if pp: asc("POST","/v1/subscriptionPrices",{"data":{"type":"subscriptionPrices","attributes":{"startDate":None,"preserveCurrentPrice":False},"relationships":{"subscription":{"data":{"type":"subscriptions","id":sid}},"subscriptionPricePoint":{"data":{"type":"subscriptionPricePoints","id":pp}},"territory":{"data":{"type":"territories","id":"USA"}}}}})
+   if pp:
+    asc("POST","/v1/subscriptionPrices",{"data":{"type":"subscriptionPrices","attributes":{"startDate":None,"preserveCurrentPrice":False},"relationships":{"subscription":{"data":{"type":"subscriptions","id":sid}},"subscriptionPricePoint":{"data":{"type":"subscriptionPricePoints","id":pp}},"territory":{"data":{"type":"territories","id":"USA"}}}}})
+    have=set()
+    for pr in asc_all(f"/v1/subscriptions/{sid}/prices?include=territory&limit=200"):
+     tr=(pr.get("relationships",{}).get("territory",{}).get("data") or {}).get("id")
+     if tr: have.add(tr)
+    eq=asc_all(f"/v1/subscriptionPricePoints/{pp}/equalizations?include=territory&limit=200")
+    log("ASC_SUB_EQ",full_pid,"have",len(have),"eq",len(eq))
+    for e in eq:
+     tr=(e.get("relationships",{}).get("territory",{}).get("data") or {}).get("id")
+     if not tr or tr in have: continue
+     asc("POST","/v1/subscriptionPrices",{"data":{"type":"subscriptionPrices","attributes":{"startDate":None,"preserveCurrentPrice":False},"relationships":{"subscription":{"data":{"type":"subscriptions","id":sid}},"subscriptionPricePoint":{"data":{"type":"subscriptionPricePoints","id":e["id"]}},"territory":{"data":{"type":"territories","id":tr}}}}})
    if shot_raw:
     s,d=asc("GET",f"/v1/subscriptions/{sid}/appStoreReviewScreenshot")
     if not d.get("data"): upload_asset("/v1/subscriptionAppStoreReviewScreenshots","subscriptionAppStoreReviewScreenshots","subscription","subscriptions",sid,shot_raw,"paywall.png")
