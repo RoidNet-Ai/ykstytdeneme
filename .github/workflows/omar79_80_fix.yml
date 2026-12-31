@@ -1,0 +1,20 @@
+name: Omar Work 79-80 audit/fix (guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'audit or fix80'
+        required: true
+        default: 'audit'
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography google-auth
+      - env:
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          MODE: ${{ inputs.mode }}
+        run: python3 tools/omar79_80_fix.py
