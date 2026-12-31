@@ -1,0 +1,80 @@
+name: Six apps store (wedding/moving/emergency/pet/renewal/home)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        type: choice
+        options: [weddingledger, movingday, emergencybinder, petrecords, renewalguard, homevault]
+        required: true
+      action:
+        type: choice
+        options: [prepare-audit, prepare-apply, apple-images-audit, apple-images-apply, play-audit, play-prepare, play-internal, play-images, play-send, apple-inspect, apple-submit]
+        required: true
+        default: prepare-audit
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SLUG: ${{ inputs.slug }}
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/${{ inputs.slug }}
+          path: app-src
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pyjwt cryptography requests google-auth pillow
+      - name: Run
+        env:
+          ACTION: ${{ inputs.action }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          ASC_SUBSCRIPTION_KEY_P8: ${{ secrets.ASC_SUBSCRIPTION_KEY_P8 }}
+          ASC_SUBSCRIPTION_KEY_ID: ${{ secrets.ASC_SUBSCRIPTION_KEY_ID }}
+          ASC_SUBSCRIPTION_ISSUER_ID: ${{ secrets.ASC_SUBSCRIPTION_ISSUER_ID }}
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          CFG=$(python3 -c "import json;c=json.load(open('tools/five_apps_config.json'))['$SLUG'];print(c['version'],c['code'])")
+          export VERSION_NAME=$(echo $CFG | cut -d' ' -f1) VERSION_CODE=$(echo $CFG | cut -d' ' -f2)
+          export TARGET_VERSION=$VERSION_NAME APP_SRC=app-src ART_ROOT=app-src/store/screenshots
+          export REVIEW_NOTES_PATH=app-src/store/app_review_notes.txt
+          echo "slug=$SLUG action=$ACTION version=$VERSION_NAME code=$VERSION_CODE"
+          python3 - <<'PYEOF'
+          import os
+          from PIL import Image
+          dst="app-src/store/icon-512.png"
+          if not os.path.exists(dst):
+              for src in ["app-src/store/icon-1024.png","app-src/store/screenshots/graphics/icon-512.png","app-src/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png"]:
+                  if os.path.exists(src):
+                      im=Image.open(src).convert("RGB"); im.resize((512,512)).save(dst); print("icon512 derived from",src); break
+          PYEOF
+          case "$ACTION" in
+            prepare-audit) MODE=audit python3 tools/five_apps_store_prepare.py ;;
+            prepare-apply) MODE=apply python3 tools/five_apps_store_prepare.py ;;
+            apple-images-audit) MODE=audit python3 tools/five_apps_apple_images.py ;;
+            apple-images-apply) MODE=apply python3 tools/five_apps_apple_images.py ;;
+            play-audit) PLAY_MODE=audit python3 tools/five_apps_play_send.py ;;
+            play-prepare) PLAY_MODE=prepare python3 tools/five_apps_play_send.py ;;
+            play-images) PLAY_MODE=images python3 tools/five_apps_play_send.py ;;
+            play-send) PLAY_MODE=send python3 tools/five_apps_play_send.py ;;
+            play-internal)
+              mkdir -p aab
+              gh release download "v$VERSION_NAME-$VERSION_CODE" --repo "RoidNet-Ai/$SLUG" --pattern '*.aab' --dir aab
+              ls -la aab/
+              AAB_PATH=$(ls aab/*.aab | head -1) PLAY_MODE=internal python3 tools/five_apps_play_send.py ;;
+            apple-inspect) MODE=inspect python3 tools/five_apps_apple_submit.py ;;
+            apple-submit) MODE=submit python3 tools/five_apps_apple_submit.py ;;
+          esac

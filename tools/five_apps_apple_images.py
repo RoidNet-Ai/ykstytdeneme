@@ -220,7 +220,7 @@ def main():
     # iPad screenshots only if complete approved 10/lang present in art
     import glob as _glob
     for locale, lang in (("en-US","en"), ("ar-SA","ar")):
-        files = sorted(_glob.glob(f"{ART}/ipad/{lang}/*.png"))
+        files = sorted(_glob.glob(f"{ART}/ipad/{lang}/*.png")) or sorted(_glob.glob(f"{ART}/app-store-ipad/{lang}/*.png"))
         if len(files) != 10:
             say("ipad-skip", f"{locale} files={len(files)} (need 10)"); continue
         for f in files:
@@ -275,9 +275,10 @@ def main():
     for locale, lang in (("en-US","en"), ("ar-SA","ar")):
         loc_id = st["locs"][locale]["id"]
         existing = {p["attributes"].get("placementType"): p for p in placements(c, loc_id)}
-        for ptype, path, size in (
-            ("PRODUCT_PAGE_HEADER_ASSET", f"{ART}/header/{lang}/header.png", (3840,1646)),
-            ("APP_STORE_SEARCH_RESULTS_ASSET", f"{ART}/search-ads/{lang}/search.png", (3840,2560))):
+        for ptype, candidates, size in (
+            ("PRODUCT_PAGE_HEADER_ASSET", [f"{ART}/header/{lang}/header.png", f"{ART}/app-store-header/{lang}/header.png", f"{ART}/app-store/{lang}/header.png"], (3840,1646)),
+            ("APP_STORE_SEARCH_RESULTS_ASSET", [f"{ART}/search-ads/{lang}/search.png", f"{ART}/app-store/{lang}/search.png"], (3840,2560))):
+            path = next((p for p in candidates if os.path.exists(p)), candidates[0])
             if not os.path.exists(path):
                 say("missing", f"{locale} {ptype} {path}"); FAIL.append(f"placement {locale} {ptype} missing"); continue
             im = Image.open(path)
