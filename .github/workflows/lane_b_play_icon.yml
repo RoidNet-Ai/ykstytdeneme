@@ -1,0 +1,27 @@
+name: Lane B Play icon upload (18 apps, icon only, not sent)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [giftplanner, citation, attendance, medicationreminder, coparenting, petrecords, renewalguard, homevault, kneerehab, renovationledger, weddingledger, movingday, emergencybinder, pregnancytrackerdaybydaycalculator, rentledger, ibsdiary, menopausetracker]
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/${{ inputs.slug }}
+          path: app-src
+          sparse-checkout: store/icon-512.png
+          sparse-checkout-cone-mode: false
+      - run: pip install --quiet requests google-auth
+      - name: Upload approved Play icon to existing locales (not sent for review)
+        env:
+          SLUG: ${{ inputs.slug }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: python3 tools/lane_b_play_icon.py
