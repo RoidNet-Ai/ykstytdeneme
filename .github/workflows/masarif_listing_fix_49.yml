@@ -1,0 +1,20 @@
+name: masarif listing fix 49 (guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit or apply
+        required: true
+        default: audit
+permissions:
+  contents: read
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 .github/masarif_listing_fix_49.py "${{ inputs.mode }}"
