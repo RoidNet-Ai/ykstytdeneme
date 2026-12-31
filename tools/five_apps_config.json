@@ -1,0 +1,449 @@
+{
+ "renovationledger": {
+  "version": "1.1.2",
+  "code": "4",
+  "apple_cat": [
+   "FINANCE",
+   "PRODUCTIVITY"
+  ],
+  "health": false,
+  "products": {
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "7.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "39.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_yearly_discount": [
+    "sub",
+    "ONE_YEAR",
+    "27.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "59.99",
+    null,
+    null
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "44.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited projects and entries, reports, remove all ads.",
+   "ar-SA": "مشاريع وسجلات بلا حد وتقارير وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Renovation Budget Ledger",
+    "short": "Know what you spent on your renovation and what is still to pay, in plain words.",
+    "full": "Your home renovation notebook.\n\nWrite down everything you pay for your renovation. See what you\nspent and what you still owe. No papers, no forgetting.\n\nAll your renovation costs in one place, in plain words everyone\nunderstands.\n\nOne question per page. Adding a payment, expense, quote, material or\ntask is easy, even on site.\n\nExtra work counts in your total only after you agree to it. Quotes\nare for comparing only.\n\nSee what you still owe each contractor, what is due next, and how\neach room is doing against its budget. Compare quotes side by side,\naccept one into a payment, track materials and tasks, attach receipt\nphotos, and export a clean CSV or PDF report.\n\nFree: 1 project and 50 entries, totals always visible. Pro removes\nthe limits and the ads.\n\nWorks offline. No account. Your ledger stays on your phone.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Budget, stage payments, quotes and change orders in one place\n🧾 Extra work counts only after you approve it\n📊 See what you still owe each contractor\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "دفتر ميزانية الترميم",
+    "short": "اعرف كم صرفت على ترميم بيتك وكم بقي عليك، بكلمات بسيطة.",
+    "full": "دفتر ترميم بيتك.\n\nسجّل كل ما تدفعه في الترميم، واعرف كم صرفت وكم باقي عليك،\nبدون أوراق وبدون نسيان.\n\nمصاريف ترميم بيتك في مكان واحد، بكلمات بسيطة يفهمها الجميع.\n\nسؤال واحد في كل صفحة. إضافة مصروف أو دفعة أو عرض سعر سهلة،\nحتى وأنت في البيت مع المقاول.\n\nالعمل الإضافي لا يدخل في مجموعك إلا بعد ما توافق عليه، والعروض\nللمقارنة فقط. اعرف كم بقي عليك لكل مقاول، وكم صرفت في كل غرفة،\nوقارن بين العروض بهدوء، وتابع المواد والمهام، وصوّر فواتيرك،\nوصدّر ملخصك ملفًا تشاركه مع من تريد.\n\nالمجاني يكفي لمشروع واحد و50 مصروفًا، وأرقامك ظاهرة دائمًا.\nالنسخة الكاملة تفتح كل شيء وتزيل الإعلانات.\n\nيعمل بدون إنترنت. لا حساب ولا تسجيل دخول. أغراضك تبقى على هاتفك.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ الميزانية والدفعات والعروض والشغل الإضافي في مكان واحد\n🧾 الشغل الإضافي لا يُحسب إلا بعد موافقتك\n📊 اعرف كم بقي عليك لكل مقاول\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Renovation Budget Ledger",
+    "subtitle": "Budget, payments and quotes",
+    "keywords": "renovation,budget,ledger,contractor,payment,quote,expense,materials,remodel,home",
+    "promo": "Every quote, payment and change order in one place, so you always know what is still to pay.",
+    "desc": "Your home renovation notebook.\n\nWrite down everything you pay for your renovation. See what you\nspent and what you still owe. No papers, no forgetting.\n\nAll your renovation costs in one place, in plain words everyone\nunderstands.\n\nOne question per page. Adding a payment, expense, quote, material or\ntask is easy, even on site.\n\nExtra work counts in your total only after you agree to it. Quotes\nare for comparing only.\n\nSee what you still owe each contractor, what is due next, and how\neach room is doing against its budget. Compare quotes side by side,\naccept one into a payment, track materials and tasks, attach receipt\nphotos, and export a clean CSV or PDF report.\n\nFree: 1 project and 50 entries, totals always visible. Pro removes\nthe limits and the ads.\n\nWorks offline. No account. Your ledger stays on your phone.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- Budget, stage payments, quotes and change orders in one place\n- Extra work counts only after you approve it\n- See what you still owe each contractor\n- English and Arabic, offline, no account"
+   },
+   "ar-SA": {
+    "name": "دفتر ميزانية الترميم",
+    "subtitle": "كم صرفت وكم بقي عليك",
+    "keywords": "ترميم,ميزانية,دفتر,مقاول,دفعات,عروض,مصاريف,مواد,تجديد,حساب",
+    "promo": "كل عرض ودفعة وشغل إضافي في مكان واحد، لتعرف دائمًا كم بقي عليك.",
+    "desc": "دفتر ترميم بيتك.\n\nسجّل كل ما تدفعه في الترميم، واعرف كم صرفت وكم باقي عليك،\nبدون أوراق وبدون نسيان.\n\nمصاريف ترميم بيتك في مكان واحد، بكلمات بسيطة يفهمها الجميع.\n\nسؤال واحد في كل صفحة. إضافة مصروف أو دفعة أو عرض سعر سهلة،\nحتى وأنت في البيت مع المقاول.\n\nالعمل الإضافي لا يدخل في مجموعك إلا بعد ما توافق عليه، والعروض\nللمقارنة فقط. اعرف كم بقي عليك لكل مقاول، وكم صرفت في كل غرفة،\nوقارن بين العروض بهدوء، وتابع المواد والمهام، وصوّر فواتيرك،\nوصدّر ملخصك ملفًا تشاركه مع من تريد.\n\nالمجاني يكفي لمشروع واحد و50 مصروفًا، وأرقامك ظاهرة دائمًا.\nالنسخة الكاملة تفتح كل شيء وتزيل الإعلانات.\n\nيعمل بدون إنترنت. لا حساب ولا تسجيل دخول. أغراضك تبقى على هاتفك.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- الميزانية والدفعات والعروض والشغل الإضافي في مكان واحد\n- الشغل الإضافي لا يُحسب إلا بعد موافقتك\n- اعرف كم بقي عليك لكل مقاول\n- بالعربية والإنجليزية، دون إنترنت وبلا حساب"
+   }
+  },
+  "slug": "renovationledger",
+  "cats": [
+   "FINANCE",
+   "PRODUCTIVITY"
+  ]
+ },
+ "rentledger": {
+  "slug": "rentledger",
+  "version": "1.3.2",
+  "code": "8",
+  "cats": [
+   "FINANCE",
+   "BUSINESS"
+  ],
+  "health": false,
+  "products": {
+   "pro_weekly": [
+    "sub",
+    "ONE_WEEK",
+    "2.99",
+    "weekly",
+    "P1W"
+   ],
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "5.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "29.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "39.99",
+    null,
+    null
+   ],
+   "pro_yearly_discount": [
+    "sub",
+    "ONE_YEAR",
+    "19.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "29.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited units, PDF statements, backup import, remove all ads.",
+   "ar-SA": "وحدات بلا حد وكشوف PDF واستيراد نسخة احتياطية وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Rent Ledger: Landlord Records",
+    "short": "Track rent, tenants, deposits and overdue payments.",
+    "full": "Rent Ledger: Landlord Records - your rent book, kept clear\n\nKeep every unit, tenant and rent payment in one place. See what was\ncollected, what is due and what remains, without papers or spreadsheets.\n\n✅ Add a unit one question per page: tenant, rent, due day, deposit, lease end\n✅ Record full and partial payments; the remaining balance stays visible\n✅ Overdue payments stand out, so nothing is forgotten\n✅ Deposits, expenses and receipts with each unit\n✅ Monthly bars, expense breakdown and per-unit totals in reports\n✅ Share a clear statement for each property, and export CSV\n\nThe free version covers 3 units with unlimited records, reports and CSV.\nA rewarded ad opens one extra unit slot. Pro opens unlimited units, PDF\nstatements and backup import, and removes every ad.\n\nWorks offline with no account. Your records stay on your phone; there is\nno server and no bank connection. English and Arabic with full\nright-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Units, tenants, deposits and rent payments in one place\n💰 Partial payments with the remaining balance always visible\n📊 Reports, statements and CSV export\n🌍 English and Arabic with full right-to-left layout\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "دفتر الإيجار: سجلات المالك",
+    "short": "تابع الإيجار والمستأجرين والتأمين والدفعات المتأخرة.",
+    "full": "دفتر الإيجار: سجلات المالك - دفتر إيجارك، واضح دائمًا\n\nاحتفظ بكل شقة ومستأجر ودفعة إيجار في مكان واحد. اعرف المبلغ المحصَّل\nوالمستحق والمتبقي، دون أوراق ودون جداول.\n\n✅ أضف الشقة بسؤال واحد في كل صفحة: المستأجر والإيجار ويوم الاستحقاق والتأمين ونهاية العقد\n✅ سجّل الدفعات الكاملة والجزئية، ويبقى المبلغ المتبقي ظاهرًا\n✅ الدفعات المتأخرة واضحة، فلا يُنسى شيء\n✅ التأمين والمصروفات والإيصالات مع كل شقة\n✅ تقارير شهرية وتفصيل للمصروفات ومجموع كل شقة\n✅ شارك كشف حساب واضحًا لكل شقة، وصدّر ملف CSV\n\nالنسخة المجانية لثلاث شقق، مع سجلات وتقارير وتصدير دون حد. مشاهدة إعلان\nتفتح مكانًا لشقة إضافية. النسخة المدفوعة تفتح عددًا غير محدود من الشقق\nوكشوف PDF واستيراد النسخة الاحتياطية، وتزيل كل الإعلانات.\n\nيعمل دون إنترنت ودون حساب. سجلاتك تبقى على هاتفك، ولا يوجد خادم ولا\nاتصال بأي بنك. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\nوأرقام لاتينية.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ الشقق والمستأجرون والتأمين ودفعات الإيجار في مكان واحد\n💰 دفعات جزئية والمبلغ المتبقي ظاهر دائمًا\n📊 تقارير وكشوف حساب وتصدير CSV\n🌍 بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Rent Ledger: Landlord Records",
+    "subtitle": "Rent, tenants and deposits",
+    "keywords": "landlord,rent,tenant,lease,deposit,property,overdue,payment,receipt,statement,expense",
+    "promo": "See what was collected, what is due and what remains, for every unit, in one clear place.",
+    "desc": "Rent Ledger: Landlord Records - your rent book, kept clear\n\nKeep every unit, tenant and rent payment in one place. See what was\ncollected, what is due and what remains, without papers or spreadsheets.\n\n✅ Add a unit one question per page: tenant, rent, due day, deposit, lease end\n✅ Record full and partial payments; the remaining balance stays visible\n✅ Overdue payments stand out, so nothing is forgotten\n✅ Deposits, expenses and receipts with each unit\n✅ Monthly bars, expense breakdown and per-unit totals in reports\n✅ Share a clear statement for each property, and export CSV\n\nThe free version covers 3 units with unlimited records, reports and CSV.\nA rewarded ad opens one extra unit slot. Pro opens unlimited units, PDF\nstatements and backup import, and removes every ad.\n\nWorks offline with no account. Your records stay on your phone; there is\nno server and no bank connection. English and Arabic with full\nright-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- Units, tenants, deposits and rent payments in one place\n- Partial payments with the remaining balance always visible\n- Reports, statements and CSV export\n- English and Arabic with full right-to-left layout\n- If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "دفتر الإيجار: سجلات المالك",
+    "subtitle": "الإيجار والمستأجرون والتأمين",
+    "keywords": "مالك,إيجار,مستأجر,عقد,تأمين,شقة,متأخر,دفعات,إيصالات,كشف,مصروفات",
+    "promo": "اعرف المبلغ المحصَّل والمستحق والمتبقي لكل شقة، في مكان واحد واضح.",
+    "desc": "دفتر الإيجار: سجلات المالك - دفتر إيجارك، واضح دائمًا\n\nاحتفظ بكل شقة ومستأجر ودفعة إيجار في مكان واحد. اعرف المبلغ المحصَّل\nوالمستحق والمتبقي، دون أوراق ودون جداول.\n\n✅ أضف الشقة بسؤال واحد في كل صفحة: المستأجر والإيجار ويوم الاستحقاق والتأمين ونهاية العقد\n✅ سجّل الدفعات الكاملة والجزئية، ويبقى المبلغ المتبقي ظاهرًا\n✅ الدفعات المتأخرة واضحة، فلا يُنسى شيء\n✅ التأمين والمصروفات والإيصالات مع كل شقة\n✅ تقارير شهرية وتفصيل للمصروفات ومجموع كل شقة\n✅ شارك كشف حساب واضحًا لكل شقة، وصدّر ملف CSV\n\nالنسخة المجانية لثلاث شقق، مع سجلات وتقارير وتصدير دون حد. مشاهدة إعلان\nتفتح مكانًا لشقة إضافية. النسخة المدفوعة تفتح عددًا غير محدود من الشقق\nوكشوف PDF واستيراد النسخة الاحتياطية، وتزيل كل الإعلانات.\n\nيعمل دون إنترنت ودون حساب. سجلاتك تبقى على هاتفك، ولا يوجد خادم ولا\nاتصال بأي بنك. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\nوأرقام لاتينية.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- الشقق والمستأجرون والتأمين ودفعات الإيجار في مكان واحد\n- دفعات جزئية والمبلغ المتبقي ظاهر دائمًا\n- تقارير وكشوف حساب وتصدير CSV\n- بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\n- إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "medicationreminder": {
+  "slug": "medicationreminder",
+  "version": "1.1.0",
+  "code": "2",
+  "cats": [
+   "HEALTH_AND_FITNESS",
+   "MEDICAL"
+  ],
+  "health": true,
+  "products": {
+   "pro_weekly": [
+    "sub",
+    "ONE_WEEK",
+    "1.99",
+    "weekly",
+    "P1W"
+   ],
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "3.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "14.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "24.99",
+    null,
+    null
+   ],
+   "pro_yearly_discount": [
+    "sub",
+    "ONE_YEAR",
+    "9.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "14.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "More medicines and people, appointment sheet, remove all ads.",
+   "ar-SA": "أدوية وأشخاص أكثر وورقة الموعد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Medication Reminder: Pill Log",
+    "short": "Dose reminders, stock alerts and a clear record. English and Arabic.",
+    "full": "Medication Reminder: Pill Log reminds you at each dose time and keeps a clear record.\n\nAdd a medicine one question at a time: who it is for, name and strength, form and color, daily or chosen days or every few hours or only when needed, times, stock and expiry, and the late-dose rule your doctor or pharmacist gave you.\n\nSee today's doses, tap Taken or Skipped, or ask for another reminder in 15 minutes. History shows a calendar, your day streak and every record, and you can edit or delete any record. Search, archive, export a backup and import it later. Low stock and expiry warnings help you refill in time.\n\nFree: 5 medicines, reminders, today and history. Watch an ad to add 2 more medicines for 7 days. Pro removes ads and limits and adds more people and the appointment sheet.\n\nThe free version shows non-personalised ads. No account. Medicines and records stay on this phone unless you copy a backup.\n\nThis app only reminds you and keeps your record. It is not a medical device. It does not diagnose, choose a dose, or advise treatment. Follow your doctor or pharmacist.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "- Dose reminders with Taken, Skipped or remind me in 15 minutes\n- Stock and expiry warnings before you run out\n- Calendar, day streak and a clear record you can edit\n- English and Arabic with full right-to-left layout"
+   },
+   "ar": {
+    "title": "منبه الدواء: سجل الجرعات",
+    "short": "تذكير بالجرعات وتنبيه بالمخزون وسجل واضح. بالعربية والإنجليزية.",
+    "full": "منبه الدواء: سجل الجرعات يذكّرك في كل وقت جرعة ويحفظ سجلًا واضحًا.\n\nأضف الدواء بسؤال واحد في كل صفحة: لمن هو، الاسم والتركيز، الشكل واللون، كل يوم أو أيام محددة أو كل بضع ساعات أو عند الحاجة فقط، المواعيد، المخزون وتاريخ الانتهاء، وقاعدة التأخر التي أعطاك إياها الطبيب أو الصيدلي.\n\nاعرف جرعات اليوم، واضغط «أخذتها» أو «تخطيتها»، أو اطلب تذكيرًا آخر بعد 15 دقيقة. يعرض السجل تقويمًا وأيامك المتتالية وكل تسجيل، ويمكنك تعديل أي تسجيل أو حذفه. ابحث وأرشف وانسخ نسخة احتياطية واستوردها لاحقًا. ينبّهك التطبيق عند قلة المخزون وقبل انتهاء الدواء.\n\nالمجاني: 5 أدوية وتذكير وجرعات اليوم والسجل. شاهد إعلانًا لإضافة دواءين لمدة 7 أيام. تزيل النسخة الكاملة الإعلانات والحدود وتضيف أشخاصًا أكثر وورقة الموعد.\n\nتعرض النسخة المجانية إعلانات غير مخصصة. بلا حساب. تبقى الأدوية والسجلات على هذا الهاتف ما لم تنسخ نسخة احتياطية.\n\nهذا التطبيق يذكّرك فقط ويحفظ سجلك. ليس جهازًا طبيًا. لا يشخّص، ولا يختار جرعة، ولا ينصح بعلاج. اتبع طبيبك أو الصيدلي.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "- تذكير بالجرعات مع «أخذتها» أو «تخطيتها» أو تذكير بعد 15 دقيقة\n- تنبيه بالمخزون وتاريخ الانتهاء قبل أن ينتهي الدواء\n- تقويم وأيام متتالية وسجل واضح يمكنك تعديله\n- بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Medication Reminder: Pill Log",
+    "subtitle": "Never miss a dose time",
+    "keywords": "medication,reminder,pill,tracker,dose,log,alarm,medicine,schedule,refill",
+    "promo": "A reminder at each dose time, a clear record, and stock warnings before you run out.",
+    "desc": "Medication Reminder: Pill Log reminds you at each dose time and keeps a clear record.\n\nAdd a medicine one question at a time: who it is for, name and strength, form and color, daily or chosen days or every few hours or only when needed, times, stock and expiry, and the late-dose rule your doctor or pharmacist gave you.\n\nSee today's doses, tap Taken or Skipped, or ask for another reminder in 15 minutes. History shows a calendar, your day streak and every record, and you can edit or delete any record. Search, archive, export a backup and import it later. Low stock and expiry warnings help you refill in time.\n\nFree: 5 medicines, reminders, today and history. Watch an ad to add 2 more medicines for 7 days. Pro removes ads and limits and adds more people and the appointment sheet.\n\nThe free version shows non-personalised ads. No account. Medicines and records stay on this phone unless you copy a backup.\n\nThis app only reminds you and keeps your record. It is not a medical device. It does not diagnose, choose a dose, or advise treatment. Follow your doctor or pharmacist.\n\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- Dose reminders with Taken, Skipped or remind me in 15 minutes\n- Stock and expiry warnings before you run out\n- Calendar, day streak and a clear record you can edit\n- English and Arabic with full right-to-left layout"
+   },
+   "ar-SA": {
+    "name": "منبه الدواء: سجل الجرعات",
+    "subtitle": "لا تنسَ وقت جرعتك",
+    "keywords": "تذكير,دواء,حبوب,جرعات,منبه,جدول,سجل,مخزون,صيدلية",
+    "promo": "تذكير في كل وقت جرعة، وسجل واضح، وتنبيه بالمخزون قبل أن ينتهي الدواء.",
+    "desc": "منبه الدواء: سجل الجرعات يذكّرك في كل وقت جرعة ويحفظ سجلًا واضحًا.\n\nأضف الدواء بسؤال واحد في كل صفحة: لمن هو، الاسم والتركيز، الشكل واللون، كل يوم أو أيام محددة أو كل بضع ساعات أو عند الحاجة فقط، المواعيد، المخزون وتاريخ الانتهاء، وقاعدة التأخر التي أعطاك إياها الطبيب أو الصيدلي.\n\nاعرف جرعات اليوم، واضغط «أخذتها» أو «تخطيتها»، أو اطلب تذكيرًا آخر بعد 15 دقيقة. يعرض السجل تقويمًا وأيامك المتتالية وكل تسجيل، ويمكنك تعديل أي تسجيل أو حذفه. ابحث وأرشف وانسخ نسخة احتياطية واستوردها لاحقًا. ينبّهك التطبيق عند قلة المخزون وقبل انتهاء الدواء.\n\nالمجاني: 5 أدوية وتذكير وجرعات اليوم والسجل. شاهد إعلانًا لإضافة دواءين لمدة 7 أيام. تزيل النسخة الكاملة الإعلانات والحدود وتضيف أشخاصًا أكثر وورقة الموعد.\n\nتعرض النسخة المجانية إعلانات غير مخصصة. بلا حساب. تبقى الأدوية والسجلات على هذا الهاتف ما لم تنسخ نسخة احتياطية.\n\nهذا التطبيق يذكّرك فقط ويحفظ سجلك. ليس جهازًا طبيًا. لا يشخّص، ولا يختار جرعة، ولا ينصح بعلاج. اتبع طبيبك أو الصيدلي.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- تذكير بالجرعات مع «أخذتها» أو «تخطيتها» أو تذكير بعد 15 دقيقة\n- تنبيه بالمخزون وتاريخ الانتهاء قبل أن ينتهي الدواء\n- تقويم وأيام متتالية وسجل واضح يمكنك تعديله\n- بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار"
+   }
+  }
+ },
+ "attendance": {
+  "slug": "attendance",
+  "version": "1.1.0",
+  "code": "2",
+  "cats": [
+   "EDUCATION",
+   "PRODUCTIVITY"
+  ],
+  "health": false,
+  "products": {
+   "pro_weekly": [
+    "sub",
+    "ONE_WEEK",
+    "2.99",
+    "weekly",
+    "P1W"
+   ],
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "5.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "29.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "39.99",
+    null,
+    null
+   ],
+   "pro_yearly_discount": [
+    "sub",
+    "ONE_YEAR",
+    "19.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "29.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited register entries, remove all ads.",
+   "ar-SA": "سجلات حضور بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Teacher Kit: Plan, Seat, Mark",
+    "short": "Attendance in seconds, with plan, seats and marking.",
+    "full": "Mark attendance in seconds. Tap Present, Absent, Late or Excused beside each name, and the rate and absence warnings update at once.\n\nKeep every class in one place. Add students one by one or paste many names at once. Search a student, edit or delete any name, and share a clear report.\n\nSee the month at a glance. Each day shows how many students were present, and students who miss too often are flagged early.\n\nThe teacher kit is still here: the week plan with minutes per day, classroom seating with keep-apart and front-row warnings, and marking with a weighted total that shows its arithmetic.\n\n- One-tap attendance for every class\n- Attendance rate and absence warnings\n- Month view and shareable report\n- Week plan, seating and marking\n- Arabic and English, offline, no account\n\nYour data stays on your phone.\n\nThe basic version keeps 300 register entries. Pro removes ads and lifts that limit.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Mark attendance with one tap\n📊 Rates, warnings and month view\n🪑 Week plan, seats and marking\n🌍 Arabic and English, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "حقيبة المعلم: خطط ومقاعد",
+    "short": "الحضور في ثوانٍ، مع الخطة والمقاعد والتقييم.",
+    "full": "سجّل الحضور في ثوانٍ. اضغط حاضر أو غائب أو متأخر أو بعذر بجانب كل اسم، وتتحدث النسبة وتنبيهات الغياب فورًا.\n\nاحتفظ بكل صف في مكان واحد. أضف الطلاب واحدًا واحدًا أو الصق أسماء كثيرة مرة واحدة. ابحث عن طالب، وعدّل أو احذف أي اسم، وشارك تقريرًا واضحًا.\n\nشاهد الشهر كله بنظرة واحدة. يعرض كل يوم عدد الحاضرين، ويظهر تنبيه مبكر للطالب الذي يتكرر غيابه.\n\nحقيبة المعلم موجودة أيضًا: خطة الأسبوع مع دقائق كل يوم، ومقاعد الصف مع تنبيهات الفصل والصف الأول، والتقييم مع مجموع موزون يعرض حسابه.\n\n- حضور بضغطة واحدة لكل صف\n- نسبة الحضور وتنبيهات الغياب\n- عرض الشهر وتقرير للمشاركة\n- خطة الأسبوع والمقاعد والتقييم\n- العربية والإنجليزية، دون إنترنت، وبلا حساب\n\nبياناتك تبقى على هاتفك.\n\nتحفظ النسخة الأساسية 300 سجل حضور. تزيل النسخة الكاملة الإعلانات وترفع هذا الحد.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ سجّل الحضور بضغطة واحدة\n📊 النسبة والتنبيهات وعرض الشهر\n🪑 خطة الأسبوع والمقاعد والتقييم\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Teacher Kit: Plan, Seat, Mark",
+    "subtitle": "Attendance, plan and seats",
+    "keywords": "attendance,register,teacher,class,students,absent,planner,seating,rubric,offline",
+    "promo": "Mark attendance with one tap. Rates, warnings, month view, plan, seats and marking.",
+    "desc": "Mark attendance in seconds. Tap Present, Absent, Late or Excused beside each name, and the rate and absence warnings update at once.\n\nKeep every class in one place. Add students one by one or paste many names at once. Search a student, edit or delete any name, and share a clear report.\n\nSee the month at a glance. Each day shows how many students were present, and students who miss too often are flagged early.\n\nThe teacher kit is still here: the week plan with minutes per day, classroom seating with keep-apart and front-row warnings, and marking with a weighted total that shows its arithmetic.\n\n- One-tap attendance for every class\n- Attendance rate and absence warnings\n- Month view and shareable report\n- Week plan, seating and marking\n- Arabic and English, offline, no account\n\nYour data stays on your phone.\n\nThe basic version keeps 300 register entries. Pro removes ads and lifts that limit.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- Mark attendance with one tap, see rates and absence warnings\n- Plan the week, arrange seats and mark with clear arithmetic\n- Arabic and English, offline, no account"
+   },
+   "ar-SA": {
+    "name": "حقيبة المعلم: خطط ومقاعد",
+    "subtitle": "الحضور والخطة والمقاعد",
+    "keywords": "حضور,غياب,معلم,صف,طلاب,سجل,خطة,مقاعد,تقييم,مدرسة",
+    "promo": "سجّل الحضور بضغطة واحدة. النسبة والتنبيهات وعرض الشهر والخطة والمقاعد والتقييم.",
+    "desc": "سجّل الحضور في ثوانٍ. اضغط حاضر أو غائب أو متأخر أو بعذر بجانب كل اسم، وتتحدث النسبة وتنبيهات الغياب فورًا.\n\nاحتفظ بكل صف في مكان واحد. أضف الطلاب واحدًا واحدًا أو الصق أسماء كثيرة مرة واحدة. ابحث عن طالب، وعدّل أو احذف أي اسم، وشارك تقريرًا واضحًا.\n\nشاهد الشهر كله بنظرة واحدة. يعرض كل يوم عدد الحاضرين، ويظهر تنبيه مبكر للطالب الذي يتكرر غيابه.\n\nحقيبة المعلم موجودة أيضًا: خطة الأسبوع مع دقائق كل يوم، ومقاعد الصف مع تنبيهات الفصل والصف الأول، والتقييم مع مجموع موزون يعرض حسابه.\n\n- حضور بضغطة واحدة لكل صف\n- نسبة الحضور وتنبيهات الغياب\n- عرض الشهر وتقرير للمشاركة\n- خطة الأسبوع والمقاعد والتقييم\n- العربية والإنجليزية، دون إنترنت، وبلا حساب\n\nبياناتك تبقى على هاتفك.\n\nتحفظ النسخة الأساسية 300 سجل حضور. تزيل النسخة الكاملة الإعلانات وترفع هذا الحد.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- سجّل الحضور بضغطة واحدة، وتابع النسبة وتنبيهات الغياب\n- خطط الأسبوع ورتّب المقاعد وقيّم بحساب واضح\n- بالعربية والإنجليزية، دون إنترنت وبلا حساب"
+   }
+  }
+ },
+ "ibsdiary": {
+  "slug": "ibsdiary",
+  "version": "1.1.3",
+  "code": "5",
+  "cats": [
+   "HEALTH_AND_FITNESS",
+   "LIFESTYLE"
+  ],
+  "health": true,
+  "products": {
+   "pro_weekly": [
+    "sub",
+    "ONE_WEEK",
+    "2.99",
+    "weekly",
+    "P1W"
+   ],
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "5.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "29.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "44.99",
+    null,
+    null
+   ],
+   "pro_yearly_discount": [
+    "sub",
+    "ONE_YEAR",
+    "19.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "34.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Appointment sheet, deeper patterns, remove all ads.",
+   "ar-SA": "ورقة الطبيب وقراءة أعمق لسجلك وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "IBS Food & Symptom Diary",
+    "short": "Low-FODMAP stages, Bristol stool log and a two-week report for your dietitian.",
+    "full": "IBS Food & Symptom Diary - Find the food that sets your gut off\n\nLog one question per page, in about a minute a day: pain, bloating, stool type on the Bristol scale, the food you suspect, sleep, water and stress. Edit or delete any entry at any time.\n\n✅ Two weeks of ordinary eating first, so you have a baseline\n✅ Then one FODMAP group at a time, three days per food\n✅ A food guide with portions, in simple words\n✅ Patterns from your own record: the foods on your harder days\n✅ A two-week summary you can copy and take to your appointment\n\nHow the stages work: a short restriction of 2 to 6 weeks, then reintroduction of one group at a time, then personalisation, where you bring back everything you tolerate and keep out only what troubles you. Most people react to 2 or 3 groups, not all of them.\n\nYour entries stay on your phone and no account is needed. The free version shows non-personalised ads, and ads and purchases use the internet. Pro removes every ad and opens the appointment sheet and deeper pattern detail. English and Arabic with full right-to-left layout and Latin digits.\n\nThis is a diary and general dietary information only. It is not a medical device, it does not diagnose or treat any condition, and it does not replace a doctor or dietitian. Talk to a clinician before a restrictive diet.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Log pain, bloating and Bristol stool type, one question per page\n🥗 Two weeks of baseline, then one FODMAP group at a time\n📋 A two-week summary to take to your appointment\n🌍 English and Arabic with full right-to-left layout\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "سجل القولون العصبي والطعام",
+    "short": "سجّل أكلك وأعراضك كل يوم، وجرّب الأطعمة واحداً واحداً لتعرف ما يتعب قولونك.",
+    "full": "سجل القولون العصبي والطعام - اعرف أي طعام يتعب قولونك\n\nسجّل سؤالاً واحداً في كل صفحة، في دقيقة تقريباً كل يوم: الألم، والانتفاخ، وشكل البراز على مقياس بريستول، والطعام الذي تشك فيه، والنوم، والماء، والتوتر. عدّل أي تسجيل أو احذفه في أي وقت.\n\n✅ أسبوعان من الأكل المعتاد أولاً، حتى يكون عندك أساس تقارن به\n✅ بعدها جرّب مجموعة طعام واحدة كل مرة، ثلاثة أيام لكل طعام\n✅ دليل أطعمة مع الكميات، بكلمات بسيطة\n✅ أنماط من سجلك أنت: الأطعمة التي تكررت في أيامك الصعبة\n✅ ملخص أسبوعين جاهز للنسخ، تأخذه معك إلى موعدك\n\nكيف تسير المراحل: تخفف أطعمة معينة فترة قصيرة من 2 إلى 6 أسابيع، ثم تعيد كل مجموعة وحدها، وفي النهاية تأكل ما يناسبك وتبتعد فقط عما يتعبك. أغلب الناس يتعبهم صنفان أو ثلاثة، لا كل الأطعمة.\n\nتسجيلاتك تبقى على هاتفك، ولا تحتاج إلى حساب. النسخة المجانية فيها إعلانات غير مخصصة، والإعلانات والمشتريات تحتاج إلى إنترنت. برو يزيل كل الإعلانات ويفتح ورقة الطبيب وقراءة أعمق لسجلك. التطبيق بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nهذا التطبيق سجل ومعلومات عامة عن الطعام فقط. ليس جهازاً طبياً، ولا يشخّص ولا يعالج أي حالة، ولا يغني عن الطبيب أو أخصائي التغذية. كلّم طبيبك قبل أن تبدأ نظاماً فيه منع وتقييد.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ سجّل الألم والانتفاخ وشكل البراز، سؤال واحد في كل صفحة\n🥗 سجّل أسبوعين أولاً، ثم جرّب طعاماً واحداً كل مرة\n📋 ملخص أسبوعين تأخذه معك إلى موعدك\n🌍 بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "IBS Food & Symptom Diary",
+    "subtitle": "Bristol log, gut patterns",
+    "keywords": "low,fodmap,bloating,stool,bristol,trigger,reintroduction,elimination,digestive,pain,meal",
+    "promo": "Two weeks of baseline, then one FODMAP group at a time, so you learn your own triggers instead of guessing.",
+    "desc": "IBS Food & Symptom Diary - Find the food that sets your gut off\n\nLog one question per page, in about a minute a day: pain, bloating, stool type on the Bristol scale, the food you suspect, sleep, water and stress. Edit or delete any entry at any time.\n\n✅ Two weeks of ordinary eating first, so you have a baseline\n✅ Then one FODMAP group at a time, three days per food\n✅ A food guide with portions, in simple words\n✅ Patterns from your own record: the foods on your harder days\n✅ A two-week summary you can copy and take to your appointment\n\nHow the stages work: a short restriction of 2 to 6 weeks, then reintroduction of one group at a time, then personalisation, where you bring back everything you tolerate and keep out only what troubles you. Most people react to 2 or 3 groups, not all of them.\n\nYour entries stay on your phone and no account is needed. The free version shows non-personalised ads, and ads and purchases use the internet. Pro removes every ad and opens the appointment sheet and deeper pattern detail. English and Arabic with full right-to-left layout and Latin digits.\n\nThis is a diary and general dietary information only. It is not a medical device, it does not diagnose or treat any condition, and it does not replace a doctor or dietitian. Talk to a clinician before a restrictive diet.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- Log pain, bloating and Bristol stool type, one question per page\n- Two weeks of baseline, then one FODMAP group at a time\n- A two-week summary to take to your appointment\n- English and Arabic with full right-to-left layout\n- If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "سجل القولون العصبي والطعام",
+    "subtitle": "اعرف أي طعام يتعب قولونك",
+    "keywords": "فودماب,انتفاخ,براز,بريستول,أعراض,بطن,هضم,غازات,معدة,تغذية",
+    "promo": "سجّل أسبوعين أولاً، ثم جرّب طعاماً واحداً كل مرة، لتعرف ما يتعبك بدل التخمين.",
+    "desc": "سجل القولون العصبي والطعام - اعرف أي طعام يتعب قولونك\n\nسجّل سؤالاً واحداً في كل صفحة، في دقيقة تقريباً كل يوم: الألم، والانتفاخ، وشكل البراز على مقياس بريستول، والطعام الذي تشك فيه، والنوم، والماء، والتوتر. عدّل أي تسجيل أو احذفه في أي وقت.\n\n✅ أسبوعان من الأكل المعتاد أولاً، حتى يكون عندك أساس تقارن به\n✅ بعدها جرّب مجموعة طعام واحدة كل مرة، ثلاثة أيام لكل طعام\n✅ دليل أطعمة مع الكميات، بكلمات بسيطة\n✅ أنماط من سجلك أنت: الأطعمة التي تكررت في أيامك الصعبة\n✅ ملخص أسبوعين جاهز للنسخ، تأخذه معك إلى موعدك\n\nكيف تسير المراحل: تخفف أطعمة معينة فترة قصيرة من 2 إلى 6 أسابيع، ثم تعيد كل مجموعة وحدها، وفي النهاية تأكل ما يناسبك وتبتعد فقط عما يتعبك. أغلب الناس يتعبهم صنفان أو ثلاثة، لا كل الأطعمة.\n\nتسجيلاتك تبقى على هاتفك، ولا تحتاج إلى حساب. النسخة المجانية فيها إعلانات غير مخصصة، والإعلانات والمشتريات تحتاج إلى إنترنت. برو يزيل كل الإعلانات ويفتح ورقة الطبيب وقراءة أعمق لسجلك. التطبيق بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nهذا التطبيق سجل ومعلومات عامة عن الطعام فقط. ليس جهازاً طبياً، ولا يشخّص ولا يعالج أي حالة، ولا يغني عن الطبيب أو أخصائي التغذية. كلّم طبيبك قبل أن تبدأ نظاماً فيه منع وتقييد.\n\nللدعم والاستفسارات: info@roidnet.com\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "- سجّل الألم والانتفاخ وشكل البراز، سؤال واحد في كل صفحة\n- سجّل أسبوعين أولاً، ثم جرّب طعاماً واحداً كل مرة\n- ملخص أسبوعين تأخذه معك إلى موعدك\n- بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\n- إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ }
+}
