@@ -190,7 +190,8 @@ AR_FULL = """🌟 ملصقات واتساب وستيكرات عربية جاهز
 ✅ ستيكرات واتساب بتصاميم متنوعة
 ✅ حزم ملصقات منظمة يسهل تصفحها
 ✅ إضافة الحزمة إلى واتساب بخطوات بسيطة
-✅ ملصقات عربية للمناسبات والكلام اليومي
+✅ ملصقات عربية دينية ورمضانية وللعائلة والأطفال
+✅ ملصقات حب وأحرف وأرقام وملصقات مضحكة
 
 💬 كيف تستخدم ملصقات واتساب؟
 افتح التطبيق وتصفح حزم الملصقات. اختر الحزمة التي تعجبك واضغط زر الإضافة إلى واتساب. بعد الإضافة افتح أي محادثة في واتساب، واختر الملصقات من لوحة الملصقات، وأرسل الملصق الذي تريده.
@@ -215,7 +216,8 @@ WhatsApp stickers and Arabic sticker packs help you say it with a picture. Open 
 ✅ WhatsApp sticker packs with varied designs
 ✅ Organized sticker packs that are easy to browse
 ✅ Add a pack to WhatsApp in simple steps
-✅ Arabic stickers for occasions and daily chats
+✅ Arabic religious, Ramadan, family and kids stickers
+✅ Love, letters, numbers and funny stickers
 
 💬 How to use WhatsApp stickers
 Open the app and browse the sticker packs. Choose the pack you like and tap the add to WhatsApp button. Then open any WhatsApp chat, pick stickers from the sticker tray, and send the sticker you want.
@@ -241,6 +243,36 @@ LISTINGS = {
               "fullDescription": EN_FULL},
 }
 
+
+def copy_images(ptok, eid):
+    """Copy existing ar store images to en-US so the new locale is complete."""
+    import urllib.request
+    for typ in ("icon", "featureGraphic", "phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots"):
+        st, d = R.http("GET", f"{PB}/{PKG}/edits/{eid}/listings/ar/{typ}", ptok)
+        imgs = d.get("images") or []
+        st2, d2 = R.http("GET", f"{PB}/{PKG}/edits/{eid}/listings/en-US/{typ}", ptok)
+        have = len(d2.get("images") or [])
+        print("IMAGE copy", typ, "ar", len(imgs), "en_have", have)
+        if have >= len(imgs) or not imgs:
+            continue
+        for img in imgs:
+            url = img.get("url")
+            if not url:
+                continue
+            raw = urllib.request.urlopen(url, timeout=60).read()
+            up = (f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
+                  f"{PKG}/edits/{eid}/listings/en-US/{typ}?uploadType=media")
+            req = urllib.request.Request(up, data=raw, method="POST",
+                headers={"Authorization": "Bearer " + ptok, "Content-Type": "image/png"})
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    print("IMAGE upload", typ, r.status, len(raw))
+            except Exception as e:
+                body = ""
+                try: body = e.read().decode("utf-8", "replace")[:400]
+                except Exception: pass
+                print("IMAGE upload failed", typ, type(e).__name__, body)
+
 def apply_play(ptok):
     for lang, item in LISTINGS.items():
         assert len(item["title"]) <= 30, (lang, len(item["title"]))
@@ -262,6 +294,7 @@ def apply_play(ptok):
         st, d = R.http("PUT", f"{PB}/{PKG}/edits/{eid}/listings/{lang}", ptok, item)
         print("LISTING_PUT", lang, st, d.get("title") if st == 200 else str(d)[:500])
         assert st == 200, d
+    copy_images(ptok, eid)
     st, d = R.http("POST", f"{PB}/{PKG}/edits/{eid}:validate", ptok, {})
     print("VALIDATE", st, "" if st == 200 else str(d)[:800])
     if st != 200:
@@ -304,14 +337,20 @@ def apply_prices(ptok):
                 for k in ("usdPrice", "eurPrice"):
                     if other.get(k) and not R.same_price(cur.get(k), other[k]):
                         diffs += 1; cur[k] = other[k]
+        for po in nd.get("purchaseOptions") or []:
+            po.pop("state", None)
+        nd["listings"] = [
+            {"languageCode": "ar", "title": "إزالة جميع الإعلانات",
+             "description": "إزالة جميع الإعلانات من التطبيق."},
+            {"languageCode": "en-US", "title": "Remove all ads",
+             "description": "Remove all ads from the app."}]
         print("PRICE product", pid, "usd", usd, "diff_regions", diffs)
-        if diffs and MODE == "apply":
-            st, d = R.http("PATCH", f"{PB}/{PKG}/oneTimeProducts/{pid}?updateMask=purchaseOptions", ptok, nd)
-            print("PRICE patch", pid, st, str(d)[:500])
-            if st >= 400:
-                st, d = R.http("POST", f"{PB}/{PKG}/oneTimeProducts:batchUpdate", ptok,
-                               {"requests": [{"oneTimeProduct": nd, "updateMask": "purchaseOptions"}]})
-                print("PRICE batchUpdate", pid, st, str(d)[:500])
+        if MODE == "apply":
+            st, d = R.http("POST", f"{PB}/{PKG}/oneTimeProducts:batchUpdate", ptok,
+                {"requests": [{"oneTimeProduct": nd, "updateMask": "purchaseOptions,listings",
+                               "regionsVersion": prod.get("regionsVersion"), "allowMissing": False,
+                               "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"}]})
+            print("PRICE batchUpdate", pid, st, str(d)[:800])
 
 ptok = R.play_token()
 assert ptok, "no play token"
