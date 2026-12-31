@@ -1155,7 +1155,9 @@ def revenuecat():
         existing_pkgs, _ = items(f"/projects/{RC_PROJECT}/offerings/{off['id']}/packages?limit=100")
         pkg_by_key = {p["lookup_key"]: p for p in existing_pkgs}
         for pos, (pkg_key, pid) in enumerate(pkgs, 1):
-            pkg = pkg_by_key.get(pkg_key)
+            pkg = pkg_by_key.get(pkg_key) or pkg_by_key.get(pkg_key.replace("$rc_", ""))
+            if pkg and pkg.get("lookup_key") != pkg_key:
+                log("RC_PACKAGE_ALIAS", off_key, pkg_key, "->", pkg.get("lookup_key"))
             if pkg:
                 log("RC_PACKAGE_EXISTS", off_key, pkg_key, pkg["id"])
             elif APPLY:
