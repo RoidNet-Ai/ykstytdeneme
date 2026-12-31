@@ -351,7 +351,22 @@ def play():
             if blank:
                 FAIL.append("data safety blank ephemeral")
             else:
-                rr = ps.post(f"{B}/dataSafety", json={"safetyLabels": rr.text})
+                # Fix blank USER_CONTROL answers (dashboard CSV gap):
+                # selected types get REQUIRED=true when both choices blank.
+                rows2 = list(csv.DictReader(io.StringIO(rr.text)))
+                fields = list(rows2[0].keys()) if rows2 else []
+                for typ in types:
+                    qid = f"PSL_DATA_USAGE_RESPONSES:{typ}:DATA_USAGE_USER_CONTROL"
+                    cand = [x for x in rows2 if x["Question ID (machine readable)"] == qid]
+                    if cand and not any((x["Response value"] or "").strip() for x in cand):
+                        for x in cand:
+                            if x["Response ID (machine readable)"] == "PSL_DATA_USAGE_USER_CONTROL_REQUIRED":
+                                x["Response value"] = "true"
+                                log("DATA_SAFETY fix user_control", typ)
+                buf = io.StringIO()
+                w = csv.DictWriter(buf, fieldnames=fields); w.writeheader(); w.writerows(rows2)
+                csv_text = buf.getvalue()
+                rr = ps.post(f"{B}/dataSafety", json={"safetyLabels": csv_text})
                 log("PLAY_DATA_SAFETY_POST", rr.status_code, rr.text[:600])
                 if rr.status_code != 204:
                     FAIL.append(f"data safety {rr.status_code}")
