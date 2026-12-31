@@ -26,9 +26,19 @@ for it in items:
     print("FULL_BEGIN", it["language"]); print(it.get("fullDescription") or ""); print("FULL_END", it["language"])
 if mode == "audit":
     http("DELETE", f"{PB}/{PKG}/edits/{eid}", ptok)
-    for kind in ("oneTimeProducts", "subscriptions", "inappproducts"):
-        st, d = http("GET", f"{PB}/{PKG}/{kind}?pageSize=50", ptok)
-        print("PLAY", kind, st, json.dumps(d, ensure_ascii=False)[:9000])
+    st, d = http("GET", f"{PB}/{PKG}/oneTimeProducts?pageSize=50", ptok)
+    print("PLAY oneTimeProducts", st)
+    for prod in d.get("oneTimeProducts") or []:
+        us = None; state = None
+        for po in prod.get("purchaseOptions") or []:
+            state = po.get("state")
+            for cfg in po.get("regionalPricingAndAvailabilityConfigs") or []:
+                if cfg.get("regionCode") == "US":
+                    pr = cfg.get("price") or {}
+                    us = f"{pr.get('currencyCode')} {int(pr.get('units') or 0) + (pr.get('nanos') or 0)/1e9:.2f} {cfg.get('availability')}"
+        print("PRODUCT", prod.get("productId"), prod.get("listings"), "state", state, "US", us)
+    st, d = http("GET", f"{PB}/{PKG}/subscriptions?pageSize=50", ptok)
+    print("PLAY subscriptions", st, json.dumps(d)[:300])
     # Apple
     tok = R.fresh_tok()
     q = urllib.parse.quote(PKG)
@@ -51,6 +61,7 @@ if mode == "audit":
         for x in iaps.get("data") or []:
             print("IAP", x["id"], json.dumps(x["attributes"], ensure_ascii=False))
             st, loc = http("GET", f"{R.ASC}/v1/inAppPurchases/{x['id']}/inAppPurchaseLocalizations?limit=50", tok)
+            print("IAP_LOC_COUNT", x["id"], len(loc.get("data") or []))
             for l in loc.get("data") or []:
                 print("IAP_LOC", json.dumps(l["attributes"], ensure_ascii=False))
     print("AUDIT_DONE")
