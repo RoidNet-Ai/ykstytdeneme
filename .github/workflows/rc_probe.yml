@@ -1,0 +1,11 @@
+name: RC public key probe four apps
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet requests
+      - env: {REVENUECAT_DEV_KEY: "${{ secrets.REVENUECAT_DEV_KEY }}"}
+        run: python3 tools/rc_probe.py
