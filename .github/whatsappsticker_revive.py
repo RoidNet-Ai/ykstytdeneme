@@ -263,7 +263,7 @@ def copy_images(ptok, eid):
             up = (f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
                   f"{PKG}/edits/{eid}/listings/en-US/{typ}?uploadType=media")
             req = urllib.request.Request(up, data=raw, method="POST",
-                headers={"Authorization": "Bearer " + ptok, "Content-Type": "image/png"})
+                headers={"Authorization": "Bearer " + ptok, "Content-Type": "image/png" if raw[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"})
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
                     print("IMAGE upload", typ, r.status, len(raw))
