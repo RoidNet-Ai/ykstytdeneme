@@ -1,0 +1,20 @@
+name: Four apps Play explicit send
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [giftplanner, coparenting, citation, kneerehab]
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q requests google-auth
+      - run: python3 tools/play_send.py
+        env:
+          SLUG: ${{ inputs.slug }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
