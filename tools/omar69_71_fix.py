@@ -118,10 +118,20 @@ def apply_pkg(pkg, transform):
     if not changed:
         http("DELETE", f"{PB}/{pkg}/edits/{eid}", ptok); print("NOCHANGE", pkg, flush=True)
         return items
-    st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:validate", ptok, {})
-    print("VALIDATE", pkg, st, flush=True); assert st == 200, d
-    st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=false", ptok, {})
-    print("COMMIT_SEND", pkg, st, flush=True); assert st == 200, d
+    for attempt in range(6):
+        st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:validate", ptok, {})
+        print("VALIDATE", pkg, st, attempt, flush=True)
+        if st == 200:
+            break
+        time.sleep(10)
+    assert st == 200, d
+    for attempt in range(6):
+        st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=false", ptok, {})
+        print("COMMIT_SEND", pkg, st, attempt, flush=True)
+        if st == 200:
+            break
+        time.sleep(15)
+    assert st == 200, d
     eid2, det2, items2 = listings(pkg)
     for it in items2:
         full = it.get("fullDescription") or ""
