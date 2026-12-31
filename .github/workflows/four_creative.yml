@@ -1,0 +1,30 @@
+name: Four apps Apple header search assets
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [citation, kneerehab]
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/${{ inputs.slug }}
+          path: app-src
+          sparse-checkout: store/screenshots
+      - run: pip install --quiet pyjwt cryptography requests pillow
+      - name: Upload and place header + search assets
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          BUNDLE_ID: com.roidnet.${{ inputs.slug }}
+          ASSET_MAP: '{"en-US":{"header":"app-src/store/screenshots/header/en/header.png","search":"app-src/store/screenshots/search-ads/en/search-results.png"},"ar-SA":{"header":"app-src/store/screenshots/header/ar/header.png","search":"app-src/store/screenshots/search-ads/ar/search-results.png"}}'
+        run: python3 tools/asc_creative_generic.py --submit-assets
