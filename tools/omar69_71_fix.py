@@ -143,12 +143,13 @@ def apply_pkg(pkg, transform):
 def gov_transform(domain, source_text):
     def f(lang, full):
         label, disclaimer = lines_for(lang)
-        new = full
+        all_labels = {v[0].strip() for v in LINES.values()} | {"Official sources:"}
+        new = "\n".join(l for l in full.split("\n") if l.strip() not in all_labels)
         if lang[:2] != "en":
             new = new.replace(EN_DISCLAIMER, disclaimer).replace("Official source:", label.strip())
             new = new.replace("Official sources:", label.strip())
         add = []
-        if domain not in new.lower():
+        if domain and domain not in new.lower():
             add.append(label + source_text)
         if not DIS_RE.search(new):
             add.append(disclaimer)
@@ -168,7 +169,7 @@ for pkg, (domain, source_text) in GOV_FIX.items():
     print("GOV_OK", pkg, flush=True)
 
 for pkg in GOV_LOCALIZE_ONLY:
-    items = apply_pkg(pkg, gov_transform("\0never", ""))
+    items = apply_pkg(pkg, gov_transform(None, ""))
     print("LOCALIZE_CHECKED", pkg, flush=True)
 
 def pink_transform(lang, full):
