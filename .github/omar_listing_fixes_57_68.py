@@ -57,9 +57,20 @@ def fix_ielts(lang, full):
     return add_missing(lang, full, links=False)
 def fix_sat(lang, full):
     new = full.replace("<b>", "").replace("</b>", "")
-    return new, (["strip_b"] if new != full else [])
+    if lang.startswith("es"):
+        new = new.replace(
+            "202 preguntas originales estilo SAT en álgebra (61), análisis de datos (55) y geometría (61), cada una con solución paso a paso.",
+            "365 preguntas originales estilo SAT de álgebra, análisis de datos y geometría, cada una con solución paso a paso.\n\n"
+            "Lectura y escritura\n"
+            "200 preguntas originales estilo SAT de lectura y escritura, cada una con explicación clara.")
+        new = new.replace("60 palabras frecuentes del SAT", "120 palabras frecuentes del SAT")
+    return new, (["strip_b_es_numbers"] if new != full else [])
 def fix_pmp(lang, full):
     new = full
+    if lang.startswith("ar"):
+        for old, rep in [("الأشخاص: 404", "الأشخاص: 559"), ("العمليات: 477", "العمليات: 681"),
+                         ("بيئة الأعمال: 266", "بيئة الأعمال: 386"), ("أجايل والهجين: 344", "أجايل والهجين: 374")]:
+            new = new.replace(old, rep)
     if lang.startswith("es"):
         for old, rep in [("gestiónas", "gestionas"), ("Linea Gantt", "Línea Gantt"),
                          ("preparacion", "preparación"), ("prediccion", "predicción"),
@@ -132,6 +143,10 @@ for pkg, fixer in JOBS:
                 assert "42 من 120" in full and "21 من 120" not in full
         if pkg.endswith(".satprep"):
             assert "<b>" not in full and "</b>" not in full, it["language"]
+            if it["language"].startswith("es"):
+                assert "365 preguntas" in full and "200 preguntas" in full and "120 palabras" in full
+        if pkg.endswith(".pmpprep") and it["language"].startswith("ar"):
+            assert all(x in full for x in ("559", "681", "386", "374"))
         if pkg.endswith(".toddlerspeech"):
             assert "info@roidnet.com" in full, it["language"]
         if pkg.endswith(".awscloudpractitioner") and it["language"].startswith("ar"):
