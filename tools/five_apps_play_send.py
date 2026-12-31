@@ -455,6 +455,9 @@ def main():
         put_listings_details(ps, eid); upload_images(ps, eid)
         r = call(ps, "POST", f"{B}/edits/{eid}:commit", params={"changesNotSentForReview": "true"}, json={})
         log("IMAGES commit-not-sent", r.status_code, r.text[:800] if r.status_code >= 400 else "")
+        if r.status_code == 400 and "must not be set" in r.text:
+            r = call(ps, "POST", f"{B}/edits/{eid}:commit", json={})
+            log("IMAGES commit plain (auto-send app)", r.status_code, r.text[:800] if r.status_code >= 400 else "")
         if r.status_code >= 400: call(ps, "DELETE", f"{B}/edits/{eid}"); FAIL.append("images commit")
         readback(ps, "AFTER_IMAGES")
     elif MODE in ("send", "final"):
