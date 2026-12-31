@@ -11,7 +11,7 @@ ASC = "https://api.appstoreconnect.apple.com"
 ASC_KEY_ID = os.environ.get("ASC_KEY_ID", "XNCL6YSP92")
 ASC_ISSUER = os.environ.get("ASC_ISSUER_ID", "b2ce6a35-e81a-49bf-8d70-71266b8ae739")
 OUT = {"mode": MODE, "package": PKG, "play": {}, "apple": {}, "revenuecat": {}, "actions": []}
-EXPECTED_PLAY_USD = {"pro_monthly": 4.99, "pro_yearly": 34.99, "pro_yearly_discount": 22.99,
+EXPECTED_PLAY_USD = {"pro_monthly": 4.99, "pro_yearly": 34.99, "pro_yrdisc": 22.99,
                      "pro_lifetime": 69.99, "pro_lifetime_discount": 46.99}
 
 def http(method, url, token=None, body=None):
@@ -289,7 +289,9 @@ def apply_apple(at, play_products, apple_products):
                                       "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": target[t]}},
                                       "territory": {"data": {"type": "territories", "id": t}}}}})
                 if st < 300: ok += 1
-                else: fails.append(f"{t} {st} {json.dumps(d)[:450]}")
+                else:
+                    fails.append(f"{t} {st} {json.dumps(d)[:450]}")
+                    if ok == 0: break  # first-post failure (e.g. state) — do not hammer 175 territories
                 time.sleep(0.3)
             act["deleted_future"] = deleted; act["posted_ok"] = ok; act["posted_total"] = len(diffs); act["fails"] = fails[:5]
             act["result"] = "scheduled" if ok == len(diffs) else "partial/failed"
