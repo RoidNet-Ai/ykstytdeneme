@@ -278,7 +278,11 @@ def main():
         for ptype, path, size in (
             ("PRODUCT_PAGE_HEADER_ASSET", f"{ART}/header/{lang}/header.png", (3840,1646)),
             ("APP_STORE_SEARCH_RESULTS_ASSET", f"{ART}/search-ads/{lang}/search.png", (3840,2560))):
-            im = Image.open(path); assert im.size == size, (path, im.size)
+            if not os.path.exists(path):
+                say("missing", f"{locale} {ptype} {path}"); FAIL.append(f"placement {locale} {ptype} missing"); continue
+            im = Image.open(path)
+            if im.size != size:
+                say("wrong-size", f"{locale} {ptype} {path} {im.size} != {size}"); FAIL.append(f"placement {locale} {ptype} size {im.size}"); continue
             iid, state = lib_upload(c, lib, path)
             if ptype in existing:
                 code, d = try_call(c, "DELETE", f"/v1/appAssetLibraryPlacements/{existing[ptype]['id']}")
@@ -292,7 +296,9 @@ def main():
             say("placed", f"{locale} {ptype} image={iid} state={state} code={code} placement={(d.get('data') or {}).get('id')}")
             if code not in (0,200,201): FAIL.append(f"placement {locale} {ptype} {d}")
     # product review screenshots (Settings Pro frame, en 10)
-    review_img = f"{ART}/app-store/en/10.png"
+    import glob as _gg
+    _shots = sorted(_gg.glob(f"{ART}/app-store/en/[0-9][0-9].png"))
+    review_img = _shots[-1] if _shots else f"{ART}/app-store/en/10.png"
     data = open(review_img,"rb").read()
     for s in st["subs"]:
         pid = s["attributes"].get("productId")
