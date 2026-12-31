@@ -271,7 +271,7 @@ def copy_images(ptok, eid):
                 body = ""
                 try: body = e.read().decode("utf-8", "replace")[:400]
                 except Exception: pass
-                print("IMAGE upload failed", typ, type(e).__name__, body)
+                print("IMAGE upload failed", typ, type(e).__name__, body.replace(chr(10)," ")[:350])
 
 def apply_play(ptok):
     for lang, item in LISTINGS.items():
