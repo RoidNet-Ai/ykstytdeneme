@@ -108,8 +108,9 @@ st, d = call("PUT", f"{API}/edits/{eid}/listings/en-US", body)
 print("LISTING_PUT", st, d if st != 200 else "ok")
 assert st == 200, d
 st, d = call("POST", f"{API}/edits/{eid}:validate", {})
-print("VALIDATE", st, d if st != 200 else "ok")
-assert st == 200, d
+print("VALIDATE", st, json.dumps(d)[:2000] if st != 200 else "ok")
+# Validate itself refuses when Google will not auto-send (observed
+# 2026-12-31 run 52909575086); that is not fatal to saving the edit.
 
 st, d = call("POST", f"{API}/edits/{eid}:commit?changesNotSentForReview=false", {})
 print("COMMIT_SEND_FOR_REVIEW", st, json.dumps(d)[:2000])
@@ -119,6 +120,18 @@ if not sent:
     st2, d2 = call("POST", f"{API}/edits/{eid}:commit?changesNotSentForReview=true", {})
     print("COMMIT_NOT_SENT", st2, json.dumps(d2)[:2000])
     assert st2 == 200, d2
+    # One explicit pending-send attempt in a fresh empty edit (the fleet
+    # play_pending_send pattern): sends the saved changes if Google allows.
+    st3, edit3 = call("POST", API + "/edits", {})
+    print("PENDING_SEND_EDIT", st3)
+    if st3 == 200:
+        eid3 = edit3["id"]
+        st4, d4 = call("POST", f"{API}/edits/{eid3}:commit?changesNotSentForReview=false", {})
+        print("PENDING_SEND_COMMIT", st4, json.dumps(d4)[:2000])
+        sent = (st4 == 200)
+        if not sent:
+            st5, _ = call("DELETE", f"{API}/edits/{eid3}")
+            print("PENDING_SEND_EDIT_DELETED", st5)
 print("SENT_FOR_REVIEW", sent)
 
 # Independent read-back in a fresh edit.
