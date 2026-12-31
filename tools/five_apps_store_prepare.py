@@ -950,7 +950,21 @@ def revenuecat():
                      if (p.get("name") or "").strip().lower().replace(" ","") == SLUG), None)
         if proj:
             log("RC_PROJECT_ID_DIFFERS task", RC_PROJECT, "live", proj["id"], proj.get("name"))
+    if proj is None:
+        # Resolve by app package/bundle across projects (names vary).
+        for cand in projects:
+            capps, _ = items(f"/projects/{cand['id']}/apps?limit=100")
+            for a in capps:
+                det = a.get(a.get("type")) or {}
+                if PKG in (det.get("package_name"), det.get("bundle_id")):
+                    proj = cand; break
+            if proj: break
+        log("RC_PROJECT_BY_PACKAGE", proj and proj.get("id"), proj and proj.get("name"))
     log("RC_PROJECT", proj and proj.get("id"), proj and proj.get("name"))
+    if proj is None and APPLY:
+        st, d = rc("POST", "/projects", {"name": SLUG})
+        log("RC_PROJECT_CREATE", st, d.get("id"))
+        if st < 400 and d.get("id"): proj = d
     if proj is None:
         FAIL.append("rc project"); return
     globals()["RC_PROJECT"] = proj["id"]
