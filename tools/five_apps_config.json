@@ -445,5 +445,398 @@
     "whatsNew": "- سجّل الألم والانتفاخ وشكل البراز، سؤال واحد في كل صفحة\n- سجّل أسبوعين أولاً، ثم جرّب طعاماً واحداً كل مرة\n- ملخص أسبوعين تأخذه معك إلى موعدك\n- بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار\n- إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
    }
   }
+ },
+ "weddingledger": {
+  "slug": "weddingledger",
+  "version": "1.0.1",
+  "code": "2",
+  "cats": [
+   "FINANCE",
+   "LIFESTYLE"
+  ],
+  "health": false,
+  "products": {
+   "pro_lifetime": [
+    "iap",
+    null,
+    "6.99",
+    null,
+    null
+   ],
+   "pro_lifetime_intro": [
+    "iap",
+    null,
+    "4.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited wedding entries, remove all ads.",
+   "ar-SA": "سجلات زفاف بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Wedding Budget Ledger",
+    "short": "Every cost, every deposit, and what is still unpaid",
+    "full": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Every cost, every deposit, and what is still unpaid\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "دفتر ميزانية الزفاف",
+    "short": "كل تكلفة وكل عربون وما لم يُدفع بعد",
+    "full": "الجانب المالي من الزفاف، وهو فقط: كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، والدفعة القادمة، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة. لا سوق ولا توجيه إلى موردين، ولا حساب تسجّل فيه. يعمل دون إنترنت، بالعربية والإنجليزية.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ كل تكلفة وكل عربون وما لم يُدفع بعد\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Wedding Budget Ledger",
+    "subtitle": "Every cost and what is unpaid",
+    "keywords": "wedding,budget,ledger,deposit,cost per guest,payment,planner,expenses,unpaid",
+    "promo": "Every cost with its deposit date, what is paid, what is still owed, and a cost per guest that updates as the list changes.",
+    "desc": "The money side of a wedding, and only the money: every cost with its deposit date, what is paid, what is still owed, the next payment due, and a cost per guest that updates as the list changes. No marketplace, no vendor steering, nothing to sign up for. Works offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ Every cost, every deposit, and what is still unpaid\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "دفتر ميزانية الزفاف",
+    "subtitle": "كل تكلفة وما لم يُدفع بعد",
+    "keywords": "زفاف,ميزانية,عربون,تكلفة,دفعات,تخطيط,مصروفات,متبقي,ضيوف",
+    "promo": "كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة.",
+    "desc": "الجانب المالي من الزفاف، وهو فقط: كل تكلفة مع موعد عربونها، وما دُفع، وما بقي، والدفعة القادمة، وتكلفة الضيف الواحد التي تتغير مع تغير القائمة. لا سوق ولا توجيه إلى موردين، ولا حساب تسجّل فيه. يعمل دون إنترنت، بالعربية والإنجليزية.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ كل تكلفة وكل عربون وما لم يُدفع بعد\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "movingday": {
+  "slug": "movingday",
+  "version": "1.0.1",
+  "code": "2",
+  "cats": [
+   "PRODUCTIVITY",
+   "LIFESTYLE"
+  ],
+  "health": false,
+  "products": {
+   "pro_monthly": [
+    "sub",
+    "ONE_MONTH",
+    "3.99",
+    "monthly",
+    "P1M"
+   ],
+   "pro_yearly": [
+    "sub",
+    "ONE_YEAR",
+    "14.99",
+    "yearly",
+    "P1Y"
+   ],
+   "pro_yrdisc": [
+    "sub",
+    "ONE_YEAR",
+    "9.99",
+    "yearly-discount",
+    "P1Y"
+   ],
+   "pro_lifetime": [
+    "iap",
+    null,
+    "24.99",
+    null,
+    null
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "19.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited moving records, remove all ads.",
+   "ar-SA": "سجلات نقل بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Moving Day: Checklist & Boxes",
+    "short": "Dated tasks and a box list that says what is inside each one.",
+    "full": "A move is two jobs that fail separately: the tasks, which have dates, and the boxes, which have contents. This keeps both.\n\nThe checklist runs from the first call to the last key, each task with a date, so the week before the move is a list rather than a memory test.\n\nEvery box gets a label, a room, a status and a note on whether it is fragile or needed on the first night. The room is what the movers read, and the value is what a claim needs if a box does not arrive.\n\nThree calculators cover the money: the van size a home actually needs, the move budget with its parts, and the cost per box when a removal quote is priced that way.\n\nOffline, no account, English and Arabic. It holds twenty-five records as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Dated tasks and a box list that says what is inside each one.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "يوم النقل: قائمة وصناديق",
+    "short": "مهام بتاريخ، وقائمة صناديق تبيّن محتوى كل صندوق.",
+    "full": "الانتقال مهمتان تفشل كل منهما على حدة: المهام ولها تواريخ، والصناديق ولها محتويات. هذا التطبيق يحفظ الاثنتين.\n\nتمتد القائمة من أول اتصال إلى آخر مفتاح، ولكل مهمة تاريخ، فيكون الأسبوع قبل الانتقال قائمة لا اختبار ذاكرة.\n\nلكل صندوق ملصق وغرفة وحالة وملاحظة عن هشاشته أو عن حاجته في الليلة الأولى. والغرفة هي ما يقرأه العمال، والقيمة هي ما تحتاجه المطالبة إذا لم يصل صندوق.\n\nثلاث حاسبات للمال: حجم الشاحنة الذي يحتاجه البيت فعلاً، وميزانية الانتقال بأجزائها، وتكلفة الصندوق إذا سُعِّر عرض النقل بهذه الطريقة.\n\nيعمل دون إنترنت، وبلا حساب، وبالعربية والإنجليزية. يحفظ خمسة وعشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ مهام بتاريخ، وقائمة صناديق تبيّن محتوى كل صندوق.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Moving Day: Checklist & Boxes",
+    "subtitle": "Dated tasks, labelled boxes",
+    "keywords": "moving,checklist,boxes,packing,move day,inventory,removals,offline",
+    "promo": "Dated tasks and a box list that says what is inside each one.",
+    "desc": "A move is two jobs that fail separately: the tasks, which have dates, and the boxes, which have contents. This keeps both.\n\nThe checklist runs from the first call to the last key, each task with a date, so the week before the move is a list rather than a memory test.\n\nEvery box gets a label, a room, a status and a note on whether it is fragile or needed on the first night. The room is what the movers read, and the value is what a claim needs if a box does not arrive.\n\nThree calculators cover the money: the van size a home actually needs, the move budget with its parts, and the cost per box when a removal quote is priced that way.\n\nOffline, no account, English and Arabic. It holds twenty-five records as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ Dated tasks and a box list that says what is inside each one.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "يوم النقل: قائمة وصناديق",
+    "subtitle": "مهام وصناديق بتاريخ",
+    "keywords": "انتقال,قائمة,صناديق,تغليف,يوم النقل,جرد,نقل,دون,إنترنت",
+    "promo": "مهام بتاريخ، وقائمة صناديق تبيّن محتوى كل صندوق.",
+    "desc": "الانتقال مهمتان تفشل كل منهما على حدة: المهام ولها تواريخ، والصناديق ولها محتويات. هذا التطبيق يحفظ الاثنتين.\n\nتمتد القائمة من أول اتصال إلى آخر مفتاح، ولكل مهمة تاريخ، فيكون الأسبوع قبل الانتقال قائمة لا اختبار ذاكرة.\n\nلكل صندوق ملصق وغرفة وحالة وملاحظة عن هشاشته أو عن حاجته في الليلة الأولى. والغرفة هي ما يقرأه العمال، والقيمة هي ما تحتاجه المطالبة إذا لم يصل صندوق.\n\nثلاث حاسبات للمال: حجم الشاحنة الذي يحتاجه البيت فعلاً، وميزانية الانتقال بأجزائها، وتكلفة الصندوق إذا سُعِّر عرض النقل بهذه الطريقة.\n\nيعمل دون إنترنت، وبلا حساب، وبالعربية والإنجليزية. يحفظ خمسة وعشرين سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ مهام بتاريخ، وقائمة صناديق تبيّن محتوى كل صندوق.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "emergencybinder": {
+  "slug": "emergencybinder",
+  "version": "1.0.1",
+  "code": "2",
+  "cats": [
+   "PRODUCTIVITY",
+   "UTILITIES"
+  ],
+  "health": false,
+  "products": {
+   "pro_lifetime": [
+    "iap",
+    null,
+    "6.99",
+    null,
+    null
+   ],
+   "pro_lifetime_launch": [
+    "iap",
+    null,
+    "3.49",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited emergency entries, remove all ads.",
+   "ar-SA": "سجلات طوارئ بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Family Binder",
+    "short": "Where each document is, who holds it, when it was checked and when it expires.",
+    "full": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Where each document is, who holds it, when it was checked and when it expires.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "ملف الطوارئ",
+    "short": "أين كل وثيقة، ومن يحتفظ بها، ومتى روجعت ومتى تنتهي.",
+    "full": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يمكن الاتصال به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ أين كل وثيقة، ومن يحتفظ بها، ومتى روجعت ومتى تنتهي.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Family Binder: Emergency Info",
+    "subtitle": "Every document, one place",
+    "keywords": "documents,family,emergency,will,insurance,records,estate,digital accounts,offline",
+    "promo": "Where each document is, who holds it, when it was checked and when it expires.",
+    "desc": "One place that records where each important document is, who holds it, and when it was last checked, so nobody has to guess at the worst possible moment.\n\nThe areas are the ones that matter: identity, insurance, money, property, medical, and the digital accounts that hold everything else. Each entry says the location, the holder and the review date, and the app shows what has gone longest without a check.\n\nThe first-48-hours page lists what to do and who to call in order, and the notify page keeps the people and companies that need telling, so the list exists before it is needed.\n\nA calculator covers the one number families are always short of: what is needed to keep the household running for a month, and for three.\n\nOffline, no account, English and Arabic. It holds twelve entries as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ Where each document is, who holds it, when it was checked and when it expires.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "ملف الطوارئ",
+    "subtitle": "أين كل وثيقة",
+    "keywords": "وثائق,عائلة,طوارئ,وصية,تأمين,سجلات,حسابات رقمية,دون,إنترنت",
+    "promo": "أين كل وثيقة، ومن يحتفظ بها، ومتى روجعت ومتى تنتهي.",
+    "desc": "مكان واحد يسجّل أين كل وثيقة مهمة، ومن يحتفظ بها، ومتى روجعت آخر مرة، فلا يضطر أحد إلى التخمين في أسوأ لحظة.\n\nالمجالات هي التي تهم: الهوية والتأمين والمال والعقار والصحة والحسابات الرقمية التي تحمل الباقي. وكل سجل يذكر المكان والحائز وتاريخ المراجعة، ويعرض التطبيق ما طالت مراجعته.\n\nتعرض صفحة أول 48 ساعة ما يجب فعله ومن يمكن الاتصال به بالترتيب، وتحفظ صفحة الإبلاغ الأشخاص والجهات التي يجب إخبارها، فتكون القائمة موجودة قبل الحاجة إليها.\n\nحاسبة تغطي الرقم الذي تفتقده الأسر دائماً: ما يلزم لإدارة البيت شهراً، ولثلاثة أشهر.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ اثني عشر سجلاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ أين كل وثيقة، ومن يحتفظ بها، ومتى روجعت ومتى تنتهي.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "petrecords": {
+  "slug": "petrecords",
+  "version": "1.0.0",
+  "code": "1",
+  "cats": [
+   "LIFESTYLE",
+   "UTILITIES"
+  ],
+  "health": false,
+  "products": {
+   "pro_lifetime": [
+    "iap",
+    null,
+    "9.99",
+    null,
+    null
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "6.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited pet records, remove all ads.",
+   "ar-SA": "سجلات حيوانات بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Pet Records: Health & Costs",
+    "short": "Vaccines, medicine, weight and every vet bill",
+    "full": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Vaccines, medicine, weight and every vet bill\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "سجل الحيوان: الصحة والتكاليف",
+    "short": "التطعيمات والأدوية والوزن وكل فاتورة بيطرية",
+    "full": "السجل الذي لا تستطيع عيادة بيطرية أن تسلمه لك: صفحة لكل حيوان فيها آخر تطعيم وموعد الجرعة القادمة، والدواء المستخدم الآن، والوزن وتاريخ قياسه، وكل زيارة، وكم كلّف العام فعلاً. يعمل دون إنترنت، بالعربية والإنجليزية. الحجز وطلب الوصفات يبقيان في تطبيق عيادتك؛ هذه هي النسخة التي تبقى معك.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ التطعيمات والأدوية والوزن وكل فاتورة بيطرية\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Pet Records: Health & Costs",
+    "subtitle": "Vaccines, weight and vet costs",
+    "keywords": "pet,vaccine,vet,dog,cat,medicine,weight,health record,bills,reminder",
+    "promo": "One page per pet: the last vaccine, the next due date, the medicine in use, and what the year actually cost.",
+    "desc": "The record your vet clinic cannot hand you: one page per pet with the last vaccine and the next due date, the medicine in use, weight and the date it was taken, every visit, and what the year actually cost. Works offline, in Arabic and English. Booking and refills stay with your clinic's app; this is the copy you keep.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ Vaccines, medicine, weight and every vet bill\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "سجل الحيوان: الصحة والتكاليف",
+    "subtitle": "تطعيمات ووزن وفواتير بيطرية",
+    "keywords": "حيوان,تطعيم,طبيب بيطري,كلب,قط,وزن,دواء,سجل صحي,فواتير,تذكير",
+    "promo": "صفحة لكل حيوان: آخر تطعيم، وموعد الجرعة القادمة، والدواء المستخدم الآن، وكم كلّف العام فعلاً.",
+    "desc": "السجل الذي لا تستطيع عيادة بيطرية أن تسلمه لك: صفحة لكل حيوان فيها آخر تطعيم وموعد الجرعة القادمة، والدواء المستخدم الآن، والوزن وتاريخ قياسه، وكل زيارة، وكم كلّف العام فعلاً. يعمل دون إنترنت، بالعربية والإنجليزية. الحجز وطلب الوصفات يبقيان في تطبيق عيادتك؛ هذه هي النسخة التي تبقى معك.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ التطعيمات والأدوية والوزن وكل فاتورة بيطرية\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "renewalguard": {
+  "slug": "renewalguard",
+  "version": "1.0.0",
+  "code": "1",
+  "cats": [
+   "FINANCE",
+   "PRODUCTIVITY"
+  ],
+  "health": false,
+  "products": {
+   "pro_lifetime": [
+    "iap",
+    null,
+    "7.99",
+    null,
+    null
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "4.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited subscriptions, remove all ads.",
+   "ar-SA": "اشتراكات بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Renewal Guard: Subscriptions",
+    "short": "Every subscription and free trial, with the date it charges.",
+    "full": "Every subscription and free trial in one list, each with the date it charges, so the money leaves after you decided it should rather than before you noticed.\n\nEach entry carries the amount, the cycle, the next charge and whether a trial is running. The screen shows what the year costs rather than what the month costs, because that is the number people underestimate: a monthly plan is twelve of them a year, and the app puts the yearly figure beside the monthly one so the difference is on the screen rather than in your head.\n\nA trial is flagged before it converts, with the date it turns into a charge and the day to cancel by if you want out.\n\nThree calculators cover the questions that come up: the yearly cost of a plan, the real increase after a price rise, and the date a trial ends.\n\nNo bank login, no account, nothing read from your statements: you type what you pay, and it stays on the phone. English and Arabic, offline. It holds eight subscriptions as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ Every subscription and free trial, with the date it charges.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "حارس التجديد: الاشتراكات",
+    "short": "كل اشتراك وتجربة مجانية، مع تاريخ الخصم.",
+    "full": "كل اشتراك وتجربة مجانية في قائمة واحدة، ولكل منها تاريخ الخصم، فيخرج المال بعد أن تقرر أنت لا قبل أن تنتبه.\n\nيحمل كل سجل المبلغ والدورة والخصم القادم وهل تجري تجربة مجانية. وتعرض الشاشة تكلفة السنة لا تكلفة الشهر، لأنها الرقم الذي يُقلَّل من شأنه: الخطة الشهرية اثنتا عشرة مرة في العام، ويعرض التطبيق الرقم السنوي بجانب الشهري ليكون الفرق على الشاشة لا في ذهنك.\n\nتُعلَّم التجربة المجانية قبل تحولها، بتاريخ تحولها إلى خصم وباليوم الذي تُلغى فيه إن أردت الخروج.\n\nثلاث حاسبات تغطي ما يطرأ: التكلفة السنوية لخطة، والزيادة الحقيقية بعد رفع السعر، وتاريخ انتهاء التجربة.\n\nبلا ربط بنكي وبلا حساب ولا قراءة لكشوفك: تكتب ما تدفعه، ويبقى على الهاتف. بالعربية والإنجليزية، دون إنترنت. يحفظ ثمانية اشتراكات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ كل اشتراك وتجربة مجانية، مع تاريخ الخصم.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Renewal Guard: Subscriptions",
+    "subtitle": "Renewals before they charge",
+    "keywords": "subscription,tracker,renewal,free trial,cancel,bills,annual cost,reminder,offline",
+    "promo": "Every subscription and free trial, with the date it charges.",
+    "desc": "Every subscription and free trial in one list, each with the date it charges, so the money leaves after you decided it should rather than before you noticed.\n\nEach entry carries the amount, the cycle, the next charge and whether a trial is running. The screen shows what the year costs rather than what the month costs, because that is the number people underestimate: a monthly plan is twelve of them a year, and the app puts the yearly figure beside the monthly one so the difference is on the screen rather than in your head.\n\nA trial is flagged before it converts, with the date it turns into a charge and the day to cancel by if you want out.\n\nThree calculators cover the questions that come up: the yearly cost of a plan, the real increase after a price rise, and the date a trial ends.\n\nNo bank login, no account, nothing read from your statements: you type what you pay, and it stays on the phone. English and Arabic, offline. It holds eight subscriptions as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ Every subscription and free trial, with the date it charges.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "حارس التجديد: الاشتراكات",
+    "subtitle": "كل تجديد قبل خصمه",
+    "keywords": "اشتراكات,تجديد,تجربة مجانية,إلغاء,فواتير,تكلفة سنوية,تذكير,دون,إنترنت",
+    "promo": "كل اشتراك وتجربة مجانية، مع تاريخ الخصم.",
+    "desc": "كل اشتراك وتجربة مجانية في قائمة واحدة، ولكل منها تاريخ الخصم، فيخرج المال بعد أن تقرر أنت لا قبل أن تنتبه.\n\nيحمل كل سجل المبلغ والدورة والخصم القادم وهل تجري تجربة مجانية. وتعرض الشاشة تكلفة السنة لا تكلفة الشهر، لأنها الرقم الذي يُقلَّل من شأنه: الخطة الشهرية اثنتا عشرة مرة في العام، ويعرض التطبيق الرقم السنوي بجانب الشهري ليكون الفرق على الشاشة لا في ذهنك.\n\nتُعلَّم التجربة المجانية قبل تحولها، بتاريخ تحولها إلى خصم وباليوم الذي تُلغى فيه إن أردت الخروج.\n\nثلاث حاسبات تغطي ما يطرأ: التكلفة السنوية لخطة، والزيادة الحقيقية بعد رفع السعر، وتاريخ انتهاء التجربة.\n\nبلا ربط بنكي وبلا حساب ولا قراءة لكشوفك: تكتب ما تدفعه، ويبقى على الهاتف. بالعربية والإنجليزية، دون إنترنت. يحفظ ثمانية اشتراكات كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ كل اشتراك وتجربة مجانية، مع تاريخ الخصم.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
+ },
+ "homevault": {
+  "slug": "homevault",
+  "version": "1.0.0",
+  "code": "1",
+  "cats": [
+   "PRODUCTIVITY",
+   "LIFESTYLE"
+  ],
+  "health": false,
+  "products": {
+   "pro_lifetime": [
+    "iap",
+    null,
+    "9.99",
+    null,
+    null
+   ],
+   "pro_lifetime_discount": [
+    "iap",
+    null,
+    "6.99",
+    null,
+    null
+   ]
+  },
+  "pdesc": {
+   "en-US": "Unlimited home items, remove all ads.",
+   "ar-SA": "أصناف منزل بلا حد وإزالة كل الإعلانات."
+  },
+  "play": {
+   "en-US": {
+    "title": "Home Vault: Inventory & Claims",
+    "short": "What you own, what it is worth, and the proof you will need.",
+    "full": "A record of what you own, room by room, with the proof an insurer asks for: a photo, the receipt, the serial number, the warranty date and what it would cost to replace.\n\nTotals are kept per room and for the home, so the number on the policy can be checked against the things actually in the house rather than against a guess made at renewal.\n\nAfter a fire, a flood or a theft, the app builds a claim pack you can export: the items in the affected rooms with their values, the photos and the receipts, in one file rather than in a shoebox.\n\nThree calculators cover what people get wrong: the total for a room, the depreciated value an insurer may offer against the replacement cost, and the claim figure for a set of items.\n\nOffline, no account, English and Arabic. It holds fifteen items as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 Our First Release\n✅ What you own, what it is worth, and the proof you will need.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar": {
+    "title": "خزنة المنزل: الجرد والمطالبات",
+    "short": "ما تملكه وقيمته والدليل الذي ستحتاجه.",
+    "full": "سجل لما تملكه، غرفة غرفة، مع الدليل الذي يطلبه المؤمِّن: صورة وإيصال ورقم تسلسلي وتاريخ ضمان وكم يكلف استبداله.\n\nتُحفظ المجاميع لكل غرفة وللمنزل كله، فيمكن مقارنة الرقم في الوثيقة بما في البيت فعلاً لا بما خُمِّن عند التجديد.\n\nبعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أصناف الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.\n\nثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أصناف.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر صنفاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "notes": "🎉 إصدارنا الأول\n✅ ما تملكه وقيمته والدليل الذي ستحتاجه.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  },
+  "apple": {
+   "en-US": {
+    "name": "Home Vault: Inventory & Claims",
+    "subtitle": "What you own, and the proof",
+    "keywords": "home inventory,insurance claim,contents,receipts,warranty,serial numbers,valuables,offline",
+    "promo": "What you own, what it is worth, and the proof you will need.",
+    "desc": "A record of what you own, room by room, with the proof an insurer asks for: a photo, the receipt, the serial number, the warranty date and what it would cost to replace.\n\nTotals are kept per room and for the home, so the number on the policy can be checked against the things actually in the house rather than against a guess made at renewal.\n\nAfter a fire, a flood or a theft, the app builds a claim pack you can export: the items in the affected rooms with their values, the photos and the receipts, in one file rather than in a shoebox.\n\nThree calculators cover what people get wrong: the total for a room, the depreciated value an insurer may offer against the replacement cost, and the claim figure for a set of items.\n\nOffline, no account, English and Arabic. It holds fifteen items as it stands; the one-time Pro unlock removes the ads and lifts that limit.\n\nWorks offline. No account. English and Arabic with full right-to-left layout and Latin digits.\n\nFor support and inquiries: info@roidnet.com\nTerms of Use (EULA): https://roidnet.com/links/app-terms.html\nPrivacy Policy: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 Our First Release\n✅ What you own, what it is worth, and the proof you will need.\n🌍 English and Arabic, offline, no account\n⭐ If the app helps you, a rating helps others find it"
+   },
+   "ar-SA": {
+    "name": "خزنة المنزل: الجرد والمطالبات",
+    "subtitle": "ما تملكه ودليله",
+    "keywords": "جرد المنزل,مطالبة تأمين,محتويات,إيصالات,ضمان,أرقام تسلسلية,مقتنيات,دون,إنترنت",
+    "promo": "ما تملكه وقيمته والدليل الذي ستحتاجه.",
+    "desc": "سجل لما تملكه، غرفة غرفة، مع الدليل الذي يطلبه المؤمِّن: صورة وإيصال ورقم تسلسلي وتاريخ ضمان وكم يكلف استبداله.\n\nتُحفظ المجاميع لكل غرفة وللمنزل كله، فيمكن مقارنة الرقم في الوثيقة بما في البيت فعلاً لا بما خُمِّن عند التجديد.\n\nبعد حريق أو فيضان أو سرقة، يبني التطبيق حزمة مطالبة قابلة للتصدير: أصناف الغرف المتأثرة بقيمها وصورها وإيصالاتها في ملف واحد بدل صندوق أحذية.\n\nثلاث حاسبات تغطي ما يُخطئ فيه الناس: مجموع الغرفة، والقيمة بعد الاستهلاك التي قد يعرضها المؤمِّن مقابل تكلفة الاستبدال، ورقم المطالبة لمجموعة أصناف.\n\nيعمل دون إنترنت، بلا حساب، بالعربية والإنجليزية. يحفظ خمسة عشر صنفاً كما هو، وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع ذلك الحد.\n\nيعمل دون إنترنت. بلا حساب. بالعربية والإنجليزية مع اتجاه كامل من اليمين إلى اليسار وأرقام لاتينية.\n\nشروط الاستخدام: https://roidnet.com/links/app-terms.html\nسياسة الخصوصية: https://roidnet.com/links/app-privacy.html",
+    "whatsNew": "🎉 إصدارنا الأول\n✅ ما تملكه وقيمته والدليل الذي ستحتاجه.\n🌍 بالعربية والإنجليزية، دون إنترنت وبلا حساب\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+   }
+  }
  }
 }

@@ -15,7 +15,7 @@ import requests
 MODE = os.environ.get("MODE", "audit")
 APPLY = MODE == "apply"
 SLUG = os.environ.get("SLUG", "")
-assert SLUG in ("renovationledger","rentledger","ibsdiary","medicationreminder","attendance"), SLUG
+assert SLUG in ("renovationledger","rentledger","ibsdiary","medicationreminder","attendance","weddingledger","movingday","emergencybinder","petrecords","renewalguard","homevault"), SLUG
 _CFG = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "five_apps_config.json"), encoding="utf-8"))[SLUG]
 PKG = "com.roidnet." + SLUG
 VERSION = _CFG["version"]
@@ -30,7 +30,10 @@ FAIL = []
 _PNAMES = {"pro_weekly": ("Pro Weekly","برو أسبوعي"), "pro_monthly": ("Pro Monthly","برو شهري"),
  "pro_yearly": ("Pro Yearly","برو سنوي"), "pro_lifetime": ("Pro Lifetime","برو مدى الحياة"),
  "pro_yearly_discount": ("Pro Yearly Offer","عرض برو السنوي"),
- "pro_lifetime_discount": ("Pro Lifetime Offer","عرض برو مدى الحياة")}
+ "pro_lifetime_discount": ("Pro Lifetime Offer","عرض برو مدى الحياة"),
+ "pro_lifetime_intro": ("Pro Launch Offer","عرض برو للإطلاق"),
+ "pro_lifetime_launch": ("Pro Launch Offer","عرض برو للإطلاق"),
+ "pro_yrdisc": ("Pro Yearly Offer","عرض برو السنوي")}
 PRODUCTS = {pid: (v[0], v[1], v[2], _PNAMES[pid][0], _PNAMES[pid][1], v[3], v[4])
             for pid, v in _CFG["products"].items()}
 PDESC = _CFG["pdesc"]
