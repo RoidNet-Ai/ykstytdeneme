@@ -1,0 +1,33 @@
+name: Four apps Apple submit (guarded, AFTER_APPROVAL)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [giftplanner, coparenting, citation, kneerehab]
+      mode:
+        type: choice
+        options: [inspect, submit]
+        default: inspect
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography requests google-auth
+      - name: Inspect or submit combined version+products (gated, read-back)
+        env:
+          MODE: ${{ inputs.mode }}
+          SLUGS: ${{ inputs.slug }}
+          MIN_SHOTS: '10'
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 tools/four_apps_submit.py
