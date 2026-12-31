@@ -39,6 +39,13 @@ def fix_visual(lang, full):
             add.append("A discounted offer may appear if you close the first offer. It unlocks exactly the same Pro content.")
     return (full.rstrip() + "\n\n" + "\n".join(add) if add else full), add
 def fix_sleep(lang, full):
+    # en-US is 3935/4000: shorten the closing CTA (same meaning, simpler)
+    # and the support label so the two labeled links fit.
+    full = full.replace(
+        "Download Sleep Reset, set your first sleep window tonight, and let your own sleep diary decide the next small change, one week at a time.",
+        "Download Sleep Reset and set your first sleep window tonight.")
+    full = full.replace("For support and inquiries: info@roidnet.com",
+                        "Support: info@roidnet.com")
     add = []
     if PRIV not in full:
         add.append(("سياسة الخصوصية: " if lang.startswith("ar") else "Privacy Policy: ") + PRIV)
@@ -55,7 +62,9 @@ for pkg, fixer in JOBS:
         new, added = fixer(it["language"], full)
         print("LOCALE", it.get("language"), "full_len", len(full), "added", added)
         print("TAIL", repr(full[-400:]))
-        assert len(new) <= 4000, (pkg, it["language"], len(new))
+        print("NEW_LEN", pkg, it["language"], len(new))
+        if mode == "apply":
+            assert len(new) <= 4000, (pkg, it["language"], len(new))
         if mode == "apply" and new != full:
             body = {"language": it["language"], "title": it.get("title"),
                     "shortDescription": it.get("shortDescription"), "fullDescription": new}
