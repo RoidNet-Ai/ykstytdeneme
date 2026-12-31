@@ -1,4 +1,4 @@
-name: nusuk store 2.0.6 (audit/play/apple/verify)
+name: nusuk store 2.0.7 (audit/play/apple/verify)
 on:
   workflow_dispatch:
     inputs:
@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      VERSION: '2.0.6'
-      BUILD: '1058'
-      CODE: '1058'
-      TAG: 'v2.0.6-1058'
+      VERSION: '2.0.7'
+      BUILD: '1059'
+      CODE: '1059'
+      TAG: 'v2.0.7-1059'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
