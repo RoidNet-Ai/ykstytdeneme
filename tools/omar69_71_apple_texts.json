@@ -1,0 +1,9 @@
+{
+  "pinkwallpaper": {
+    "en-US": "See Play EN text in tools/omar69_71_fix.py PINK_EN (Premium subscription paragraph included); paste with next Apple version, current versions are READY_FOR_SALE only.",
+    "ar-SA": "See Play AR text in tools/omar69_71_fix.py PINK_AR; paste with next Apple version."
+  },
+  "travel.packinglist": {
+    "note": "Add Plus pricing paragraph (TRAVEL_PRICE_EN/AR in tools/omar69_71_fix.py) to Apple description with next version; 1.0.3 is WAITING_FOR_REVIEW, do not edit during review. Apple IAP packing_pack_lifetime is WAITING_FOR_REVIEW but not in RevenueCat offering; remove from sale after approval."
+  }
+}
