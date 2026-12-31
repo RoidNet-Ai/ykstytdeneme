@@ -104,7 +104,18 @@ def rc_verify(create_missing=False):
     if not key:
         log("RC no dev key"); FAIL.append("rc key"); return
     H = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
-    RB = f"https://api.revenuecat.com/v2/projects/{SP.RC_PROJECT}"
+    proj = SP.RC_PROJECT
+    if not proj:
+        rr = requests.get("https://api.revenuecat.com/v2/projects?limit=100", headers=H, timeout=60)
+        for p in (rr.json().get("items") or []) if rr.status_code < 400 else []:
+            ra = requests.get(f"https://api.revenuecat.com/v2/projects/{p['id']}/apps?limit=100", headers=H, timeout=60)
+            for a in (ra.json().get("items") or []) if ra.status_code < 400 else []:
+                b = (a.get("app_store") or {}).get("bundle_id") or (a.get("play_store") or {}).get("package_name") or ""
+                if b == PKG:
+                    proj = p["id"]; break
+            if proj: break
+        log("RC project resolved", proj)
+    RB = f"https://api.revenuecat.com/v2/projects/{proj}"
     def rc(method, path, body=None):
         r = requests.request(method, RB + path, headers=H, json=body, timeout=60)
         if r.status_code == 429:
@@ -119,7 +130,7 @@ def rc_verify(create_missing=False):
             d = r.json(); out += d.get("items", [])
             url = d.get("next_page")
             if url and url.startswith("http"):
-                url = url.split("/v2/projects/" + SP.RC_PROJECT, 1)[-1]
+                url = url.split("/v2/projects/" + proj, 1)[-1]
         return out
     apps = items("/apps?limit=50")
     play_app = next((a for a in apps if a.get("type") == "play_store"), None)
@@ -297,7 +308,17 @@ def prepare(ps):
         if blank:
             FAIL.append("data safety blank ephemeral")
         else:
-            r = call(ps, "POST", f"{B}/dataSafety", json={"safetyLabels": rr.text})
+            rows2 = list(csv.DictReader(io.StringIO(rr.text)))
+            fields = list(rows2[0].keys()) if rows2 else []
+            for typ in types:
+                qid = f"PSL_DATA_USAGE_RESPONSES:{typ}:DATA_USAGE_USER_CONTROL"
+                cand = [x for x in rows2 if x["Question ID (machine readable)"] == qid]
+                if cand and not any((x["Response value"] or "").strip() for x in cand):
+                    for x in cand:
+                        if x["Response ID (machine readable)"] == "PSL_DATA_USAGE_USER_CONTROL_REQUIRED":
+                            x["Response value"] = "true"
+            buf = io.StringIO(); w = csv.DictWriter(buf, fieldnames=fields); w.writeheader(); w.writerows(rows2)
+            r = call(ps, "POST", f"{B}/dataSafety", json={"safetyLabels": buf.getvalue()})
             log("PLAY_DATA_SAFETY_POST", r.status_code, r.text[:600])
             if r.status_code != 204:
                 FAIL.append(f"data safety {r.status_code}")
