@@ -27,4 +27,4 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
           BUNDLE_ID: com.roidnet.${{ inputs.slug }}
           ASSET_MAP: '{"en-US":{"header":"app-src/store/screenshots/header/en/header.png","search":"app-src/store/screenshots/search-ads/en/search-results.png"},"ar-SA":{"header":"app-src/store/screenshots/header/ar/header.png","search":"app-src/store/screenshots/search-ads/ar/search-results.png"}}'
-        run: python3 tools/asc_creative_generic.py --submit-assets
+        run: python3 tools/asc_creative_generic.py
