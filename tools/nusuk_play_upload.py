@@ -57,8 +57,8 @@ langs=readback("BEFORE")
 st,ed=call("POST",API+"/edits",{}); print("EDIT",st); assert st==200,ed; eid=ed["id"]
 st,up=call("POST",f"{UP}/edits/{eid}/bundles?uploadType=media",headers={**H,"Content-Type":"application/octet-stream"},data=aab)
 print("UPLOAD_BUNDLE",st,up); assert st==200 and up.get("versionCode")==CODE,up
-notes={"ar":"🕋 إصلاح شاشة البداية\n✨ تحسين تحميل الإعلانات وإضافة دعاء اختياري\n🔧 تحسينات وإصلاحات عامة",
-       "en-US":"🕋 Splash screen fix\n✨ Ad loading improvements and an optional rewarded dua\n🔧 General improvements and fixes"}
+notes={"ar":"🕋 تحسين ترتيب المحتوى في الشاشة الرئيسية\n✨ إعلانات أوضح وأقل إزعاجًا\n🔧 تحسينات وإصلاحات عامة",
+       "en-US":"🕋 Content-first home screen\n✨ Clearer, less intrusive ads\n🔧 General improvements and fixes"}
 rn=[{"language":l,"text":notes.get(l,notes["en-US"])} for l in (langs or ["ar"])]
 body={"track":"production","releases":[{"name":VERSION,"versionCodes":[str(CODE)],"status":"completed","releaseNotes":rn}]}
 st,tr=call("PUT",f"{API}/edits/{eid}/tracks/production",body); print("TRACK_PUT",st,tr if st!=200 else "ok"); assert st==200,tr
