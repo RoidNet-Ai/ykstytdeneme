@@ -19,8 +19,8 @@ print("CURRENT",rel.get("status"),vc,rel.get("name"),flush=True)
 if not vc: sys.exit(1)
 notes=rel.get("releaseNotes") or [{"language":"en-US","text":"✨ First release, in English and Arabic."},{"language":"ar","text":"✨ الإصدار الأول، بالعربية والإنجليزية."}]
 play("PUT",f"/edits/{eid}/tracks/production",{"track":"production","releases":[{"name":rel.get("name") or "1.1.0","versionCodes":[str(vc)],"status":"completed","releaseNotes":notes}]})
-s,d=play("POST",f"/edits/{eid}:validate",{}); print("VALIDATE",s,flush=True)
-s,d=play("POST",f"/edits/{eid}:commit",{}); print("COMMIT_SEND",s,flush=True)
+s,d=play("POST",f"/edits/{eid}:validate",{}); print("VALIDATE",s,json.dumps(d)[:2000],flush=True)
+s,d=play("POST",f"/edits/{eid}:commit",{}); print("COMMIT_SEND",s,json.dumps(d)[:2000],flush=True)
 s,d=play("POST","/edits",{}); e2=d["id"]
 play("GET",f"/edits/{e2}/tracks/production"); play("DELETE",f"/edits/{e2}")
 print("PLAY_SEND_DONE",PKG,vc,flush=True)
