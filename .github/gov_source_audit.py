@@ -68,12 +68,15 @@ for slug,pkg in worked():
     # insert after first paragraph
     parts=full.split("\n\n",1)
     new=parts[0]+"\n\n"+add+(parts[1] if len(parts)>1 else "")
-    if len(new)>4000:
+    if len(new)>3900:
      new=new.replace("Terms of Use (EULA):","Terms:").replace("Privacy Policy:","Privacy:")
-     new=re.sub(r"\n{3,}","\n\n",new)
-    if len(new)>4000:
-     # collapse blank lines only in over-limit descriptions
-     new=new.replace("\n\n","\n")
+     new=re.sub(r"\n{3,}","\n\n",new).replace("\n\n","\n")
+    while len(new)>3900:
+     lines=new.split("\n")
+     cand=[(len(l),i) for i,l in enumerate(lines) if i>2 and len(l)>40 and not any(k in l for k in ("government entity","Official source","roidnet.com/links"))]
+     if not cand: break
+     cand.sort(reverse=True); del lines[cand[0][1]]; new="\n".join(lines)
+     print(" TRIMMED_LINE",cand[0][0],"now",len(new))
     if len(new)<=4000:
      st2,d2=req(s,"PUT",f"{PB}/{pkg}/edits/{eid}/listings/{x['language']}",{"language":x["language"],"title":x.get("title"),"shortDescription":x.get("shortDescription"),"fullDescription":new})
      print(" PUT",st2,flush=True); changed=changed or st2==200
