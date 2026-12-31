@@ -33,7 +33,7 @@ LINES = {
 def lines_for(lang):
     return LINES.get(lang[:2], LINES["en"])
 EN_DISCLAIMER = "This app does not represent a government entity and is not affiliated with any government agency or exam authority."
-DIS_RE = re.compile(r"(not affiliated|does not represent|غير تابع|لا يمثل|bağlı değil|temsil etmez|no está afiliad|nicht verbunden|hindi kaanib|संबद्ध नहीं|không liên kết|没有关联|无关联)", re.I)
+DIS_RE = re.compile(r"(not affiliated|does not represent|غير تابع|لا يمثل|bağlı değil|temsil etmez|no está afiliad|nicht verbunden|keiner Behörde|hindi kaanib|संबद्ध नहीं|không liên kết|没有关联|无关联)", re.I)
 
 MILEAGE_SOURCES = ("IRS https://www.irs.gov, HMRC https://www.gov.uk/government/organisations/hm-revenue-customs, "
                    "ATO https://www.ato.gov.au, CRA https://www.canada.ca/en/revenue-agency.html, "
