@@ -42,7 +42,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ios-publish
+  group: nusuk-ios-publish
   cancel-in-progress: false
 
 jobs:
