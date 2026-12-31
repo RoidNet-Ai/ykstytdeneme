@@ -34,7 +34,7 @@ def prices(sid):
         if sd and sd > today: fut[terr] = val
         elif not sd or sd <= today: cur[terr] = val; curpp[terr] = ppid
     return cur, fut, curpp
-start = (datetime.date.today() + datetime.timedelta(days=1)).isoformat()
+start = (datetime.date.today() + datetime.timedelta(days=3)).isoformat()
 for pkg, targets in TARGETS.items():
     subs = subs_of(pkg)
     for pid, usd in targets.items():
@@ -62,7 +62,7 @@ for pkg, targets in TARGETS.items():
             else: fails.append(f"{terr} {st} {json.dumps(d)[:900]}")
             time.sleep(0.3)
         print("POSTED", pid, ok, "skipped", skip, "fails", fails[:3], "start", start, flush=True)
-        print("FAIL_DETAIL", fails[:1], flush=True)
+        assert not fails, pid
         cur, fut, _ = prices(sid)
         eff = {**cur, **fut}
         print("READBACK", pid, "USA", eff.get("USA"), "TUR", eff.get("TUR"), "future_rows", len(fut), flush=True)
