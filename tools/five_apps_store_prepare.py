@@ -1122,12 +1122,17 @@ def revenuecat():
                 FAIL.append("rc entitlement attach")
         else:
             log("RC_ENTITLEMENT_ATTACH_OK")
-    offerings_def = {
-        "default": [("$rc_weekly", "pro_weekly"), ("$rc_monthly", "pro_monthly"), ("$rc_annual", "pro_yearly"),
-                    ("$rc_lifetime", "pro_lifetime")],
-        "discount": [("yearly_discount", "pro_yearly_discount"),
-                     ("lifetime_discount", "pro_lifetime_discount")],
-    }
+    _def_pkgs = [("$rc_weekly", "pro_weekly"), ("$rc_monthly", "pro_monthly"),
+                 ("$rc_annual", "pro_yearly"), ("$rc_lifetime", "pro_lifetime"),
+                 ("lifetime_intro", "pro_lifetime_intro"),
+                 ("lifetime_launch", "pro_lifetime_launch")]
+    offerings_def = {"default": [(k, p) for k, p in _def_pkgs if p in PRODUCTS]}
+    _disc_pkgs = [("yearly_discount", "pro_yearly_discount"), ("yearly_discount", "pro_yrdisc"),
+                  ("lifetime_discount", "pro_lifetime_discount")]
+    _disc = [(k, p) for k, p in _disc_pkgs if p in PRODUCTS]
+    if _disc:
+        # six new apps read the welcome offering in code; five apps read discount
+        offerings_def["welcome" if SLUG in ("movingday","petrecords","renewalguard","homevault") else "discount"] = _disc
     offerings, _ = items(f"/projects/{RC_PROJECT}/offerings?limit=100")
     off_by_key = {o["lookup_key"]: o for o in offerings}
     for off_key, pkgs in offerings_def.items():
