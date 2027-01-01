@@ -146,7 +146,7 @@ assert st==200,d
 prod=[p for p in d["oneTimeProducts"] if p["productId"]=="disable_ads"][0]
 assert prod["purchaseOptions"][0]["state"]=="ACTIVE"
 prod["listings"]=[{"languageCode":k,"title":v[0],"description":v[1]} for k,v in PROD.items()]
-st,d=http("PATCH",f"{PB}/{pkg}/oneTimeProducts/disable_ads?updateMask=listings",ptok,prod)
+st,d=http("PATCH",f"{PB}/{pkg}/monetization/oneTimeProducts/disable_ads?updateMask=listings&regionsVersion.version=2025/03",ptok,prod)
 print("PRODUCT_PATCH",st,json.dumps(d,ensure_ascii=False)[:500],flush=True)
 assert st==200,d
 st,d=http("GET",f"{PB}/{pkg}/oneTimeProducts?pageSize=50",ptok)
