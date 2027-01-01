@@ -1,0 +1,34 @@
+name: SEO description apply (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [both, play, apple]
+        default: both
+      slugs:
+        type: string
+        default: ""
+permissions: {contents: read}
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth requests
+      - name: Apply rich descriptions + read-back
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -o pipefail
+          python3 .github/seo_desc_apply.py --mode "${{ inputs.mode }}" --slugs "${{ inputs.slugs }}" | tee seo-apply-log.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seo-desc-apply
+          path: |
+            seo-apply-report.json
+            seo-apply-log.txt
+          retention-days: 14
