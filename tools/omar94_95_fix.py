@@ -333,16 +333,24 @@ def apple_products(bundle, ar_names, en_names):
             st, locs = http("GET", f"{A}/subscriptions/{sub['id']}/subscriptionLocalizations?limit=20", atok)
             have = {(x.get("attributes") or {}).get("locale") for x in locs.get("data") or []}
             print("APPLE_SUB_BEFORE", bundle, pid, sorted(have), flush=True)
-            for locale, names in (("ar-SA", ar_names), ("en-US", en_names)):
-                if locale not in have and pid in names:
-                    name, desc = names[pid]
-                    body = {"data": {"type": "subscriptionLocalizations",
-                                     "attributes": {"locale": locale, "name": name, "description": desc},
-                                     "relationships": {"subscription": {
-                                         "data": {"type": "subscriptions", "id": sub["id"]}}}}}
-                    st, d = http("POST", f"{A}/subscriptionLocalizations", atok, body)
-                    print("APPLE_SUB_LOC_CREATE", bundle, pid, locale, st, flush=True)
-                    assert st in (200, 201), json.dumps(d, ensure_ascii=False)[:800]
+            missing = [loc for loc in ("ar-SA", "en-US") if loc not in have and pid in ar_names]
+            if missing:
+                st, vers = http("GET", f"{A}/subscriptions/{sub['id']}/versions?limit=10", atok)
+                vrows = vers.get("data") or []
+                print("APPLE_SUB_VERSIONS", bundle, pid, st,
+                      [(x["id"], (x.get("attributes") or {}).get("state")) for x in vrows], flush=True)
+            for locale in missing:
+                names = ar_names if locale == "ar-SA" else en_names
+                name, desc = names[pid]
+                rel = ({"version": {"data": {"type": "subscriptionVersions", "id": vrows[0]["id"]}}}
+                       if vrows else
+                       {"subscription": {"data": {"type": "subscriptions", "id": sub["id"]}}})
+                body = {"data": {"type": "subscriptionLocalizations",
+                                 "attributes": {"locale": locale, "name": name, "description": desc},
+                                 "relationships": rel}}
+                st, d = http("POST", f"{A}/subscriptionLocalizations", atok, body)
+                print("APPLE_SUB_LOC_CREATE", bundle, pid, locale, st, flush=True)
+                assert st in (200, 201), json.dumps(d, ensure_ascii=False)[:800]
             st, locs2 = http("GET", f"{A}/subscriptions/{sub['id']}/subscriptionLocalizations?limit=20", atok)
             have2 = sorted((x.get("attributes") or {}).get("locale") for x in locs2.get("data") or [])
             print("APPLE_SUB_READBACK", bundle, pid, have2, flush=True)
