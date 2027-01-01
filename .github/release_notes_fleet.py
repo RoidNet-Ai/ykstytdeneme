@@ -248,7 +248,10 @@ def benefits_from(description, short, locale, need=5):
                 continue
             if SKIP_LINE.search(c) or BANNED_RE.search(c):
                 continue
-            if c.endswith(":") or c.endswith("："):
+            if c.endswith((":", "：", "?", "؟")):
+                continue
+            if re.match(r"(why|how|features?|key features|المميزات|مميزات|"
+                        r"özellikler|neden)\b", c, re.I):
                 continue
             if sum(ch.isalpha() for ch in c) < 10:
                 continue
@@ -554,7 +557,13 @@ def apple_audit(asc, slug, pkg, app):
         "createdDate,platform")
     rec["versions_status"] = st
     rec["versions"] = []
-    for v in vers[:4]:
+    picked = vers[:1]
+    live = next((v for v in vers
+                 if (v.get("attributes") or {}).get("appStoreState")
+                 == "READY_FOR_SALE"), None)
+    if live is not None and all(live["id"] != v["id"] for v in picked):
+        picked.append(live)
+    for v in picked:
         va = v.get("attributes") or {}
         entry = {"id": v["id"], "version": va.get("versionString"),
                  "state": va.get("appStoreState"),
@@ -630,8 +639,8 @@ def apple_apply(asc, rec):
 
 def strip_private(obj):
     if isinstance(obj, dict):
-        return {k: strip_private(v) for k, v in obj.items()
-                if not k.startswith("_")}
+        return {str(k): strip_private(v) for k, v in obj.items()
+                if not (isinstance(k, str) and k.startswith("_"))}
     if isinstance(obj, list):
         return [strip_private(x) for x in obj]
     return obj
@@ -748,6 +757,18 @@ def main():
         "apple_bad_apps": apple_bad(report["apple"]),
         "actions": report["actions"],
     }
+    pc, ac = Counter(), Counter()
+    for r in report["play"]:
+        for rel in r.get("production") or []:
+            for iss in rel["issues"].values():
+                pc.update(i.split("=")[0].split("(")[0] for i in iss)
+    for r in report["apple"]:
+        for v in r.get("versions") or []:
+            for loc in v["locales"].values():
+                ac.update(i.split("=")[0].split("(")[0]
+                          for i in loc["issues"])
+    summary["play_issue_counts"] = dict(pc)
+    summary["apple_issue_counts"] = dict(ac)
     report["summary"] = summary
     Path("release-notes-report.json").write_text(json.dumps(
         strip_private(report), ensure_ascii=False, indent=1))
