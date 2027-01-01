@@ -1,0 +1,36 @@
+name: Lane C icon store ops (inspect / play-icon)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        required: true
+        type: choice
+        options: [inspect, play-icon]
+      slug:
+        required: true
+        type: choice
+        options: [coparenting, citation, kneerehab, menopausetracker, pregnancytrackerdaybydaycalculator]
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      MODE: ${{ inputs.mode }}
+      SLUG: ${{ inputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Ai/${{ inputs.slug }}
+          path: app-src
+          sparse-checkout: store
+      - run: pip install --quiet pyjwt cryptography requests google-auth pillow
+      - name: Run Lane C icon store op
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: python3 tools/icon_lane_c.py
