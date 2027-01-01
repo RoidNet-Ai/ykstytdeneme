@@ -337,8 +337,8 @@ def repair_notes(store, locale, existing, description, short, version="",
             continue
         c = clean_line(ln)
         # strip a leading "First release." sentence from a one-liner
-        c = re.sub(r"^(first release|initial release|الإصدار الأول|"
-                   r"إصدارنا الأول)[.!]\s*", "", c, flags=re.I)
+        c = re.sub(r"^(first release|initial release|ilk sürüm|"
+                   r"الإصدار الأول|إصدارنا الأول)[.!:]\s*", "", c, flags=re.I)
         if len(c) < 12 or GENERIC_RE.match(c):
             continue
         if BANNED_RE.search(c) or ARABIC_INDIC.search(c):
