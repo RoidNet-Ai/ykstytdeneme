@@ -93,8 +93,7 @@ def main():
                 print("      package detail: %s" % json.dumps(
                     {k: v for k, v in detail.items() if k != "object"}, sort_keys=True)[:600])
                 dpk = page_all("/projects/%s/packages/%s/products?limit=100" % (pid, pack.get("id")))
-                print("      package products subresource: %s" % json.dumps(
-                    [pr.get("product_id") or pr.get("id") for pr in dpk]))
+                print("      package products raw: %s" % json.dumps(dpk, sort_keys=True)[:900])
             odetail = get("/projects/%s/offerings/%s" % (pid, o.get("id")))
             print("  offering detail: %s" % json.dumps(
                 {k: v for k, v in odetail.items() if k != "object"}, sort_keys=True)[:600])
