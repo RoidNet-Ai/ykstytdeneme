@@ -103,8 +103,9 @@ def fix_cars(lang,title,short,full):
         assert "راح " not in full and "عشان" not in full and "في المملكة" not in full
     elif base=="en":
         title="Car Wallpapers: Photo App"
-        full=repl(full,[("In the Kingdom, we take pride","We take pride"),
-                        ("offline,  cars wallpapers hd 4k live","offline and live car wallpapers in HD 4K")])
+        full=repl(full,[("In the Kingdom, we take pride","We take pride")])
+        import re as _re
+        full=_re.sub(r"cars wallpapers hd 4k offline,\s*cars wallpapers hd 4k live","offline and live car wallpapers in HD 4K",full)
     elif lang=="tr-TR":
         full=repl(full,[("drifing arabaları","drift arabaları"),
                         ("Krallıkta, paylaşım","Paylaşım"),
@@ -152,12 +153,17 @@ print("PRODUCT_BATCHUPDATE",st,json.dumps(d,ensure_ascii=False)[:800],flush=True
 st,d=http("GET",f"{PB}/{pkg}/oneTimeProducts?pageSize=50",ptok)
 langs=sorted(x["languageCode"] for x in d["oneTimeProducts"][0]["listings"])
 print("PRODUCT_LISTINGS_READBACK",langs,flush=True)
+if langs!=sorted(PROD.keys()):
+    st,iap=http("GET",f"{PB}/{pkg}/inappproducts/disable_ads",ptok)
+    print("IAP_GET",st,json.dumps(iap,ensure_ascii=False)[:800],flush=True)
+    if st==200:
+        iap["listings"]={k:{"title":v[0],"description":v[1]} for k,v in PROD.items()}
+        st,d=http("PUT",f"{PB}/{pkg}/inappproducts/disable_ads",ptok,iap)
+        print("IAP_PUT",st,json.dumps(d,ensure_ascii=False)[:800],flush=True)
+    st,d=http("GET",f"{PB}/{pkg}/oneTimeProducts?pageSize=50",ptok)
+    print("PRODUCT_LISTINGS_READBACK2",sorted(x["languageCode"] for x in d["oneTimeProducts"][0]["listings"]),flush=True)
 
-for pkg,fix in (("com.roidnet.arabic.english.ai.translator",fix_trans_en),
-                ("com.roidnet.arabic.turkish.ai.translator",fix_trans_tr),
-                ("com.roidnet.rose.flower.wallpapers",fix_rose),
-                ("com.roidnet.luxury.hearts.wallpapers",fix_hearts),
-                ("com.roidnet.carswallpapers",fix_cars)):
+for pkg,fix in (("com.roidnet.carswallpapers",fix_cars),):
     def open_edit():
         for a in range(6):
             st,edit=http("POST",f"{PB}/{pkg}/edits",ptok,{})
