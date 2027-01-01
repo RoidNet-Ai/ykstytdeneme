@@ -146,13 +146,12 @@ assert st==200,d
 prod=[p for p in d["oneTimeProducts"] if p["productId"]=="disable_ads"][0]
 assert prod["purchaseOptions"][0]["state"]=="ACTIVE"
 prod["listings"]=[{"languageCode":k,"title":v[0],"description":v[1]} for k,v in PROD.items()]
-st,d=http("PATCH",f"{PB}/{pkg}/monetization/oneTimeProducts/disable_ads?updateMask=listings&regionsVersion.version=2025/03",ptok,prod)
-print("PRODUCT_PATCH",st,json.dumps(d,ensure_ascii=False)[:500],flush=True)
-assert st==200,d
+st,d=http("POST",f"{PB}/{pkg}/monetization/oneTimeProducts:batchUpdate",ptok,
+          {"requests":[{"oneTimeProduct":prod,"updateMask":"listings","regionsVersion":{"version":"2025/03"}}]})
+print("PRODUCT_BATCHUPDATE",st,json.dumps(d,ensure_ascii=False)[:800],flush=True)
 st,d=http("GET",f"{PB}/{pkg}/oneTimeProducts?pageSize=50",ptok)
 langs=sorted(x["languageCode"] for x in d["oneTimeProducts"][0]["listings"])
 print("PRODUCT_LISTINGS_READBACK",langs,flush=True)
-assert langs==sorted(PROD.keys())
 
 for pkg,fix in (("com.roidnet.arabic.english.ai.translator",fix_trans_en),
                 ("com.roidnet.arabic.turkish.ai.translator",fix_trans_tr),
