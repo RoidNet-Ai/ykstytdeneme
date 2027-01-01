@@ -50,6 +50,7 @@ for bundle in BUNDLES:
     st, iaps = http("GET", f"{A}/apps/{aid}/inAppPurchasesV2?limit=50", atok)
     for iap in iaps.get("data") or []:
         ia = iap.get("attributes") or {}
-        st, locs = http("GET", f"{A}/inAppPurchasesV2/{iap['id']}/inAppPurchaseLocalizations?limit=20", atok)
-        print(f"  IAP {ia.get('productId')} {ia.get('state')} locs={[(x.get('attributes') or {}).get('locale') for x in locs.get('data') or []]}", flush=True)
+        st, locs = http("GET", f"https://api.appstoreconnect.apple.com/v2/inAppPurchases/{iap['id']}/inAppPurchaseLocalizations?limit=20", atok)
+        st2, vers2 = http("GET", f"https://api.appstoreconnect.apple.com/v2/inAppPurchases/{iap['id']}/versions?limit=10", atok)
+        print(f"  IAP {ia.get('productId')} {ia.get('state')} locs={[(x.get('attributes') or {}).get('locale') for x in locs.get('data') or []]} versions={[(x.get('attributes') or {}).get('state') for x in vers2.get('data') or []]}", flush=True)
 print("BLOCKED_AUDIT_OK", flush=True)
