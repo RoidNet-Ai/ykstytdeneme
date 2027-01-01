@@ -49,6 +49,17 @@ def main():
 
     projects = page_all("/projects?limit=100")
     print("projects: %d" % len(projects))
+    if wanted == "--inventory":
+        for project in projects:
+            pid = project.get("id")
+            apps = page_all("/projects/%s/apps?limit=100" % pid)
+            products = page_all("/projects/%s/products?limit=100" % pid)
+            offerings = page_all("/projects/%s/offerings?limit=100" % pid)
+            print("INV %s (%s) apps=[%s] products=%d offerings=%d" % (
+                project.get("name"), pid,
+                ", ".join("%s:%s" % (a.get("type"), a.get("name")) for a in apps),
+                len(products), len(offerings)))
+        return
     for project in projects:
         pid = project.get("id")
         products = page_all("/projects/%s/products?limit=100" % pid)
