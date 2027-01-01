@@ -1,0 +1,45 @@
+name: Fleet release notes audit/fix (worked apps only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: audit or apply
+        required: true
+        default: audit
+      store:
+        description: all, play or apple
+        required: true
+        default: all
+      slugs:
+        description: comma-separated worked slugs (empty = all worked)
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests cryptography
+      - name: Release notes fleet
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          MODE: ${{ inputs.mode }}
+          STORE: ${{ inputs.store }}
+          SLUGS: ${{ inputs.slugs }}
+        run: |
+          set -o pipefail
+          ARGS="--mode $MODE --store $STORE"
+          if [ -n "$SLUGS" ]; then ARGS="$ARGS --slugs $SLUGS"; fi
+          python3 .github/release_notes_fleet.py $ARGS | tee release-notes-log.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-notes-${{ inputs.mode }}-${{ inputs.store }}
+          path: |
+            release-notes-report.json
+            release-notes-log.txt
+          retention-days: 14
