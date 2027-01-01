@@ -56,7 +56,7 @@ for a in apps:
 print("MATCHED", len(label_of))
 
 today = datetime.now(timezone.utc).date()
-start = today - timedelta(days=9)
+start = today - timedelta(days=14)
 def dt(x): return {"year":x.year,"month":x.month,"day":x.day}
 METRICS = ["ESTIMATED_EARNINGS","IMPRESSIONS","CLICKS","AD_REQUESTS","MATCHED_REQUESTS",
            "MATCH_RATE","SHOW_RATE","IMPRESSION_CTR","IMPRESSION_RPM"]
@@ -138,4 +138,20 @@ for dims in [["DATE","APP","APP_VERSION_NAME"],["DATE","APP","AD_UNIT"],["DATE",
         rr=[r for r in parse(stream3, dims) if r.get("APP") in label_of and label_of[r["APP"]][0]=="nusuk"]
         for r in sorted(rr, key=lambda x:(x.get("DATE",""), str(x))):
             print("  VROW", json.dumps({k:v for k,v in r.items() if k!="APP"}), "plat=", label_of[r["APP"]][1])
+
+# Deep cuts: country, version x format, platform x country (last 4 days)
+for dims in [["DATE","APP","COUNTRY"],["DATE","APP","FORMAT","APP_VERSION_NAME"],["DATE","APP","COUNTRY","FORMAT"]]:
+    s4, stream4 = report(dims, today-timedelta(days=3), today)
+    print("DEEP_REPORT", dims, "status=", s4, ("" if s4==200 else str(stream4)[:400]))
+    if s4==200:
+        rr=[r for r in parse(stream4, dims) if r.get("APP") in label_of and label_of[r["APP"]][0]=="nusuk"]
+        # aggregate yesterday vs today by remaining dims
+        keys=sorted({tuple(r.get(d,"") for d in dims[2:])+(label_of[r["APP"]][1],) for r in rr})
+        for k in keys:
+            def sel(day):
+                return [r for r in rr if r["DATE"]==day and tuple(r.get(d,"") for d in dims[2:])+(label_of[r["APP"]][1],)==k]
+            a,b=agg(sel(yday)),agg(sel(tday))
+            if a["earn"]>=1 or b["earn"]>=1 or a["req"]>=200:
+                print("DEEP", dims[2:], k, "yday=",json.dumps(a),"today=",json.dumps(b))
 print("DONE")
+
