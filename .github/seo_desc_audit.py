@@ -48,7 +48,7 @@ def play_audit(apps):
                          "title_len": len(x.get("title") or ""),
                          "short_len": len(x.get("shortDescription") or ""),
                          "full_len": len(full),
-                         "title": x.get("title")})
+                         "title": x.get("title"), "short": x.get("shortDescription"), "full": full})
         s.request("DELETE", f"{PB}/{pkg}/edits/{eid}", timeout=60)
     return rows, missing
 
@@ -145,7 +145,7 @@ def apple_audit(apps):
                              "locale": xa.get("locale"),
                              "desc_len": len(xa.get("description") or ""),
                              "keywords_len": len(xa.get("keywords") or ""),
-                             "promo_len": len(xa.get("promotionalText") or "")})
+                             "promo_len": len(xa.get("promotionalText") or ""), "description": xa.get("description"), "keywords": xa.get("keywords"), "promo": xa.get("promotionalText")})
     print("ASC_CALLS", asc.calls, flush=True)
     return rows
 
