@@ -40,11 +40,17 @@ def main():
 
     projects = items(get("/projects"))
     print("projects: %d" % len(projects))
+    inventory = []
     for project in projects:
         pid = project.get("id")
         apps = items(get("/projects/%s/apps" % pid))
-        names = {(a.get("bundle_id") or a.get("package_name") or "") for a in apps}
-        if wanted not in names:
+        ids = set()
+        for a in apps:
+            for k, v in a.items():
+                if isinstance(v, str) and ("." in v or k in ("bundle_id", "package_name")):
+                    ids.add(v)
+        inventory.append((project.get("name"), pid, sorted(ids), apps))
+        if wanted not in ids:
             continue
         print("\nproject: %s (%s)" % (project.get("name"), pid))
         for a in apps:
@@ -68,7 +74,12 @@ def main():
                 print("    package %s (%s): products=%s store_ids=%s" % (
                     pack.get("display_name"), pack.get("id"), ids, store))
         return
-    print("\nno project holds %s" % wanted)
+    print("\nno project holds %s; inventory follows" % wanted)
+    for name, pid, ids, apps in inventory:
+        print("project: %s (%s) ids=%s" % (name, pid, ids))
+        for a in apps:
+            slim = {k: v for k, v in a.items() if isinstance(v, (str, int, bool)) and k != "project_id"}
+            print("   app: %s" % json.dumps(slim, sort_keys=True))
 
 
 if __name__ == "__main__":
