@@ -1,0 +1,180 @@
+name: iOS currency.syria.usd simulator (launch/flow)
+
+# Real-app launch proof for RoidNet-Projects/currency.syria.usd on iPad
+# and iPhone simulators. The currency.syria.usd org cannot start macOS
+# runners (billing), so this host checks the app out (repo is
+# temporarily public during the check) and runs it here.
+# Flutter refuses release/profile simulator builds ("Release mode is
+# not supported for simulators", run 50461159524), so the simulator
+# app is a debug build; the release binary is proven separately by
+# the signed IPA build/upload. One build, clean install and three
+# cold launches per device, screenshots, process state, crash
+# reports and device logs. No signing, no store upload.
+on:
+  workflow_dispatch:
+    inputs:
+      app_ref:
+        description: 'currency.syria.usd branch or SHA to test'
+        required: true
+        default: 'main'
+      flow_test:
+        description: 'Also run the in-app flow integration test'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['true', 'false']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  simulator:
+    name: Launch on iPad + iPhone simulators
+    runs-on: macos-26
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Checkout currency.syria.usd (public)
+        uses: actions/checkout@v4
+        with:
+          repository: RoidNet-Projects/currency.syria.usd
+          ref: ${{ inputs.app_ref }}
+          path: app
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.1'
+          channel: 'stable'
+          cache: true
+
+      - name: Cache CocoaPods
+        uses: actions/cache@v4
+        with:
+          path: |
+            app/ios/Pods
+            ~/Library/Caches/CocoaPods
+          key: currency-pods-${{ hashFiles('app/pubspec.lock') }}
+          restore-keys: currency-pods-
+
+      - name: Toolchain and resolved dependencies
+        run: |
+          git log -1 --oneline
+          ls /Applications | grep -i xcode || true
+          X26=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$X26" ]; then sudo xcode-select -s "$X26/Contents/Developer"; fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version || true
+          flutter --version
+          flutter pub get
+          grep -A 5 '^  google_mobile_ads:' pubspec.lock || true
+          grep -A 5 '^  firebase_core:' pubspec.lock || true
+
+      - name: Build simulator app (debug; release unsupported on simulators)
+        id: build
+        timeout-minutes: 50
+        run: |
+          set -o pipefail
+          flutter build ios --simulator --debug --no-codesign 2>&1 | tee build-debug.log
+          APP=$(find build/ios/iphonesimulator -maxdepth 2 -name 'Runner.app' | head -1)
+          echo "APP=$APP"
+          test -n "$APP"
+          echo "app=$APP" >> "$GITHUB_OUTPUT"
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist" || true
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist" || true
+          /usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest' "$APP/Info.plist" || echo "NO UIApplicationSceneManifest in app bundle"
+          ls "$APP" | head -n 40
+          test -f "$APP/PrivacyInfo.xcprivacy" && echo "PrivacyInfo.xcprivacy present in app bundle" || echo "PrivacyInfo.xcprivacy MISSING from app bundle"
+
+      - name: Clean install and cold-launch three times per device
+        timeout-minutes: 30
+        run: |
+          set -o pipefail
+          APP="${{ steps.build.outputs.app }}"
+          BUNDLE="com.roidnet.currency.syria.usd"
+          mkdir -p sim-out
+          FAIL=0
+          for KIND in ipad iphone; do
+            UDID=$(python3 - "$KIND" <<'PY'
+          import json, subprocess, sys
+          kind = sys.argv[1]
+          data = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "-j"]))
+          candidates = []
+          for runtime, devices in data["devices"].items():
+              if "iOS" not in runtime:
+                  continue
+              for d in devices:
+                  if not d.get("isAvailable"):
+                      continue
+                  name = d["name"]
+                  if kind == "ipad" and "iPad" in name:
+                      exact = 1 if "iPad Air 11-inch (M3)" in name else 0
+                      candidates.append((exact, runtime, name, d["udid"]))
+                  if kind == "iphone" and "iPhone" in name:
+                      candidates.append((0, runtime, name, d["udid"]))
+          candidates.sort()
+          if not candidates:
+              sys.exit("no simulator candidate for " + kind)
+          print("CHOSEN", kind, candidates[-1][2], candidates[-1][1], file=sys.stderr)
+          print(candidates[-1][3])
+          PY
+            )
+            echo "=== $KIND simulator $UDID ==="
+            echo "$UDID" > "sim-out/$KIND-udid.txt"
+            xcrun simctl boot "$UDID" || true
+            xcrun simctl bootstatus "$UDID" -b
+            touch "sim-out/$KIND-marker"
+            xcrun simctl uninstall "$UDID" "$BUNDLE" || true
+            xcrun simctl install "$UDID" "$APP"
+            echo "$KIND installed clean"
+            for i in 1 2 3; do
+              xcrun simctl terminate "$UDID" "$BUNDLE" || true
+              sleep 2
+              echo "--- $KIND cold launch $i ---"
+              xcrun simctl launch "$UDID" "$BUNDLE" | tee "sim-out/$KIND-launch-$i.txt" || FAIL=1
+              sleep 20
+              xcrun simctl io "$UDID" screenshot "sim-out/$KIND-launch-$i.png" || true
+              xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -i "currency.syria.usd" | tee "sim-out/$KIND-process-$i.txt" || true
+              if grep -Eq '^[0-9]+[[:space:]]' "sim-out/$KIND-process-$i.txt"; then
+                echo "$KIND launch $i: process alive"
+              else
+                echo "$KIND launch $i: PROCESS NOT ALIVE (crashed or exited)"
+                FAIL=1
+              fi
+            done
+            echo "--- $KIND crash reports ---"
+            find "$HOME/Library/Logs/DiagnosticReports" \
+                 "$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Logs/CrashReporter" \
+                 -type f -newer "sim-out/$KIND-marker" 2>/dev/null | tee "sim-out/$KIND-crash-files.txt" || true
+            while IFS= read -r f; do
+              [ -n "$f" ] || continue
+              echo "===== $f ====="
+              head -n 120 "$f" || true
+              cp "$f" "sim-out/" 2>/dev/null || true
+            done < "sim-out/$KIND-crash-files.txt"
+            if [ -s "sim-out/$KIND-crash-files.txt" ]; then
+              echo "$KIND CRASH REPORTS FOUND"
+              FAIL=1
+            fi
+            echo "--- $KIND device log (Runner, last 5m) ---"
+            xcrun simctl spawn "$UDID" log show --last 5m \
+              --predicate 'process == "Runner"' --style compact 2>/dev/null \
+              | tail -n 150 | tee "sim-out/$KIND-device-log.txt" || true
+            xcrun simctl shutdown "$UDID" || true
+          done
+          ls -la sim-out
+          exit $FAIL
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-simulator-launch
+          path: app/sim-out/
+          if-no-files-found: warn
