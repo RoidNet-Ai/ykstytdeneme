@@ -33,7 +33,7 @@ st, d = http("GET", f"{PB}/{pkg}/subscriptions", ptok)
 assert st == 200, (st, d)
 for s in d.get("subscriptions", []):
     pid = s["productId"]
-    body = {"productId": pid, "listings": new_listings(s.get("listings", []), pid)}
+    body = {"packageName": pkg, "productId": pid, "listings": new_listings(s.get("listings", []), pid)}
     st2, r = http("PATCH", f"{PB}/{pkg}/subscriptions/{pid}?updateMask=listings&regionsVersion.version={(s.get('regionsVersion') or {}).get('version','2026/01')}", ptok, body)
     print("PATCH_SUB", pid, st2, flush=True)
     assert st2 == 200, r
@@ -44,7 +44,7 @@ reqs = []
 for s in d.get("oneTimeProducts", []):
     pid = s["productId"]
     rv = (s.get("regionsVersion") or {}).get("version", "2026/01")
-    reqs.append({"oneTimeProduct": {"productId": pid, "listings": new_listings(s.get("listings", []), pid)},
+    reqs.append({"oneTimeProduct": {"packageName": pkg, "productId": pid, "listings": new_listings(s.get("listings", []), pid)},
                  "updateMask": "listings", "regionsVersion": {"version": rv},
                  "latencyTolerance": "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT"})
 st2, r = http("POST", f"{PB}/{pkg}/oneTimeProducts:batchUpdate", ptok, {"requests": reqs})
