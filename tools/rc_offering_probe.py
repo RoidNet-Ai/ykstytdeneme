@@ -65,6 +65,8 @@ def main():
         products = page_all("/projects/%s/products?limit=100" % pid)
         hits = [p for p in products
                 if wanted in str(p.get("store_identifier") or "") or wanted in str(p.get("display_name") or "")]
+        if wanted.startswith("proj") and pid != wanted:
+            hits = []
         if not hits:
             continue
         print("\nproject: %s (%s)" % (project.get("name"), pid))
