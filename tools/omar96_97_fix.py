@@ -382,7 +382,7 @@ apple_listing(PKG, knee_transform, knee_check,
 apple_products(PKG, KNEE_AR, KNEE_EN)
 print("KNEE_APPLE_OK", flush=True)
 apple_listing(PKG2, gift_transform, gift_check,
-              name_changes={"ar-SA": {"name": "مخطط ميزانية الهدايا", "subtitle": "لمن وماذا ومتى وكم"}})
+              name_changes={"ar-SA": {"subtitle": "لمن وماذا ومتى وكم"}})
 apple_products(PKG2, GIFT_AR, GIFT_EN)
 print("GIFT_APPLE_OK", flush=True)
 print("FIX_OK", flush=True)
