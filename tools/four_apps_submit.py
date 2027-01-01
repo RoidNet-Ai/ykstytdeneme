@@ -221,6 +221,20 @@ for bundle in APPS:
             sched_id = ((ps.get('data') or {}).get('id')) if stp < 300 else None
             manual = getall(f'/v1/appPriceSchedules/{sched_id}/manualPrices', **{'limit': 50}) if sched_id else []
             print('PRICE_READBACK schedule=', sched_id, 'manual=', [m['id'] for m in manual])
+    if MODE == 'submit':
+        for info in getall(f'/v1/apps/{app}/appInfos', **{'limit': 10}):
+            print('APPINFO', info['id'], info['attributes'].get('appStoreState'))
+            for iloc in getall(f"/v1/appInfos/{info['id']}/appInfoLocalizations", **{'limit': 50}):
+                ia = iloc['attributes']
+                print(' APPINFOLOC', ia.get('locale'), 'privacyPolicyUrl=', ia.get('privacyPolicyUrl'), iloc['id'])
+                if not ia.get('privacyPolicyUrl'):
+                    stp, _ = call('PATCH', f"/v1/appInfoLocalizations/{iloc['id']}",
+                                  {'data': {'type': 'appInfoLocalizations', 'id': iloc['id'],
+                                            'attributes': {'privacyPolicyUrl': 'https://roidnet.com/links/app-privacy.html'}}})
+                    print('  PRIVACY_URL_PATCH', ia.get('locale'), '->', stp)
+                    strb, rb = call('GET', f"/v1/appInfoLocalizations/{iloc['id']}")
+                    print('  PRIVACY_URL_READBACK', ia.get('locale'),
+                          ((rb.get('data') or {}).get('attributes') or {}).get('privacyPolicyUrl'))
     st, rd = call('GET', f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")
     rda = (rd.get('data') or {}).get('attributes') or {}
     notes_len = len(rda.get('notes') or '')
