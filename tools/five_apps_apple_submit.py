@@ -129,12 +129,20 @@ for bundle in APPS:
             print(' IAPVERSION', iv['id'], iv['attributes'].get('state'), iv['attributes'].get('version'))
             if iv['attributes'].get('state') not in ('APPROVED', 'REJECTED'):
                 items.append(('inAppPurchaseVersion', iv['id'], pid))
+    excluded_group_versions = set()
     for g in getall(f'/v1/apps/{app}/subscriptionGroups', **{'limit': 50}):
+        group_subs = getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions", **{'limit': 50})
         for gv in getall(f"/v1/subscriptionGroups/{g['id']}/versions", **{'limit': 50}):
-            print('GROUPVERSION', gv['id'], gv['attributes'].get('state'), gv['attributes'].get('version'))
+            print('GROUPVERSION', gv['id'], gv['attributes'].get('state'), gv['attributes'].get('version'), 'subs=', len(group_subs))
             if gv['attributes'].get('state') not in ('APPROVED', 'REJECTED'):
-                items.append(('subscriptionGroupVersion', gv['id'], 'group'))
-        for sub in getall(f"/v1/subscriptionGroups/{g['id']}/subscriptions", **{'limit': 50}):
+                if group_subs:
+                    items.append(('subscriptionGroupVersion', gv['id'], 'group'))
+                else:
+                    # Lifetime-only app: empty group version blocks submit
+                    # (STATE_ERROR.SUBSCRIPTION_GROUP_SUBMISSION_NOT_ALLOWED)
+                    excluded_group_versions.add(gv['id'])
+                    print('EXCLUDE_EMPTY_GROUPVERSION', gv['id'])
+        for sub in group_subs:
             pid = sub['attributes']['productId']
             print('SUB', pid, sub['attributes'].get('state'))
             for sv in getall(f"/v1/subscriptions/{sub['id']}/versions", **{'limit': 50}):
@@ -158,6 +166,9 @@ for bundle in APPS:
     print('ITEMS_TO_SUBMIT', items)
     if MODE != 'submit':
         results[bundle] = 'inspected'; continue
+    if not (rda.get('notes') or '').strip():
+        print('ABORT_SUBMIT empty review notes')
+        results[bundle] = 'aborted-empty-notes'; continue
     if va.get('releaseType') != 'AFTER_APPROVAL':
         print('FIX releaseType -> AFTER_APPROVAL (was', va.get('releaseType'), ')')
         st, _ = call('PATCH', f"/v1/appStoreVersions/{ver['id']}",
@@ -183,6 +194,16 @@ for bundle in APPS:
         sub_id = d['data']['id']; print('CREATED_SUBMISSION', sub_id)
     existing = getall(f'/v1/reviewSubmissions/{sub_id}/items', **{'limit': 50})
     print('EXISTING_ITEMS', [(i['id'], (i.get('relationships') or {}).keys()) for i in existing])
+    if excluded_group_versions:
+        import base64 as _b64, urllib.parse as _up
+        for i in existing:
+            try:
+                decoded = _b64.b64decode(i['id'] + '=' * (-len(i['id']) % 4)).decode()
+            except Exception:
+                decoded = ''
+            if decoded.rsplit('|', 1)[-1] in excluded_group_versions:
+                st, d = call('DELETE', '/v1/reviewSubmissionItems/' + _up.quote(i['id'], safe=''))
+                print('DELETE_EMPTY_GROUP_ITEM', i['id'], decoded, '->', st, json.dumps(d)[:600] if st >= 300 else '')
     add_results = {}
     for kind, rid, label in items:
         st, d = rel_item(sub_id, kind, rid)
