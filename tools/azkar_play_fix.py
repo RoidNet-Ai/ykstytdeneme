@@ -58,37 +58,21 @@ def open_edit():
     raise AssertionError(last)
 
 
-def strip_five_star(text):
-    """Drops any sentence that asks for a five-star rating."""
-    out = []
-    for line in text.split("\n"):
-        parts = []
-        for sentence in line.replace("!", ".").replace("؟", ".").split("."):
-            if any(b in sentence.lower() for b in BANNED):
-                continue
-            parts.append(sentence)
-        rebuilt = ".".join(p for p in parts if p.strip()).strip()
-        if rebuilt:
-            out.append(rebuilt + ("." if not rebuilt.endswith(".") else ""))
-        elif not line.strip():
-            out.append("")
-    return "\n".join(out).strip()
-
-
-def with_links(text, lang):
-    body = text
+def fixed(text, lang):
+    """Removes only the five-star sentence and adds the neutral rating line
+    and the standard links. Every other character of the live text stays."""
+    assert lang == "ar", lang
+    marker = "وإذا كان لديك"
+    idx = text.find(marker)
+    assert idx > 0, "the support sentence is not where it was expected"
+    head = text[:idx].rstrip()
+    cut = head.rfind("لتوفير تجربة استخدام")
+    assert cut > 0, "the five-star sentence is not where it was expected"
+    body = (head[:cut].rstrip() + "\n\n" + text[idx:]).strip()
+    assert not any(b in body.lower() for b in BANNED), body
     for url in (PRIV, TERMS):
         body = body.replace(url, "")
-    body = "\n".join(l for l in body.split("\n") if l.strip()).strip()
-    return body + "\n\n" + LINKS[lang]
-
-
-def fixed(text, lang):
-    body = with_links(strip_five_star(text), lang)
-    # Put the neutral rating line just before the links block.
-    links = LINKS[lang]
-    head = body[: -len(links)].rstrip()
-    return head + "\n" + RATING[lang] + "\n\n" + links
+    return body + "\n\n" + RATING[lang] + "\n\n" + LINKS[lang]
 
 
 def report(text, lang):
