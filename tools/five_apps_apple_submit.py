@@ -12,7 +12,8 @@ MODE = os.environ.get('MODE', 'inspect')
 API = 'https://api.appstoreconnect.apple.com'
 APPS = ['com.roidnet.' + os.environ.get('SLUG','')]
 EDITABLE = {'PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED',
-            'METADATA_REJECTED', 'INVALID_BINARY', 'WAITING_FOR_EXPORT_COMPLIANCE'}
+            'METADATA_REJECTED', 'INVALID_BINARY', 'WAITING_FOR_EXPORT_COMPLIANCE',
+            'READY_FOR_REVIEW'}  # in draft submission, not yet submitted
 
 def token():
     now = int(time.time())
