@@ -13,7 +13,8 @@ A = "https://api.appstoreconnect.apple.com/v1"
 BUNDLES = ("com.roidnet.learnarabic", "com.roidnet.currency.syria.usd",
            "com.roidnet.citation", "com.roidnet.coparenting",
            "com.roidnet.giftplanner", "com.roidnet.kneerehab",
-           "com.roidnet.freelancecontracts")
+           "com.roidnet.freelancecontracts", "com.roidnet.realestateprep",
+           "com.roidnet.securityplusprep")
 
 ptok = R.play_token(); assert ptok, "no play token"
 for pkg in BUNDLES:
