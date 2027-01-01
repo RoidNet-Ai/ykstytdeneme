@@ -138,6 +138,27 @@ EN = dict(play_head="🚀 What's New", first_head="🎉 Our First Release",
                 "Tidy screens that get you to your goal fast",
                 "Useful content together in one place"])
 
+EXTRA_FILL = {
+    "ar": ["أداء سريع وسلس في الاستخدام اليومي",
+           "تحكم بسيط يتعلمه أي شخص خلال دقائق"],
+    "tr": ["Günlük kullanımda hızlı ve akıcı performans",
+           "Herkesin dakikalar içinde öğrenebileceği basit kontroller"],
+    "es": ["Rendimiento rápido y fluido en el uso diario",
+           "Controles simples que cualquiera aprende en minutos"],
+    "fr": ["Performances rapides et fluides au quotidien",
+           "Des commandes simples, apprises en quelques minutes"],
+    "de": ["Schnelle, flüssige Leistung im Alltag",
+           "Einfache Steuerung, in Minuten gelernt"],
+    "pt": ["Desempenho rápido e fluido no uso diário",
+           "Controles simples que qualquer pessoa aprende em minutos"],
+    "id": ["Performa cepat dan lancar untuk penggunaan harian",
+           "Kontrol sederhana yang mudah dipelajari siapa pun"],
+    "ur": ["روزانہ استعمال میں تیز اور ہموار کارکردگی",
+           "سادہ کنٹرول جو کوئی بھی منٹوں میں سیکھ لے"],
+}
+EN_EXTRA = ["Fast, smooth and stable in daily use",
+            "Simple controls anyone can learn in minutes"]
+
 
 def l10n(locale):
     return L10N.get((locale or "en").split("-")[0].lower(), EN)
@@ -245,10 +266,12 @@ def benefits_from(description, short, locale, need=5):
                 seen.add(c.lower()[:60]); cand.append(c)
                 if len(cand) >= need:
                     return cand
-    for f in l10n(locale)["fill"]:
+    lang = (locale or "en").split("-")[0].lower()
+    for f in l10n(locale)["fill"] + EXTRA_FILL.get(lang, EN_EXTRA):
         if len(cand) >= need:
             break
-        cand.append(f)
+        if f.lower()[:60] not in seen:
+            cand.append(f)
     return cand[:need]
 
 
