@@ -1,7 +1,7 @@
 {
  "renovationledger": {
   "version": "1.1.3",
-  "code": "5",
+  "code": "6",
   "apple_cat": [
    "FINANCE",
    "PRODUCTIVITY"
@@ -89,7 +89,7 @@
  "rentledger": {
   "slug": "rentledger",
   "version": "1.3.3",
-  "code": "9",
+  "code": "10",
   "cats": [
    "FINANCE",
    "BUSINESS"
@@ -178,8 +178,8 @@
  },
  "medicationreminder": {
   "slug": "medicationreminder",
-  "version": "1.1.1",
-  "code": "3",
+  "version": "1.1.2",
+  "code": "5",
   "cats": [
    "HEALTH_AND_FITNESS",
    "MEDICAL"
@@ -269,7 +269,7 @@
  "attendance": {
   "slug": "attendance",
   "version": "1.1.1",
-  "code": "3",
+  "code": "4",
   "cats": [
    "EDUCATION",
    "PRODUCTIVITY"
@@ -359,7 +359,7 @@
  "ibsdiary": {
   "slug": "ibsdiary",
   "version": "1.1.4",
-  "code": "6",
+  "code": "7",
   "cats": [
    "HEALTH_AND_FITNESS",
    "LIFESTYLE"
@@ -448,8 +448,8 @@
  },
  "weddingledger": {
   "slug": "weddingledger",
-  "version": "1.0.1",
-  "code": "2",
+  "version": "1.0.2",
+  "code": "4",
   "cats": [
    "FINANCE",
    "LIFESTYLE"
