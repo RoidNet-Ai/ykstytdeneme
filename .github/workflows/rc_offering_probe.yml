@@ -1,0 +1,25 @@
+name: RC offering probe (read-only)
+
+# Reads one app's RevenueCat apps, offerings, packages and product ids.
+# Every call is a GET: nothing is created, changed or deleted.
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_id:
+        description: 'Bundle / package id to read'
+        required: true
+        default: 'com.roidnet.agecalculator.hijri'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+          BUNDLE: ${{ inputs.bundle_id }}
+        run: python3 tools/rc_offering_probe.py "$BUNDLE"
