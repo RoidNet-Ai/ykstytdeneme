@@ -130,7 +130,14 @@ def play_listing(pkg, transform, check):
     st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:validate", ptok, {})
     print("PLAY_VALIDATE", pkg, st, flush=True); assert st == 200, d
     st, d = http("POST", f"{PB}/{pkg}/edits/{eid}:commit?changesNotSentForReview=true", ptok, {})
-    print("PLAY_COMMIT_NOT_SENT", pkg, st, flush=True); assert st == 200, d
+    print("PLAY_COMMIT_NOT_SENT", pkg, st, flush=True)
+    if st != 200:
+        msg = ((d.get("error") or {}).get("message") or "") if isinstance(d, dict) else ""
+        print("PLAY_COMMIT_BLOCKED", pkg, msg, flush=True)
+        assert "sent for review automatically" in msg, d
+        http("DELETE", f"{PB}/{pkg}/edits/{eid}", ptok)
+        print("PLAY_LISTING_BLOCKED_AUTOSEND", pkg, flush=True)
+        return False
     eid2 = open_edit(pkg)
     st, lst2 = http("GET", f"{PB}/{pkg}/edits/{eid2}/listings", ptok)
     assert st == 200, lst2
@@ -145,6 +152,7 @@ def play_listing(pkg, transform, check):
     print("PLAY_TRACK_READBACK", pkg, statuses2, flush=True)
     assert statuses2 == ["draft"], statuses2
     http("DELETE", f"{PB}/{pkg}/edits/{eid2}", ptok)
+    return True
 
 # ---------- citation ----------
 PKG = "com.roidnet.citation"
@@ -209,8 +217,8 @@ def cit_check(lang, title, short, full):
         assert "ثمانية" in title and len(short) >= 55
         assert "فيديو المكافأة إن اخترت" in full and "الاشتراك:" in full
 
-play_listing(PKG, lambda l, t, s, f: cit_transform(l, t, s, f), cit_check)
-print("CITATION_PLAY_OK", flush=True)
+cit_play = play_listing(PKG, lambda l, t, s, f: cit_transform(l, t, s, f), cit_check)
+print("CITATION_PLAY_RESULT", cit_play, flush=True)
 
 # ---------- coparenting ----------
 PKG2 = "com.roidnet.coparenting"
@@ -252,8 +260,8 @@ def co_check(lang, title, short, full):
     else:
         assert len(short) >= 58 and "تبقى على هاتفك" in full
 
-play_listing(PKG2, lambda l, t, s, f: co_transform(l, t, s, f), co_check)
-print("COPARENTING_PLAY_OK", flush=True)
+co_play = play_listing(PKG2, lambda l, t, s, f: co_transform(l, t, s, f), co_check)
+print("COPARENTING_PLAY_RESULT", co_play, flush=True)
 
 # ---------- Apple ----------
 atok = R.fresh_tok()
