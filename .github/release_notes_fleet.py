@@ -227,7 +227,8 @@ SKIP_LINE = re.compile(
     r"https?://|@roidnet|terms|privacy|شروط|خصوصية|subscription|subscribe|"
     r"اشتراك|download|حمّل|حمل التطبيق|support|للدعم|copyright|©|"
     r"auto-renew|يتجدد|price|سعر|free trial|تجربة مجانية|pro\b|premium|"
-    r"remove all ads|إزالة الإعلانات|restore|استعادة", re.I)
+    r"remove all ads|إزالة الإعلانات|restore|استعادة|موازي|black market|"
+    r"parallel market|أهم مميزات", re.I)
 
 
 def clean_line(ln):
