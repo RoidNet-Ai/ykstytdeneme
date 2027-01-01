@@ -13,9 +13,7 @@ http = R.http
 PB = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications"
 ptok = R.play_token(); assert ptok
 
-DUA_DIS = '
-
-تنبيه: التصاريح الرسمية من منصة نسك https://www.nusuk.sa وهذا التطبيق غير تابع لمنصة نسك ولا لوزارة الحج والعمرة ولا لأي جهة رسمية. قد تختلف بعض الأحكام بين المذاهب.'
+DUA_DIS = "\n\nتنبيه: التصاريح الرسمية من منصة نسك https://www.nusuk.sa وهذا التطبيق غير تابع لمنصة نسك ولا لوزارة الحج والعمرة ولا لأي جهة رسمية. قد تختلف بعض الأحكام بين المذاهب."
 
 def open_edit(pkg):
     for a in range(6):
