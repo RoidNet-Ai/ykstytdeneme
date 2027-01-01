@@ -89,6 +89,15 @@ def main():
                 print("    package %s id=%s products=%s store_ids=%s" % (
                     pack.get("display_name"), pack.get("id"), ids,
                     [by_id.get(i, {}).get("store_identifier") for i in ids]))
+                detail = get("/projects/%s/packages/%s" % (pid, pack.get("id")))
+                print("      package detail: %s" % json.dumps(
+                    {k: v for k, v in detail.items() if k != "object"}, sort_keys=True)[:600])
+                dpk = page_all("/projects/%s/packages/%s/products?limit=100" % (pid, pack.get("id")))
+                print("      package products subresource: %s" % json.dumps(
+                    [pr.get("product_id") or pr.get("id") for pr in dpk]))
+            odetail = get("/projects/%s/offerings/%s" % (pid, o.get("id")))
+            print("  offering detail: %s" % json.dumps(
+                {k: v for k, v in odetail.items() if k != "object"}, sort_keys=True)[:600])
         return
     print("\nno RevenueCat product in any project matches %s" % wanted)
 
