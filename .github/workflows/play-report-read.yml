@@ -1,0 +1,39 @@
+name: play-report-read
+# Read-only probe of the Play Console report exports for com.roidnet.nusuk.hajj.omra.
+# Authenticates with the repo's service-account secret, never prints it, and only
+# performs list/get calls: Cloud Storage buckets and objects, BigQuery datasets.
+# No writes, no uploads, no change to any Google resource.
+
+on:
+  push:
+    branches: ["read/play-country-split"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Google client libraries
+        run: python3 -m pip install --quiet --disable-pip-version-check google-auth google-cloud-storage google-cloud-bigquery
+
+      - name: Write the credential to a private file (value never printed)
+        env:
+          SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SA_JSON:-}" ]; then
+            echo "NO SECRET: GOOGLE_PLAY_SERVICE_ACCOUNT_JSON is empty or unset in this repo"
+            exit 1
+          fi
+          printf '%s' "$SA_JSON" > "$RUNNER_TEMP/sa.json"
+          chmod 600 "$RUNNER_TEMP/sa.json"
+          echo "credential file written: $(wc -c < "$RUNNER_TEMP/sa.json") bytes"
+
+      - name: Probe buckets, report files and BigQuery
+        run: python3 .github/scripts/play_probe.py
