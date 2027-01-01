@@ -54,7 +54,16 @@ def main():
             pid = project.get("id")
             apps = page_all("/projects/%s/apps?limit=100" % pid)
             products = page_all("/projects/%s/products?limit=100" % pid)
-            offerings = page_all("/projects/%s/offerings?limit=100" % pid)
+            ents = page_all("/projects/%s/entitlements?limit=100" % pid)
+        for e in ents:
+            eprods = page_all("/projects/%s/entitlements/%s/products?limit=100" % (pid, e.get("id")))
+            flat = []
+            for row in eprods:
+                pr = row.get("product") or {}
+                flat.append("%s(%s)" % (pr.get("store_identifier"), pr.get("id")))
+            print("  entitlement: %s id=%s lookup=%s products=%s" % (
+                e.get("display_name"), e.get("id"), e.get("lookup_key"), flat))
+        offerings = page_all("/projects/%s/offerings?limit=100" % pid)
             print("INV %s (%s) apps=[%s] products=%d offerings=%d" % (
                 project.get("name"), pid,
                 ", ".join("%s:%s" % (a.get("type"), a.get("name")) for a in apps),
