@@ -34,7 +34,7 @@ assert st == 200, (st, d)
 for s in d.get("subscriptions", []):
     pid = s["productId"]
     body = {"productId": pid, "listings": new_listings(s.get("listings", []), pid)}
-    st2, r = http("PATCH", f"{PB}/{pkg}/subscriptions/{pid}?updateMask=listings", ptok, body)
+    st2, r = http("PATCH", f"{PB}/{pkg}/subscriptions/{pid}?updateMask=listings&regionsVersion.version={(s.get('regionsVersion') or {}).get('version','2026/01')}", ptok, body)
     print("PATCH_SUB", pid, st2, flush=True)
     assert st2 == 200, r
 
@@ -43,7 +43,7 @@ assert st == 200, (st, d)
 for s in d.get("oneTimeProducts", []):
     pid = s["productId"]
     body = {"productId": pid, "listings": new_listings(s.get("listings", []), pid)}
-    st2, r = http("PATCH", f"{PB}/{pkg}/oneTimeProducts/{pid}?updateMask=listings", ptok, body)
+    st2, r = http("PATCH", f"{PB}/{pkg}/oneTimeProducts/{pid}?updateMask=listings&regionsVersion.version={(s.get('regionsVersion') or {}).get('version','2026/01')}", ptok, body)
     print("PATCH_OTP", pid, st2, flush=True)
     assert st2 == 200, r
 
