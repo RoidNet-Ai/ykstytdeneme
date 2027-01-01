@@ -1,0 +1,28 @@
+name: SEO description audit (worked apps only, read-only)
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography google-auth requests
+      - name: Audit Play + Apple description lengths
+        env:
+          PLAY_SA_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -o pipefail
+          python3 .github/seo_desc_audit.py | tee seo-desc-log.txt
+          tail -c 60000 seo-desc-report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seo-desc-audit
+          path: |
+            seo-desc-report.md
+            seo-desc-report.json
+            seo-desc-log.txt
+          retention-days: 14
