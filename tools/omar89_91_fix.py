@@ -118,6 +118,7 @@ def fix_cars(lang,title,short,full):
         short=short.replace('Billæk: Bilbaggrunde 4K"','Bilbaggrunde 4K')
     elif base=="fr":
         title="Fonds d'écran de voiture"
+        full=full.replace(" Choisissez parmi nos designs modernes et partagez-les facilement avec ceux que vous aimez.","")
         full=full.replace("Si vous avez des questions ou des demandes, n'hésitez pas à nous contacter par e-mail à l'adresse suivante : info@roidnet.com.","Contact : info@roidnet.com")
     if ADS[base].strip().split(":")[0] not in full:
         # insert before contact/privacy block if possible, else append
