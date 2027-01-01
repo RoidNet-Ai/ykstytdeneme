@@ -340,8 +340,8 @@ for bundle in APPS:
         blockers.append(f'iphone-or-ipad-shots-under-{MIN_SHOTS}-complete')
     if va.get('versionString') != '1.1.0':
         blockers.append(f"version-not-1.1.0:{va.get('versionString')}")
-    if str(ba.get('version')) != '2':
-        blockers.append(f"build-not-2:{ba.get('version')}")
+    if not str(ba.get('version') or '').isdigit() or int(ba.get('version')) < 2:
+        blockers.append(f"build-under-2:{ba.get('version')}")
     if len(locs) != 2:
         blockers.append(f'locales-not-2:{len(locs)}')
     if len(items) < 2:
