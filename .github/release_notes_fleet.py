@@ -253,6 +253,13 @@ def benefits_from(description, short, locale, need=5):
             if re.match(r"(why|how|features?|key features|المميزات|مميزات|"
                         r"özellikler|neden)\b", c, re.I):
                 continue
+            if re.match(r"\d+[.)]\s", c):
+                continue
+            if re.search(r"ميزات تطبيق|features of|öne çıkan özellikler|"
+                         r"who this .* is for|لمن هذا التطبيق", c, re.I):
+                continue
+            if re.search(r"\b(and|or|with|for|to|the|a|an)$", c, re.I):
+                continue
             if sum(ch.isalpha() for ch in c) < 10:
                 continue
             if c.isupper() and len(c) > 25:
@@ -296,6 +303,67 @@ def build_notes(store, locale, description, short, version="", first=False):
             icons = ["✅", "⚡", "✨", "🎯", "📌", "🛠️"]
             text = "\n".join([head, ""] +
                              [f"{icons[i]} {b[i]}" for i in range(6)] +
+                             [L["rating"]])
+        else:
+            head = L["apple_head"].format(v=version or "1.0")
+            text = "\n".join([head] + [f"- {x}" for x in b] +
+                             [f"- {L['apple_rating']}"])
+        if len(text) <= 495:
+            return text
+    return text[:495]
+
+
+PERF_RE = re.compile(r"performance|bug fix|stability|أداء|إصلاح أخطاء|"
+                     r"performans|hata düzelt|rendimiento|performances|"
+                     r"leistung|desempenho|performa", re.I)
+
+
+def repair_notes(store, locale, existing, description, short, version="",
+                 first=False):
+    """Minimal repair: preserve existing benefit lines, fix heading /
+    count / rating / format. Full generation only from empty/one-line."""
+    L = l10n(locale)
+    kept = []
+    for ln in lines_of(existing):
+        if RATING_RE.search(ln) and len(lines_of(existing)) > 2:
+            continue
+        if FIRST_RE.search(ln) and len(clean_line(ln)) < 40:
+            continue
+        if re.search(r"what'?s new|ما الجديد|yenilikler|novedades|"
+                     r"nouveautés|neuigkeiten|novidades|yang baru|apa yang baharu|"
+                     r"small update|تحديث صغير|küçük güncelleme", ln, re.I) \
+                and len(clean_line(ln)) < 45:
+            continue
+        c = clean_line(ln)
+        # strip a leading "First release." sentence from a one-liner
+        c = re.sub(r"^(first release|initial release|الإصدار الأول|"
+                   r"إصدارنا الأول)[.!]\s*", "", c, flags=re.I)
+        if len(c) < 12 or GENERIC_RE.match(c):
+            continue
+        if BANNED_RE.search(c) or ARABIC_INDIC.search(c):
+            continue
+        if c.lower()[:60] not in [k.lower()[:60] for k in kept]:
+            kept.append(c)
+    bens = kept[:5]
+    if len(bens) < 5:
+        for b in benefits_from(description, short, locale, need=8):
+            if len(bens) >= 5:
+                break
+            if b.lower()[:60] not in [k.lower()[:60] for k in bens]:
+                bens.append(b)
+    if not any(PERF_RE.search(b) for b in bens):
+        bens = bens[:5] + [L["perf"]]
+    else:
+        bens = bens[:6]
+        if len(bens) < 5:
+            bens.append(L["perf"])
+    for cap in (86, 78, 68, 58, 48, 40):
+        b = [truncate(x, cap) for x in bens]
+        if store == "play":
+            head = L["first_head"] if first else L["play_head"]
+            icons = ["✅", "⚡", "✨", "🎯", "📌", "🛠️"]
+            text = "\n".join([head, ""] +
+                             [f"{icons[i]} {b[i]}" for i in range(len(b))] +
                              [L["rating"]])
         else:
             head = L["apple_head"].format(v=version or "1.0")
@@ -401,8 +469,9 @@ def play_apply(play, rec):
     new_notes = {}
     for loc in sorted(set(rec["listings"]) | set(target["notes"])):
         if loc in target["bad_locales"]:
-            new_notes[loc] = build_notes(
-                "play", loc, rec["_desc"].get(loc, ""),
+            new_notes[loc] = repair_notes(
+                "play", loc, target["notes"].get(loc, ""),
+                rec["_desc"].get(loc, ""),
                 (rec["listings"].get(loc) or {}).get("short"),
                 target.get("name") or "", first=first)
         elif target["notes"].get(loc):
@@ -611,8 +680,9 @@ def apple_apply(asc, rec):
         fixed, failed = {}, {}
         for loc in v["bad_locales"]:
             info = v["locales"][loc]
-            text = build_notes("apple", loc, v.get("_desc", {}).get(loc, ""),
-                               "", v["version"])
+            text = repair_notes("apple", loc, info["whats_new"],
+                                v.get("_desc", {}).get(loc, ""), "",
+                                v["version"])
             st, d = asc.call(
                 "PATCH", f"/v1/appStoreVersionLocalizations/{info['id']}",
                 {"data": {"type": "appStoreVersionLocalizations",
@@ -674,8 +744,9 @@ def main():
             for r in rec.get("production") or []:
                 r["candidate_chars"] = {}
                 for loc in r["bad_locales"]:
-                    cand = build_notes(
-                        "play", loc, rec["_desc"].get(loc, ""),
+                    cand = repair_notes(
+                        "play", loc, r["notes"].get(loc, ""),
+                        rec["_desc"].get(loc, ""),
                         (rec["listings"].get(loc) or {}).get("short"),
                         r.get("name") or "",
                         first=not any(x["status"] in
@@ -720,9 +791,10 @@ def main():
             rec = apple_audit(asc, slug, pkg, by_bundle.get(pkg))
             for v in rec.get("versions") or []:
                 v["candidate_sample"] = {
-                    loc: build_notes("apple", loc,
-                                     v.get("_desc", {}).get(loc, ""), "",
-                                     v["version"])
+                    loc: repair_notes("apple", loc,
+                                      v["locales"][loc]["whats_new"],
+                                      v.get("_desc", {}).get(loc, ""), "",
+                                      v["version"])
                     for loc in v["bad_locales"]}
             report["apple"].append(rec)
             bad = [(v["state"], v["version"], v["bad_locales"])
