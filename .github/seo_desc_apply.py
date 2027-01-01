@@ -25,7 +25,7 @@ def sha(t):
     return hashlib.sha256((t or "").encode()).hexdigest()[:12]
 
 
-def play_apply(rewrites, apps):
+def play_apply(rewrites, apps, locales_filter=None):
     from google.oauth2 import service_account
     from google.auth.transport.requests import AuthorizedSession
     info = json.loads(os.environ["PLAY_SA_JSON"])
@@ -48,6 +48,8 @@ def play_apply(rewrites, apps):
     for slug, entry in sorted(rewrites.items()):
         pkg = apps.get(slug)
         locales = entry.get("play") or {}
+        if locales_filter:
+            locales = {k: v for k, v in locales.items() if k in locales_filter}
         if not pkg or not locales:
             print("PLAY_SKIP", slug, "no pkg/locales", flush=True); continue
         st, ed = req("POST", f"{PB}/{pkg}/edits", {})
@@ -61,7 +63,8 @@ def play_apply(rewrites, apps):
         for loc, text in locales.items():
             if loc not in cur:
                 print("PLAY_LOCALE_MISSING", slug, loc, flush=True); continue
-            if not (2500 <= len(text) <= 3950):
+            floor = 2000 if loc in ("zh-CN", "ja-JP", "ko-KR") else 2300
+            if not (floor <= len(text) <= 3950):
                 print("PLAY_LEN_GUARD", slug, loc, len(text), flush=True); continue
             old = cur[loc].get("fullDescription") or ""
             st, d = req("PUT", f"{PB}/{pkg}/edits/{eid}/listings/{loc}",
@@ -272,6 +275,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["play", "apple", "both"], default="both")
     ap.add_argument("--slugs", default="")
+    ap.add_argument("--locales", default="")
     args = ap.parse_args()
     rewrites = json.loads(Path(".github/seo_rewrites.json").read_text())
     if args.slugs:
@@ -280,7 +284,7 @@ def main():
     apps = worked()
     out = {}
     if args.mode in ("play", "both"):
-        out["play"] = play_apply(rewrites, apps)
+        out["play"] = play_apply(rewrites, apps, {s.strip() for s in args.locales.split(",") if s.strip()} or None)
     if args.mode in ("apple", "both"):
         out["apple"] = apple_apply(rewrites, apps)
     Path("seo-apply-report.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
