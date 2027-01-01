@@ -137,7 +137,7 @@ def audit_app(asc, slug, pkg, app):
     st, vers, vinc, d = asc.get_all(
         f"/v1/apps/{aid}/appStoreVersions?limit=10&filter[platform]=IOS&include=build"
         "&fields[appStoreVersions]=versionString,appStoreState,releaseType,copyright,"
-        "createdDate,platform,downloadable"
+        "createdDate,platform,downloadable,build"
         "&fields[builds]=version,processingState,usesNonExemptEncryption,uploadedDate")
     builds = {x["id"]: x.get("attributes") or {} for x in vinc if x.get("type") == "builds"}
     rec["versions_status"] = st
