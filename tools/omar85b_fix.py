@@ -36,13 +36,11 @@ new_full = re.sub(r"أدعية العمرة\s*و\s*أدعية العمرة", "أ
 # move disclaimer near top
 assert DIS in new_full, "disclaimer missing"
 new_full = new_full.replace("\n\n" + DIS, "").replace(DIS, "").rstrip()
-anchor = "هذا التطبيق دليل مساعد للحج والعمرة في جيبك."
-if anchor in new_full:
-    new_full = new_full.replace(anchor, anchor + "\n\n" + DIS, 1)
-else:
-    idx = new_full.find("\n\n")
-    assert idx > 0
-    new_full = new_full[:idx] + "\n\n" + DIS + new_full[idx:]
+idx = new_full.find("\n\n")
+if idx < 0 or idx > 600:
+    idx = new_full.find("\n")
+assert idx > 0
+new_full = new_full[:idx] + "\n\n" + DIS + new_full[idx:]
 print("AFTER title=", new_title, "short=", new_short, "full_len", len(new_full), "dis_pos", new_full.find("غير تابع لمنصة نسك"), "dup", new_full.count("أدعية العمرة و أدعية العمرة"), flush=True)
 assert len(new_title) <= 30 and len(new_short) <= 80 and len(new_full) <= 4000
 assert "العمره" not in new_title and "الاسود" not in new_short and "عمره" not in new_short
