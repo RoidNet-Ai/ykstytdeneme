@@ -43,7 +43,6 @@ def fix88(lang, full):
          ("ومترجم كتابه يومي","ومترجم كتابة يومي"),
          ("تصميم مستوحى من تطبيقات مثل ترجمة جوجل لكن أكثر بساطة","واجهة بسيطة وسريعة دون تعقيد"),
          ("تجربة ترجمة ذكاء اصطناعي مجانية دائماً","تجربة ترجمة بالذكاء الاصطناعي مجانية"),
-         ("لتعود إليها لاحقاً","لتعود إليها لاحقًا"),
         ])
         full=full.replace("لاحقاً","لاحقًا")
         assert "جميع اللغات" not in full and "مو بس" not in full and "جوجل" not in full and "كتابه" not in full
@@ -59,7 +58,7 @@ def fix88(lang, full):
         assert "çevrimdışı" not in full and "tüm çeviri programları" not in full and "cevir" not in full and "en güçlü" not in full
     return full
 
-for pkg,fix in (("com.roidnet.arabic.english.ai.translator",fix87),("com.roidnet.arabic.turkish.ai.translator",fix88)):
+for pkg,fix in (("com.roidnet.arabic.turkish.ai.translator",fix88),):
     def open_edit():
         for a in range(6):
             st,edit=http("POST",f"{PB}/{pkg}/edits",ptok,{})
