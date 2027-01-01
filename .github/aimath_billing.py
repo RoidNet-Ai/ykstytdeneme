@@ -38,7 +38,7 @@ def apple():
   import jwt
   key=os.environ['ASC_KEY_P8']; 
   # issuer/key ids are public identifiers already in fleet workflows; discover from env if present
-  kid=os.environ.get('ASC_KEY_ID',''); iss=os.environ.get('ASC_ISSUER_ID','')
+  kid=os.environ.get('ASC_KEY_ID') or 'XNCL6YSP92'; iss=os.environ.get('ASC_ISSUER_ID') or 'b2ce6a35-e81a-49bf-8d70-71266b8ae739'
   print('ASC_ENV',bool(key),bool(kid),bool(iss))
   if not(kid and iss): return
   tok=jwt.encode({'iss':iss,'iat':int(time.time()),'exp':int(time.time())+900,'aud':'appstoreconnect-v1'},key,algorithm='ES256',headers={'kid':kid})
@@ -62,11 +62,43 @@ def rc():
  else: print(r.text[:300])
 allsubs=subs(); voided(); apple(); rc()
 if MODE=='apply':
+ import copy,datetime
  target=[x for x in allsubs if x.get('productId')=='ai.math.yr']
- assert len(target)==1, target
- for bp in target[0].get('basePlans',[]):
-  t=bp.get('autoRenewingBasePlanType') or {}
-  if bp.get('state')=='ACTIVE' and t.get('billingPeriodDuration')!='P1Y':
-   st,d=req('POST',PB+f"/subscriptions/ai.math.yr/basePlans/{bp['basePlanId']}:deactivate",{})
-   print('DEACTIVATE',bp['basePlanId'],t.get('billingPeriodDuration'),st,json.dumps(d)[:500])
+ assert len(target)==1
+ sub=copy.deepcopy(target[0]); wrong=[bp for bp in sub['basePlans'] if bp.get('state')=='ACTIVE' and (bp.get('autoRenewingBasePlanType') or {}).get('billingPeriodDuration')!='P1Y']
+ assert len(wrong)==1, wrong
+ wrong=wrong[0]; orig_configs=copy.deepcopy(wrong['regionalConfigs']); orig_other=copy.deepcopy(wrong.get('otherRegionsConfig'))
+ # correct yearly base plan at same 11.99, copied regional prices
+ correct={'basePlanId':'premium-yearly-plan-p1y','autoRenewingBasePlanType':{'billingPeriodDuration':'P1Y','gracePeriodDuration':'P3D','resubscribeState':'RESUBSCRIBE_STATE_ACTIVE','legacyCompatible':True},'regionalConfigs':orig_configs}
+ if orig_other: correct['otherRegionsConfig']=orig_other
+ if not any(bp['basePlanId']==correct['basePlanId'] for bp in sub['basePlans']): sub['basePlans'].append(correct)
+ # existing wrong-plan subscribers: cut monthly price to ~11.99/12
+ st,conv=req('POST',PB+'/pricing:convertRegionPrices',{'price':{'currencyCode':'USD','units':'0','nanos':990000000}})
+ cmap=conv.get('convertedRegionPrices',{}) if st<400 else {}
+ for c in wrong['regionalConfigs']:
+  v=cmap.get(c['regionCode'])
+  if v: c['price']=v.get('price',v)
+  c['newSubscriberAvailability']=False
+ if wrong.get('otherRegionsConfig'):
+  o=conv.get('convertedOtherRegionsPrice',{})
+  if o: wrong['otherRegionsConfig'].update(o)
+  wrong['otherRegionsConfig']['newSubscriberAvailability']=False
+ (wrong.get('autoRenewingBasePlanType') or {}).pop('legacyCompatible',None)
+ patch_ok=False
+ try:
+  st,d=req('PATCH',PB+'/subscriptions/ai.math.yr?updateMask=basePlans&regionsVersion.version=2026/01',sub)
+  print('PATCH',st,json.dumps(d)[:1000]); patch_ok=st<400
+ finally:
+  if not patch_ok:
+   st,d=req('POST',PB+f"/subscriptions/ai.math.yr/basePlans/{wrong['basePlanId']}:deactivate",{})
+   print('FALLBACK_DEACTIVATE_WRONG',st,json.dumps(d)[:500])
+ if patch_ok:
+  now=datetime.datetime.now(datetime.timezone.utc).isoformat().replace('+00:00','Z')
+  mig=[{'regionCode':c['regionCode'],'oldestAllowedPriceVersionTime':now} for c in wrong['regionalConfigs']]
+  st,d=req('POST',PB+f"/subscriptions/ai.math.yr/basePlans/{wrong['basePlanId']}:migratePrices",{'regionalPriceMigrations':mig,'regionsVersion':{'version':'2026/01'}})
+  print('MIGRATE_DECREASE',st,json.dumps(d)[:1000])
+  st,d=req('POST',PB+'/subscriptions/ai.math.yr/basePlans/premium-yearly-plan-p1y:activate',{})
+  print('ACTIVATE_CORRECT',st,json.dumps(d)[:500])
+  st,d=req('POST',PB+f"/subscriptions/ai.math.yr/basePlans/{wrong['basePlanId']}:deactivate",{})
+  print('DEACTIVATE_WRONG',st,json.dumps(d)[:500])
  print('READBACK'); subs()
