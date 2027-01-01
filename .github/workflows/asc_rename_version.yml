@@ -1,0 +1,32 @@
+name: ASC rename editable version (Lane A icons)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        required: true
+        type: choice
+        options: [medicationreminder, weddingledger, attendance]
+      from_version:
+        required: true
+        type: string
+      to_version:
+        required: true
+        type: string
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASC_KEY_ID: XNCL6YSP92
+      ASC_ISSUER_ID: b2ce6a35-e81a-49bf-8d70-71266b8ae739
+      SLUG: ${{ inputs.slug }}
+      FROM_VERSION: ${{ inputs.from_version }}
+      TO_VERSION: ${{ inputs.to_version }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt cryptography requests
+      - name: Rename editable ASC version only
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 tools/asc_rename_version.py
