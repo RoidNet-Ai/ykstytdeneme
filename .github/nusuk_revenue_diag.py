@@ -74,7 +74,7 @@ def parse(stream, dims):
         dv, mv = row["dimensionValues"], row["metricValues"]
         def micros(k): return int(mv[k].get("microsValue",0))/1e6 if k in mv else 0.0
         def integ(k): return int(mv[k].get("integerValue",0)) if k in mv else 0
-        r = {dim: dv[dim]["value"] for dim in dims if dim in dv}
+        r = {dim: (dv[dim].get("value") or dv[dim].get("displayLabel") or "") for dim in dims if dim in dv}
         r.update(earn=micros("ESTIMATED_EARNINGS"), imp=integ("IMPRESSIONS"), clk=integ("CLICKS"),
                  req=integ("AD_REQUESTS"), matched=integ("MATCHED_REQUESTS"))
         rows.append(r)
