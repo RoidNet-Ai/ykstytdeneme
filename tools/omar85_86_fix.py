@@ -13,12 +13,9 @@ http = R.http
 PB = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications"
 ptok = R.play_token(); assert ptok
 
-DUA_DIS = """
+DUA_DIS = '
 
-تنبيه مهم: تصاريح الحج والعمرة والمواعيد الرسمية تصدر من منصة نسك الرسمية التابعة لوزارة الحج والعمرة في السعودية: https://www.nusuk.sa وموقع الوزارة: https://www.haj.gov.sa . هذا التطبيق غير تابع لمنصة نسك ولا لوزارة الحج والعمرة ولا لأي جهة رسمية، وهو دليل مساعد فقط. تحقق دائمًا من المصادر الرسمية قبل السفر.
-ملاحظة فقهية: يعرض هذا الدليل الممارسة الشائعة عند أهل السنة، وقد تختلف بعض التفاصيل بين المذاهب، فراجع أهل العلم عند الحاجة.
-سياسة الخصوصية: https://roidnet.com/links/app-privacy.html
-الشروط والأحكام: https://roidnet.com/links/app-terms.html"""
+تنبيه: التصاريح الرسمية من منصة نسك https://www.nusuk.sa وهذا التطبيق غير تابع لمنصة نسك ولا لوزارة الحج والعمرة ولا لأي جهة رسمية. قد تختلف بعض الأحكام بين المذاهب.'
 
 def open_edit(pkg):
     for a in range(6):
