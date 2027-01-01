@@ -1,0 +1,183 @@
+{
+ "menopausetracker": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Log hot flushes, night sweats, sleep and mood step by step\n📋 96 short topics in simple words, in Arabic and English\n💡 HRT and non-hormonal options explained clearly\n📊 40 ready questions to ask your doctor\n🌍 A one-page summary to take to your appointment\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ سجلي الهبات الساخنة والتعرق الليلي والنوم والمزاج خطوة خطوة\n📋 96 موضوعا قصيرا بكلمات بسيطة، بالعربية والإنجليزية\n💡 العلاج الهرموني والخيارات غير الهرمونية بشرح واضح\n📊 40 سؤالا جاهزا تسألينه لطبيبك\n🌍 ملخص من صفحة واحدة تأخذينه إلى موعدك\n⭐ إن أفادك التطبيق فتقييمك يساعد نساء أخريات على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Log hot flushes, night sweats, sleep and mood step by step\n- 96 short topics in simple words, in Arabic and English\n- HRT and non-hormonal options explained clearly\n- 40 ready questions to ask your doctor\n- A one-page summary to take to your appointment\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- سجلي الهبات الساخنة والتعرق الليلي والنوم والمزاج خطوة خطوة\n- 96 موضوعا قصيرا بكلمات بسيطة، بالعربية والإنجليزية\n- العلاج الهرموني والخيارات غير الهرمونية بشرح واضح\n- 40 سؤالا جاهزا تسألينه لطبيبك\n- ملخص من صفحة واحدة تأخذينه إلى موعدك\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "pregnancytrackerdaybydaycalculator": {
+  "play": {
+   "ar": "🚀 ما الجديد\n✅ تابعي حملك يوما بيوم وأسبوعا بأسبوع\n📋 حاسبة لموعد الولادة من تواريخك\n💡 نمو جنينك مشروحا في كل أسبوع\n📊 اسألي المساعد الذكي عن أسئلة الحمل\n🌍 تمارين خفيفة للاستعداد للولادة\n🔔 تذكيرات حتى لا يفوتك أي فحص\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده",
+   "en-GB": "🚀 What's New\n✅ Follow your pregnancy day by day and week by week\n📋 Due date calculator from your dates\n💡 Your baby's growth explained every week\n📊 Ask the smart assistant your pregnancy questions\n🌍 Gentle exercises to prepare for birth\n🔔 Reminders so you do not miss a check\n⭐ If the app helps you, a rating helps others find it",
+   "tr-TR": "🚀 Yenilikler\n✅ Gebeliğinizi gün gün ve hafta hafta takip edin\n📋 Tarihlerinizden doğum tarihi hesaplama\n💡 Bebeğinizin büyümesi her hafta açıklanır\n📊 Akıllı asistana gebelik sorularınızı sorun\n🌍 Doğuma hazırlanmak için hafif egzersizler\n🔔 Kontrolleri kaçırmamanız için hatırlatıcılar\n⭐ Uygulama size yardımcı oluyorsa, puanınız başkalarının bulmasına yardım eder"
+  },
+  "apple": {
+   "en-US": "What's New in Version {version}\n\n- Follow your pregnancy day by day and week by week\n- Due date calculator from your dates\n- Your baby's growth explained every week\n- Ask the smart assistant your pregnancy questions\n- Gentle exercises to prepare for birth\n- Reminders so you do not miss a check\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "ما الجديد في الإصدار {version}\n\n- تابعي حملك يوما بيوم وأسبوعا بأسبوع\n- حاسبة لموعد الولادة من تواريخك\n- نمو جنينك مشروحا في كل أسبوع\n- اسألي المساعد الذكي عن أسئلة الحمل\n- تمارين خفيفة للاستعداد للولادة\n- تذكيرات حتى لا يفوتك أي فحص\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "airesumebuilder.atscv": {
+  "play": {
+   "en-US": "🚀 What's New\n\n✅ 60 resume templates, 14 ready to use right away\n🎨 18 ATS-safe templates for online job applications\n🤖 AI writing help with before and after review\n🔍 ATS check and job keyword match in simple words\n📥 Upload your old CV and improve it step by step\n⭐ Enjoying the app? Your rating helps us grow!",
+   "ar": "🚀 ما الجديد\n\n✅ 60 شكلا للسيرة الذاتية، 14 جاهزا للاستخدام فورا\n🎨 18 شكلا آمنا لأنظمة ATS عند التقديم على الإنترنت\n🤖 مساعدة بالذكاء الاصطناعي مع مراجعة قبل وبعد\n🔍 فحص ATS ومطابقة كلمات الوظيفة بكلمات بسيطة\n📥 ارفع سيرتك القديمة وحسّنها خطوة بخطوة\n⭐ إذا أعجبك التطبيق، تقييمك يدعمنا!"
+  },
+  "apple": {
+   "en-US": "What's New in Version {version}\n\n- 60 resume templates, 14 ready to use right away\n- 18 ATS-safe templates for online job applications\n- AI writing help with before and after review\n- ATS check and job keyword match in simple words\n- Upload your old CV and improve it step by step\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "ما الجديد في الإصدار {version}\n\n- 60 شكلا للسيرة الذاتية، 14 جاهزا للاستخدام فورا\n- 18 شكلا آمنا لأنظمة ATS عند التقديم على الإنترنت\n- مساعدة بالذكاء الاصطناعي مع مراجعة قبل وبعد\n- فحص ATS ومطابقة كلمات الوظيفة بكلمات بسيطة\n- ارفع سيرتك القديمة وحسنها خطوة بخطوة\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "renovationledger": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Budget, payments, quotes and extra work in one place\n📋 Extra work counts only after you approve it\n💡 See what you still owe each contractor\n📊 Know the next payment before it surprises you\n🌍 Track each room against its budget\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ الميزانية والدفعات والعروض والعمل الإضافي في مكان واحد\n📋 العمل الإضافي لا يحسب إلا بعد موافقتك\n💡 اعرف كم بقي عليك لكل مقاول\n📊 اعرف الدفعة القادمة قبل أن تفاجئك\n🌍 تابع مصروف كل غرفة مقارنة بميزانيتها\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Budget, payments, quotes and extra work in one place\n- Extra work counts only after you approve it\n- See what you still owe each contractor\n- Know the next payment before it surprises you\n- Track each room against its budget\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- الميزانية والدفعات والعروض والعمل الإضافي في مكان واحد\n- العمل الإضافي لا يحسب إلا بعد موافقتك\n- اعرف كم بقي عليك لكل مقاول\n- اعرف الدفعة القادمة قبل أن تفاجئك\n- تابع مصروف كل غرفة مقارنة بميزانيتها\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "rentledger": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Units, tenants, deposits and lease dates in one place\n📋 Record full and partial rent payments\n💡 The remaining balance stays visible\n📊 Overdue rent stands out clearly\n🌍 Reports, statements and CSV export\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ الشقق والمستأجرون والتأمين وتواريخ العقود في مكان واحد\n📋 سجل دفعات الإيجار الكاملة والجزئية\n💡 المبلغ المتبقي يبقى ظاهرا دائما\n📊 الإيجار المتأخر يظهر بوضوح\n🌍 تقارير وكشوف حساب وتصدير CSV\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Units, tenants, deposits and lease dates in one place\n- Record full and partial rent payments\n- The remaining balance stays visible\n- Overdue rent stands out clearly\n- Reports, statements and CSV export\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- الشقق والمستأجرون والتأمين وتواريخ العقود في مكان واحد\n- سجل دفعات الإيجار الكاملة والجزئية\n- المبلغ المتبقي يبقى ظاهرا دائما\n- الإيجار المتأخر يظهر بوضوح\n- تقارير وكشوف حساب وتصدير CSV\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "ibsdiary": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Log pain, bloating and stool shape, one question per page\n📋 Record two weeks first, then try one food group at a time\n💡 See which foods make your symptoms harder\n📊 A two-week summary for your doctor or dietitian\n🌍 In Arabic and English, in simple words\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ سجل الألم والانتفاخ وشكل البراز، سؤال واحد في كل صفحة\n📋 سجل أسبوعين أولا، ثم جرب مجموعة طعام واحدة كل مرة\n💡 اعرف الأطعمة التي تزيد أعراضك\n📊 ملخص أسبوعين لطبيبك أو أخصائي التغذية\n🌍 بالعربية والإنجليزية، بكلمات بسيطة\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Log pain, bloating and stool shape, one question per page\n- Record two weeks first, then try one food group at a time\n- See which foods make your symptoms harder\n- A two-week summary for your doctor or dietitian\n- In Arabic and English, in simple words\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- سجل الألم والانتفاخ وشكل البراز، سؤال واحد في كل صفحة\n- سجل أسبوعين أولا، ثم جرب مجموعة طعام واحدة كل مرة\n- اعرف الأطعمة التي تزيد أعراضك\n- ملخص أسبوعين لطبيبك أو أخصائي التغذية\n- بالعربية والإنجليزية، بكلمات بسيطة\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "medicationreminder": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Dose reminders: Taken, Skipped, or remind me in 15 minutes\n📋 Stock and expiry warnings before you run out\n💡 A clear record for each person in the family\n📊 Calendar and day streak you can edit any time\n🌍 In Arabic and English, in simple words\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ تذكير بالجرعات: أخذتها، أو تخطيتها، أو ذكرني بعد 15 دقيقة\n📋 تنبيه بالمخزون وتاريخ الانتهاء قبل أن ينتهي الدواء\n💡 سجل واضح لكل شخص في العائلة\n📊 تقويم وأيام متتالية يمكنك تعديلها في أي وقت\n🌍 بالعربية والإنجليزية، بكلمات بسيطة\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Dose reminders: Taken, Skipped, or remind me in 15 minutes\n- Stock and expiry warnings before you run out\n- A clear record for each person in the family\n- Calendar and day streak you can edit any time\n- In Arabic and English, in simple words\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- تذكير بالجرعات: أخذتها، أو تخطيتها، أو ذكرني بعد 15 دقيقة\n- تنبيه بالمخزون وتاريخ الانتهاء قبل أن ينتهي الدواء\n- سجل واضح لكل شخص في العائلة\n- تقويم وأيام متتالية يمكنك تعديلها في أي وقت\n- بالعربية والإنجليزية، بكلمات بسيطة\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "attendance": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Mark attendance with one tap: Present, Absent, Late, Excused\n📋 Attendance rate and absence warnings update at once\n💡 Week plan, seating plan and marking in one kit\n📊 Month view and a clear report to share\n🌍 Add many student names at once, edit or delete any name\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ سجل الحضور بضغطة واحدة: حاضر، غائب، متأخر، بعذر\n📋 نسبة الحضور وتنبيهات الغياب تتحدث فورا\n💡 خطة الأسبوع وخطة المقاعد والتقييم في مكان واحد\n📊 عرض الشهر وتقرير واضح للمشاركة\n🌍 أضف أسماء كثيرة مرة واحدة، وعدل أو احذف أي اسم\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Mark attendance with one tap: Present, Absent, Late, Excused\n- Attendance rate and absence warnings update at once\n- Week plan, seating plan and marking in one kit\n- Month view and a clear report to share\n- Add many student names at once, edit or delete any name\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- سجل الحضور بضغطة واحدة: حاضر، غائب، متأخر، بعذر\n- نسبة الحضور وتنبيهات الغياب تتحدث فورا\n- خطة الأسبوع وخطة المقاعد والتقييم في مكان واحد\n- عرض الشهر وتقرير واضح للمشاركة\n- أضف أسماء كثيرة مرة واحدة، وعدل أو احذف أي اسم\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "weddingledger": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Every wedding cost with its deposit date\n📋 See what is paid and what is still unpaid\n💡 Know the next payment due\n📊 Cost per guest updates as your list changes\n🌍 Offline, no account, in Arabic and English\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ كل تكلفة في الزفاف مع تاريخ عربونها\n📋 اعرف ما دفعته وما لم يدفع بعد\n💡 اعرف الدفعة القادمة المستحقة\n📊 تكلفة الضيف الواحد تتحدث مع تغير قائمتك\n🌍 دون إنترنت وبلا حساب، بالعربية والإنجليزية\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Every wedding cost with its deposit date\n- See what is paid and what is still unpaid\n- Know the next payment due\n- Cost per guest updates as your list changes\n- Offline, no account, in Arabic and English\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- كل تكلفة في الزفاف مع تاريخ عربونها\n- اعرف ما دفعته وما لم يدفع بعد\n- اعرف الدفعة القادمة المستحقة\n- تكلفة الضيف الواحد تتحدث مع تغير قائمتك\n- دون إنترنت وبلا حساب، بالعربية والإنجليزية\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "movingday": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Moving tasks with dates, from first call to last key\n📋 Every box: contents, room and status\n💡 Mark fragile boxes and first-night boxes\n📊 Calculators for van size and moving budget\n🌍 Offline, no account, in Arabic and English\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ مهام النقل بتواريخ، من أول اتصال إلى آخر مفتاح\n📋 كل صندوق: محتواه وغرفته وحالته\n💡 ميز الصناديق القابلة للكسر وصناديق الليلة الأولى\n📊 حاسبات لحجم السيارة وميزانية النقل\n🌍 دون إنترنت وبلا حساب، بالعربية والإنجليزية\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Moving tasks with dates, from first call to last key\n- Every box: contents, room and status\n- Mark fragile boxes and first-night boxes\n- Calculators for van size and moving budget\n- Offline, no account, in Arabic and English\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- مهام النقل بتواريخ، من أول اتصال إلى آخر مفتاح\n- كل صندوق: محتواه وغرفته وحالته\n- ميز الصناديق القابلة للكسر وصناديق الليلة الأولى\n- حاسبات لحجم السيارة وميزانية النقل\n- دون إنترنت وبلا حساب، بالعربية والإنجليزية\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "emergencybinder": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Where each document is, who holds it, when it expires\n📋 Identity, insurance, money, property and medical in one place\n💡 First 48 hours page: what to do and who to call\n📊 A list of people and companies to notify\n🌍 Offline, no account, in Arabic and English\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ أين كل وثيقة، ومن يحتفظ بها، ومتى تنتهي\n📋 الهوية والتأمين والمال والعقار والطبي في مكان واحد\n💡 صفحة أول 48 ساعة: ماذا تفعل ومن تتصل به\n📊 قائمة بالأشخاص والشركات التي يجب إخبارها\n🌍 دون إنترنت وبلا حساب، بالعربية والإنجليزية\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Where each document is, who holds it, when it expires\n- Identity, insurance, money, property and medical in one place\n- First 48 hours page: what to do and who to call\n- A list of people and companies to notify\n- Offline, no account, in Arabic and English\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- أين كل وثيقة، ومن يحتفظ بها، ومتى تنتهي\n- الهوية والتأمين والمال والعقار والطبي في مكان واحد\n- صفحة أول 48 ساعة: ماذا تفعل ومن تتصل به\n- قائمة بالأشخاص والشركات التي يجب إخبارها\n- دون إنترنت وبلا حساب، بالعربية والإنجليزية\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "petrecords": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Vaccines with the next due date for each pet\n📋 Medicine in use, kept clear and current\n💡 Weight with the date it was taken\n📊 Every vet visit in one record\n🌍 See what the year really cost\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ التطعيمات مع تاريخ الجرعة القادمة لكل حيوان\n📋 الدواء المستخدم، واضحا ومحدثا\n💡 الوزن مع تاريخ قياسه\n📊 كل زيارة بيطرية في سجل واحد\n🌍 اعرف كم كلفك العام فعلا\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Vaccines with the next due date for each pet\n- Medicine in use, kept clear and current\n- Weight with the date it was taken\n- Every vet visit in one record\n- See what the year really cost\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- التطعيمات مع تاريخ الجرعة القادمة لكل حيوان\n- الدواء المستخدم، واضحا ومحدثا\n- الوزن مع تاريخ قياسه\n- كل زيارة بيطرية في سجل واحد\n- اعرف كم كلفك العام فعلا\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "renewalguard": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Every subscription and free trial in one list\n📋 The charge date is clear before money leaves\n💡 Yearly cost beside the monthly cost\n📊 Trial warning with the last day to cancel\n🌍 No bank login, offline, in Arabic and English\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ كل اشتراك وتجربة مجانية في قائمة واحدة\n📋 تاريخ الخصم واضح قبل أن يخرج المال\n💡 التكلفة السنوية بجانب التكلفة الشهرية\n📊 تنبيه بالتجربة مع آخر يوم للإلغاء\n🌍 بلا دخول إلى البنك، دون إنترنت، بالعربية والإنجليزية\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Every subscription and free trial in one list\n- The charge date is clear before money leaves\n- Yearly cost beside the monthly cost\n- Trial warning with the last day to cancel\n- No bank login, offline, in Arabic and English\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- كل اشتراك وتجربة مجانية في قائمة واحدة\n- تاريخ الخصم واضح قبل أن يخرج المال\n- التكلفة السنوية بجانب التكلفة الشهرية\n- تنبيه بالتجربة مع آخر يوم للإلغاء\n- بلا دخول إلى البنك، دون إنترنت، بالعربية والإنجليزية\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "homevault": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ What you own, room by room, with its value\n📋 Photo, receipt, serial number and warranty date\n💡 Totals for each room and for the whole home\n📊 A claim pack to export after loss or damage\n🌍 Offline, no account, in Arabic and English\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ ما تملكه، غرفة غرفة، مع قيمته\n📋 صورة وإيصال ورقم تسلسلي وتاريخ الضمان\n💡 مجموع كل غرفة ومجموع المنزل كله\n📊 ملف مطالبة تصدره بعد فقد أو ضرر\n🌍 دون إنترنت وبلا حساب، بالعربية والإنجليزية\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- What you own, room by room, with its value\n- Photo, receipt, serial number and warranty date\n- Totals for each room and for the whole home\n- A claim pack to export after loss or damage\n- Offline, no account, in Arabic and English\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- ما تملكه، غرفة غرفة، مع قيمته\n- صورة وإيصال ورقم تسلسلي وتاريخ الضمان\n- مجموع كل غرفة ومجموع المنزل كله\n- ملف مطالبة تصدره بعد فقد أو ضرر\n- دون إنترنت وبلا حساب، بالعربية والإنجليزية\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "giftplanner": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ One list by person and occasion, with clear dates\n📋 Save a gift idea the moment it comes to you\n💡 Set a gift budget and see what is left\n📊 Never buy the same gift for the same person twice\n🌍 Birthdays and occasions planned early\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ قائمة واحدة بالشخص والمناسبة، بتواريخ واضحة\n📋 احفظ فكرة الهدية وقت ظهورها\n💡 ضع ميزانية للهدايا واعرف ما بقي منها\n📊 لا تشتر الهدية نفسها للشخص نفسه مرتين\n🌍 أعياد الميلاد والمناسبات مخططة مبكرا\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- One list by person and occasion, with clear dates\n- Save a gift idea the moment it comes to you\n- Set a gift budget and see what is left\n- Never buy the same gift for the same person twice\n- Birthdays and occasions planned early\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- قائمة واحدة بالشخص والمناسبة، بتواريخ واضحة\n- احفظ فكرة الهدية وقت ظهورها\n- ضع ميزانية للهدايا واعرف ما بقي منها\n- لا تشتر الهدية نفسها للشخص نفسه مرتين\n- أعياد الميلاد والمناسبات مخططة مبكرا\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "coparenting": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Parenting time recorded with its date\n📋 Handovers dated, so every change is clear\n💡 Swaps and schedule changes in one timeline\n📊 Shared costs with receipts, and who owes what\n🌍 Days with each parent, counted for you\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ وقت الحضانة مسجلا بتاريخه\n📋 عمليات التسليم مؤرخة، فكل تبديل واضح\n💡 التبديلات وتغييرات الجدول في خط زمني واحد\n📊 المصاريف المشتركة مع الإيصالات، ومن عليه كم\n🌍 أيام كل طرف محسوبة لك\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Parenting time recorded with its date\n- Handovers dated, so every change is clear\n- Swaps and schedule changes in one timeline\n- Shared costs with receipts, and who owes what\n- Days with each parent, counted for you\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- وقت الحضانة مسجلا بتاريخه\n- عمليات التسليم مؤرخة، فكل تبديل واضح\n- التبديلات وتغييرات الجدول في خط زمني واحد\n- المصاريف المشتركة مع الإيصالات، ومن عليه كم\n- أيام كل طرف محسوبة لك\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "citation": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ Eight styles: APA, MLA, Harvard, Chicago, IEEE and more\n📋 Reference, in-text citation and final list together\n💡 Paste a DOI or ISBN and the record fills itself\n📊 The app tells you what it could not find\n🌍 Names, italics and page ranges done the right way\n🔔 In Arabic and English, in simple words\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ ثمانية أنماط: APA وMLA وHarvard وChicago وIEEE وغيرها\n📋 المرجع والاستشهاد في المتن والقائمة الأخيرة معا\n💡 الصق DOI أو ISBN فيمتلئ السجل وحده\n📊 التطبيق يخبرك بما لم يجده\n🌍 الأسماء والخط المائل وأرقام الصفحات بالطريقة الصحيحة\n🔔 بالعربية والإنجليزية، بكلمات بسيطة\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- Eight styles: APA, MLA, Harvard, Chicago, IEEE and more\n- Reference, in-text citation and final list together\n- Paste a DOI or ISBN and the record fills itself\n- The app tells you what it could not find\n- Names, italics and page ranges done the right way\n- In Arabic and English, in simple words\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- ثمانية أنماط: APA وMLA وHarvard وChicago وIEEE وغيرها\n- المرجع والاستشهاد في المتن والقائمة الأخيرة معا\n- الصق DOI أو ISBN فيمتلئ السجل وحده\n- التطبيق يخبرك بما لم يجده\n- الأسماء والخط المائل وأرقام الصفحات بالطريقة الصحيحة\n- بالعربية والإنجليزية، بكلمات بسيطة\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ },
+ "kneerehab": {
+  "play": {
+   "en-US": "🎉 Our First Release\n✅ A 12-week plan after knee or hip replacement\n📋 Daily exercises explained in simple words\n💡 Walking targets that grow week by week\n📊 Log pain, swelling, minutes walked and knee bend\n🌍 Warning signs explained clearly\n🔔 A one-page summary for your follow-up visit\n⭐ If the app helps you, a rating helps others find it",
+   "ar": "🎉 إصدارنا الأول\n✅ خطة 12 أسبوعا بعد تبديل الركبة أو الورك\n📋 تمارين يومية مشروحة بكلمات بسيطة\n💡 أهداف مشي تكبر أسبوعا بعد أسبوع\n📊 سجل الألم والتورم ودقائق المشي وثني الركبة\n🌍 العلامات التحذيرية مشروحة بوضوح\n🔔 ملخص من صفحة واحدة لزيارة المتابعة\n⭐ إذا أفادك التطبيق، تقييمك يساعد غيرك على إيجاده"
+  },
+  "apple": {
+   "en-US": "Our First Release\n\n- A 12-week plan after knee or hip replacement\n- Daily exercises explained in simple words\n- Walking targets that grow week by week\n- Log pain, swelling, minutes walked and knee bend\n- Warning signs explained clearly\n- A one-page summary for your follow-up visit\n- If you enjoy the app, a rating on the App Store helps us keep improving.",
+   "ar-SA": "إصدارنا الأول\n\n- خطة 12 أسبوعا بعد تبديل الركبة أو الورك\n- تمارين يومية مشروحة بكلمات بسيطة\n- أهداف مشي تكبر أسبوعا بعد أسبوع\n- سجل الألم والتورم ودقائق المشي وثني الركبة\n- العلامات التحذيرية مشروحة بوضوح\n- ملخص من صفحة واحدة لزيارة المتابعة\n- إذا أعجبك التطبيق، تقييمك على App Store يساعدنا على التحسن باستمرار."
+  }
+ }
+}

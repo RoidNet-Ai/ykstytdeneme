@@ -253,9 +253,18 @@ def apple_apply(c, slug, notes_map):
               flush=True)
     ed = [v for v in vers if v["attributes"].get("appStoreState") in EDITABLE]
     if not ed:
-        print(f"APPLE_SKIP {slug} no editable version (waiting/live untouched)", flush=True)
-        return "skip"
-    v = ed[0]
+        # Never withdraw a waiting version. Attempt the whatsNew PATCH on the
+        # waiting version itself; Apple state-errors if not editable.
+        wait = [v for v in vers if v["attributes"].get("appStoreState")
+                in ("WAITING_FOR_REVIEW", "IN_REVIEW")]
+        if not wait:
+            print(f"APPLE_SKIP {slug} no editable/waiting version", flush=True)
+            return "skip"
+        v = wait[0]
+        print(f"APPLE_ATTEMPT_WAITING {slug} {v['attributes'].get('versionString')} "
+              f"{v['attributes'].get('appStoreState')} (no withdraw)", flush=True)
+    else:
+        v = ed[0]
     ver = v["attributes"].get("versionString")
     locs = {l["attributes"]["locale"]: l for l in
             c.all(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations", limit=50)}
@@ -314,11 +323,23 @@ def main():
         if MODE == "apply-play":
             ps = play_session()
             for slug in SLUGS:
-                results[slug] = play_apply(ps, slug, data[slug]["play"])
+                try:
+                    results[slug] = play_apply(ps, slug, data[slug]["play"])
+                except SystemExit:
+                    raise
+                except Exception as e:
+                    print(f"PLAY_FAIL {slug} {str(e)[:600]}", flush=True)
+                    results[slug] = False
         else:
             c = ASC()
             for slug in SLUGS:
-                results[slug] = apple_apply(c, slug, data[slug]["apple"])
+                try:
+                    results[slug] = apple_apply(c, slug, data[slug]["apple"])
+                except SystemExit:
+                    raise
+                except Exception as e:
+                    print(f"APPLE_FAIL {slug} {str(e)[:600]}", flush=True)
+                    results[slug] = False
         print("APPLY_RESULTS", json.dumps(results), flush=True)
         if any(v is False for v in results.values()):
             sys.exit(1)
