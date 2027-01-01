@@ -672,7 +672,14 @@ def apple_apply(asc, rec):
                             "action": "waiting_untouched_next_version",
                             "bad_locales": v["bad_locales"]})
             continue
-        if state not in APPLE_EDITABLE and state != "READY_FOR_SALE":
+        if state == "READY_FOR_SALE":
+            # proven 2027-01-01 ykstytdeneme: PATCH whatsNew on live
+            # version returns 409 STATE_ERROR "cannot be edited"
+            actions.append({"version": v["version"], "state": state,
+                            "action": "live_not_editable_next_version",
+                            "bad_locales": v["bad_locales"]})
+            continue
+        if state not in APPLE_EDITABLE:
             actions.append({"version": v["version"], "state": state,
                             "action": "state_not_editable_next_version",
                             "bad_locales": v["bad_locales"]})
