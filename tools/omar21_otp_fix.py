@@ -44,7 +44,8 @@ def texts(pkg, pid):
     if m:
         n = int(m.group(1))
         word = {1: "عملة واحدة", 2: "عملتان"}.get(n, f"{n} عملات" if n in (3, 5, 10) else f"{n} عملة")
-        return (word, f"احصل على {word}.", None, None, None)
+        desc_word = "عملتين" if n == 2 else word
+        return (word, f"احصل على {desc_word}.", None, None, None)
     raise AssertionError(f"unmapped {pkg} {pid}")
 
 ptok = R.play_token(); assert ptok
